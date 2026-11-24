@@ -1,0 +1,38 @@
+[
+ {
+  "unit_id": "ch00_g005",
+  "line_start": 390,
+  "candidates": [
+   {
+    "original": "淀粉状蛋白斑",
+    "replacement": "淀粉样蛋白斑",
+    "agent": "grammar",
+    "basis": "术语表内部同类词条（第 387、393 行）+ amyloid 通行译名"
+   },
+   {
+    "original": "&& 淀粉状蛋白斑",
+    "replacement": "&& 淀粉样斑块",
+    "agent": "terms",
+    "basis": "段内 387/393 行已用「淀粉样」；amyloid plaque 通行译名「淀粉样斑块」（亦称老年斑）"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch00_g005",
+  "line_start": 413,
+  "candidates": [
+   {
+    "original": "大麻素",
+    "replacement": "花生四烯乙醇胺",
+    "agent": "grammar",
+    "basis": "anandamide 的化学命名与内源性大麻素类通行译法"
+   },
+   {
+    "original": "&& 大麻素",
+    "replacement": "&& 花生四烯乙醇胺",
+    "agent": "terms",
+    "basis": "术语表候选 en=anandamide；anandamide=N-arachidonoylethanolamine=花生四烯乙醇胺，cannabinoid=大麻素"
+   }
+  ]
+ }
+]

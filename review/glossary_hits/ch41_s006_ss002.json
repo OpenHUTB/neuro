@@ -1,0 +1,349 @@
+{
+ "unit_id": "ch41_s006_ss002",
+ "entries": [
+  {
+   "en": "corticotropin-releasing hormone (CRH)",
+   "zh": "促肾上腺皮质激素释放激素",
+   "abbrev": [
+    "CRH"
+   ],
+   "source_line": 1504
+  },
+  {
+   "en": "Prolactin release-inhibiting hormone (PIH)",
+   "zh": "催乳素分泌抑制因子",
+   "abbrev": [
+    "PIH"
+   ],
+   "source_line": 5742
+  },
+  {
+   "en": "Thyrotropin-releasing hormone (TRH)",
+   "zh": "促甲状腺素释放激素",
+   "abbrev": [
+    "TRH"
+   ],
+   "source_line": 7216
+  },
+  {
+   "en": "% 当垂体前叶受到促肾上腺皮质激素释放激素的作用时释放的一种激素，可刺激肾上腺释放皮质醇 adrenocorticotropic hormone (ACTH)",
+   "zh": "促肾上腺皮质激素",
+   "abbrev": [
+    "ACTH"
+   ],
+   "source_line": 228
+  },
+  {
+   "en": "Gonadotropin-releasing hormone (GnRH)",
+   "zh": "促性腺激素释放激素",
+   "abbrev": [
+    "GnRH"
+   ],
+   "source_line": 2816
+  },
+  {
+   "en": "growth hormone–releasing hormone (GHRH)",
+   "zh": "生长激素-释放激素",
+   "abbrev": [
+    "GHRH"
+   ],
+   "source_line": 2864
+  },
+  {
+   "en": "% somatostatin (SS) growth hormone-inhibiting hormone (GIH)",
+   "zh": "生长激素抑制激素",
+   "abbrev": [
+    "SS",
+    "GIH"
+   ],
+   "source_line": 2871
+  },
+  {
+   "en": "hypothalamic–pituitary–adrenal (HPA)",
+   "zh": "下丘脑-垂体-肾上腺",
+   "abbrev": [
+    "HPA"
+   ],
+   "source_line": 3191
+  },
+  {
+   "en": "Neuroendocrine cell",
+   "zh": "神经内分泌细胞",
+   "abbrev": [],
+   "source_line": 4733
+  },
+  {
+   "en": "noradrenergic neurons (A1)",
+   "zh": "去甲肾上腺素能神经元",
+   "abbrev": [
+    "A1"
+   ],
+   "source_line": 4826
+  },
+  {
+   "en": "Corticotropin-releasing factor (CRF)",
+   "zh": "促皮质素释放因子",
+   "abbrev": [
+    "CRF"
+   ],
+   "source_line": 1498
+  },
+  {
+   "en": "Geoffrey Harris",
+   "zh": "杰弗里哈里斯",
+   "abbrev": [],
+   "source_line": 2661
+  },
+  {
+   "en": "Ghrelin",
+   "zh": "生长激素释放肽",
+   "abbrev": [],
+   "source_line": 2694
+  },
+  {
+   "en": "glucocorticoid receptor (GR)",
+   "zh": "糖皮质激素受体",
+   "abbrev": [
+    "GR"
+   ],
+   "source_line": 2753
+  },
+  {
+   "en": "paraventricular nucleus of the hypothalamus (PVH)",
+   "zh": "下丘脑室旁核",
+   "abbrev": [
+    "PVH"
+   ],
+   "source_line": 5155
+  },
+  {
+   "en": "Suppressor of cytokine signaling 3 (SOCS3)",
+   "zh": "细胞因子信号通路抑制因子3",
+   "abbrev": [
+    "SOCS3"
+   ],
+   "source_line": 6971
+  },
+  {
+   "en": "Thyrotropin (TSH)",
+   "zh": "促甲状腺激素",
+   "abbrev": [
+    "TSH"
+   ],
+   "source_line": 7213
+  },
+  {
+   "en": "% 肾上腺的皮质部，在垂体促肾上腺皮质激素（pituitary adrenocorticortropic hormone）的刺激下释放皮质醇 adrenal cortex",
+   "zh": "肾上腺皮质",
+   "abbrev": [],
+   "source_line": 216
+  },
+  {
+   "en": "Andrew Schally",
+   "zh": "安德鲁沙利",
+   "abbrev": [],
+   "source_line": 428
+  },
+  {
+   "en": "Congenital adrenal hyperplasia (CAH)",
+   "zh": "先天性肾上腺皮质增生症",
+   "abbrev": [
+    "CAH"
+   ],
+   "source_line": 1407
+  },
+  {
+   "en": "follicle-stimulating hormone (FSH)",
+   "zh": "卵泡刺激素",
+   "abbrev": [
+    "FSH"
+   ],
+   "source_line": 2434
+  },
+  {
+   "en": "luteinizing hormone–releasing hormone (LHRH)",
+   "zh": "黄体生成素-释放激素",
+   "abbrev": [
+    "LHRH"
+   ],
+   "source_line": 4032
+  },
+  {
+   "en": "motor neuron pool",
+   "zh": "运动神经元池",
+   "abbrev": [],
+   "source_line": 4499
+  },
+  {
+   "en": "norepinephrine transporter (NET)",
+   "zh": "去甲肾上腺素转运蛋白",
+   "abbrev": [
+    "NET"
+   ],
+   "source_line": 4832
+  },
+  {
+   "en": "paraventricular hypothalamus",
+   "zh": "下丘脑室旁",
+   "abbrev": [],
+   "source_line": 5149
+  },
+  {
+   "en": "perinodal astroglial processes (PNP)",
+   "zh": "神经结节周围的星状胶质细胞突起",
+   "abbrev": [
+    "PNP"
+   ],
+   "source_line": 5329
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  },
+  {
+   "en": "Roger Guillemin",
+   "zh": "罗杰吉莱明",
+   "abbrev": [],
+   "source_line": 6253
+  },
+  {
+   "en": "serotonergic neuron",
+   "zh": "5-羟色胺能神经元",
+   "abbrev": [],
+   "source_line": 6489
+  },
+  {
+   "en": "-melanocyte-stimulating hormone (-MSH)",
+   "zh": "-黑素细胞刺激素",
+   "abbrev": [
+    "-MSH"
+   ],
+   "source_line": 70
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "% 儿茶酚胺类神经递质，由去甲肾上腺素合成，也称epinephrine adrenaline, epinephrine",
+   "zh": "肾上腺素",
+   "abbrev": [],
+   "source_line": 224
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "central neuron",
+   "zh": "中枢神经元",
+   "abbrev": [],
+   "source_line": 1089
+  },
+  {
+   "en": "corticotropin-like intermediate-lobe peptide (CLIP)",
+   "zh": "促皮质激素样中间肽",
+   "abbrev": [
+    "CLIP"
+   ],
+   "source_line": 1495
+  },
+  {
+   "en": "dopamine transporter (DAT)",
+   "zh": "多巴胺转运蛋白",
+   "abbrev": [
+    "DAT"
+   ],
+   "source_line": 1854
+  },
+  {
+   "en": "dorsomedial nucleus of the hypothalamus (DMH)",
+   "zh": "下丘脑背内侧核",
+   "abbrev": [
+    "DMH"
+   ],
+   "source_line": 1900
+  },
+  {
+   "en": "epidermal growth factor (EGF)",
+   "zh": "表皮细胞生长因子",
+   "abbrev": [
+    "EGF"
+   ],
+   "source_line": 2168
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

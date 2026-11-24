@@ -1,0 +1,324 @@
+{
+ "unit_id": "ch00_g028",
+ "entries": [
+  {
+   "en": "frontotemporal dementia with Parkinson disease type 17 (FTPD17)",
+   "zh": "额颞叶痴呆伴帕金森病17型",
+   "abbrev": [
+    "FTPD17"
+   ],
+   "source_line": 2534
+  },
+  {
+   "en": "Fukuyama congenital muscular dystrophy",
+   "zh": "福山型先天性肌营养不良",
+   "abbrev": [],
+   "source_line": 2540
+  },
+  {
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "zh": "功能性核磁共振成像",
+   "abbrev": [
+    "fMRI"
+   ],
+   "source_line": 2550
+  },
+  {
+   "en": "fragile X mental retardation protein (FMRP)",
+   "zh": "脆性X智力迟钝蛋白",
+   "abbrev": [
+    "FMRP"
+   ],
+   "source_line": 2477
+  },
+  {
+   "en": "Congenital muscular dystrophy",
+   "zh": "先天性肌营养不良",
+   "abbrev": [],
+   "source_line": 1410
+  },
+  {
+   "en": "Franz Joseph Gall (Gall)",
+   "zh": "弗朗兹约瑟夫加尔",
+   "abbrev": [
+    "Gall"
+   ],
+   "source_line": 2495
+  },
+  {
+   "en": "Frederic Bartlett",
+   "zh": "弗雷德里克巴特莱特",
+   "abbrev": [],
+   "source_line": 2507
+  },
+  {
+   "en": "functional connectivity",
+   "zh": "功能连接 functional electrical stimulation (FES) && 功能性电刺激",
+   "abbrev": [],
+   "source_line": 2547
+  },
+  {
+   "en": "fusiform face area (FFA)",
+   "zh": "梭状回面孔区",
+   "abbrev": [
+    "FFA"
+   ],
+   "source_line": 2553
+  },
+  {
+   "en": "Francis Crick",
+   "zh": "弗朗西斯克里克",
+   "abbrev": [],
+   "source_line": 2486
+  },
+  {
+   "en": "Francis Galton",
+   "zh": "弗朗西斯高尔顿",
+   "abbrev": [],
+   "source_line": 2489
+  },
+  {
+   "en": "Francisco Tello",
+   "zh": "弗朗西斯科特略",
+   "abbrev": [],
+   "source_line": 2492
+  },
+  {
+   "en": "Free nerve endings",
+   "zh": "游离神经末梢",
+   "abbrev": [],
+   "source_line": 2501
+  },
+  {
+   "en": "Frederick Toates",
+   "zh": "弗雷德里克托茨",
+   "abbrev": [],
+   "source_line": 2510
+  },
+  {
+   "en": "% 受体为CX3CR1 fractalkine",
+   "zh": "分形趋化因子",
+   "abbrev": [],
+   "source_line": 2474
+  },
+  {
+   "en": "Franz Kalman",
+   "zh": "弗兰茨卡尔曼",
+   "abbrev": [],
+   "source_line": 2498
+  },
+  {
+   "en": "Frontal Eye Field (FEF)",
+   "zh": "额叶视区",
+   "abbrev": [
+    "FEF"
+   ],
+   "source_line": 2519
+  },
+  {
+   "en": "quantitative magnetic resonance imaging (qMRI)",
+   "zh": "定量磁共振成像",
+   "abbrev": [
+    "qMRI"
+   ],
+   "source_line": 5910
+  },
+  {
+   "en": "Becker muscular dystrophy",
+   "zh": "贝克肌营养不良",
+   "abbrev": [],
+   "source_line": 767
+  },
+  {
+   "en": "Emery-Dreifuss muscular dystrophy",
+   "zh": "埃默里-德赖弗斯肌营养不良",
+   "abbrev": [],
+   "source_line": 2103
+  },
+  {
+   "en": "foundling home",
+   "zh": "弃儿养育院",
+   "abbrev": [],
+   "source_line": 2467
+  },
+  {
+   "en": "fragile X syndrome",
+   "zh": "脆性X综合症",
+   "abbrev": [],
+   "source_line": 2480
+  },
+  {
+   "en": "frontoinsular cortex (FI)",
+   "zh": "前岛叶皮层",
+   "abbrev": [
+    "FI"
+   ],
+   "source_line": 2525
+  },
+  {
+   "en": "frontopolar cortex (FPC)",
+   "zh": "额极皮层",
+   "abbrev": [
+    "FPC"
+   ],
+   "source_line": 2528
+  },
+  {
+   "en": "limb-girdle muscular dystrophy (LGMD)",
+   "zh": "肢带型肌营养不良",
+   "abbrev": [
+    "LGMD"
+   ],
+   "source_line": 3936
+  },
+  {
+   "en": "Myotonic dystrophy",
+   "zh": "强直性肌营养不良",
+   "abbrev": [],
+   "source_line": 4598
+  },
+  {
+   "en": "transcutaneous electrical nerve stimulation (TENS)",
+   "zh": "经皮神经电刺激",
+   "abbrev": [
+    "TENS"
+   ],
+   "source_line": 7316
+  },
+  {
+   "en": "DMD",
+   "zh": "进行性肌营养不良症",
+   "abbrev": [],
+   "source_line": 1833
+  },
+  {
+   "en": "dystroglycan",
+   "zh": "肌营养不良蛋白聚糖",
+   "abbrev": [],
+   "source_line": 1981
+  },
+  {
+   "en": "Fourth ventricle",
+   "zh": "第四脑室",
+   "abbrev": [],
+   "source_line": 2470
+  },
+  {
+   "en": "frameshift mutation",
+   "zh": "框移突变",
+   "abbrev": [],
+   "source_line": 2483
+  },
+  {
+   "en": "freezing response",
+   "zh": "响应僵滞",
+   "abbrev": [],
+   "source_line": 2504
+  },
+  {
+   "en": "frontotemporal dementia",
+   "zh": "额颞痴呆",
+   "abbrev": [],
+   "source_line": 2531
+  },
+  {
+   "en": "fruitless (Fru)",
+   "zh": "无效基因",
+   "abbrev": [
+    "Fru"
+   ],
+   "source_line": 2537
+  },
+  {
+   "en": "medial frontal cortex (mF10)",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [
+    "mF10"
+   ],
+   "source_line": 4204
+  },
+  {
+   "en": "Oculopharyngeal dystrophy",
+   "zh": "眼咽型肌营养不良",
+   "abbrev": [],
+   "source_line": 4917
+  },
+  {
+   "en": "Parkinson disease (PD)",
+   "zh": "帕金森病",
+   "abbrev": [
+    "PD"
+   ],
+   "source_line": 5192
+  },
+  {
+   "en": "Congenital myopathy",
+   "zh": "先天性肌病",
+   "abbrev": [],
+   "source_line": 1391
+  },
+  {
+   "en": "congenital sensory neuropathy",
+   "zh": "先天性感觉性神经病变",
+   "abbrev": [],
+   "source_line": 1416
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

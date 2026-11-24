@@ -1,0 +1,100 @@
+1052    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+Figure 42–5  Neural circuits engaged during fear condition­
+ing.  The conditioned stimulus (CS) and unconditioned stimulus 
+(US) are relayed to the lateral nucleus of the amygdala from 
+the auditory and somatosensory regions of the thalamus and 
+cerebral cortex. Convergence of the CS and US pathways in 
+the lateral nucleus is believed to underlie the synaptic changes 
+that mediate learning. The lateral nucleus communicates with 
+the central nucleus both directly and through intra-amygdala 
+pathways (not shown) involving the basal and intercalated 
+nuclei. The central nucleus relays these signals to regions 
+that control various motor responses, including the central 
+gray region (CG), which controls freezing behavior; the lateral 
+hypothalamus (LH), which controls autonomic responses; and 
+the paraventricular hypothalamus (PVH), which controls stress 
+hormone secretion by the pituitary–adrenal axis. (Adapted from 
+Medina et al. 2002.)
+Amygdala
+Lateral 
+nucleus
+Central 
+nucleus
+Auditory
+thalamus
+Somatosensory
+thalamus
+Auditory  
+cortex
+Somatosensory  
+cortex
+CS (sound)
+US (shock)
+Freezing
+Autonomic 
+nervous
+system
+Hormones
+LH
+CG
+PVH
+predicted by the Cannon-Bard hypothesis, sensory sig­
+nals from thalamic relay nuclei are conveyed to sen­
+sory areas of cerebral cortex. As a result, the amygdala 
+and cortex are activated simultaneously. However, 
+the amygdala is able to respond to an auditory dan­
+ger cue before the cortex can fully process the stimulus 
+information. This scheme is well worked out only for 
+auditory fear conditioning in rodents, and it remains 
+unclear how it applies to other cases, such as visually 
+evoked fear in humans.
+The lateral nucleus is thought to be a site of syn­
+aptic change during fear conditioning. The CS and 
+US signals converge on neurons in the lateral nucleus; 
+when the CS and US are paired, the effectiveness of 
+the CS in eliciting action potentials is enhanced. This 
+basic mechanism for a form of associative learning is 
+similar to cellular mechanisms that underlie declara­
+tive memory in the hippocampus as well (Chapter 54). 
+In particular, the synaptic plasticity found in the hip­
+pocampus has also been demonstrated in specific cen­
+tral amygdala circuits. The central amygdala thus does 
+not simply drive motor outputs but is also part of the 
+circuitry through which fear associations are formed 
+and stored, very likely by transmitting information 
+about the CS and US from the lateral nucleus. Neural 
+plasticity likely also occurs in the basal and accessory 
+basal nuclei during fear learning. As with the hypo­
+thalamus, recent work in rodents using tools such as 
+optogenetics to manipulate specific subpopulations of 
+amygdala neurons has begun to dissect this circuitry 
+in further detail.
+The emotional charge of a stimulus is evaluated 
+by the amygdala together with other brain structures, 
+such as the prefrontal cortex. If this system detects 
+danger, it orchestrates the expression of behavioral and 
+physiological responses by way of connections from 
+the central amygdala and parts of prefrontal cortex to 
+the hypothalamus and brain stem. For example, freez­
+ing behavior is mediated by connections from the cen­
+tral nucleus to the ventral periaqueductal gray region. 
+In addition, the basal and accessory basal nuclei of 
+the amygdala send projections to many parts of the 
+cerebral cortex, including the prefrontal, rhinal, and 
+sensory cortices; these pathways provide a means for 
+neural representations in the amygdala to influence 
+cognitive functions. For example, through its wide­
+spread projections to cortical areas, the amygdala can 
+modulate attention, perception, memory, and decision 
+making. Its connections with the modulatory dopa­
+minergic, noradrenergic, serotonergic, and choliner­
+gic nuclei that project to cortical areas also influence 
+cognitive processing (Chapter 40). Given these very 
+widespread connections and functional effects, the 
+amygdala is well situated to implement one of the key 
+features of an emotion: its coordinated and multicom­
+ponent responses.
+The Amygdala Has Been Implicated in Innate Fear 
+in Animals
+Although the majority of stimuli acquire their emo­
+tional significance through learning, especially in 

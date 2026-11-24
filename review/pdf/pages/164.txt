@@ -1,0 +1,105 @@
+Chapter 6 / Imaging and Behavior    119
+types of MVPA, based on the similarity or classifica­
+tion of activity patterns.
+Similarity-based MVPA tries to understand what 
+information is contained or “represented” in a brain 
+region. This is accomplished by examining how sim­
+ilarly the region processes different conditions or 
+stimuli in an experiment. This similarity is calculated 
+from the pattern of activation across voxels in an ROI, 
+defined as either the pattern of beta values from a GLM 
+or the pattern of raw BOLD activity from preprocessed 
+data. Once these patterns have been defined for mul­
+tiple conditions or stimuli, the correlation or distance 
+of each pair of patterns is calculated. This produces a 
+matrix of the pairwise similarities between conditions 
+or stimuli within the ROI. With this matrix, it is possible 
+to infer to what information the ROI is most sensitive. 
+For example, if subjects are shown photos of different 
+objects (eg, a banana, canoe, taxi), a matrix of distances 
+between the activity patterns evoked by these objects 
+can be computed for different brain regions. An ROI 
+in which there is less distance between banana and 
+canoe than between either of them and taxi could be 
+interpreted to mean that the region represents shape 
+(ie, concavity); another region in which the lowest dis­
+tance is between banana and taxi might represent color 
+(ie, yellow); or one with the lowest distance between 
+canoe and taxi might be interpreted as representing 
+function (ie, transportation).
+Neural similarity from fMRI can also be compared 
+with similarity calculated in other ways for the same 
+conditions or stimuli, including  from human judg­
+ments, computational models, or neural measures in 
+other species. For example, if human subjects rate a 
+large set of stimuli in terms of how similar they look 
+to each other, a brain region with a matching similar­
+ity structure could be considered a candidate source of 
+this behavior. This approach of calculating second-order 
+correlations between neural and behavioral similarity 
+matrices, or between neural similarity matrices from 
+two sources, is called representational similarity analysis 
+(RSA).
+Classifier-based MVPA uses techniques from 
+machine learning (discussed in Chapter 5) to decode 
+what information is present in a brain region. The 
+first step is to train a classifier model on a subset of 
+the fMRI data to discriminate between conditions 
+or stimulus classes from patterns of BOLD activity 
+across voxels in an ROI. These patterns are usually 
+obtained from individual trials, and each is labeled 
+according to the condition or stimulus on the corre­
+sponding trial. This training set thus contains sev­
+eral brain pattern examples of each class. Classifier 
+training can use many different algorithms, the two 
+most common being support vector machine and 
+regularized logistic regression. The result is typi­
+cally a weight for each voxel reflecting how activity 
+in that voxel contributes to classification collectively 
+with the other voxels. The second step after training 
+is to test the classifier by examining how well it can 
+decode patterns from a held-out and independent 
+subset of fMRI data (eg, from a different run or sub­
+ject). The pattern of BOLD activity on each test trial 
+is multiplied by the learned classifier weights and 
+summed to produce a guess about how the pattern 
+should be labeled. Classification accuracy is quanti­
+fied as the proportion of these guesses that match the 
+correct labels. Importantly, this approach can be used 
+to understand how different brain regions give rise 
+to behavior, such as by attempting to classify which 
+action was performed, which decision was made, or 
+which memory was retrieved.
+fMRI Can Be Used to Measure Correlated 
+Activity Across Brain Networks
+The third category of fMRI analysis seeks to under­
+stand the organization of the brain as a network. Know­
+ing what brain regions do individually does not fully 
+explain how the brain as a whole generates behavior. 
+It is additionally critical to know how brain regions 
+relate to each other—that is, where do the inputs to a 
+region come from and where do the outputs go? This 
+requires an understanding of which regions communi­
+cate with each other and when and how they transmit 
+information. This is difficult to determine definitively 
+with fMRI but can be estimated by measuring the cor­
+relation of BOLD activity between voxels or regions 
+over time. If two parts of the brain have correlated 
+activity, they may be sharing the same information or 
+participating in the same process. Such correlations are 
+interpreted as measures of functional connectivity.
+One way to study functional connectivity with 
+fMRI is to measure BOLD correlations in a resting 
+state. Subjects are scanned while they lie still without 
+performing a task, and then the time course of BOLD 
+activity from one “seed” ROI is extracted and corre­
+lated with the time courses from other ROIs or from 
+all voxels in the brain. Alternatively, clustering or com­
+ponent analyses can be used without a seed to identify 
+collections of voxels with similar temporal profiles. 
+Resting functional connectivity defined in these ways 
+has helped reveal that the brain contains several large-
+scale networks of regions. The most widely studied 
+of these networks is referred to as the default mode 
+network, which includes the posterior medial cortex, 
+lateral parietal cortex, and medial prefrontal cortex. 

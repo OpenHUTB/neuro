@@ -1,0 +1,129 @@
+{
+ "unit_id": "ch05_s001_ss003",
+ "applied": [
+  {
+   "unit_id": "ch05_s001_ss003",
+   "line_start": 112,
+   "original": "可以解码海马体的空间",
+   "replacement": "通过解码海马体的空间",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "小标题为无主句，\"解码……来推断\"缺少介词\"通过\"，手段与目的的关系不清；补出\"通过\"后句子结构完整。",
+   "basis": "中文语法（介词结构充当状语）；style_rules 一.2",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_s001_ss003",
+   "line_start": 115,
+   "original": "相对于其他显著物体位置的位置",
+   "replacement": "相对于其他显著物体所在位置的位置",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "\"物体位置的位置\"两个\"位置\"直接相连，修饰关系含混；补\"所在\"使\"其他显著物体所在位置\"成为一个完整定语。",
+   "basis": "中文定语搭配习惯；style_rules 一.3",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_s001_ss003",
+   "line_start": 119,
+   "original": "海马体中空间环境神经表征的生理学证据",
+   "replacement": "海马体中空间环境的神经表征的生理学证据",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "\"空间环境神经表征\"四个名词直接并列，缺少结构助词，\"空间环境\"与\"神经表征\"的修饰关系不明；补\"的\"后层次清晰。",
+   "basis": "中文名词性定语需助词衔接；style_rules 一.2",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_s001_ss003",
+   "line_start": 127,
+   "original": "在环境种导航",
+   "replacement": "在环境中导航",
+   "category": "错别字",
+   "severity": "major",
+   "rationale": "\"环境种\"为\"环境中\"的同音误字，\"在环境种导航\"不成句。",
+   "basis": "字形/同音误字；style_rules 一.1",
+   "confidence": 0.97,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_s001_ss003",
+   "line_start": 136,
+   "original": "由局部回路\\textit{$\\gamma$-氨基丁酸}活动的中间神经元",
+   "replacement": "由具有局部回路\\textit{$\\gamma$-氨基丁酸}活动的中间神经元",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "原句读作\"氨基丁酸活动的中间神经元\"，缺少谓语性成分，\"局部回路GABA活动\"成了\"中间神经元\"的所属定语；补\"具有\"后为\"具有……活动的中间神经元\"，语义通顺。",
+   "basis": "中文\"具有……特征的X\"结构；style_rules 一.2",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_s001_ss003",
+   "line_start": 148,
+   "original": "1971 年\\textit{奥基夫}的可用的电生理方法",
+   "replacement": "1971 年，\\textit{奥基夫}可用的电生理方法仅限于一次记录 1 个位置细胞，但随后的进展允许研究人员同时记录数十个，最近达到数百个位置细胞。\n",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "\"奥基夫的可用的\"两个\"的\"连用且状语性时间成分与主语之间缺逗号，读来滞涩；改为\"1971 年，奥基夫可用的电生理方法\"。",
+   "basis": "中文多项定语次序与停顿习惯；style_rules 一.4",
+   "confidence": 0.75,
+   "agent": "grammar",
+   "composed_from": [
+    "1971 年\\textit{奥基夫}的可用的电生理方法",
+    "同时记录数 10 个"
+   ]
+  },
+  {
+   "unit_id": "ch05_s001_ss003",
+   "line_start": 153,
+   "original": "该因素与该细胞的空间编码可靠性成正比",
+   "replacement": "该权重与该细胞的空间编码可靠性成正比",
+   "category": "指代不明",
+   "severity": "minor",
+   "rationale": "前文说的是\"加权每个细胞……的贡献\"，被比较的对象是权重，而\"该因素\"无所指；改为\"该权重\"才与\"成正比\"的主语一致。",
+   "basis": "上下文指代链；style_rules 一.6",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_s001_ss003",
+   "line_start": 179,
+   "original": "通过最近探索的环境重演或重放离散轨迹",
+   "replacement": "在最近探索的环境中重演或重放离散轨迹",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "\"通过……环境重演轨迹\"中\"通过\"表手段，与\"环境\"（场所）搭配不当；改为\"在……环境中\"表处所。",
+   "basis": "介词与宾语语义搭配；style_rules 一.3",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_s001_ss003",
+   "line_start": 185,
+   "original": "从它的经历中回放",
+   "replacement": "从动物的经历中回放",
+   "category": "指代不明",
+   "severity": "minor",
+   "rationale": "\"它\"既可指\"虚拟的心理轨迹\"也可指动物，指代对象不清；按语义应为动物，改为\"动物\"。",
+   "basis": "上下文指代链；style_rules 一.6",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_s001_ss003",
+   "line_start": 186,
+   "original": "因此可能是海马体在记忆中作用的一个重要方面",
+   "replacement": "因此重放可能是海马体在记忆中作用的一个重要方面",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "前一分句主语为\"某些记忆\"，\"因此可能是……重要方面\"的主语无从承接，读者会误读为\"记忆是……方面\"；补出主语\"重放\"。",
+   "basis": "中文主语承接；style_rules 一.2",
+   "confidence": 0.6,
+   "agent": "grammar"
+  }
+ ]
+}

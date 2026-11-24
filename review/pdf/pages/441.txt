@@ -1,0 +1,106 @@
+396    Part IV / Perception
+sensory system differ in their sensory thresholds or in 
+their affinity for particular molecules.
+Most sensory systems have low- and high-threshold 
+receptors. When stimulus intensity changes from weak 
+to strong, low-threshold receptors are first recruited, 
+followed by high-threshold receptors. For example, 
+rod cells in the retina are activated by very low light 
+levels and reach their maximal receptor potentials and 
+firing rates in dim daylight. Cone cells do not respond 
+in very dim light but do report differences in daylight 
+brightness. The combination of the two types of pho­
+toreceptors allows us to perceive light intensity over 
+several orders of magnitude. Parallel processing by 
+low- and high-threshold receptors thus extends the 
+dynamic range of a sensory system.
+Distributed patterning of firing in neural ensem­
+bles allows the use of vector algebra to quantify how 
+stimulus properties are distributed across populations 
+of active neurons. For example, although humans pos­
+sess only three types of cone cells in the retina, we 
+can clearly identify colors across the entire spectrum 
+of visible light. In Figure 17–5B, we see that the color 
+yellow can be synthesized in the mind by specific com­
+binations of activity in red, green, and blue cone cells 
+(Figure 17–5B). Likewise, the color magenta results 
+from other combinations of the same photoreceptor 
+classes. Mathematically, the perceived hue can be rep­
+resented in a three-dimensional vector space in which 
+the strengths of activation of each receptor class are 
+combined to yield a unique sensation.
+High-dimensional multineuronal representation of 
+stimuli across large populations of neurons is beginning 
+to be analyzed as new techniques are developed for 
+simultaneous recording and imaging of activity in neu­
+ral ensembles. Ideally, the firing rates of each neuron in 
+a population can be plotted in a coordinate system with 
+multiple axes such as modality, location, intensity, and 
+time. The neural components along these axes combine 
+to form a vector that represents the population’s activ­
+ity. The vector interpretation is useful because it makes 
+available powerful analytic techniques.
+The possibilities for information coding through 
+temporal patterning within and between neurons in a 
+population are enormous. For example, the timing of 
+action potentials in a presynaptic neuron can deter­
+mine whether the postsynaptic cell fires. Two action 
+potentials that arrive near synchronously will alter the 
+postsynaptic neuron’s probability of firing more than 
+would action potentials arriving at different times. The 
+relative timing of action potentials between neurons 
+also has a profound effect on mechanisms of learning 
+and synaptic plasticity, including long-term potentia­
+tion and depression at synapses (Chapter 54).
+Sequences of Action Potentials Signal the Temporal 
+Dynamics of Stimuli
+The instantaneous firing patterns of sensory neurons 
+are as important to sensory perception as the total num­
+ber of spikes fired over long periods. Steady rhythmic 
+firing in nerves innervating the hand is perceived as 
+steady pressure or vibration depending upon which 
+touch receptors are activated (Chapter 19). Bursting 
+patterns may be perceived as motion. The patterning 
+of spike trains plays an important role in encoding 
+temporal fluctuations of the stimulus, such as the fre­
+quency of vibration or auditory tones, or changes in 
+rate of movement. Humans can report changes in sen­
+sory experience that correspond to alterations within 
+a few milliseconds in the firing patterns of sensory 
+neurons.
+Sensory systems detect contrasts, changes in the 
+temporal and spatial patterns of stimulation. If a stim­
+ulus persists unchanged for several minutes without a 
+change in position or amplitude, the neural response 
+and corresponding sensation diminishes, a condi­
+tion called receptor adaptation. Receptor adaptation is 
+thought to be an important neural basis of perceptual 
+adaptation, whereby a constant stimulus fades from 
+consciousness. Receptors that respond to prolonged 
+and constant stimulation—known as slowly adapting 
+receptors—encode stimulus duration by generating 
+action potentials throughout the period of stimulation 
+(Figure 17–7A). In contrast, rapidly adapting receptors 
+respond only at the beginning and end of a stimulus; 
+they cease firing in response to constant amplitude stim­
+ulation and are active only when the stimulus intensity 
+increases or decreases (Figure 17–7B). Rapidly and slowly 
+adapting sensors illustrate another important princi­
+ple of sensory coding: Neurons signal important prop­
+erties of stimuli not only when they fire but also when 
+they slow or stop firing.
+The temporal properties of a changing stimulus 
+are encoded as changes in the firing pattern, including 
+the interspike intervals, of sensory neurons. For exam­
+ple, the touch receptors illustrated in Figure 17–7 fire 
+at higher rates when a probe initially contacts the skin 
+than when the pressure is maintained. The time inter­
+val between spikes is shorter when the skin is indented 
+rapidly than when pressure is applied gradually. The 
+firing rate of these neurons is proportional to both 
+the speed at which the skin is indented and the total 
+amount of pressure applied. During steady pressure, 
+the firing rate slows to a level proportional to skin 
+indentation (Figure 17–7A) or ceases entirely (Figure 
+17–7B). Firing of both neurons stops after the probe is 
+retracted.

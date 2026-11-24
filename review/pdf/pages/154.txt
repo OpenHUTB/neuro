@@ -1,0 +1,86 @@
+Chapter 5 / The Computational Bases of Neural Circuits That Mediate Behavior     109
+long-term depression (Figure 5–8). Hence, for each 
+occurrence of the US, the strength of granule–
+Purkinje cell synapses active immediately prior to 
+the US is reduced. This plasticity leads to the grad­
+ual emergence of a learned pause in Purkinje cell fir­
+ing due to the decrease in granule cell excitation just 
+before the expected time of arrival of the US.
+How does a decrease in Purkinje cell firing lead 
+to a learned motor response? Purkinje cells are nor­
+mally spontaneously active, and they inhibit their 
+downstream targets. Purkinje cells in regions of the 
+cerebellum receiving climbing fiber input related to 
+noxious stimuli to the eye form synapses with neurons 
+that indirectly activate the muscles that produce eyelid 
+closure. Hence the learned pause in Purkinje cell fir­
+ing causes the eyelid to close at just the right moment 
+to protect the eye. Appropriate timing of the pause 
+is thought to be mediated by a diversity of temporal 
+response patterns in granule cells. Computer simu­
+lations have shown that learning of appropriately 
+timed responses can be explained by plasticity in the 
+granule–Purkinje cell synapse if individual granule 
+cells are active at different delays after the CS or exhibit 
+a variety of distinct, but repeatable, temporal patterns 
+locked to the CS.
+Due to technical challenges, direct evidence 
+for such temporal representations has not yet been 
+Granule cell activity
+Climbing ﬁber input
+Purkinje cell response
+Behavioral response
+US (air puff)
+300 ms
+CS (tone)
+Firing rate
+300 ms
+Firing rate
+Purkinje
+cell
+Climbing
+ﬁber
+Granule
+cells
+CS
+US
+300 ms
+Eyelid closure
+Firing rate
+Figure 5–8  Hypothetical role of the cerebellum in eyeblink 
+conditioning. Information about the conditioned stimulus 
+(CS) and unconditioned stimulus (US) is relayed via mossy and 
+climbing fiber pathways, respectively. Granule cell synapses 
+active before presentation of the US are gradually weakened by 
+long-term depression induced by climbing fiber input. This con­
+tributes to a pause in Purkinje cell firing that is precisely timed 
+to occur just before the US. Since Purkinje cells are inhibi­
+tory, this pause excites downstream neurons in the cerebellar 
+nucleus and red nucleus that drive eyelid closure.
+obtained for granule cells in the region of the mam­
+malian cerebellum involved in eyeblink conditioning. 
+However, a diversity of temporal patterns has been 
+observed in granule cells in a structure analogous to 
+the cerebellum in fish. More broadly, studies of the 
+cerebellum, including those of eyeblink conditioning, 
+provide a concrete illustration of how neural circuits 
+can mediate learning though trial and error, even for 
+learning more complex motor skills such as playing 
+a musical instrument. Purkinje cells integrate a rich 
+diversity of signals related both to the external world 
+and internal state of the animal (conveyed by granule 
+cells), with highly specific information about errors 
+or unexpected events (conveyed by the climbing fib­
+ers). The climbing fiber acts as a teacher, weakening 
+synapses that were active before, and hence could 
+have contributed to errors. These changes in synaptic 
+strength alter the firing patterns of Purkinje cells and, 
+by virtue of specific wiring patterns, alter behavior 
+such that errors are gradually reduced.
+The cerebellum and cerebral cortex, including 
+the hippocampal region, are foci of intense experi­
+mental and theoretical research on learning and 
+memory. Technological advances are opening up new 
+approaches for studying the contributions of synap­
+tic actions, individual cells, and circuits to memory-
+related phenomena.

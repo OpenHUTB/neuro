@@ -1,0 +1,106 @@
+880    Part V / Movement
+sense of depth, vergence movements eliminate retinal 
+disparity at the fovea.
+Vergence is a function of the horizontal rectus 
+muscles only, because the two eyes are horizontally, 
+not vertically, displaced. Convergence of the eyes for 
+near-field viewing is accomplished by simultaneously 
+increasing the tone of the medial recti muscles and 
+decreasing the tone of the lateral recti muscles to con­
+verge the eyes. Conversely, distance viewing is accom­
+plished by reducing the tone of the medial rectus and 
+increasing the tone of the lateral rectus.
+At any given time, the entire visual field is not in 
+focus on the retina. When we look at something nearby, 
+distant objects are blurred. When we look at something 
+far away, near objects are blurred. When we wish to 
+focus on an object in a closer plane in the visual field, 
+the oculomotor system contracts the ciliary muscle, 
+thereby changing the radius of curvature of the lens. 
+This process is called accommodation. With age, accom­
+modation declines owing to increased rigidity of the 
+lens; reading glasses are then needed to focus images 
+at short distances.
+Accommodation and vergence are linked. Accom­
+modation is elicited by the blurring of an image, and 
+whenever accommodation occurs, the eyes also con­
+verge. Conversely, retinal disparity induces vergence, 
+and whenever the eyes converge, accommodation also 
+takes place. At the same time, the pupils transiently con­
+strict to increase the depth of field of the focus. The linked 
+phenomena of accommodation, vergence, and pupillary 
+constriction comprise the near response. Accommodation 
+and vergence are controlled by midbrain neurons in the 
+region of the oculomotor nucleus. Neurons in this region 
+discharge during vergence, accommodation, or both.
+Highlights
+  1.  The oculomotor system provides a valuable win­
+dow into the nervous system for both the clini­
+cian and the scientist. Patients with oculomotor 
+deficits may experience alarming symptoms 
+such as double vision that quickly send them 
+to seek medical help. A physician with a thor­
+ough knowledge of the oculomotor system can 
+describe and diagnose most oculomotor deficits 
+at the bedside and localize the site of the lesion 
+within the brain based on the neuroanatomy and 
+neurophysiology of eye movements.
+  2.  The purpose of eye movements is to rotate the 
+eye in the orbit in order to direct the fovea, the 
+area of the retina with best acuity, to the point of 
+greatest interest in the visual scene and then to 
+keep the image steady.
+  3.  Six muscles work together to move each eye. These 
+eye muscles are yoked in three pairs. The lateral 
+rectus abducts the eye horizontally, and the medial 
+rectus adducts it. The cyclovertical eye muscles 
+move the eye both vertically and torsionally.
+  4.  Motor neurons for the extraocular muscles lie in 
+three brainstem nuclei. The abducens nucleus 
+in the pons contains the neurons for the lateral 
+rectus. The other oculomotor neurons are in 
+the midbrain: The trochlear nucleus contains 
+superior oblique neurons, and the oculomotor 
+nucleus has the motor neurons for the medial, 
+superior, and inferior rectus muscles and the 
+inferior oblique muscle. Neurons that constrict 
+the pupil and those that elevate the eyelid also lie 
+in the oculomotor nucleus.
+  5.  There are six different types of eye movements, 
+with different control systems: (1) Saccades 
+shift the fovea rapidly to a new visual target. (2) 
+Smooth-pursuit movements keep the image of a 
+moving object on the fovea. (3) Vergence move­
+ments rotate the eyes in opposite directions so that 
+the image of an object of interest is positioned on 
+both foveae regardless of its distance. (4) Vestibulo-
+ocular reflexes hold images still on the retina dur­
+ing brief, rapid head movements. (5) Optokinetic 
+movements hold images stationary during sus­
+tained or slow head movements. (6) Fixation is an 
+active process that keeps the eye still during intent 
+gaze when the head is not moving.
+  6.  The firing pattern of eye muscle neurons com­
+bines independent signals that code eye posi­
+tion and velocity. The neurons that generate the 
+velocity signal for horizontal saccades lie in the 
+paramedian pontine reticular formation, and this 
+velocity signal is integrated in the medial vestib­
+ular nucleus and nucleus prepositus hypoglossi 
+to provide the position signal.
+  7.  The mesencephalic reticular formation provides 
+the position and velocity signals for vertical and 
+torsional eye movements as well as vergence eye 
+movements.
+  8.  Presaccadic burst neurons in the superior colli­
+culus project a desired displacement signal to the 
+reticular formation. These neurons are inhibited 
+by a GABAergic projection from the substantia 
+nigra and excited by projections from the fron­
+tal eye field and the posterior parietal cortex. A 
+motor signal from the frontal eye field excites the 
+caudate nucleus, which then inhibits the substan­
+tia nigra, allowing a saccade to occur.
+  9.  The posterior parietal cortex projects an atten­
+tional signal to the superior colliculus that does 
+not distinguish between attention and movement.

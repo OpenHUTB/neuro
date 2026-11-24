@@ -1,0 +1,167 @@
+60
+Disorders of Thought and Volition in Schizophrenia
+are the leading risk factors for the 800,000 annual sui­
+cides reported by the World Health Organization. In 
+addition, depression and anxiety disorders frequently 
+co-occur with and worsen the outcomes of diabetes 
+mellitus, coronary artery disease, stroke, and several 
+other illnesses.
+Medications such as antipsychotic drugs, lithium, 
+and antidepressant drugs discovered during the mid-
+20th century made it possible to close large and often 
+substandard mental hospitals; however, halfway 
+houses and other less restrictive treatment settings 
+did not materialize in sufficient numbers. As a result, 
+many people with schizophrenia and severe bipo­
+lar disorder become homeless at some time in their 
+lives, and in many countries, individuals with severe 
+mental disorders compose a large fraction of prison 
+populations.
+In addition, although antipsychotic drugs, lithium, 
+and antidepressant drugs have played important roles 
+in controlling symptoms of mental disorders, signifi­
+cant limitations in treatment efficacy remain. For exam­
+ple, there are no effective treatments for the highly 
+disabling cognitive impairments and deficit symptoms 
+of schizophrenia. Even for symptoms that benefit from 
+existing medications, such as hallucinations and delu­
+sions, residual symptoms remain and relapses are the 
+rule. Because of significant scientific challenges posed 
+by the human brain and limitations in animal models 
+of mental disorders, there has been little advance in the 
+efficacy of psychiatric drugs for more than 50 years. 
+However, recent progress in human genetics and neu­
+ral science has created significant opportunities to 
+improve upon this unfortunate state of affairs.
+Schizophrenia Is Characterized by Cognitive Impairments, 
+Deficit Symptoms, and Psychotic Symptoms
+Schizophrenia Has a Characteristic Course of 
+Illness With Onset During the Second and Third 
+Decades of Life
+The Psychotic Symptoms of Schizophrenia 
+Tend to Be Episodic
+The Risk of Schizophrenia Is Highly Influenced 
+by Genes
+Schizophrenia Is Characterized by Abnormalities in Brain 
+Structure and Function
+Loss of Gray Matter in the Cerebral Cortex Appears to 
+Result From Loss of Synaptic Contacts Rather 
+Than Loss of Cells
+Abnormalities in Brain Development During 
+Adolescence May Be Responsible for Schizophrenia
+Antipsychotic Drugs Act on Dopaminergic Systems 
+in the Brain
+Highlights
+I
+n this chapter and the next, we examine disor­
+ders that affect perception, thought, mood, emo­
+tion, and motivation: schizophrenia, depression, 
+bipolar disorder, and anxiety disorders. These have 
+been challenging to understand, but recent progress in 
+genetic analysis has begun to yield significant clues to 
+their pathogenesis.
+Mental illness has damaging effects on individuals, 
+families, and society. The World Health Organization 
+reports that mental illnesses, in the aggregate, con­
+stitute the leading cause of disability worldwide and 
+
+Chapter 60 / Disorders of Thought and Volition in Schizophrenia    1489
+Box 60–1  Thought Disorder
+The structure of a psychotic person’s speech may 
+range from wandering to incoherence, a symptom 
+commonly referred to as loosening of association. 
+Other examples of schizophrenic speech include 
+neologisms (idiosyncratically invented words), block­
+ing (sudden spontaneous interruptions), or clanging 
+(associations based on the sounds rather than the 
+meanings of words, such as, “If you can make sense 
+out of nonsense, well, have fun. I’m trying to make 
+cents out of sense. I’m not making cents anymore. I 
+have to make dollars.”)
+Examples of loosening of associations are:
+“I’m supposed to be making a film but I don’t know 
+what is going to be the end of it. Jesus Christ is writing 
+a book about me.”
+“I don’t think they care for me because two million 
+camels . . . 10 million taxis . . . Father Christmas on the 
+rebound.”
+Question: “How does your head feel?” Answer: “My 
+head, well that’s the hardest part of the job. My memory 
+is just as good as the next working man’s. I tell you what 
+my trouble is, I can’t read. You can’t learn anything if you 
+can’t read or write properly. You can’t pick up a nice book, 
+I don’t just mean a sex book, a book about literature or 
+about history or something like that. You can’t pick up 
+and read it and find things out for yourself.”
+Several types of loosening of association have been 
+described (eg, derailment, incoherence, tangentiality, or 
+loss of goal). However, it remains unclear whether these 
+reflect disturbances in fundamentally different mecha­
+nisms or different manifestations of a common underlying 
+disturbance, such as the inability to represent a “speech 
+plan” to guide coherent speech. A disturbance of such 
+a mechanism would be consistent with, and may paral­
+lel, impairment of control of other cognitive functions in 
+schizophrenia, such as deficits in working memory.
+Schizophrenia Is Characterized by Cognitive 
+Impairments, Deficit Symptoms, and 
+Psychotic Symptoms
+In medicine, the understanding of a disease, and there­
+fore its diagnosis, is ultimately based on identification 
+of two features: (1) etiological factors (eg, microbes, 
+toxins, or genetic risks) and (2) mechanism of patho­
+genesis (the processes by which etiologic agents pro­
+duce disease). While human genetics and neural 
+science are beginning to provide insights into the etiol­
+ogy and pathogenesis of disorders such as schizophre­
+nia, bipolar disorder, and autism spectrum disorders, 
+this research has not yet yielded objective diagnostic 
+tests or biomarkers. As a result, psychiatric diagnoses 
+still rely on a description of the patient’s symptoms, 
+the examiner’s observations, and the course of the ill­
+ness over time.
+Schizophrenia is a very severe illness. Its symp­
+toms can be divided into three clusters: (1) cognitive 
+symptoms; (2) deficit, or negative, symptoms; and (3) 
+psychotic symptoms. These symptom clusters exhibit 
+different temporal patterns of onset—with cognitive 
+impairments and deficit symptoms typically the earli­
+est. The different timing of onset and the precise symp­
+toms of each cluster are thought to result from the 
+effects of developmental pathogenic mechanisms on 
+different neural circuits and brain regions. As a result, 
+existing treatments such as antipsychotic drugs, which 
+act on one “downstream” aspect of the disease process, 
+exert no beneficial effects on cognitive impairments or 
+deficit symptoms.
+At the beginning of the 20th century, Emil Kraepelin 
+in Germany recognized that cognitive decline was a 
+distinguishing feature of schizophrenia, because psy­
+chotic symptoms occur in a variety of psychiatric con­
+ditions. Indeed, Kraepelin’s term for what later came 
+to be called schizophrenia was dementia praecox, a term 
+that highlighted the early onset of cognitive loss. Cog­
+nitive impairments in schizophrenia target working 
+memory and executive function, declarative memory, 
+verbal fluency, the ability to identify the emotions 
+conveyed by facial expressions, and other aspects of 
+social cognition. These impairments do not signifi­
+cantly improve with existing medications, but ongoing 
+research shows promising, albeit still modest, ben­
+efits from psychological therapies aimed at cognitive 
+remediation.
+Deficit symptoms include blunted emotional 
+responses, withdrawal from social interaction, impov­
+erished content of thought and speech, and loss of 
+motivation. Psychotic symptoms include hallucina­
+tions, delusions, and disordered thought such as loos­
+ening of association (Box 60–1). Psychotic symptoms of 
+schizophrenia are responsive to antipsychotic drugs. 
+These drugs also reduce psychotic symptoms that 
+
+1490    Part IX / Diseases of the Nervous System
+occur in other neuropsychiatric disorders, including 
+bipolar disorder, severe depression, and neurodegen­
+erative disorders such as Parkinson disease, Huntington 
+disease, and Alzheimer disease.
+Schizophr

@@ -1,0 +1,39 @@
+VIII
+Learning, Memory, Language and 
+Cognition
+M
+otor and sensory functions take up less than one-half 
+of the cerebral cortex in humans. The rest of the cortex is 
+occupied by the association areas, which coordinate events 
+arising in the motor and sensory centers. Three association areas—
+the prefrontal, parietal-temporal-occipital, and limbic—are involved 
+in cognitive behavior: speaking, thinking, feeling, perceiving, plan­
+ning skilled movements, learning, memory, decision-making, and 
+consciousness.
+Most of the early evidence relating cognitive functions to the asso­
+ciation areas came from clinical studies of brain-damaged patients. 
+Thus, the study of language in patients with aphasia yielded impor­
+tant information about how human mental processes are distributed 
+in the two hemispheres of the brain and how they develop. More 
+refined analyses have come from human imaging studies using 
+functional magnetic resonance imaging (fMRI) and other methods. 
+Deeper insights into the neural circuitry and cellular mechanisms 
+giving rise to cognitive processes have come from electrophysiologi­
+cal recordings and genetic-based manipulations, including cell type–
+specific gene deletions and cell type–specific optogenetic excitation 
+or inhibition in experimental animals, particularly in rodents. Such 
+studies can evaluate the relative contribution of specific genes, neu­
+rons, and synaptic connections to specific types of behavior. 
+So far in this book, we have considered neural mechanisms asso­
+ciated with basic functions of the brain, including primary sensory 
+perception, movement, and homeostatic control. In this part and the 
+next, we begin to consider the more complex, higher-order brain 
+functions mentioned earlier, the realm of cognitive neural science. 
+The aim of this merger of neurophysiology, anatomy, developmental 
+biology, cell and molecular biology, theory, and cognitive psychol­
+ogy is to ultimately provide an understanding of the neural mecha­
+nisms of the mind. 
+Until the latter part of the 20th century, the study of higher 
+mental function was approached through behavioral observations 
+gleaned from brain-damaged patients and animals with experimen­
+tal lesions. In the first part of the 20th century, to avoid untestable 

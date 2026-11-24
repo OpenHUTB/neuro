@@ -1,0 +1,102 @@
+716    Part V / Movement
+(increasing tension as the rate of stretch increases). 
+For small perturbations, these properties tend to act 
+to stabilize the length of a muscle and hence stabilize 
+the joint on which the muscle acts. For example, if an 
+external perturbation extends a joint, the flexor mus­
+cles will be stretched, increasing their tension, while 
+the extensor muscles will be shortened, reducing their 
+tension, and the imbalance in tension will tend to bring 
+the joint back toward its original position. A particular 
+advantage of such control is that, unlike higher levels 
+in the motor hierarchy, such changes in force act with 
+minimal delay as they are simply an effect of passive 
+physical properties of the muscles.
+In addition to the passive properties of muscles, 
+sensory inputs can cause motor output directly with­
+out the intervention of higher brain centers. Sensori­
+motor responses, such as spinal reflexes, control for 
+local disturbance or noxious stimuli. Reflexes are ste­
+reotyped responses to specific stimuli that are gener­
+ated by simple neural circuits in the spinal cord or 
+brain stem. For example, a spinal flexor withdrawal 
+reflex can remove your hand from a hot stove without 
+any descending input from the brain. The advantage 
+of such reflexes is that they are fast; the disadvantage 
+is they are less flexible than voluntary control systems 
+(Chapter 32). Again, there is a hierarchy of reflex cir­
+cuits. The fastest is the monosynaptic stretch reflex, 
+which drives contraction of a stretched muscle. In 
+this reflex circuit, sensory neurons that are activated 
+by stretch receptors in the muscle (the muscle spindle) 
+directly synapse onto motor neurons that cause the 
+same muscle to contract. The time from the stimu­
+lus to the response is around 25 ms. This reflex can 
+be tested clinically by striking the quadriceps muscle 
+tendon just below the patella.
+While this monosynaptic stretch reflex is not adapt­
+able on short timescales, multisynaptic reflexes, which 
+involve higher level structures such as motor cortex, 
+can produce responses at around 70 ms. Unlike the 
+monosynaptic reflex, multisynaptic reflexes are adapt­
+able to changes in behavioral goals because the circuit 
+connecting sensory and motor neurons can be modified 
+by task-dependent properties. The strength of a reflex 
+tends to increase with the tension in a muscle (called 
+gain-scaling), and therefore, reflexes can be amplified 
+by co-contracting the set of muscles around a joint so as 
+to respond to perturbations with a greater force. In fact, 
+we use such co-contraction when holding the hand of a 
+rebellious child when crossing a road. Such a strategy 
+can amplify the reflexes, thereby reducing deviations 
+of the arm caused by random external forces.
+Finally, voluntary movements are those that 
+are under conscious control by the brain. Voluntary 
+movements can be generated in the absence of a stim­
+ulus or used to compensate for a perturbation. The 
+time to generate a voluntary movement in response 
+to a physical perturbation depends both on the 
+nature of the perturbation (modality and size) as well 
+as whether the response can be specified before the 
+perturbation occurs. For example, a voluntary correc­
+tion to a small physical perturbation can occur with a 
+latency of about 110 ms.
+Although we have described clear distinctions 
+between the different levels of the motor hierarchy, 
+from reflexes through to voluntary control, in real­
+ity, such distinctions are blurred in a continuum of 
+responses spanning different latencies. Increasing 
+the response time permits additional neural circuitry 
+to be involved in the sensorimotor loop and tends 
+to increase the sophistication and adaptability of the 
+response, leading to a trade-off between the speed of 
+the response and the sophistication of processing as 
+one ascends the motor hierarchy.
+Motor Signals Are Subject to Feedforward 
+and Feedback Control
+In this section, we will first illustrate some principles of 
+control that are important for dealing with the problem 
+of sensory delays, sensory noise, and motor noise. For 
+simplicity, we confine our discussion to relatively sim­
+ple movements, such as moving the eyes in response 
+to head movements or moving the hand from one loca­
+tion to another. We consider two broad classes of con­
+trol, feedforward and feedback, which differ in their 
+reliance on sensory feedback during the movement.
+Feedforward Control Is Required for 
+Rapid Movements
+Some movements are executed without monitoring the 
+sensory feedback that arises from the action. In such 
+feedforward control situations, the motor command is 
+generated without regard to the sensory consequences. 
+Such commands are therefore also termed open-loop, 
+reflecting the fact that the sensorimotor loop is not 
+completed by sensory feedback (Figure 30–2A).
+Open-loop control requires some information 
+about the body so that the appropriate command can 
+be generated. For example, it should include informa­
+tion about the dynamics of the motor system. Here, 
+“dynamics” refers to the relation between the motor 
+command (or the torques or forces) applied and the 
+ensuing motion of the body, for example, joint rota­
+tions. For perfect open-loop control, one needs to 

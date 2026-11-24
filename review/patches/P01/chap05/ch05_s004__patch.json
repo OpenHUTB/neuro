@@ -1,0 +1,41 @@
+{
+ "unit_id": "ch05_s004",
+ "applied": [
+  {
+   "unit_id": "ch05_s004",
+   "line_start": 532,
+   "original": "解码是指解释神经活动来揭示编码信号的逆过程。",
+   "replacement": "解码是编码的逆过程，即解释神经活动以揭示编码信号。",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "原句把“解码”界定为“解释神经活动……的逆过程”，逻辑颠倒：解码本身就是解释神经活动，它是编码的逆过程，而非解释过程的逆过程。改为“解码是编码的逆过程，即……”，使定义与逆过程关系各归其位。",
+   "basis": "汉语定义句“A是指B的逆过程”要求A与B为互逆关系；本节上文已定义编码，解码与编码对应。",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_s004",
+   "line_start": 542,
+   "original": "这种平衡响应感官刺激的微小变化可以唤起动作电位输出。",
+   "replacement": "这种平衡可以响应感官刺激的微小变化并唤起动作电位输出。",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "“这种平衡响应感官刺激的微小变化”无法充当主语（缺“的”的名词性偏正结构不成立），谓语“响应”被误置为定语成分；补出“可以”并将“响应……变化”还原为谓语，再用“并”连接“唤起”，句子成分才完整。",
+   "basis": "现代汉语主谓搭配：主语“这种平衡”+谓语“响应……并唤起……”；原句“平衡响应……变化”黏连成无谓语的名词短语。",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_s004",
+   "line_start": 546,
+   "original": "循环激发网络",
+   "replacement": "循环兴奋性网络",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "excitatory 在本节他处译作“兴奋性”（如 541 行“兴奋性输入和抑制性输入”），“激发”对应 excite/inspire，非神经科学惯用的 excitation；此处局部改为“兴奋性”，以与同节用法一致。",
+   "basis": "style_rules.md 一.8；同节 541 行“兴奋性输入”已确立 excitatory→兴奋性 的局部对应。",
+   "confidence": 0.6,
+   "agent": "grammar"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+Chapter 10 / Propagated Signaling: The Action Potential    219
+and closes after the channel opens in response to depo­
+larization. The channel conducts Na+ only for the brief 
+period during depolarization when both gates are open.
+The Action Potential Can Be Reconstructed From 
+the Properties of Sodium and Potassium Channels
+Hodgkin and Huxley were able to fit their measure­
+ments of membrane conductance to a set of empiri­
+cal equations that completely describe the Na+ and K+ 
+conductances as a function of membrane potential and 
+time. Using these equations and measured values for 
+the passive properties of the axon, they computed the 
+shape and conduction velocity of the action potential. 
+Remarkably, these equations also provided insights 
+into the biophysical bases for voltage-gating that were 
+confirmed over 50 years later when the structure of 
+certain voltage-gated channels was elucidated through 
+X-ray crystallography.
+The calculated waveform of the action potential 
+matched the waveform recorded in the unclamped 
+Figure 10–6  The responses of potassium and sodium ion 
+channels to prolonged depolarization. Increasing depolariza­
+tions elicit graded increases in K+ and Na+ conductance (gNa 
+and gK), which reflect the proportional opening of thousands 
+of voltage-gated K+ and Na+ channels. The Na+ channels open 
+more rapidly than the K+ channels. During a maintained depo­
+larization, the Na+ channels close after opening because of the 
+closure of an inactivation gate. The K+ channels remain open 
+because they lack a fast inactivation process. At very positive 
+Vm, the K+ and Na+ conductances approach a maximal value 
+because the depolarization is sufficient to open nearly all avail­
+able channels.
+Vm
+gK
+gNa
++20 
+0 
+–20 
+–40 
++20
+0
+–20
+–40
+–60
++20 
+0 
+–20   
+–40 
+Time
+1 ms
+(mV)
+axon almost perfectly. This close agreement indicates 
+that the mathematical model developed by Hodgkin 
+and Huxley accurately describes the properties of the 
+channels that are responsible for generating and prop­
+agating the action potential. More than a half-century 
+later, the Hodgkin-Huxley model stands as the most 
+successful quantitative model in neural science if not 
+in all of biology.
+According to the model, an action potential 
+involves the following sequence of events. Depolari­
+zation of the membrane causes Na+ channels to open 
+rapidly (an increase in gNa), resulting in an inward Na+ 
+current. This current, by discharging the membrane 
+capacitance, causes further depolarization, thereby 
+opening more Na+ channels, resulting in a further 
+increase in inward current. This regenerative process 
+drives the membrane potential toward ENa, causing the 
+rising phase of the action potential. The depolariza­
+tion limits the duration of the action potential in two 
+ways: (1) It gradually inactivates the voltage-gated 
+Na+ channels, thus reducing gNa, and (2) it opens, with 
+some delay, the voltage-gated K+ channels, thereby 
+increasing gK. Consequently, the inward Na+ current is 
+followed by an outward K+ current that tends to repo­
+larize the membrane (Figure 10–7).
+Two features of the action potential predicted by 
+the Hodgkin-Huxley model are its threshold and all-
+or-none behavior. A fraction of a millivolt can be the 
+difference between a subthreshold stimulus and a 
+stimulus that generates a full-sized action potential. 
+–50
+0
+50
+Membrane potential (mV)
+Open channels per µm2 of membrane
+40
+20
+0
+Action potential
+ENa
+EK
+Na+ conductance (Na+ channels)
+K+ conductance (K+ channels)
+Figure 10–7  The sequential opening of voltage-gated Na+ 
+and K+ channels generates the action potential. One of 
+Hodgkin and Huxley’s great achievements was to dissect the 
+change in conductance during an action potential into separate 
+components attributable to the opening of Na+ and K+ channels. 
+The shape of the action potential and the underlying conduct­
+ance changes can be calculated from the properties of the 
+voltage-gated Na+ and K+ channels. (Adapted, with permission, 
+from Hille 2001.)

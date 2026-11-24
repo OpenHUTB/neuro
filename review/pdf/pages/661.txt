@@ -1,0 +1,94 @@
+616    Part IV / Perception
+Figure 26–13  The cochlea actively emits sounds.
+A. The records display evoked otoacoustic emissions from the ears 
+of five human subjects. A brief click (top trace) was played into 
+each ear through a miniature speaker. A few milliseconds later, a 
+tiny microphone in the external auditory meatus detected one or 
+more bursts of sound emission from the ear. (Adapted, with per­
+mission, from Wilson 1980. Copyright © 1980 Elsevier B.V.)
+B. Under suitably quiet recording conditions, spontaneous 
+otoacoustic emissions occur in most normal human ears. This 
+spectrum displays the acoustic power of six prominent emis­
+sions and several smaller ones from one ear. (Reproduced, with 
+permission, from Murphy et al. 1995. Copyright © 1995, Acoustical 
+Society of America.)
+thus provides feedback that can enhance the stimulus 
+to the hair cell.
+Sound Energy Is Mechanically Amplified 
+in the Cochlea
+The inner ear faces an important obstacle to efficient 
+operation: A large portion of the energy in an acous­
+tic stimulus goes into overcoming the damping effects 
+of cochlear liquids on hair-cell and basilar-membrane 
+motion rather than into excitation of hair cells. The 
+sensitivity of the cochlea is too great, and auditory fre­
+quency selectivity too sharp, to result solely from the 
+inner ear’s passive mechanical properties. The cochlea 
+must therefore possess some means of actively ampli­
+fying sound energy.
+One indication that amplification occurs in the 
+cochlea comes from measurements of the basilar 
+membrane’s movements with sensitive laser inter­
+ferometers. In a preparation stimulated with low-
+level sound, the basilar-membrane motion is highly 
+dependent on frequency. The movement is maximal 
+at the appropriate frequency for the position at which 
+the measurement is made—the characteristic fre­
+quency—but drops abruptly at higher or lower fre­
+quencies. As the sound level is increased, however, 
+the frequency selectivity of the vibration becomes less 
+sharp; the peak in the relationship between ampli­
+tude and frequency broadens. In addition, the mem­
+brane’s sensitivity to sound, defined as the vibration 
+amplitude per unit of sound pressure, declines pre­
+cipitously. When stimulated at the characteristic fre­
+quency, the sensitivity of basilar-membrane motion to 
+stimulation at 80 dB SPL is less than 1% of that for 
+10 dB SPL excitation. The basilar membrane displays 
+a compressive nonlinearity that accommodates the 
+millionfold variation of sound pressure that charac­
+terizes audible sounds (0–120 dB SPL) into only two 
+to three orders of magnitude of vibration amplitude 
+(±0.3–300 nm). The sensitivity and frequency selectiv­
+ity predicted in modeling studies of a passive cochlea 
+correspond to those observed with high-level stim­
+uli. This result implies that the motion of the basilar 
+membrane is augmented more than 100-fold during 
+low-level stimulation at the characteristic frequency, 
+but that amplification diminishes progressively as the 
+stimulus grows in strength. Consequently, amplifica­
+tion lowers the threshold of hearing by more than 40 
+to 50 dB SPL.
+In addition to this circumstantial evidence, experi­
+mental observations support the idea that the coch­
+lea contains a mechanical amplifier. When a normal 
+human ear is stimulated with a click, that ear emits 
+one to several measurable pulses of sound within 
+Stimulus click
+3.6 kHz
+2.6 kHz
+2.0 kHz
+1.2 kHz
+750 Hz
+930 Hz
+0
+10
+20
+Time (ms)
+Signal level (dB SPL)
+A 
+B 
+Frequency (Hz)
+0
+2000
+4000
+6000
+8000
+10000
+30
+20
+10
+0
+–10
+–20
+–30

@@ -1,0 +1,39 @@
+{"schema_version":"1.0","unit_id":"ch02_s007","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":848,"line_end":848,"original":"高渗透性等位基因","replacement":"高外显率等位基因",
+   "category":"术语翻译错误","severity":"major",
+   "rationale":"此处对应 highly penetrant alleles，penetrance 在遗传学中的规范译名是“外显率”；“渗透性”是 permeability 的译名（chap03/chap09 大量用于离子通透性），沿用会造成同一中文词对应两个不同英文概念。",
+   "confidence":0.88,
+   "basis":"chap02.tex:184 已将 penetrance 译为“外显率”（“可变、部分或不完全外显率”）；全书“渗透性”一律对应 membrane permeability。"},
+  {"id":"g002","line_start":849,"line_end":849,"original":"这 2 种综合征","replacement":"这 2 种综合症",
+   "category":"术语统一","severity":"minor",
+   "rationale":"“综合症/综合征”混用；按 CHANGELOG 最新决策统一为“综合症”，本节 835、840 行及 chap02 其余各处均作“综合症”，849 行为本节唯一例外。",
+   "confidence":0.92,
+   "basis":"style_rules.md 第三节 CHANGELOG：综合征→综合症；chap02.tex 同章 835/840/855 行均为“综合症”。"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"单基因综合症","en":"monogenic syndrome","source":"inferred","line_start":835},
+  {"kind":"concept","zh":"雷特综合症","en":"Rett syndrome","source":"glossary","line_start":840},
+  {"kind":"concept","zh":"脆性X综合症","en":"fragile X syndrome","source":"glossary","line_start":840},
+  {"kind":"concept","zh":"神经发育障碍","en":"neurodevelopmental disorder","source":"inferred","line_start":840},
+  {"kind":"concept","zh":"精神综合症","en":"psychiatric syndrome","source":"inferred","line_start":840},
+  {"kind":"concept","zh":"孤独症谱系障碍","en":"autism spectrum disorder (ASD)","source":"glossary","line_start":843},
+  {"kind":"concept","zh":"精神分裂症","en":"schizophrenia","source":"glossary","line_start":843},
+  {"kind":"concept","zh":"表现型","en":"phenotype","source":"glossary","line_start":843},
+  {"kind":"concept","zh":"孟德尔（单基因）遗传","en":"Mendelian inheritance","source":"inferred","line_start":844},
+  {"kind":"concept","zh":"易感性 / 风险基因","en":"susceptibility / risk genes","source":"inferred","line_start":844},
+  {"kind":"concept","zh":"外显率","en":"penetrance","source":"inferred","line_start":848},
+  {"kind":"concept","zh":"等位基因","en":"allele","source":"glossary","line_start":848},
+  {"kind":"concept","zh":"常见遗传变异","en":"common genetic variant","source":"inferred","line_start":848},
+  {"kind":"abbrev","zh":"单核苷酸/拷贝数等基因组技术（本节未用缩写）","en":"genomic technologies (no abbreviation used)","source":"inferred","line_start":848},
+  {"kind":"style","zh":"阿拉伯数字加空格（“2 种诊断”）","en":"Arabic numerals for counts","source":"inferred","line_start":845}
+ ],
+ "conflicts":[
+  {"en":"penetrance","variants":["外显率","渗透性"],"proposed_canonical":"外显率",
+   "basis":"chap02.tex:184 已用“外显率”；“渗透性”在 chap03/chap09/chap10 专指 membrane permeability，须区分。"},
+  {"en":"syndrome","variants":["综合症","综合征"],"proposed_canonical":"综合症",
+   "basis":"style_rules.md CHANGELOG 最新决策：综合征→综合症；本章其余各处一致。"},
+  {"en":"phenotype","variants":["表现型","表型"],"proposed_canonical":"表现型",
+   "basis":"chap0/preface.tex:2658 中英对照表作“基因型-表现型”；本节 843 行已用“表现型”，无需改动，仅登记 chap48 等处的“表型”差异。"}
+ ],
+ "notes":"本节仅 20 行，核心问题为 penetrance 误译为“渗透性”及 849 行“综合征”回退。840 行“导致了对精神综合症合理药物开发的一些初步尝试”缺“的”、848 行“患者群体的整合”“开放数据共享的文化”、849 行“为追求它们的生物学后果”属译文生硬或搭配问题，按分工留给语法 agent，未提 patch。843 行“孤独症谱系障碍”加 \\textit 而本章他处未加，属体例层面，因需改动格式未提。数字体例（“2 种”加空格）本节一致，无冲突。"}

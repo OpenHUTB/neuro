@@ -1,0 +1,112 @@
+Random Mutagenesis in Flies
+Genetic analysis of behavior in the fruit fly (Drosophila) is 
+carried out on flies in which individual genes have been 
+mutated. Mutations can be made by chemical mutagene­
+sis or by insertional mutagenesis, strategies that can affect 
+any gene in the genome. Similar random mutagenesis 
+strategies are used to create mutations in the nematode 
+worm Caenorhabditis elegans, zebra fish, and mice.
+Chemical mutagenesis, for example with ethyl 
+methanesulfonate (EMS), typically creates random point 
+mutations in genes. Insertional mutagenesis occurs 
+when mobile DNA sequences called transposable elements 
+randomly insert themselves into other genes.
+The most widely used transposable elements in Dros­
+ophila are the P elements. P elements may be modified to 
+carry genetic markers for eye color, which makes them easy 
+to track in genetic crosses, and they may also be modified 
+to alter expression of the gene into which they are inserted.
+To cause P element transposition, Drosophila strains 
+that carry P elements are crossed to those that do not. 
+This genetic cross leads to destabilization and transpo­
+sition of the P elements in the resulting offspring. The 
+mobilization of the P element causes its transposition 
+into a new location in a random gene.
+Targeted Mutagenesis in Mice
+Advances in molecular manipulation of mammalian 
+genes have permitted precise replacement of a known 
+normal gene with a mutant version. The process of gen­
+erating a strain of mutant mice involves two separate 
+manipulations. A gene on a chromosome is replaced 
+by homologous recombination in a special cell line 
+known as embryonic stem cells, and the modified cell 
+line is incorporated into the germ cell population of the 
+embryo (Figure 2–7).
+The gene of interest must first be cloned. The gene 
+is mutated, and a selectable marker, usually a drug-
+resistance gene, is then introduced into the mutated 
+fragment. The altered gene is then introduced into 
+embryonic stem cells, and clones of cells that incorpo­
+rate the altered gene are isolated. DNA samples of each 
+clone are tested to identify a clone in which the mutated 
+gene has been integrated into the homologous (normal) 
+site, rather than some other random site.
+When a suitable clone has been identified, the cells 
+are injected into a mouse embryo at the blastocyst stage 
+(3 to 4 days after fertilization), when the embryo con­
+sists of approximately 100 cells. These embryos are then 
+reintroduced into a female that has been hormonally 
+prepared for implantation and allowed to come to term. 
+The resulting embryos are chimeric mixtures between 
+the stem cell line and the host embryo.
+Embryonic stem cells in the mouse have the capabil­
+ity of participating in all aspects of development, includ­
+ing the germline. The injected cells can become germ 
+cells and pass on the altered gene to future generations 
+of mice. This technique has been used to generate muta­
+tions in various genes crucial to development or func­
+tion in the nervous system.
+Restricting Gene Knockout and Regulating 
+Transgenic Expression
+To improve the utility of gene knockout technology, 
+methods have been developed that restrict deletions 
+to cells in a specific tissue or at specific points in an 
+animal’s development. One method of regional restriction 
+exploits the Cre/loxP system. The Cre/loxP system is a site-
+specific recombination system, derived from the P1 phage, 
+in which the phage enzyme Cre recombinase catalyzes 
+recombination between 34 bp loxP recognition sequences, 
+which are normally not present in animal genomes.
+The loxP sequences can be inserted into the genome 
+of embryonic stem cells by homologous recombination 
+such that they flank one or more exons of a gene of 
+interest (called a floxed gene). When the stem cells are 
+injected into an embryo, one can eventually breed a mouse 
+in which the gene of interest is floxed and still functional 
+in all cells of the animal.
+A second line of transgenic mice can then be gener­
+ated that expresses Cre recombinase under the control of 
+a neural promoter sequence that is normally expressed 
+in a restricted brain region. By crossing the Cre trans­
+genic line of mice with the line of mice with the floxed 
+gene of interest, the gene will only be deleted in those 
+cells that express the Cre transgene.
+In the example shown in Figure 2–8A, the gene 
+encoding the NR1 (or GluN1) subunit of the N-methyl-
+d-aspartate (NMDA) glutamate receptor has been flanked 
+with loxP elements and then crossed with a mouse line 
+expressing Cre recombinase under control of the CaMKII 
+promoter, which normally is expressed in forebrain neu­
+rons. In this particular line, expression was fortuitously 
+limited to the CA1 region of the hippocampus, result­
+ing in selective deletion of the NR1 subunit in this brain 
+region (Figure 2–8B). Because the CaMKII promoter only 
+activates gene transcription postnatally, early develop­
+mental changes are minimized by this strategy.
+In addition to regional restriction of gene expres­
+sion, control over the timing of gene expression gives the 
+investigator an additional degree of flexibility and can 
+exclude the possibility that any abnormality observed 
+in the phenotype of the mature animal is the result of a 
+developmental defect produced by the transgene. This 
+can be done in mice by constructing a gene that can be 
+turned on or off with a drug.
+One starts by creating two lines of mice. Line 1 car­
+ries a particular transgene that is under control of the 
+promoter tetO, which is ordinarily found only in bac­
+teria. This promoter cannot by itself turn on the gene; it 
+needs to be activated by a specific transcriptional regu­
+lator. Thus the second line of mice expresses a second 
+transgene that encodes a hybrid transcription factor, 
+Box 2–2  Generating Mutations in Experimental Animals
+(continued)

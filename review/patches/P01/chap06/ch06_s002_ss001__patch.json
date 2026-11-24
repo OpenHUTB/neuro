@@ -1,0 +1,81 @@
+{
+ "unit_id": "ch06_s002_ss001",
+ "applied": [
+  {
+   "unit_id": "ch06_s002_ss001",
+   "line_start": 323,
+   "original": "首先需要通过以下预处理步骤准备分析",
+   "replacement": "首先需要经过以下预处理步骤才能分析",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "“需要通过……步骤准备分析”把“通过……步骤”与“准备分析”硬拼，动词“准备”悬空、宾语关系不清；标题改为“经过……步骤才能分析”，单句结构完整。",
+   "basis": "style_rules.md 第 5 类（句式杂糅）+ 汉语标题表达习惯",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s002_ss001",
+   "line_start": 328,
+   "original": "标准实践包括",
+   "replacement": "标准做法包括 5 个基本步骤，称为运动校正、切片时间校正、时间滤波、空间平滑和解剖对齐。\n",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "standard practice 直译为“标准实践”，“实践”不与“包括……步骤”搭配；此处指常规操作流程，宜作“标准做法”。",
+   "basis": "汉语搭配习惯 + 原文英文对照（standard practice）",
+   "confidence": 0.7,
+   "agent": "grammar",
+   "composed_from": [
+    "标准实践包括",
+    "时间过滤"
+   ]
+  },
+  {
+   "unit_id": "ch06_s002_ss001",
+   "line_start": 332,
+   "original": "旨在解决由于受试者头部运动而导致的数据中不可避免的噪声",
+   "replacement": "旨在应对由受试者头部运动导致的数据中不可避免的噪声",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“解决……噪声”动宾搭配不合汉语习惯（噪声只能被消除、抑制或应对）；address 在此为“应对、处理”，改“应对”后搭配成立。",
+   "basis": "汉语搭配习惯 + 原文英文（seeks to address）",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s002_ss001",
+   "line_start": 340,
+   "original": "构成每个脑容量的切片",
+   "replacement": "构成每个脑体积的切片",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "brain volume 指一次采集得到的“脑体积/脑容积”数据，译作“脑容量”在中文里指颅腔容纳量（智力相关指标），与成像语境不符，且与本小节第 333、341 行的“体积”不一致。",
+   "basis": "同节前后文（chap06.tex:333“三维脑体积”、341“每个体积”）",
+   "confidence": 0.85,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s002_ss001",
+   "line_start": 342,
+   "original": "以估计如果同时获取所有切片时信号会是多少",
+   "replacement": "以估计同时获取所有切片时信号会是多少",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "“如果……时”把假设句与时间从句硬拼，两个标记重复；删去“如果”后由“……时”单独承担条件—时间关系，句意不变。",
+   "basis": "style_rules.md 第 5 类（句式杂糅）",
+   "confidence": 0.78,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s002_ss001",
+   "line_start": 334,
+   "original": "排列所有体积",
+   "replacement": "对齐所有体积",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "原文 align all volumes in each run 的 align 指空间对齐，“排列”是 arrange 的译法，不能表达配准对齐的含义；本小节 351/352 行及标题步骤名“解剖对齐”均用“对齐”。",
+   "basis": "本小节 351/352 行“对齐”；步骤名“解剖对齐”",
+   "confidence": 0.8,
+   "agent": "terms"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+566    Part IV / Perception
+Figure 24–2  Cortical pathway for object recognition.
+A. A lateral view of the macaque brain shows the major pathways 
+involved in visual processing, including the pathway for object rec­
+ognition (red). (Abbreviations: AIP, anterior intraparietal cortex; FEF, 
+frontal eye fields; IT, inferior temporal cortex; LIP, lateral intrapari­
+etal cortex; MIP, medial intraparietal cortex; MST, medial superior 
+temporal cortex; MT, middle temporal cortex; PF, prefrontal cortex; 
+PMd, dorsal premotor cortex; PMv, ventral premotor cortex; TEO, 
+temporo-occipital cortex; VIP, ventral intraparietal cortex.)
+B. Lateral and ventral views of the macaque monkey brain 
+show the cortical areas involved in object recognition. 
+(Abbreviations: IT, inferior temporal cortex; PF, prefrontal 
+cortex; STP, superior temporal polysensory area; TEO, 
+temporo-occipital cortex.)
+C. The inferior temporal cortex (IT) is the end stage of the 
+ventral stream (red arrows) and is reciprocally connected 
+with neighboring areas of the medial temporal lobe and pre­
+frontal cortex (gray arrows). This chart illustrates the main 
+connections and predominant direction of information flow. 
+(Abbreviations: ER, entorhinal cortex; PF, prefrontal cortex; PH, 
+parahippocampal cortex; PR, perirhinal cortex; STP, superior 
+temporal polysensory area; TEO, temporo-occipital cortex.)
+IT
+V3
+V1
+V4
+V2
+FEF
+PMv
+PMd
+TEO
+MT/
+MST
+AIP
+VIP
+MIP
+LIP
+PF
+A
+Ventral pathway
+(object recognition) 
+TEO
+V4
+V1
+STP
+IT
+PF
+V2
+Perirhinal
+cortex
+Parahippocampal
+cortex
+Hippocampus
+(deep)
+B
+Entorhinal 
+cortex
+STP
+ER
+Hippocampus
+PF
+PH
+PR
+IT
+TEO
+V4
+V2
+V1
+C
+into multiple functionally specialized areas. As we shall 
+see, the distinction between anterior and posterior parts 
+of the inferior temporal cortex is supported by both neu­
+ropsychological and neurophysiological evidence.
+Clinical Evidence Identifies the Inferior Temporal 
+Cortex as Essential for Object Recognition
+The first clear insight into the neural pathways medi­
+ating object recognition was obtained in the late 19th 
+century when the American neurologist Sanger Brown 
+and the British physiologist Edward Albert Schäfer 
+found that experimental lesions of the temporal lobe 
+in primates abolished the ability to recognize objects. 
+Unlike the deficits that accompany lesions of occipital 
+cortical areas, temporal lobe lesions do not impair sen­
+sitivity to basic visual attributes, such as color, motion, 
+and distance. Because of the unusual type of visual 
+loss, the impairment was originally called psychic 
+blindness, but this term was later replaced by visual 
+agnosia (“without visual knowledge”), a term coined 
+by Sigmund Freud.

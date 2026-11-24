@@ -1,0 +1,74 @@
+508    Part IV / Perception
+Stimulus
+Response
+On area
+(center)
+Off area
+(surround)
+Lateral geniculate
+nucleus neuron
+Retinal 
+ganglion 
+cell
+Figure 21–9  Receptive fields of neurons at early relays of 
+visual pathways. A circular symmetric receptive field with 
+mutually antagonistic center and surround is characteristic of reti­
+nal ganglion cells and neurons in the lateral geniculate nucleus 
+of the thalamus. The center can respond to the turning on or 
+turning off of a spot of light (yellow) depending on whether the 
+receptived field belongs to an “on-center” or “off-center” class, 
+respectively. The surround has the opposite response. Outside 
+the surround, there is no response to light, thus defining the 
+receptive field boundary. The response is weak when light covers 
+both the center and surround, so these neurons respond 
+optimally to contrast (a light–dark boundary) in the visual field.
+while studying what visual stimuli provoked activ­
+ity in neurons in the primary visual cortex. While 
+showing an anesthetized animal slides containing 
+a variety of images, they recorded extracellularly 
+from individual neurons in the visual cortex. As 
+they switched from one slide to another, they found 
+a neuron that produced a brisk train of action poten­
+tials. The cell was responding not to the image on 
+the slide but to the edge of the slide as it was moved 
+into position.
+The Visual Cortex Is Organized Into Columns 
+of Specialized Neurons
+The dominant feature of the functional organization of 
+the primary visual cortex is the visuotopic organiza­
+tion of its cells: the visual field is systematically repre­
+sented across the surface of the cortex (Figure 21–11A).
+In addition, cells in the primary visual cortex with 
+similar functional properties are located close together 
+in columns that extend from the surface of the cortex to 
+the white matter. The columns are concerned with the 
+functional properties that are analyzed in any given 
+cortical area and thus reflect the functional role of that 
+area in vision. The properties that are developed in the 
+primary visual cortex include orientation specificity 
+and the integration of inputs from the two eyes, which 
+is measured as the relative strength of input from each 
+eye, or ocular dominance.
+Ocular-dominance columns reflect the segrega­
+tion of thalamocortical inputs arriving from different 
+layers of the LGN. Alternating layers of this nucleus 
+receive input from retinal ganglion cells located in 
+either the ipsilateral or contralateral retina (Figure 
+21–12). This segregation is maintained in the inputs 
+from the LGN to the primary visual cortex, produc­
+ing the alternating left-eye and right-eye ocular domi­
+nance bands (Figure 21–11B).
+Cells with similar orientation preferences are also 
+grouped into columns. Across the cortical surface, there 
+is a regular clockwise and counterclockwise cycling of 
+orientation preference, with the full 180° cycle repeat­
+ing every 750 μm (Figure 21–11C). Likewise, the left- 
+and right-eye dominance columns alternate with a 
+periodicity of 750 to 1,000 μm. One full cycle of orienta­
+tion columns, or a full pair of left- and right-eye domi­
+nance columns, is called a hypercolumn. The orientation 
+and ocular dominance columns at each point on the 
+cortical surface are locally roughly orthogonal to each 
+other. Thus, a cortical patch one hypercolumn in extent 
+contains all possible combinations of orientation pref­
+erence and left- and right-eye dominance.

@@ -1,0 +1,104 @@
+Chapter 44 / Sleep and Wakefulness    1097
+the resulting mRNA to be transported back to the den­
+drite where it can result in new protein synthesis. This 
+process may require a time when these messengers are 
+not competing with new incoming signals to complete 
+their work in stabilizing memories.
+One thing about sleep is certain: It is required 
+for normal brain function, and inadequate sleep, as 
+defined by an increased tendency to fall asleep during 
+the day, is associated with impaired cognitive function. 
+Medical training programs are now being redesigned 
+to reduce the risk of interns and residents making criti­
+cal medical decisions while sleep deprived. Similar 
+approaches to school start times, drowsy driving, and 
+other aspects of our society could potentially improve 
+productivity and save many lives.
+Highlights
+  1.  Sleep involves distinct changes in the electro­
+encephalogram (EEG), electromyogram (EMG), 
+and electro-oculogram (EOG) that are recorded 
+on a polysomnogram. These changes can be used 
+to divide sleep into rapid eye movement (REM) 
+sleep—during which the EEG is similar to wake, 
+but the body has such low muscle tone that it is 
+essentially paralyzed—and three stages of non-
+REM sleep (N1–N3), with low to high amounts 
+of slow waves in the EEG.
+  2.  During the night, sleep alternates between 
+periods of non-REM sleep followed by bouts of 
+REM sleep, with the entire cycle taking about 
+90 minutes. Over the course of a night, non-REM 
+sleep becomes progressively lighter, while REM 
+sleep bouts become longer.
+  3.  The waking state is actively produced by an 
+ascending arousal network. The key neurons 
+required to drive wakefulness are glutamatergic 
+neurons in the parabrachial and pedunculopon­
+tine tegmental nuclei, dopaminergic neurons 
+in the midbrain, glutamatergic neurons in the 
+supramammillary nucleus, and GABAergic and 
+cholinergic neurons in the basal forebrain that 
+directly innervate the cerebral cortex. Modula­
+tory cell groups, using mainly monoamines such 
+as norepinephrine, serotonin, and histamine 
+as neurotransmitters, can drive arousal under 
+appropriate conditions, but unlike the main path­
+ways, lesions of these cell groups do not impair 
+baseline wakefulness.
+  4.  During sleep, the ascending arousal system is 
+inhibited by GABAergic neurons in the ventro­
+lateral preoptic nuclei and the parafacial zone. 
+Conversely, during wake, the ventrolateral 
+preoptic neurons are inhibited by neurons in 
+the ascending arousal system. These mutually 
+antagonistic pathways produce a neural circuit 
+resembling an electrical flip-flop switch, which 
+favors rapid and complete transitions between 
+sleep and wakefulness. Similarly, populations of 
+mutually inhibitory neurons in the caudal mid­
+brain and pons govern transitions between REM 
+and non-REM sleep. Monoamine neurotrans­
+mitters, such as serotonin and norepinephrine, 
+also act on these switching neurons and prevent 
+transitions into REM sleep during wakefulness. 
+Orexin neurons in the lateral hypothalamus acti­
+vate REM sleep-suppressing neurons, preventing 
+transitions from wake into REM sleep.
+  5.  Sleep is regulated by a homeostatic drive to sleep, 
+so that the longer one is awake, the more intense 
+the drive, and the more sleep is required to satisfy 
+the need to sleep. There is also a circadian influ­
+ence on sleep that inhibits sleep during the day 
+but promotes it at night, especially during the 
+latter part of the night, when homeostatic sleep 
+drive wanes. The circadian cycle is synchronized 
+with the outside world by light signals from the 
+retina to the brain’s master circadian clock in the 
+suprachiasmatic nucleus. The suprachiasmatic 
+nucleus then activates hypothalamic pathways 
+that regulate wake–sleep states, as well as many 
+other behaviors, hormonal cycles, and physiolog­
+ical adjustments.
+  6.  Sleep needs change throughout development, 
+from about 16 hours per day in a newborn to 
+about 8 hours per day in a healthy young adult. 
+However, sleep-promoting mechanisms weaken 
+with aging, and so individuals over 70 years old 
+have more fragmented sleep and sleep about an 
+hour less per day.
+  7.  Sleep apnea is a condition in which the airway 
+collapses due to reduced muscle tone during 
+sleep. This impaired breathing causes frequent 
+awakenings and can impair cognition. Restoring 
+airway patency with continuous positive airway 
+pressure (CPAP) can overcome this problem.
+  8.  Insomnia may be caused by hyperactivation of 
+the arousal system, and it is best treated with 
+cognitive behavioral therapy.
+  9.  Narcolepsy is caused by selective loss of the 
+orexin (also called hypocretin) neurons in the 
+hypothalamus. The orexin neuropeptides nor­
+mally promote wake and regulate REM sleep, 
+and loss of orexin signaling results in chronic 
+daytime sleepiness and poor control of REM sleep. 

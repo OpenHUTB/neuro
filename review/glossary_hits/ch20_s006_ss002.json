@@ -1,0 +1,328 @@
+{
+ "unit_id": "ch20_s006_ss002",
+ "entries": [
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "Ronald Melzack",
+   "zh": "罗纳德梅尔扎克",
+   "abbrev": [],
+   "source_line": 6259
+  },
+  {
+   "en": "transcutaneous electrical nerve stimulation (TENS)",
+   "zh": "经皮神经电刺激",
+   "abbrev": [
+    "TENS"
+   ],
+   "source_line": 7316
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "Patrick Wall",
+   "zh": "帕特里克沃尔",
+   "abbrev": [],
+   "source_line": 5222
+  },
+  {
+   "en": "Projection interneuron",
+   "zh": "投射中间神经元",
+   "abbrev": [],
+   "source_line": 5757
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "commissural interneurons (CIN)",
+   "zh": "连合中间神经元",
+   "abbrev": [
+    "CIN"
+   ],
+   "source_line": 1338
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  },
+  {
+   "en": "long-range projection neuron",
+   "zh": "长程投射神经元",
+   "abbrev": [],
+   "source_line": 3981
+  },
+  {
+   "en": "polymodal nociceptor",
+   "zh": "多觉型伤害性感受器",
+   "abbrev": [],
+   "source_line": 5588
+  },
+  {
+   "en": "% 寂静性伤害感受器广泛分布于皮肤、肌肉、关节和内脏中，通常的伤害性刺激并不能激活这些感受器，但炎症以及多种化学性刺激能使它们的发放阈值急剧降低，而可被较轻的伤害性刺激所激活，产生痛觉，在次级痛过敏和中枢敏感化中发挥重要作用。 silent nociceptor",
+   "zh": "寂静性伤害性感受器",
+   "abbrev": [],
+   "source_line": 6569
+  },
+  {
+   "en": "congenital sensory neuropathy",
+   "zh": "先天性感觉性神经病变",
+   "abbrev": [],
+   "source_line": 1416
+  },
+  {
+   "en": "Excited-Excited neuron (EE neuron)",
+   "zh": "双耳兴奋神经元",
+   "abbrev": [
+    "EE neuron"
+   ],
+   "source_line": 2237
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "Gustatory afferent nerve",
+   "zh": "味觉传入神经",
+   "abbrev": [],
+   "source_line": 2898
+  },
+  {
+   "en": "high-threshold mechanoreceptor (HTMR)",
+   "zh": "高阈值机械感受器",
+   "abbrev": [
+    "HTMR"
+   ],
+   "source_line": 3064
+  },
+  {
+   "en": "high-threshold or high-voltage activated (HVA)",
+   "zh": "高阈值或高压激活",
+   "abbrev": [
+    "HVA"
+   ],
+   "source_line": 3067
+  },
+  {
+   "en": "information transfer rate (ITR)",
+   "zh": "信息传递率",
+   "abbrev": [
+    "ITR"
+   ],
+   "source_line": 3281
+  },
+  {
+   "en": "low-threshold mechanoreceptors (LTMR)",
+   "zh": "低阈值机械感受器",
+   "abbrev": [
+    "LTMR"
+   ],
+   "source_line": 4011
+  },
+  {
+   "en": "mechanical nociceptor",
+   "zh": "机械性伤害感受器",
+   "abbrev": [],
+   "source_line": 4183
+  },
+  {
+   "en": "non-voltage-activated sodium leak nonselective (NALCN)",
+   "zh": "非电压激活钠泄漏非选择性",
+   "abbrev": [
+    "NALCN"
+   ],
+   "source_line": 4817
+  },
+  {
+   "en": "olfactory sensory neurons",
+   "zh": "嗅觉感受神经元",
+   "abbrev": [],
+   "source_line": 4947
+  },
+  {
+   "en": "Patrick Haggard",
+   "zh": "帕特里克哈格德",
+   "abbrev": [],
+   "source_line": 5219
+  },
+  {
+   "en": "rab-interacting molecules (RIMs)",
+   "zh": "Rab相互作用分子",
+   "abbrev": [
+    "RIMs"
+   ],
+   "source_line": 5913
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "rapidly adapting low-threshold mechanoreceptors (RALTMRs)",
+   "zh": "快适应低阈值机械感受器",
+   "abbrev": [
+    "RALTMRs"
+   ],
+   "source_line": 5952
+  },
+  {
+   "en": "relay neuron",
+   "zh": "中继神经元",
+   "abbrev": [],
+   "source_line": 6039
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  },
+  {
+   "en": "% 阻遏物沉默转录因子（REST），也称为神经元限制性沉默因子（NRSF），是一种转录抑制因子，在多种恶性肿瘤中均有表达。 REST/NRSF",
+   "zh": "神经元限制性沉默因子",
+   "abbrev": [],
+   "source_line": 6070
+  },
+  {
+   "en": "selective serotonin reuptake inhibitors (SSRI)",
+   "zh": "选择性5-羟色胺再吸收抑制剂",
+   "abbrev": [
+    "SSRI"
+   ],
+   "source_line": 6404
+  },
+  {
+   "en": "sleep-promoting neuron",
+   "zh": "睡眠促进神经元",
+   "abbrev": [],
+   "source_line": 6605
+  },
+  {
+   "en": "Thermal nociceptor",
+   "zh": "温度性伤害感受器",
+   "abbrev": [],
+   "source_line": 7165
+  },
+  {
+   "en": "ventral spinocerebellar tract (VSCT)",
+   "zh": "腹侧脊髓小脑束神经元",
+   "abbrev": [
+    "VSCT"
+   ],
+   "source_line": 7606
+  },
+  {
+   "en": "wake-promoting neuron",
+   "zh": "觉醒促进神经元",
+   "abbrev": [],
+   "source_line": 7772
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "anesthesia dolorosa",
+   "zh": "痛性感觉缺失",
+   "abbrev": [],
+   "source_line": 441
+  },
+  {
+   "en": "bimodal neuron",
+   "zh": "双模态神经元",
+   "abbrev": [],
+   "source_line": 820
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

@@ -1,0 +1,104 @@
+Chapter 56 / Decision-Making and Consciousness    1409
+explain inconsistencies and long decision times in 
+preference choices. This type of noise belies processes 
+that are far more complex than variability in random 
+dot displays and the noisy spike rates of neurons. Such 
+evaluative processes are likely to involve prospection 
+and memory retrieval, which are only beginning to 
+be understood at the neural level (Chapter 52). In the 
+end, these processes must furnish samples of evidence 
+bearing on the relative value of the items, and this evi­
+dence is either accumulated or evaluated individually 
+against a criterion to halt the process with a decision.
+Decision-Making Offers a Framework for 
+Understanding Thought Processes, States of 
+Knowing, and States of Awareness
+States of knowledge have persistence. Even if they con­
+cern information derived from the senses, the knowl­
+edge of sensation generally outlasts the sensory activity 
+itself. In this way, the state of knowledge resembles a 
+perceptual decision—a commitment to a proposition 
+about the object, based on sensory evidence. As we 
+have seen, these states are often tied to possible behav­
+iors rather than to the features of the sensory informa­
+tion. This is a position argued by many philosophers 
+and the psychologist James J. Gibson.
+This simple point can be made on empirical grounds. 
+Persistent neural activity is not present in sensory areas 
+of the brain unless a stimulus is unchanging and then 
+only if the neurons do not adapt. Naturally, sensory 
+neurons must change their response when the environ­
+ment changes or the observer moves in the environment, 
+whereas knowledge states persist through sensory 
+changes and without a continuous stream of input. 
+Indeed, persistent activity is apparent in areas of the 
+brain that associate sources of information—from the 
+senses and from memory—with circuits that organize 
+behavior.
+In the prefrontal cortex, persistent states repre­
+sent plans of action, abstract rules, and strategies. In 
+the parietal and temporal lobes, neural representa­
+tions have the dual character of knowledge and the 
+behavior that knowledge bears upon, such as mak­
+ing an eye movement or reaching, eating, or avoiding. 
+The responses can resemble a spatial representation, 
+as they do in area LIP, if the target of the projection 
+is the eye movement system, but that is only because 
+there is correspondence between space and action. A 
+useful guide is to consider the source and target of 
+the association. If the source is the visual cortex and 
+the targets are premotor areas that control hand pos­
+ture (eg, grip), as they do in the anterior intraparietal 
+area (Figure 56–7C), the association area might convey 
+knowledge about curvature, distance, convexity, and 
+texture. One might be inclined to use terms borrowed 
+from geometry to catalogue such knowledge, but it 
+may be simpler to think about the repertory of hand 
+shapes available to the organism. Importantly, the neu­
+rons in association cortex do not command an immedi­
+ate action. They represent the possibility of acting in 
+a certain way—an intention or provisional affordance 
+(Box 56–1).
+Let us defer for the moment the aspect of the 
+knowledge state that includes conscious awareness 
+and consider the simpler sense of knowledge as a state 
+of possible utilization. Such preconscious ideation is 
+probably the dominant state in which an animal inter­
+acts with the environment. It is arguably also the lion’s 
+share of human experience, although because we are 
+not conscious of it, we underestimate its dominance. 
+Two important insights emerge from this perspective. 
+The first is that the correspondence between knowl­
+edge and neuronal activity lies at a level of brain organ­
+ization between sensation and behavior. Although the 
+flow of information from sensory epithelia (eg, the 
+retina) through the primary cortical sensory areas is 
+essential for perception, knowledge resulting from 
+activity in higher brain regions has temporal flexibility 
+and persistence not seen in lower brain regions—what 
+the philosopher Maurice Merleau-Ponty termed the 
+temporal thickness of the present.
+The second insight is that the computation leading 
+to a knowledge state has the structure of a decision—a 
+provisional commitment to something approximating 
+a possible selection from a submenu of the behavioral 
+repertory. We might say that the parietal association 
+neurons interrogate the sensory areas for evidence 
+bearing on the possibility of a behavior: look there, 
+reach there, posture the hand this way to grasp. Of 
+course, neurons do not ask questions. Nevertheless, 
+we can think of the circuits as if they scan the world 
+looking for evidence bearing on a possible behavior. 
+The type of information they can access is limited by 
+functional and anatomical connectivity. The type of 
+question is framed by the target of the projection, such 
+as regions that control gaze, reaching, and grasping.
+Sir Arthur Conan Doyle endowed Sherlock Holmes 
+with the insight that the key to discovery was know­
+ing where to look and what to look for. We acquire 
+knowledge by controlling the brain’s interrogation 
+system. Some interrogations are automatic, whereas 
+others are learned. An example of the former is a sud­
+den change of brightness of an object in the visual 
+field; it provides evidence bearing on the possibility 
+of orienting the eyes or body toward it. An example 

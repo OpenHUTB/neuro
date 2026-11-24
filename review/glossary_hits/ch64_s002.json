@@ -1,0 +1,322 @@
+{
+ "unit_id": "ch64_s002",
+ "entries": [
+  {
+   "en": "chronic traumatic encephalopathy (CTE)",
+   "zh": "慢性创伤性脑病",
+   "abbrev": [
+    "CTE"
+   ],
+   "source_line": 1268
+  },
+  {
+   "en": "Emil Kraepelin",
+   "zh": "埃米尔克雷佩林",
+   "abbrev": [],
+   "source_line": 2109
+  },
+  {
+   "en": "sporadic AD",
+   "zh": "散发性阿尔茨海默病",
+   "abbrev": [],
+   "source_line": 6728
+  },
+  {
+   "en": "Alzheimer disease (AD)",
+   "zh": "阿尔茨海默病",
+   "abbrev": [
+    "AD"
+   ],
+   "source_line": 338
+  },
+  {
+   "en": "frontotemporal dementia with Parkinson disease type 17 (FTPD17)",
+   "zh": "额颞叶痴呆伴帕金森病17型",
+   "abbrev": [
+    "FTPD17"
+   ],
+   "source_line": 2534
+  },
+  {
+   "en": "mild cognitive impairment (MCI)",
+   "zh": "轻度认知损伤",
+   "abbrev": [
+    "MCI"
+   ],
+   "source_line": 4415
+  },
+  {
+   "en": "Alois Alzheimer",
+   "zh": "阿尔茨海默",
+   "abbrev": [],
+   "source_line": 328
+  },
+  {
+   "en": "focal damage",
+   "zh": "局灶性损伤",
+   "abbrev": [],
+   "source_line": 2421
+  },
+  {
+   "en": "Lewy body dementia",
+   "zh": "路易体痴呆",
+   "abbrev": [],
+   "source_line": 3909
+  },
+  {
+   "en": "schizophrenia",
+   "zh": "精神分裂症",
+   "abbrev": [],
+   "source_line": 6448
+  },
+  {
+   "en": "transcortical motor aphasia",
+   "zh": "经皮层运动型失语症",
+   "abbrev": [],
+   "source_line": 7301
+  },
+  {
+   "en": "cerebral amyloid angiopathy (CAA)",
+   "zh": "脑淀粉样血管病变",
+   "abbrev": [
+    "CAA"
+   ],
+   "source_line": 1132
+  },
+  {
+   "en": "Complete androgen insensitivity syndrome (CAIS)",
+   "zh": "完全型雄激素不敏感综合症",
+   "abbrev": [
+    "CAIS"
+   ],
+   "source_line": 1361
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "Diagnostic and Statistical Manual of Mental Disorders",
+   "zh": "《精神疾病诊断和统计手册》",
+   "abbrev": [],
+   "source_line": 1797
+  },
+  {
+   "en": "Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5)",
+   "zh": "《精神疾病诊断和统计手册（第五版）》",
+   "abbrev": [
+    "DSM-5"
+   ],
+   "source_line": 1800
+  },
+  {
+   "en": "frontotemporal dementia",
+   "zh": "额颞痴呆",
+   "abbrev": [],
+   "source_line": 2531
+  },
+  {
+   "en": "Montreal Neurological Institute space (MNI)",
+   "zh": "蒙特利尔神经研究所空间",
+   "abbrev": [
+    "MNI"
+   ],
+   "source_line": 4469
+  },
+  {
+   "en": "movement-related neuron",
+   "zh": "运动相关神经元",
+   "abbrev": [],
+   "source_line": 4520
+  },
+  {
+   "en": "Parkinson disease (PD)",
+   "zh": "帕金森病",
+   "abbrev": [
+    "PD"
+   ],
+   "source_line": 5192
+  },
+  {
+   "en": "transcortical aphasias",
+   "zh": "经皮层失语症",
+   "abbrev": [],
+   "source_line": 7298
+  },
+  {
+   "en": "US Food and Drug Administration (FDA)",
+   "zh": "美国食品和药物管理局",
+   "abbrev": [
+    "FDA"
+   ],
+   "source_line": 7513
+  },
+  {
+   "en": "Usher syndrome",
+   "zh": "遗传性耳聋-色素性视网膜炎综合症",
+   "abbrev": [],
+   "source_line": 7516
+  },
+  {
+   "en": "5-Reductase II deficiency",
+   "zh": "5-还原酶2缺乏症",
+   "abbrev": [],
+   "source_line": 42
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "abduction",
+   "zh": "外转（角膜向外的眼球运动）",
+   "abbrev": [],
+   "source_line": 110
+  },
+  {
+   "en": "adeno-associated virus (AAV)",
+   "zh": "腺相关病毒",
+   "abbrev": [
+    "AAV"
+   ],
+   "source_line": 206
+  },
+  {
+   "en": "alien hand syndrome (AHS)",
+   "zh": "异己手综合症",
+   "abbrev": [
+    "AHS"
+   ],
+   "source_line": 325
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "Amyloid neuropathy",
+   "zh": "淀粉样神经病变",
+   "abbrev": [],
+   "source_line": 387
+  },
+  {
+   "en": "anaclitic depression",
+   "zh": "依附性抑郁症",
+   "abbrev": [],
+   "source_line": 403
+  },
+  {
+   "en": "Angelman Syndrome",
+   "zh": "天使综合症",
+   "abbrev": [],
+   "source_line": 447
+  },
+  {
+   "en": "Asperger syndrome",
+   "zh": "阿斯伯格综合症",
+   "abbrev": [],
+   "source_line": 618
+  },
+  {
+   "en": "Attention deficit hyperactivity disorder (ADHD)",
+   "zh": "注意缺陷多动障碍",
+   "abbrev": [
+    "ADHD"
+   ],
+   "source_line": 630
+  },
+  {
+   "en": "Balint syndrome",
+   "zh": "巴林特综合症",
+   "abbrev": [],
+   "source_line": 694
+  },
+  {
+   "en": "Broca’s aphasia",
+   "zh": "布洛卡失语症",
+   "abbrev": [],
+   "source_line": 896
+  },
+  {
+   "en": "Capgras Sydrome",
+   "zh": "替身综合症",
+   "abbrev": [],
+   "source_line": 991
+  },
+  {
+   "en": "conduction aphasia",
+   "zh": "传导性失语症",
+   "abbrev": [],
+   "source_line": 1388
+  },
+  {
+   "en": "congenital sensory neuropathy",
+   "zh": "先天性感觉性神经病变",
+   "abbrev": [],
+   "source_line": 1416
+  },
+  {
+   "en": "Dejerine-Roussy syndrome",
+   "zh": "丘脑综合征；德热里纳-鲁西综合症",
+   "abbrev": [],
+   "source_line": 1722
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

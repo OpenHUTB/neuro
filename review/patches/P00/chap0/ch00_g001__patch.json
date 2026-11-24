@@ -1,0 +1,89 @@
+{
+ "unit_id": "ch00_g001",
+ "applied": [
+  {
+   "unit_id": "ch00_g001",
+   "line_start": 27,
+   "original": "11-顺式视黄醇",
+   "replacement": "11-顺式视黄醛",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "retinal（视黄醛，retinaldehyde）是视黄醇（retinol）的氧化产物，此处 11-cis retinal 为视紫红质发色团，应译「视黄醛」，原译「视黄醇」为另一物质。",
+   "basis": "术语学：retinal=视黄醛 / retinol=视黄醇；本条目英文原文即 11-cis retinal",
+   "confidence": 0.95,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch00_g001",
+   "line_start": 30,
+   "original": "焦磷酸甲基酯",
+   "replacement": "1-甲基-4-苯基-1,2,3,6-四氢吡啶",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "MPTP 为 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine 的缩写，中文应为结构名的音译式直译；「焦磷酸甲基酯」与该化合物毫无关系，属明显误译。",
+   "basis": "英文原文左侧已给出全称；MPTP 为标准神经毒剂名",
+   "confidence": 0.95,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch00_g001",
+   "line_start": 36,
+   "original": "2-花生酰基甘油",
+   "replacement": "2-花生四烯酰甘油",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "arachidonyl 对应「花生四烯酰（基）」，原译漏「四烯」二字，易与花生酸混淆。",
+   "basis": "英文 2-arachidonylglycerol；花生四烯酸=aarchidonic acid",
+   "confidence": 0.8,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch00_g001",
+   "line_start": 39,
+   "original": "二亚甲基双氧安非他明，摇头丸",
+   "replacement": "3,4-亚甲二氧基甲基苯丙胺，摇头丸",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "MDMA 的规范中文名为 3,4-亚甲二氧基甲基苯丙胺；「二亚甲基双氧安非他明」既与 methylenedioxy（亚甲二氧基）不符，也丢失 methylamphetamine 母体，属误译。",
+   "basis": "MDMA=3,4-methylenedioxy-N-methylamphetamine 的标准中文命名",
+   "confidence": 0.8,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch00_g001",
+   "line_start": 48,
+   "original": "{5-羟色氨}",
+   "replacement": "{5-羟色胺}",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "5-hydroxytryptamine（5-HT，血清素）规范译名为「5-羟色胺」；「氨」为「胺」的错字，且胺类是 amine，与氨（ammonia）不同。",
+   "basis": "5-HT=5-羟色胺；胺/氨化学命名区分",
+   "confidence": 0.95,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch00_g001",
+   "line_start": 60,
+   "original": "第7号染色体\\\\1区1带",
+   "replacement": "第7号染色体长臂\\\\1区1带",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "7q11.23 中 q 表示长臂，原译缺「长臂」，与细胞遗传学带命名（ISCN）不符，改成「第7号染色体长臂1区1带2亚带3次亚带」才完整。",
+   "basis": "ISCN 细胞遗传学带命名：p=短臂，q=长臂",
+   "confidence": 0.75,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch00_g001",
+   "line_start": 63,
+   "original": "8-羟基-二丙醇氨基-四氢萘",
+   "replacement": "8-羟基-2-(二正丙氨基)四氢萘",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "8-OH-DPAT 为 8-hydroxy-2-(di-n-propylamino)tetralin，dipropylamino 应译「二丙氨基」而非「二丙醇氨基」，并补足 2 位定位。",
+   "basis": "8-OH-DPAT 标准化学名与常用中文译名",
+   "confidence": 0.7,
+   "agent": "terms"
+  }
+ ]
+}

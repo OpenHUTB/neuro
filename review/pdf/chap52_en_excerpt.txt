@@ -1,0 +1,168 @@
+52
+Learning and Memory
+I
+n his masterful novel  One Hundred Years of 
+Solitude, Gabriel Garcia Márquez describes a strange 
+plague that invades a tiny village and robs people 
+of their memories. The villagers first lose personal rec­
+ollections, then the names and functions of common 
+objects. To combat the plague, one man places written 
+labels on every object in his home. But he soon realizes 
+the futility of this strategy, because the plague eventu­
+ally destroys even his knowledge of words and letters.
+This fictional incident reminds us of how impor­
+tant learning and memory are in everyday life. Learn­
+ing refers to a change in behavior that results from 
+acquiring knowledge about the world, and memory 
+refers to the processes by which that knowledge is 
+encoded, stored, and later retrieved. Marquez’s story 
+challenges us to imagine life without the ability to learn 
+and remember. We would forget people and places we 
+once knew, and no longer be able to use and under­
+stand language or execute motor skills we had once 
+learned; we would not recall the happiest or saddest 
+moments of our lives and would even lose our sense 
+of personal identity. Learning and memory are essen­
+tial to the full functioning and independent survival of 
+people and animals.
+In 1861, Pierre Paul Broca discovered that damage 
+to the posterior portion of the left frontal lobe (Broca’s 
+area) produces a specific deficit in language. Soon 
+thereafter, it became clear that other mental functions, 
+such as perception and voluntary movement, are also 
+mediated by discrete parts of the brain (Chapter 1). 
+This naturally led to the question: Are there discrete 
+neural systems concerned with memory? If so, is there 
+a “memory center,” or is memory processing widely 
+distributed throughout the brain?
+Short-Term and Long-Term Memory Involve 
+Different Neural Systems
+Short-Term Memory Maintains Transient Representations 
+of Information Relevant to Immediate Goals
+Information Stored in Short-Term Memory Is Selectively 
+Transferred to Long-Term Memory
+The Medial Temporal Lobe Is Critical for Episodic  
+Long-Term Memory
+Episodic Memory Processing Involves Encoding, Storage, 
+Retrieval, and Consolidation
+Episodic Memory Involves Interactions Between the 
+Medial Temporal Lobe and Association Cortices
+Episodic Memory Contributes to Imagination and 
+Goal-Directed Behavior
+The Hippocampus Supports Episodic Memory by 
+Building Relational Associations
+Implicit Memory Supports a Range of Behaviors 
+in Humans and Animals
+Different Forms of Implicit Memory Involve Different 
+Neural Circuits
+Implicit Memory Can Be Associative 
+or Nonassociative
+Operant Conditioning Involves Associating a Specific 
+Behavior With a Reinforcing Event
+Associative Learning Is Constrained by the Biology of 
+the Organism
+Errors and Imperfections in Memory Shed Light on Normal 
+Memory Processes
+Highlights
+
+1292    Part VIII / Learning, Memory, and Cognition
+Contrary to the prevalent view that cognitive func­
+tions are localized in the brain, many students of learn­
+ing doubted that memory is localized. In fact, until 
+the middle of the 20th century, many psychologists 
+doubted that memory is a discrete function, independ­
+ent of perception, language, or movement. One reason 
+for the persistent doubt is that memory storage involves 
+many different parts of the brain. We now appreciate, 
+however, that these regions are not all equally impor­
+tant. There are several fundamentally different types 
+of memory, and certain regions of the brain are much 
+more important for encoding some types of memory 
+than for others.
+During the past several decades, researchers have 
+made significant progress in the analysis and under­
+standing of learning and memory. In this chapter, we 
+focus on studies of normal human memory behavior, 
+its perturbations following brain lesions due to injury 
+or surgery, and measurements of brain activity during 
+learning and memory recall using functional magnetic 
+resonance imaging (fMRI) and extracellular electro­
+physiological recordings. These studies have yielded 
+three major insights.
+First, there are several forms of learning and mem­
+ory. Each form of learning and memory has distinctive 
+cognitive and computational properties and is sup­
+ported by different brain systems. Second, memory 
+involves encoding, storage, retrieval, and consolida­
+tion. Finally, imperfections and errors in remember­
+ing can provide clues about the nature and function of 
+learning and memory and the fundamental role that 
+memory plays in guiding behavior and planning for 
+the future.
+Memory can be classified along two dimensions: 
+(1) the time course of storage and (2) the nature of the 
+information stored. In this chapter, we consider the time 
+course of storage. In the next two chapters, we focus on 
+the cellular, molecular, and circuit-based mechanisms 
+of different forms of learning and memory, based 
+largely on studies of animal models.
+Short-Term and Long-Term Memory Involve 
+Different Neural Systems
+Short-Term Memory Maintains Transient 
+Representations of Information Relevant to 
+Immediate Goals
+When we reflect on the nature of memory, we usually 
+think of the long-term memory that William James 
+referred to as “memory proper” or “secondary memory.” 
+That is, we think of memory as “the knowledge of a 
+former state of mind after it has already once dropped 
+from consciousness.” This knowledge depends on the 
+formation of a memory trace that is durable, in which 
+the representation persists even when its content has 
+been out of conscious awareness for a long period.
+Not all forms of memory, however, constitute “for­
+mer states of mind.” In fact, the ability to store informa­
+tion depends on a form of short-term memory, called 
+working memory, which maintains current, albeit 
+transient, representations of goal-relevant knowledge. 
+In humans, working memory consists of at least two 
+subsystems––one for verbal information and another 
+for visuospatial information. The functioning of these 
+two subsystems is coordinated by a third system called 
+the executive control processes. Executive control pro­
+cesses are thought to allocate attentional resources to 
+the verbal and visuospatial subsystems and to moni­
+tor, manipulate, and update stored representations.
+We use the verbal subsystem when we attempt 
+to keep speech-based (phonological) information in 
+conscious awareness, as when we mentally rehearse 
+a password before entering it. The verbal subsystem 
+consists of two interactive components: a store that 
+represents phonological knowledge and a rehearsal 
+mechanism that keeps these representations active 
+while we need them. Phonological storage depends 
+on posterior parietal cortices, and rehearsal partially 
+depends on articulatory processes in Broca’s area.
+The visuospatial subsystem of working memory 
+retains mental images of visual objects and of the loca­
+tion of objects in space. The rehearsal of spatial and 
+object information is thought to involve modulation of 
+this information in the parietal, inferior temporal, and 
+occipital cortices by the frontal and premotor cortices.
+Single-cell recordings in nonhuman primates 
+indicate that, over a period of seconds, some prefron­
+tal neurons maintain spatial representations, others 
+maintain object representations, and still others repre­
+sent the integration of spatial and object knowledge. 
+Although neurons concerned with working memory 
+of objects tend to lie in the ventrolateral prefrontal cor­
+tex and those concerned with spatial knowledge tend 
+to lie in the dorsolateral prefrontal cortex, all three 
+classes of neurons are found in both prefrontal subre­
+gions (Figure 52–1).
+Thus, working memory involves activation of 
+representations of information stored in specialized 
+cortical regions that vary based on the content of the 
+information, as well as activation of general control 
+mechanisms in prefrontal cortex. Prefrontal control 
+signals in working memo

@@ -1,0 +1,5 @@
+{"schema_version":"1.0","unit_id":"ch05_s003","agent":"grammar","status":"ok",
+ "patches":[{"id":"g001","line_start":428,"line_end":428,"original":"以支持记忆和学习","replacement":"以支持学习和记忆","category":"语序不当","severity":"minor","rationale":"本节标题为“学习和记忆取决于突触可塑性”，同段第 429 行亦作“学习和记忆”，此处“记忆和学习”语序与之不一致，统一为“学习和记忆”。","confidence":0.75,"basis":"本节标题（第 426 行）与第 429 行用语一致"},
+  {"id":"g002","line_start":438,"line_end":438,"original":"无监督学习示例和小脑强化学习示例","replacement":"无监督学习示例，以及小脑强化学习示例","category":"指代不明","severity":"minor","rationale":"“涉及赫布可塑性的”与两个并列宾语之间的修饰范围不清：用“和”连接时易读作仅修饰“无监督学习示例”，而小脑强化学习通常不属赫布可塑性范畴。改用“，以及”分隔，可明确该定语只限定前者。","confidence":0.6,"basis":"上下文语义（小脑强化学习与小脑平行纤维—浦肯野细胞可塑性相关，非赫布型）"}],
+ "inventory":[],
+ "conflicts":[],"notes":"本节其余句子成分完整、搭配与标点符合体例；术语（如赫布可塑性、监督/强化/无监督学习）未提出统一要求。"}

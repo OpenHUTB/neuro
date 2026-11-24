@@ -1,0 +1,106 @@
+542    Part IV / Perception
+Discharge rate (spikes/s)
+300
+Response (mV/Rh*)
+0.0
+–0.5
+–1.0
+Normalized response
+0.0
+–0.5
+–1.0
+0.0
+0.5
+Time (s)
+1.0
+1.5
+2.0
+9⋅10–5
+9⋅10–4
+9⋅10–3
+9⋅10–2
+9⋅10–1
+9
+Log (threshold ﬂash)
+–3
+–4
+–5
+–6
+–7
+–8
+–1
+–2
+–3
+–4
+–5
+–6
+–7
+–8
+–9
+(Zero)
+log
+(background)
+–5
+–4
+–3
+–2
+–1
+0
+200
+100
+0
+A  Cat ganglion cell
+B  Human subjects
+C  Macaque rod cell
+Test spot luminance (cd/m2)
+Slope of
+Weber’s law
+Rods
+Cones
+log (background)
+starlight
+dusk
+noon
+1
+2
+3
+4
+0
+5
+4
+3
+2
+1
+0
+Figure 22–19  Light adaptation.
+A. The receptive field of a cat retinal ganglion cell was illumi­
+nated uniformly at a steady background intensity, and a test 
+spot was flashed briefly on the receptive field center. The peak 
+firing rate following the flash was measured and plotted against 
+the logarithm of the flash intensity. Each curve corresponds 
+to a different background intensity, increasing by factors of 10 
+from left to right. (Reproduced, with permission, from Sakmann 
+and Creutzfeldt 1969. Copyright © 1969 Springer.)
+B. A small test spot was flashed briefly on a steadily illumi­
+nated background, and the flash intensity gradually increased to 
+where a human subject could just detect it. The procedure was 
+repeated at different background intensities. Here, the thresh­
+old flash intensity is plotted against the background intensity. 
+The curve has two branches connected by a distinct kink: These 
+correspond to the regimes of rod and cone vision. The slope 
+of Weber’s law represents the idealization when the threshold 
+intensity is proportional to the background intensity. (Adapted 
+from Wyszecki and Stiles 1982.)
+C. The top plot shows the responses of a macaque monkey’s 
+rod cell to flashes presented at varying background intensi­
+ties. The cell’s single-photon response was calculated from 
+the recorded membrane potential divided by the number of 
+rhodopsins (Rh) activated by the flash. The gain of the single-
+photon response decreases substantially with increasing back­
+ground intensity. The background intensity, in photon/μm2/s, is 
+0 for trace 0, 3.1 for trace 1, 12 for trace 2, 41 for trace 3, 84 for 
+trace 4, and 162 for trace 5. In the bottom plot, the same data 
+(except for the smallest response) are normalized to the same 
+amplitude, showing that the time course of the single-photon 
+response accelerates at high intensity. (Reproduced, with per­
+mission, from Schneeweis and Schnapf 2000.)

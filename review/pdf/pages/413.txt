@@ -1,0 +1,107 @@
+368    Part III / Synaptic Transmission
+Table 16–3  The Main Families of Neuroactive Peptides
+Family
+Peptide members
+Opioids
+Opiocortin, enkephalins, 
+dynorphin, FMRFamide 
+(Phe-Met-Arg-Phe-amide)
+Neurohypophyseal 
+neuropeptides
+Vasopressin, oxytocin, neurophysins
+Tachykinins
+Substance P, physalaemin, kassinin, 
+uperolein, eledoisin, bombesin, sub­
+stance K
+Secretins
+Secretin, glucagon, vasoactive intesti­
+nal peptide, gastric inhibitory peptide, 
+growth hormone–releasing factor, 
+peptide histidine isoleucine amide
+Insulins
+Insulin, insulin-like growth factors I 
+and II
+Somatostatins
+Somatostatins, pancreatic polypeptide
+Gastrins
+Gastrin, cholecystokinin
+on targets outside the brain (eg, angiotensin and gas­
+trin) or are products of neuroendocrine secretion (eg, 
+oxytocin, vasopressin, somatostatin, luteinizing hor­
+mone, and thyrotropin-releasing hormone). In addi­
+tion, many neuropeptides act as neurotransmitters 
+when released close to a target neuron, where they 
+can cause inhibition, excitation, or both.
+Neuroactive peptides have been implicated in 
+modulating sensory perception and affect. Some pep­
+tides, including substance P and the enkephalins, are 
+preferentially located in regions of the central nerv­
+ous system involved in the perception of pain. Other 
+neuropeptides regulate complex responses to stress; these 
+peptides include γ-melanocyte-stimulating hormone, 
+corticotropin-releasing hormone (CRH), adrenocor­
+ticotropin (ACTH), dynorphin, and β-endorphin.
+Although the diversity of neuroactive peptides 
+is enormous, as a class these chemical messengers 
+share a common cell biology. A striking generality is 
+that neuroactive peptides are grouped in families with 
+members that have similar sequences of amino acid 
+residues. At least 10 have been identified; the seven 
+main families are listed in Table 16–3.
+Several different neuroactive peptides can be 
+encoded by a single continuous messenger RNA 
+(mRNA), which is translated into one large polypro­
+tein precursor (Figure 16–2). Polyproteins can serve 
+as a mechanism for amplification by providing more 
+than one copy of the same peptide from the one pre­
+cursor. For example, the precursor of glucagon con­
+tains two copies of the hormone. Polyproteins also 
+generate diversity by producing several distinct pep­
+tides cleaved from one precursor, as in the case of the 
+opioid peptides. The opioid peptides are derived from 
+polyproteins encoded by three distinct genes. These 
+peptides are endogenous ligands for a family of G 
+protein–coupled receptors. In addition to endogenous 
+agonists, the mu opioid receptor also binds drugs 
+with analgesic and addictive properties, such as mor­
+phine and synthetic derivatives, including heroin and 
+oxycodone.
+The processing of more than one functional pep­
+tide from a single polyprotein is not unique to neuro­
+active peptides. The mechanism was first described 
+for proteins encoded by small RNA viruses. Several 
+viral polypeptides are produced from the same viral 
+polyprotein, and all contribute to the generation of 
+new virus particles. As with the virus, where the dif­
+ferent proteins obviously serve a common biologi­
+cal purpose (formation of new viruses), a neuronal 
+polypeptide will in many instances yield peptides 
+that work together to serve a common physiological 
+goal. Sometimes the biological functions appear to 
+be more complex, as peptides with related or antag­
+onistic activities can be generated from the same 
+precursor.
+A particularly striking example of this form of 
+synergy is the group of peptides formed from the pre­
+cursor of egg-laying hormone (ELH), a set of neuro­
+peptides that govern diverse reproductive behaviors 
+in the marine mollusk Aplysia. Egg-laying hormone 
+can act as a hormone causing the contraction of 
+oviduct muscles; it can also act as a neurotransmitter to 
+alter the firing of several neurons involved in produc­
+ing behaviors, as do the other peptides cut from the 
+polyprotein.
+The processing of neuroactive peptides takes place 
+within the neuron’s intracellular membrane system 
+and in vesicles. Several peptides are produced from a 
+single polyprotein by limited and specific proteolytic 
+cleavage, catalyzed by proteases within these internal 
+membrane systems. Some of these enzymes are ser­
+ine proteases, a class that also includes the pancreatic 
+enzymes trypsin and chymotrypsin. As with trypsin, 
+the cleavage site of the peptide bond is determined by 
+basic amino acid residues (lysine and arginine) in the 
+substrate protein. Although cleavage is most common 
+at dibasic residues, it can also occur at single basic resi­
+dues, and polyproteins sometimes are cleaved at other 
+peptide bonds.

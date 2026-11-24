@@ -1,0 +1,341 @@
+{
+ "unit_id": "ch49_s005",
+ "entries": [
+  {
+   "en": "% A genetically identified type of mouse retinal ganglion cell called JAMB (J-RGC)3 JamB retinal ganglion cell (J-RGC)",
+   "zh": "JamB 视网膜神经节细胞",
+   "abbrev": [
+    "J-RGC",
+    "J-RGC"
+   ],
+   "source_line": 3493
+  },
+  {
+   "en": "lateral geniculate nucleus (LGN)",
+   "zh": "外侧膝状体核",
+   "abbrev": [
+    "LGN"
+   ],
+   "source_line": 3789
+  },
+  {
+   "en": "mammalian target of rapamycin (mTOR)",
+   "zh": "哺乳动物雷帕霉素靶蛋白",
+   "abbrev": [
+    "mTOR"
+   ],
+   "source_line": 4086
+  },
+  {
+   "en": "mammalian target of rapamycin complex 1 (mTORC1)",
+   "zh": "哺乳动物雷帕霉素靶蛋白复合体1",
+   "abbrev": [
+    "mTORC1"
+   ],
+   "source_line": 4089
+  },
+  {
+   "en": "% 神经突触前膜胞内蛋白13 mammalian uncoordinated-13 (Munc13)",
+   "zh": "哺乳动物非协调蛋白13",
+   "abbrev": [
+    "Munc13"
+   ],
+   "source_line": 4093
+  },
+  {
+   "en": "Retinal ganglion cells (RGC)",
+   "zh": "视网膜神经节细胞",
+   "abbrev": [
+    "RGC"
+   ],
+   "source_line": 6082
+  },
+  {
+   "en": "V1",
+   "zh": "初级视觉皮层",
+   "abbrev": [],
+   "source_line": 7528
+  },
+  {
+   "en": "V2",
+   "zh": "二级视觉皮层",
+   "abbrev": [],
+   "source_line": 7531
+  },
+  {
+   "en": "V3",
+   "zh": "三级视觉皮层",
+   "abbrev": [],
+   "source_line": 7534
+  },
+  {
+   "en": "V4",
+   "zh": "四级视觉皮层",
+   "abbrev": [],
+   "source_line": 7537
+  },
+  {
+   "en": "anterolateral system",
+   "zh": "前外侧系统",
+   "abbrev": [],
+   "source_line": 524
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  },
+  {
+   "en": "epicritic system",
+   "zh": "精细觉系统",
+   "abbrev": [],
+   "source_line": 2162
+  },
+  {
+   "en": "Medial Geniculate Body (MGB)",
+   "zh": "内侧膝状体",
+   "abbrev": [
+    "MGB"
+   ],
+   "source_line": 4201
+  },
+  {
+   "en": "medial geniculate nucleus (MGN)",
+   "zh": "内侧膝状体核",
+   "abbrev": [
+    "MGN"
+   ],
+   "source_line": 4210
+  },
+  {
+   "en": "median nerve",
+   "zh": "正中神经",
+   "abbrev": [],
+   "source_line": 4250
+  },
+  {
+   "en": "Montreal Neurological Institute space (MNI)",
+   "zh": "蒙特利尔神经研究所空间",
+   "abbrev": [
+    "MNI"
+   ],
+   "source_line": 4469
+  },
+  {
+   "en": "neuroligin 4X (NLGN4X)",
+   "zh": "神经连接蛋白4X",
+   "abbrev": [
+    "NLGN4X"
+   ],
+   "source_line": 4686
+  },
+  {
+   "en": "Neuroligins (NLs)",
+   "zh": "神经连接蛋白",
+   "abbrev": [
+    "NLs"
+   ],
+   "source_line": 4689
+  },
+  {
+   "en": "neural character",
+   "zh": "神经特性",
+   "abbrev": [],
+   "source_line": 4715
+  },
+  {
+   "en": "neuropilins",
+   "zh": "神经轴突指导分子",
+   "abbrev": [],
+   "source_line": 4763
+  },
+  {
+   "en": "olfactory cortex",
+   "zh": "嗅觉皮层",
+   "abbrev": [],
+   "source_line": 4938
+  },
+  {
+   "en": "peripheral nervous system",
+   "zh": "周围神经系统",
+   "abbrev": [],
+   "source_line": 5338
+  },
+  {
+   "en": "primary somatosensory cortex (S-I, S1)",
+   "zh": "初级躯体感觉皮层",
+   "abbrev": [
+    "S-I, S1"
+   ],
+   "source_line": 5717
+  },
+  {
+   "en": "protopathic system",
+   "zh": "粗感觉系统",
+   "abbrev": [],
+   "source_line": 5814
+  },
+  {
+   "en": "primary auditory cortex (A1)",
+   "zh": "初级听觉皮层",
+   "abbrev": [
+    "A1"
+   ],
+   "source_line": 5837
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  },
+  {
+   "en": "retinotopic map",
+   "zh": "视网膜映射",
+   "abbrev": [],
+   "source_line": 6085
+  },
+  {
+   "en": "Rostral auditory cortex (R)",
+   "zh": "嘴侧听觉皮层",
+   "abbrev": [
+    "R"
+   ],
+   "source_line": 6275
+  },
+  {
+   "en": "Rostrotemporal auditory cortex (R)",
+   "zh": "前颞听觉皮层",
+   "abbrev": [
+    "R"
+   ],
+   "source_line": 6281
+  },
+  {
+   "en": "secondary somatosensory cortex (S-II, S2)",
+   "zh": "次级躯体感觉皮层",
+   "abbrev": [
+    "S-II, S2"
+   ],
+   "source_line": 6398
+  },
+  {
+   "en": "sympathetic nervous system (SNS)",
+   "zh": "交感神经系统",
+   "abbrev": [
+    "SNS"
+   ],
+   "source_line": 6996
+  },
+  {
+   "en": "Usher syndrome",
+   "zh": "遗传性耳聋-色素性视网膜炎综合症",
+   "abbrev": [],
+   "source_line": 7516
+  },
+  {
+   "en": "ventrolateral component of the ventromedial hypothalamus (VMHvl)",
+   "zh": "下丘脑腹内侧的腹外侧部分",
+   "abbrev": [
+    "VMHvl"
+   ],
+   "source_line": 7619
+  },
+  {
+   "en": "ventrolateral prefrontal cortex (VLPFC, F47)",
+   "zh": "腹外侧前额叶皮层",
+   "abbrev": [
+    "VLPFC, F47"
+   ],
+   "source_line": 7628
+  },
+  {
+   "en": "ventrolateral preoptic neuron",
+   "zh": "腹外侧视前神经元",
+   "abbrev": [],
+   "source_line": 7631
+  },
+  {
+   "en": "visuomovement neuron",
+   "zh": "视觉运动神经元",
+   "abbrev": [],
+   "source_line": 7734
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

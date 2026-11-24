@@ -1,0 +1,103 @@
+852    Part V / Movement
+and across movement-related cortical areas, with 
+stronger correlations to causal movement kinetics in 
+M1 and to higher-order motor parameters in premotor 
+and parietal cortex. However, these experimental find­
+ings have not yet led to a single unifying hypothesis 
+about how cortical motor circuits control voluntary 
+movements. Part of this uncertainty may result from 
+inadequacies in experimental task design.
+Representational motor-control models have inter­
+preted these complex results as evidence of the trans­
+formations between different levels of representation 
+of intended movements performed by neural popula­
+tions distributed across different cortical motor areas. 
+In contrast, nonrepresentational motor-control models 
+such as optimal feedback control argue that these same 
+results can only be interpreted as evidence of when 
+and where neural correlates of different motor output 
+parameters emerge in the dynamical activity distrib­
+uted across cortical motor areas but do not shed much 
+insight into the underlying neural computations. This 
+illustrates the experimental challenges still confronting 
+researchers as they try to reverse engineer the cortical 
+motor circuitry to reveal its internal computational 
+organization.
+Sensory Feedback Is Transmitted Rapidly to the 
+Primary Motor Cortex and Other Cortical Regions
+Postcentral and posterior parietal cortex provide much of 
+the sensory information related to the position and motion 
+of the body and the location of spatial goals that is impor­
+tant in voluntary motor control, although the cerebellum 
+is likely another important source (Chapter 37).
+The type of afferent information transmitted to 
+M1 differs between the proximal and distal portions 
+of the limb. Afferent input from cutaneous and muscle 
+sensory neurons is equally prevalent for hand-related 
+neurons, reflecting the importance for both sources of 
+sensory feedback when grasping and manipulating 
+objects with the hand. Muscle afferents provide the 
+major source of feedback from the proximal limb. Infor­
+mation from muscles is more prevalent in the rostral 
+M1, whereas cutaneous input is more common in the 
+caudal M1. Muscle afferent feedback to M1 is surpris­
+ingly rapid as it takes as little as 20 ms for M1 neurons 
+to respond following a mechanical disturbance to the 
+limb. Analogous to reaching, neural activity is broadly 
+tuned to the direction of the mechanical disturbance.
+Sensory feedback supports our ability to make 
+rapid goal-directed corrections for motor errors that 
+arise during movement planning and execution or are 
+caused by unexpected disturbances of the limb. When 
+a perturbing mechanical load is applied to the limb, the 
+motor system generates a multipeaked compensatory 
+electromyographic response, beginning with a short-
+latency stretch response (20–40 ms after the perturba­
+tion), followed by a long-latency response (50–100 ms) 
+and then a so-called “voluntary” response (≥100 ms). 
+The short latency of the initial response indicates that 
+it is generated at the spinal level. The response is rela­
+tively small and stereotyped, and its intensity scales 
+with the magnitude of the applied load. In contrast, 
+motor corrections beginning in the long-latency epoch 
+(50–100 ms) are modulated by a broad range of factors 
+necessary to attain a behavioral goal, including the 
+physics of the limb and environment, the presence of 
+obstacles in the environment, the urgency of the goal, 
+and properties of the target, including alternate goals. 
+These context-dependent features suggest the long-
+latency feedback epoch is an adaptive process in which 
+the control policy (ie, feedback gains) is adjusted based 
+on the behavioral goal, as predicted by the optimal 
+feedback control model.
+The ability of the motor system to rapidly gener­
+ate these goal-directed long-latency motor responses is 
+supported by a transcortical feedback pathway. Neural 
+activity across frontoparietal circuits responds rapidly 
+to mechanical disturbances to a limb, and the pattern 
+of activity across the cortex depends on the behavio­
+ral context. Perturbation-related activity is observed in 
+all cortical regions beginning at approximately 20 ms 
+after the disturbance even if the monkey is distracted 
+by watching a movie and does not have to respond to 
+the disturbance (Figure 34–23A,B). If the monkey is 
+actively maintaining its hand at a spatial goal, there 
+is an immediate increase in the neural response in 
+parietal area PE following the disturbance, followed 
+shortly thereafter by changes in activity in other corti­
+cal regions (Figure 34–23A,B). If the disturbance is a 
+cue that instructs the monkey to move to another spa­
+tial target, then M1 activity reflects the need for a more 
+vigorous response if the disturbance knocks the hand 
+away from the target compared to knocking the hand 
+into the target (Figure 34–23C). In contrast, perturba­
+tion-related activity in PE remains similar regardless 
+of target location.
+The Primary Motor Cortex Is Dynamic and 
+Adaptable
+One of the most remarkable properties of the brain 
+is the adaptability of its circuitry to changes in the 
+environment—the capacity to learn from experience 
+and to store the acquired knowledge as memories. 
+When human subjects practice a motor skill, perfor­
+mance improves.

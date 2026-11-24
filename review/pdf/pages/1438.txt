@@ -1,0 +1,102 @@
+Chapter 56 / Decision-Making and Consciousness    1393
+prior knowledge (memory), and expected outcomes. 
+The commitment is provisional. It does not necessitate 
+behavior, and it can be modified. We can change our 
+mind. The critical component is that some considera­
+tion of evidence leads to a change in the state of the 
+organism that we liken to a provisional implementa­
+tion of an action, strategy, or new mental process.
+Such propositions can be represented as a plan 
+of action: I decide to turn to the right, to leave safe 
+shelter, to look for water, to choose a path least likely 
+to encounter a predator, to approach a stranger, or 
+to seek information in a book. The concept of a plan 
+emphasizes freedom from immediacy. Moreover, not 
+all plans come to fruition. Not all thought leads to 
+action, but it is useful to conceive of thought as a type 
+of plan of action. This view invites us to consider know­
+ing as the result of directed—mostly nonconscious—
+interrogation, rather than an emergent property of 
+neural representations.
+Decision-making has been studied in simple organ­
+isms, notably worms, flies, bees, and leeches, as well as 
+in mammals from mice to primates. Simpler organisms 
+are appealing because they have smaller nervous sys­
+tems, but they lack the behavioral repertory required 
+to study decisions that entail forms of cognition. The 
+hope is that the biological insights from these species 
+will inform our understanding of the processes char­
+acterized in mammals, especially primates. This is a 
+laudable goal because, to paraphrase Plato, decision-
+making offers our best shot at carving cognitive func­
+tion at its joints—to identify the common principles 
+that support its normal function and to elucidate their 
+mechanisms so they may be repaired in disease.
+In this chapter, we focus primarily on perceptual 
+decisions made by primates in contrived settings. The 
+principles extend naturally to reasoning from evidence 
+and to value-based decisions concerning preference. In 
+the last part of the chapter, we derive insights about 
+broader aspects of cognition. Viewed through the 
+lens of decision-making, brain states associated with 
+knowing and being consciously aware may be closer 
+to a neurobiological explanation than is commonly 
+thought.
+Perceptual Discriminations Require 
+a Decision Rule
+Until recently, decision-making was studied primarily 
+by economists and political scientists. However, psy­
+chologists and neuroscientists working in the field of 
+perception have been long concerned with decisions. 
+Indeed, the simplest type of decision involves the 
+detection of a weak stimulus, such as a dim light or a 
+faint sound, odor, or touch. The decision a subject must 
+make is whether or not the stimulus is present—yes 
+or no. In the laboratory, there is no uncertainty about 
+where and when the stimulus is likely to be present. 
+Such experiments were therefore used to infer the fun­
+damental sensitivities of a sensory system from behav­
+ior, a subfield of psychology known as psychophysics. 
+Detection experiments played a role in inferring signal-
+to-noise properties of sensory neurons that transduce 
+light touch, faint sounds, and dim lights. In the last 
+case, such experiments provided evidence that the 
+visual system is capable of detecting the dimmest of 
+light, a single photon, subject to background noise of 
+photoreceptors. In other words, it is as efficient as pos­
+sible, given the laws of physics.
+The psychophysical investigation of perception 
+began with Ernst Weber and Gustav Fechner in the 
+19th century. They were interested in measuring the 
+smallest detectable difference in intensity between 
+two sensory stimuli. Such measurements can reveal 
+fundamental principles of sensory processing with­
+out ever recording from a neuron. It turns out they 
+also lay the foundation for the neuroscience of decision-
+making, because every yes/no answer is a choice 
+based on the sensory evidence.
+In Chapter 17, we learned how psychophysicists 
+conceptualize the detection problem (Box 17–1). On 
+any one trial, the state of the world is either stimulus 
+present or stimulus absent. The decision is based on 
+a sample of noisy evidence. If the stimulus is present, 
+the evidence is a random sample drawn from the prob­
+ability distribution of signal + noise. If the stimulus 
+is absent, the evidence is a sample from the noise-
+only distribution (Figure 56–1A). The brain does not 
+directly perceive a stimulus but receives a neural rep­
+resentation of the sample. As a result, some of the noise 
+arises from the neural activity involved in forming this 
+representation. It is the job of the brain to decide from 
+which distribution the sample came, using informa­
+tion encoded in neural firing rates. However, the brain 
+does not have access to the distributions, just the one 
+sample involved in each given decision. It is the sepa­
+ration of these distributions—the degree that they do 
+not overlap—that determines the discriminability of a 
+stimulus from noise. The decision rule is to say “yes” if 
+the evidence exceeds some criterion or threshold.
+A Simple Decision Rule Is the Application of a 
+Threshold to a Representation of the Evidence
+The criterion instantiates the decision-maker’s policy 
+or strategy. If the criterion is lax—that is, the threshold 

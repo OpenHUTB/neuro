@@ -1,0 +1,85 @@
+314    Part III / Synaptic Transmission
+Figure 14–8  Fast ionotropic and slow metabotropic synap­
+tic actions at autonomic ganglia.
+A. The release of ACh onto a postsynaptic neuron in autonomic 
+ganglia produces a fast EPSP followed by a slow EPSP. The 
+fast EPSP is produced by activation of ionotropic nicotinic ACh 
+receptors, the slow EPSP by activation of metabotropic mus­
+carinic ACh receptors. The metabotropic receptor stimulates 
+PLC to hydrolyze PIP2, yielding IP3 and DAG. The decrease in 
+PIP2 causes the closure of M-type delayed-rectifier K+ channels.
+B. Voltage-clamp recordings from an autonomic ganglion 
+neuron indicate that ACh decreases the magnitude of the cur­
+rent carried by the voltage-gated M-type K+ channels. In this 
+experiment, the cell is initially clamped at a holding potential 
+(Vh) near the resting potential in the absence of ACh (typically 
+–60 mV). At this potential, the M-type K+ channels are partially 
+open, leading to a steady outward K+ current. The voltage is 
+then stepped for 1 second to a more positive test potential 
+(Vt, typically –40 mV), which normally causes a slow increase 
+in outward K+ current (IK) as the M-type K+ channels respond 
+to the more positive voltage by increasing their opening (con­
+trol). Application of muscarine, a plant alkaloid that selectively 
+stimulates the muscarinic ACh receptor, causes a fraction of 
+the M-type K+ channels to close. This decreases the outward K+ 
+current at the holding potential (note the shift in baseline cur­
+rent, ΔIK), by closing the M-type K+ channels that are open at 
+rest, and decreases the magnitude of the slowly activating K+ 
+current in response to the step depolarization. (Adapted from 
+Adams et al. 1986.)
+C. In the absence of muscarinic ACh receptor stimulation, the 
+neuron fires only a single action potential in response to a pro­
+longed depolarizing current stimulus, a process termed spike-
+frequency adaptation (left). This is because the slow activation 
+of the M-type K+ channel during the depolarization generates an 
+outward current that repolarizes the membrane below thresh­
+old. When the same current stimulus is applied during a slow 
+EPSP, when a large fraction of M-type channels are now unable 
+to open, the neuron fires a more sustained train of action 
+potentials (right). (Adapted from Adams et al. 1986.)
+DAG
+P
+P
+P
+PLC
+G protein
+PIP2
+Ionotropic 
+receptor
+Metabotropic
+receptor
+ACh
+M-type 
+K+ channel
+Current
+Voltage
+Before EPSP
+Muscarine
+C  M-type K+ current inhibition reduces spike adaptation
+B  The effect of muscarine on the M-type K+ current
+During slow EPSP
+50 mV
+IP3
+M-type 
+K+ channel
+Slow EPSP
+Fast EPSP
+A  Fast and slow synaptic transmission
+IK
+∆IK
+Vt
+Vh
+Current
+Voltage
+Control
+1 nA
+0
+0.3
+0.6
+0
+0.3
+0.6
+ACh
+Presynaptic
+Postsynaptic
+(s)

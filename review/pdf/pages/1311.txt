@@ -1,0 +1,88 @@
+1266    Part VII / Development and the Emergence of Behavior
+Figure 51–5  Steroid hormone receptors and their 
+mechanism of action.
+A. The canonical receptors for steroid hormones are 
+ligand-activated transcription factors. These receptors 
+have an N-terminal domain, which contains a 
+transcriptional transactivator domain; a central 
+DNA-binding domain; and a C-terminal ligand-binding 
+domain, which may contain an additional transcrip­
+tional transactivator domain.
+B. Sex steroid hormones are hydrophobic and enter 
+the circulation by diffusing across the plasma mem­
+brane of steroidogenic cells in the gonads. They enter 
+target cells in distant tissues such as the brain by 
+passing through the plasma membrane and bind their 
+cognate receptors. The steroid hormone receptor 
+typically exists in a multiprotein complex with chaper­
+one proteins in the cytoplasm of hormone-responsive 
+cells. Ligand-binding promotes dissociation of the 
+receptor from the chaperone complex and transloca­
+tion into the nucleus. In the nucleus, the receptor is 
+thought to bind to hormone response elements as a 
+homodimer to modulate transcription of target genes. 
+(Adapted from Wierman 2007.)
+mechanisms underlie sexually dimorphic behaviors in 
+humans.
+However, before proceeding, we note that the ways 
+in which chromosomal mechanisms of sex determina­
+tion are linked to the cellular processes of sexual dif­
+ferentiation in the central nervous system vary widely 
+among species. In insects, sex differences in behav­
+ior are independent of hormonal secretion from the 
+gonads, and instead rely exclusively on a sex determi­
+nation pathway within individual neurons. This mode 
+of sexual differentiation of the brain and behavior is 
+particularly well understood in the fruit fly, where it 
+has been demonstrated that the sex determination cas­
+cade initiates expression of a transcription factor, fruit­
+less (Fru), that specifies much of the repertoire of male 
+sexual behaviors (Box 51–1).
+Erectile Function Is Controlled by a Sexually 
+Dimorphic Circuit in the Spinal Cord
+The lumbar spinal cord of many mammals, including 
+humans, contains a sexually dimorphic motor center, 
+the spinal nucleus of the bulbocavernosus (SNB). 
+Motor neurons in the SNB innervate the bulbocaver­
+nosus muscle, which plays an important part in penile 
+reflexes in males and vaginal movements in females.
+In adult rats, the male SNB contains many more motor 
+neurons than the female SNB. In addition, male SNB 
+motor neurons are larger in size and have larger dendritic 
+arbors, with a corresponding increase in the number of 
+synapses they receive. Like the SNB motor neurons, the 
+bulbocavernosus muscle is larger in males than females; 
+it is completely absent in the females of some mamma­
+lian species. SNB motor neurons also innervate the leva­
+tor ani muscle, which is involved in copulatory behavior 
+and is also larger in males than females.
+How do these differences arise? Initially, the circuit 
+is not sexually dimorphic. At birth, male and female 
+rats have similar numbers of neurons in the SNB and 
+similar numbers of fibers in the bulbocavernosus and 
+levator ani muscles. In females, however, many motor 
+neurons in the SNB and many fibers in the bulbocav­
+ernosus and levator ani muscles die in early postnatal 
+life. Thus, this sexual dimorphism arises not by male-
+specific generation of cells, but rather by female-specific 
+cell death (Figure 51–7A).
+B  Steroid hormone pathway
+A  Steroid hormone receptor structure
+N-terminal
+domain
+DNA-binding
+domain
+Ligand-binding
+domain
+Nucleus
+Cytoplasm
+Steroid 
+hormone
+Steroid 
+hormone
+Steroid 
+hormone
+receptor 
+Chaperone
+proteins
+Gonads

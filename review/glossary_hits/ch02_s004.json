@@ -1,0 +1,356 @@
+{
+ "unit_id": "ch02_s004",
+ "entries": [
+  {
+   "en": "RNA-binding protein",
+   "zh": "核糖核酸结合蛋白",
+   "abbrev": [],
+   "source_line": 6196
+  },
+  {
+   "en": "% ？ Staufen",
+   "zh": "双链核糖核酸结合蛋白",
+   "abbrev": [],
+   "source_line": 6764
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "complementary DNA (cDNA)",
+   "zh": "互补脱氧核糖核酸",
+   "abbrev": [
+    "cDNA"
+   ],
+   "source_line": 1358
+  },
+  {
+   "en": "DeoxyriboNucleic Acid (DNA)",
+   "zh": "脱氧核糖核酸",
+   "abbrev": [
+    "DNA"
+   ],
+   "source_line": 1758
+  },
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "Mas-related G protein-coupled receptor (Mrgpr)",
+   "zh": "Mas相关三磷酸鸟苷结合蛋白偶联受体",
+   "abbrev": [
+    "Mrgpr"
+   ],
+   "source_line": 4146
+  },
+  {
+   "en": "PIWI-interacting RNA (piRNA)",
+   "zh": "与Piwi蛋白相作用的核糖核酸",
+   "abbrev": [
+    "piRNA"
+   ],
+   "source_line": 5476
+  },
+  {
+   "en": "Poly A binding protein",
+   "zh": "多聚腺苷酸结合蛋白",
+   "abbrev": [],
+   "source_line": 5576
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "transmembrane AMPA receptor regulatory proteins (TARP)",
+   "zh": "跨膜AMPA受体调控蛋白",
+   "abbrev": [
+    "TARP"
+   ],
+   "source_line": 7353
+  },
+  {
+   "en": "cytoplasmic polyadenylation element binding protein (CPEB)",
+   "zh": "胞质聚腺苷酸化元件结合蛋白",
+   "abbrev": [
+    "CPEB"
+   ],
+   "source_line": 1602
+  },
+  {
+   "en": "likely gene disrupting (LGD)",
+   "zh": "可能的基因破坏",
+   "abbrev": [
+    "LGD"
+   ],
+   "source_line": 3930
+  },
+  {
+   "en": "long noncoding RNA (lncRNA)",
+   "zh": "长链非编码核糖核酸",
+   "abbrev": [
+    "lncRNA"
+   ],
+   "source_line": 3978
+  },
+  {
+   "en": "mammalian target of rapamycin (mTOR)",
+   "zh": "哺乳动物雷帕霉素靶蛋白",
+   "abbrev": [
+    "mTOR"
+   ],
+   "source_line": 4086
+  },
+  {
+   "en": "mammalian target of rapamycin complex 1 (mTORC1)",
+   "zh": "哺乳动物雷帕霉素靶蛋白复合体1",
+   "abbrev": [
+    "mTORC1"
+   ],
+   "source_line": 4089
+  },
+  {
+   "en": "% 神经突触前膜胞内蛋白13 mammalian uncoordinated-13 (Munc13)",
+   "zh": "哺乳动物非协调蛋白13",
+   "abbrev": [
+    "Munc13"
+   ],
+   "source_line": 4093
+  },
+  {
+   "en": "mitogen-activated/ERK kinase (MEK)",
+   "zh": "有丝分裂原活化/细胞外信号调节激酶",
+   "abbrev": [
+    "MEK"
+   ],
+   "source_line": 4439
+  },
+  {
+   "en": "muscle-specific trk-related receptor with a kringle domain(MuSK)",
+   "zh": "跨膜受体蛋白酪氨酸激酶",
+   "abbrev": [
+    "MuSK"
+   ],
+   "source_line": 4550
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "Non-coding RNA (ncRNA)",
+   "zh": "非编码核糖核酸",
+   "abbrev": [
+    "ncRNA"
+   ],
+   "source_line": 4814
+  },
+  {
+   "en": "small noncoding RNA",
+   "zh": "小非编码核糖核酸",
+   "abbrev": [],
+   "source_line": 6629
+  },
+  {
+   "en": "% ‌Tetraspan membrane protein in hair-cell stereocilia‌，也被称为Lhfpl5（Lipoma HMGIC fusion partner-like 5 protein），是一种跨膜蛋白，主要表达在听觉系统的内耳毛细胞立体纤毛上。该蛋白在维持毛细胞的机械敏感性和听觉功能中起着重要作用‌ % 官方命名法 LHFPL5 基因 tetraspan membrane protein in hair-cell stereocilia (TMHS, LHFPL5)",
+   "zh": "毛细胞静纤毛中的四跨膜蛋白",
+   "abbrev": [
+    "TMHS, LHFPL5"
+   ],
+   "source_line": 7134
+  },
+  {
+   "en": "a disintegrin and metalloproteinase (ADAM)",
+   "zh": "一种去整合蛋白和金属蛋白酶",
+   "abbrev": [
+    "ADAM"
+   ],
+   "source_line": 79
+  },
+  {
+   "en": "aristaless related homeobox (ARX)",
+   "zh": "Aristaless相关同源异型盒基因",
+   "abbrev": [
+    "ARX"
+   ],
+   "source_line": 585
+  },
+  {
+   "en": "calcitonin gene–related peptide (CGRP)",
+   "zh": "降钙素基因相关肽",
+   "abbrev": [
+    "CGRP"
+   ],
+   "source_line": 952
+  },
+  {
+   "en": "cAMP response element binding protein (CREB)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CREB"
+   ],
+   "source_line": 973
+  },
+  {
+   "en": "commissural interneurons (CIN)",
+   "zh": "连合中间神经元",
+   "abbrev": [
+    "CIN"
+   ],
+   "source_line": 1338
+  },
+  {
+   "en": "CREB binding protein (CBP)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CBP"
+   ],
+   "source_line": 1517
+  },
+  {
+   "en": "cyclic nucleotide–gated channel",
+   "zh": "环核苷酸门控离子通道",
+   "abbrev": [],
+   "source_line": 1578
+  },
+  {
+   "en": "eukaryote",
+   "zh": "真核生物",
+   "abbrev": [],
+   "source_line": 2216
+  },
+  {
+   "en": "Excited-Excited neuron (EE neuron)",
+   "zh": "双耳兴奋神经元",
+   "abbrev": [
+    "EE neuron"
+   ],
+   "source_line": 2237
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  },
+  {
+   "en": "extracellular signal-regulated kinase",
+   "zh": "细胞外信号调节激酶",
+   "abbrev": [],
+   "source_line": 2276
+  },
+  {
+   "en": "genetically encoded voltage indicators (GEVIs)",
+   "zh": "基因编码的电压指示剂",
+   "abbrev": [
+    "GEVIs"
+   ],
+   "source_line": 2643
+  },
+  {
+   "en": "genome-wide association studies (GWAS)",
+   "zh": "全基因组关联研究",
+   "abbrev": [
+    "GWAS"
+   ],
+   "source_line": 2655
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "growth associated protein 43 (GAP-43)",
+   "zh": "神经生长相关蛋白-43",
+   "abbrev": [
+    "GAP-43"
+   ],
+   "source_line": 2858
+  },
+  {
+   "en": "GTP-bindingprotein (G protein, GTP, Guanosine triphosphate)",
+   "zh": "三磷酸鸟苷结合蛋白",
+   "abbrev": [],
+   "source_line": 2874
+  },
+  {
+   "en": "guanylate kinase associated protein (GK-associated protein)",
+   "zh": "鸟苷酸激酶相关蛋白",
+   "abbrev": [],
+   "source_line": 2886
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

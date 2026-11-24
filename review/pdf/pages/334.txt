@@ -1,0 +1,96 @@
+Chapter 13 / Synaptic Integration in the Central Nervous System     289
+Figure 13–11  Inhibitory actions at chemical synapses result 
+from the opening of ion channels selective for chloride.
+A. In this hypothetical experiment, two electrodes are placed in 
+the presynaptic interneuron and two in the postsynaptic motor 
+neuron. The current-passing electrode in the presynaptic cell is 
+used to produce an action potential; in the postsynaptic cell, it 
+is used to alter the membrane potential systematically prior to 
+the presynaptic input.
+B. Inhibitory actions counteract excitatory actions. 1. A large 
+EPSP occurring alone depolarizes the membrane toward EEPSP 
+and exceeds the threshold for generating an action potential. 
+2. An IPSP alone moves the membrane potential away from the 
+threshold toward ECl, the equilibrium potential for Cl− 
+(−70 mV). 3. When inhibitory and excitatory synaptic potentials 
+occur together, the effectiveness of the EPSP is reduced and 
+prevented from reaching the threshold for an action potential.
+C. The IPSP and inhibitory synaptic current reverse at ECl. 1. A 
+presynaptic spike produces a hyperpolarizing IPSP at the rest­
+ing membrane potential (−65 mV). The IPSP is larger when 
+the membrane potential is set at −40 mV due to the increased 
+inward driving force on Cl−. When the membrane potential is 
+set at −70 mV the IPSP is nullified. This reversal potential for 
+the IPSP occurs at ECl. With further hyperpolarization of the 
+membrane, the IPSP is inverted to a depolarizing postsynaptic 
+potential (at −80 and −100 mV) because the membrane poten­
+tial is negative to ECl. 2. The reversal potential of the inhibitory 
+postsynaptic current measured under voltage clamp. An inward 
+(negative) current flows at membrane potentials negative to the 
+reversal potential (corresponding to an efflux of Cl−), and an out­
+ward (positive) current flows at membrane potentials positive 
+to the reversal potential (corresponding to an influx of Cl−). 
+(Up arrows = efflux; down arrows = influx.)
+Presynaptic
+potential
+1
+2
+Postsynaptic
+current
+Cl–
+ﬂux
+Postsynaptic
+potential
+Vm
+C  Reversal of inhibitory synaptic potential
+ECl
+(EIPSP)
+–40 mV
+–65 mV
+–70 mV
+EK
+–80 mV
+–100 mV
+A  Experimental setup
+Action 
+potential
+1  EPSP alone
+2  IPSP alone
+3  EPSP + IPSP
+B  Reduction of excitatory synaptic potential by inhibition
++40 mV
+0 mV
+–55 mV
+–65 mV
+EPSP alone
+EEPSP
+–70 mV
+Threshold
+IPSP alone
+IPSP + EPSP
+Current
+passing
+Motor
+neuron
+Recording
+Recording
+Current
+passing
+Inhibitory
+interneuron
+is recorded when the interneuron is stimulated. But 
+at potentials more negative than −70 mV, the motor 
+neuron generates a depolarizing response following 
+stimulation of the inhibitory interneuron. This reversal 
+potential of −70 mV corresponds to the Cl− equilibrium 
+potential in spinal motor neurons (the extracellular 
+concentration of Cl− is much greater than the intracel­
+lular concentration). Thus, at −70 mV, the tendency of 
+Cl− to diffuse into the cell down its chemical concen­
+tration gradient is balanced by the electrical force (the 
+negative membrane potential) that opposes Cl− influx. 
+Replacement of extracellular Cl− with an impermeant 
+anion reduces the size of the IPSP and shifts the rever­
+sal potential to more positive values in accord with 
+the predictions of the Nernst equation. Thus, the IPSP 
+results from an increase in Cl− conductance.

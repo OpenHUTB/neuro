@@ -1,0 +1,65 @@
+Chapter 7 / The Cells of the Nervous System    145
+Neuroanatomists typically locate axons and terminals 
+of specific nerve cell bodies by microinjection of dyes; 
+expression of fluorescent proteins; or autoradiographi­
+cally tracing specific proteins soon after administering 
+radioactively labeled amino acids, certain labeled sugars 
+(fucose or amino sugars, precursors of glycoprotein), or 
+specific transmitter substances.
+Similarly, particles, proteins, or dyes that are 
+readily taken up at nerve terminals by endocytosis 
+and transported back to cell bodies are used to iden­
+tify the cell bodies. The enzyme horseradish peroxi­
+dase has been most widely used for this type of study 
+because it readily undergoes retrograde transport 
+and its reaction product is conveniently visualized 
+histochemically.
+Axonal transport is also used by neuroanatomists 
+to label material exchanged between neurons, making 
+it possible to identify neuronal networks (Figure 7–10).
+Box 7–2  Neuroanatomical Tracing Makes Use of Axonal Transport
+A
+A  Pontine nuclei
+B  Cerebellar cortex
+Motor cortex
+B
+1 mm
+30 µm
+Figure 7–10  Axonal transport of the herpes simplex 
+virus (HSV) is used to trace cortical pathways in mon­
+keys. Depending on the strain, the virus moves in the 
+anterograde or retrograde direction by axonal transport. In 
+either direction, it enters a neuron with which the infected 
+cell makes synaptic contact. Here the projections of cells 
+in the primary motor cortex to the cerebellum in monkeys 
+were traced using an anterograde-moving strain (HSV-1 
+[H129]). Monkeys were injected in the region of the pri­
+mary motor cortex that controls the arm. After 4 days, the 
+brain was sectioned and immunostained for viral antigen. 
+Micrographs show the virus was transported from the 
+primary motor cortex to second-order neurons in pontine 
+nuclei (A) and then to third-order neurons in the 
+cerebellar cortex (B). (Reproduced, with permission, from 
+P.L. Strick.)
+flagella of nonneuronal cells. They consist of a multimeric 
+ATPase protein complex with two globular heads on two 
+stalks connected to a basal structure. The globular heads 
+attach to microtubules and act as motors, moving toward 
+the minus end of the polymer. As with kinesin, the other 
+end of the complex attaches to the transported organelle 
+through specialized cargo adapters.
+Microtubules also mediate anterograde and retro­
+grade transport of mRNAs and ribosomal RNA carried 
+in particles formed with RNA-binding proteins. These 
+proteins have been characterized in both vertebrate 
+and invertebrate nervous systems and include the 
+cytoplasmic polyadenylation element binding pro­
+tein (CPEB), the fragile X protein, Hu proteins, NOVA, 
+and Staufen. The activities of these proteins are criti­
+cal. For example, CPEB keeps select mRNAs dormant 
+during transport from the cell body to nerve endings; 
+once there (upon stimulation), the binding protein can 
+facilitate the local translation of the RNA by mediat­
+ing polyadenylation and activation of the messenger. 
+Both CPEB and Staufen were discovered in Drosophila, 
+where they maintain maternal mRNAs dormant in 

@@ -1,0 +1,86 @@
+936    Part V / Movement
+Figure 38–3  Intrinsic connections within the basal ganglia.
+A. The influential proposal by Roger Albin and colleagues (1989) 
+is presented, where output of the basal ganglia is determined 
+by the balance between a direct pathway from the striatum to 
+the output nuclei (internal globus pallidus [Gpi] and substantial 
+nigra pars reticulata [SNr]), which promotes behavior, and an 
+indirect pathway from the striatum to the output nuclei via 
+relays in the external globus pallidus (GPe) and subthalamic 
+nucleus (STN), which suppresses behavior. The balance 
+between the direct and indirect projections was thought to 
+be regulated by afferent dopaminergic signals from substantia 
+nigra pars compacta (SNc) acting on differentially distributed D1 
+and D2 dopamine receptors.
+B. More recent anatomical investigations have revealed a rather 
+more complex organization where the transformations of basal 
+ganglia inputs that generate outputs are less easy to predict.
+A  Internal circuitry proposed by Albin et al. (1989)
+GPe
+STN
+GPi/SNr
+SNc
+Dopamine
+Direct
+Indirect
+GABA
+Glutamate
+Thalamus
+Striatum
+D1
+D2
+B  Contemporary view of internal circuitry
+Cortex
+GPi/SNr
+SNc
+Thalamus
+Striatum
+D1
+D2
+GPe
+STN
+Cortex
+contact with the basal ganglia output nuclei—the 
+direct pathway. In contrast, striatal neurons containing 
+enkephalin and expressing mainly D2 dopamine recep­
+tors make excitatory contact with the output nuclei via 
+relays in the globus pallidus and subthalamus—the 
+indirect pathway. Basal ganglia output was thought to 
+reflect a cortically determined balance between these 
+inhibitory and excitatory projections terminating on 
+the two output structures (the internal globus pallidus 
+and substantia nigra pars reticulata). In this model, a 
+behavior would be promoted when the direct pathway 
+was dominant and inhibited when the indirect path­
+way was dominant.
+Detailed Anatomical Analyses Reveal a More 
+Complex Organization
+Recent anatomical observations show that the inter­
+nal circuitry of the basal ganglia is more complex than 
+originally envisaged (Figure 38–3B). The main findings 
+have been that: (1) medium spiny neurons of the direct 
+pathway also provide collateral input to the globus 
+pallidus; (2) globus pallidus neurons also make direct 
+contact with the output nuclei in addition to the tradi­
+tional indirect connections to the subthalamus—often 
+with branching collaterals to all three structures; (3) the 
+globus pallidus also projects back to the striatum and 
+to structures outside the basal ganglia; (4) the subtha­
+lamic nucleus also projects back to the external globus 
+pallidus, in addition to the feedforward connections 
+to the two basal ganglia output nuclei; and (5) major 
+inputs to the subthalamic nucleus originate from both 
+cortical and subcortical structures external to the basal 
+ganglia. Consequently, the subthalamus is now consid­
+ered a major input structure of the basal ganglia (see 
+above), rather than a simple relay in the intrinsic indi­
+rect projection. A modern appreciation of this complex 
+organization within the basal ganglia suggests it is no 
+longer possible to intuit how a particular input might 
+be transformed by the basal ganglia to generate a spe­
+cific output. For this reason, computational modeling 
+of the internal circuitry of the basal ganglia has become 
+increasingly important.
+Although the overall pattern of intrinsic circuitry is 
+complex (Figure 38–3B), connections between compo­
+nents of the basal ganglia are topographically ordered 

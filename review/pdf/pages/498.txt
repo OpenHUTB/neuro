@@ -1,0 +1,91 @@
+Chapter 19 / Touch    453
+Figure 19–13  Organization of neuronal circuits 
+within a column of somatosensory cortex. Sensory 
+inputs from the skin or deep tissue are organized in 
+columns of neurons that run from the surface of the 
+brain to the white matter. Each column receives tha­
+lamic input primarily in layer IV from one part of the 
+body. Excitatory neurons in layer IV send their axons 
+vertically toward the surface of the cortex, contacting 
+the dendrites of pyramidal neurons in layers II and III 
+(supragranular layers) as well as the apical dendrites of 
+pyramidal cells in the infragranular layers (layers V and 
+VI). In this manner, tactile information from a body part 
+such as a finger is distributed vertically within a column 
+of neurons.
+A  Sagittal section of monkey S-I cortex
+3b
+1
+2
+7
+B  Expanded view of cortical histology
+C  Schematic cortical circuits
+I
+II
+III
+IV
+I
+II
+III
+IV
+V
+V
+VI
+VI
+In
+Thalamocortical
+ﬁber
+Out (to deep
+cortical and
+subcortical
+nuclei)
+Figure 19–14  Columnar organization of the somatosensory 
+cortex. Cortical excitatory neurons in the six layers have distinc­
+tive pyramidal-type shapes with large cell bodies, a single apical 
+dendrite that projects vertically toward the cortical surface and 
+arborizes in more superficial layers, and multiple basal dendrites 
+that arborize close to the cell body. Pyramidal neurons differ 
+in size, gene expression patterns, the length and thickness of 
+their apical dendrite, and the projection targets of their axons. 
+All of these neurons synapse on targets within the cerebral 
+cortex. Additionally, the pyramidal neurons in layer V project 
+subcortically to the spinal cord, brain stem, midbrain, and basal 
+ganglia. Corticothalamic neurons in layer VI project back to the 
+afferent thalamic nucleus providing sensory input to that col­
+umn. Spiny stellate neurons in layer IV are the only excitatory 
+cells shown that are not pyramidal neurons. (Adapted, with per­
+mission, from Oberlaender et al. 2012.)
+500 µm
+I
+II
+III
+IV
+V
+VI 
+Pial surface
+White
+matter
+Layer II
+pyramid
+Layer III
+pyramid
+Layer IV
+pyramid
+Layer IV
+star
+pyramid
+Layer IV
+spiny
+stellate
+Layer V-A
+slender tufted
+pyramid
+Layer VI-A
+corticocortical
+pyramid
+Layer VI-B
+corticothalamic
+pyramid
+Layer V-B
+thick tufted
+pyramid

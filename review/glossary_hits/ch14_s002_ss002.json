@@ -1,0 +1,355 @@
+{
+ "unit_id": "ch14_s002_ss002",
+ "entries": [
+  {
+   "en": "Calcium-calmodulin (CaM)-dependent protein kinase II (CaMKII)",
+   "zh": "钙/钙调蛋白依赖性蛋白激酶 2",
+   "abbrev": [
+    "CaM",
+    "CaMKII"
+   ],
+   "source_line": 955
+  },
+  {
+   "en": "cAMP response element binding protein (CREB)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CREB"
+   ],
+   "source_line": 973
+  },
+  {
+   "en": "cGMP-dependent protein kinase (PKG)",
+   "zh": "环磷酸腺苷依赖蛋白激酶",
+   "abbrev": [
+    "PKG"
+   ],
+   "source_line": 1151
+  },
+  {
+   "en": "CREB binding protein (CBP)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CBP"
+   ],
+   "source_line": 1517
+  },
+  {
+   "en": "Mas-related G protein-coupled receptor (Mrgpr)",
+   "zh": "Mas相关三磷酸鸟苷结合蛋白偶联受体",
+   "abbrev": [
+    "Mrgpr"
+   ],
+   "source_line": 4146
+  },
+  {
+   "en": "cytoplasmic polyadenylation element binding protein (CPEB)",
+   "zh": "胞质聚腺苷酸化元件结合蛋白",
+   "abbrev": [
+    "CPEB"
+   ],
+   "source_line": 1602
+  },
+  {
+   "en": "phosphatidylinositol 4,5-bisphosphate ( PIP_2 )",
+   "zh": "磷脂酰肌醇-4,5-二磷酸",
+   "abbrev": [
+    " PIP_2 "
+   ],
+   "source_line": 5416
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "N-arachidonylphosphatidylethanolamine (N-arachidonyl PE)",
+   "zh": "N-花生四烯酸磷脂酰乙醇胺",
+   "abbrev": [
+    "N-arachidonyl PE"
+   ],
+   "source_line": 4877
+  },
+  {
+   "en": "a disintegrin and metalloproteinase (ADAM)",
+   "zh": "一种去整合蛋白和金属蛋白酶",
+   "abbrev": [
+    "ADAM"
+   ],
+   "source_line": 79
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "GTP-bindingprotein (G protein, GTP, Guanosine triphosphate)",
+   "zh": "三磷酸鸟苷结合蛋白",
+   "abbrev": [],
+   "source_line": 2874
+  },
+  {
+   "en": "low-density lipoprotein receptor-related protein 4 (LRP4)",
+   "zh": "低密度脂蛋白受体相关蛋白",
+   "abbrev": [
+    "LRP4"
+   ],
+   "source_line": 4008
+  },
+  {
+   "en": "phosphoprotein phosphatase 1 (PP1)",
+   "zh": "磷蛋白磷酸酶1",
+   "abbrev": [
+    "PP1"
+   ],
+   "source_line": 5434
+  },
+  {
+   "en": "Poly A binding protein",
+   "zh": "多聚腺苷酸结合蛋白",
+   "abbrev": [],
+   "source_line": 5576
+  },
+  {
+   "en": "adenosine triphosphate (ADP)",
+   "zh": "二磷酸腺苷",
+   "abbrev": [
+    "ADP"
+   ],
+   "source_line": 194
+  },
+  {
+   "en": "adenosine triphosphatase",
+   "zh": "腺苷三磷酸酶",
+   "abbrev": [],
+   "source_line": 197
+  },
+  {
+   "en": "adenosine triphosphatases (ATPase)",
+   "zh": "三磷酸腺苷酶",
+   "abbrev": [
+    "ATPase"
+   ],
+   "source_line": 200
+  },
+  {
+   "en": "adenosine triphosphate (ATP)",
+   "zh": "三磷酸腺苷",
+   "abbrev": [
+    "ATP"
+   ],
+   "source_line": 203
+  },
+  {
+   "en": "arachidonic acid",
+   "zh": "花生四烯酸",
+   "abbrev": [],
+   "source_line": 557
+  },
+  {
+   "en": "cAMP response element (CRE)",
+   "zh": "环磷酸腺苷应答元件",
+   "abbrev": [
+    "CRE"
+   ],
+   "source_line": 970
+  },
+  {
+   "en": "cyclic adenosine monophosphate (cAMP)",
+   "zh": "环磷酸腺苷",
+   "abbrev": [
+    "cAMP"
+   ],
+   "source_line": 1568
+  },
+  {
+   "en": "Ephrin type-B receptor 6 (EphB6)",
+   "zh": "酪氨酸蛋白激酶受体B6",
+   "abbrev": [
+    "EphB6"
+   ],
+   "source_line": 2156
+  },
+  {
+   "en": "guanylate kinase associated protein (GK-associated protein)",
+   "zh": "鸟苷酸激酶相关蛋白",
+   "abbrev": [],
+   "source_line": 2886
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "inositol 1,4,5-trisphosphate (IP_3)",
+   "zh": "肌醇1,4,5-三磷酸",
+   "abbrev": [
+    "IP_3"
+   ],
+   "source_line": 3312
+  },
+  {
+   "en": "mammalian target of rapamycin complex 1 (mTORC1)",
+   "zh": "哺乳动物雷帕霉素靶蛋白复合体1",
+   "abbrev": [
+    "mTORC1"
+   ],
+   "source_line": 4089
+  },
+  {
+   "en": "mitogen-activated protein kinase (MAP kinase, MAPK)",
+   "zh": "有丝分裂原活化蛋白激酶",
+   "abbrev": [
+    "MAP kinase, MAPK"
+   ],
+   "source_line": 4436
+  },
+  {
+   "en": "mitogen-activated/ERK kinase (MEK)",
+   "zh": "有丝分裂原活化/细胞外信号调节激酶",
+   "abbrev": [
+    "MEK"
+   ],
+   "source_line": 4439
+  },
+  {
+   "en": "phosphatidylinositol (PI)",
+   "zh": "磷脂酰肌醇",
+   "abbrev": [
+    "PI"
+   ],
+   "source_line": 5413
+  },
+  {
+   "en": "PTEN-induced putative kinase 1 (PINK1)",
+   "zh": "蛋白酪氨酸磷酸酶基因诱导假定激酶1",
+   "abbrev": [
+    "PINK1"
+   ],
+   "source_line": 5570
+  },
+  {
+   "en": "rapsyn",
+   "zh": "受体相连突触蛋白",
+   "abbrev": [],
+   "source_line": 5955
+  },
+  {
+   "en": "ryanodine receptor",
+   "zh": "雷诺丁受体",
+   "abbrev": [],
+   "source_line": 6314
+  },
+  {
+   "en": "synaptotagmin",
+   "zh": "突触结合蛋白",
+   "abbrev": [],
+   "source_line": 7017
+  },
+  {
+   "en": "synaptotagmin-1 (syt1)",
+   "zh": "突触结合蛋白1",
+   "abbrev": [
+    "syt1"
+   ],
+   "source_line": 7020
+  },
+  {
+   "en": "vacuolar-type H^+-ATPase (V-ATPase)",
+   "zh": "空泡型氢离子三磷酸腺苷转运酶",
+   "abbrev": [
+    "V-ATPase"
+   ],
+   "source_line": 7540
+  },
+  {
+   "en": "% voltage-dependent calcium channel voltage-gated Ca^2+ channels (VGCCs, Cav)",
+   "zh": "电压门控~Ca^2+通道",
+   "abbrev": [
+    "VGCCs, Cav"
+   ],
+   "source_line": 7747
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "% 昼夜节律转录因子 BMAL1",
+   "zh": "脑和肌肉芳烃受体核转位蛋白1",
+   "abbrev": [],
+   "source_line": 839
+  },
+  {
+   "en": "calmodulin (CaM)",
+   "zh": "钙调蛋白",
+   "abbrev": [
+    "CaM"
+   ],
+   "source_line": 958
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

@@ -1,0 +1,105 @@
+640    Part IV / Perception
+There are two components of VORs. The rotational 
+VOR compensates for head rotation and receives its 
+input predominantly from the semicircular canals. The 
+translational VOR compensates for linear head move­
+ment. These two VOR responses arise from connec­
+tions from vestibular nuclei neurons to the abducens, 
+oculomotor, and trochlear nuclei (Figure 27–9).
+The Rotational Vestibulo-Ocular Reflex 
+Compensates for Head Rotation
+When the semicircular canals sense head rotation in 
+one direction, the eyes rotate in the opposite direc­
+tion at equal velocity in the orbits (Figure 27–11). This 
+compensatory eye rotation is called the vestibular 
+slow phase, although it is not necessarily slow: The 
+eyes may reach speeds of more than 200 degrees per 
+second if the head’s rotation is fast. During fast head 
+movements, the VOR must act quickly to maintain sta­
+ble gaze. A trisynaptic pathway, the three-neuron arc, 
+connects each semicircular canal to the appropriate eye 
+muscle (Figure 27–11).
+The rotational VOR represents a phylogenetically 
+old reflex. Many invertebrates and all vertebrate spe­
+cies, from amphibians, reptiles, fish, and birds to non­
+human primates, have the ability to reflexively rotate 
+their eyes opposite to the direction of head rotation, 
+thus keeping the visual world stable on the retina. 
+Primary afferents from the horizontal semicircular 
+canals send excitatory signals through the vestibular 
+nuclei and the medial longitudinal fasciculus to the 
+contralateral abducens nucleus (Figure 27–11). Abdu­
+cens motor neurons send impulses via cranial nerve 
+VI to excite the ipsilateral lateral rectus muscle. At the 
+same time, abducens interneurons send excitatory sig­
+nals to motor neurons in the contralateral oculomotor 
+nucleus, which innervates the medial rectus muscle 
+(see Chapter 35 for details on other projections).
+The three-synapse pathway illustrated in Figure 
+27–11 is not sufficient to elicit appropriate compen­
+satory eye movements. This is because the afferent 
+signal from the semicircular canals is proportional to 
+head velocity, while the compensatory eye movement 
+requires eye position changes. To convert velocity to 
+position requires temporal integration (simple calcu­
+lus) that occurs through neural networks in the brain 
+stem nuclei for most head motion speeds. However, at 
+high rotation frequencies, the viscoelastic properties of 
+the eyeball, eye muscles, and surrounding tissues pro­
+vide an additional integration step. Thus, the rotational 
+VOR is thought to consist of two parallel processes.
+The first process consists of the direct neural path­
+way known as the three-neuron arc (Figure 27–11). 
+The second neural integrator process consists of 
+additional parallel pathways that ensure that the cor­
+rect proportion of velocity and position commands 
+are delivered to the oculomotor nuclei to move the 
+eye appropriately (Figure 27–9 and see Chapter 35). 
+Without this second indirect integrator pathway, the 
+response to a head rotation would initially bring the 
+eye to the correct position, but the eye would drift 
+away from that position since the oculomotor neurons 
+would lack the tonic input to compensate for the elas­
+tic restoring forces of the eyeball (Chapter 35). This is 
+exactly what happens after lesions of brainstem and 
+cerebellar structures that are thought to participate in 
+this neural integration (eg, the prepositus hypoglossi 
+and the interstitial nucleus of Cajal; Figure 27–9). It 
+is generally thought that the integrator pathway is 
+shared by all conjugate eye movement systems (sac­
+cades, smooth pursuit, and the VOR), although the 
+direct pathway is at least partly segregated for dif­
+ferent types of eye movements (ie, VOR, smooth pur­
+suit, saccades).
+With continued head rotation, the eyes eventually 
+reach the limit of their orbital range and stop moving. 
+To prevent this, a rapid saccade-like movement called 
+a quick phase displaces the eyes to a new point of fixa­
+tion in the direction of head rotation.
+If rotation is prolonged, the eyes execute alter­
+nating slow and quick phases called nystagmus 
+(Figure 27–12). Although the slow phase is the primary 
+response of the rotational VOR, the direction of nys­
+tagmus is defined in clinical practice by the direction 
+of its quick phase. Since prolonged rightward rotation 
+excites the right horizontal canal and inhibits the left 
+horizontal canal, leftward slow phases and a right-
+beating nystagmus result.
+If the angular velocity of the head remains con­
+stant, the inertia of the endolymph is eventually over­
+come, as in the earlier coffee cup example. The cupula 
+relaxes and vestibular nerve discharge returns to its 
+baseline rate. As a consequence, slow-phase velocity 
+decays and the nystagmus stops, although the head is 
+still rotating.
+In fact, the nystagmus lasts longer than would be 
+expected based on cupular deflection. By a process 
+called velocity storage, a brain stem network provides 
+a velocity signal to the oculomotor system, although 
+the vestibular nerve no longer signals head movement. 
+Eventually, however, the nystagmus does decay and 
+the sense of motion vanishes in darkness. Further, the 
+same rotation in the presence of a visual surround acti­
+vates the optokinetic reflex (Chapter 35) and elicits a 
+steady-state nystagmus pattern that is sustained indef­
+initely. The interactions between canal and optokinetic 

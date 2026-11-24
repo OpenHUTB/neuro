@@ -1,0 +1,103 @@
+Figure 36–5  Postural commands activate synergies 
+rather than individual muscles. Synergistic activation 
+of several muscles allows movement goals to be trans­
+lated into specific muscle activity patterns. Each muscle 
+synergy activates a group of muscles in a fixed propor­
+tion (colored bars) to produce the mechanical output 
+needed to achieve a postural goal. The height of each bar 
+represents the relative amount of activation, or weighting, 
+for each muscle (1–13). Each synergy is activated more or 
+less at particular times during a behavior driven by central 
+commands and sensory drive (recruitment function). For 
+example, different postural synergies are activated for dif­
+ferent directions of falling. (Abbreviation: CoM, center of 
+mass.) (Reproduced, with permission, from L. Ting.)
+Coordinated movements require precise control of the 
+many joints and muscles in the body. Maintaining con­
+trol is biomechanically complex, in part because different 
+combinations of joint rotations and muscle activations 
+can achieve the same goal. Such redundancy confers 
+great flexibility, for example, in modifying stepping pat­
+terns to negotiate obstacles in our path, but comes at the 
+cost of increased complexity in the brain’s computation 
+of movement trajectories and forces.
+Many factors must be included in the computation 
+of movement commands, including the effect of exter­
+nal forces such as gravity and the forces that one body 
+segment exerts on another during motion. All these fac­
+tors come into play when the brain computes postural 
+responses to sudden disturbances, but with the added 
+constraint of a time limit on computation: Responses 
+must occur within a certain time or balance will be lost.
+It has long been believed that the brain simplifies the 
+control of movement by grouping control variables, for 
+example, activating several muscles together. Using math­
+ematical techniques that parse complex data into a small 
+number of components, one can determine that only four 
+synergies are needed to account for the vast majority of 
+Box 36–2  Synergistic Activation of Muscles
+activation patterns of 13 muscles of the human leg and 
+trunk during automatic postural responses to many direc­
+tions of platform motion (Figure 36–5). Activation of each 
+synergy produces a unique direction of force against the 
+ground, suggesting that postural control is based on task-
+related variables such as the force between foot and ground 
+rather than the contraction force of individual muscles.
+Like the arrangement of notes in a musical chord, 
+each muscle synergy specifies the timing and amplitude 
+of activation for a particular muscle together with oth­
+ers. Just as one note belongs to several different chords, 
+each muscle belongs to more than one synergy. When 
+several chords are played simultaneously, the chord 
+structure is no longer evident in the multitude of notes. 
+Similarly, when several synergies are activated concur­
+rently, the observed muscle pattern gives the appearance 
+of unstructured complexity, but a particular muscle’s 
+activation is the result of the systematic addition of 
+synergy commands. Concurrent activation of synergies 
+simplifies the neural command signals for movement as 
+only a few central commands are required instead of a 
+separate command for each muscle, while allowing flex­
+ibility and adaptability to postural control.
+Goal
+Muscle synergy
+Recruitment coefﬁcient
+Move CoM
+leftward
+Move CoM
+back and
+rightward
+Move CoM
+forward
+Move CoM
+back and
+leftward
+Muscles
+Perturbation direction
+1
+Right Front Left Back
+Right
+Front
+Left
+Back
+2
+3
+4
+5
+6
+7
+8
+9 10 11 12 13
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13

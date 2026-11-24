@@ -1,0 +1,344 @@
+{
+ "unit_id": "ch02_pre",
+ "entries": [
+  {
+   "en": "PIWI-interacting RNA (piRNA)",
+   "zh": "与Piwi蛋白相作用的核糖核酸",
+   "abbrev": [
+    "piRNA"
+   ],
+   "source_line": 5476
+  },
+  {
+   "en": "neuropil",
+   "zh": "神经胶质细胞",
+   "abbrev": [],
+   "source_line": 4760
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "genetically encoded voltage indicators (GEVIs)",
+   "zh": "基因编码的电压指示剂",
+   "abbrev": [
+    "GEVIs"
+   ],
+   "source_line": 2643
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "long noncoding RNA (lncRNA)",
+   "zh": "长链非编码核糖核酸",
+   "abbrev": [
+    "lncRNA"
+   ],
+   "source_line": 3978
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "Non-coding RNA (ncRNA)",
+   "zh": "非编码核糖核酸",
+   "abbrev": [
+    "ncRNA"
+   ],
+   "source_line": 4814
+  },
+  {
+   "en": "oligodendrocyte-myelin glycoprotein (OMgp)",
+   "zh": "髓鞘少突胶质细胞糖蛋白",
+   "abbrev": [
+    "OMgp"
+   ],
+   "source_line": 4965
+  },
+  {
+   "en": "perinodal astroglial processes (PNP)",
+   "zh": "神经结节周围的星状胶质细胞突起",
+   "abbrev": [
+    "PNP"
+   ],
+   "source_line": 5329
+  },
+  {
+   "en": "rab-interacting molecules (RIMs)",
+   "zh": "Rab相互作用分子",
+   "abbrev": [
+    "RIMs"
+   ],
+   "source_line": 5913
+  },
+  {
+   "en": "RNA-binding protein",
+   "zh": "核糖核酸结合蛋白",
+   "abbrev": [],
+   "source_line": 6196
+  },
+  {
+   "en": "schizophrenia",
+   "zh": "精神分裂症",
+   "abbrev": [],
+   "source_line": 6448
+  },
+  {
+   "en": "small noncoding RNA",
+   "zh": "小非编码核糖核酸",
+   "abbrev": [],
+   "source_line": 6629
+  },
+  {
+   "en": "% ？ Staufen",
+   "zh": "双链核糖核酸结合蛋白",
+   "abbrev": [],
+   "source_line": 6764
+  },
+  {
+   "en": "% 一种以情绪障碍为特征的精神性情绪障碍，也称为心境障碍（mood disorder），例如重性抑郁症（major depression）和双相障碍（bipolar disorder） affective disorder",
+   "zh": "情感障碍",
+   "abbrev": [],
+   "source_line": 239
+  },
+  {
+   "en": "autism spectrum disorder (ASD)",
+   "zh": "孤独症谱系障碍",
+   "abbrev": [
+    "ASD"
+   ],
+   "source_line": 639
+  },
+  {
+   "en": "complementary DNA (cDNA)",
+   "zh": "互补脱氧核糖核酸",
+   "abbrev": [
+    "cDNA"
+   ],
+   "source_line": 1358
+  },
+  {
+   "en": "DeoxyriboNucleic Acid (DNA)",
+   "zh": "脱氧核糖核酸",
+   "abbrev": [
+    "DNA"
+   ],
+   "source_line": 1758
+  },
+  {
+   "en": "fibrous astrocyte",
+   "zh": "纤维性星形胶质细胞",
+   "abbrev": [],
+   "source_line": 2366
+  },
+  {
+   "en": "genome-wide association studies (GWAS)",
+   "zh": "全基因组关联研究",
+   "abbrev": [
+    "GWAS"
+   ],
+   "source_line": 2655
+  },
+  {
+   "en": "glial cell (G)",
+   "zh": "胶质细胞",
+   "abbrev": [
+    "G"
+   ],
+   "source_line": 2720
+  },
+  {
+   "en": "% high-function autism highfunctioning autism",
+   "zh": "高功能孤独症",
+   "abbrev": [],
+   "source_line": 3061
+  },
+  {
+   "en": "hnRNP (heterogeneous nuclear ribonucleoprotein)",
+   "zh": "异构核糖核蛋白颗粒",
+   "abbrev": [],
+   "source_line": 3082
+  },
+  {
+   "en": "likely gene disrupting (LGD)",
+   "zh": "可能的基因破坏",
+   "abbrev": [
+    "LGD"
+   ],
+   "source_line": 3930
+  },
+  {
+   "en": "mental disorder",
+   "zh": "精神障碍",
+   "abbrev": [],
+   "source_line": 4310
+  },
+  {
+   "en": "messenger Ribonucleic Acid (mRNA)",
+   "zh": "信使核糖核酸",
+   "abbrev": [
+    "mRNA"
+   ],
+   "source_line": 4334
+  },
+  {
+   "en": "microRNA (miRNA)",
+   "zh": "微小核糖核酸",
+   "abbrev": [
+    "miRNA"
+   ],
+   "source_line": 4376
+  },
+  {
+   "en": "mitogen-activated/ERK kinase (MEK)",
+   "zh": "有丝分裂原活化/细胞外信号调节激酶",
+   "abbrev": [
+    "MEK"
+   ],
+   "source_line": 4439
+  },
+  {
+   "en": "Müller glia",
+   "zh": "米勒胶质细胞",
+   "abbrev": [],
+   "source_line": 4559
+  },
+  {
+   "en": "neural cell adhesion molecule (NCAM)",
+   "zh": "神经细胞粘附分子",
+   "abbrev": [
+    "NCAM"
+   ],
+   "source_line": 4712
+  },
+  {
+   "en": "oligodendrocyte",
+   "zh": "少突胶质细胞",
+   "abbrev": [],
+   "source_line": 4956
+  },
+  {
+   "en": "polygenic risk scores (PRS)",
+   "zh": "多基因风险评分",
+   "abbrev": [
+    "PRS"
+   ],
+   "source_line": 5579
+  },
+  {
+   "en": "Ribonucleic Acid",
+   "zh": "核糖核酸",
+   "abbrev": [],
+   "source_line": 6124
+  },
+  {
+   "en": "Ribonucleic Acid interference (RNAi)",
+   "zh": "核糖核酸干扰",
+   "abbrev": [
+    "RNAi"
+   ],
+   "source_line": 6127
+  },
+  {
+   "en": "ribonuclease",
+   "zh": "核糖核酸酶",
+   "abbrev": [],
+   "source_line": 6130
+  },
+  {
+   "en": "Ribosomal RNA (rRNA)",
+   "zh": "核糖体核糖核酸",
+   "abbrev": [
+    "rRNA"
+   ],
+   "source_line": 6133
+  },
+  {
+   "en": "RNAse H",
+   "zh": "核糖核酸酶H",
+   "abbrev": [],
+   "source_line": 6193
+  },
+  {
+   "en": "small nuclear RNA (snRNA)",
+   "zh": "小核核糖核酸",
+   "abbrev": [
+    "snRNA"
+   ],
+   "source_line": 6632
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

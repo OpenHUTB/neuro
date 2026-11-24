@@ -1,0 +1,101 @@
+74    Part I / Overall Perspective
+anatomy and function of the various sensory modali­
+ties and how sensory input regulates movement.
+Finally, we provide a preview of the brain circuits 
+that are instrumental in producing the memories of 
+our daily lives, called explicit memory (see Chapters 
+52 and 54). We do this to make the point that while 
+many of the neurons in the memory circuits are similar 
+to those in the sensory and motor circuits, not all are. 
+Moreover, the organization of the pathways between 
+circuits is different in the memory system than it is in 
+the motor and sensory systems. This highlights a basic 
+neurobiological tenet that different circuits of the brain 
+have evolved an organization to most efficiently carry 
+out specific functions.
+Comprehending the functional organization of the 
+brain might at first seem daunting. But as we saw in 
+the previous chapter, the organization of the brain is 
+simplified by three anatomical considerations. First, 
+there are relatively few types of neurons. Each of the 
+many thousands of spinal motor neurons or millions 
+of neocortical pyramidal cells has a similar anatomi­
+cal structure and serves a similar function. Second, 
+neurons in the brain and spinal cord are clustered in 
+functional groups called nuclei or discrete areas of the 
+cerebral cortex, which form networks or functional 
+systems. Third, the discrete areas of the cerebral cortex 
+are specialized for sensory, motor, or associative func­
+tions such as memory.
+Local Circuits Carry Out Specific Neural 
+Computations That Are Coordinated to 
+Mediate Complex Behaviors
+Neurons are interconnected to form functional circuits. 
+Within the spinal cord, for example, simple reflex circuits 
+receive sensory information from stretch receptors and 
+send output to various muscle groups. For more complex 
+behavioral functions, different stages of information pro­
+cessing are carried out in networks in different regions 
+of the nervous system. Connections between neurons 
+within the nervous system can be of different lengths.
+Within a brain region, local connections, which 
+may be excitatory or inhibitory, integrate many of the 
+neurons into functional networks. Such local networks 
+may then provide outputs to one or more other brain 
+regions through longer projections. Many of these 
+longer pathways have names. For example, projections 
+from the lateral geniculate nucleus of the thalamus to 
+the visual cortex are called the optic radiations. Con­
+nections from the neocortex—the region of the cerebral 
+cortex nearest the surface of the brain—of one side of 
+the brain to the other side of the brain form the corpus 
+callosum. Information carried by these long pathways 
+integrates the output of many local circuits (Figure 4–1).
+Consider the simple act of hitting a tennis ball 
+(Figure 4–2). Visual information about the motion of 
+the approaching ball is analyzed in the visual sys­
+tem, which is itself a hierarchically organized system 
+extending from the retina to the lateral geniculate 
+nucleus of the thalamus to dozens of cortical areas 
+in the occipital and temporal lobes (Chapter 21). This 
+information is combined in the motor cortex with pro­
+prioceptive information about the position of the arms, 
+legs, and trunk to calculate the movement necessary 
+to intercept the ball. Once the swing is initiated, many 
+minor adjustments of the motor program are made by 
+other brain regions dedicated to movement, such as 
+the cerebellum, based on a steady stream of sensory 
+information about the trajectory of the approaching 
+ball and the position of the arm.
+Like most motor behaviors, hitting a tennis ball is 
+not hardwired into brain circuits but requires learn­
+ing and memory. The memory for motor tasks, termed 
+procedural or implicit memory, requires modifica­
+tions to circuits in motor cortex, the basal ganglia, and 
+the cerebellum. Finally, this entire act is accessible to 
+consciousness and may elicit conscious recall of past 
+similar experiences, termed explicit memory, and emo­
+tions. Explicit memory depends on circuits in the hip­
+pocampus (Chapters 52 and 54), whereas emotions 
+are regulated by the amygdala (Chapters 42 and 53) 
+and portions of the orbitofrontal, cingulate, and insu­
+lar cortices. Of course, as the swing is being executed, 
+the brain is also engaged in coordinating the player’s 
+heart rate, respiration, and other homeostatic functions 
+through equally complex networks.
+Sensory Information Circuits Are Illustrated in 
+the Somatosensory System
+Complex behaviors, such as differentiating the motor 
+acts required to grasp a ball versus a book, require the 
+integrated action of several nuclei and cortical regions. 
+Information is processed in the brain in a hierarchical 
+fashion. Thus, information about a stimulus is con­
+veyed through a succession of subcortical and then 
+cortical regions; at each level of processing, the infor­
+mation becomes increasingly more complex.
+In addition, different types of information, even 
+within a single sensory modality, are processed in sev­
+eral anatomically discrete pathways. In the somatosen­
+sory system, a light touch and a painful pin prick to 
+the same area of skin are mediated by different sensory 
+receptors in the skin that connect to distinct pathways 

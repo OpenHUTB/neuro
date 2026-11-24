@@ -1,0 +1,84 @@
+Chapter 27 / The Vestibular System    639
+Figure 27–10  Vestibular inputs signaling body posture and 
+motion can be ambiguous.  The postural system cannot dis­
+tinguish between tilt and linear acceleration of the body based 
+on otolithic inputs alone. The same shearing force acting on 
+vestibular hair cells can result from tilting of the head (left), 
+which exposes the hair cells to a portion of the acceleration (a) 
+owing to gravity (Fg), or from horizontal linear acceleration of 
+the body (right).
+discriminate between the two: So how is it that we can 
+tell the difference between translating rightward and 
+tilting leftward, where the linear acceleration signaled 
+by the otolith afferents is the same (Figure 27–10)?
+It is now well established that convergent vestib­
+ular nuclei and cerebellar neurons use combined sig­
+nals from both the semicircular canals and the otolith 
+receptors and some simple computations to discrimi­
+nate between tilt and translation. As a result, some 
+central vestibular and cerebellar cells encode head 
+tilt, whereas other cells encode translational motion, 
+which, as we will see, is extremely important for the 
+control of head and eye movements.
+Vestibular Signals Are a Critical Component of 
+Head Movement Control
+An important discovery is the differing responses in 
+some vestibular nuclei neurons to actively versus 
+Fg
+Subject tilts to his left
+a
+Subject is moved right
+a
+Increased ﬁring 
+of afferents
+Increased ﬁring 
+of afferents
+passively generated head movements. Specifically, 
+in contrast to vestibular afferents, some neurons in 
+the vestibular nuclei and cerebellum well known 
+for responding to vestibular stimuli during passive 
+movement lose or reduce their sensitivity during 
+self-generated movement. The preferential response 
+to passive motion, or to the passive components of 
+combined active and passive motion, has been inter­
+preted as sensory prediction error signals: The brain 
+predicts how self-generated motion activates the ves­
+tibular organs and subtracts these predictions from 
+afferent signals. Such error signals are important for 
+the on-line control of head movement, as well as head 
+movement estimation.
+Computationally, these properties have been 
+interpreted quantitatively using concepts common 
+to all sensorimotor systems; that is, active and pas­
+sive motion signals are processed by internal models 
+of the motion sensor (ie, the canals, otolith organs, 
+and neck proprioceptors). The brain uses an inter­
+nal representation of the laws of physics and sen­
+sory dynamics (which can be elegantly modeled as 
+forward internal models of the sensors) to process 
+vestibular signals. Without such error signals, accu­
+rate self-motion estimation would be severely com­
+promised. These computational insights suggest that, 
+unlike early interpretations, vestibular signals remain 
+critically important when coupled to self-motion esti­
+mation and head movement control during actively 
+generated head movements.
+Vestibulo-Ocular Reflexes Stabilize the Eyes 
+When the Head Moves
+In order to see clearly and maintain focus on visual 
+objects during head motion, the eyes maintain foveal 
+fixation through a series of vestibulo-ocular reflexes 
+(VORs). If you shake your head back and forth while 
+reading, you can still discern words because of the 
+VORs. If instead you move the book at a similar speed 
+while holding your head steady, you can no longer 
+read the words.
+In the latter instance, vision provides the brain 
+with the only corrective feedback for stabilizing of the 
+image on the retina, and visual processing in verte­
+brates is much slower (around 100 ms latency) and less 
+effective than vestibular processing (around 10 ms) 
+for image stabilization. The vestibular apparatus sig­
+nals how fast the head is rotating, and the oculomotor 
+system uses this information to stabilize the eyes to fix 
+visual images on the retina.

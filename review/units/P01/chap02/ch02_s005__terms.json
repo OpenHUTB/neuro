@@ -1,0 +1,32 @@
+{"schema_version":"1.0","unit_id":"ch02_s005","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":299,"line_end":299,"original":"进化上的保守性","replacement":"进化保守性","category":"term","severity":"minor","rationale":"“evolutionary conservation”的规范概念名是“进化保守性”，加“上的”属口语化插入，且本概念在全书其他处以名词形式出现，宜统一为术语形式。","confidence":0.62,"basis":"inferred（英文摘录未含本段）；术语构词规范"},
+  {"id":"g002","line_start":304,"line_end":304,"original":"产生偏见","replacement":"产生偏倚","category":"term","severity":"major","rationale":"此处 bias/unbiased 指实验设计对基因类型的取样偏倚，非态度性“偏见”；遗传学/统计学规范译名为“偏倚”。","confidence":0.58,"basis":"inferred；《遗传学名词》bias=偏倚"},
+  {"id":"g003","line_start":305,"line_end":305,"original":"个别基因","replacement":"单个基因","category":"term","severity":"major","rationale":"“individual gene”指被改变的那一个基因，“个别”在汉语中意为“少数几个”，与原文的单数指称不符，应译“单个”。","confidence":0.85,"basis":"inferred；上下文“the individual gene ... can be identified”"},
+  {"id":"g004","line_start":308,"line_end":308,"original":"又有偏见","replacement":"又有偏倚","category":"term","severity":"major","rationale":"与第 304 行同一概念（biased）须同译；此处指策略对靶基因的取样偏倚，统一为“偏倚”。","confidence":0.58,"basis":"内部一致性；《遗传学名词》bias=偏倚"},
+  {"id":"g005","line_start":310,"line_end":310,"original":"更微妙的变化","replacement":"更细微的变化","category":"term","severity":"minor","rationale":"“subtle variations”指程度轻微的变体差异，汉语“微妙”多用于难以言明的意味，与“variations”搭配宜作“细微”。","confidence":0.55,"basis":"inferred"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"进化保守性","en":"evolutionary conservation","source":"inferred","line_start":299},
+  {"kind":"concept","zh":"动物模型","en":"animal model","source":"inferred","line_start":297},
+  {"kind":"concept","zh":"神经回路","en":"neural circuit","source":"inferred","line_start":299},
+  {"kind":"concept","zh":"行为","en":"behavior","source":"inferred","line_start":299},
+  {"kind":"concept","zh":"经典遗传分析","en":"classic genetic analysis","source":"inferred","line_start":303},
+  {"kind":"concept","zh":"化学诱变","en":"chemical mutagenesis","source":"inferred","line_start":303},
+  {"kind":"concept","zh":"辐射诱变","en":"radiation mutagenesis","source":"inferred","line_start":303},
+  {"kind":"concept","zh":"随机突变","en":"random mutation","source":"inferred","line_start":303},
+  {"kind":"concept","zh":"筛选","en":"screen","source":"inferred","line_start":303},
+  {"kind":"concept","zh":"可遗传变化","en":"heritable change","source":"inferred","line_start":303},
+  {"kind":"concept","zh":"基因型","en":"genotype","source":"glossary","line_start":306},
+  {"kind":"concept","zh":"表现型","en":"phenotype","source":"glossary","line_start":306},
+  {"kind":"concept","zh":"反向遗传学","en":"reverse genetics","source":"inferred","line_start":307},
+  {"kind":"concept","zh":"转基因动物","en":"transgenic animal","source":"inferred","line_start":307},
+  {"kind":"style","zh":"数量表达用阿拉伯数字并加空格（“2 种”）","en":"numeral style","source":"inferred","line_start":300}
+ ],
+ "conflicts":[
+  {"en":"phenotype","variants":["表现型","表型"],"proposed_canonical":"表现型","basis":"chap0/preface.tex:2658 中英对照表作“基因型-表现型”，本小节两处均用“表现型”，保持一致；chap48 等处“表型”属他节问题，不在本节改动。"},
+  {"en":"bias / biased","variants":["偏见","偏倚"],"proposed_canonical":"偏倚","basis":"遗传学与统计学规范术语 bias=偏倚；本小节 304、308 两处同源，须同译。"},
+  {"en":"heritable change","variants":["可遗传变化","可遗传的变化"],"proposed_canonical":"可遗传变化","basis":"同一小节 303、305 行两种写法，宜统一为不加“的”的术语化形式。"},
+  {"en":"forward genetics (classic genetic analysis)","variants":["经典遗传学","经典遗传分析","正向遗传学"],"proposed_canonical":"经典遗传学","basis":"原文以 classic genetic analysis 与 reverse genetics 对举，本节保留“经典”系译名；中文文献常用“正向遗传学”，建议列入术语表作参见，不在正文替换。"}
+ ],
+ "notes":"本小节为概念性引言，无缩写与符号。未改动“表现型”（以 preface 对照表为准），也未将“经典遗传学”改为“正向遗传学”，以免与原文 classic 表述冲突。第 299 行“深刻见解”、第 307 行“特定的感兴趣的基因”属搭配/冗赘问题，留待语法 agent。所有英文原文依据为 inferred，英文摘录未覆盖本节。"}

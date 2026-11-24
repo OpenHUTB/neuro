@@ -1,0 +1,328 @@
+{
+ "unit_id": "ch00_g006",
+ "entries": [
+  {
+   "en": "antisense oligonucleotides (ASO, ASOs)",
+   "zh": "反义寡核苷酸",
+   "abbrev": [
+    "ASO, ASOs"
+   ],
+   "source_line": 500
+  },
+  {
+   "en": "anterior cingulate cortex (ACC)",
+   "zh": "前扣带皮层",
+   "abbrev": [
+    "ACC"
+   ],
+   "source_line": 482
+  },
+  {
+   "en": "Anthony Movshon",
+   "zh": "安东尼莫夫松",
+   "abbrev": [],
+   "source_line": 527
+  },
+  {
+   "en": "Apperceptive agnosia",
+   "zh": "统觉性失认症",
+   "abbrev": [],
+   "source_line": 548
+  },
+  {
+   "en": "dorsal anterior cingulate cortex (dACC)",
+   "zh": "背前扣带皮层",
+   "abbrev": [
+    "dACC"
+   ],
+   "source_line": 1863
+  },
+  {
+   "en": "Anopheles gambiae",
+   "zh": "冈比亚疟蚊",
+   "abbrev": [],
+   "source_line": 475
+  },
+  {
+   "en": "anterior intraparietal area (AIP)",
+   "zh": "前顶叶",
+   "abbrev": [
+    "AIP"
+   ],
+   "source_line": 491
+  },
+  {
+   "en": "anterior burster (AB)",
+   "zh": "前部滑囊器",
+   "abbrev": [
+    "AB"
+   ],
+   "source_line": 503
+  },
+  {
+   "en": "anterior tibial muscle",
+   "zh": "胫骨前肌",
+   "abbrev": [],
+   "source_line": 518
+  },
+  {
+   "en": "anterolateral system",
+   "zh": "前外侧系统",
+   "abbrev": [],
+   "source_line": 524
+  },
+  {
+   "en": "medial nucleus of the dorsolateral thalamus (DLM)",
+   "zh": "丘脑背外侧内侧核",
+   "abbrev": [
+    "DLM"
+   ],
+   "source_line": 4226
+  },
+  {
+   "en": "% 有效的蛋白质合成抑制剂,它通过抑制肽基转移酶或80S核糖体系统干扰蛋白质和DNA合成 anisomycin",
+   "zh": "茴香霉素",
+   "abbrev": [],
+   "source_line": 460
+  },
+  {
+   "en": "ankle jerk",
+   "zh": "足踝反射",
+   "abbrev": [],
+   "source_line": 463
+  },
+  {
+   "en": "ankle strategy",
+   "zh": "脚踝策略",
+   "abbrev": [],
+   "source_line": 466
+  },
+  {
+   "en": "ankyrin G (ankG)",
+   "zh": "锚定蛋白G",
+   "abbrev": [
+    "ankG"
+   ],
+   "source_line": 469
+  },
+  {
+   "en": "% 触角叶（antennallobe，AL）又称嗅叶（olfactory lobe，OL） antennal lobe",
+   "zh": "嗅叶",
+   "abbrev": [],
+   "source_line": 479
+  },
+  {
+   "en": "anterior thalamus (antTHAL)",
+   "zh": "前丘脑",
+   "abbrev": [
+    "antTHAL"
+   ],
+   "source_line": 497
+  },
+  {
+   "en": "anterior cranial fossa",
+   "zh": "前颅窝",
+   "abbrev": [],
+   "source_line": 509
+  },
+  {
+   "en": "anterior group",
+   "zh": "前侧核群",
+   "abbrev": [],
+   "source_line": 512
+  },
+  {
+   "en": "anterograde amnesia",
+   "zh": "顺行遗忘",
+   "abbrev": [],
+   "source_line": 521
+  },
+  {
+   "en": "anticipatory control",
+   "zh": "超前控制",
+   "abbrev": [],
+   "source_line": 533
+  },
+  {
+   "en": "antigravity muscles",
+   "zh": "抗引力肌",
+   "abbrev": [],
+   "source_line": 536
+  },
+  {
+   "en": "Anxiety Sensitivity Index",
+   "zh": "焦虑度",
+   "abbrev": [],
+   "source_line": 539
+  },
+  {
+   "en": "aortic arch",
+   "zh": "主动脉弓",
+   "abbrev": [],
+   "source_line": 542
+  },
+  {
+   "en": "medial frontal cortex (mF10)",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [
+    "mF10"
+   ],
+   "source_line": 4204
+  },
+  {
+   "en": "% 丘脑 medial group",
+   "zh": "内侧核群",
+   "abbrev": [],
+   "source_line": 4214
+  },
+  {
+   "en": "medial prefrontal cortex",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [],
+   "source_line": 4232
+  },
+  {
+   "en": "middle cingulate cortex (MCC)",
+   "zh": "中扣带皮层",
+   "abbrev": [
+    "MCC"
+   ],
+   "source_line": 4403
+  },
+  {
+   "en": "annulus of Zinn",
+   "zh": "总腱环",
+   "abbrev": [],
+   "source_line": 472
+  },
+  {
+   "en": "anterior commissure (AC)",
+   "zh": "前连合",
+   "abbrev": [
+    "AC"
+   ],
+   "source_line": 485
+  },
+  {
+   "en": "anterior insula (AI)",
+   "zh": "前脑岛",
+   "abbrev": [
+    "AI"
+   ],
+   "source_line": 488
+  },
+  {
+   "en": "anterior lateral (AL)",
+   "zh": "前外侧",
+   "abbrev": [
+    "AL"
+   ],
+   "source_line": 494
+  },
+  {
+   "en": "Anterior commissure",
+   "zh": "前连合",
+   "abbrev": [],
+   "source_line": 506
+  },
+  {
+   "en": "anterior medial",
+   "zh": "前内侧",
+   "abbrev": [],
+   "source_line": 515
+  },
+  {
+   "en": "antagonist muscle",
+   "zh": "对抗肌",
+   "abbrev": [],
+   "source_line": 530
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  },
+  {
+   "en": "dorsomedial prefrontal cortex (DMPFC)",
+   "zh": "背内侧前额叶皮层",
+   "abbrev": [
+    "DMPFC"
+   ],
+   "source_line": 1897
+  },
+  {
+   "en": "J.Anthony Movshon",
+   "zh": "安东尼穆松",
+   "abbrev": [],
+   "source_line": 3644
+  },
+  {
+   "en": "lateral gastrocnemius (LG)",
+   "zh": "外侧胫骨后肌",
+   "abbrev": [
+    "LG"
+   ],
+   "source_line": 3786
+  },
+  {
+   "en": "lateral hypothalamic area (LHA)",
+   "zh": "下丘脑外侧区",
+   "abbrev": [
+    "LHA"
+   ],
+   "source_line": 3792
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

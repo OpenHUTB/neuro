@@ -1,0 +1,352 @@
+{
+ "unit_id": "ch15_pre",
+ "entries": [
+  {
+   "en": "noradrenergic neurons (A1)",
+   "zh": "去甲肾上腺素能神经元",
+   "abbrev": [
+    "A1"
+   ],
+   "source_line": 4826
+  },
+  {
+   "en": "noradrenaline",
+   "zh": "去甲肾上腺素",
+   "abbrev": [],
+   "source_line": 4820
+  },
+  {
+   "en": "noradrenergic (NA)",
+   "zh": "去甲肾上腺素能",
+   "abbrev": [
+    "NA"
+   ],
+   "source_line": 4823
+  },
+  {
+   "en": "norepinephrine (NE)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NE"
+   ],
+   "source_line": 4829
+  },
+  {
+   "en": "norepinephrine transporter (NET)",
+   "zh": "去甲肾上腺素转运蛋白",
+   "abbrev": [
+    "NET"
+   ],
+   "source_line": 4832
+  },
+  {
+   "en": "Normetanephrine (NM)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NM"
+   ],
+   "source_line": 4835
+  },
+  {
+   "en": "Acetylcholine receptor (AChR)",
+   "zh": "乙酰胆碱受体",
+   "abbrev": [
+    "AChR"
+   ],
+   "source_line": 150
+  },
+  {
+   "en": "corticotropin-releasing hormone (CRH)",
+   "zh": "促肾上腺皮质激素释放激素",
+   "abbrev": [
+    "CRH"
+   ],
+   "source_line": 1504
+  },
+  {
+   "en": "Excitatory PostSynaptic Potential (EPSP)",
+   "zh": "兴奋性突触后电位",
+   "abbrev": [
+    "EPSP"
+   ],
+   "source_line": 2234
+  },
+  {
+   "en": "field excitatory postsynaptic potential (fEPSP)",
+   "zh": "兴奋性突触后电位场",
+   "abbrev": [
+    "fEPSP"
+   ],
+   "source_line": 2372
+  },
+  {
+   "en": "hyperpolarization-activated cyclic nucleotide-gated channel (HCN)",
+   "zh": "超极化激活环核苷酸门控阳离子通道",
+   "abbrev": [
+    "HCN"
+   ],
+   "source_line": 3169
+  },
+  {
+   "en": "inhibitory postsynaptic potential (IPSP)",
+   "zh": "抑制性突触后电位",
+   "abbrev": [
+    "IPSP"
+   ],
+   "source_line": 3290
+  },
+  {
+   "en": "llarge conductance voltage-and calcium-activated K+ (BK channels)",
+   "zh": "大电导钙激活钾离子通道",
+   "abbrev": [
+    "BK channels"
+   ],
+   "source_line": 3768
+  },
+  {
+   "en": "miniature Excitatory PostSynaptic Potential (mEPSP)",
+   "zh": "微兴奋性突触后电位",
+   "abbrev": [
+    "mEPSP"
+   ],
+   "source_line": 4424
+  },
+  {
+   "en": "potential postsynaptic",
+   "zh": "突触后电位",
+   "abbrev": [],
+   "source_line": 5656
+  },
+  {
+   "en": "Presynaptic terminal",
+   "zh": "突触前末梢",
+   "abbrev": [],
+   "source_line": 5698
+  },
+  {
+   "en": "-aminobutyric acid (GABA)",
+   "zh": "-氨基丁酸",
+   "abbrev": [
+    "GABA"
+   ],
+   "source_line": 73
+  },
+  {
+   "en": "GABAB",
+   "zh": "-氨基丁酸B型",
+   "abbrev": [],
+   "source_line": 76
+  },
+  {
+   "en": "% 起神经递质作用的一种胺，存在于外周和中枢神经系统的许多突触中，包括神经肌接头之中 acetylcholine (ACh)",
+   "zh": "乙酰胆碱",
+   "abbrev": [
+    "ACh"
+   ],
+   "source_line": 144
+  },
+  {
+   "en": "acetylcholinesterase (AChE)",
+   "zh": "乙酰胆碱酯酶",
+   "abbrev": [
+    "AChE"
+   ],
+   "source_line": 147
+  },
+  {
+   "en": "% 儿茶酚胺类神经递质，由去甲肾上腺素合成，也称epinephrine adrenaline, epinephrine",
+   "zh": "肾上腺素",
+   "abbrev": [],
+   "source_line": 224
+  },
+  {
+   "en": "% 当垂体前叶受到促肾上腺皮质激素释放激素的作用时释放的一种激素，可刺激肾上腺释放皮质醇 adrenocorticotropic hormone (ACTH)",
+   "zh": "促肾上腺皮质激素",
+   "abbrev": [
+    "ACTH"
+   ],
+   "source_line": 228
+  },
+  {
+   "en": "channelopathies",
+   "zh": "离子通道病",
+   "abbrev": [],
+   "source_line": 1166
+  },
+  {
+   "en": "cyclic nucleotide–gated channel",
+   "zh": "环核苷酸门控离子通道",
+   "abbrev": [],
+   "source_line": 1578
+  },
+  {
+   "en": "epithelial sodium channels (ENac)",
+   "zh": "上皮钠离子通道",
+   "abbrev": [
+    "ENac"
+   ],
+   "source_line": 2180
+  },
+  {
+   "en": "excitatory postsynaptic currents (EPSCs)",
+   "zh": "兴奋性突触后电流",
+   "abbrev": [
+    "EPSCs"
+   ],
+   "source_line": 2231
+  },
+  {
+   "en": "Fluorescent false neurotransmitter (FFN)",
+   "zh": "荧光假神经递质",
+   "abbrev": [
+    "FFN"
+   ],
+   "source_line": 2412
+  },
+  {
+   "en": "GABA transporter (GAT)",
+   "zh": "-氨基丁酸转运蛋白",
+   "abbrev": [
+    "GAT"
+   ],
+   "source_line": 2589
+  },
+  {
+   "en": "GABAergic",
+   "zh": "-氨基丁酸能",
+   "abbrev": [],
+   "source_line": 2592
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "glutamate-sensing fluorescent reporter (GluSnFR)",
+   "zh": "谷氨酸感应荧光受体",
+   "abbrev": [
+    "GluSnFR"
+   ],
+   "source_line": 2765
+  },
+  {
+   "en": "glutamatergic neurons",
+   "zh": "谷氨酸能神经元",
+   "abbrev": [],
+   "source_line": 2768
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "metabotropic glutamate receptor (mGluR)",
+   "zh": "代谢型谷氨酸受体",
+   "abbrev": [
+    "mGluR"
+   ],
+   "source_line": 4343
+  },
+  {
+   "en": "neurotransmitter sodium symporter (NSS)",
+   "zh": "神经递质钠转运体",
+   "abbrev": [
+    "NSS"
+   ],
+   "source_line": 4692
+  },
+  {
+   "en": "neural cell adhesion molecule (NCAM)",
+   "zh": "神经细胞粘附分子",
+   "abbrev": [
+    "NCAM"
+   ],
+   "source_line": 4712
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "neuropeptide receptor (npr)",
+   "zh": "神经肽受体",
+   "abbrev": [
+    "npr"
+   ],
+   "source_line": 4754
+  },
+  {
+   "en": "neuropilins",
+   "zh": "神经轴突指导分子",
+   "abbrev": [],
+   "source_line": 4763
+  },
+  {
+   "en": "Neuropeptide Y Receptor Type 2 (Npy2r)",
+   "zh": "神经肽Y受体2",
+   "abbrev": [
+    "Npy2r"
+   ],
+   "source_line": 4838
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

@@ -1,0 +1,59 @@
+478    Part IV / Perception
+Figure 20–6  Transmitter storage in the synaptic terminals of 
+primary nociceptive neurons in the dorsal spinal cord.
+A.  The terminal of a C fiber on the dendrite (D) of a dorsal horn 
+neuron has two classes of synaptic vesicles that contain differ­
+ent transmitters. Small electron-lucent vesicles contain gluta­
+mate, whereas large dense-cored vesicles store neuropeptides. 
+(Image reproduced, with permission, from H. J. Ralston III.)
+B. Glutamate and the peptide substance P (marked by large 
+and small gold particles, respectively) are scattered in the axo­
+plasm of a sensory neuron terminal in lamina II of the dorsal 
+horn. Dense core vesicles also store calcitonin gene–related 
+peptide (CGRP). (Reproduced, with permission, from De Biasi 
+and Rustioni 1990.)
+D
+A
+B
+Glutamate
+Substance P
+D
+D
+D
+Small clear vesicles 
+contain glutamate
+Large dense vesicles 
+contain substance P
+Dendrite
+C ﬁber 
+terminal
+Where do these chemicals come from, and what 
+exactly do they do? Histamine is released from mast 
+cells after tissue injury and activates polymodal noci­
+ceptors. The lipid anandamide, an endogenous can­
+nabinoid agonist, is released under conditions of 
+inflammation, activates the TRPV1 channel, and may 
+trigger pain associated with inflammation. ATP, ace­
+tylcholine, and serotonin are released from damaged 
+endothelial cells and platelets; they act indirectly to 
+sensitize nociceptors by triggering the release of chem­
+ical agents such as prostaglandins and bradykinin 
+from peripheral cells.
+Bradykinin is one of the most active pain-producing 
+agents. Its potency stems in part from the fact that it 
+directly activates Aδ and C nociceptors and increases 
+the synthesis and release of prostaglandins from 
+nearby cells. Prostaglandins are metabolites of ara­
+chidonic acid that are generated through the activity 
+of cyclooxygenase (COX) enzymes that cleave arachi­
+donic acid (Chapter 14). The COX-2 enzyme is pref­
+erentially induced under conditions of peripheral 
+inflammation, contributing to enhanced pain sensitiv­
+ity. The enzymatic pathways of prostaglandin synthesis 
+are targets of commonly used analgesic drugs. Aspirin 
+and other nonsteroidal anti-inflammatory analgesics, 
+such as ibuprofen and naproxen, are effective in con­
+trolling pain because they block the activity of the COX 
+enzymes, reducing prostaglandin synthesis.
+Activity of peripheral nociceptors can also produce 
+all of the cardinal signs of inflammation, including heat 

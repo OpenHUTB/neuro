@@ -1,0 +1,23 @@
+{"schema_version":"1.0","unit_id":"ch02_s003","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":187,"line_end":187,"original":"\\ref{box:2_1})","replacement":"\\ref{box:2_1}）",
+   "category":"标点误用","severity":"minor","rationale":"括号不配对：开括号为全角“（”（见“（文本框”），闭括号却用了半角“)”，应统一为全角“）”。","confidence":0.95,"basis":"中文标点体例（全角括号配对）"},
+  {"id":"g002","line_start":199,"line_end":199,"original":"碱基（也称为点突变）的变化分为 5 大类","replacement":"碱基的变化（也称为点突变）分为 5 大类",
+   "category":"语序不当","severity":"minor","rationale":"“也称为点突变”实际修饰的是“变化”（点突变即单个碱基的改变），现位置紧贴“碱基”，易被读成“碱基也叫点突变”，插入语应后移。","confidence":0.78,"basis":"英文原文 “a change in a single DNA base (also called a point mutation)” 的修饰关系"},
+  {"id":"g003","line_start":171,"line_end":171,"original":"或者他们是所谓的复合杂合子，即在他们的每条染色体上的相应基因中携带","replacement":"或者该个体是所谓的复合杂合子，即在其每条染色体上的相应基因中携带",
+   "category":"指代不明","severity":"minor","rationale":"本句主语是单数的“个体”，“他们/他们的”用复数人称代词指代单一个体，指代对象不明且不合书面语习惯，应改为“该个体/其”。","confidence":0.78,"basis":"上文主语“个体是突变等位基因的纯合子”为单数"},
+  {"id":"g004","line_start":179,"line_end":179,"original":"它就被称为显性负效应突变","replacement":"这种突变就被称为显性负效应突变",
+   "category":"指代不明","severity":"minor","rationale":"前一分句主语为“这种异常表达”，“它”若回指“异常表达”则与宾语“突变”搭配不当（表达不能被称为突变）；回指对象应为携带该异常表达的突变。","confidence":0.75,"basis":"英文 “it is called a dominant negative mutation” 中 it 指突变本身"},
+  {"id":"g005","line_start":222,"line_end":222,"original":"但父母双方都没有，称为","replacement":"但父母双方都没有这种突变，这称为",
+   "category":"成分残缺","severity":"minor","rationale":"“父母双方都没有”缺宾语，且“称为新生突变”前缺主语，形成悬空结构；补出“这种突变”和指代词“这”后语义完整。","confidence":0.7,"basis":"汉语句法完整性；英文 de novo mutation 定义为父母双方均无该突变"},
+  {"id":"g006","line_start":227,"line_end":227,"original":"随着2001年人类基因组测序和检测基因变异的高分辨率方法的不断提高","replacement":"随着2001年人类基因组测序的完成和检测基因变异的高分辨率方法的不断提高",
+   "category":"成分残缺","severity":"minor","rationale":"“随着……测序……的不断提高”把“测序”（事件）与“提高”（程度）并列，前者缺谓语性成分，与“随着”搭配不当；补“的完成”使两个并列成分各自完整。","confidence":0.8,"basis":"“随着A的完成和B的提高”并列结构要求成分对等"},
+  {"id":"g007","line_start":236,"line_end":236,"original":"这种关系接近一对一的关系","replacement":"这种关系接近一对一",
+   "category":"搭配不当","severity":"minor","rationale":"“关系……接近……关系”同一名词重复作宾语，行文累赘；“接近一对一”已完整表达程度。","confidence":0.72,"basis":"汉语避免同词重复作宾语"},
+  {"id":"g008","line_start":240,"line_end":240,"original":"具有增加风险或发挥保护作用的能力","replacement":"能够增加风险或发挥保护作用",
+   "category":"搭配不当","severity":"minor","rationale":"“具有……的能力”后接“增加风险”这类非能力性表述，动宾搭配生硬；“能够……”更合汉语习惯，且与“发挥保护作用”并列自然。","confidence":0.65,"basis":"现代汉语搭配习惯"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"1) 疑似重复段落（未出 patch，因需删行）：188–189 行与 190 行内容几乎完全重复（“虽然这些分类是有用的概括……风险增加 4 倍”出现两次），190 行还把两句并作一行，违反“每句一行”体例，建议由有改稿权限的环节删除 190 行或 188–189 行，并保留 \textit{载脂蛋白E} 的中文写法（190 行的“APOE基因”为英文缩写，不合“尽量不用英文缩写”的约定）。2) 术语类仅记录、不擅自改：202 行“无声突变”疑为 silent mutation 的直译，领域通行译名为“沉默突变/同义突变”；209 行“三重核苷酸”疑为 triplet 的误译，通行作“三联体（密码子）”；212 行“剪切位点”、214 行“框移突变/阅读框架”与 glossary_hits 中登记的译名一致，属全书统一问题，交由术语 agent 处理。3) 233 行“综合症”符合 CHANGELOG 决策（综合征→综合症），未改动。4) 234 行“足以赋予表现型”、239 行“是指……但并不是完全的因果关系”搭配略生硬，但改动需重写句式，按“不确定宁可不提”未列入 patch。"
+}

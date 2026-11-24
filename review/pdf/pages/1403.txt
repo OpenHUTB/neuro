@@ -1,0 +1,82 @@
+1358    Part VIII / Learning, Memory, Language and Cognition
+A  An engram can be labeled with a light-sensitive switch
+B  A memory can be recalled when the engram is activated by light
+Environment 1
+Environment 2
+Environment 1
+Shock
+Doxycycline
+Doxycycline
+No doxycycline
+1  Fear memory encoding
+2  Fear memory reactivation
+ChR2-EYFP
+TRE
+ChR2-EYFP
+Ca2+
+CaMK
+c-Fos
+tTA
+tTA
+tTA
+TRE
+1
+2
+3
+ChR2-EYFP allows identiﬁcation 
+and reactivation of a memory
+4
+tTA
+P
+P
+CREB
+CRE
+c-Fos
+Remove
+doxycycline
+c-Fos
+Doxycycline prevents expression
+Light off
+Light on
+Light off
+Light on
+Habituation
+Conditioning
+Freezing (%)
+After fear
+conditioning
+Before fear
+conditioning
+0
+10
+20
+30
+suggest that reactivation of the specific cell assembly 
+pattern that occurred during encoding is both neces­
+sary and sufficient for memory retrieval.
+Perhaps the most direct test of the ensemble model 
+is the creation of a false memory. Tonegawa and col­
+leagues expressed channelrhodopsin in cells that were 
+active during exploration of a novel environment 
+(context A), except that no shock was delivered this 
+time. At a later time, the labeled cells were reactivated 
+using light stimulation as the mice explored a second 
+novel environment (context B), this time in combina­
+tion with an electric shock. When the animals were 
+returned to the neutral context A, they froze, although 
+they had never been shocked in this environment. 
+This result indicates that the reactivation of the origi­
+nal engram of context A when paired with an aversive 
+experience in context B is able to create a false memory, 
+causing the animals to fear context A. Thus, it is pos­
+sible to modify the behavioral significance of a neural 
+representation (a pattern of neural firing in response to 
+a given stimulus) by pairing the assembly with a new 
+experience unrelated to the original experience.
+Different Aspects of Explicit Memory 
+Are Processed in Different Subregions 
+of the Hippocampus
+Explicit memory stores knowledge of facts (semantic 
+memory), places (spatial memory), other individuals 
+(social memory), and events (episodic memory). As dis­
+cussed above, successful storage and recall of explicit 

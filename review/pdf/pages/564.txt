@@ -1,0 +1,100 @@
+Chapter 21 / The Constructive Nature of Visual Processing    519
+  7.  The different channels enter V1 at different layers, 
+although primarily they enter at the major input 
+layers 4 and 6. The visual input is recombined to 
+extract new sets of features. These include tuning 
+for orientation, motion, and object depth (obtained 
+by combining left- and right-eye inputs).
+  8.  V1 neurons sharing basic properties such as spa­
+tial location or orientation preference form col­
+umns extending vertically from the pia to the 
+white matter.
+  9.  V1 neurons also form systematic horizontal maps 
+of their response properties over cortex. The tun­
+ing for location forms a smooth “visuotopic” map 
+of visual space, which changes gradually with 
+distance, and is most finely resolved at the fovea, 
+growing progressively coarser toward the periph­
+ery. Superimposed on the spatial map are locally 
+smooth maps of orientation preference and left- 
+versus right-eye preference, with interspersed 
+columns that preferentially process color. These 
+visual response features cycle over relatively 
+short cortical distances, in effect completing one 
+full cycle over each partial shift of the spatial 
+map. Thus, V1 circuits effectively analyze each 
+visual location, in parallel, for the full set of V1 
+visual features.
+10.  Neural processing in V1 reflects its architecture, 
+with local vertical processing along columns and 
+lateral processing across columns. In addition, 
+there is long-range processing that spans multi­
+ple columns.
+11.  The output of V1 feeds into progressively higher 
+visual areas comprising more than 30 centers dis­
+tributed along the dorsal and ventral pathways. 
+The connectivity is reciprocal, with higher loci 
+sending dense feedback targeting lower areas 
+including the LGN.
+12.  A useful measure of visual processing is pro­
+vided by changes in neuronal “receptive fields” 
+along the visual pathway. The receptive field is 
+the region of visual space from which the neu­
+ron receives input; it is further characterized by 
+the neuron’s optimal visual stimulus. Receptive 
+fields grow larger and more complex at succes­
+sive stages along the visual pathway. Their opti­
+mal stimuli also increase in complexity from 
+simple pixel-like dots for photoreceptors, to ori­
+ented lines for V1, to faces in higher face-selective 
+centers of the ventral pathway.
+13.  Looking forward, one of the most important 
+unsolved questions is the interaction between 
+feedforward visual processing through pro­
+gressively “higher” neural computations and 
+feedback mediated via the dense plexus of con­
+nections from higher to lower levels. Under­
+standing this interaction may be the key to 
+understanding how the brain effortlessly forms 
+complex visual percepts.
+ Charles D. Gilbert
+  Aniruddha Das 
+Selected Reading
+Hubel DH, Wiesel TN. 1962. Receptive fields, binocular 
+interaction and functional architecture in the cat’s visual 
+cortex. J Physiol 160:106–154.
+Hubel DH, Wiesel TN. 1977. Functional architecture of 
+macaque monkey visual cortex. Proc R Soc Lond B Biol 
+Sci 198:1–59.
+Hubener M, Shohan D, Grinvald A, Bonhoeffer T. 1997. Spa­
+tial relationships among three columnar systems in cat 
+area 17. J Neurosci 17:9270–9284.
+Isaacson JS, Scanziani M. 2011. How inhibition shapes corti­
+cal activity. Neuron 72:231–243.
+Nassi JJ, Callaway EM. 2009. Parallel processing strategies of 
+the primate visual system. Nat Rev Neurosci 10:360–372.
+Orban GA, Van Essen D, Vanduffel W. 2004. Comparative 
+mapping of higher visual areas in monkeys and humans. 
+Trends Cogn Sci 8:315–324.
+Stryker MP. 2014. A neural circuit that controls cortical state, 
+plasticity, and the gain of sensory responses in mouse. 
+Cold Spring Harb Symp Quant Biol 79:1–9.
+Tsao DY, Moeller S, Freiwald WA. 2008. Comparing face 
+patch systems in macaques and humans. Proc Natl Acad 
+Sci U S A 105:19514–19519.
+VanEssen DC, Anderson CH, Felleman DJ. 1992. Information 
+processing in the primate visual system: an integrated 
+systems perspective. Science 255:419–423.
+Wertheimer M. 1938. Laws of Organization in Perceptual Forms. 
+London: Harcourt, Brace & Jovanovitch.
+Wiesel TN, Hubel DH. 1966. Spatial and chromatic interac­
+tions in the lateral geniculate body of the rhesus monkey. 
+J Neurophysiol 29:1115–1156.
+References
+Blasdel GG, Lund JS. 1983. Termination of afferent axons in 
+macaque striate cortex. J Neurosci 3:1389–1413.
+Callaway EM. 1998. Local circuits in primary visual cortex of 
+the macaque monkey. Annu Rev Neurosci 21:47–74.
+Field DJ, Hayes A, Hess RF. 1993. Contour integration by the 
+human visual system: evidence for a local “association 
+field.” Vision Res 33:173–193.

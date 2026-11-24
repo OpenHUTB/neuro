@@ -1,0 +1,78 @@
+1460    Part IX / Diseases of the Nervous System
+Figure 58–10  Focal and generalized onset seizures propa­
+gate via several pathways. (Adapted, with permission, from 
+Lothman 1993b.)
+A. Focal onset seizures can spread locally from a focus via 
+intrahemispheric fibers (1) and more remotely to homotopic 
+contralateral cortex (2) and subcortical centers (3). The second­
+ary generalization of a focal onset seizure spreads to subcorti­
+cal centers via projections to the thalamus (4). Widespread 
+thalamocortical interconnections then contribute to rapid activa­
+tion of both hemispheres.
+B. In a generalized onset seizure, such as a typical absence sei­
+zure, interconnections between the thalamus and cortex are a 
+major route of seizure propagation.
+of seizures, as demonstrated by patients who have 
+seizures only while sleeping (nocturnal epilepsy) or 
+during their menstrual period (catamenial epilepsy). 
+If we could develop continuous monitoring methods 
+to predict the timing of seizure generation (Box 58–2), 
+acute intervention to deliver a drug or change neural 
+activity patterns to prevent seizures might become 
+a therapeutic option. However, EEG studies reveal 
+great variability between patients in pre-ictal patterns. 
+Continuous chronic stimulation of neural circuits is 
+another method of modifying the excitability of epilep­
+tic circuits. As an example of this approach, implanted 
+vagal nerve stimulators have been modestly successful 
+in treating pharmaco-resistant epilepsy that does not 
+respond to other treatments.
+The Spread of Seizure Activity Involves Normal 
+Cortical Circuitry
+If activity in the seizure focus is sufficiently intense, 
+the electrical activity begins to spread to other brain 
+regions. Spread of seizure activity from a focus gener­
+ally follows the same axonal pathways as does normal 
+cortical activity. Thus, thalamocortical, subcortical, 
+and transcallosal pathways can all become involved in 
+seizure spread. Seizure activity can propagate from a 
+seizure focus to other areas of the same hemisphere or 
+across the corpus callosum to involve the contralateral 
+hemisphere (Figure 58–10). Once both hemispheres 
+become involved, a focal onset seizure has become sec­
+ondarily generalized. At this point, the patient gener­
+ally experiences loss of consciousness. The spread of a 
+partial seizure usually occurs rapidly over a few sec­
+onds, but can also evolve over many minutes. Rapid 
+generalization is more likely if a focal onset seizure 
+begins in the neocortex than if it begins in the limbic 
+system (in particular, the hippocampus and amygdala).
+An interesting unanswered question is what ter­
+minates a seizure. Remarkably, few mechanisms for 
+the self-limiting return to the interictal state have been 
+defined with certainty. One definite conclusion at this 
+point is that termination is not due to cellular metabolic 
+exhaustion, because under severe conditions clinical 
+seizures may continue for hours (see below). During 
+the initial 30 seconds or so of a focal onset seizure that 
+secondarily generalizes, neurons in the involved areas 
+undergo prolonged depolarization and fire continu­
+ously (due to loss of the afterhyperpolarization that 
+normally follows a paroxysmal depolarizing shift). As 
+the seizure evolves, the neurons begin to repolarize 
+and the afterhyperpolarization reappears. The cycles 
+of depolarization and repolarization correspond to the 
+clonic phase of the seizure (Figure 58–7A).
+Spread
+Seizure
+focus
+1
+2
+3
+A  Focal seizure
+B  Primary generalized seizure
+Secondary generalization
+Thalamus
+4
+Seizure
+focus

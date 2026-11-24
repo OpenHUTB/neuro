@@ -1,0 +1,102 @@
+Chapter 35 / The Control of Gaze    867
+Figure 35–6  Saccadic and smooth-pursuit eye move­
+ments. Eye position, target position, and eye velocity are 
+plotted against time.
+A. The human saccade. At the beginning of the plot, the eye is 
+on the target (the traces representing eye and target positions 
+are superimposed). Suddenly, the target jumps to the right, and 
+within 200 ms, the eye moves to bring the target back to the 
+fovea. Note the smooth, symmetric velocity profile. Because 
+eye movements are rotations of the eye in the orbit, they are 
+described by the angle of rotation. Similarly, objects in the visual 
+field are described by the angle of arc they subtend at the eye. 
+Viewed at arm’s length, a thumb subtends an angle of approxi­
+mately 1°. A saccade from one edge of the thumb to the other 
+therefore traverses 1° of arc. (Abbreviations: L, left; R, right.)
+B. Human smooth pursuit. In this example, the subject is asked 
+to make a saccade to a target that jumps away from the center 
+of gaze and then slowly moves back to center. The first 
+movement seen in the position and velocity traces is a smooth-
+pursuit movement in the same direction as the target move­
+ment. The eye briefly moves away from the target before a 
+saccade is initiated because the latency of the pursuit system 
+is shorter than that of the saccade system. The smooth-pursuit 
+system is activated by the target moving back toward the 
+center of gaze, the saccade adjusts the eye’s position to catch 
+the target, and thereafter, smooth pursuit keeps the eye on 
+the target. The recording of saccade velocity is clipped so that 
+the movement can be shown on the scale of the pursuit move­
+ment, an order of magnitude slower than the saccade.
+Saccade
+Smooth 
+pursuit
+R
+L
+Eye and 
+target
+position
+Eye and 
+target
+position
+Eye
+velocity
+600°/s
+200 ms
+20°
+–20
+20
+200 ms
+Eye 
+velocity
+°/s
+Eye position
+Target position
+Target moving
+0
+A  Saccade
+B  Smooth pursuit
+10°
+the amplitude and direction of saccades but not their 
+speed, although fatigue, drugs, or pathological states 
+can slow saccades.
+Ordinarily, there is no time for visual feedback to 
+modify the course of a saccade as it is being made; instead, 
+corrections to the direction and/or amplitude of move­
+ment are made over the course of successive saccades. 
+Accurate saccades can be made not only to visual targets 
+but also to sounds, tactile stimuli, memories of locations 
+in space, and even verbal commands (eg, “look left”).
+When a saccade is made, the activity of neurons 
+in higher brain centers that control gaze specify only 
+a desired change in eye position (eg, 20° to the right 
+of current gaze, usually based on a target location in 
+the visual field). For the eye movement to be made, 
+this location signal must be transformed into signals 
+for the eye muscles that execute the desired velocity 
+and change in eye position. We can illustrate how the 
+gaze system generates eye movements by considering 
+the activity of an oculomotor neuron during a saccade 
+(Figure 35–7A). To move the eye quickly to a new posi­
+tion in the orbit and keep it there, two passive forces 
+must be overcome: the elastic force of the orbital tis­
+sues, which tends to restore the eye to a central posi­
+tion, and a velocity-dependent viscous force that 
+opposes rapid movement. Thus, the motor signal for 
+an eye movement must include both a position com­
+ponent to counter the elastic force and a velocity com­
+ponent to overcome orbital viscosity and move the eye 
+quickly to the new position.
+This eye position and velocity information are 
+coded by the discharge frequencies of oculomotor neu­
+rons. When a saccade is made, the firing rate of a neu­
+ron rises rapidly as eye velocity increases; this is called 
+the saccadic pulse (Figure 35–7B). The frequency of this 
+pulse determines the speed of the saccade, whereas the 
+length of the pulse controls the duration of the saccade 
+and thus its amplitude. When the saccade is completed 
+and the eye has reached its goal, there must be a new 
+level of tonic input to the eye muscles that is appropri­
+ate for the elastic restoring force at that orbital position. 
+This difference in the tonic firing rate between before 
+and after the saccade is called the saccadic step (Figure 
+35–7B). If the size of the step is not properly matched to 

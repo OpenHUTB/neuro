@@ -1,0 +1,81 @@
+700    Part IV / Perception
+Figure 29–16  (Right) Expression of T1R and T2R receptors 
+on the tongue. Sections of mouse or rat tongue were hybrid­
+ized to probes that label T1R or T2R mRNAs to detect their 
+sites of expression in taste cells.
+A. The T1R3 receptor is expressed in taste cells of all three 
+types of papillae. However, T1R1 is found mostly in fungiform 
+papillae, whereas T1R2 is located predominantly in circumval­
+late (and foliate) papillae. Overlap between sites of expression 
+appears as yellow cells in the micrographs at the top. The T1R1-
+T1R3 umami receptor is more frequently found in fungiform 
+papillae, whereas the T1R2-T1R3 sweet receptor is more fre­
+quently found in circumvallate and foliate papillae. (Reproduced, 
+with permission, from Nelson et al. 2001.)
+B. A taste cell that detects bitter tastants can express several 
+variants of T2R receptors. Here, probes for T2R3 and T2R7 
+labeled the same taste cells in circumvallate papillae. (Repro­
+duced, with permission, from Adler et al. 2000.)
+C. The T1R and T2R receptors are expressed in different taste 
+cells. Taste cells labeled by a T1R3 probe or mixed T1R probes 
+(green) did not overlap with cells labeled by a mixture of T2R 
+probes (red). (Reproduced, with permission, from Nelson et al. 
+2001.)
+Circumvallate                                    
+A
+B
+C
+Fungiform
+Circumvallate
+Circumvallate
+Foliate
+T1R1
+T2R7
+T2R3
+T1R2
+T1R3
+T1R1 T1R2 T1R3 T2R
+T1R3 T2R
+T1R3
+complex can interact with all l-amino acids (Figure 
+29–15B), but in humans it is preferentially activated 
+by glutamate. Purine nucleotides, such as inosine 
+5′-monophosphate (IMP), are often added to mono­
+sodium glutamate to enhance its pleasurable umami 
+taste. Interestingly, in vitro studies demonstrated that 
+IMP potentiates the responsiveness of T1R1/T1R3 to 
+l-amino acids, acting as a strong positive allosteric 
+modulator of the receptor (Figure 29–15B).
+Taste cells with both T1R1 and T1R3 are concen­
+trated in fungiform papillae (Figure 29–16A). Studies 
+in genetically engineered mice in which individual 
+T1R genes have been deleted indicate that the T1R1/
+T1R3 complex is solely responsible for umami taste, 
+whereas T1R2/T1R3 is solely responsible for sweet 
+taste. As expected, a genetic knockout of T1R1 selec­
+tively abolishes umami taste, a knockout of T1R2 spe­
+cifically abolishes sweet taste, while a knockout of 
+T1R3 eliminates both sweet and umami taste (exactly 
+as predicted, given that it is a common subunit of both 
+the umami and sweet taste receptors).
+Sweet and umami receptors differ significantly 
+among different species. Most interestingly, different 
+T1R subunits have been lost in some species, likely 
+reflecting their evolutionary niche and diet. For exam­
+ple, the giant panda, which feeds almost exclusively 
+on a bamboo diet, lacks a functional umami receptor. 
+On the other hand, domestic cats, tigers, and cheetahs 
+do not have a functional sweet receptor, whereas vam­
+pire bats that feed on a blood diet have mutations that 
+have eliminated both sweet and umami functional 
+receptors.
+Bitter Taste Receptor
+Bitter taste is thought to have evolved as an aversive 
+signal of toxic molecules. Bitter taste sensation is elic­
+ited by a variety of compounds, including caffeine, 
+nicotine, alkaloids, and denatonium, the most bitter-
+tasting chemical known (this compound is sometimes 
+added to toxic products that are odorless and tasteless 
+to prevent their ingestion).
+Bitter tastants are detected by a family of 
+approximately 30 G protein–coupled receptors called 

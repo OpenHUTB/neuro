@@ -1,0 +1,102 @@
+Chapter 58 / Seizures and Epilepsy    1467
+The area most sensitive to damage is the hippocam­
+pus, providing further support for the excitotoxicity 
+hypothesis and the critical role of the hippocampus in 
+learning and memory.
+The Factors Leading to Development of 
+Epilepsy Are Poorly Understood
+A single seizure does not warrant a diagnosis of 
+epilepsy. Normal people can have a seizure under 
+extenuating circumstances such as after drug inges­
+tion or extreme sleep deprivation. Clinicians look 
+for possible causes of seizures in such patients but 
+usually do not begin treatment with anticonvulsants 
+following a single seizure. Unfortunately, our under­
+standing of what factors contribute to susceptibility 
+to epilepsy is still rudimentary. However, progress 
+on this front is increasing rapidly with the advent 
+of experimental mutagenesis in animal models and 
+clinical neurogenetics in patients including whole-
+exome sequencing.
+Some forms of epilepsy have long been consid­
+ered to result in part from a genetic predisposition. 
+For example, infants with febrile seizures often have a 
+family history of similar seizures. The role of genetics 
+in epilepsy is supported by the existence of familial 
+epileptic syndromes in humans as well as seizure-
+prone animal models with such exotic names as Papio 
+papio (a baboon with photosensitive seizures), audio­
+genic mice (in which loud sounds induce seizures), 
+and spontaneous single-locus mutations such as reeler 
+and totterer mice (names alluding to the clinical mani­
+festations of cerebellar mutations in these animals). 
+Even with a genetic predisposition or a structural 
+lesion, the evolution of the epileptic phenotype often 
+involves maladaptive changes in brain structure and 
+function.
+Mutations in Ion Channels Are Among the 
+Genetic Causes of Epilepsy
+Recent studies have provided a wealth of new infor­
+mation concerning the molecular genetics of epilepsy. 
+At present, more than 120 genes have been linked to 
+an epileptic phenotype; approximately half of these 
+were discovered in humans and the others in animals, 
+mostly mice. The affected proteins include ion channel 
+subunits, proteins involved in synaptic transmission 
+such as transporters, vesicle proteins, synaptic recep­
+tors, and molecules involved in Ca2+ signaling. For 
+example, seizures in the totterer mutant mouse are due 
+to a spontaneous mutation in the gene that encodes the 
+CaV2.1 or α1A-subunit of the P/Q-type voltage-gated 
+Ca2+ channel. That a mutation in these classes of pro­
+teins can cause epilepsy is perhaps not unexpected 
+given the dependence of seizures on synaptic trans­
+mission and neuronal excitability.
+Some of the other genes linked to epilepsy in 
+mice have been more surprising, such as the genes 
+for centromere BP-B, a DNA binding protein, and the 
+sodium/hydrogen exchanger, which is affected in the 
+slow-wave epilepsy mouse. A wide variety of human 
+genes cause neurological disorders, of which epilepsy 
+is only one manifestation. For example, Rett syn­
+drome, a disease associated with intellectual disability, 
+autism, and seizures, is caused by mutations in MECP2 
+(methyl-CpG-binding protein-2), a regulator of gene 
+transcription. Although the exact links are not known, 
+it is clear that mutations in many different genes may 
+result in epilepsy.
+In most cases, genetic epilepsy syndromes in 
+humans have complex rather than simple (Mende­
+lian) inheritance patterns, suggesting the involvement 
+of many, rather than single, genes. Nevertheless, a 
+number of monogenic epilepsies have been identified 
+in studies of families with epilepsy. Ortrud Steinlein 
+and colleagues reported in 1995 that a mutation in 
+the α4-subunit of the nicotinic acetylcholine receptor-
+channel is responsible for autosomal dominant noctur­
+nal frontal lobe epilepsy (ADNFLE), the first example 
+of an autosomal gene defect in human epilepsy. Subse­
+quently, other voltage- and ligand-gated channel pro­
+teins have been identified as critical genes for epilepsy. 
+Mutations in ion channel genes (channelopathies) con­
+stitute a major cause of known monogenic epilepsies 
+(Figure 58–15). Many more genes are being discovered 
+by clinical exome analysis for de novo mutations. The 
+large number of genes for K+ channels and the criti­
+cal role of these channels in balancing excitation and 
+inhibition are important reasons for the expanding epi­
+lepsy genome.
+In voltage-gated channels, mutations largely 
+involve the main pore-forming subunit(s), but there are 
+also examples of epilepsy-causing mutations in regu­
+latory subunits. When examined in vitro, the mutant 
+channel proteins are most commonly associated with 
+either reductions in the expression of the channel on 
+the surface of the plasma membrane (due to reduced 
+targeting to the membrane or premature degradation) 
+or altered kinetics of the channels. It is straightforward 
+to consider how changes in ion channel gating might 
+affect the excitability of neurons and their synchroni­
+zation during seizure generation. However, ion chan­
+nel mutations may also affect neuronal development 
+and thus exert their epileptogenic effects through a 

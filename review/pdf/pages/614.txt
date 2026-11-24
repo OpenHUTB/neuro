@@ -1,0 +1,69 @@
+Chapter 24 / High-Level Visual Processing: From Vision to Cognition     569
+Figure 24–5  Neurons in the anterior portion of the inferior 
+temporal cortex that respond to complex visual stimuli are 
+organized into columns. (Reproduced, with permission, from 
+Tanaka 2003. Copyright © 2003 Oxford University Press.)
+A. Optical images of the surface of the anterior inferior tempo­
+ral cortex illustrate regions selectively activated by the objects 
+shown at the right.
+B. Neurons of the inferior temporal cortex are organized in func­
+tionally specialized columns that extend from the surface of the 
+cortex. According to this model, each column includes neurons 
+that respond to a specific visually complex object. Columns of 
+neurons that represent variations of an object, such as different 
+faces or different fire extinguishers, constitute a hypercolumn.
+facial expressions. It seems likely that such cells con­
+tribute directly to face recognition.
+In initial relays in the cortical visual system, neu­
+rons that respond to the same stimulus features, such 
+as orientation or direction of motion, but from differ­
+ent parts of the visual field are organized in columns. 
+Cells within the inferior temporal cortex are simi­
+larly organized. Columns of neurons representing the 
+same or similar stimulus properties commonly extend 
+throughout the cortical thickness and over a range 
+of approximately 400 μm. The columns are arranged 
+such that different stimuli that possess some similar 
+features are represented in partially overlapping col­
+umns (Figure 24–5). Thus, one stimulus can activate 
+multiple columns. Horizontal connections can span 
+many millimeters and may facilitate the formation of 
+distributed networks for encoding objects.
+The Primate Brain Contains Dedicated Systems for 
+Face Processing
+Prosopagnosia often occurs in the absence of any other 
+form of agnosia. Such a highly specific perceptual defi­
+cit could be explained by focal lesions of face-selective 
+neurons located in exclusive clusters. This idea was 
+strengthened by the discovery of face-selective regions 
+in the human brain by Nancy Kanwisher and col­
+leagues using functional magnetic resonance imaging 
+(fMRI) and by Gregory McCarthy and colleagues using 
+direct electrophysiological recordings from the surface 
+of the human brain. Kanwisher and colleagues found 
+that during the presentation of pictures of faces and 
+other objects one area in the human temporal lobe, the 
+fusiform face area, responded significantly more dur­
+ing the presentation of faces compared to other objects.
+Subsequently, several more face-selective areas 
+were found, primarily in temporal but also in pre­
+frontal cortex. Early studies of these areas provided 
+circumstantial evidence for clustering of face-selective 
+neurons. In later studies, Doris Tsao, Winrich Freiwald, 
+and colleagues directly demonstrated such clustering 
+and showed that face processing might be performed 
+by a dedicated face-processing network spanning from 
+the posterior part of inferior temporal cortex to prefron­
+tal cortex. Using fMRI, they found six areas in tempo­
+ral cortex and three in prefrontal cortex of the macaque 
+monkey that responded more selectively to faces than 
+to other objects. These areas, called face patches, are 
+found at highly consistent locations across individuals 
+and thus are named based on their location. Each face 
+patch is a few millimeters in diameter and thus differs 
+organizationally from the inferior temporal col­
+umns. Intracellular recordings from the face patches 
+1 mm
+10 deg
+A
+B

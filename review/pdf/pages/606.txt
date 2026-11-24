@@ -1,0 +1,67 @@
+Figure 23–14  Perceptual learning. Perceptual learning is a 
+form of implicit learning. With practice, one can learn to dis­
+criminate smaller differences in orientation, position, depth, and 
+direction of movement of objects.
+A. The improvement is seen as a reduction in the amount of 
+change required to reliably detect a tilted line or one posi­
+tioned to the left or right of a nearly collinear line (vernier 
+task). Perceptual learning is highly specific, so that training 
+on a three-line bisection task leads to substantial improve­
+ment in that task (left pair of bars in the bar graph) without 
+affecting performance on the vernier discrimination task 
+(central pair of bars). However, training specifically on vernier 
+discrimination does enhance performance on that task (right 
+pair of bars).
+B. Subjects can detect collinear line segments embedded in a 
+random background more easily as the number of collinear seg­
+ments is increased. The responses of neurons in V1 grow cor­
+respondingly stronger with the increase in the number of line 
+segments. After practice, a line with fewer segments stands 
+out more easily, and with this improvement, the responses in 
+V1 also increase. (Reproduced, with permission, from Crist, Li, 
+and Gilbert 2001; Li, Piech, and Gilbert 2008.)
+5
+4
+3
+2
+1
+0
+Before 
+training
+After 
+training
+0.5
+0.6
+0.7
+0.8
+0.9
+1.0
+1
+9
+7
+5
+3
+Number of collinear lines
+Perceived saliency 
+Neuronal tuning
+Perceived saliency 
+Neuronal tuning 
+Three-line bisection task
+Contour detection task
+Orientation discrimination
+Vernier task
+Threshold (min. of arc)
+Contour detection probability
+Wk 1–2
+Wk 3–4
+Training
+Task
+Task
+Task
+Performance
+5 collinear 
+lines
+9 collinear 
+lines
+A  Perceptual learning is task-speciﬁc
+B  Neuronal responsiveness changes during training

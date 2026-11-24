@@ -1,0 +1,100 @@
+540    Part IV / Perception
+depends on the point of recombination. In tritanopes, 
+the loss of S-cone function arises from mutations in the 
+S-pigment gene.
+Rod and Cone Circuits Merge in the Inner Retina
+For vision under low-light conditions, the mammalian 
+retina has an ON bipolar cell that is exclusively con­
+nected to rods (see Figure 22–3B). By collecting inputs 
+from up to 50 rods, this rod bipolar cell can pool the 
+effects of dispersed single-photon absorptions in a 
+small patch of retina. There is no corresponding OFF 
+bipolar cell dedicated to rods.
+Unlike all other bipolar cells, the rod bipolar cell 
+does not contact ganglion cells directly but instead 
+excites a dedicated neuron, the AII amacrine cell. This 
+amacrine cell receives inputs from several rod bipolar 
+cells and conveys its output to cone bipolar cells. It 
+provides excitatory signals to ON bipolar cells through 
+gap junctions as well as glycinergic inhibitory signals 
+to OFF bipolar cells. These cone bipolar cells in turn 
+excite ON and OFF ganglion cells, as described earlier. 
+Thus, the rod signal is fed into the cone system after 
+a detour that produces the appropriate signal polari­
+ties for the ON and OFF pathways. The purpose of the 
+added interneurons may be to allow greater pooling of 
+rod signals than of cone signals.
+Rod signals also enter the cone system through 
+two other pathways. Rods can drive neighboring 
+cones directly through electrical junctions, and they 
+make connections with an OFF bipolar cell that ser­
+vices primarily cones. Once the rod signal has reached 
+the cone bipolars through these pathways, it can take 
+advantage of the same intricate circuitry of the inner 
+retina. Thus, the rod system of the mammalian retina 
+may have been an evolutionary afterthought added to 
+the cone circuits.
+The Retina’s Sensitivity Adapts to Changes in 
+Illumination
+Vision operates under many different lighting condi­
+tions. The intensity of the light coming from an object 
+depends on the intensity of the ambient illumination 
+and the fraction of this light reflected by the object’s 
+surface, called the reflectance. The range of intensities 
+encountered in a day is enormous, with variation span­
+ning 10 orders of magnitude, but most of this variation 
+is useless for the purpose of guiding behavior.
+The illumination intensity varies by about nine 
+orders of magnitude, mostly because our planet turns 
+about its axis once a day, while the object reflectance 
+varies much less, by about one order of magnitude 
+in a typical scene. But this reflectance is the interest­
+ing quantity for vision, for it characterizes objects and 
+distinguishes them from the background. In fact, our 
+visual system is remarkably good at calculating sur­
+face reflectances independently of ambient illumina­
+tion (Figure 22–18).
+With an overall increase in ambient illumination, 
+all points in the visual scene become brighter by the 
+same factor. If the eye could simply reduce its sensi­
+tivity by that same factor, the neural representation of 
+the image would remain unchanged at the level of the 
+ganglion cells and could be processed by the rest of the 
+brain in the same way as before the change in illumina­
+tion. Moreover, the retinal ganglion cells would only 
+need to encode the 10-fold range of image intensities 
+owing to the different object reflectances, instead of the 
+10-billion-fold range that includes variations in ambi­
+ent illumination. Some of this adjustment in sensitivity 
+is performed by the pupil, which contracts in bright 
+light, reducing retinal illumination by up to a factor of 
+10. In addition, the retina itself performs an automatic 
+gain control, called light adaptation, that approaches the 
+ideal normalization we have imagined here.
+Light Adaptation Is Apparent in Retinal Processing 
+and Visual Perception
+When flashes of light of different intensity are pre­
+sented with a constant background illumination, the 
+responses of a retinal ganglion cell fit a sigmoidal 
+curve (Figure 22–19A). The weakest flashes elicit no 
+response, a graded increase in flash intensity elicits 
+graded responses, and the brightest flashes elicit satu­
+ration. When the background illumination is increased, 
+the response curve maintains the same shape but is 
+shifted to higher flash intensities. Compensating for 
+the increase in background illumination, the ganglion 
+cell is now less sensitive to light variations: In the pres­
+ence of a higher background, a larger change is needed 
+to cause the same response. This lateral shifting of the 
+stimulus–response relationship is a hallmark of light 
+adaptation in the retina.
+The consequences of this gain change for human 
+visual perception are readily apparent in psychophysi­
+cal experiments. When human subjects are asked to 
+detect a flash in a background field of constant illu­
+mination, detection on a brighter background neces­
+sitates a brighter flash (Figure 22–19B). Under the ideal 
+gain-control mechanism discussed earlier, two stimuli 
+would produce the same response if they caused the 
+same fractional change from the background inten­
+sity. In that case, the threshold flash intensity should 

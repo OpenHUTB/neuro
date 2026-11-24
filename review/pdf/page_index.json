@@ -1,0 +1,390 @@
+{
+ "source_pdf": "D:\\codes\\priciples_of_neural_science\\neuro_神经科学原理（第六版）Principles of Neural Science, Sixth Edition.pdf",
+ "chapters": {
+  "chap01": {
+   "first_page": 52,
+   "last_page": 70,
+   "toc_title": "1 大脑和行为",
+   "verified": true
+  },
+  "chap02": {
+   "first_page": 71,
+   "last_page": 100,
+   "toc_title": "2 基因和行为",
+   "verified": true
+  },
+  "chap03": {
+   "first_page": 101,
+   "last_page": 117,
+   "toc_title": "3 神经细胞、神经回路和行为",
+   "verified": true
+  },
+  "chap04": {
+   "first_page": 118,
+   "last_page": 141,
+   "toc_title": "4 神经回路介导行为的神经解剖学基础",
+   "verified": true
+  },
+  "chap05": {
+   "first_page": 142,
+   "last_page": 155,
+   "toc_title": "5 调节行为的神经回路的计算基础",
+   "verified": true
+  },
+  "chap06": {
+   "first_page": 156,
+   "last_page": 177,
+   "toc_title": "6 成像和行为",
+   "verified": true
+  },
+  "chap07": {
+   "first_page": 178,
+   "last_page": 209,
+   "toc_title": "7 神经系统的细胞",
+   "verified": true
+  },
+  "chap08": {
+   "first_page": 210,
+   "last_page": 234,
+   "toc_title": "8 离子通道",
+   "verified": true
+  },
+  "chap09": {
+   "first_page": 235,
+   "last_page": 255,
+   "toc_title": "9 膜电位和神经元的被动电特性",
+   "verified": true
+  },
+  "chap10": {
+   "first_page": 256,
+   "last_page": 285,
+   "toc_title": "10 传播信号：动作电位",
+   "verified": true
+  },
+  "chap11": {
+   "first_page": 286,
+   "last_page": 298,
+   "toc_title": "11 突触传递概述",
+   "verified": true
+  },
+  "chap12": {
+   "first_page": 299,
+   "last_page": 317,
+   "toc_title": "12 直接门控传输：神经肌肉突触",
+   "verified": true
+  },
+  "chap13": {
+   "first_page": 318,
+   "last_page": 345,
+   "toc_title": "13 中枢神经系统的突触整合",
+   "verified": true
+  },
+  "chap14": {
+   "first_page": 346,
+   "last_page": 368,
+   "toc_title": "14 突触传递和神经元兴奋性的调节：第二信使",
+   "verified": true
+  },
+  "chap15": {
+   "first_page": 369,
+   "last_page": 402,
+   "toc_title": "15 递质释放",
+   "verified": true
+  },
+  "chap16": {
+   "first_page": 403,
+   "last_page": 429,
+   "toc_title": "16 神经递质",
+   "verified": true
+  },
+  "chap17": {
+   "first_page": 430,
+   "last_page": 452,
+   "toc_title": "17 感官编码",
+   "verified": true
+  },
+  "chap18": {
+   "first_page": 453,
+   "last_page": 479,
+   "toc_title": "18 体感系统的受体",
+   "verified": true
+  },
+  "chap19": {
+   "first_page": 480,
+   "last_page": 514,
+   "toc_title": "19 触觉",
+   "verified": true
+  },
+  "chap20": {
+   "first_page": 515,
+   "last_page": 540,
+   "toc_title": "20 痛觉",
+   "verified": true
+  },
+  "chap21": {
+   "first_page": 541,
+   "last_page": 565,
+   "toc_title": "21 视觉处理的建设性",
+   "verified": true
+  },
+  "chap22": {
+   "first_page": 566,
+   "last_page": 589,
+   "toc_title": "22 低级视觉处理：视网膜",
+   "verified": true
+  },
+  "chap23": {
+   "first_page": 590,
+   "last_page": 608,
+   "toc_title": "23 中级视觉处理和视觉原语",
+   "verified": true
+  },
+  "chap24": {
+   "first_page": 609,
+   "last_page": 626,
+   "toc_title": "24 高层视觉处理：从图像到认知",
+   "verified": true
+  },
+  "chap25": {
+   "first_page": 627,
+   "last_page": 642,
+   "toc_title": "25 注意力和行动的视觉处理",
+   "verified": true
+  },
+  "chap26": {
+   "first_page": 643,
+   "last_page": 673,
+   "toc_title": "26 听觉处理（耳蜗）",
+   "verified": true
+  },
+  "chap27": {
+   "first_page": 674,
+   "last_page": 695,
+   "toc_title": "27 前庭系统",
+   "verified": true
+  },
+  "chap28": {
+   "first_page": 696,
+   "last_page": 726,
+   "toc_title": "28 听觉处理（中枢神经系统）",
+   "verified": true
+  },
+  "chap29": {
+   "first_page": 727,
+   "last_page": 757,
+   "toc_title": "29 嗅觉和味觉：化学感官",
+   "verified": true
+  },
+  "chap30": {
+   "first_page": 758,
+   "last_page": 781,
+   "toc_title": "30 感觉运动控制原理",
+   "verified": true
+  },
+  "chap31": {
+   "first_page": 782,
+   "last_page": 805,
+   "toc_title": "31 运动单位和肌肉动作",
+   "verified": true
+  },
+  "chap32": {
+   "first_page": 806,
+   "last_page": 827,
+   "toc_title": "32 脊髓中的感觉-运动整合",
+   "verified": true
+  },
+  "chap33": {
+   "first_page": 828,
+   "last_page": 859,
+   "toc_title": "33 运动",
+   "verified": true
+  },
+  "chap34": {
+   "first_page": 860,
+   "last_page": 904,
+   "toc_title": "34 自发运动：运动皮层",
+   "verified": true
+  },
+  "chap35": {
+   "first_page": 905,
+   "last_page": 927,
+   "toc_title": "35 凝视的控制",
+   "verified": true
+  },
+  "chap36": {
+   "first_page": 928,
+   "last_page": 952,
+   "toc_title": "36 姿势",
+   "verified": true
+  },
+  "chap37": {
+   "first_page": 953,
+   "last_page": 976,
+   "toc_title": "37 小脑",
+   "verified": true
+  },
+  "chap38": {
+   "first_page": 977,
+   "last_page": 997,
+   "toc_title": "38 基底神经节",
+   "verified": true
+  },
+  "chap39": {
+   "first_page": 998,
+   "last_page": 1025,
+   "toc_title": "39 脑机接口",
+   "verified": true
+  },
+  "chap40": {
+   "first_page": 1026,
+   "last_page": 1054,
+   "toc_title": "40 脑干",
+   "verified": true
+  },
+  "chap41": {
+   "first_page": 1055,
+   "last_page": 1089,
+   "toc_title": "41 下丘脑：生存的自主、激素和行为控制",
+   "verified": true
+  },
+  "chap42": {
+   "first_page": 1090,
+   "last_page": 1109,
+   "toc_title": "42 感情",
+   "verified": true
+  },
+  "chap43": {
+   "first_page": 1110,
+   "last_page": 1124,
+   "toc_title": "43 动机、奖励和上瘾状态",
+   "verified": true
+  },
+  "chap44": {
+   "first_page": 1125,
+   "last_page": 1151,
+   "toc_title": "44 睡眠和清醒",
+   "verified": true
+  },
+  "chap45": {
+   "first_page": 1152,
+   "last_page": 1174,
+   "toc_title": "45 塑造神经系统",
+   "verified": true
+  },
+  "chap46": {
+   "first_page": 1175,
+   "last_page": 1200,
+   "toc_title": "46 神经细胞的分化与存活",
+   "verified": true
+  },
+  "chap47": {
+   "first_page": 1201,
+   "last_page": 1225,
+   "toc_title": "47 轴突的生长和引导",
+   "verified": true
+  },
+  "chap48": {
+   "first_page": 1226,
+   "last_page": 1254,
+   "toc_title": "48 突触的形成和消除",
+   "verified": true
+  },
+  "chap49": {
+   "first_page": 1255,
+   "last_page": 1280,
+   "toc_title": "49 突触连接的经验和细化",
+   "verified": true
+  },
+  "chap50": {
+   "first_page": 1281,
+   "last_page": 1304,
+   "toc_title": "50 修复受损的大脑",
+   "verified": true
+  },
+  "chap51": {
+   "first_page": 1305,
+   "last_page": 1335,
+   "toc_title": "51 神经系统的性别分化",
+   "verified": true
+  },
+  "chap52": {
+   "first_page": 1336,
+   "last_page": 1356,
+   "toc_title": "52 学习和记忆",
+   "verified": true
+  },
+  "chap53": {
+   "first_page": 1357,
+   "last_page": 1383,
+   "toc_title": "53 内隐记忆的细胞机制和个性的生物基础",
+   "verified": true
+  },
+  "chap54": {
+   "first_page": 1384,
+   "last_page": 1414,
+   "toc_title": "54 海马体和外显记忆存储的神经基础",
+   "verified": true
+  },
+  "chap55": {
+   "first_page": 1415,
+   "last_page": 1436,
+   "toc_title": "55 语言",
+   "verified": true
+  },
+  "chap56": {
+   "first_page": 1437,
+   "last_page": 1465,
+   "toc_title": "56 决策和意识",
+   "verified": true
+  },
+  "chap57": {
+   "first_page": 1466,
+   "last_page": 1491,
+   "toc_title": "57 周围神经和运动单位疾病",
+   "verified": true
+  },
+  "chap58": {
+   "first_page": 1492,
+   "last_page": 1517,
+   "toc_title": "58 癫痫发作和癫痫",
+   "verified": true
+  },
+  "chap59": {
+   "first_page": 1518,
+   "last_page": 1532,
+   "toc_title": "59 有意识和无意识的心理过程障碍",
+   "verified": true
+  },
+  "chap60": {
+   "first_page": 1533,
+   "last_page": 1545,
+   "toc_title": "60 精神分裂症的思想和意志障碍",
+   "verified": true
+  },
+  "chap61": {
+   "first_page": 1546,
+   "last_page": 1567,
+   "toc_title": "61 情绪障碍和焦虑",
+   "verified": true
+  },
+  "chap62": {
+   "first_page": 1568,
+   "last_page": 1588,
+   "toc_title": "62 影响社会认知的障碍：自闭症谱系障碍",
+   "verified": true
+  },
+  "chap63": {
+   "first_page": 1589,
+   "last_page": 1605,
+   "toc_title": "63  神经系统神经退行性疾病的遗传机制",
+   "verified": true
+  },
+  "chap64": {
+   "first_page": 1606,
+   "last_page": 1626,
+   "toc_title": "64  The Aging Brain",
+   "verified": true
+  }
+ },
+ "missing_chapters": []
+}

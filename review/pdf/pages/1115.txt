@@ -1,0 +1,82 @@
+1070    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+Figure 43–3  Brain reward circuits. A schematic drawing of 
+the major dopaminergic, glutamatergic, and γ-aminobutyric acid 
+(GABA)-ergic connections to and from the ventral tegmental 
+area (VTA) and nucleus accumbens (NAc) in the rodent brain. 
+The primary reward circuit includes dopaminergic projections 
+from the VTA to the NAc. The VTA projections release dopamine 
+in response to reward-related stimuli (and in some cases aver­
+sion-related stimuli). There are also GABAergic projections from 
+the NAc to the VTA, with some in a direct pathway innervating 
+the VTA and some in an indirect pathway innervating the VTA 
+via intervening GABAergic neurons in the ventral pallidum (not 
+shown). The NAc also contains numerous types of interneu­
+rons. The NAc receives dense innervation from glutamatergic 
+monosynaptic circuits from the medial prefrontal cortex, 
+hippocampus, lateral habenula, and amygdala, among other 
+regions. The VTA receives such inputs from the amygdala and 
+prefrontal cortex and from several brain stem nuclei that use 
+the transmitter acetylcholine (not shown). It also receives the 
+peptidergic terminals of neurons in the lateral hypothalamus 
+as well as other inputs. These various inputs control aspects of 
+reward-related perception and memory. (Adapted from Russo 
+and Nestler 2013.)
+family, workplace, or society. Many drug addicts are 
+aware of the destructive nature of their addiction but 
+are unable to alter their addictive behavior despite 
+numerous attempts at treatment.
+An interesting feature of drug addiction is that 
+only a minute fraction of all chemical substances can 
+cause the syndrome. These so-called drugs of abuse do 
+not share a common chemical structure, and they pro­
+duce their effects by binding to different protein tar­
+gets in the brain. Rather, these diverse substances can 
+each cause a similar behavioral syndrome of addiction 
+because their actions converge on the brain circuits 
+that control reward and motivation (Figure 43–3).
+Advances in understanding these actions have 
+come about in large part based on studies of laboratory 
+animals that self-administer the same drugs that cause 
+addiction in humans. In fact, when animals are given 
+free and unlimited access to these drugs, a subset will 
+lose control over drug consumption—which becomes 
+increasingly involuntary—at the expense of eating and 
+sleeping, and some will even die by overdose. Drug 
+self-administration and other animal models of addic­
+tion (Box 43–1) have made it possible to study both the 
+Hippocampus
+Lateral
+habenula
+Lateral
+hypothalamus
+Amygdala
+Nucleus
+accumbens
+VTA
+Medial
+prefrontal
+cortex 
+Dopamine
+Glutamate
+GABA
+neural circuitry through which drugs of abuse act to 
+produce their initial rewarding effects and the molecu­
+lar and cellular adaptations that drugs induce in this 
+circuitry after repeated exposures cause an addiction-
+like syndrome. Over the past decade, these studies in 
+animals, together with brain imaging studies in human 
+addicts, have provided an increasingly complete view 
+of the addiction process.
+All Drugs of Abuse Target Neurotransmitter 
+Receptors, Transporters, or Ion Channels
+A great deal is known about the initial interactions of 
+addictive drugs with the nervous system. Virtually all 
+of the proteins with which such drugs interact have 
+been cloned and characterized (Table 43–1).
+Each class of drug of abuse produces a different 
+range of acute behavioral effects, consistent with the 
+fact that each class acts on different targets and that 
+these targets have distinct patterns of expression 
+throughout the nervous system and peripheral tissues. 
+Cocaine and other psychostimulants are activating 
+and can cause cardiac side effects because their targets 

@@ -1,0 +1,344 @@
+{
+ "unit_id": "ch29_s002_ss002",
+ "entries": [
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "Projection interneuron",
+   "zh": "投射中间神经元",
+   "abbrev": [],
+   "source_line": 5757
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  },
+  {
+   "en": "messenger Ribonucleic Acid (mRNA)",
+   "zh": "信使核糖核酸",
+   "abbrev": [
+    "mRNA"
+   ],
+   "source_line": 4334
+  },
+  {
+   "en": "commissural interneurons (CIN)",
+   "zh": "连合中间神经元",
+   "abbrev": [
+    "CIN"
+   ],
+   "source_line": 1338
+  },
+  {
+   "en": "complementary DNA (cDNA)",
+   "zh": "互补脱氧核糖核酸",
+   "abbrev": [
+    "cDNA"
+   ],
+   "source_line": 1358
+  },
+  {
+   "en": "DeoxyriboNucleic Acid (DNA)",
+   "zh": "脱氧核糖核酸",
+   "abbrev": [
+    "DNA"
+   ],
+   "source_line": 1758
+  },
+  {
+   "en": "extracellular signal-regulated kinase",
+   "zh": "细胞外信号调节激酶",
+   "abbrev": [],
+   "source_line": 2276
+  },
+  {
+   "en": "GABAergic",
+   "zh": "-氨基丁酸能",
+   "abbrev": [],
+   "source_line": 2592
+  },
+  {
+   "en": "long noncoding RNA (lncRNA)",
+   "zh": "长链非编码核糖核酸",
+   "abbrev": [
+    "lncRNA"
+   ],
+   "source_line": 3978
+  },
+  {
+   "en": "mitogen-activated/ERK kinase (MEK)",
+   "zh": "有丝分裂原活化/细胞外信号调节激酶",
+   "abbrev": [
+    "MEK"
+   ],
+   "source_line": 4439
+  },
+  {
+   "en": "Non-coding RNA (ncRNA)",
+   "zh": "非编码核糖核酸",
+   "abbrev": [
+    "ncRNA"
+   ],
+   "source_line": 4814
+  },
+  {
+   "en": "olfactory sensory neurons",
+   "zh": "嗅觉感受神经元",
+   "abbrev": [],
+   "source_line": 4947
+  },
+  {
+   "en": "PIWI-interacting RNA (piRNA)",
+   "zh": "与Piwi蛋白相作用的核糖核酸",
+   "abbrev": [
+    "piRNA"
+   ],
+   "source_line": 5476
+  },
+  {
+   "en": "primary somatosensory cortex (S-I, S1)",
+   "zh": "初级躯体感觉皮层",
+   "abbrev": [
+    "S-I, S1"
+   ],
+   "source_line": 5717
+  },
+  {
+   "en": "relay neuron",
+   "zh": "中继神经元",
+   "abbrev": [],
+   "source_line": 6039
+  },
+  {
+   "en": "secondary somatosensory cortex (S-II, S2)",
+   "zh": "次级躯体感觉皮层",
+   "abbrev": [
+    "S-II, S2"
+   ],
+   "source_line": 6398
+  },
+  {
+   "en": "small noncoding RNA",
+   "zh": "小非编码核糖核酸",
+   "abbrev": [],
+   "source_line": 6629
+  },
+  {
+   "en": "ventrolateral component of the ventromedial hypothalamus (VMHvl)",
+   "zh": "下丘脑腹内侧的腹外侧部分",
+   "abbrev": [
+    "VMHvl"
+   ],
+   "source_line": 7619
+  },
+  {
+   "en": "-aminobutyric acid (GABA)",
+   "zh": "-氨基丁酸",
+   "abbrev": [
+    "GABA"
+   ],
+   "source_line": 73
+  },
+  {
+   "en": "GABAB",
+   "zh": "-氨基丁酸B型",
+   "abbrev": [],
+   "source_line": 76
+  },
+  {
+   "en": "connectional specificity",
+   "zh": "连接特异性",
+   "abbrev": [],
+   "source_line": 1394
+  },
+  {
+   "en": "excitatory postsynaptic currents (EPSCs)",
+   "zh": "兴奋性突触后电流",
+   "abbrev": [
+    "EPSCs"
+   ],
+   "source_line": 2231
+  },
+  {
+   "en": "Excitatory PostSynaptic Potential (EPSP)",
+   "zh": "兴奋性突触后电位",
+   "abbrev": [
+    "EPSP"
+   ],
+   "source_line": 2234
+  },
+  {
+   "en": "Excited-Excited neuron (EE neuron)",
+   "zh": "双耳兴奋神经元",
+   "abbrev": [
+    "EE neuron"
+   ],
+   "source_line": 2237
+  },
+  {
+   "en": "field excitatory postsynaptic potential (fEPSP)",
+   "zh": "兴奋性突触后电位场",
+   "abbrev": [
+    "fEPSP"
+   ],
+   "source_line": 2372
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "GABA transporter (GAT)",
+   "zh": "-氨基丁酸转运蛋白",
+   "abbrev": [
+    "GAT"
+   ],
+   "source_line": 2589
+  },
+  {
+   "en": "glutamate excitotoxicity",
+   "zh": "谷氨酸兴奋性中毒",
+   "abbrev": [],
+   "source_line": 2759
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "glutamatergic neurons",
+   "zh": "谷氨酸能神经元",
+   "abbrev": [],
+   "source_line": 2768
+  },
+  {
+   "en": "granule cell",
+   "zh": "颗粒细胞",
+   "abbrev": [],
+   "source_line": 2828
+  },
+  {
+   "en": "hnRNP (heterogeneous nuclear ribonucleoprotein)",
+   "zh": "异构核糖核蛋白颗粒",
+   "abbrev": [],
+   "source_line": 3082
+  },
+  {
+   "en": "horizontal component of the ground reaction force (GRFh)",
+   "zh": "地面反作用力的水平分量",
+   "abbrev": [
+    "GRFh"
+   ],
+   "source_line": 3112
+  },
+  {
+   "en": "information transfer rate (ITR)",
+   "zh": "信息传递率",
+   "abbrev": [
+    "ITR"
+   ],
+   "source_line": 3281
+  },
+  {
+   "en": "inhibitory postsynaptic potential (IPSP)",
+   "zh": "抑制性突触后电位",
+   "abbrev": [
+    "IPSP"
+   ],
+   "source_line": 3290
+  },
+  {
+   "en": "likely gene disrupting (LGD)",
+   "zh": "可能的基因破坏",
+   "abbrev": [
+    "LGD"
+   ],
+   "source_line": 3930
+  },
+  {
+   "en": "long-range projection neuron",
+   "zh": "长程投射神经元",
+   "abbrev": [],
+   "source_line": 3981
+  },
+  {
+   "en": "medial division of the posteromedial bed nucleus of the stria terminalis (BNSTmpm)",
+   "zh": "终纹床核后侧的内侧分裂",
+   "abbrev": [
+    "BNSTmpm"
+   ],
+   "source_line": 4198
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

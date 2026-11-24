@@ -1,0 +1,169 @@
+40
+The Brain Stem
+Pain Perception Is Modulated by 
+Monoamine Antinociceptive Pathways
+Motor Activity Is Facilitated by 
+Monoaminergic Pathways
+Ascending Monoaminergic Projections Modulate 
+Forebrain Systems for Motivation and Reward
+Monoaminergic and Cholinergic Neurons Maintain 
+Arousal by Modulating Forebrain Neurons
+Highlights
+I
+n primitive vertebrates—reptiles,  amphibians, 
+and fish—the forebrain is only a small part of the 
+brain and is devoted mainly to olfactory process­
+ing and to the integration of autonomic and endocrine 
+function with the basic behaviors necessary for sur­
+vival. These basic behaviors include feeding, drinking, 
+sexual reproduction, sleep, and emergency responses. 
+Although we are accustomed to thinking that the fore­
+brain orchestrates most human behaviors, many com­
+plex responses, such as feeding—the coordination of 
+chewing, licking, and swallowing—are actually made 
+up of relatively simple, stereotypic motor responses 
+governed by ensembles of neurons in the brain stem.
+The importance of this pattern of organization in 
+human behavior is clear from observing infants born 
+without a forebrain (hydranencephaly). Hydranence­
+phalic infants are surprisingly difficult to distinguish 
+from normal babies. They cry, smile, suckle, and move 
+their eyes, face, arms, and legs. As these sad cases illus­
+trate, the brain stem can organize virtually all of the 
+behavior of the newborn.
+The Cranial Nerves Are Homologous to the Spinal Nerves
+Cranial Nerves Mediate the Sensory and Motor 
+Functions of the Face and Head and the Autonomic 
+Functions of the Body
+Cranial Nerves Leave the Skull in Groups and Often Are 
+Injured Together
+The Organization of the Cranial Nerve Nuclei Follows the 
+Same Basic Plan as the Sensory and Motor Areas of the 
+Spinal Cord
+Embryonic Cranial Nerve Nuclei Have a 
+Segmental Organization
+Adult Cranial Nerve Nuclei Have a 
+Columnar Organization
+The Organization of the Brain Stem Differs From the 
+Spinal Cord in Three Important Ways
+Neuronal Ensembles in the Brain Stem Reticular Formation 
+Coordinate Reflexes and Simple Behaviors Necessary for 
+Homeostasis and Survival
+Cranial Nerve Reflexes Involve Mono- and Polysynaptic 
+Brain Stem Relays
+Pattern Generators Coordinate More Complex 
+Stereotypic Behaviors
+Control of Breathing Provides an Example of How 
+Pattern Generators Are Integrated Into More 
+Complex Behaviors
+Monoaminergic Neurons in the Brain Stem Modulate 
+Sensory, Motor, Autonomic, and Behavioral Functions
+Many Modulatory Systems Use Monoamines as 
+Neurotransmitters
+Monoaminergic Neurons Share Many 
+Cellular Properties
+Autonomic Regulation and Breathing Are Modulated by 
+Monoaminergic Pathways
+
+982    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+In this chapter, we describe the functional anat­
+omy of the brain stem, particularly the cranial nerves, 
+as well as the ensembles of local circuit neurons that 
+organize the simple behaviors of the face and head. 
+Finally, we consider the modulatory functions of nuclei 
+in the brain stem that adjust the sensitivity of sensory, 
+motor, and arousal systems.
+The brain stem is the rostral continuation of the 
+spinal cord, and its motor and sensory components 
+are similar in structure to those of the spinal cord. But 
+the portions of the brain stem that control the cranial 
+nerves are much more complex than the correspond­
+ing parts of the spinal cord that control the spinal 
+nerves because cranial nerves mediate more complex 
+behaviors. The core of the brain stem, the reticular 
+formation, is homologous to the intermediate gray mat­
+ter of the spinal cord but is also more complex. Like the 
+spinal cord, the reticular formation contains ensembles 
+of local-circuit interneurons that generate motor and 
+autonomic patterns and coordinate reflexes and sim­
+ple behaviors. In addition, the brain stem contains 
+glutamatergic and GABAergic circuitry that regulates 
+arousal, wake–sleep cycles, breathing, and other vital 
+functions, as well as monoaminergic modulatory neu­
+rons that act to optimize the functions of the nervous 
+system.
+The Cranial Nerves Are Homologous to the 
+Spinal Nerves
+Because the spinal nerves reach only as high as the 
+first cervical vertebra, the cranial nerves provide the 
+somatic and visceral, sensory and motor innervation 
+for the head. Two cranial nerves, the glossopharyngeal 
+and vagus nerves, also supply visceral sensory and 
+motor innervation of the neck, chest, and most of the 
+abdominal organs with the exception of the pelvis. In 
+addition, some cranial nerves are associated with spe­
+cialized functions, such as vision or hearing, that go 
+beyond the sensory and motor plan of the spinal cord.
+Assessment of the cranial nerves is an important 
+part of the neurological examination because abnor­
+malities of function can pinpoint a site in the brain 
+stem that has been damaged. Therefore, it is important 
+to know the origins of the cranial nerves, their intracra­
+nial course, and where they exit from the skull.
+The cranial nerves are traditionally numbered I 
+through XII in rostrocaudal sequence. Cranial nerves 
+I and II enter at the base of the forebrain. The other 
+cranial nerves arise from the brain stem at character­
+istic locations (Figure 40–1). All but one exit from 
+the ventral surface of the brain stem (Figure 40–2). 
+The exception is the trochlear (IV) nerve, which leaves 
+the midbrain from its dorsal surface just behind the 
+inferior colliculus and wraps around the lateral surface 
+of the brain stem to join the other cranial nerves con­
+cerned with eye movements. The cranial nerves with 
+sensory functions (V, VII, VIII, IX, and X) have associ­
+ated sensory ganglia that operate much as dorsal root 
+ganglia do for spinal nerves. These ganglia are located 
+along the course of individual nerves as they enter 
+the skull.
+The olfactory (I) nerve, which is associated with 
+the forebrain, is described in detail in Chapter 29; the 
+optic (II) nerve, which is associated with the dienceph­
+alon, is described in Chapters 21 and 22. The spinal 
+accessory (XI) nerve can be considered a cranial nerve 
+anatomically but actually is a spinal nerve originating 
+from the higher cervical motor rootlets. It runs up into 
+the skull before exiting through the jugular foramen to 
+innervate the trapezius and sternocleidomastoid mus­
+cles in the neck.
+Cranial Nerves Mediate the Sensory and Motor 
+Functions of the Face and Head and the Autonomic 
+Functions of the Body
+Three ocular motor nerves control movements of the 
+eyes. The abducens (VI) nerve has the simplest action; 
+it contracts the lateral rectus muscle to move the globe 
+laterally. The trochlear (IV) nerve also innervates a single 
+muscle, the superior oblique, which both depresses the 
+eye and rotates it inward depending on the eye’s posi­
+tion. The oculomotor (III) nerve supplies all of the other 
+muscles of the orbit, including the retractor of the lid. It 
+also provides the parasympathetic innervation respon­
+sible for pupillary constriction in response to light and 
+accommodation of the lens for near vision. The ocular 
+motor system is considered in detail in Chapter 35.
+The trigeminal (V) nerve is a mixed nerve (contain­
+ing both sensory and motor axons) that leaves the 
+brain stem in two roots. The motor root innervates the 
+muscles of mastication (the masseter, temporalis, and 
+pterygoids) and a few muscles of the palate (tensor veli 
+palatini), inner ear (tensor tympani), and upper neck 
+(mylohyoid and anterior belly of the digastric muscle). 
+The sensory fibers arise from neurons in the trigeminal 
+ganglion, located at the floor of the skull in the middle 
+cranial fossa.
+Three branches emerge from the trigeminal gan­
+glion. The ophthalmic division (V1) runs with the ocu­
+lar motor nerves through the superior orbital fissure 
+(Figure 40–2A) to innervate the orbit, nose, and fore­
+head and scalp back to the vertex of the skull (Figure 
+40–3). Some fibers from this division 

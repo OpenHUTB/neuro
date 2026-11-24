@@ -1,0 +1,102 @@
+Chapter 57 / Diseases of the Peripheral Nerve and Motor Unit    1429
+Figure 57–4  Spinal motor atrophy caused by defective sur­
+vival motor neuron gene (SMN1) can be treated by gene 
+replacement therapy or by manipulating splicing of SMN2.
+A. Normally, most of the survival motor neuron (SMN) protein 
+is produced from the SMN1 gene, whose mRNA is spliced 
+from eight exons. In normal circumstances, about 90% of the 
+mRNA has all eight exons, yielding normal levels of the SMN 
+protein. In the adjacent sister gene, SMN2, binding of the 
+protein hnRNPA1/A2 to the SMN2 transcript excludes exon 7; 
+SMN2 therefore makes a shortened SMN protein.
+B. In spinal muscular atrophy, genetic lesions (commonly dele­
+tions) in SMN1 lead to a marked reduction in levels of total 
+SMN protein.
+C. When SMN1 protein is absent, one therapeutic approach is to 
+replace the missing SMN1 gene using an adeno-associated viral 
+vector (AAV) to deliver the missing gene to the central nervous 
+system and muscle. An alternative approach is to deliver an anti­
+sense oligonucleotide (ASO) that blocks the effect of hnRNPA1/A2, 
+thereby enhancing production of a full-length mRNA (with all eight 
+exons) from SMN2. This restores SMN protein levels.
+A  Production of normal levels of the SMN protein
+B  Protein production in spinal muscular atrophy
+C  Restoration of therapeutic levels of the SMN protein
+SMN1 gene
+SMN2 gene
+1
+2
+4
+3
+5
+6
+8
+7
+Normal protein 
+from full-length 
+mRNA (exons 1-8)
+Abnormal protein
+from short mRNA
+(missing exon 7)
+1
+2
+4
+3
+5
+6
+8
+7
+Presplicing RNA
+Proteins
+hnRNPA1/A2
+SMN1 gene
+SMN2 gene
+SMN2 gene
+1
+8
+1
+2
+4
+3
+5
+6
+8
+7
+Presplicing RNA
+Proteins
+hnRNPA1/A2
+No proteins
+produced
+ASO-mediated exon skipping therapy
+Gene therapy
+Therapeutic levels of
+full-length mRNA
+generate normal protein
+ASO
+1
+2
+4
+3
+5
+6
+8
+7
+hnRNPA1/A2
+Mutation such 
+as deletion
+AAV with 
+SMN cDNA
+depressed or lost, fasciculation is seen only rarely, and 
+wasting does not ensue unless the weakness has been 
+present for many weeks.
+Neuropathies may be either acute or chronic. 
+The best-known acute neuropathy is Guillain-Barré 
+syndrome. Most cases follow respiratory infection 
+or infectious diarrhea, but the syndrome may occur 
+without apparent preceding illness. The condition 
+may be mild or so severe that mechanical ventilation 
+is required. Cranial nerves may be affected, leading to 
+paralysis of ocular, facial, and oropharyngeal muscles. 
+The disorder is attributed to an autoimmune attack on 
+peripheral nerves by circulating antibodies. It is there­
+fore treated by removing the offending antibodies by 

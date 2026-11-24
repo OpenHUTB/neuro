@@ -1,0 +1,108 @@
+218    Part II / Cell and Molecular Biology of Cells of the Nervous System
+Figure 10–5  Equivalent circuit of a voltage-clamped 
+neuron. The voltage-gated conductance pathways (gK 
+and gNa) are represented by the symbol for a variable 
+conductance—a conductor (resistor) with an arrow 
+through it. The conductance is variable because of its 
+dependence on time and voltage. These conductances are 
+in series with batteries representing the chemical gradi­
+ents for Na+ and K+. In addition, there are parallel pathways 
+for leakage current (gl and El) and capacitive current (Cm). 
+Arrows indicate current flow during a depolarizing step 
+that has activated gK and gNa.
+Membrane conductances can be calculated from voltage-
+clamp currents using equations derived from an equiva­
+lent circuit (Figure 10–5) that includes the membrane 
+capacitance (Cm); the leakage conductance (gl), repre­
+senting the conductance of all of the resting (nongated) 
+K+, Na+, and Cl− channels (Chapter 9); and gNa and gK, the 
+conductances of the voltage-gated Na+ and K+ channels.
+In the equivalent circuit, the ionic battery of the 
+leakage channels, El, is equal to the resting membrane 
+potential, and gNa and gK are in series with their appro­
+priate ionic batteries.
+The current through each class of voltage-gated 
+channel can be calculated from a modified version of 
+Ohm’s law that takes into account the electrical driving 
+force (Vm) and chemical driving forces (ENa or EK) on Na+ 
+and K+ (Chapter 9):
+IK = gK × (Vm − EK)
+INa = gNa × (Vm − ENa).
+Rearranging and solving for g gives two equations 
+that can be used to compute the conductances of the 
+active Na+ and K+ channel populations:
+g
+I
+V
+E
+(
+)
+K
+K
+m
+K
+=
+−
+g
+I
+V
+E
+(
+) .
+Na
+Na
+m
+Na
+=
+−
+In these equations, the independent variable Vm is 
+set by the experimenter. The dependent variables IK and 
+INa can be calculated from the records of voltage-clamp 
+experiments (see Figure 10–4). The parameters EK and 
+ENa can be determined empirically by finding the values 
+of Vm at which IK and INa reverse their polarities, that is, 
+their reversal potentials.
+Box 10–2  Calculation of Membrane Conductances From Voltage-Clamp Data
+gNa
+gI
+gK
+Im
+IK
+II
+INa
+–
+–
++ +
+Cm
+Vm
+Extracellular side
+Voltage
+clamp
+Cytoplasmic side
+ENa
+EI
++
+–
+–
++
+EK
+–
++
+Im
+Im
+In contrast, squid axon K+ channels do not inactivate; 
+they remain open as long as the membrane is depolar­
+ized, at least for voltage-clamp depolarizations lasting 
+up to tens of milliseconds (Figure 10–6).
+In the inactivated state, the Na+ channel cannot 
+be opened by further membrane depolarization. The 
+inactivation can be reversed only by repolarizing the 
+membrane to its negative resting potential, whereupon 
+the channel switches to the resting state. This switch 
+takes some time.
+These variable, time-dependent effects of depo­
+larization on gNa are determined by the kinetics of two 
+gating mechanisms in Na+ channels. Each Na+ channel 
+has an activation gate that is closed while the membrane 
+is at the resting potential and opened by depolariza­
+tion. An inactivation gate is open at the resting potential 

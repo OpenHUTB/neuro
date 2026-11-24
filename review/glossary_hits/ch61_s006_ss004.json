@@ -1,0 +1,341 @@
+{
+ "unit_id": "ch61_s006_ss004",
+ "entries": [
+  {
+   "en": "electroconvulsive therapy (ECT)",
+   "zh": "电痉挛疗法",
+   "abbrev": [
+    "ECT"
+   ],
+   "source_line": 2048
+  },
+  {
+   "en": "Focal seizure",
+   "zh": "局灶性癫痫发作",
+   "abbrev": [],
+   "source_line": 2427
+  },
+  {
+   "en": "Severe Major Depressive Disorder (serious major depressive disorder)",
+   "zh": "重度抑郁症",
+   "abbrev": [],
+   "source_line": 6439
+  },
+  {
+   "en": "% 一种以情绪障碍为特征的精神性情绪障碍，也称为心境障碍（mood disorder），例如重性抑郁症（major depression）和双相障碍（bipolar disorder） affective disorder",
+   "zh": "情感障碍",
+   "abbrev": [],
+   "source_line": 239
+  },
+  {
+   "en": "amnesic patients (AMN)",
+   "zh": "失忆症患者",
+   "abbrev": [
+    "AMN"
+   ],
+   "source_line": 376
+  },
+  {
+   "en": "anterograde amnesia",
+   "zh": "顺行遗忘",
+   "abbrev": [],
+   "source_line": 521
+  },
+  {
+   "en": "Dravet syndrome",
+   "zh": "婴儿严重肌阵挛性癫痫",
+   "abbrev": [],
+   "source_line": 1932
+  },
+  {
+   "en": "Fluorescent false neurotransmitter (FFN)",
+   "zh": "荧光假神经递质",
+   "abbrev": [
+    "FFN"
+   ],
+   "source_line": 2412
+  },
+  {
+   "en": "neurotransmitter sodium symporter (NSS)",
+   "zh": "神经递质钠转运体",
+   "abbrev": [
+    "NSS"
+   ],
+   "source_line": 4692
+  },
+  {
+   "en": "neural cell adhesion molecule (NCAM)",
+   "zh": "神经细胞粘附分子",
+   "abbrev": [
+    "NCAM"
+   ],
+   "source_line": 4712
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "percentage of maximum score possible (POMP)",
+   "zh": "可能的最大分数百分比",
+   "abbrev": [
+    "POMP"
+   ],
+   "source_line": 5305
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  },
+  {
+   "en": "retrograde amnesia",
+   "zh": "逆行遗忘",
+   "abbrev": [],
+   "source_line": 6088
+  },
+  {
+   "en": "severe depression",
+   "zh": "重度抑郁",
+   "abbrev": [],
+   "source_line": 6436
+  },
+  {
+   "en": "transcutaneous electrical nerve stimulation (TENS)",
+   "zh": "经皮神经电刺激",
+   "abbrev": [
+    "TENS"
+   ],
+   "source_line": 7316
+  },
+  {
+   "en": "-melanocyte-stimulating hormone (-MSH)",
+   "zh": "-黑素细胞刺激素",
+   "abbrev": [
+    "-MSH"
+   ],
+   "source_line": 70
+  },
+  {
+   "en": "absence epilepsy (absence seizure)",
+   "zh": "失神性癫痫",
+   "abbrev": [
+    "absence seizure"
+   ],
+   "source_line": 119
+  },
+  {
+   "en": "% 研究心境（mood）和情绪（emotion）神经基础的科学 affective neuroscience",
+   "zh": "情感神经科学",
+   "abbrev": [],
+   "source_line": 243
+  },
+  {
+   "en": "amnesiac gene",
+   "zh": "遗忘基因",
+   "abbrev": [],
+   "source_line": 373
+  },
+  {
+   "en": "anaclitic depression",
+   "zh": "依附性抑郁症",
+   "abbrev": [],
+   "source_line": 403
+  },
+  {
+   "en": "B-cell lymphoma-2 (Bcl-2)",
+   "zh": "B细胞淋巴瘤-2基因",
+   "abbrev": [
+    "Bcl-2"
+   ],
+   "source_line": 939
+  },
+  {
+   "en": "designer receptors exclusively activated by designer drugs (DREADDs)",
+   "zh": "设计药物激活的设计受体",
+   "abbrev": [
+    "DREADDs"
+   ],
+   "source_line": 1773
+  },
+  {
+   "en": "electroencephalogram (EEG)",
+   "zh": "脑电图",
+   "abbrev": [
+    "EEG"
+   ],
+   "source_line": 2054
+  },
+  {
+   "en": "electroneurogram",
+   "zh": "神经电图",
+   "abbrev": [],
+   "source_line": 2063
+  },
+  {
+   "en": "fruitless (Fru)",
+   "zh": "无效基因",
+   "abbrev": [
+    "Fru"
+   ],
+   "source_line": 2537
+  },
+  {
+   "en": "functional connectivity",
+   "zh": "功能连接 functional electrical stimulation (FES) && 功能性电刺激",
+   "abbrev": [],
+   "source_line": 2547
+  },
+  {
+   "en": "Generalized anxiety disorder (GAD)",
+   "zh": "广泛性焦虑障碍",
+   "abbrev": [
+    "GAD"
+   ],
+   "source_line": 2634
+  },
+  {
+   "en": "generalized epilepsy with febrile seizures plus (GEFS+ syndrome)",
+   "zh": "全面性癫痫伴热性惊厥附加综合症",
+   "abbrev": [
+    "GEFS+ syndrome"
+   ],
+   "source_line": 2637
+  },
+  {
+   "en": "genetically encoded voltage indicators (GEVIs)",
+   "zh": "基因编码的电压指示剂",
+   "abbrev": [
+    "GEVIs"
+   ],
+   "source_line": 2643
+  },
+  {
+   "en": "genotypephenotype",
+   "zh": "基因型-表现型",
+   "abbrev": [],
+   "source_line": 2658
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "% 赫布的理论认为在同一时间被激发的神经元间的联系会被强化。 % 细胞集合 Hebbian plasticity",
+   "zh": "赫布可塑性",
+   "abbrev": [],
+   "source_line": 2993
+  },
+  {
+   "en": "heterosynaptic plasticity",
+   "zh": "异突触可塑性",
+   "abbrev": [],
+   "source_line": 3050
+  },
+  {
+   "en": "high-threshold or high-voltage activated (HVA)",
+   "zh": "高阈值或高压激活",
+   "abbrev": [
+    "HVA"
+   ],
+   "source_line": 3067
+  },
+  {
+   "en": "homeostatic plasticity",
+   "zh": "稳态可塑性",
+   "abbrev": [],
+   "source_line": 3097
+  },
+  {
+   "en": "homosynaptic plasticity",
+   "zh": "同突触可塑性",
+   "abbrev": [],
+   "source_line": 3100
+  },
+  {
+   "en": "horizontal component of the ground reaction force (GRFh)",
+   "zh": "地面反作用力的水平分量",
+   "abbrev": [
+    "GRFh"
+   ],
+   "source_line": 3112
+  },
+  {
+   "en": "intracranial electroencephalography (iEEG)",
+   "zh": "颅内脑电图",
+   "abbrev": [
+    "iEEG"
+   ],
+   "source_line": 3418
+  },
+  {
+   "en": "% A genetically identified type of mouse retinal ganglion cell called JAMB (J-RGC)3 JamB retinal ganglion cell (J-RGC)",
+   "zh": "JamB 视网膜神经节细胞",
+   "abbrev": [
+    "J-RGC",
+    "J-RGC"
+   ],
+   "source_line": 3493
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

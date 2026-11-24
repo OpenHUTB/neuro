@@ -1,0 +1,100 @@
+536    Part IV / Perception
+(sustained or transient), spectral filtering (broadband 
+or dominated by red, green, or blue), and selectivity 
+for other image features such as motion.
+These neural representations are directed to vari­
+ous visual centers in the brain, including the lateral 
+geniculate nucleus of the thalamus, a relay to the vis­
+ual cortex; the superior colliculus, a midbrain region 
+involved in spatial attention and orienting move­
+ments; the pretectum, involved in control of the pupil; 
+the accessory optic system, which analyzes self-motion 
+to stabilize gaze; and the suprachiasmatic nucleus, a 
+central clock that directs circadian rhythm and whose 
+phase can be set by light cues (Chapter 44). In many 
+cases, the axons of one type of ganglion cell extend col­
+laterals to multiple areas of the central nervous system. 
+M-cells, for example, project to the thalamus and the 
+superior colliculus.
+A Network of Interneurons Shapes the 
+Retinal Output
+We now consider in more detail the retinal circuit and 
+how it accounts for the intricate response properties of 
+retinal ganglion cells.
+Parallel Pathways Originate in Bipolar Cells
+The photoreceptor forms synapses with bipolar cells 
+and horizontal cells (see Figure 22–3A). In the dark, the 
+photoreceptor’s synaptic terminal releases glutamate 
+continuously. When stimulated by light, the photore­
+ceptor hyperpolarizes, less calcium enters the terminal, 
+and the terminal releases less glutamate. Photorecep­
+tors do not fire action potentials; like bipolar cells, they 
+release neurotransmitter in a graded fashion using a 
+specialized structure, the ribbon synapse. In fact, most 
+retinal processing is accomplished with graded mem­
+brane potentials: Action potentials occur primarily in 
+certain amacrine cells and in the retinal ganglion cells.
+The two principal varieties of bipolar cells, ON and 
+OFF cells, respond to glutamate at the synapse through 
+distinct mechanisms. The OFF cells use ionotropic 
+receptors, namely glutamate-gated cation channels 
+of the AMPA-kainate variety (AMPA = α-amino-3-
+hydroxy-5-methylisoxazole-4-propionate). The gluta­
+mate released in darkness depolarizes these cells. The 
+ON cells use metabotropic receptors that are linked 
+to a G protein whose action ultimately closes cation 
+channels. Glutamate activation of these receptors thus 
+hyperpolarizes the cells in the dark.
+Bipolar ON and OFF cells differ in shape and 
+especially in the levels within the inner plexiform 
+layer where their axons terminate. The axons of ON 
+cells end in the proximal (lower) half, while those of 
+OFF cells end in the distal (upper) half (Figure 22–15). 
+There, they form specific synaptic connections on the 
+dendrites of amacrine and ganglion cells. The ON 
+bipolar cells excite ON ganglion cells, while OFF bipo­
+lar cells excite OFF ganglion cells (see Figure 22–3A). 
+Thus, the two principal subdivisions of retinal output, 
+the ON and OFF pathways, are already established at 
+the level of bipolar cells.
+Bipolar cells can also be distinguished by the mor­
+phology of their dendrites (Figure 22–15). In the cen­
+tral region of the primate retina, the midget bipolar cell 
+receives input from a single cone and excites a P-type 
+ganglion cell. This explains why the centers of P-cell 
+receptive fields are so small. The diffuse bipolar cell 
+receives input from many cones and excites an M-type 
+ganglion cell. Accordingly, the receptive-field centers 
+of M-cells are much larger. Thus, stimulus representa­
+tions in the ganglion cell population originate in dedi­
+cated bipolar cell pathways that are differentiated by 
+their selective connections to photoreceptors and post­
+synaptic targets.
+Spatial Filtering Is Accomplished by 
+Lateral Inhibition
+Signals in the parallel on and off pathways are modi­
+fied by interactions with horizontal and amacrine cells 
+(see Figure 22–3A). Horizontal cells have broadly arbo­
+rizing dendrites that spread laterally in the outer plexi­
+form layer. Photoreceptors contact the tips of these 
+arbors at glutamatergic terminals shared with bipolar 
+cells. In addition, horizontal cells are electrically cou­
+pled to each other through gap junctions.
+A horizontal cell effectively measures the aver­
+age level of excitation of the photoreceptor popula­
+tion over a broad region. This signal is fed back to the 
+photoreceptor terminal through an inhibitory synapse. 
+Thus, the photoreceptor terminal is under two oppos­
+ing influences: light falling on the receptor hyperpo­
+larizes it, but light falling on the surrounding region 
+depolarizes it through the sign-inverting synapses 
+from horizontal cells. As a result, the bipolar cell has 
+an antagonistic receptive-field structure.
+This spatial antagonism in the receptive field is 
+enhanced by lateral inhibition from amacrine cells in 
+the inner retina. Amacrine cells are neurons whose 
+processes ramify only in the inner plexiform layer. 
+Approximately 30 types of amacrine cells are known, 
+some with small arbors only tens of micrometers 
+across, and others with processes that extend across 
+the entire retina. Amacrine cells generally receive 

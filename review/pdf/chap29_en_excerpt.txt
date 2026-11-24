@@ -1,0 +1,201 @@
+29
+Smell and Taste: The Chemical Senses
+Perception of Flavor Depends on Gustatory, Olfactory, 
+and Somatosensory Inputs
+Insects Have Modality-Specific Taste Cells That Drive 
+Innate Behaviors
+Highlights
+T
+hrough the senses of smell and taste, we are 
+able to perceive a staggering number and variety 
+of chemicals in the external world. These chemi­
+cal senses inform us about the availability of foods and 
+their potential pleasure or danger. Smell and taste also 
+initiate physiological changes required for the diges­
+tion and utilization of food. In many animals, the olfac­
+tory system also serves an important social function by 
+detecting pheromones that elicit innate behavioral or 
+physiological responses.
+Although the discriminatory ability of humans is 
+somewhat limited compared with that of many other 
+animals, odor chemists estimate that the human olfac­
+tory system may be capable of detecting more than 
+10,000 different volatile chemicals. Perfumers who are 
+highly trained to discriminate odorants can distinguish 
+as many as 5,000 different types of odorants, and wine 
+tasters can discern more than 100 different components 
+of taste based on combinations of flavor and aroma.
+In this chapter, we consider how odor and taste 
+stimuli are detected and how they are encoded in 
+patterns of neural signals transmitted to the brain. In 
+recent years, much has been learned about the mecha­
+nisms underlying chemosensation in a variety of ani­
+mal species. Certain features of chemosensation have 
+A Large Family of Olfactory Receptors Initiate the 
+Sense of Smell
+Mammals Share a Large Family of Odorant Receptors
+Different Combinations of Receptors Encode 
+Different Odorants
+Olfactory Information Is Transformed Along the Pathway 
+to the Brain
+Odorants Are Encoded in the Nose by 
+Dispersed Neurons
+Sensory Inputs in the Olfactory Bulb Are Arranged by 
+Receptor Type
+The Olfactory Bulb Transmits Information to the 
+Olfactory Cortex
+Output From the Olfactory Cortex Reaches Higher 
+Cortical and Limbic Areas
+Olfactory Acuity Varies in Humans
+Odors Elicit Characteristic Innate Behaviors
+Pheromones Are Detected in Two Olfactory Structures
+Invertebrate Olfactory Systems Can Be Used to Study 
+Odor Coding and Behavior
+Olfactory Cues Elicit Stereotyped Behaviors and 
+Physiological Responses in the Nematode
+Strategies for Olfaction Have Evolved Rapidly
+The Gustatory System Controls the Sense of Taste
+Taste Has Five Submodalities That Reflect Essential 
+Dietary Requirements
+Tastant Detection Occurs in Taste Buds
+Each Taste Modality Is Detected by Distinct Sensory 
+Receptors and Cells
+Gustatory Information Is Relayed From the Periphery to 
+the Gustatory Cortex
+
+Chapter 29 / Smell and Taste: The Chemical Senses    683
+Figure 29–1  The olfactory system. Odorants are detected by 
+olfactory sensory neurons in the olfactory epithelium, which 
+lines part of the nasal cavity. The axons of these neurons 
+project to the olfactory bulb, where they terminate on the 
+dendrites of mitral and tufted cell relay neurons within glomer­
+uli. In turn, the axons of the relay neurons project to the olfac­
+tory cortex, where they terminate on the dendrites of pyramidal 
+neurons whose axons project to other brain areas.
+been conserved through evolution, whereas others are 
+specialized adaptations of individual species.
+A Large Family of Olfactory Receptors Initiate 
+the Sense of Smell
+Odorants—volatile chemicals that are perceived as 
+odors—are detected by olfactory sensory neurons 
+in the nose. The sensory neurons are embedded in a 
+specialized olfactory epithelium that lines part of the 
+nasal cavity, approximately 5 cm2 in area in humans 
+(Figure 29–1), and are interspersed with glia-like sup­
+porting cells (Figure 29–2). They are relatively short 
+lived, with a life span of only 30 to 60 days, and are 
+continuously replaced from a layer of basal stem cells 
+in the epithelium.
+The olfactory sensory neuron is a bipolar nerve 
+cell. A single dendrite extends from the apical end to 
+the epithelial surface, where it gives rise to numerous 
+Olfactory
+bulb
+Olfactory
+epithelium
+Olfactory
+cortex
+Olfactory
+sensory 
+neurons
+Olfactory
+epithelium
+Cribiform
+plate
+Olfactory
+bulb
+Mitral
+cell
+Tufted
+cell
+Olfactory cortex
+Pyramidal
+cell
+Glomeruli
+
+684    Part IV / Perception
+Figure 29–2  The olfactory epithelium.
+A. The olfactory epithelium contains sensory neurons inter­
+spersed with supporting cells as well as a basal layer of stem 
+cells. A single dendrite extends from the apical end of each 
+neuron; sensory cilia sprout from the end of the dendrite into 
+the mucus lining the nasal cavity. An axon extends from the 
+basal end of each neuron to the olfactory bulb.
+B. A scanning electron micrograph of the olfactory epithelium 
+shows the dense mat of sensory cilia at the epithelial surface. Sup­
+porting cells (S) are columnar cells that extend the full depth of the 
+epithelium and have apical microvilli. Interspersed among the sup­
+porting cells is an olfactory sensory neuron (O) with its dendrite and 
+cilia, and a basal stem cell (B). (Reproduced, with permission, from 
+Morrison and Costanzo 1990. Copyright © 1990 Wiley-Liss, Inc.)
+To olfactory bulb
+Basal 
+cells
+Supporting
+cell
+Mucus
+Cilia
+A
+B
+Dendrite
+Olfactory
+sensory 
+neuron
+Axon
+B
+O
+S
+thin cilia that protrude into the mucus that coats the 
+nasal cavity (Figure 29–2). The cilia contain the odor­
+ant receptors as well as the transduction machinery 
+needed to amplify sensory signals from the receptors 
+and transform them into electrical signals in the neu­
+ron’s axon, which projects from the basal pole of the 
+neuron to the brain. The axons of olfactory sensory 
+neurons pass through the cribriform plate, a perfo­
+rated region in the skull above the nasal cavity, and 
+then terminate in the olfactory bulb (see Figure 29–1).
+Mammals Share a Large Family of 
+Odorant Receptors
+Odorant receptors are proteins encoded by a mul­
+tigene family that is evolutionarily conserved and 
+found in all vertebrate species. Humans have approxi­
+mately 350 different odorant receptors, whereas mice 
+have approximately 1,000. Although odorant receptors 
+belong to the G protein–coupled receptor superfamily, 
+they share sequence motifs not seen in other superfam­
+ily members. Significantly, the odorant receptors vary 
+considerably in amino acid sequence (Figure 29–3A).
+Like other G protein–coupled receptors, odorant 
+receptors have seven hydrophobic regions that are 
+likely to serve as transmembrane domains (Figure 
+29–3A). Detailed studies of other G protein–coupled 
+receptors, such as the β-adrenergic receptor, suggest 
+that odorant binding occurs in a pocket in the trans­
+membrane region formed by a combination of the 
+transmembrane domains. The amino acid sequences 
+of odorant receptors are especially variable in several 
+transmembrane domains, providing a possible basis 
+for variability in the odorant binding pocket that could 
+account for the ability of different receptors to recog­
+nize structurally diverse ligands.
+A second, smaller family of chemosensory recep­
+tors is also expressed in the olfactory epithelium. 
+These receptors, called trace amine-associated recep­
+tors (TAARs), are G protein–coupled, but their protein 
+sequence is unrelated to that of odorant receptors. 
+They are encoded by a small family of genes present 
+in humans and mice as well as fish. Studies in mice, 
+which have 14 different olfactory TAARs, indicate 
+that TAARs recognize volatile amines, one of which 
+is present in high concentrations in the urine of male 
+
+Chapter 29 / Smell and Taste: The Chemical Senses    685
+Figure 29–3  Odorant receptors.
+A. Odorant receptors have the seven transmembrane domains 
+characteristic of G protein–coupled receptors. They are related 
+to one another but vary in amino acid sequence (positions of 
+highest variability are shown here as black balls). (Reproduced, 
+with permission, from Buck and Axel 1991.)
+B. Binding of an odorant causes the odorant receptor to 
+interac

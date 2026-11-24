@@ -1,0 +1,106 @@
+Chapter 39 / Brain–Machine Interfaces    971
+to move a robotic arm faster and more accurately 
+than a native arm? Should continuous neural record­
+ings from BMIs, covering hours, days, or weeks, be 
+saved for future analysis, and are the security and 
+privacy issues the same or different from personal 
+genomics data? Should BMIs with preset content be 
+available for purchase, for example, to skip a grade 
+of mathematics in high school? Should an able-bodied 
+person be able to elect to receive an implanted motor 
+BMI? While the safe and ethical limits of such sen­
+sory, motor, and cognitive BMI treatments might 
+seem readily apparent, society continues to wrestle 
+with these same questions concerning other currently 
+available medical treatments. These include steroids 
+that enhance musculature, energy drinks (eg, caffeine) 
+that enhance alertness, and elective plastic surgery that 
+alters appearance.
+Although many of these ideas and questions may 
+appear far-fetched at present, as mechanisms of brain 
+function and dysfunction continue to be revealed, BMI 
+systems could build on these discoveries and create 
+even more daunting ethical quandaries. But equally 
+important is the immediate need to help people suf­
+fering from profound neurological disease and injury 
+through restorative BMIs. In order to achieve the right 
+balance, it is imperative that physicians, scientists, and 
+engineers proceed in close conversation and partner­
+ship with ethicists, government oversight agencies, 
+and patient advocacy groups.
+Highlights
+  1.  Brain–machine interfaces (BMIs) are medical 
+devices that read out and/or alter electrophysi­
+ological activity at the level of populations of 
+neurons. BMIs can help to restore lost sensory, 
+motor, or brain processing capabilities, as well as 
+regulate pathological neural activity.
+  2.  BMIs can help to restore lost sensory capabilities 
+by stimulating neurons to convey sensory infor­
+mation to the brain. Examples include cochlear 
+implants to restore audition or retinal prostheses 
+to restore vision.
+  3.  BMIs can help to restore lost motor capabilities 
+by measuring the activity from many individual 
+neurons, converting this neural information into 
+control signals, and guiding a paralyzed limb, 
+robotic limb, or computer cursor.
+  4.  Whereas motor BMIs aim to provide control of a 
+robotic limb or paralyzed limb, communication 
+BMIs aim to provide a fast and accurate interface 
+with a computer or other electronic devices.
+  5.  BMIs can help to regulate pathological neural 
+activity by measuring neural activity, processing 
+the neural activity, and subsequently stimulating 
+neurons. Examples include deep brain stimula­
+tors and antiseizure systems.
+  6.  Neural signals can be measured using different 
+technologies, 
+including 
+electroencephalogra­
+phy, electrocorticography, and intracortical elec­
+trodes. Intracortical electrodes record the activity 
+of neurons near the electrode tip and can also be 
+used to deliver electrical stimulation.
+  7.  To study movement encoding, one usually 
+considers the activity of an individual neuron 
+across many experimental trials. In contrast, for 
+movement decoding, one needs to consider the 
+activity of many neurons across an individual 
+experimental trial.
+  8.  A discrete decoder estimates one of several pos­
+sible movement goals from neural population 
+activity. In contrast, a continuous decoder esti­
+mates the moment-by-moment details of a move­
+ment from neural population activity.
+  9.  The field is making substantial progress in 
+increasing the performance of BMIs, measured in 
+terms of the speed and accuracy of the estimated 
+movements. It is now possible to move a com­
+puter cursor in a way that approaches the speed 
+and accuracy of arm movements.
+10.  In addition to controlling computer cursors, BMIs 
+can also guide a robotic limb or a paralyzed limb 
+using functional electrical stimulation. Develop­
+ments from preclinical experiments with able-
+bodied, nonhuman primates have subsequently 
+been tested in clinical trials with paralyzed people.
+11.  Future advances of BMI will depend, in part, on 
+developments in neurotechnology. These include 
+advances in hardware (eg, neural sensors and 
+low-power electronics), software (eg, supervisory 
+systems), and statistical methods (eg, decoding 
+algorithms).
+12.  An important direction for improving BMI per­
+formance is to provide the user with additional 
+forms of sensory feedback in addition to visual 
+feedback. An area of current investigation uses 
+stimulation of neurons to provide surrogate sen­
+sory feedback, representing somatosensation and 
+proprioception, during ongoing use.
+13.  Beyond helping paralyzed patients and ampu­
+tees, BMI is being increasingly used as a tool for 
+understanding brain function. BMIs simplify the 
+brain’s input and output interfaces and allow 
+the experimenter to define a causal relationship 
+between neural activity and movement.

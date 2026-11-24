@@ -1,0 +1,97 @@
+1172    Part VII / Development and the Emergence of Behavior
+Figure 47–12  The axons of retinal ganglion cells grow to 
+the optic tectum in discrete steps.  Two neurons that carry 
+information from the nasal half of the retina are shown. The 
+axon of one crosses the optic chiasm to reach the contralateral 
+optic tectum. The axon of the other also crosses the optic chi-
+asm but projects to the lateral geniculate nucleus. The numbers 
+indicate important landmarks on the axon’s journey. The grow-
+ing axon is directed toward the optic nerve head (the junction 
+of the nerve with the retina) (1), enters into the optic nerve 
+(2), extends through the optic nerve (3), swerves to remain 
+ipsilateral (not shown) or crosses to the contralateral side at the 
+optic chiasm (4), extends through the optic tract (5), enters into 
+the optic tectum or lateral geniculate nucleus (not shown) (6), 
+navigates to an appropriate rostrocaudal and dorsoventral position 
+on the tectum (7), turns to enter the neuropil (descends in chicks 
+as shown here; ascends in mammals) (8), stops at an appropriate 
+layer where a rudimentary terminal arbor is formed (9), and finally 
+is remodeled (10). (Abbreviations: A, anterior; P, posterior).
+A
+P
+1
+2
+3
+Optic chiasm
+6
+7
+4
+5
+Optic 
+nerve
+Optic 
+tract
+Lateral
+geniculate
+nucleus
+Optic tectum
+(superior colliculus)
+8
+9
+10
+2
+3
+4
+5
+6
+7
+8
+16
+colliculus, and small numbers project to the pulvinar, 
+superchiasmatic nucleus, and pretectal nuclei. Within 
+these targets, different retinal axons project to differ-
+ent regions. As Sperry showed, the retinal axons form 
+a precise retinotopic map on the tectal surface. Similar 
+maps form in other areas innervated by retinal axons 
+such as the lateral geniculate nucleus.
+Having reached an appropriate position within 
+the tectum, retinal axons need to find an appropriate 
+synaptic partner. To achieve this last leg of their jour-
+ney, retinal axons turn and dive into the tectal neuropil 
+(Figure 47–12), descending (or, in mammals, ascend-
+ing) along the surface of radial glial cells, which pro-
+vide a scaffold for radial axonal growth. Although 
+radial glial cells span the entire extent of the neu-
+roepithelium, each retinal axon confines its synaptic 
+terminals to a single layer. The dendrites of many post-
+synaptic cells extend through multiple layers and form 
+synapses along their entire length, but retinal inputs 
+are restricted to a small fraction of the target neuron’s 
+dendritic tree. These organizational features imply that 
+layer-specific cues arrest axonal elongation and trigger 
+arborization.
+The problem of long-distance axon navigation is 
+therefore solved by dividing the journey into short 
+segments in which intermediate targets guide the 
+axons along the path to their final targets. Some inter-
+mediate targets, such as the optic chiasm, are “decision” 
+regions where axons diverge.
+Reliance on intermediate targets is an effective 
+solution to the problem of long-distance axonal navi-
+gation but is not the only one. In some cases, the first 
+axons reach their targets when the embryo is small and 
+the distance to be covered is short. These “pioneer” 
+axons respond to molecular cues embedded in cells 
+or the extracellular matrix along their way. The first 
+axons to exit the retina fall within this class. Axons that 
+appear later, when distances are longer and obstacles 
+more numerous, can reach their targets by following 
+the pioneers. Yet another guidance mechanism is a 
+molecular gradient. Indeed, as we will see, gradients 
+of cell-surface molecules in the tectum inform axons 
+about their proper termination zone.
+Gradients of Ephrins Provide Inhibitory  
+Signals in the Brain
+So far, we have seen how retinal axons reach the tectum 
+by responding to a series of discrete directional cues. 
+However, these choices during growth do not account 

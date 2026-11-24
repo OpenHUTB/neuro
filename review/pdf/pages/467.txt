@@ -1,0 +1,74 @@
+422    Part IV / Perception
+depends on afferent signals from muscle spindle 
+receptors and efferent motor commands. Addition­
+ally, conscious sensations of finger position and hand 
+shape depend on cutaneous stretch receptors as well 
+as muscle spindles.
+Thermal Receptors Detect Changes in 
+Skin Temperature
+Although the size, shape, and texture of objects held 
+in the hand can be apprehended visually as well as 
+Figure 18–9  The muscle spindle is the principal receptor for 
+proprioception.
+A. The muscle spindle is located within skeletal muscle and is 
+excited by stretch of the muscle. It consists of a bundle of thin 
+(intrafusal) muscle fibers entwined by a pair of sensory axons. 
+It is also innervated by several motor axons (not shown) that 
+produce contraction of the intrafusal muscle fibers. Stretch-
+sensitive ion channels in the sensory nerve terminals are linked 
+to the cytoskeleton by the protein spectrin. (Adapted, with per­
+mission, from Sachs 1990.)
+B. The depolarizing receptor potential recorded in a group Ia 
+fiber innervating the muscle spindle is proportional to both the 
+velocity and amplitude of muscle stretch parallel to the myo­
+filaments. When stretch is maintained at a fixed length, the 
+receptor potential decays to a lower value. (Adapted, with per­
+mission, from Ottoson and Shepherd 1971.)
+C. Patch-clamp recordings of a single stretch-sensitive channel 
+in myocytes. Pressure is applied to the receptor cell membrane 
+by suction. At rest (0 cm Hg) the channel opens sporadically 
+for short time intervals. As the pressure applied to the mem­
+brane increases, the channel opens more often and remains 
+in the open state longer. This allows more current to flow 
+into the receptor cell, resulting in higher levels of depolariza­
+tion. (Adapted, with permission, from Guharay and Sachs 1984. 
+Copyright © 1984 The Physiological Society.)
+Afferent
+axons
+Intracellular
+Cytoskeletal strands
+Stretch-sensitive channels
+in sensory nerves
+Extracellular
+Ion channel
+Sensory
+endings
+Capsule
+Intrafusal
+muscle
+ﬁbers
+A  Muscle spindle
+B  Receptor potential in nerve
+0
+0
+0
+0.5
+1.0
+1.5
+100
+200
+5
+10
+Time (ms)
+Stretch
+(µm)
+Amplitude of 
+receptor potential (mV)
+15
+20
+25 ms
+2 pA
+C  Single-channel response to stretch
+0 cm Hg
+–3 cm Hg
+–5 cm Hg

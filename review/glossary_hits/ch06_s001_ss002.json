@@ -1,0 +1,343 @@
+{
+ "unit_id": "ch06_s001_ss002",
+ "entries": [
+  {
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "zh": "功能性核磁共振成像",
+   "abbrev": [
+    "fMRI"
+   ],
+   "source_line": 2550
+  },
+  {
+   "en": "Boold Oxygen-Level Dependent (BOLD)",
+   "zh": "血氧水平依赖",
+   "abbrev": [
+    "BOLD"
+   ],
+   "source_line": 860
+  },
+  {
+   "en": "echo planar imaging (EPI)",
+   "zh": "平面回波成像",
+   "abbrev": [
+    "EPI"
+   ],
+   "source_line": 1987
+  },
+  {
+   "en": "fibrous astrocyte",
+   "zh": "纤维性星形胶质细胞",
+   "abbrev": [],
+   "source_line": 2366
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "local neuron",
+   "zh": "局部神经元",
+   "abbrev": [],
+   "source_line": 3959
+  },
+  {
+   "en": "neuropil",
+   "zh": "神经胶质细胞",
+   "abbrev": [],
+   "source_line": 4760
+  },
+  {
+   "en": "oligodendrocyte-myelin glycoprotein (OMgp)",
+   "zh": "髓鞘少突胶质细胞糖蛋白",
+   "abbrev": [
+    "OMgp"
+   ],
+   "source_line": 4965
+  },
+  {
+   "en": "perinodal astroglial processes (PNP)",
+   "zh": "神经结节周围的星状胶质细胞突起",
+   "abbrev": [
+    "PNP"
+   ],
+   "source_line": 5329
+  },
+  {
+   "en": "quantitative magnetic resonance imaging (qMRI)",
+   "zh": "定量磁共振成像",
+   "abbrev": [
+    "qMRI"
+   ],
+   "source_line": 5910
+  },
+  {
+   "en": "body tilt with respect to earth vertical or body-in-space (BS)",
+   "zh": "身体相对于地球垂直倾斜或身体在空间中倾斜",
+   "abbrev": [
+    "BS"
+   ],
+   "source_line": 848
+  },
+  {
+   "en": "Calcium-calmodulin (CaM)-dependent protein kinase II (CaMKII)",
+   "zh": "钙/钙调蛋白依赖性蛋白激酶 2",
+   "abbrev": [
+    "CaM",
+    "CaMKII"
+   ],
+   "source_line": 955
+  },
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "Excited-Excited neuron (EE neuron)",
+   "zh": "双耳兴奋神经元",
+   "abbrev": [
+    "EE neuron"
+   ],
+   "source_line": 2237
+  },
+  {
+   "en": "glial cell (G)",
+   "zh": "胶质细胞",
+   "abbrev": [
+    "G"
+   ],
+   "source_line": 2720
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "Müller glia",
+   "zh": "米勒胶质细胞",
+   "abbrev": [],
+   "source_line": 4559
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "oligodendrocyte",
+   "zh": "少突胶质细胞",
+   "abbrev": [],
+   "source_line": 4956
+  },
+  {
+   "en": "Principles of Psychology",
+   "zh": "《心理学原理》",
+   "abbrev": [],
+   "source_line": 5733
+  },
+  {
+   "en": "% 表示每一种刺激强度（横坐标）下刺激被觉察到的百分数（纵坐标）的曲线。 psychometric function",
+   "zh": "心理测量函数",
+   "abbrev": [],
+   "source_line": 5850
+  },
+  {
+   "en": "rab-interacting molecules (RIMs)",
+   "zh": "Rab相互作用分子",
+   "abbrev": [
+    "RIMs"
+   ],
+   "source_line": 5913
+  },
+  {
+   "en": "regional cerebral metabolic rate for glucose (rCMRglc)",
+   "zh": "区域大脑葡萄糖代谢率",
+   "abbrev": [
+    "rCMRglc"
+   ],
+   "source_line": 6024
+  },
+  {
+   "en": "Suppressor of cytokine signaling 3 (SOCS3)",
+   "zh": "细胞因子信号通路抑制因子3",
+   "abbrev": [
+    "SOCS3"
+   ],
+   "source_line": 6971
+  },
+  {
+   "en": "% ‌Tetraspan membrane protein in hair-cell stereocilia‌，也被称为Lhfpl5（Lipoma HMGIC fusion partner-like 5 protein），是一种跨膜蛋白，主要表达在听觉系统的内耳毛细胞立体纤毛上。该蛋白在维持毛细胞的机械敏感性和听觉功能中起着重要作用‌ % 官方命名法 LHFPL5 基因 tetraspan membrane protein in hair-cell stereocilia (TMHS, LHFPL5)",
+   "zh": "毛细胞静纤毛中的四跨膜蛋白",
+   "abbrev": [
+    "TMHS, LHFPL5"
+   ],
+   "source_line": 7134
+  },
+  {
+   "en": "the biology of the mind",
+   "zh": "心理生物学",
+   "abbrev": [],
+   "source_line": 7143
+  },
+  {
+   "en": "a disintegrin and metalloproteinase (ADAM)",
+   "zh": "一种去整合蛋白和金属蛋白酶",
+   "abbrev": [
+    "ADAM"
+   ],
+   "source_line": 79
+  },
+  {
+   "en": "ATP-binding cassette transporter (ABC transporter)",
+   "zh": "ATP结合盒式转运蛋白",
+   "abbrev": [
+    "ABC transporter"
+   ],
+   "source_line": 95
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "angle of the foot in space",
+   "zh": "脚在空间中的角度",
+   "abbrev": [],
+   "source_line": 456
+  },
+  {
+   "en": "arrestin",
+   "zh": "抑制蛋白",
+   "abbrev": [],
+   "source_line": 594
+  },
+  {
+   "en": "bimodal neuron",
+   "zh": "双模态神经元",
+   "abbrev": [],
+   "source_line": 820
+  },
+  {
+   "en": "body angle relative to the foot (BF)",
+   "zh": "身体相对于脚的角度",
+   "abbrev": [
+    "BF"
+   ],
+   "source_line": 845
+  },
+  {
+   "en": "cAMP response element binding protein (CREB)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CREB"
+   ],
+   "source_line": 973
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

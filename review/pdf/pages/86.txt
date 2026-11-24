@@ -1,0 +1,69 @@
+Chapter 2 / Genes and Behavior    41
+B
+Flies emerging from pupal cases per hour
+20
+30
+10
+0
+Normal
+20
+30
+10
+00
+1
+2
+Days
+3
+4
+0
+1
+2
+Days
+3
+4
+Arrhythmic
+20
+30
+10
+0
+Long-day
+40
+60
+20
+0
+Short-day
+A
+Normal
+Short-day mutant
+Long-day mutant
+Arrhythmic mutant
+24 hours
+19 hours
+28 hours
+accumulates, per transcription falls (Figure 2–13). The 
+24-hour cycle comes about because the accumulation 
+and activation of PER protein is delayed by many 
+hours after the transcription of per, a result of PER 
+phosphorylation, PER instability, and interactions 
+with other cycling proteins.
+The molecular properties of per, clock, and related genes 
+generate all properties essential for circadian rhythm.
+1.	 The transcription of circadian rhythm genes var­
+ies with the 24-hour cycle: PER activity is high at 
+night; CLOCK activity is high during the day.
+Figure 2–11  A single gene governs the circadian rhythms of 
+behaviors in Drosophila. Mutations in the period, or per, gene 
+affect all circadian behaviors regulated by the fly’s internal clock. 
+(Reproduced, with permission, from Konopka and Benzer 1971.)
+A. Locomotor rhythms in normal Drosophila and three strains 
+of per mutants: short-day, long-day, and arrhythmic. Flies were 
+shifted from a cycle of 12 hours of light and 12 hours of dark 
+into continuous darkness, and activity was then monitored 
+under infrared light. Thick segments in the record indicate 
+activity.
+B. Normal adult fly populations emerge from their pupal 
+cases in cyclic fashion, even in constant darkness. The 
+plots show the number of flies (in each of four populations) 
+emerging per hour over a 4-day period of constant darkness. 
+The arrhythmic mutant population emerges without any 
+discernible rhythm.

@@ -1,0 +1,348 @@
+{
+ "unit_id": "ch45_s005_ss001",
+ "entries": [
+  {
+   "en": "Preganglionic autonomic motor neurons (PGC)",
+   "zh": "节前自主运动神经元",
+   "abbrev": [
+    "PGC"
+   ],
+   "source_line": 5676
+  },
+  {
+   "en": "PIWI-interacting RNA (piRNA)",
+   "zh": "与Piwi蛋白相作用的核糖核酸",
+   "abbrev": [
+    "piRNA"
+   ],
+   "source_line": 5476
+  },
+  {
+   "en": "homeodomain protein",
+   "zh": "同源异型结构域蛋白",
+   "abbrev": [],
+   "source_line": 3091
+  },
+  {
+   "en": "Hox genes",
+   "zh": "同源异型基因",
+   "abbrev": [],
+   "source_line": 3139
+  },
+  {
+   "en": "Hox protein (HOX protein)",
+   "zh": "同源异型蛋白",
+   "abbrev": [
+    "HOX protein"
+   ],
+   "source_line": 3142
+  },
+  {
+   "en": "mammalian target of rapamycin complex 1 (mTORC1)",
+   "zh": "哺乳动物雷帕霉素靶蛋白复合体1",
+   "abbrev": [
+    "mTORC1"
+   ],
+   "source_line": 4089
+  },
+  {
+   "en": "RNA-binding protein",
+   "zh": "核糖核酸结合蛋白",
+   "abbrev": [],
+   "source_line": 6196
+  },
+  {
+   "en": "% ？ Staufen",
+   "zh": "双链核糖核酸结合蛋白",
+   "abbrev": [],
+   "source_line": 6764
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "complementary DNA (cDNA)",
+   "zh": "互补脱氧核糖核酸",
+   "abbrev": [
+    "cDNA"
+   ],
+   "source_line": 1358
+  },
+  {
+   "en": "DeoxyriboNucleic Acid (DNA)",
+   "zh": "脱氧核糖核酸",
+   "abbrev": [
+    "DNA"
+   ],
+   "source_line": 1758
+  },
+  {
+   "en": "Janus kinase-signal transducer and activator of transcription (JAK/STAT)",
+   "zh": "两面神激酶-信号转导和转录激活因子",
+   "abbrev": [
+    "JAK/STAT"
+   ],
+   "source_line": 3517
+  },
+  {
+   "en": "left flexor motor neurons (lFmn)",
+   "zh": "左屈肌运动神经元",
+   "abbrev": [
+    "lFmn"
+   ],
+   "source_line": 3879
+  },
+  {
+   "en": "midbrain-hindbrain boundary (MHB)",
+   "zh": "中脑和后脑边界",
+   "abbrev": [
+    "MHB"
+   ],
+   "source_line": 4379
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "Ribonucleic Acid interference (RNAi)",
+   "zh": "核糖核酸干扰",
+   "abbrev": [
+    "RNAi"
+   ],
+   "source_line": 6127
+  },
+  {
+   "en": "right flexor motor neurons (rFmn)",
+   "zh": "右屈肌运动神经元",
+   "abbrev": [
+    "rFmn"
+   ],
+   "source_line": 6166
+  },
+  {
+   "en": "trigeminal motor nucleus",
+   "zh": "三叉神经运动核",
+   "abbrev": [],
+   "source_line": 7388
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "aristaless related homeobox (ARX)",
+   "zh": "Aristaless相关同源异型盒基因",
+   "abbrev": [
+    "ARX"
+   ],
+   "source_line": 585
+  },
+  {
+   "en": "cytomegalovirus",
+   "zh": "巨细胞病毒",
+   "abbrev": [],
+   "source_line": 1596
+  },
+  {
+   "en": "flexor carpi ulnaris (FCU)",
+   "zh": "尺侧腕屈肌",
+   "abbrev": [
+    "FCU"
+   ],
+   "source_line": 2397
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "lateral motor columns (LMC)",
+   "zh": "外侧运动柱",
+   "abbrev": [
+    "LMC"
+   ],
+   "source_line": 3816
+  },
+  {
+   "en": "long noncoding RNA (lncRNA)",
+   "zh": "长链非编码核糖核酸",
+   "abbrev": [
+    "lncRNA"
+   ],
+   "source_line": 3978
+  },
+  {
+   "en": "mammalian target of rapamycin (mTOR)",
+   "zh": "哺乳动物雷帕霉素靶蛋白",
+   "abbrev": [
+    "mTOR"
+   ],
+   "source_line": 4086
+  },
+  {
+   "en": "% 神经突触前膜胞内蛋白13 mammalian uncoordinated-13 (Munc13)",
+   "zh": "哺乳动物非协调蛋白13",
+   "abbrev": [
+    "Munc13"
+   ],
+   "source_line": 4093
+  },
+  {
+   "en": "motor neurons (MN)",
+   "zh": "运动神经元",
+   "abbrev": [
+    "MN"
+   ],
+   "source_line": 4496
+  },
+  {
+   "en": "motor neuron pool",
+   "zh": "运动神经元池",
+   "abbrev": [],
+   "source_line": 4499
+  },
+  {
+   "en": "Non-coding RNA (ncRNA)",
+   "zh": "非编码核糖核酸",
+   "abbrev": [
+    "ncRNA"
+   ],
+   "source_line": 4814
+  },
+  {
+   "en": "small noncoding RNA",
+   "zh": "小非编码核糖核酸",
+   "abbrev": [],
+   "source_line": 6629
+  },
+  {
+   "en": "Spinal trigeminal nucleus (STN)",
+   "zh": "三叉神经脊髓核",
+   "abbrev": [
+    "STN"
+   ],
+   "source_line": 6709
+  },
+  {
+   "en": "Suppressor of cytokine signaling 3 (SOCS3)",
+   "zh": "细胞因子信号通路抑制因子3",
+   "abbrev": [
+    "SOCS3"
+   ],
+   "source_line": 6971
+  },
+  {
+   "en": "survival motor neuron (SMN)",
+   "zh": "运动神经元生存",
+   "abbrev": [
+    "SMN"
+   ],
+   "source_line": 6977
+  },
+  {
+   "en": "ventral spinocerebellar tract (VSCT)",
+   "zh": "腹侧脊髓小脑束神经元",
+   "abbrev": [
+    "VSCT"
+   ],
+   "source_line": 7606
+  },
+  {
+   "en": "visuomovement neuron",
+   "zh": "视觉运动神经元",
+   "abbrev": [],
+   "source_line": 7734
+  },
+  {
+   "en": "apoptosis activating factor-1 (Apaf-1)",
+   "zh": "凋亡蛋白酶激活因子1",
+   "abbrev": [
+    "Apaf-1"
+   ],
+   "source_line": 554
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

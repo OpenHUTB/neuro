@@ -1,0 +1,119 @@
+1444    Part IX / Diseases of the Nervous System
+Figure 57–14  The myotonias and periodic paralyses are 
+caused by mutations in genes that code for diverse voltage-
+gated ion channels in the skeletal muscle membrane. Some 
+of these channel disorders are characterized only by myotonia, 
+some by periodic paralysis without myotonia, and some by both 
+myotonia and paralysis. Some clinical disorders (eg, hypoka­
+lemic periodic paralysis) can arise from defects in different 
+channels in different individuals.
+expressed in skeletal muscle. The resulting mutant Na+ 
+channels have inactivation defects. Subtle inactivation 
+defects produce myotonia, whereas more pronounced 
+defects result in chronic depolarization and loss of 
+excitability with paralysis (Figure 57–12A–C). Hypoka­
+lemic paralysis is caused by missense mutations in the 
+voltage-sensor domains of either Ca2+ channels or Na+ 
+channels in skeletal muscle. Disruption of the voltage-
+sensor domain allows an influx of ion current through 
+an anomalous pathway, separate from the channel pore 
+(Figure 57–13). This current “leak” in resting fibers 
+produces a susceptibility to depolarization and loss of 
+A
+B
+1
+2
+3
+4
+5
+6
+–110
+–100
+–90
+–80
+–70
+–60
+Vr  (mV)
+Extracellular [K+] (mM)
+HypoPP
+Normal
+a b
+EK
+Extracellular
+side
+Cytoplasmic
+side
+– – –
++ + +
+Cation
+leak 
+Voltage
+sensor
++
++++
++
+Myotonia
+Myotonia
+congenita
+Cl– channel
+CLCN1
+Na+ channel
+SCN4A
+Na+ channel
+SCN4A
+Na+ channel
+SCN4A
+Na+ channel
+SCN4A
+K+ channel
+Kir2.1
+Ca2+ channel
+CACNL1S
+Periodic paralysis
+Potassium-
+aggravated
+myotonia
+Paramyotonia
+congenita
+Hyperkalemic
+periodic
+paralysis
+Hypokalemic
+periodic paralysis
+Andersen
+syndrome
+excitability in low extracellular K+. A rare form of peri­
+odic paralysis that is characterized by weakness, devel­
+opmental defects, and cardiac irritability is caused by 
+primary mutations in an inwardly rectifying K+ channel 
+important for the resting potential (Figure 57–13).
+In myotonia congenita, muscle stiffness is present 
+from birth and is nonprogressive. Unlike myotonic 
+dystrophy, there is no muscle wasting, permanent 
+muscle weakness, or other organ involvement. Con­
+genital myotonia is a consequence of mutations in the 
+gene coding for the ClC-1 Cl– channel in skeletal mus­
+cle membrane (Figure 57–14). The resultant decrease 
+Figure 57–13  Hypokalemic periodic paralysis (HypoPP) is 
+caused by leaky ion channels. 
+A. In HypoPP, missense mutations in the voltage-sensor domains 
+create leaky Ca2+ or Na+ channels that allow cation influx via an 
+anomalous pathway separate from the channel pore.
+B. Although this leak is small (~0.5% of the total resting 
+membrane conductance), model simulations show that it 
+causes an increased susceptibility to depolarization of resting 
+potential (Vr), resulting in inexcitability and weakness as the 
+external [K+] is lowered. This paradoxical depolarization of Vr 
+diverges from the Nernst potential for K+ (EK) because of loss 
+of the contribution from the inward rectifier K+ channel in low 
+[K+]. Normally, this depolarization occurs only at extremely 
+low [K+] (<2 mM) and is not seen in healthy people, but for 
+patients with HypoPP, the cation leak shifts the depolarization 
+point into the physiological range of [K+]. For this simulation, 
+in 3.3 mM [K+] (line b), excitability is preserved for normals 
+(Vr = –95.6 mV), whereas HypoPP fibers may be excitable 
+(Vr = –89 mV) or refractory and inexcitable (Vr = –67.7 mV). 
+Reduction of [K+] to 3.0 mM (line a) results in complete loss 
+of excitability for all HypoPP fibers (–66.3 mV) and retained 
+excitability for normal fibers (Vr = –97.8 mV). (Adapted, with 
+permission, from Cannon 2017.)

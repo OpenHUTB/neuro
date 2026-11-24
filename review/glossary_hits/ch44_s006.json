@@ -1,0 +1,349 @@
+{
+ "unit_id": "ch44_s006",
+ "entries": [
+  {
+   "en": "PIWI-interacting RNA (piRNA)",
+   "zh": "与Piwi蛋白相作用的核糖核酸",
+   "abbrev": [
+    "piRNA"
+   ],
+   "source_line": 5476
+  },
+  {
+   "en": "Allan Rechtschaffen",
+   "zh": "艾伦雷克尚芬",
+   "abbrev": [],
+   "source_line": 313
+  },
+  {
+   "en": "Alzheimer disease (AD)",
+   "zh": "阿尔茨海默病",
+   "abbrev": [
+    "AD"
+   ],
+   "source_line": 338
+  },
+  {
+   "en": "cGMP-dependent protein kinase (PKG)",
+   "zh": "环磷酸腺苷依赖蛋白激酶",
+   "abbrev": [
+    "PKG"
+   ],
+   "source_line": 1151
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "messenger Ribonucleic Acid (mRNA)",
+   "zh": "信使核糖核酸",
+   "abbrev": [
+    "mRNA"
+   ],
+   "source_line": 4334
+  },
+  {
+   "en": "neuropil",
+   "zh": "神经胶质细胞",
+   "abbrev": [],
+   "source_line": 4760
+  },
+  {
+   "en": "sporadic AD",
+   "zh": "散发性阿尔茨海默病",
+   "abbrev": [],
+   "source_line": 6728
+  },
+  {
+   "en": "vacuolar-type H^+-ATPase (V-ATPase)",
+   "zh": "空泡型氢离子三磷酸腺苷转运酶",
+   "abbrev": [
+    "V-ATPase"
+   ],
+   "source_line": 7540
+  },
+  {
+   "en": "adenosine triphosphatases (ATPase)",
+   "zh": "三磷酸腺苷酶",
+   "abbrev": [
+    "ATPase"
+   ],
+   "source_line": 200
+  },
+  {
+   "en": "adenosine triphosphate (ATP)",
+   "zh": "三磷酸腺苷",
+   "abbrev": [
+    "ATP"
+   ],
+   "source_line": 203
+  },
+  {
+   "en": "Alois Alzheimer",
+   "zh": "阿尔茨海默",
+   "abbrev": [],
+   "source_line": 328
+  },
+  {
+   "en": "cAMP response element binding protein (CREB)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CREB"
+   ],
+   "source_line": 973
+  },
+  {
+   "en": "CREB binding protein (CBP)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CBP"
+   ],
+   "source_line": 1517
+  },
+  {
+   "en": "extracellular signal-regulated kinase",
+   "zh": "细胞外信号调节激酶",
+   "abbrev": [],
+   "source_line": 2276
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "Mas-related G protein-coupled receptor (Mrgpr)",
+   "zh": "Mas相关三磷酸鸟苷结合蛋白偶联受体",
+   "abbrev": [
+    "Mrgpr"
+   ],
+   "source_line": 4146
+  },
+  {
+   "en": "mitogen-activated/ERK kinase (MEK)",
+   "zh": "有丝分裂原活化/细胞外信号调节激酶",
+   "abbrev": [
+    "MEK"
+   ],
+   "source_line": 4439
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "oligodendrocyte-myelin glycoprotein (OMgp)",
+   "zh": "髓鞘少突胶质细胞糖蛋白",
+   "abbrev": [
+    "OMgp"
+   ],
+   "source_line": 4965
+  },
+  {
+   "en": "perinodal astroglial processes (PNP)",
+   "zh": "神经结节周围的星状胶质细胞突起",
+   "abbrev": [
+    "PNP"
+   ],
+   "source_line": 5329
+  },
+  {
+   "en": "RNA-binding protein",
+   "zh": "核糖核酸结合蛋白",
+   "abbrev": [],
+   "source_line": 6196
+  },
+  {
+   "en": "sleep-promoting neuron",
+   "zh": "睡眠促进神经元",
+   "abbrev": [],
+   "source_line": 6605
+  },
+  {
+   "en": "% ？ Staufen",
+   "zh": "双链核糖核酸结合蛋白",
+   "abbrev": [],
+   "source_line": 6764
+  },
+  {
+   "en": "% TMC1和TMC2主要定位在耳蜗的毛细胞的立体纤毛的顶端，参与机械转导过程。 transmembrane channel-like proteins 1 and 2 (TMC1/2)",
+   "zh": "跨膜离子通道样蛋白1/2",
+   "abbrev": [
+    "TMC1/2"
+   ],
+   "source_line": 7357
+  },
+  {
+   "en": "wake-promoting neuron",
+   "zh": "觉醒促进神经元",
+   "abbrev": [],
+   "source_line": 7772
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "adenosine triphosphate (ADP)",
+   "zh": "二磷酸腺苷",
+   "abbrev": [
+    "ADP"
+   ],
+   "source_line": 194
+  },
+  {
+   "en": "adenosine triphosphatase",
+   "zh": "腺苷三磷酸酶",
+   "abbrev": [],
+   "source_line": 197
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "Amyloid neuropathy",
+   "zh": "淀粉样神经病变",
+   "abbrev": [],
+   "source_line": 387
+  },
+  {
+   "en": "amyloid precursor protein (APP)",
+   "zh": "淀粉样前体蛋白",
+   "abbrev": [
+    "APP"
+   ],
+   "source_line": 393
+  },
+  {
+   "en": "body tilt with respect to earth vertical or body-in-space (BS)",
+   "zh": "身体相对于地球垂直倾斜或身体在空间中倾斜",
+   "abbrev": [
+    "BS"
+   ],
+   "source_line": 848
+  },
+  {
+   "en": "Calcium-calmodulin (CaM)-dependent protein kinase II (CaMKII)",
+   "zh": "钙/钙调蛋白依赖性蛋白激酶 2",
+   "abbrev": [
+    "CaM",
+    "CaMKII"
+   ],
+   "source_line": 955
+  },
+  {
+   "en": "cAMP response element (CRE)",
+   "zh": "环磷酸腺苷应答元件",
+   "abbrev": [
+    "CRE"
+   ],
+   "source_line": 970
+  },
+  {
+   "en": "commissural interneurons (CIN)",
+   "zh": "连合中间神经元",
+   "abbrev": [
+    "CIN"
+   ],
+   "source_line": 1338
+  },
+  {
+   "en": "complementary DNA (cDNA)",
+   "zh": "互补脱氧核糖核酸",
+   "abbrev": [
+    "cDNA"
+   ],
+   "source_line": 1358
+  },
+  {
+   "en": "cyclic adenosine monophosphate (cAMP)",
+   "zh": "环磷酸腺苷",
+   "abbrev": [
+    "cAMP"
+   ],
+   "source_line": 1568
+  },
+  {
+   "en": "cytoplasmic polyadenylation element binding protein (CPEB)",
+   "zh": "胞质聚腺苷酸化元件结合蛋白",
+   "abbrev": [
+    "CPEB"
+   ],
+   "source_line": 1602
+  },
+  {
+   "en": "DeoxyriboNucleic Acid (DNA)",
+   "zh": "脱氧核糖核酸",
+   "abbrev": [
+    "DNA"
+   ],
+   "source_line": 1758
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

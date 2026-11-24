@@ -1,0 +1,101 @@
+Chapter 19 / Touch    467
+are stimulated together are linked anatomically 
+and functionally in central relays. Body parts that 
+are especially sensitive to touch—the hands, feet, 
+and mouth—are represented in large areas of the 
+brain, reflecting the importance of tactile informa­
+tion conveyed from these regions.
+6.	 Another function of the central pathways is the 
+transformation of the disaggregated representa­
+tion of object properties among thousands of neu­
+rons to an integrated representation of complex 
+object properties in a few neurons. Convergent 
+excitatory connections between neurons repre­
+senting neighboring skin areas and intracortical 
+inhibitory circuits enable higher-order cortical 
+cells to integrate global features of objects. In this 
+manner, the somatosensory areas of the brain rep­
+resent properties common to particular classes of 
+objects.
+7.	 A third function is regulating the afferent flow 
+of somatosensory information. The peripheral 
+fibers deliver much more information than can 
+be handled at any one moment; the central neural 
+pathways compensate by selecting information 
+for delivery to the mechanisms of perception and 
+memory. Recurrent pathways from higher brain 
+areas modify the ascending information provided 
+by touch receptors, thus fitting the stream of sen­
+sory information to previous experience and task 
+goals.
+8.	 Finally, the touch system provides information nec­
+essary for the control and guidance of movement. 
+Interactions between sensory and motor areas of 
+parietal and frontal cortex provide a neural mecha­
+nism for planning desired actions, for predicting 
+the sensory consequences of motor behaviors, and 
+for skill learning from repeated experience.
+ Esther P. Gardner 
+Selected Reading
+Freund HJ. 2003. Somatosensory and motor disturbances in 
+patients with parietal lobe lesions. Adv Neurol 93:179–193.
+Harris KD, Shepherd GMG. 2015. The neocortical circuit: 
+themes and variations. Nat Neurosci 18:170–181.
+Johnson KO. 2001. The roles and functions of cutaneous 
+mechanoreceptors. Curr Opin Neurobiol 11:455–461.
+Jones EG. 2000. Cortical and subcortical contributions to 
+activity-dependent plasticity in primate somatosensory 
+cortex. Annu Rev Neurosci 23:1–37.
+Jones EG, Peters A (eds). 1986. Cerebral Cortex. Vol 5, Sensory-
+Motor Areas and Aspects of Cortical Connectivity. New York: 
+Plenum Press.
+Kaas JH, Gardner EP (eds). 2008. The Senses: A Comprehensive 
+Reference. Vol 6, Somatosensation. Oxford: Elsevier.
+Milner AD, Goodale MA. 1995. The Visual Brain in Action. 
+Oxford: Oxford Univ. Press.
+Mountcastle VB. 1995. The parietal system and some higher 
+brain functions. Cerebral Cortex 5:377–390.
+Mountcastle VB. 2005. The Sensory Hand: Neural Mechanisms of 
+Somatic Sensation. Cambridge, MA: Harvard Univ. Press.
+Romo R, Salinas E. 2003. Flutter discrimination: neural 
+codes, perception, memory and decision making. Nat 
+Rev Neurosci 4:203–218.
+Wing AM, Haggard P, Flanagan JR (eds). 1996. Hand and 
+Brain. San Diego, CA: Academic Press.
+References
+Bennett-Clarke CA, Chiaia NL, Rhodes RW. 1997. Contribu­
+tions of raphe-cortical and thalamocortical axons to the 
+transient somatotopic pattern of serotonin immunoreac­
+tivity in rat cortex. Somatosens Mot Res 14:27–33.
+Birznieks I, Macefield VG, Westling G, Johansson RS. 2009. 
+Slowly adapting mechanoreceptors in the borders of the 
+human fingernail encode fingertip forces. J Neurosci 
+29:9370–9379.
+Bolanowski SJ, Pawson L. 2003. Organization of Meissner 
+corpuscles in the glabrous skin of monkey and cat. 
+Somatosens Mot Res 20:223–231.
+Brisben AJ, Hsiao SS, Johnson KO. 1999. Detection of vibra­
+tion transmitted through an object grasped in the hand. 
+J Neurophysiol 81:1548–1558.
+Brochier T, Boudreau M-J, Paré M, Smith AM. 1999. The effects of 
+muscimol inactivation of small regions of motor and soma­
+tosensory cortex on independent finger movements and 
+force control in the precision grip. Exp Brain Res 128:31–40.
+Carlson M. 1981. Characteristics of sensory deficits follow­
+ing lesions of Brodmann’s areas 1 and 2 in the postcentral 
+gyrus of Macaca mulatta. Brain Res 204:424–430.
+Chapman CE, Meftah el-M. 2005. Independent controls of 
+attentional influences in primary and secondary soma­
+tosensory cortex. J Neurophysiol 94:4094–4107.
+Connor C, Hsiao SS, Phillips J, Johnson KO. 1990. Tactile 
+roughness: neural codes that account for psychophysical 
+magnitude estimates. J Neurosci 10:3823–3836.
+Costanzo RM, Gardner EP. 1980. A quantitative analysis of 
+responses of direction-sensitive neurons in somatosensory 
+cortex of alert monkeys. J Neurophysiol 43:1319–1341.
+DiCarlo JJ, Johnson KO, Hsaio SS. 1998. Structure of recep­
+tive fields in area 3b of primary somatosensory cortex in 
+the alert monkey. J Neurosci 18:2626–2645.
+Edin BB, Abbs JH. 1991. Finger movement responses of cuta­
+neous mechanoreceptors in the dorsal skin of the human 
+hand. J Neurophysiol 65:657–670.

@@ -1,0 +1,27 @@
+Chapter 23 / Intermediate-Level Visual Processing and Visual Primitives     551
+Figure 23–6  Contour integration reflects the perceptual 
+rules of proximity and good continuation. (Adapted, with 
+permission, from Li and Gilbert 2002.)
+A. A straight line composed of one or more contour elements 
+with the same oblique orientation appears in the center of 
+each of the four images here. In some images, the line pops 
+out more or less immediately, without searching. Factors that 
+contribute to contour saliency include the number of contour 
+elements (compare the first and second frames), the spacing of 
+the elements (third frame), and the smoothness of the contour 
+(bottom frame). When the spacing between elements is too 
+large or the orientation difference between them too great, one 
+must search the image to find the contour.
+B. These perceptual properties are reflected in the horizontal con­
+nections between columns of V1 neurons with similar orientation 
+selectivity. As long as the visual elements are spaced sufficiently 
+close together, excitation can propagate from cell to cell, thus 
+facilitating the responses of V1 neurons. Each neuron in the net­
+work then augments the responses of neurons on either side, 
+and the facilitated responses propagate across the network.
+Features affecting contour saliency
+Number of line elements
+Smoothness of contour
+Spacing of collinear line elements
+A  Visual ﬁeld
+B  Laterally connected V1 neurons

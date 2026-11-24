@@ -1,0 +1,101 @@
+642    Part IV / Perception
+Figure 27–12  Vestibular nystagmus.  The trace shows the 
+eye position of a subject in a chair rotated counterclockwise at 
+a constant rate in the dark. At the beginning of the trace, the 
+eye moves slowly at the same speed as the chair (slow phase) 
+and occasionally makes rapid resetting movements (quick 
+phase). The speed of the slow phase gradually decreases until 
+the eye no longer moves regularly. (Reproduced, with permis­
+sion, from Leigh and Zee 2015.)
+Eye
+position 40°
+R
+L
+5 s
+Quick phase
+Slow phase
+signals during rotation occurs through the velocity 
+storage network.
+If head rotation stops abruptly, the endolymph 
+continues to be displaced in the same direction that 
+the head had formerly rotated. With rightward rota­
+tion, this inhibits the right horizontal canal and excites 
+the left horizontal canal, resulting in a sensation of left­
+ward rotation and a corresponding left-beating nys­
+tagmus. However, this occurs only in darkness. In the 
+light, optokinetic reflexes suppress postrotatory nys­
+tagmus since there is no visual motion stimulus.
+The Translational Vestibulo-Ocular Reflex 
+Compensates for Linear Motion and Head Tilts
+When the head rotates, all images move with the same 
+velocity on the retina. When the head moves sideways, 
+however, the image of a close object moves more rap­
+idly across the retina than does the image of a distant 
+object. This can be understood easily by consider­
+ing what happens when a person looks out the side 
+window of a moving car. Objects near the side of the 
+road move out of view almost with the speed of the 
+car, whereas distant objects disappear more slowly. To 
+compensate for linear head movement, the vestibular 
+system must take into account the distance to the object 
+being viewed—the more distant the object, the smaller 
+the needed eye movement. During linear movements 
+that do not involve head rotation, an appropriate trans­
+lational VOR is elicited, driven by input from the oto­
+lith organs. Neurons in the vestibular nuclei, including 
+some different from those providing the main drive to 
+the rotational VOR, carry this signal to the extraocular 
+motor neuron pools.
+Side-to-side head movements result in a horizon­
+tal eye movement in a direction opposite to the head 
+movement. Vertical displacements of the body, such as 
+during walking or running, elicit oppositely directed 
+vertical eye movements to stabilize gaze. However, in 
+contrast to the rotational VOR where a head rotation 
+is compensated by an equal but opposite eye rotation, 
+horizontal displacement must be compensated by an 
+eye rotation that depends on the viewed object dis­
+tance, a nontrivial computation. For example, during a 
+lateral head displacement, nearby objects move on the 
+retina more rapidly than distant ones. So, in order to 
+stabilize a nearby object on the retina, the eyes need to 
+rotate by a larger amount than is needed for a distant 
+object. Thus, the horizontal compensatory eye move­
+ments that are elicited during lateral motion scale with 
+target distance; the closer the target, the larger is the 
+compensatory eye movement. Similarly, as in the rota­
+tional VOR, compensatory responses to translation 
+occur at relatively short latency (10–12 ms).
+Fore-aft translations produce converging and 
+diverging eye movements that bring the eyes together 
+or move them apart. The amount of convergence or 
+divergence is also dependent upon visual target dis­
+tance, such that close visual objects produce large eye 
+movements and distant visual objects produce little 
+eye movements. Further, the amount of relative left 
+and right eye movement is dependent upon visual 
+object eccentricity relative to straight ahead. Unlike the 
+rotational VOR that is a full-field image stabilization 
+reflex, the goal of the translational VOR is to selec­
+tively stabilize visual objects on the fovea. In general, 
+the two eyes move disjunctively, consisting of either a 
+pure vergence movement or a combination of vergence 
+and conjugate eye movements. In practice, although 
+the direction of the evoked eye movement is typically 
+consistent with geometrical predictions, the primate/
+human translational VOR typically undercompensates 
+for near-target viewing, with gains of only about 0.5.
+The translational VOR differs from the rotational 
+VOR in the ability to generate compensatory eye 
+movements during translation that optimize visual 
+acuity on the central retina. These abilities appear to 
+be specific to frontal-eyed animals, such as primates. 
+Many lateral-eyed species, like the rabbit, do not gen­
+erate eye movements that compensate for the visual 
+consequences of translation during self-motion.
+Because gravity exerts a constant linear accelera­
+tion force on the head, the otolith organs also sense 
+the orientation of the head relative to gravity. When 
+the head tilts away from the vertical in the roll plane—
+around the axis running from the occiput to the nose—
+the eyes rotate in the opposite direction to reduce the 

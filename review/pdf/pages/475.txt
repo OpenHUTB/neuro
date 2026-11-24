@@ -1,0 +1,142 @@
+430    Part IV / Perception
+Figure 18–13  The distribution of dermatomes in the 
+spinal cord and brain stem. A dermatome is the area of 
+skin and deeper tissues innervated by a single dorsal root 
+or branch of the trigeminal nerve. The dermatomes of the 
+31 pairs of dorsal root nerves are projected onto the surface 
+of the body and labeled by the foramen through which each 
+nerve enters the spinal cord. The 8 cervical (C), 12 thoracic 
+(T), 5 lumbar (L), 5 sacral (S), and single coccygeal roots are 
+numbered rostrocaudally for each division of the vertebral 
+column. The facial skin, cornea, scalp, dura, and intraoral 
+regions are innervated by the ophthalmic (I), maxillary (II), 
+and mandibular (III) divisions of the trigeminal nerve 
+(cranial nerve V). Level C1 has no dorsal root, only a ventral 
+(or motor) root. Dermatome maps provide an important diag­
+nostic tool for localizing the site of injury to the spinal cord 
+and dorsal roots. However, the boundaries of the dermato­
+mes are less distinct than shown here because the axons 
+comprising a dorsal root originate from several different 
+peripheral nerves, and each peripheral nerve contributes 
+fibers to several adjacent dorsal roots.
+Area innervated by
+trigeminal nerve
+Area innervated by
+trigeminal nerve
+I
+II
+III
+S1
+S1
+S1
+L5
+L5
+L4
+L4
+L3
+L3
+L2
+L2
+L1
+L1
+S3
+S4
+T12
+T11
+T10
+T9
+T8
+T7
+T6
+T5
+T4
+T3
+T2
+C4
+C5
+C5
+C6
+C7
+C7
+C6
+C8
+C8
+T1
+T1
+C3
+C3
+C2
+C2
+C2
+C3
+C4
+T2
+C5
+C5
+C5
+C6
+C6
+C6
+C8
+C8
+C7
+C7
+T1
+T1
+T3
+T4
+T5
+T6
+T7
+T8
+T9
+T10
+T11
+T12
+L1
+L2
+L3
+S3
+L3
+L4
+L4
+S1
+S1
+L5
+L5
+S5
+S4
+S1
+S1
+S2
+III
+I
+II
+S1
+L5
+L5
+L4
+L4
+L5
+S2
+S2
+single type (Figure 18–14) and therefore transmit infor­
+mation about noxious, thermal, or visceral stimuli. 
+Inputs from warm, cold, itch, and pain receptors have 
+been identified in lamina I, and some neurons have 
+unique cellular morphologies that correlate with sen­
+sory modalities. Lamina I neurons generally have 
+small receptive fields localized to one dermatome.
+Neurons in lamina II are interneurons that receive 
+inputs from Aδ and C fibers and make excitatory or 
+inhibitory connections to neurons in laminae I, IV, 
+and V that project to higher brain centers. The more 
+superficial portion of lamina II receives input from 
+peptidergic nociceptors that release substance P or 
+CGRP together with glutamate at their central syn­
+apses. Fibers terminating in the deeper part of lamina II 
+are purinergic; they release ATP at their central syn­
+apses and express the lectin IB4. Co-transmitters such 
+as ATP provide useful immunostaining markers for 
+identifying specific classes of sensory nerve fibers 
+(Figure 18–2C,D).

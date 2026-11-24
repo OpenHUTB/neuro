@@ -1,0 +1,73 @@
+Chapter 24 / High-Level Visual Processing: From Vision to Cognition     577
+Figure 24–11  Neural activity representing an object is 
+sustained while the object is held in working memory. 
+(Reproduced, with permission, from Fuster and Jervey 1982. 
+Copyright © 1982 Society for Neuroscience.)
+A. Monkeys were trained to perform a color match-to-sample 
+task. For example, a red stimulus was first presented and the 
+animal later had to choose a red stimulus from among many 
+colored stimuli. The task incorporated a brief delay (1–2 seconds) 
+between display of the sample and the match, during which 
+information about the correct target color had to be maintained 
+in working memory. The purple area in the monkey’s brain indi­
+cates the inferior temporal cortex.
+B. Peristimulus time histograms and raster plots of action 
+potentials illustrate responses of a single neuron in the inferior 
+temporal cortex during the delayed match-to-sample task. The 
+upper record is from trials in which the sample was red, and the 
+lower record is from trials in which it was green (shown here as 
+blue). The recordings show that the cell responds preferentially 
+to red stimuli. In trials with a green sample, the activity of the 
+neuron does not change, whereas in trials with a red sample, 
+the cell exhibited a brief burst of activity following presentation 
+of the sample and continued firing throughout the delay. Many 
+visual neurons in the inferior temporal and prefrontal cortices 
+exhibit this kind of behavior.
+ 
+Number of spikes
+30
+25
+20
+15
+10
+5
+0
+–15
+–10
+–5
+0
+5
+10
+Time (s)
+15
+20
+25
+30
+Cell is selective for red
+Delay
+Sample
+Match
+A
+B
+responses, as one would expect if functional connec­
+tions had been enhanced, whereas responses elicited 
+by unpaired objects were unrelated. Recordings from 
+individual inferior temporal neurons while monkeys 
+were learning new visual associations showed that a 
+cell’s responses to paired objects became more simi­
+lar over the course of training (Figure 24–12). Most 
+importantly, the changes in neuronal activity occurred 
+on the same timescale as the changes in behavior, and 
+the changes in neural activity depended on successful 
+learning.
+These learning-dependent changes in the stimu­
+lus selectivity of inferior temporal cortex neurons 
+are long-lasting, suggesting that this cortical region 
+is part of the neural circuitry for associative visual 
+memories. The experimental results also support the 
+view that learned associations are implemented rap­
+idly by changes in the strength of synaptic connections 
+between neurons representing the associated stimuli.
+We know that the hippocampus and neocorti­
+cal areas of the medial temporal lobe—the perirhi­
+nal, entorhinal, and parahippocampal cortices—are 

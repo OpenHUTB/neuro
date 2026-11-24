@@ -1,0 +1,328 @@
+{
+ "unit_id": "ch31_pre",
+ "entries": [
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "compound muscle action potential (CMAP)",
+   "zh": "复合肌肉动作电位",
+   "abbrev": [
+    "CMAP"
+   ],
+   "source_line": 1373
+  },
+  {
+   "en": "fast motor unit",
+   "zh": "快运动单位",
+   "abbrev": [],
+   "source_line": 2332
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "motor unit",
+   "zh": "运动单位",
+   "abbrev": [],
+   "source_line": 4511
+  },
+  {
+   "en": "motor unit potentials (MUP)",
+   "zh": "运动单位电位波",
+   "abbrev": [
+    "MUP"
+   ],
+   "source_line": 4514
+  },
+  {
+   "en": "peripheral nervous system",
+   "zh": "周围神经系统",
+   "abbrev": [],
+   "source_line": 5338
+  },
+  {
+   "en": "rab-interacting molecules (RIMs)",
+   "zh": "Rab相互作用分子",
+   "abbrev": [
+    "RIMs"
+   ],
+   "source_line": 5913
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "slow motor unit",
+   "zh": "慢运动单位",
+   "abbrev": [],
+   "source_line": 6614
+  },
+  {
+   "en": "sympathetic nervous system (SNS)",
+   "zh": "交感神经系统",
+   "abbrev": [
+    "SNS"
+   ],
+   "source_line": 6996
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "% 昼夜节律转录因子 BMAL1",
+   "zh": "脑和肌肉芳烃受体核转位蛋白1",
+   "abbrev": [],
+   "source_line": 839
+  },
+  {
+   "en": "compound nerve action potential",
+   "zh": "复合神经动作电位",
+   "abbrev": [],
+   "source_line": 1376
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "designer receptors exclusively activated by designer drugs (DREADDs)",
+   "zh": "设计药物激活的设计受体",
+   "abbrev": [
+    "DREADDs"
+   ],
+   "source_line": 1773
+  },
+  {
+   "en": "executive control processes",
+   "zh": "执行控制过程",
+   "abbrev": [],
+   "source_line": 2243
+  },
+  {
+   "en": "extrapyramidal motor system",
+   "zh": "锥体外运动系统",
+   "abbrev": [],
+   "source_line": 2282
+  },
+  {
+   "en": "fusimotor system",
+   "zh": "肌梭运动系统",
+   "abbrev": [],
+   "source_line": 2559
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "left flexor motor neurons (lFmn)",
+   "zh": "左屈肌运动神经元",
+   "abbrev": [
+    "lFmn"
+   ],
+   "source_line": 3879
+  },
+  {
+   "en": "motor neurons (MN)",
+   "zh": "运动神经元",
+   "abbrev": [
+    "MN"
+   ],
+   "source_line": 4496
+  },
+  {
+   "en": "motor neuron pool",
+   "zh": "运动神经元池",
+   "abbrev": [],
+   "source_line": 4499
+  },
+  {
+   "en": "motor system",
+   "zh": "运动系统",
+   "abbrev": [],
+   "source_line": 4508
+  },
+  {
+   "en": "movement-related neuron",
+   "zh": "运动相关神经元",
+   "abbrev": [],
+   "source_line": 4520
+  },
+  {
+   "en": "phosphate-activated glutaminase (PAG)",
+   "zh": "磷酸激活的谷氨酰胺酶",
+   "abbrev": [
+    "PAG"
+   ],
+   "source_line": 5410
+  },
+  {
+   "en": "Preganglionic autonomic motor neurons (PGC)",
+   "zh": "节前自主运动神经元",
+   "abbrev": [
+    "PGC"
+   ],
+   "source_line": 5676
+  },
+  {
+   "en": "pyramidal motor system",
+   "zh": "锥体运动系统",
+   "abbrev": [],
+   "source_line": 5895
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  },
+  {
+   "en": "right flexor motor neurons (rFmn)",
+   "zh": "右屈肌运动神经元",
+   "abbrev": [
+    "rFmn"
+   ],
+   "source_line": 6166
+  },
+  {
+   "en": "somatic motor system",
+   "zh": "躯体运动系统",
+   "abbrev": [],
+   "source_line": 6663
+  },
+  {
+   "en": "survival motor neuron (SMN)",
+   "zh": "运动神经元生存",
+   "abbrev": [
+    "SMN"
+   ],
+   "source_line": 6977
+  },
+  {
+   "en": "trigeminal motor nucleus",
+   "zh": "三叉神经运动核",
+   "abbrev": [],
+   "source_line": 7388
+  },
+  {
+   "en": "Vernier task",
+   "zh": "装游标的任务",
+   "abbrev": [],
+   "source_line": 7650
+  },
+  {
+   "en": "visuomovement neuron",
+   "zh": "视觉运动神经元",
+   "abbrev": [],
+   "source_line": 7734
+  },
+  {
+   "en": "% 术语表 % 安装英文字母的顺序进行排列（但不区分大小写） % 空格、数字在英文字符之前，特殊符号在英文符号之后 % 参考： https://zhuanlan.zhihu.com/p/273186198 %chap:preface %tablehtbp % 2tabular@#1@#2tabular %换行指令 % % 名词列表 tab:0_1 1.0 %设置表格内行间距 %4.5mm longtablelll % 参考：https://blog.csdn.net/weixin_43849277/article/details/115249293 % 设置标题的字体 % 字体设为small（对应五号字体，还有其他选择） % bf表示加粗显示 % stretch=1.25表示1.25倍行距 % justification=raggedright设置左对齐，默认情况应该就是左对齐，不齐可能是设置了首部缩进。 font=large,bf,stretch=1.25 % https://blog.csdn.net/maths_girl/article/details/107030167 *专用名词中英对照表 tab:0_1 英文（缩略词）",
+   "zh": "中文",
+   "abbrev": [],
+   "source_line": 24
+  },
+  {
+   "en": "abducens nerve (abducens)",
+   "zh": "外旋神经",
+   "abbrev": [
+    "abducens"
+   ],
+   "source_line": 101
+  },
+  {
+   "en": "abducens nucleus",
+   "zh": "外旋神经核",
+   "abbrev": [],
+   "source_line": 104
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

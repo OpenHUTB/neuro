@@ -1,0 +1,57 @@
+G protein
+Inactive
+Ras-like
+domain
+GDP
+GDP
+α-helical
+domain
+Active
+B  Interaction of receptor and G protein
+A  Typical G protein–coupled receptor
+GDP
+GTP
+P
+P
+NH2
+Asp113
+Extracellular side
+Cytoplasmic side
+Gs binding
+site
+Ser
+Ser
+HOOC
+HOOC
+NH2
+P
+P
+P
+Figure 14–3  G protein–coupled receptors contain seven 
+membrane-spanning domains.
+A. The β2-adrenergic receptor shown here is representative 
+of G protein–coupled receptors, including the β1-adrenergic 
+and muscarinic acetylcholine (ACh) receptors and rhodopsin. 
+It consists of a single subunit with an extracellular amino ter­
+minus, intracellular carboxy terminus, and seven membrane-
+spanning α-helixes. The binding site for the neurotransmitter 
+lies in a cleft in the receptor formed by the transmembrane 
+helixes. The amino acid residue aspartic acid (Asp)-113 par­
+ticipates in binding. The part of the receptor indicated in 
+brown associates with Gs protein α-subunits. Two serine (Ser) 
+residues in the intracellular carboxy-terminal tail are sites for 
+phosphorylation by specific receptor kinases, which helps 
+inactivate the receptor. (Adapted, with permission, from 
+Frielle et al. 1989.)
+B. Models based on X-ray crystal structures of the β2-
+adrenergic receptor (blue) interacting with the Gs protein in 
+the inactive guanosine diphosphate (GDP)-bound state and 
+the active guanosine triphosphate (GTP)-bound state. A high-
+affinity synthetic agonist is bound in the transmembrane region 
+near the extracellular surface of the membrane (space-filling 
+model). The αs-, β-, and γ-subunits of the inactive Gs protein 
+are shown in brown, cyan, and purple, respectively. In the 
+active state, αs (gold) undergoes a conformational change that 
+enables it to interact with adenylyl cyclase. (Adapted, with per­
+mission, from Kobilka 2013. Copyright © 2013 Wiley-VCH Verlag 
+GmbH & Co. KGaA, Weinheim.)

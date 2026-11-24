@@ -1,0 +1,14 @@
+{"schema_version":"1.0","unit_id":"ch03_s001_ss002","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":241,"line_end":241,"original":"其膜特性与神经元并不相同","replacement":"其膜特性与神经元的并不相同",
+   "category":"搭配不当","severity":"minor","rationale":"比较项不对应：“膜特性”与“神经元”属不同范畴，补出“的（膜特性）”后比较对象一致。","confidence":0.6,"basis":"汉语比较句要求前后比较项同类；style_rules 第 3 条"},
+  {"id":"g002","line_start":242,"line_end":242,"original":"并不直接参与神经元的电信号传递这一功能","replacement":"并不直接承担神经元的电信号传递这一功能",
+   "category":"搭配不当","severity":"minor","rationale":"“参与……功能”动宾搭配不合习惯，功能宜用“承担/具有”，参与宜带“过程/活动”。","confidence":0.55,"basis":"现代汉语动宾搭配习惯；style_rules 第 3 条"},
+  {"id":"g003","line_start":243,"line_end":243,"original":"并且似乎在早期发育过程中指导神经连接以及通过学习形成新的或改变的神经元间连接的稳定性上扮演着重要角色。","replacement":"并且似乎在早期发育过程中指导神经连接的形成，并在维持通过学习形成的新连接或发生改变的已有连接的稳定性上扮演着重要角色。",
+   "category":"句式杂糅","severity":"major","rationale":"原句把“在……过程中指导……”与“在……上扮演重要角色”两种结构硬拼，且“指导……稳定性”动宾不搭；拆为“指导……形成”＋“在维持……稳定性上扮演角色”后结构完整、语义不变。","confidence":0.6,"basis":"style_rules 第 5 条（句式杂糅）、第 3 条（搭配不当）"},
+  {"id":"g004","line_start":244,"line_end":244,"original":"对其特性的认知也从支持细胞转变为神经元的功能性伙伴","replacement":"对它们的认识也从将胶质细胞视为支持细胞转变为将其视为神经元的功能性伙伴",
+   "category":"搭配不当","severity":"minor","rationale":"“认知从支持细胞转变为伙伴”主宾不搭：转变的是对胶质细胞角色的看法，而非“认知”本身变成伙伴；补出“视为”使主谓宾相配。","confidence":0.6,"basis":"style_rules 第 3 条；语义逻辑"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"本小节仅 232–244 行有正文；未改动任何 .tex 文件。"}

@@ -1,0 +1,343 @@
+{
+ "unit_id": "ch00_g076",
+ "entries": [
+  {
+   "en": "substantia nigra and ventral tegmental area of the midbrain (SN/VTA)",
+   "zh": "黑质/中脑腹侧被盖区",
+   "abbrev": [
+    "SN/VTA"
+   ],
+   "source_line": 6876
+  },
+  {
+   "en": "% https://baijiahao.baidu.com/s?id=1666552686968660296&wfr=spider&for=pc subtractive inhibition",
+   "zh": "减法抑制",
+   "abbrev": [],
+   "source_line": 6898
+  },
+  {
+   "en": "sudden unexpected death in epilepsy (SUDEP)",
+   "zh": "癫痫突发意外死亡",
+   "abbrev": [
+    "SUDEP"
+   ],
+   "source_line": 6904
+  },
+  {
+   "en": "sublenticular extended amygdala (SLEA)",
+   "zh": "近管状延伸杏仁核",
+   "abbrev": [
+    "SLEA"
+   ],
+   "source_line": 6854
+  },
+  {
+   "en": "sudden infant death syndrome (SIDS)",
+   "zh": "婴儿猝死综合症",
+   "abbrev": [
+    "SIDS"
+   ],
+   "source_line": 6907
+  },
+  {
+   "en": "substantia nigra pars compacta (SNc, SNpc)",
+   "zh": "黑质致密部",
+   "abbrev": [
+    "SNc, SNpc"
+   ],
+   "source_line": 6879
+  },
+  {
+   "en": "STS-temporalparietal junction",
+   "zh": "颞上沟-颞顶联合区",
+   "abbrev": [],
+   "source_line": 6842
+  },
+  {
+   "en": "substantia nigra pars reticulata (SNr)",
+   "zh": "黑质网状部",
+   "abbrev": [
+    "SNr"
+   ],
+   "source_line": 6882
+  },
+  {
+   "en": "Samuel Detwiler",
+   "zh": "塞缪尔戴特威勒",
+   "abbrev": [],
+   "source_line": 6913
+  },
+  {
+   "en": "% 中脑 ventral tegmental area (VTA)",
+   "zh": "腹侧被盖区",
+   "abbrev": [
+    "VTA"
+   ],
+   "source_line": 7613
+  },
+  {
+   "en": "superior cerebellar peduncle (SCP)",
+   "zh": "小脑上脚",
+   "abbrev": [
+    "SCP"
+   ],
+   "source_line": 6922
+  },
+  {
+   "en": "subject",
+   "zh": "受试者 Submodality && 亚模态",
+   "abbrev": [],
+   "source_line": 6864
+  },
+  {
+   "en": "subthalamic nucleus (STN)",
+   "zh": "丘脑底核",
+   "abbrev": [
+    "STN"
+   ],
+   "source_line": 6888
+  },
+  {
+   "en": "subfornical organ (SFO)",
+   "zh": "穹窿下器",
+   "abbrev": [
+    "SFO"
+   ],
+   "source_line": 6919
+  },
+  {
+   "en": "ventral lateral aspect of the ventromedial hypothalamic nucleus (vlVMH)",
+   "zh": "下丘脑腹内侧核的腹侧侧面",
+   "abbrev": [
+    "vlVMH"
+   ],
+   "source_line": 7573
+  },
+  {
+   "en": "generalized epilepsy with febrile seizures plus (GEFS+ syndrome)",
+   "zh": "全面性癫痫伴热性惊厥附加综合症",
+   "abbrev": [
+    "GEFS+ syndrome"
+   ],
+   "source_line": 2637
+  },
+  {
+   "en": "lateral magnocellular nucleus of the anterior neostriatum (LMAN)",
+   "zh": "新纹状体前部大细胞核外侧部",
+   "abbrev": [
+    "LMAN"
+   ],
+   "source_line": 3813
+  },
+  {
+   "en": "Laterodorsal tegmental nucleus",
+   "zh": "背外侧被盖核",
+   "abbrev": [],
+   "source_line": 3849
+  },
+  {
+   "en": "laterodorsal tegmental nucleus (LDT)",
+   "zh": "背外侧被盖核",
+   "abbrev": [
+    "LDT"
+   ],
+   "source_line": 3852
+  },
+  {
+   "en": "nucleus subceruleus",
+   "zh": "蓝斑下核",
+   "abbrev": [],
+   "source_line": 4874
+  },
+  {
+   "en": "striatonigral",
+   "zh": "黑质-纹状体",
+   "abbrev": [],
+   "source_line": 6833
+  },
+  {
+   "en": "stylohyoid",
+   "zh": "茎突舌骨肌",
+   "abbrev": [],
+   "source_line": 6845
+  },
+  {
+   "en": "subceruleus neuron",
+   "zh": "蓝斑下核",
+   "abbrev": [],
+   "source_line": 6848
+  },
+  {
+   "en": "Subfornical organ",
+   "zh": "穹窿下器",
+   "abbrev": [],
+   "source_line": 6851
+  },
+  {
+   "en": "substrate protein",
+   "zh": "底物蛋白",
+   "abbrev": [],
+   "source_line": 6885
+  },
+  {
+   "en": "subventricular zone (SVZ)",
+   "zh": "室下区",
+   "abbrev": [
+    "SVZ"
+   ],
+   "source_line": 6901
+  },
+  {
+   "en": "ventral subparaventricular zone (vSPZ)",
+   "zh": "腹侧脑室下区",
+   "abbrev": [
+    "vSPZ"
+   ],
+   "source_line": 7609
+  },
+  {
+   "en": "Dejerine-Roussy syndrome",
+   "zh": "丘脑综合征；德热里纳-鲁西综合症",
+   "abbrev": [],
+   "source_line": 1722
+  },
+  {
+   "en": "dorsolateral striatum (DLS)",
+   "zh": "背外侧纹状体",
+   "abbrev": [
+    "DLS"
+   ],
+   "source_line": 1894
+  },
+  {
+   "en": "% 肿瘤坏死因子受体家族的成员Fas(也称为Apo1或CD95)是关键的凋亡受体之一,其配体是一种存在于细胞表面的三聚体内膜蛋白。 Fas Associating Death Domain Containing Protein (FADD)",
+   "zh": "含Fas关联死亡域蛋白",
+   "abbrev": [
+    "也称为Apo1或CD95",
+    "FADD"
+   ],
+   "source_line": 2329
+  },
+  {
+   "en": "MECP2 duplication syndrome (MDS)",
+   "zh": "甲基-CpG结合蛋白重复综合症",
+   "abbrev": [
+    "MDS"
+   ],
+   "source_line": 4192
+  },
+  {
+   "en": "medial nucleus of the dorsolateral thalamus (DLM)",
+   "zh": "丘脑背外侧内侧核",
+   "abbrev": [
+    "DLM"
+   ],
+   "source_line": 4226
+  },
+  {
+   "en": "outer subventricular zone (OSVZ)",
+   "zh": "室下外侧区",
+   "abbrev": [
+    "OSVZ"
+   ],
+   "source_line": 5061
+  },
+  {
+   "en": "reticular nucleus of the thalamus (RT)",
+   "zh": "丘脑网状核",
+   "abbrev": [
+    "RT"
+   ],
+   "source_line": 6076
+  },
+  {
+   "en": "robust nucleus of the archistriatum (RA)",
+   "zh": "古纹状体强健核",
+   "abbrev": [
+    "RA"
+   ],
+   "source_line": 6226
+  },
+  {
+   "en": "Striatum (STR)",
+   "zh": "纹状体",
+   "abbrev": [
+    "STR"
+   ],
+   "source_line": 6836
+  },
+  {
+   "en": "Striola",
+   "zh": "弧形微纹",
+   "abbrev": [],
+   "source_line": 6839
+  },
+  {
+   "en": "subiculum",
+   "zh": "海马下托",
+   "abbrev": [],
+   "source_line": 6857
+  },
+  {
+   "en": "substance P",
+   "zh": "P 物质（肽物质）",
+   "abbrev": [],
+   "source_line": 6870
+  },
+  {
+   "en": "substantia gelatinosa",
+   "zh": "胶状质",
+   "abbrev": [],
+   "source_line": 6873
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

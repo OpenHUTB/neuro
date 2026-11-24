@@ -1,0 +1,105 @@
+Chapter 34 / Voluntary Movement: Motor Cortices    821
+voluntary control is the pyramidal tract, which originates 
+in cortical layer V in a number of precentral and parietal 
+areas. The pyramidal tract contains axons that termi­
+nate in brain stem motor structures (the corticobulbar 
+tract) and axons that project down to the spinal cord 
+(corticospinal tract). Precentral areas include not only 
+M1 but also SMA, PMd, PMv, and the cingulate motor 
+areas (Figure 34–3). Descending fibers from S-I and 
+parietal areas, including PE and PFG, also travel in the 
+pyramidal tract. The pre-SMA and pre-PMd do not 
+send axons directly to the spinal cord; instead, their 
+descending outputs reach the spinal cord indirectly 
+through projections to other subcortical structures.
+Most corticospinal tract axons originating in one 
+hemisphere cross to the other side of the midline (decus­
+sate) at the pyramid in the caudal medulla, and from 
+there project to the spinal cord itself, forming the lateral 
+corticospinal tract. A small portion does not decussate 
+and forms the ventral corticospinal tract. Many corti­
+cospinal axons in primates, and virtually all corticospi­
+nal axons in other mammals, terminate only on spinal 
+interneurons and exert their influence on voluntary 
+movement indirectly through spinal interneuronal and 
+reflex pathways. In monkeys, all corticospinal axons 
+from premotor cortical areas and many from M1 termi­
+nate on interneurons in the spinal intermediate zone, 
+whereas postcentral and parietal areas target interneu­
+rons in the dorsal horn. The terminal endings of a size­
+able portion of the corticospinal axons arising from M1 
+in primates, but not other mammals, arborize at their 
+targets and synapse directly on spinal alpha motor neu­
+rons that in turn innervate muscles; these M1 neurons 
+with direct monosynaptic projections to spinal motor 
+neurons are called corticomotoneuronal cells.
+Any voluntary arm movement can have destabi­
+lizing effects on the rest of the body due to mechanical 
+interactions between body segments. Thus, control of 
+voluntary arm movements requires coordination with 
+neural circuits responsible for the control of posture 
+and balance. This is mediated by descending projec­
+tions from cortical motor areas to the reticular forma­
+tion, which in turn project to the spinal cord via the 
+reticulospinal tract (Chapters 33 and 36).
+Imposing a Delay Period Before the Onset of 
+Movement Isolates the Neural Activity Associated 
+With Planning From That Associated With 
+Executing the Action
+Voluntary movement requires the intervention of a 
+number of neural processes between the arrival of sali­
+ent sensory inputs and the initiation of an appropriate 
+motor response. With the development in the 1960s of 
+single-cell recording in the cerebral cortex of awake 
+animals, tasks that experimentally manipulate differ­
+ent attributes of movements have been used to study 
+every cortical area involved in the control of arm and 
+hand movements to try to identify neural correlates of 
+the presumed control processes in each area.
+In “reaction-time” tasks, animals make a prespecified 
+response when they detect a particular stimulus, such 
+as reaching to a target when it appears (Figure 34–4A). 
+The stimulus informs the animal both what movement 
+to make and when to make it. However, reaction times 
+in such tasks are typically short, often less than 300 ms, 
+and most or all putative planning stages leading up to 
+the initiation of the movement are accomplished within 
+that brief time. This makes it very difficult to discern 
+what kinds of information are represented in the activity 
+of the neurons at each given moment and thus to what 
+processes they are contributing (Figure 34–4B).
+However, a critical feature of voluntary behavior is 
+that movement initiation is not obligatory the instant 
+an intention to act is formed. This volitional control 
+over the timing of movement has been exploited by so-
+called “instructed-delay” motor tasks (Figure 34–4A), 
+in which an instructional cue informs the animal about 
+specific aspects of an impending movement such as 
+the location of a target, but the animal must withhold 
+the response until a delayed stimulus signals when to 
+make the movement. This protocol allows researchers 
+to dissociate in time the neural processes associated 
+with the early stages of planning the intended act from 
+those that are directly coupled in real time to the initia­
+tion and control of the movement.
+As expected, neurons in all the movement-related 
+cortical areas discharge prior to and during move­
+ment execution in reaction-time tasks (Figure 34–4B), 
+and their activity correlates systematically with differ­
+ent properties of movements, such as their direction, 
+velocity, spatial trajectory, and causal forces and mus­
+cle activity. Critically, however, many neurons in the 
+same areas also signal information about an intended 
+motor act during an instructed-delay period long 
+before its initiation (Figure 34–4B). Thus, even though 
+planning and execution are distinct serial stages in 
+voluntary motor control, they are not implemented by 
+distinct neural populations in different cortical areas. 
+Moreover, even a well-trained monkey will occasion­
+ally make the wrong movement in response to an 
+instructional cue. In those trials, the activity during the 
+delay period generally predicts the erroneous motor 
+response that the monkey will eventually make. This 
+is compelling evidence that the activity is a neural cor­
+relate of the monkey’s motor intentions, not a passive 
+sensory response to the instructional cues.

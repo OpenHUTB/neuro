@@ -1,0 +1,330 @@
+{
+ "unit_id": "ch52_s003_ss001",
+ "entries": [
+  {
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "zh": "功能性核磁共振成像",
+   "abbrev": [
+    "fMRI"
+   ],
+   "source_line": 2550
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "Boold Oxygen-Level Dependent (BOLD)",
+   "zh": "血氧水平依赖",
+   "abbrev": [
+    "BOLD"
+   ],
+   "source_line": 860
+  },
+  {
+   "en": "Danielle Bassett",
+   "zh": "丹妮尔巴西特",
+   "abbrev": [],
+   "source_line": 1636
+  },
+  {
+   "en": "functional connectivity",
+   "zh": "功能连接 functional electrical stimulation (FES) && 功能性电刺激",
+   "abbrev": [],
+   "source_line": 2547
+  },
+  {
+   "en": "basal ganglia",
+   "zh": "基底神经节",
+   "abbrev": [],
+   "source_line": 720
+  },
+  {
+   "en": "frontotemporal dementia with Parkinson disease type 17 (FTPD17)",
+   "zh": "额颞叶痴呆伴帕金森病17型",
+   "abbrev": [
+    "FTPD17"
+   ],
+   "source_line": 2534
+  },
+  {
+   "en": "Henry Molaison (HM, H.M.)",
+   "zh": "亨利莫莱森",
+   "abbrev": [
+    "HM, H.M."
+   ],
+   "source_line": 3023
+  },
+  {
+   "en": "operant conditioning",
+   "zh": "操作性条件反射",
+   "abbrev": [],
+   "source_line": 4984
+  },
+  {
+   "en": "quantitative magnetic resonance imaging (qMRI)",
+   "zh": "定量磁共振成像",
+   "abbrev": [
+    "qMRI"
+   ],
+   "source_line": 5910
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  },
+  {
+   "en": "Turk-Browne",
+   "zh": "图尔克布朗",
+   "abbrev": [],
+   "source_line": 7452
+  },
+  {
+   "en": "visuomovement neuron",
+   "zh": "视觉运动神经元",
+   "abbrev": [],
+   "source_line": 7734
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "central autonomic network",
+   "zh": "中枢自主神经网络",
+   "abbrev": [],
+   "source_line": 1071
+  },
+  {
+   "en": "conditioned response (CR)",
+   "zh": "条件反射",
+   "abbrev": [
+    "CR"
+   ],
+   "source_line": 1382
+  },
+  {
+   "en": "congenital sensory neuropathy",
+   "zh": "先天性感觉性神经病变",
+   "abbrev": [],
+   "source_line": 1416
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "delay eyeblink conditioning",
+   "zh": "延迟性眨眼条件反射",
+   "abbrev": [],
+   "source_line": 1731
+  },
+  {
+   "en": "dorsomedial striatum (DMS)",
+   "zh": "背内侧纹状体",
+   "abbrev": [
+    "DMS"
+   ],
+   "source_line": 1903
+  },
+  {
+   "en": "explicit memory",
+   "zh": "外显记忆",
+   "abbrev": [],
+   "source_line": 2249
+  },
+  {
+   "en": "eyelid conditioning",
+   "zh": "眼睑条件反射",
+   "abbrev": [],
+   "source_line": 2298
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "hippocampal formation",
+   "zh": "海马体结构",
+   "abbrev": [],
+   "source_line": 3076
+  },
+  {
+   "en": "Huntington",
+   "zh": "亨廷顿病",
+   "abbrev": [],
+   "source_line": 3154
+  },
+  {
+   "en": "Huntington-like 2",
+   "zh": "类亨廷顿病2型",
+   "abbrev": [],
+   "source_line": 3157
+  },
+  {
+   "en": "instrumental conditioning",
+   "zh": "工具性条件反射",
+   "abbrev": [],
+   "source_line": 3408
+  },
+  {
+   "en": "lateral magnocellular nucleus of the anterior neostriatum (LMAN)",
+   "zh": "新纹状体前部大细胞核外侧部",
+   "abbrev": [
+    "LMAN"
+   ],
+   "source_line": 3813
+  },
+  {
+   "en": "likely gene disrupting (LGD)",
+   "zh": "可能的基因破坏",
+   "abbrev": [
+    "LGD"
+   ],
+   "source_line": 3930
+  },
+  {
+   "en": "medial ganglionic eminence",
+   "zh": "内侧神经节隆起",
+   "abbrev": [],
+   "source_line": 4207
+  },
+  {
+   "en": "medial superior temporal (MST)",
+   "zh": "内侧颞叶上部",
+   "abbrev": [
+    "MST"
+   ],
+   "source_line": 4259
+  },
+  {
+   "en": "medial temporal (MT)",
+   "zh": "内侧颞叶",
+   "abbrev": [
+    "MT"
+   ],
+   "source_line": 4262
+  },
+  {
+   "en": "movement-related neuron",
+   "zh": "运动相关神经元",
+   "abbrev": [],
+   "source_line": 4520
+  },
+  {
+   "en": "Parkinson disease (PD)",
+   "zh": "帕金森病",
+   "abbrev": [
+    "PD"
+   ],
+   "source_line": 5192
+  },
+  {
+   "en": "Pavlovian conditioning",
+   "zh": "巴甫洛夫条件反射",
+   "abbrev": [],
+   "source_line": 5268
+  },
+  {
+   "en": "phasic dopamine",
+   "zh": "相位性多巴胺",
+   "abbrev": [],
+   "source_line": 5380
+  },
+  {
+   "en": "Preganglionic autonomic motor neurons (PGC)",
+   "zh": "节前自主运动神经元",
+   "abbrev": [
+    "PGC"
+   ],
+   "source_line": 5676
+  },
+  {
+   "en": "rab-interacting molecules (RIMs)",
+   "zh": "Rab相互作用分子",
+   "abbrev": [
+    "RIMs"
+   ],
+   "source_line": 5913
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "reaction time",
+   "zh": "响应时间",
+   "abbrev": [],
+   "source_line": 5976
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

@@ -1,0 +1,78 @@
+Chapter 53 / Cellular Mechanisms of Implicit Memory Storage and the Biological Basis of Individuality    1313
+Figure 53–1  Two forms of long-term memory involve dif­
+ferent brain systems. Implicit memory involves the neocortex, 
+striatum, amygdala, cerebellum, and, in the simplest cases, 
+the reflex pathways themselves. Explicit memory requires the 
+medial temporal lobe and the hippocampus, as well as certain 
+areas of neocortex (not shown).
+Two forms of
+long-term memory
+Implicit
+(nondeclarative)
+Explicit
+(declarative)
+Facts
+(semantic)
+Medial temporal lobe
+Medial 
+temporal 
+lobe
+Neocortex
+Striatum
+Amygdala
+Cerebellum
+Emotional
+responses
+Skeletal
+musculature
+Reﬂex pathways
+Events
+(episodic)
+Priming
+Procedural
+(skills and
+habits)
+Associative learning:
+classical and
+operant conditioning
+Nonassociative learning:
+habituation and
+sensitization
+Reﬂex 
+pathways
+Neocortex
+Cerebellum
+Amygdala
+Hippocampus
+Striatum
+the hippocampus and temporal cortex. Waring was 
+left with a devastating loss of memory for events or 
+people he had encountered even a minute or two 
+earlier, but his ability to read music, play the piano, 
+or conduct a chorale was unaffected. Once a perfor­
+mance was completed, however, he could not remem­
+ber a thing about it.
+Similarly, the abstract expressionist painter William 
+de Kooning developed severe disturbances of explicit 
+memory as a result of Alzheimer disease. As the dis­
+ease progressed and his memory for people, places, and 
+objects deteriorated, he nevertheless continued to pro­
+duce important and interesting paintings. This aspect of 
+his creative personality was relatively untouched.
+In this chapter, we examine the cellular and molec­
+ular mechanisms that underlie implicit memory stor­
+age in invertebrate and vertebrate animals. We focus 
+on learning about threats (sometimes called fear learn­
+ing). Implicit memory for motor skills and habits in 
+mammals involving the cerebellum and basal gan­
+glia was considered in Chapters 37 and 38. In the next 
+chapter, we examine the biology of explicit memory in 
+mammals.
+Storage of Implicit Memory Involves Changes 
+in the Effectiveness of Synaptic Transmission
+Studies of elementary forms of implicit learning—
+habituation, sensitization, and classical conditioning—
+provided the conceptual framework for investigating 
+the neural mechanisms of memory storage. Such learn­
+ing has been analyzed in simple invertebrates and in a 
+variety of vertebrate behaviors, such as the flexion and 

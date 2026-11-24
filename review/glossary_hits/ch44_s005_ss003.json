@@ -1,0 +1,342 @@
+{
+ "unit_id": "ch44_s005_ss003",
+ "entries": [
+  {
+   "en": "noradrenergic neurons (A1)",
+   "zh": "去甲肾上腺素能神经元",
+   "abbrev": [
+    "A1"
+   ],
+   "source_line": 4826
+  },
+  {
+   "en": "Orexinergic Neurons",
+   "zh": "促食欲素能神经元",
+   "abbrev": [],
+   "source_line": 5018
+  },
+  {
+   "en": "noradrenergic (NA)",
+   "zh": "去甲肾上腺素能",
+   "abbrev": [
+    "NA"
+   ],
+   "source_line": 4823
+  },
+  {
+   "en": "periaqueductal gray matter (PAG)",
+   "zh": "中脑导水管周围灰质",
+   "abbrev": [
+    "PAG"
+   ],
+   "source_line": 5317
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  },
+  {
+   "en": "likely gene disrupting (LGD)",
+   "zh": "可能的基因破坏",
+   "abbrev": [
+    "LGD"
+   ],
+   "source_line": 3930
+  },
+  {
+   "en": "messenger Ribonucleic Acid (mRNA)",
+   "zh": "信使核糖核酸",
+   "abbrev": [
+    "mRNA"
+   ],
+   "source_line": 4334
+  },
+  {
+   "en": "noradrenaline",
+   "zh": "去甲肾上腺素",
+   "abbrev": [],
+   "source_line": 4820
+  },
+  {
+   "en": "norepinephrine (NE)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NE"
+   ],
+   "source_line": 4829
+  },
+  {
+   "en": "norepinephrine transporter (NET)",
+   "zh": "去甲肾上腺素转运蛋白",
+   "abbrev": [
+    "NET"
+   ],
+   "source_line": 4832
+  },
+  {
+   "en": "Normetanephrine (NM)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NM"
+   ],
+   "source_line": 4835
+  },
+  {
+   "en": "selective serotonin reuptake inhibitors (SSRI)",
+   "zh": "选择性5-羟色胺再吸收抑制剂",
+   "abbrev": [
+    "SSRI"
+   ],
+   "source_line": 6404
+  },
+  {
+   "en": "serotonergic neuron",
+   "zh": "5-羟色胺能神经元",
+   "abbrev": [],
+   "source_line": 6489
+  },
+  {
+   "en": "sleep apnea, cessation of breathing",
+   "zh": "睡眠呼吸暂停",
+   "abbrev": [],
+   "source_line": 6602
+  },
+  {
+   "en": "Suppressor of cytokine signaling 3 (SOCS3)",
+   "zh": "细胞因子信号通路抑制因子3",
+   "abbrev": [
+    "SOCS3"
+   ],
+   "source_line": 6971
+  },
+  {
+   "en": "ventrolateral component of the ventromedial hypothalamus (VMHvl)",
+   "zh": "下丘脑腹内侧的腹外侧部分",
+   "abbrev": [
+    "VMHvl"
+   ],
+   "source_line": 7619
+  },
+  {
+   "en": "ventrolateral prefrontal cortex (VLPFC, F47)",
+   "zh": "腹外侧前额叶皮层",
+   "abbrev": [
+    "VLPFC, F47"
+   ],
+   "source_line": 7628
+  },
+  {
+   "en": "B-cell lymphoma-2 (Bcl-2)",
+   "zh": "B细胞淋巴瘤-2基因",
+   "abbrev": [
+    "Bcl-2"
+   ],
+   "source_line": 939
+  },
+  {
+   "en": "dorsomedial prefrontal cortex (DMPFC)",
+   "zh": "背内侧前额叶皮层",
+   "abbrev": [
+    "DMPFC"
+   ],
+   "source_line": 1897
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "GABAergic",
+   "zh": "-氨基丁酸能",
+   "abbrev": [],
+   "source_line": 2592
+  },
+  {
+   "en": "glutamatergic neurons",
+   "zh": "谷氨酸能神经元",
+   "abbrev": [],
+   "source_line": 2768
+  },
+  {
+   "en": "hypothalamic–pituitary–adrenal (HPA)",
+   "zh": "下丘脑-垂体-肾上腺",
+   "abbrev": [
+    "HPA"
+   ],
+   "source_line": 3191
+  },
+  {
+   "en": "inferior posterior regions of prefrontal cortex (IPPFC)",
+   "zh": "后下部前额叶皮层",
+   "abbrev": [
+    "IPPFC"
+   ],
+   "source_line": 3269
+  },
+  {
+   "en": "medial frontal cortex (mF10)",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [
+    "mF10"
+   ],
+   "source_line": 4204
+  },
+  {
+   "en": "medial prefrontal cortex",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [],
+   "source_line": 4232
+  },
+  {
+   "en": "prefrontal cortex (F46)",
+   "zh": "前额叶皮层",
+   "abbrev": [
+    "F46"
+   ],
+   "source_line": 5670
+  },
+  {
+   "en": "sleep-promoting neuron",
+   "zh": "睡眠促进神经元",
+   "abbrev": [],
+   "source_line": 6605
+  },
+  {
+   "en": "% 深度睡眠的最深阶段，脑电图呈现慢波 stage N3",
+   "zh": "非快速眼动阶段 3",
+   "abbrev": [],
+   "source_line": 6735
+  },
+  {
+   "en": "wake-promoting neuron",
+   "zh": "觉醒促进神经元",
+   "abbrev": [],
+   "source_line": 7772
+  },
+  {
+   "en": "3,4-methylenedioxy-N-methylamphetamine (MDMA, ecstasy)",
+   "zh": "二亚甲基双氧安非他明，摇头丸",
+   "abbrev": [
+    "MDMA, ecstasy"
+   ],
+   "source_line": 39
+  },
+  {
+   "en": "-aminobutyric acid (GABA)",
+   "zh": "-氨基丁酸",
+   "abbrev": [
+    "GABA"
+   ],
+   "source_line": 73
+  },
+  {
+   "en": "GABAB",
+   "zh": "-氨基丁酸B型",
+   "abbrev": [],
+   "source_line": 76
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "% 儿茶酚胺类神经递质，由去甲肾上腺素合成，也称epinephrine adrenaline, epinephrine",
+   "zh": "肾上腺素",
+   "abbrev": [],
+   "source_line": 224
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "complementary DNA (cDNA)",
+   "zh": "互补脱氧核糖核酸",
+   "abbrev": [
+    "cDNA"
+   ],
+   "source_line": 1358
+  },
+  {
+   "en": "congenital sensory neuropathy",
+   "zh": "先天性感觉性神经病变",
+   "abbrev": [],
+   "source_line": 1416
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "DeoxyriboNucleic Acid (DNA)",
+   "zh": "脱氧核糖核酸",
+   "abbrev": [
+    "DNA"
+   ],
+   "source_line": 1758
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

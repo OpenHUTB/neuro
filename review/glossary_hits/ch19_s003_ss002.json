@@ -1,0 +1,342 @@
+{
+ "unit_id": "ch19_s003_ss002",
+ "entries": [
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "primary somatosensory cortex (S-I, S1)",
+   "zh": "初级躯体感觉皮层",
+   "abbrev": [
+    "S-I, S1"
+   ],
+   "source_line": 5717
+  },
+  {
+   "en": "secondary somatosensory cortex (S-II, S2)",
+   "zh": "次级躯体感觉皮层",
+   "abbrev": [
+    "S-II, S2"
+   ],
+   "source_line": 6398
+  },
+  {
+   "en": "lateral magnocellular nucleus of the anterior neostriatum (LMAN)",
+   "zh": "新纹状体前部大细胞核外侧部",
+   "abbrev": [
+    "LMAN"
+   ],
+   "source_line": 3813
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  },
+  {
+   "en": "dorsomedial prefrontal cortex (DMPFC)",
+   "zh": "背内侧前额叶皮层",
+   "abbrev": [
+    "DMPFC"
+   ],
+   "source_line": 1897
+  },
+  {
+   "en": "medial frontal cortex (mF10)",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [
+    "mF10"
+   ],
+   "source_line": 4204
+  },
+  {
+   "en": "medial prefrontal cortex",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [],
+   "source_line": 4232
+  },
+  {
+   "en": "primary somatosensory cortex",
+   "zh": "初级体感皮层",
+   "abbrev": [],
+   "source_line": 5549
+  },
+  {
+   "en": "primary motor cortex (M1)",
+   "zh": "初级运动皮层",
+   "abbrev": [
+    "M1"
+   ],
+   "source_line": 5714
+  },
+  {
+   "en": "Projection interneuron",
+   "zh": "投射中间神经元",
+   "abbrev": [],
+   "source_line": 5757
+  },
+  {
+   "en": "Suppressor of cytokine signaling 3 (SOCS3)",
+   "zh": "细胞因子信号通路抑制因子3",
+   "abbrev": [
+    "SOCS3"
+   ],
+   "source_line": 6971
+  },
+  {
+   "en": "ventrolateral component of the ventromedial hypothalamus (VMHvl)",
+   "zh": "下丘脑腹内侧的腹外侧部分",
+   "abbrev": [
+    "VMHvl"
+   ],
+   "source_line": 7619
+  },
+  {
+   "en": "ventrolateral prefrontal cortex (VLPFC, F47)",
+   "zh": "腹外侧前额叶皮层",
+   "abbrev": [
+    "VLPFC, F47"
+   ],
+   "source_line": 7628
+  },
+  {
+   "en": "Vernon Mountcastle",
+   "zh": "弗农芒卡斯尔",
+   "abbrev": [],
+   "source_line": 7653
+  },
+  {
+   "en": "visuomovement neuron",
+   "zh": "视觉运动神经元",
+   "abbrev": [],
+   "source_line": 7734
+  },
+  {
+   "en": "basal ganglia",
+   "zh": "基底神经节",
+   "abbrev": [],
+   "source_line": 720
+  },
+  {
+   "en": "Brodmann area (Cg25)",
+   "zh": "布罗德曼 25 区",
+   "abbrev": [
+    "Cg25"
+   ],
+   "source_line": 899
+  },
+  {
+   "en": "commissural interneurons (CIN)",
+   "zh": "连合中间神经元",
+   "abbrev": [
+    "CIN"
+   ],
+   "source_line": 1338
+  },
+  {
+   "en": "dorsal premotor cortex (PMd)",
+   "zh": "背侧前运动皮层",
+   "abbrev": [
+    "PMd"
+   ],
+   "source_line": 1879
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "medial superior temporal (MST)",
+   "zh": "内侧颞叶上部",
+   "abbrev": [
+    "MST"
+   ],
+   "source_line": 4259
+  },
+  {
+   "en": "movement-related neuron",
+   "zh": "运动相关神经元",
+   "abbrev": [],
+   "source_line": 4520
+  },
+  {
+   "en": "olfactory sensory neurons",
+   "zh": "嗅觉感受神经元",
+   "abbrev": [],
+   "source_line": 4947
+  },
+  {
+   "en": "perinodal astroglial processes (PNP)",
+   "zh": "神经结节周围的星状胶质细胞突起",
+   "abbrev": [
+    "PNP"
+   ],
+   "source_line": 5329
+  },
+  {
+   "en": "posterior parietal cortex (PP)",
+   "zh": "后顶叶皮层",
+   "abbrev": [
+    "PP"
+   ],
+   "source_line": 5525
+  },
+  {
+   "en": "Posterior Parietal Cortex (PPC)",
+   "zh": "后顶叶皮层",
+   "abbrev": [
+    "PPC"
+   ],
+   "source_line": 5617
+  },
+  {
+   "en": "pyramidal neurons",
+   "zh": "锥体神经元",
+   "abbrev": [],
+   "source_line": 5898
+  },
+  {
+   "en": "V1",
+   "zh": "初级视觉皮层",
+   "abbrev": [],
+   "source_line": 7528
+  },
+  {
+   "en": "ventral premotor cortex (PMv)",
+   "zh": "腹侧前运动皮层",
+   "abbrev": [
+    "PMv"
+   ],
+   "source_line": 7603
+  },
+  {
+   "en": "visual receptive field (vRF)",
+   "zh": "视觉感受野",
+   "abbrev": [
+    "vRF"
+   ],
+   "source_line": 7731
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "cingulate motor areas (CMA, CMAr)",
+   "zh": "扣带运动区",
+   "abbrev": [
+    "CMA, CMAr"
+   ],
+   "source_line": 1277
+  },
+  {
+   "en": "congenital sensory neuropathy",
+   "zh": "先天性感觉性神经病变",
+   "abbrev": [],
+   "source_line": 1416
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

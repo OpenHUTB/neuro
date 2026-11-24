@@ -1,0 +1,114 @@
+312    Part III / Synaptic Transmission
+Table 14–1  Comparison of Synaptic Excitation Produced by the Opening and Closing of Ion Channels
+ 
+Ion channels 
+involved
+Effect on total 
+membrane 
+conductance
+Contribution to 
+action potential
+Time course
+Second 
+messenger
+Nature of 
+synaptic action
+EPSP caused 
+by opening of 
+channels
+Nonselective 
+cation channel
+Increase
+Triggers action 
+potential
+Usually fast 
+(milliseconds)
+None
+Mediating
+EPSP caused 
+by closing of 
+channels
+K+ channel
+Decrease
+Modulates 
+action potential
+Slow (seconds 
+or minutes)
+Cyclic AMP 
+(or other second 
+messengers)
+Modulating
+to act directly by modifying sulfhydryl groups on 
+cysteine residues of various proteins, a process 
+termed nitrosylation.
+Cyclic GMP has two major actions. It acts directly 
+to open cyclic nucleotide-gated channels (important 
+for phototransduction and olfactory signaling, as 
+described in Chapters 22 and 29, respectively), and 
+it activates the cGMP-dependent protein kinase (PKG), 
+which like PKA phosphorylates substrate proteins on 
+certain serine or threonine residues. PKG differs from 
+the PKA in that it is a single polypeptide with both reg­
+ulatory (cGMP-binding) and catalytic domains, which 
+are homologous to regulatory and catalytic domains in 
+other protein kinases. It also phosphorylates a distinct 
+set of substrates from PKA.
+Cyclic GMP–dependent phosphorylation of pro­
+teins is prominent in Purkinje cells of the cerebellum, 
+large neurons with copiously branching dendrites. 
+There, the cGMP cascade is activated by NO produced 
+and released from the presynaptic terminals of granule 
+cell axons (the parallel fibers) that make excitatory syn­
+apses onto the Purkinje cells. This increase in cGMP in 
+the Purkinje neuron reduces the response of the AMPA 
+receptors to glutamate, thereby depressing fast excita­
+tory transmission at the parallel fiber synapse.
+The Physiological Actions of Metabotropic 
+Receptors Differ From Those of 
+Ionotropic Receptors
+Second-Messenger Cascades Can Increase or 
+Decrease the Opening of Many Types of 
+Ion Channels
+The functional differences between metabotropic and 
+ionotropic receptors reflect the differences in their 
+properties. For example, metabotropic receptor actions 
+are much slower than ionotropic ones (Table 14–1). The 
+physiological actions of the two classes of receptors 
+also differ.
+Ionotropic receptors are channels that function as 
+simple on-off switches; their main job is either to excite 
+a neuron to bring it closer to the threshold for firing or 
+inhibit the neuron to decrease its likelihood to fire. Because 
+these channels are normally confined to the postsynaptic 
+region of the membrane, the action of ionotropic recep­
+tors is local. Metabotropic receptors, on the other hand, 
+because they activate diffusible second messengers, can 
+act on channels some distance from the receptor. Moreo­
+ver, metabotropic receptors regulate a variety of channel 
+types, including resting channels, ligand-gated channels, 
+and voltage-gated channels that generate action poten­
+tials, underlie pacemaker potentials, and provide Ca2+ 
+influx for neurotransmitter release.
+Finally, whereas transmitter binding leads to an 
+increase in the opening of ionotropic receptor-chan­
+nels, the activation of metabotropic receptors can lead 
+to an increase or decrease in channel opening. For 
+example, MAP kinase phosphorylation of an inactivat­
+ing (A-type) K+ channel in the dendrites of hippocam­
+pal pyramidal neurons decreases channel opening 
+and, thus, K+ current magnitude, thereby enhancing 
+dendritic action potential firing.
+The binding of transmitter to metabotropic recep­
+tors can greatly influence the electrophysiological prop­
+erties of a neuron (Figure 14–7). Metabotropic receptors 
+in a presynaptic terminal can alter transmitter release 
+by regulating either Ca2+ influx or the efficacy of the 
+synaptic release process itself (Figure 14–7A). Metabo­
+tropic receptors in the postsynaptic cell can influence 
+the strength of a synapse by modulating the ionotropic 
+receptors that mediate the postsynaptic potential 
+(Figure 14–7B). By acting on resting and voltage-gated 
+channels in the postsynaptic neuron’s cell body, den­
+drites, and axon, metabotropic receptor actions can also 
+alter the resting potential, membrane resistance, length 
+and time constants, threshold potential, action potential 

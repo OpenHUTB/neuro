@@ -1,0 +1,103 @@
+Chapter 38 / The Basal Ganglia    951
+learning where selections are biased by the 
+valence/value of past outcomes.
+11.  The multidimensional aspects of action (what, 
+where, when, and how to do something) can be 
+independently modified by reinforcement learn­
+ing. It will be important to determine whether 
+these different aspects of action are learned 
+within the same or different functional territories 
+of the basal ganglia.
+12.  Recent optogenetic investigations have con­
+firmed that phasic dopamine signaling can act as 
+a training signal for reinforcement learning.
+13.  Within the reentrant looped architecture, future 
+selections can be biased not only within the 
+basal ganglia by dopamine but also at synapses 
+in external afferent structures and the thalamic 
+relays.
+14.  Reinforcement learning can bias selections on 
+the basis of outcome value (goal-directed), or by 
+operating on an acquired automatic stimulus–
+response association (habit). Goal-directed and 
+habitual selections are made in different func­
+tional territories of the basal ganglia.
+15.  Insofar as diseases of the basal ganglia in humans 
+can be interpreted as selection malfunctions, 
+additional support is provided for the idea that 
+the basal ganglia operate as a generic selection 
+module.
+ Peter Redgrave
+  Rui M. Costa 
+Suggested Reading
+Cui G, Jun SB, Jin X, et al. 2013. Concurrent activation of stri­
+atal direct and indirect pathways during action initiation. 
+Nature 494:238–242.
+da Silva JA, Tecuapetla F, Paixão V, Costa RM. 2018. Dopa­
+mine neuron activity before action initiation gates and 
+invigorates future movements. Nature 554:244–248.
+Grillner S, Robertson B, Stephenson-Jones M. 2013. The evo­
+lutionary origin of the vertebrate basal ganglia and its role 
+in action selection. J Physiol 591:5425–5431.
+Hikosaka O, Ghazizadeh A, Griggs W, Amita H. 2018. Par­
+allel basal ganglia circuits for decision making. J Neural 
+Transm (Vienna) 125:515–529.
+Kravitz AV, Freeze BS, Parker PR, et al. 2010. Regulation of 
+parkinsonian motor behaviours by optogenetic control of 
+basal ganglia circuitry. Nature 466:622–626.
+Redgrave P, Prescott T, Gurney KN. 1999. The basal ganglia: 
+a vertebrate solution to the selection problem? Neurosci­
+ence 89:1009–1023.
+Redgrave P, Rodriguez M, Smith Y, et al. 2010. Goal-directed 
+and habitual control in the basal ganglia: implications for 
+Parkinson’s disease. Nat Rev Neurosci 11:760–772.
+Saunders A, Oldenburg IA, Berezovskii VK, et al. 2015. A 
+direct GABAergic output from the basal ganglia to frontal 
+cortex. Nature 521:85–89.
+Yin HH, Knowlton BJ. 2006. The role of the basal ganglia in 
+habit formation. Nat Rev Neurosci 7:464–476.
+Yttri EA, Dudman JT. 2016. Opponent and bidirectional con­
+trol of movement velocity in the basal ganglia. Nature 
+533:402–406.
+References
+Albin RL, Mink JW. 2006. Recent advances in Tourette syn­
+drome research. Trends Neurosci 29:175–182.
+Albin RL, Young AB, Penney JB. 1989. The functional anatomy 
+of basal ganglia disorders. Trends Neurosci 12:366–375.
+Alexander GE, Crutcher MD, Delong MR. 1990. Functional 
+architecture of basal ganglia circuits: neural substrates of 
+parallel processing. Trends Neurosci 13:226–271.
+Arbuthnott GW, Wickens J. 2007. Space, time and dopamine. 
+Trends Neurosci 30:62–69.
+Carmona S, Proal E, Hoekzema EA, et al. 2009. Ventro-striatal 
+reductions underpin symptoms of hyperactivity and 
+impulsivity in attention-deficit/hyperactivity disorder. 
+Biol Psychiatry 66:972–977.
+Chevalier G, Deniau JM. 1990. Disinhibition as a basic pro­
+cess in the expression of striatal functions. Trends Neurosci 
+13:277–281.
+DeLong MR, Wichmann T. 2007. Circuits and circuit disorders 
+of the basal ganglia. Arch Neurol 64:20–24.
+Deniau JM, Mailly P, Maurice N, Charpier S. 2007. The pars 
+reticulata of the substantia nigra: a window to basal ganglia 
+output. In: JM Tepper. ED Abercrombie, JP Bolam (eds). 
+Gaba and the Basal Ganglia: From Molecules to Systems. Prog 
+Brain Res 160:151–172.
+Desmurget M, Turner RS. 2010. Motor sequences and the basal 
+ganglia: kinematics, not habits. J Neurosci 30:7685–7690.
+Draganski B, Kherif F, Klöppel S, et al. 2008. Evidence for 
+segregated and integrative connectivity patterns in the 
+human basal ganglia. J Neurosci 28:7138–7152.
+Fan D, Rossi MA, Yin HH. 2012. Mechanisms of action selec­
+tion and timing in substantia nigra neurons. J Neurosci 
+32:5534–5548.
+Gerfen CR, Surmeier DJ. 2011. Modulation of striatal projec­
+tion systems by dopamine. Ann Rev Neurosci 34:441–466.
+Gerfen CR, Wilson CJ. 1996. The basal ganglia. In: LW Swanson, 
+A Bjorklund, T Hokfelt (eds). Handbook of Chemical Neuro­
+anatomy, Vol 12: Integrated Systems of the CNS, Part III, pp. 
+371–468. Amsterdam: Elsevier.
+Graybiel AM. 2008. Habits, rituals, and the evaluative brain. 
+Ann Rev Neurosci 31:359–387.
+Hikosaka O. 2007. Basal ganglia mechanisms of reward-
+oriented eye movement. Ann NY Acad Sci 1104:229–249.

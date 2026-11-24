@@ -1,0 +1,96 @@
+942    Part V / Movement
+Figure 38–7  Cooperative mechanisms in the basal ganglia 
+that would promote selection.
+1. Because cortical and some thalamic inputs make compara­
+tively few contacts with individual striatal neurons, a large pop­
+ulation of sufficiently synchronized excitatory inputs is required 
+to depolarize the membrane of a medium spiny neuron to an 
+“up” state sufficient for it to fire action potentials. This mecha­
+nism can be seen as an input filter to exclude weak or less bio­
+logically significant competitors. The internal arrows in striatal 
+neurons denote “up” (red) and “down” (gray) states.
+2. Local GABAergic and peptidergic inhibitory collaterals 
+between striatal spiny neurons and longer-range inhibitory 
+effects of interneurons should cause highly activated striatal 
+elements to suppress activity in adjacent more weakly acti­
+vated channels.
+3. The combination of focused inhibition from the striatum with 
+the more diffuse excitation from the subthalamus would both 
+decrease the activity in selected channels and increase activity 
+in nonselected channels in the basal ganglia output nuclei. The 
+output from just one of the striatal and subthalamic neurons 
+has been illustrated to make this point.
+4. Local inhibitory collaterals between output nuclei neurons 
+should further sharpen the difference between inhibited and 
+noninhibited channels.
+Striatum
+Output
+nuclei
+Subthalamus
+Inputs
+Cortex/Limbic/Thalamus
+4
+3
+1
+2
+competitions between incompatible cognitive represen­
+tations in the central associative territories; and competi­
+tions between incompatible sensory and motor options 
+resolved in the lateral sensorimotor regions.
+The Neural Architecture of the Basal Ganglia Is 
+Configured to Make Selections
+At various times during the past 40 years, and more so 
+recently, it has been argued that the principle function 
+of the basal ganglia is to select between competing and 
+incompatible behavioral options. It has now been rec­
+ognized that many aspects of the basal ganglia archi­
+tecture are consistent with this view (Figure 38–6). 
+The parallel loops originating from and returning to 
+diverse cortical and subcortical functional systems can 
+be viewed as the basic substrate for selection.
+The phasic excitatory input signals from the cer­
+ebral cortex and thalamus to the different functional 
+territories of the striatum can be seen to carry signals 
+representing the behavioral options competing for 
+expression. To ensure that all options could in princi­
+ple be assessed against all others, there needs to be a 
+“common currency.” This term refers to the parameter 
+according to which qualitatively different functional 
+options can be compared for the purpose of selection. 
+This parameter would be represented by the relative 
+magnitudes of input signals to the striatum, thereby 
+providing each competitor with a measure of rela­
+tive biological importance or salience. In principle, 
+it should be necessary only for the basal ganglia to 
+appreciate which option is most salient in terms of the 
+common currency.
+Processing within the parallel projecting internal 
+architecture (Figure 38–6) would ensure that channels 
+associated with the most salient input activity would 
+cause focused inhibition at the level of the output 
+nuclei (the winning options), while at the same time 
+maintaining or increasing the tonic inhibitory activ­
+ity in output channels returning to regions specify­
+ing weaker (losing) options. Experiments that have 
+recorded neural activity in basal ganglia output nuclei 
+in active animals describe populations of task-sensitive 
+neurons whose activity is reduced or paused prior to 
+movement (the winning option). Conversely, there is 
+a separate, often larger population whose high level of 
+tonic activity is further increased or at least maintained 
+(the losing options). The returning signals within the 
+disinhibited channel(s) are necessary to permit the 
+structures providing the strongest motivational, cogni­
+tive, or sensorimotor inputs to access the shared motor 
+resources. Importantly, the maintained or increased 
+levels of inhibitory efferent signals within nonselected 
+channels would prevent the output of nonselected 
+target structures from distorting the selected option’s 
+input to the motor system. Thus, this model of the 
+basal ganglia works by keeping all potential behav­
+ioral options under tight inhibitory control and selec­
+tively removing the inhibition from the option proving 
+the most salient input.
+A central-selection control architecture, similar to 
+the systems-level architecture of the basal ganglia just 
+described, was used successfully to select actions for 

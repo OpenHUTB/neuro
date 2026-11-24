@@ -1,0 +1,106 @@
+1066    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+a rule is an internal variable. Similarly, different social 
+situations often elicit distinct behavioral responses to 
+the same stimulus, such as whether one chugs wine at 
+a college party or sips it at a formal dinner.
+External variables also influence motivational 
+states. These variables include rewarding incentive stimuli. 
+For example, when a dehydrated cheetah comes across 
+a watering hole during a search for antelopes, the sight 
+of the water may serve as an incentive stimulus, tip­
+ping the balance between hunger and thirst and driv­
+ing the animal to interrupt its quest for food to drink. 
+However, an internal variable—the state of the chee­
+tah’s hydration—can also lead to a different reward 
+value being assigned to the same sensory stimulus, the 
+watering hole. Even innately rewarding stimuli, such 
+as a sweet tastant that normally elicits pleasure, can 
+in some circumstances become unpleasurable. Choc­
+olate cake may be innately rewarding to chocolate 
+lovers, but satiation to the chocolate—which involves 
+modulation of an internal variable—can decrease the 
+reward value of this stimulus and thereby affect moti­
+vational state.
+Rewards Can Meet Both Regulatory and 
+Nonregulatory Needs on Short and Long Timescales
+Feeding, drinking, and thermoregulatory behaviors and 
+their underlying motivational states typically arise in 
+response to (or anticipation of) a physiological imbal­
+ance. In these cases, actions acquire rewards in a rela­
+tively short timescale. In contrast, some motivational 
+states serve biological imperatives other than short-term 
+physiological homeostasis. More complex long-term 
+goals, such as finding and sustaining a love partner or 
+achieving an educational or professional goal, require 
+goal-oriented actions on longer timescales. Nonregu­
+latory motivational states may resemble those arising 
+from physiological signals, but motivated behaviors 
+often involve sequences of actions in which not every 
+action is immediately rewarded (except in the sense of 
+making progress toward a longer-term goal).
+In general, incentive stimuli, even stimuli that 
+only signal progress toward a longer-term goal, can 
+influence motivational states so that complex behav­
+ioral sequences are completed. A simple example of 
+this concept is when a cheetah must stalk, chase, run 
+down, and kill an antelope, and then drag the carcass 
+to a refuge before beginning to feed. Of course, even 
+the complexity of the actions involved in foraging 
+and feeding is far simpler than the steps required of 
+a student motivated to achieve a graduate degree and 
+develop an academic career. Motivational states must 
+be sustained across challenging circumstances in order 
+to achieve such goals.
+The Brain’s Reward Circuitry Provides a Biological 
+Substrate for Goal Selection
+Rewards are objects, stimuli, or activities that have 
+positive value. Rewards can incite an animal to switch 
+from one behavior to another or to resist interruption 
+of ongoing action. For example, a rat that encounters a 
+seed while scouting the environment may cease explor­
+ing in order to eat the seed or carry it to a safer place; 
+while nibbling the seed, the rat will resist the efforts of 
+another rat to steal the food from its paws. If seeds are 
+made available only at a particular location and time, 
+the rat will go to that location as the expected moment 
+of reward delivery approaches.
+Much contemporary work in neuroscience is 
+directed at elucidating the neural systems that process 
+different types of rewards. These systems must link 
+the initial sensory representation of a reward to differ­
+ent behaviors that respond to physiological needs and 
+environmental challenges and opportunities. Patholo­
+gies such as addiction can highjack these reward sys­
+tems, resulting in maladaptive behavior (discussed in 
+the latter part of this chapter).
+Goal-directed behaviors entail the assessment of 
+risks, costs, and benefits. Straying from the herd may 
+offer an antelope better opportunities for foraging 
+but only at the risk of becoming an easier target for a 
+lurking cheetah. Attacking the venturesome antelope 
+offers the cheetah an easier promise of a meal but at 
+the risk that energetic and hydromineral resources will 
+be depleted needlessly if the antelope gets away. Thus, 
+the neural mechanisms responsible for goal selection 
+must weigh the costs and benefits of different behav­
+iors that might attain a specific goal.
+In 1954, James Olds and Peter Milner reported their 
+work on the neural pathways responsible for reward-
+related behaviors. These classic studies employed 
+electrical brain stimulation as a goal. Rats and other 
+vertebrates ranging from goldfish to humans will 
+work for electrical stimulation of certain brain regions. 
+The avidity and persistence of this self-stimulation 
+are remarkable. Rats will cross electrified grids, run 
+uphill while leaping over hurdles, or press a lever for 
+hours on end in order to trigger the electrical stimula­
+tion. The phenomenon that leads the animal to work 
+for self-stimulation is called brain stimulation reward 
+(Figure 43–1A). Brain stimulation, therefore, elicits a 
+motivational state, a strong drive to perform an action 
+(eg, lever pressing) that will deliver further stimulation.
+Although brain stimulation reward is an artificial 
+goal, it mimics some of the properties of natural goal 
+objects. For example, brain stimulation can compete 
+with, summate with, or substitute for other reward-
+predictive stimuli to induce motivational states that 

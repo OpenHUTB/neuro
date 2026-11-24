@@ -1,0 +1,41 @@
+{"schema_version":"1.0","unit_id":"ch04_s004","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":386,"line_end":386,"original":"体感皮层是按体位组织的","replacement":"体感皮层是按躯体定位组织的","category":"term","severity":"major","rationale":"somatotopic 指按躯体部位在皮层上的对应关系组织，“体位”意为身体姿势（posture），与原文概念不符；本章 s002_ss004 已统一为“躯体定位组织”。","confidence":0.88,"basis":"本章 ch04_s002_ss004 第279行 躯体组织→躯体定位组织；somatotopic organization"},
+  {"id":"g002","line_start":439,"line_end":439,"original":"小的金字塔形细胞","replacement":"小的锥体细胞","category":"term","severity":"major","rationale":"pyramidal cell 通行译名为“锥体细胞”，本节同一层描述内并用“金字塔形细胞/锥体细胞/金字塔神经元”三种译法，应统一为“锥体细胞”。","confidence":0.9,"basis":"神经解剖学通行译名；本节第441、477行已用“锥体细胞”"},
+  {"id":"g003","line_start":443,"line_end":443,"original":"第二层和第三层金字塔神经元","replacement":"第二层和第三层锥体神经元","category":"term","severity":"major","rationale":"pyramidal neuron 应与本节“锥体细胞”体系统一为“锥体神经元”，避免与“金字塔形细胞”混用。","confidence":0.88,"basis":"本节第441行“锥体细胞层”；pyramidal neuron"},
+  {"id":"g004","line_start":477,"line_end":477,"original":"主要包含金字塔形细胞","replacement":"主要包含锥体细胞","category":"term","severity":"major","rationale":"同 g002，第五层 pyramidal cells 应与第三层统一译作“锥体细胞”；本行括号内已用“内锥体细胞层”，前后自相矛盾。","confidence":0.9,"basis":"本节第441、477行“锥体细胞层”；pyramidal cells"},
+  {"id":"g005","line_start":478,"line_end":478,"original":"该层中的金字塔神经元","replacement":"该层中的锥体神经元","category":"term","severity":"major","rationale":"同 g003，pyramidal neurons 统一为“锥体神经元”。","confidence":0.88,"basis":"本节第441、477行“锥体细胞”；pyramidal neurons"},
+  {"id":"g006","line_start":514,"line_end":514,"original":"每根柱状物的直径","replacement":"每个柱的直径","category":"term","severity":"minor","rationale":"同一段上文用“细胞柱”“每个柱中的细胞”，此处“柱状物”既非术语又与量词“根”搭配不当，应统一为“柱”。","confidence":0.72,"basis":"本节第513、515行“细胞柱/每个柱”；CHANGELOG 神经元列→神经元柱；cortical column"},
+  {"id":"g007","line_start":524,"line_end":524,"original":"立体视觉","replacement":"立体觉","category":"term","severity":"critical","rationale":"stereognosis 指凭触觉综合三维物体属性的能力，通行译名为“实体觉/立体觉”；“立体视觉”是 stereopsis（双眼深度知觉），属明显误译。","confidence":0.85,"basis":"上下文“对三维立体物体的综合感知”对应 stereognosis；stereopsis 为视觉深度知觉"},
+  {"id":"g008","line_start":541,"line_end":541,"original":"单一感觉方式","replacement":"单一感觉模态","category":"term","severity":"major","rationale":"sensory modality 规范译名为“感觉模态”，本节第532、542、543行均用“单模态/多模态”，此处“感觉方式”应统一。","confidence":0.88,"basis":"英文 PDF 第28行 sensory modality；本章 s002 已将“感官模式”改为“感觉模态”"},
+  {"id":"g009","line_start":543,"line_end":543,"original":"组合感觉方式","replacement":"组合感觉模态","category":"term","severity":"major","rationale":"同 g008，combined sensory modalities 统一为“组合感觉模态”，与同句“单模态”“多模态”体例一致。","confidence":0.85,"basis":"本节“单模态/多模态”用法；sensory modality → 感觉模态"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"腹后外侧核","en":"ventral posterior lateral nucleus","source":"glossary","line_start":384},
+  {"kind":"concept","zh":"初级躯体感觉皮层","en":"primary somatosensory cortex","source":"glossary","line_start":384},
+  {"kind":"concept","zh":"躯体定位组织","en":"somatotopic organization","source":"inferred","line_start":386},
+  {"kind":"concept","zh":"脑桥核","en":"pontine nuclei","source":"inferred","line_start":417},
+  {"kind":"concept","zh":"锥体细胞","en":"pyramidal cell","source":"inferred","line_start":439},
+  {"kind":"concept","zh":"内颗粒细胞层","en":"internal granular layer","source":"inferred","line_start":457},
+  {"kind":"concept","zh":"无颗粒皮层","en":"agranular cortex","source":"inferred","line_start":462},
+  {"kind":"concept","zh":"布罗德曼分区","en":"Brodmann's cytoarchitectonic areas","source":"glossary","line_start":489},
+  {"kind":"concept","zh":"前馈投射","en":"feedforward projection","source":"inferred","line_start":500},
+  {"kind":"concept","zh":"反馈投射","en":"feedback projection","source":"inferred","line_start":501},
+  {"kind":"concept","zh":"细胞柱","en":"cortical column","source":"inferred","line_start":513},
+  {"kind":"concept","zh":"实体觉","en":"stereognosis","source":"inferred","line_start":524},
+  {"kind":"concept","zh":"单模态联合区","en":"unimodal association cortex","source":"inferred","line_start":542},
+  {"kind":"concept","zh":"多模态联合区","en":"multimodal association cortex","source":"inferred","line_start":543},
+  {"kind":"style","zh":"数字体例（阿拉伯数字、2/3、1/3、47 个区域）","en":"number style","source":"inferred","line_start":414}
+ ],
+ "conflicts":[
+  {"en":"pyramidal cell / pyramidal neuron","variants":["金字塔形细胞","金字塔神经元","锥体细胞","锥体神经元"],"proposed_canonical":"锥体细胞（锥体神经元）","basis":"神经解剖学通行译名；本节第441、477行已用“锥体细胞层”"},
+  {"en":"somatotopic / somatotopy","variants":["体位","体表","体表映射","躯体定位"],"proposed_canonical":"躯体定位","basis":"本章 ch04_s002_ss004 已统一为“躯体定位组织”；“体位”为姿势，非术语"},
+  {"en":"association cortex / association area","variants":["关联区域","联合区","联合区域"],"proposed_canonical":"联合区（联合皮层）","basis":"associative/association 通行译“联合”；本节第544、551行已用“联合区/联合区域”"},
+  {"en":"sensory modality","variants":["感觉方式","感觉模态"],"proposed_canonical":"感觉模态","basis":"英文 PDF 第28行 sensory modality；本章 s002 已改“感官模式→感觉模态”，且本节“单模态/多模态”并用"},
+  {"en":"stereognosis","variants":["立体视觉"],"proposed_canonical":"实体觉（立体觉）","basis":"stereognosis 为触觉三维物体识别；stereopsis 才译“立体视觉”"},
+  {"en":"pontine nuclei","variants":["桥脑核","脑桥核"],"proposed_canonical":"脑桥核","basis":"神经解剖学规范术语为“脑桥”；“桥脑”为旧称"},
+  {"en":"cortical column","variants":["细胞柱","柱状物","柱","皮层柱"],"proposed_canonical":"柱（皮层柱）","basis":"CHANGELOG 神经元列→神经元柱；同一段内应统一为“柱”"},
+  {"en":"primary somatosensory cortex","variants":["初级体感皮层","初级躯体感觉皮层"],"proposed_canonical":"初级躯体感觉皮层","basis":"术语表两条并存，全称更规范；本节两译并用，建议正文首次用全称、后文简称“体感皮层”"},
+  {"en":"perception / percept","variants":["感知","知觉"],"proposed_canonical":"知觉","basis":"第545–546行同一句内并用“感知”“知觉”，指同一概念，宜统一（本条仅登记，未改，避免与语法修订冲突）"}
+ ],
+ "notes":"本节 figure 环境仅 caption 文字可改，未涉及；第417行“桥脑核→脑桥核”、第542/543行“关联区域→联合区域”已由本单元 grammar agent 提出，为避免重复改动此处不重复提 patch，仅在 conflicts 登记。第523行“深层受体信息……区域 3a”存在成分残缺与语序问题，属语法范畴，未在此处理。"}

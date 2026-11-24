@@ -1,0 +1,85 @@
+Figure 53–6  Long-term sensitization involves synaptic facil­
+itation and the growth of new synaptic connections.
+A. Long-term sensitization of the gill-withdrawal reflex of 
+Aplysia involves long-lasting facilitation of transmitter release 
+at the synapses between sensory and motor neurons.
+B. Long-term sensitization of the gill-withdrawal reflex leads 
+to persistent activity of protein kinase A (PKA), resulting in the 
+growth of new synaptic connections. Repeated tail shock leads to 
+more pronounced elevation of cyclic adenosine monophosphate 
+(cAMP), producing long-term facilitation (lasting 1 or more days) 
+that outlasts the increase in cAMP and recruits the synthesis of 
+new proteins. This inductive mechanism is initiated by transloca­
+tion of PKA to the nucleus (pathway 1), where PKA phosphoryl­
+ates the transcriptional activator cAMP response element binding 
+protein 1 (CREB-1) (pathway 2). CREB-1 binds cAMP regulatory 
+elements (CRE) located in the upstream region of several cAMP-
+inducible genes, activating gene transcription (pathway 3). PKA 
+also activates the mitogen-activated protein kinase (MAPK), 
+which phosphorylates the transcriptional repressor cAMP 
+response element binding protein 2 (CREB-2), thus removing its 
+repressive action. One gene activated by CREB-1 encodes a ubiq­
+uitin hydrolase, a component of a specific ubiquitin proteasome 
+that leads to the proteolytic cleavage of the regulatory subunit of 
+PKA, resulting in persistent activity of PKA, even after cAMP has 
+returned to its resting level (pathway 4). CREB-1 also activates 
+the expression of the transcription factor C/EBP, which leads to 
+expression of a set of unidentified proteins important for the 
+growth of new synaptic connections (pathway 5).
+Enhanced
+transmitter release
+Siphon
+Sensory
+neuron
+Facilitating
+interneuron
+Motor
+neuron
+Tail
+Gill
+A
+B
+Sensory
+neuron
+Motor
+neuron
+5-HT
+receptor
+cAMP
+Facilitating
+interneuron
+Persistent
+activity of PKA
+Ubiquitin
+hydrolase
+Degradation of 
+PKA regulatory 
+subunit
+1
+2
+4
+4
+3
+5
+Sensory
+neuron
+5-HT
+MAPK
+Nucleus
+C/EBP
+P
+P
+CREB-2
+CREB-1
+?
+Early
+Early
+Late
+CAAT
+CRE
+CRE
+Growth of
+new synaptic
+connections
+mRNA
+P P

@@ -1,0 +1,92 @@
+1028    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+Figure 41–12  The hypothalamus controls the pituitary 
+gland both directly and indirectly through neuroendocrine 
+neurons. Neurons in the magnocellular neuroendocrine sys­
+tem (blue) send their axons directly to the posterior pituitary 
+(neurohypophysis) where they release the peptides vasopres­
+sin and oxytocin into the general circulation. Neurons in the 
+parvocellular neuroendocrine system (yellow) send their axons 
+to the hypophysial portal system in the median eminence and 
+pituitary stalk. Portal veins transport hypothalamic hormones 
+(peptides and dopamine) to the anterior pituitary (adenohy­
+pophysis) where they increase the release of hormones from 
+five classic types of endocrine cells (Figure 41–11). The output 
+of neuroendocrine neurons is regulated in large part by inputs 
+from other regions of the brain. (Adapted from Reichlin 1978, 
+and Gay 1972.)
+Hypothalamus
+Pituitary stalk
+Inferior hypophysial
+artery
+Superior hypophysial
+artery
+Long portal
+vessels
+Short portal vessels
+Median eminence
+Adenohypophysis
+(Anterior pituitary)
+Neurohypophysis
+(Posterior pituitary)
+Endocrine Cells in the Anterior Pituitary Secrete 
+Hormones in Response to Specific Factors Released 
+by Hypothalamic Neurons
+In the 1950s, Geoffrey Harris proposed that the ante­
+rior pituitary, or adenohypophysis, is regulated indi­
+rectly by the hypothalamus. He showed that the 
+hypophysial portal veins, which carry blood from the 
+hypothalamic median eminence to the anterior pitui­
+tary, transport factors released from hypothalamic 
+neurons that control anterior pituitary hormone 
+secretion (Figure 41–12). In the 1970s, Andrew 
+Schally, Roger Guillemin, and Wylie Vale determined 
+the structure of a group of hypothalamic peptide hor­
+mones that control pituitary hormone secretion from 
+the five classic endocrine cell types in the anterior 
+pituitary. These hormones, which are released into 
+the median eminence by hypothalamic neurons, fall 
+into two classes: releasing hormones and release-
+inhibiting hormones. Only one anterior pituitary hor­
+mone, prolactin, is under predominantly inhibitory 
+control (mediated by dopamine).
+The parvocellular neuroendocrine motor zone of 
+the hypothalamus is centered along the wall of the 
+third ventricle (Figure 41–2A) and contains neu­
+rons that project to and release their hormones into 
+the median eminence. The parvocellular neurons 
+releasing gonadotropin-releasing hormone (GnRH) are 
+atypical in that they are scattered in a continuum 
+extending from the medial septum through to the 
+mediobasal hypothalamus. They are controlled by 
+upstream neurons that release kisspeptin. The remain­
+ing parvocellular neuroendocrine neurons lie within 
+the paraventricular and arcuate nuclei and the short 
+periventricular region between them (Figures 41–2 
+and 41–11).
+Distinct pools of neurons in and around the para­
+ventricular nucleus release corticotropin-releasing hor­
+mone (CRH), thyrotropin-releasing hormone (TRH), or 
+somatostatin (or growth hormone release-inhibiting 
+hormone) (Figure 41–11). The CRH neurons control 
+the release of anterior pituitary adrenocorticotropic 
+hormone (ACTH), which in turn controls the release 
+of cortisol (glucocorticoids) from the adrenal cortex. 
+Thus, this pool of CRH neurons is the “final com­
+mon pathway” for all centrally mediated glucocorti­
+coid stress hormonal responses. The arcuate nucleus 
+contains two pools of parvocellular neuroendocrine 
+neurons. One group releases growth hormone–releasing 
+hormone (GHRH) and the other dopamine, which 
+inhibits prolactin secretion. Some of the dopaminergic 
+neurons are distributed dorsally as far as the paraven­
+tricular nucleus.
+The axons of all these parvocellular neuroendo­
+crine neurons travel in the hypothalamo-hypophysial 
+tract and end in the specialized proximal end of the 
+pituitary stalk, the median eminence (Figure 41–12). 
+There, in a region of capillary loops in the external 
+zone of the median eminence, the axon terminals 
+release the various hypophysiotropic factors. While 
+the median eminence is within the brain, it is con­
+sidered outside the blood–brain barrier. This is due 
+to the fenestrated nature of the median eminence 

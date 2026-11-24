@@ -1,0 +1,150 @@
+84    Part I / Overall Perspective
+The thalamus is an important step in the hierarchy 
+of sensory processing, not a passive relay station where 
+information is simply passed on to the neocortex. It is 
+a complex brain region where substantial information 
+processing takes place (Figure 4–1). To give but one 
+example, the output of somatosensory information 
+from the ventral posterior lateral nucleus is subject to 
+four types of processing: (1) local processing within the 
+nucleus; (2) modulation by brain stem inputs, such as 
+from the noradrenergic and serotonergic systems; (3) 
+inhibitory input from the reticular nucleus; and (4) 
+modulatory feedback from the neocortex.
+Sensory Information Processing Culminates in 
+the Cerebral Cortex
+Somatosensory information from the ventral poste­
+rior lateral nucleus is conveyed mainly to the primary 
+somatosensory cortex (Figure 4–1). The neurons here 
+are exquisitely sensitive to tactile stimulation of the 
+skin surface. The somatosensory cortex, like earlier 
+stages in tactile sensory processing, is somatotopically 
+organized (Figure 4–8).
+Figure 4–8  Homunculi illustrate the relative amounts of corti­
+cal area dedicated to sensory and motor innervation of indi­
+vidual parts of the body. The entire body surface is represented 
+in an orderly array of somatosensory inputs in the cortex. (From 
+Penfield and Rasmussen 1950. Reproduced by permission of the 
+Osler Library of the History of Medicine, McGill University.)
+A.  The area of cortex dedicated to processing sensory information 
+from a particular part of the body is not proportional to the mass of 
+the body part but instead reflects the density of sensory receptors 
+in that part. Thus, sensory input from the lips and hands occupies 
+more area of cortex than, say, that from the elbow.
+B.  Output from the motor cortex is organized in similar fashion. 
+The amount of cortical surface dedicated to a part of the body 
+is related to the degree of motor control of that part. Thus, in 
+humans, much of the motor cortex is dedicated to controlling 
+the muscles of the fingers and the muscles related to speech.
+Eye
+Thumb
+Index
+Middle
+Ring
+Little
+Hand
+Wrist
+Elbow
+Forearm
+Arm
+Shoulder
+Head
+Neck
+Hip
+Leg
+Trunk
+Foot
+Toes
+Genitals
+A  Sensory homunculus
+B  Motor homunculus
+Medial
+Lateral
+Nose
+Face
+Upper lip
+Lower lip
+Teeth, gums, and jaw
+Tongue
+Pharynx
+Intra-abdominal
+B
+A
+Medial
+Lateral
+Ankle
+Knee
+Hip
+Trunk
+Shoulder
+Elbow
+Wrist
+Hand
+Little
+Ring
+Middle
+Fingers
+Index
+Thumb
+Neck
+Brow
+Eyelid and eyeball
+Face
+Lips
+Jaw
+Tongue
+Swallowing
+Toes
+[—
+–V
+oc
+ali
+za
+ti
+on
+–—
+] 
+[
+M
+a
+st
+ic
+at
+io
+n
+]
+ 
+[
+S
+ali
+va
+ti
+o
+n
+]
+ 
+Fingers
+When the neurosurgeon Wilder Penfield stimu­
+lated the surface of the somatosensory cortex in 
+patients undergoing brain surgery in the late 1940s and 
+early 1950s, he found that sensation from the lower 
+limbs is mediated by neurons located near the midline 
+of the brain, whereas sensations from the upper body, 
+hands and fingers, face, lips, and tongue are medi­
+ated by neurons located laterally. Penfield found that, 
+although all parts of the body are represented in the 
+cortex somatotopically, the amount of surface area of 
+cortex devoted to each body part is not proportional 
+to its mass. Instead, it is proportional to the fineness 
+of discrimination in the body part, which in turn is 
+related to the density of innervation of sensory fib­
+ers (Chapter 19). Thus, the area of cortex devoted to 
+the fingers is larger than that for the arms. Likewise, 
+the representation of the lips and tongue occupies 
+more cortical surface than that of the remainder of the 
+face (Figure 4–8). As we shall see in Chapter 53, the 
+amount of cortex devoted to a particular body part is 
+not fixed but can be modified by experience, as seen in 
+concert violinists, where there is an expansion of the 
+region of somatosensory cortex devoted to the fingers 
+of the hand used to finger the strings. This illustrates 

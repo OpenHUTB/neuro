@@ -1,0 +1,336 @@
+{
+ "unit_id": "ch54_s004_ss002",
+ "entries": [
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "glutamate excitotoxicity",
+   "zh": "谷氨酸兴奋性中毒",
+   "abbrev": [],
+   "source_line": 2759
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "glutamatergic neurons",
+   "zh": "谷氨酸能神经元",
+   "abbrev": [],
+   "source_line": 2768
+  },
+  {
+   "en": "long-term potentiation (LTP)",
+   "zh": "长时程增强",
+   "abbrev": [
+    "LTP"
+   ],
+   "source_line": 3993
+  },
+  {
+   "en": "metabotropic glutamate receptor (mGluR)",
+   "zh": "代谢型谷氨酸受体",
+   "abbrev": [
+    "mGluR"
+   ],
+   "source_line": 4343
+  },
+  {
+   "en": "type 5 metabotropic glutamate receptor (mGluR5)",
+   "zh": "代谢5型谷氨酸受体",
+   "abbrev": [
+    "mGluR5"
+   ],
+   "source_line": 7467
+  },
+  {
+   "en": "cell assembly",
+   "zh": "细胞集合",
+   "abbrev": [],
+   "source_line": 1056
+  },
+  {
+   "en": "excitatory postsynaptic currents (EPSCs)",
+   "zh": "兴奋性突触后电流",
+   "abbrev": [
+    "EPSCs"
+   ],
+   "source_line": 2231
+  },
+  {
+   "en": "Excitatory PostSynaptic Potential (EPSP)",
+   "zh": "兴奋性突触后电位",
+   "abbrev": [
+    "EPSP"
+   ],
+   "source_line": 2234
+  },
+  {
+   "en": "Excited-Excited neuron (EE neuron)",
+   "zh": "双耳兴奋神经元",
+   "abbrev": [
+    "EE neuron"
+   ],
+   "source_line": 2237
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  },
+  {
+   "en": "explicit memory",
+   "zh": "外显记忆",
+   "abbrev": [],
+   "source_line": 2249
+  },
+  {
+   "en": "field excitatory postsynaptic potential (fEPSP)",
+   "zh": "兴奋性突触后电位场",
+   "abbrev": [
+    "fEPSP"
+   ],
+   "source_line": 2372
+  },
+  {
+   "en": "glutamate-sensing fluorescent reporter (GluSnFR)",
+   "zh": "谷氨酸感应荧光受体",
+   "abbrev": [
+    "GluSnFR"
+   ],
+   "source_line": 2765
+  },
+  {
+   "en": "miniature Excitatory PostSynaptic Potential (mEPSP)",
+   "zh": "微兴奋性突触后电位",
+   "abbrev": [
+    "mEPSP"
+   ],
+   "source_line": 4424
+  },
+  {
+   "en": "Montreal Neurological Institute space (MNI)",
+   "zh": "蒙特利尔神经研究所空间",
+   "abbrev": [
+    "MNI"
+   ],
+   "source_line": 4469
+  },
+  {
+   "en": "Mossy fiber",
+   "zh": "苔藓纤维",
+   "abbrev": [],
+   "source_line": 4488
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "non-voltage-activated sodium leak nonselective (NALCN)",
+   "zh": "非电压激活钠泄漏非选择性",
+   "abbrev": [
+    "NALCN"
+   ],
+   "source_line": 4817
+  },
+  {
+   "en": "% 从简单提示中回忆详细事件的能力,被称为“模式完成” pattern completion",
+   "zh": "模式完成",
+   "abbrev": [],
+   "source_line": 5226
+  },
+  {
+   "en": "pyramidal cell",
+   "zh": "锥体细胞",
+   "abbrev": [],
+   "source_line": 5889
+  },
+  {
+   "en": "pyramidal neurons",
+   "zh": "锥体神经元",
+   "abbrev": [],
+   "source_line": 5898
+  },
+  {
+   "en": "Schaffer collateral pathway",
+   "zh": "谢弗侧支",
+   "abbrev": [],
+   "source_line": 6442
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "% 海马中的一个神经元薄层，发出轴突至穹隆 Ammon's horn",
+   "zh": "阿蒙角",
+   "abbrev": [],
+   "source_line": 366
+  },
+  {
+   "en": "bimodal neuron",
+   "zh": "双模态神经元",
+   "abbrev": [],
+   "source_line": 820
+  },
+  {
+   "en": "body tilt with respect to earth vertical or body-in-space (BS)",
+   "zh": "身体相对于地球垂直倾斜或身体在空间中倾斜",
+   "abbrev": [
+    "BS"
+   ],
+   "source_line": 848
+  },
+  {
+   "en": "central autonomic network",
+   "zh": "中枢自主神经网络",
+   "abbrev": [],
+   "source_line": 1071
+  },
+  {
+   "en": "central neuron",
+   "zh": "中枢神经元",
+   "abbrev": [],
+   "source_line": 1089
+  },
+  {
+   "en": "commissural interneurons (CIN)",
+   "zh": "连合中间神经元",
+   "abbrev": [
+    "CIN"
+   ],
+   "source_line": 1338
+  },
+  {
+   "en": "commissural neuron",
+   "zh": "连合神经元",
+   "abbrev": [],
+   "source_line": 1341
+  },
+  {
+   "en": "cornu Ammonis (CA)",
+   "zh": "阿蒙角",
+   "abbrev": [
+    "CA"
+   ],
+   "source_line": 1461
+  },
+  {
+   "en": "cys-loop receptor",
+   "zh": "半胱氨酸-环受体",
+   "abbrev": [],
+   "source_line": 1587
+  },
+  {
+   "en": "designer receptors exclusively activated by designer drugs (DREADDs)",
+   "zh": "设计药物激活的设计受体",
+   "abbrev": [
+    "DREADDs"
+   ],
+   "source_line": 1773
+  },
+  {
+   "en": "engram",
+   "zh": "记忆的痕迹",
+   "abbrev": [],
+   "source_line": 2138
+  },
+  {
+   "en": "Ephrin type-B receptor 6 (EphB6)",
+   "zh": "酪氨酸蛋白激酶受体B6",
+   "abbrev": [
+    "EphB6"
+   ],
+   "source_line": 2156
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

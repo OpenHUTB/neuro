@@ -1,0 +1,53 @@
+Chapter 10 / Propagated Signaling: The Action Potential    235
+Llinás R, Jahnsen H. 1982. Electrophysiology of mammalian 
+thalamic neurones in vitro. Nature 297:406–408.
+McCormick DA, Connors BW, Lighthall JW, Prince DA. 
+1985. Comparative electrophysiology of pyramidal and 
+sparsely spiny stellate neurons of the neocortex. J Neuro­
+physiol 54:782–806.
+McCormick DA, Huguenard JR. 1992. A model of electro­
+physiological properties of thalamocortical relay neurons. 
+J Neurophysiol 68:1384–1400.
+Nowak LG, Azouz R, Sanchez-Vives MV, Gray CM, 
+McCormick DA. 2003. Electrophysiological classes of cat 
+primary visual cortical neurons in vivo as revealed by 
+quantitative analyses. J Neurophysiol 89:1541–1566.
+Pan X, Li Z, Zhou Q, et al. 2018. Structure of the human 
+voltage-gated sodium channel Na(v)1.4 in complex with 
+β1. Science 362:eaau2486.
+Payandeh J, Scheuer T, Zheng N, Catterall WA. 2011. The 
+crystal structure of a voltage-gated sodium channel. 
+Nature 475:353–359.
+Proft J, Weiss N. 2015. G protein regulation of neuronal 
+calcium channels: back to the future. Mol Pharmacol 
+87:890–906.
+Puopolo M, Raviola E, Bean BP. 2007. Roles of subthresh­
+old calcium current and sodium current in spontaneous 
+firing of mouse midbrain dopamine neurons. J Neurosci 
+27:645–656.
+Sigworth FJ, Neher E. 1980. Single Na+ channel currents 
+observed in cultured rat muscle cells. Nature 287:447–449.
+Tai C, Abe Y, Westenbroek RE, Scheuer T, Catterall WA. 
+2014. 
+Impaired 
+excitability 
+of 
+somatostatin- 
+and 
+parvalbumin-expressing cortical interneurons in a mouse 
+model of Dravet syndrome. Proc Natl Acad Sci U S A 
+111:E3139–E3148.
+Tateno T, Harsch A, Robinson HP. 2004. Threshold firing 
+frequency-current relationships of neurons in rat soma­
+tosensory cortex: type 1 and type 2 dynamics. J Neuro­
+physiol 92:2283–2294.
+Vassilev PM, Scheuer T, Catterall WA. 1988. Identification 
+of an intracellular peptide segment involved in sodium 
+channel inactivation. Science 241:1658–1661.
+Yamada R, Kuba H. 2016, Structural and functional plastic­
+ity at the axon initial segment. Front Cell Neurosci 10:250.
+Yang N, George AL Jr, Horn R. 1996. Molecular basis of 
+charge movement in voltage-gated sodium channels. 
+Neuron 16:113–122.
+Yu FH, Catterall WA. 2003. Overview of the voltage-gated 
+sodium channel family. Genome Biol 4:207.

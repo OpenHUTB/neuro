@@ -1,0 +1,104 @@
+1408    Part VIII / Learning, Memory, Language and Cognition
+to the red-favoring shapes and negative values to the 
+green-favoring shapes. When the green target was in 
+the response field, the signs were reversed. As shown 
+in the example, the response changed discretely when 
+each of the four shapes was presented, and it did so 
+by an amount commensurate with the degree of reli­
+ability. In fact, the increment (or decrement) was pro­
+portional to the logLR assigned by the experimenter 
+to the shape! The brain simply adds these logLRs to 
+form a decision. And if the monkey is allowed to view 
+as many shapes as it wants, it will typically stop when 
+the accumulated evidence (in units of logLR) reaches a 
+criterion level. The LIP neurons do the same thing they 
+did in the motion decision. They produce firing rates 
+that represent the cumulative sum of noisy increments 
+and decrements.
+By adding in units of logLR, the brain achieves rea­
+soning from probabilistic cues in the way a statistician 
+or actuary combines evidence from multiple sources. 
+The experiment demonstrates that the mechanism 
+used for perceptual decision-making is also at play 
+in more complicated decisions that involve reasoning 
+from more abstract sources of evidence. It speaks to the 
+broader theme of this chapter: The study of decision-
+making offers insight into how the brain achieves a 
+variety of cognitive functions.
+Decisions About Preference Use Evidence 
+About Value
+Many, if not most, decisions made by humans and 
+animals are expressions of preference, based on an 
+assignment of value. In some instances, the value is 
+innate. For example, most animals experience sweet 
+as positive and bitter as negative (Chapter 29). In the 
+vast majority of instances, however, value is learned 
+through experience, or it is derived from reasoning 
+based on other preferences. Unlike a decision about 
+the direction of motion, a medical diagnosis, or the 
+weather, a decision about which of a pair of items one 
+prefers is not objectively right or wrong. It can only be 
+said to be consistent or inconsistent with one’s expres­
+sion of value. In fact, our knowledge of a subject’s 
+valuation of an object may only be revealed to us by 
+observing her choices.
+Yet despite the qualitative difference between 
+subjective and objective evidence, there are parallels 
+between the neural mechanisms that support percep­
+tual and value-based decisions. Decision-makers take 
+more time to choose between items of similar value 
+than items that differ substantially in value, and their 
+choices are less consistent. In a typical experiment, the 
+participant is asked to indicate the value of each item 
+that they will later make choices about. For example, 
+they might be asked how much they are willing to pay 
+or they are asked to indicate a rating from highly unde­
+sirable through neutral to highly desirable. This proce­
+dure is typically repeated to provide a subjective value 
+for each item to be used in the experiment.
+The participant is then asked to decide between 
+pairs of items. The difference in the subjective val­
+ues communicated before the experiment provides 
+an index of the difficulty of the decision between the 
+items. It is analogous to motion coherence. A similar 
+approach works with animals. For example, a monkey 
+might demonstrate a preference for grape juice over 
+apple juice, and then be asked to choose between a 
+small volume of grape juice versus a large volume of 
+apple juice. The decision is rendered more difficult by 
+titrating the ratio of volumes to values that lead the 
+monkey to choose either juice with equal tendency.
+Two types of neurons associated with this type of 
+value encoding have been identified. The first, typically 
+located in the striatum, encodes the value associated 
+with an action. The second, primarily in the orbitofron­
+tal and cingulate cortex, appears to encode the value 
+associated with specific items. Decisions about prefer­
+ence seem to arise from the same strategy that governs 
+perceptual decisions. Just as a decision between left and 
+right motion is guided by the difference in firing rates 
+of left- and right-preferring sensory neurons, a decision 
+between two items is based on the difference in activ­
+ity of neurons encoding the values of each item. These 
+neural representations are noisy, and this feature might 
+explain why a decision-maker may make choices that 
+are inconsistent with their values. It might also explain 
+why decisions between items of similar value tend to 
+take more time—a speed–consistency trade-off similar 
+to the speed–accuracy trade-off discussed above.
+The analogy to perceptual decision-making is 
+appealing, but it misses the more interesting aspects of 
+value-based decisions. As mentioned above, the value 
+of most items is not given by biology but instead is 
+learned. Further, there is no reason to assume that such 
+value is monovalent. One may value an item differ­
+ently, based on different qualities and considerations, 
+and one or more of those qualities may dominate under 
+different circumstances. Accordingly, the value of an 
+item could appear to change simply by the occasion 
+of its comparison to another item, which might invite 
+emphasis on a more or less desirable aspect. Novelty, 
+familiarity, and the value of exploration itself might 
+also play a role in modifying a subjective valuation.
+These considerations might contribute to the 
+“noisy” representation of value that is thought to 

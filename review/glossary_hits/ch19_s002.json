@@ -1,0 +1,336 @@
+{
+ "unit_id": "ch19_s002",
+ "entries": [
+  {
+   "en": "neurofilament heavy polypeptide (NFH)",
+   "zh": "神经丝重多肽",
+   "abbrev": [
+    "NFH"
+   ],
+   "source_line": 4677
+  },
+  {
+   "en": "rapidly adapting low-threshold mechanoreceptors (RALTMRs)",
+   "zh": "快适应低阈值机械感受器",
+   "abbrev": [
+    "RALTMRs"
+   ],
+   "source_line": 5952
+  },
+  {
+   "en": "Ruffini ending",
+   "zh": "鲁菲尼终末器",
+   "abbrev": [],
+   "source_line": 6303
+  },
+  {
+   "en": "bone morphogenetic protein receptors (BMPR)",
+   "zh": "骨形态发生蛋白受体",
+   "abbrev": [
+    "BMPR"
+   ],
+   "source_line": 854
+  },
+  {
+   "en": "% 意思和“神经支配数”相同 innervation ratio",
+   "zh": "神经支配比例",
+   "abbrev": [],
+   "source_line": 3309
+  },
+  {
+   "en": "% 触觉小体 % Meissnercorpuscle Meissner",
+   "zh": "梅斯诺小体",
+   "abbrev": [],
+   "source_line": 4289
+  },
+  {
+   "en": "Merkel cell",
+   "zh": "梅克尔细胞",
+   "abbrev": [],
+   "source_line": 4316
+  },
+  {
+   "en": "perinodal astroglial processes (PNP)",
+   "zh": "神经结节周围的星状胶质细胞突起",
+   "abbrev": [
+    "PNP"
+   ],
+   "source_line": 5329
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  },
+  {
+   "en": "% 术语表 % 安装英文字母的顺序进行排列（但不区分大小写） % 空格、数字在英文字符之前，特殊符号在英文符号之后 % 参考： https://zhuanlan.zhihu.com/p/273186198 %chap:preface %tablehtbp % 2tabular@#1@#2tabular %换行指令 % % 名词列表 tab:0_1 1.0 %设置表格内行间距 %4.5mm longtablelll % 参考：https://blog.csdn.net/weixin_43849277/article/details/115249293 % 设置标题的字体 % 字体设为small（对应五号字体，还有其他选择） % bf表示加粗显示 % stretch=1.25表示1.25倍行距 % justification=raggedright设置左对齐，默认情况应该就是左对齐，不齐可能是设置了首部缩进。 font=large,bf,stretch=1.25 % https://blog.csdn.net/maths_girl/article/details/107030167 *专用名词中英对照表 tab:0_1 英文（缩略词）",
+   "zh": "中文",
+   "abbrev": [],
+   "source_line": 24
+  },
+  {
+   "en": "a disintegrin and metalloproteinase (ADAM)",
+   "zh": "一种去整合蛋白和金属蛋白酶",
+   "abbrev": [
+    "ADAM"
+   ],
+   "source_line": 79
+  },
+  {
+   "en": "acetylcholinesterase (AChE)",
+   "zh": "乙酰胆碱酯酶",
+   "abbrev": [
+    "AChE"
+   ],
+   "source_line": 147
+  },
+  {
+   "en": "bone morphogenetic protein (BMP)",
+   "zh": "骨形态发生蛋白",
+   "abbrev": [
+    "BMP"
+   ],
+   "source_line": 851
+  },
+  {
+   "en": "enhanced green fluorescent protein (eGFP)",
+   "zh": "增强型绿色荧光蛋白",
+   "abbrev": [
+    "eGFP"
+   ],
+   "source_line": 2141
+  },
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "Free nerve endings",
+   "zh": "游离神经末梢",
+   "abbrev": [],
+   "source_line": 2501
+  },
+  {
+   "en": "glabrous skin",
+   "zh": "光滑皮肤",
+   "abbrev": [],
+   "source_line": 2714
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "Gustatory afferent nerve",
+   "zh": "味觉传入神经",
+   "abbrev": [],
+   "source_line": 2898
+  },
+  {
+   "en": "hairy skin",
+   "zh": "毛发皮肤",
+   "abbrev": [],
+   "source_line": 2933
+  },
+  {
+   "en": "high-threshold mechanoreceptor (HTMR)",
+   "zh": "高阈值机械感受器",
+   "abbrev": [
+    "HTMR"
+   ],
+   "source_line": 3064
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "innervation number",
+   "zh": "神经支配数",
+   "abbrev": [],
+   "source_line": 3305
+  },
+  {
+   "en": "Isthmic Organizer",
+   "zh": "组织中心",
+   "abbrev": [],
+   "source_line": 3470
+  },
+  {
+   "en": "% https://www.airitilibrary.com/Article/Detail/02575655-198501-1-1-28-46-a jimpy mouse",
+   "zh": "神经髓鞘形成不全鼠",
+   "abbrev": [],
+   "source_line": 3545
+  },
+  {
+   "en": "low-density lipoprotein receptor-related protein 4 (LRP4)",
+   "zh": "低密度脂蛋白受体相关蛋白",
+   "abbrev": [
+    "LRP4"
+   ],
+   "source_line": 4008
+  },
+  {
+   "en": "low-threshold mechanoreceptors (LTMR)",
+   "zh": "低阈值机械感受器",
+   "abbrev": [
+    "LTMR"
+   ],
+   "source_line": 4011
+  },
+  {
+   "en": "mammalian target of rapamycin complex 1 (mTORC1)",
+   "zh": "哺乳动物雷帕霉素靶蛋白复合体1",
+   "abbrev": [
+    "mTORC1"
+   ],
+   "source_line": 4089
+  },
+  {
+   "en": "No mechanoreceptor potential C (NOMPC)",
+   "zh": "无机械感受器电位C",
+   "abbrev": [
+    "NOMPC"
+   ],
+   "source_line": 4189
+  },
+  {
+   "en": "N-ethylmaleimide-sensitive fusion protein (NSF)",
+   "zh": "N-乙基顺丁烯二酰亚胺敏感性的融合蛋白",
+   "abbrev": [
+    "NSF"
+   ],
+   "source_line": 4880
+  },
+  {
+   "en": "olfactory sensory neurons",
+   "zh": "嗅觉感受神经元",
+   "abbrev": [],
+   "source_line": 4947
+  },
+  {
+   "en": "oligodendrocyte-myelin glycoprotein (OMgp)",
+   "zh": "髓鞘少突胶质细胞糖蛋白",
+   "abbrev": [
+    "OMgp"
+   ],
+   "source_line": 4965
+  },
+  {
+   "en": "Pacinian corpuscle",
+   "zh": "环层小体, 帕西尼安小球",
+   "abbrev": [],
+   "source_line": 5097
+  },
+  {
+   "en": "peripheral nervous system",
+   "zh": "周围神经系统",
+   "abbrev": [],
+   "source_line": 5338
+  },
+  {
+   "en": "principal sensory trigeminal nucleus",
+   "zh": "三叉神经感觉主核",
+   "abbrev": [],
+   "source_line": 5736
+  },
+  {
+   "en": "sensorimotor transformation",
+   "zh": "感觉-运动转换",
+   "abbrev": [],
+   "source_line": 6477
+  },
+  {
+   "en": "% ‌Tetraspan membrane protein in hair-cell stereocilia‌，也被称为Lhfpl5（Lipoma HMGIC fusion partner-like 5 protein），是一种跨膜蛋白，主要表达在听觉系统的内耳毛细胞立体纤毛上。该蛋白在维持毛细胞的机械敏感性和听觉功能中起着重要作用‌ % 官方命名法 LHFPL5 基因 tetraspan membrane protein in hair-cell stereocilia (TMHS, LHFPL5)",
+   "zh": "毛细胞静纤毛中的四跨膜蛋白",
+   "abbrev": [
+    "TMHS, LHFPL5"
+   ],
+   "source_line": 7134
+  },
+  {
+   "en": "visual receptive field (vRF)",
+   "zh": "视觉感受野",
+   "abbrev": [
+    "vRF"
+   ],
+   "source_line": 7731
+  },
+  {
+   "en": "-melanocyte-stimulating hormone (-MSH)",
+   "zh": "-黑素细胞刺激素",
+   "abbrev": [
+    "-MSH"
+   ],
+   "source_line": 70
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

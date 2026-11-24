@@ -1,0 +1,99 @@
+370    Part III / Synaptic Transmission
+Other types of peptidases also catalyze the lim­
+ited proteolysis required for processing neuroactive 
+peptides. Among these are thiol endopeptidases (with 
+catalytic mechanisms like that of pepsin), amino pepti­
+dases (which remove the N-terminal amino acid of the 
+peptide), and carboxy-peptidase B (an enzyme that 
+removes an amino acid from the C-terminal end of the 
+peptide if it is basic).
+Different neurons that produce the same polypro­
+tein may release different neuropeptides because of 
+differences in the way the polyprotein is processed. An 
+example is proopiomelanocortin (POMC), one of the 
+three branches of the opioid family. POMC is found 
+in neurons of the anterior and intermediate lobes of 
+the pituitary, in the hypothalamus, and in several 
+other regions of the brain, as well as in the placenta 
+and gut. The same mRNA for POMC is found in all 
+of these tissues, but different peptides are produced 
+from POMC in different tissues in a regulated man­
+ner. One possibility is that two neurons that process 
+the same polyprotein might differently express pro­
+teases with different specificities within the lumina of 
+the endoplasmic reticulum, Golgi apparatus, or vesi­
+cles. Alternatively, the two neurons might contain the 
+same processing proteases, but each cell might gly­
+cosylate the common polyprotein at different sites, 
+thereby protecting different regions of the polypep­
+tide from cleavage.
+Peptides and Small-Molecule Transmitters 
+Differ in Several Ways
+Large dense-core vesicles are homologous to the 
+secretory granules of nonneuronal cells. These vesicles 
+are formed in the trans-Golgi network, where they 
+are loaded with neuropeptides and other proteins 
+that enable formation of the dense core. The dense-
+core vesicles are then transported from the soma to 
+presynaptic sites in axons. In addition to containing 
+neuropeptides, these vesicles often contain small 
+molecule transmitters due to their expression of 
+vesicular transporters. After large dense-core vesi­
+cles release their contents through exocytosis, the 
+membrane is not recycled to form new large dense 
+core vesicles. Rather the vesicles must be replaced by 
+transport from the soma. In contrast, mature small 
+synaptic vesicles are not synthesized in the soma. 
+Rather, their protein components  are delivered to 
+release sites by transport of large dense-core precur­
+sor vesicles. To form a mature small synaptic vesi­
+cle, the precursor vesicles must first fuse with the 
+plasma membrane. Following endocytosis, mature 
+synaptic vesicles are then produced by local process­
+ing. Once their contents are released by exocytosis, 
+synaptic vesicles can be rapidly recycled to maintain 
+their local concentration during periods of sustained 
+neural firing.
+Although both types of vesicles contain many 
+similar proteins, dense-core vesicles lack several pro­
+teins needed for release at the active zones. The mem­
+branes from dense-core vesicles are used only once; 
+new dense-core vesicles must be synthesized in the 
+cell body and transported to the axonal terminals by 
+anterograde transport. Moreover, no uptake mecha­
+nisms exist for neuropeptides. Thus, once a peptide is 
+released, a new supply must arrive from the cell body. 
+Although there is evidence for local protein synthesis 
+in some axons, it has not been shown that this provides 
+new peptides for release.
+The large dense-core vesicles release their con­
+tents by an exocytotic mechanism that is not special­
+ized to nerve cells and does not require active zones; 
+release can thus take place anywhere along the mem­
+brane of the axon that has the appropriate fusion 
+machinery. As in other examples of regulated secre­
+tion, exocytosis of the dense-core vesicles depends 
+on a general elevation of intracellular Ca2+ through 
+voltage-gated Ca2+ channels that are not localized to 
+the site of release. As a result, this form of exocytosis 
+is slow and requires high stimulation frequencies to 
+raise Ca2+ to levels sufficient to trigger release. This is 
+in contrast to the rapid exocytosis of synaptic vesicles 
+following a single action potential, which initiates the 
+large, rapid increase in Ca2+ through voltage-gated 
+Ca2+ channels tightly clustered at the active zone 
+(Chapter 15).
+Peptides and Small-Molecule Transmitters Can 
+Be Co-released
+Neuroactive peptides, small-molecule transmitters, 
+and other neuroactive molecules coexist in the same 
+dense-core vesicles of some neurons (Chapters 7 and 15). 
+In mature neurons, the combination usually consists 
+of one of the small-molecule transmitters and one or 
+more peptides derived from a polyprotein. For exam­
+ple, ACh and vasoactive intestinal peptide (VIP) can be 
+released together and work synergistically on the same 
+target cells.
+Another example is calcitonin gene–related pep­
+tide (CGRP), which in most spinal motor neurons is 
+packaged together with ACh, the transmitter used at 

@@ -1,0 +1,87 @@
+674    Part IV / Perception
+500
+1,000
+1,500
+2,000
+2,500
+12–14
+10–12
+8–10
+6–8
+4–6
+1–3
+Harmonic composition
+Frequency (Hz)
+0
+300 
+600 
+900 
+1,200
+Time (ms)
+f0
+1 mm 
+32
+16
+8
+4
+2
+1
+0.5
+0.25
+0.125
+M
+L
+C
+R
+Recording site (519 total units)
+Pitch neuron site (19 pitch units) 
+AI
+R
+RT
+BF (kHz)
+A
+B
+Common-pitch stimuli
+Neuronal response
+Pitch center
+Stimulus
+Figure 28–13  Pitch is encoded by specialized neurons in 
+primate auditory cortex.
+A. An example of a pitch-selective neuron recorded from 
+marmoset auditory cortex. Left: Frequency spectra of a series 
+of harmonic stimuli that share the same fundamental fre­
+quency (f0). Right: Peristimulus time histogram of the neuron’s 
+response to the stimuli (stimulus duration indicated by the 
+shaded region). (Adapted, with permission, from Bendor and 
+Wang 2005. Copyright © 2005 Springer Nature.)
+B. Anatomical organization of the marmoset auditory cortex 
+and the location of a pitch center. Top: Side view of the mar­
+moset brain. Bottom: Tonotopic map of the left auditory cortex 
+characterized in one marmoset. Pitch-selective neurons (black 
+squares) are clustered near the low-frequency border between 
+A1 and area R (rostral auditory cortex). Frequency reversals 
+indicate the borders between A1/R and R/RT (rostrotemporal 
+auditory cortex). (BF: best frequency.) (Adapted from Bendor 
+and Wang 2005. Copyright © 2005 Springer Nature.)
+less than 1,000 Hz, the harmonic template neurons are 
+distributed across A1 and R and have best frequencies 
+ranging from approximately 1 kHz to approximately 
+32 kHz, a range that covers the entire hearing range 
+of marmosets.
+Whereas in the periphery single auditory nerve 
+fibers encode individual components of harmonic 
+sounds, the properties of the harmonic template neu­
+rons reveal harmonically structured receptive fields 
+for extracting harmonic patterns. The change in neu­
+ral representation of harmonic sounds from auditory 
+nerve fibers to the auditory cortex reflects a principle 
+of neural coding in sensory systems. Neurons in sen­
+sory pathways transform the representation of physi­
+cal features, such as the frequency of sounds in hearing 
+or luminance of images in vision, into a representation 
+of perceptual features, such as pitch in hearing or cur­
+vature in vision. Such features lead to the formation 
+of auditory or visual percepts. The harmonic template 
+neurons in the auditory cortex are key to processing 
+sounds with harmonic structures such as animal vocal­
+izations, human speech, and music.

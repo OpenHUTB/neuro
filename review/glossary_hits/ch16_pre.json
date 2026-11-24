@@ -1,0 +1,338 @@
+{
+ "unit_id": "ch16_pre",
+ "entries": [
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "rab-interacting molecules (RIMs)",
+   "zh": "Rab相互作用分子",
+   "abbrev": [
+    "RIMs"
+   ],
+   "source_line": 5913
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "Fluorescent false neurotransmitter (FFN)",
+   "zh": "荧光假神经递质",
+   "abbrev": [
+    "FFN"
+   ],
+   "source_line": 2412
+  },
+  {
+   "en": "neurotransmitter sodium symporter (NSS)",
+   "zh": "神经递质钠转运体",
+   "abbrev": [
+    "NSS"
+   ],
+   "source_line": 4692
+  },
+  {
+   "en": "synaptic cleft",
+   "zh": "突触间隙",
+   "abbrev": [],
+   "source_line": 7005
+  },
+  {
+   "en": "excitatory postsynaptic currents (EPSCs)",
+   "zh": "兴奋性突触后电流",
+   "abbrev": [
+    "EPSCs"
+   ],
+   "source_line": 2231
+  },
+  {
+   "en": "Excitatory PostSynaptic Potential (EPSP)",
+   "zh": "兴奋性突触后电位",
+   "abbrev": [
+    "EPSP"
+   ],
+   "source_line": 2234
+  },
+  {
+   "en": "field excitatory postsynaptic potential (fEPSP)",
+   "zh": "兴奋性突触后电位场",
+   "abbrev": [
+    "fEPSP"
+   ],
+   "source_line": 2372
+  },
+  {
+   "en": "inhibitory postsynaptic potential (IPSP)",
+   "zh": "抑制性突触后电位",
+   "abbrev": [
+    "IPSP"
+   ],
+   "source_line": 3290
+  },
+  {
+   "en": "miniature Excitatory PostSynaptic Potential (mEPSP)",
+   "zh": "微兴奋性突触后电位",
+   "abbrev": [
+    "mEPSP"
+   ],
+   "source_line": 4424
+  },
+  {
+   "en": "muscle-specific trk-related receptor with a kringle domain(MuSK)",
+   "zh": "跨膜受体蛋白酪氨酸激酶",
+   "abbrev": [
+    "MuSK"
+   ],
+   "source_line": 4550
+  },
+  {
+   "en": "neurokinin-1 (NK1) receptor",
+   "zh": "神经激肽受体-1",
+   "abbrev": [
+    "NK1"
+   ],
+   "source_line": 4683
+  },
+  {
+   "en": "neurotrophins (NT)",
+   "zh": "神经营养物质",
+   "abbrev": [
+    "NT"
+   ],
+   "source_line": 4698
+  },
+  {
+   "en": "neural cell adhesion molecule (NCAM)",
+   "zh": "神经细胞粘附分子",
+   "abbrev": [
+    "NCAM"
+   ],
+   "source_line": 4712
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "neuropeptide receptor (npr)",
+   "zh": "神经肽受体",
+   "abbrev": [
+    "npr"
+   ],
+   "source_line": 4754
+  },
+  {
+   "en": "neuropilins",
+   "zh": "神经轴突指导分子",
+   "abbrev": [],
+   "source_line": 4763
+  },
+  {
+   "en": "Neuropeptide Y Receptor Type 2 (Npy2r)",
+   "zh": "神经肽Y受体2",
+   "abbrev": [
+    "Npy2r"
+   ],
+   "source_line": 4838
+  },
+  {
+   "en": "postsynaptic density (PSD)",
+   "zh": "突触后致密物",
+   "abbrev": [
+    "PSD"
+   ],
+   "source_line": 5620
+  },
+  {
+   "en": "postsynaptic density 95 (PSD-95)",
+   "zh": "突触后密度蛋白95",
+   "abbrev": [
+    "PSD-95"
+   ],
+   "source_line": 5623
+  },
+  {
+   "en": "potential postsynaptic",
+   "zh": "突触后电位",
+   "abbrev": [],
+   "source_line": 5656
+  },
+  {
+   "en": "rapsyn",
+   "zh": "受体相连突触蛋白",
+   "abbrev": [],
+   "source_line": 5955
+  },
+  {
+   "en": "sensor molecule",
+   "zh": "受体分子",
+   "abbrev": [],
+   "source_line": 6418
+  },
+  {
+   "en": "sensory threshold",
+   "zh": "受体分子",
+   "abbrev": [],
+   "source_line": 6424
+  },
+  {
+   "en": "transmembrane AMPA receptor regulatory proteins (TARP)",
+   "zh": "跨膜AMPA受体调控蛋白",
+   "abbrev": [
+    "TARP"
+   ],
+   "source_line": 7353
+  },
+  {
+   "en": "% 术语表 % 安装英文字母的顺序进行排列（但不区分大小写） % 空格、数字在英文字符之前，特殊符号在英文符号之后 % 参考： https://zhuanlan.zhihu.com/p/273186198 %chap:preface %tablehtbp % 2tabular@#1@#2tabular %换行指令 % % 名词列表 tab:0_1 1.0 %设置表格内行间距 %4.5mm longtablelll % 参考：https://blog.csdn.net/weixin_43849277/article/details/115249293 % 设置标题的字体 % 字体设为small（对应五号字体，还有其他选择） % bf表示加粗显示 % stretch=1.25表示1.25倍行距 % justification=raggedright设置左对齐，默认情况应该就是左对齐，不齐可能是设置了首部缩进。 font=large,bf,stretch=1.25 % https://blog.csdn.net/maths_girl/article/details/107030167 *专用名词中英对照表 tab:0_1 英文（缩略词）",
+   "zh": "中文",
+   "abbrev": [],
+   "source_line": 24
+  },
+  {
+   "en": "abducens nerve (abducens)",
+   "zh": "外旋神经",
+   "abbrev": [
+    "abducens"
+   ],
+   "source_line": 101
+  },
+  {
+   "en": "abducens nucleus",
+   "zh": "外旋神经核",
+   "abbrev": [],
+   "source_line": 104
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "% XI accessory nerve",
+   "zh": "副神经",
+   "abbrev": [],
+   "source_line": 127
+  },
+  {
+   "en": "Acetylcholine receptor (AChR)",
+   "zh": "乙酰胆碱受体",
+   "abbrev": [
+    "AChR"
+   ],
+   "source_line": 150
+  },
+  {
+   "en": "% 研究心境（mood）和情绪（emotion）神经基础的科学 affective neuroscience",
+   "zh": "情感神经科学",
+   "abbrev": [],
+   "source_line": 243
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "Amyloid neuropathy",
+   "zh": "淀粉样神经病变",
+   "abbrev": [],
+   "source_line": 387
+  },
+  {
+   "en": "% 从营养性前体物质合成生物有机分子，也称为anabolic metabolism anabolism",
+   "zh": "合成代谢",
+   "abbrev": [],
+   "source_line": 400
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "axo-axonic synapse",
+   "zh": "轴–轴突触",
+   "abbrev": [],
+   "source_line": 685
+  },
+  {
+   "en": "basal ganglia",
+   "zh": "基底神经节",
+   "abbrev": [],
+   "source_line": 720
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

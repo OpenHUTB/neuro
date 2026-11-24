@@ -1,0 +1,345 @@
+{
+ "unit_id": "ch46_s005_ss002",
+ "entries": [
+  {
+   "en": "homeodomain protein",
+   "zh": "同源异型结构域蛋白",
+   "abbrev": [],
+   "source_line": 3091
+  },
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "medial ganglionic eminence",
+   "zh": "内侧神经节隆起",
+   "abbrev": [],
+   "source_line": 4207
+  },
+  {
+   "en": "ventrolateral component of the ventromedial hypothalamus (VMHvl)",
+   "zh": "下丘脑腹内侧的腹外侧部分",
+   "abbrev": [
+    "VMHvl"
+   ],
+   "source_line": 7619
+  },
+  {
+   "en": "ventrolateral preoptic neuron",
+   "zh": "腹外侧视前神经元",
+   "abbrev": [],
+   "source_line": 7631
+  },
+  {
+   "en": "basal ganglia",
+   "zh": "基底神经节",
+   "abbrev": [],
+   "source_line": 720
+  },
+  {
+   "en": "commissural interneurons (CIN)",
+   "zh": "连合中间神经元",
+   "abbrev": [
+    "CIN"
+   ],
+   "source_line": 1338
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "GABA transporter (GAT)",
+   "zh": "-氨基丁酸转运蛋白",
+   "abbrev": [
+    "GAT"
+   ],
+   "source_line": 2589
+  },
+  {
+   "en": "GABAergic",
+   "zh": "-氨基丁酸能",
+   "abbrev": [],
+   "source_line": 2592
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "Hox protein (HOX protein)",
+   "zh": "同源异型蛋白",
+   "abbrev": [
+    "HOX protein"
+   ],
+   "source_line": 3142
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "lateral magnocellular nucleus of the anterior neostriatum (LMAN)",
+   "zh": "新纹状体前部大细胞核外侧部",
+   "abbrev": [
+    "LMAN"
+   ],
+   "source_line": 3813
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "Projection interneuron",
+   "zh": "投射中间神经元",
+   "abbrev": [],
+   "source_line": 5757
+  },
+  {
+   "en": "rostral migratory stream",
+   "zh": "嘴侧迁移流",
+   "abbrev": [],
+   "source_line": 6278
+  },
+  {
+   "en": "Suppressor of cytokine signaling 3 (SOCS3)",
+   "zh": "细胞因子信号通路抑制因子3",
+   "abbrev": [
+    "SOCS3"
+   ],
+   "source_line": 6971
+  },
+  {
+   "en": "ventral subparaventricular zone (vSPZ)",
+   "zh": "腹侧脑室下区",
+   "abbrev": [
+    "vSPZ"
+   ],
+   "source_line": 7609
+  },
+  {
+   "en": "-aminobutyric acid (GABA)",
+   "zh": "-氨基丁酸",
+   "abbrev": [
+    "GABA"
+   ],
+   "source_line": 73
+  },
+  {
+   "en": "GABAB",
+   "zh": "-氨基丁酸B型",
+   "abbrev": [],
+   "source_line": 76
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "aristaless related homeobox (ARX)",
+   "zh": "Aristaless相关同源异型盒基因",
+   "abbrev": [
+    "ARX"
+   ],
+   "source_line": 585
+  },
+  {
+   "en": "brain derived neurotrophic factor (BDNF)",
+   "zh": "脑源性神经营养因子",
+   "abbrev": [
+    "BDNF"
+   ],
+   "source_line": 878
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "dorsal premotor cortex (PMd)",
+   "zh": "背侧前运动皮层",
+   "abbrev": [
+    "PMd"
+   ],
+   "source_line": 1879
+  },
+  {
+   "en": "dorsolateral striatum (DLS)",
+   "zh": "背外侧纹状体",
+   "abbrev": [
+    "DLS"
+   ],
+   "source_line": 1894
+  },
+  {
+   "en": "dorsomedial striatum (DMS)",
+   "zh": "背内侧纹状体",
+   "abbrev": [
+    "DMS"
+   ],
+   "source_line": 1903
+  },
+  {
+   "en": "Excited-Excited neuron (EE neuron)",
+   "zh": "双耳兴奋神经元",
+   "abbrev": [
+    "EE neuron"
+   ],
+   "source_line": 2237
+  },
+  {
+   "en": "external globus pallidus (GPe)",
+   "zh": "外侧苍白球",
+   "abbrev": [
+    "GPe"
+   ],
+   "source_line": 2267
+  },
+  {
+   "en": "glutamatergic neurons",
+   "zh": "谷氨酸能神经元",
+   "abbrev": [],
+   "source_line": 2768
+  },
+  {
+   "en": "hippocampal formation",
+   "zh": "海马体结构",
+   "abbrev": [],
+   "source_line": 3076
+  },
+  {
+   "en": "Hox genes",
+   "zh": "同源异型基因",
+   "abbrev": [],
+   "source_line": 3139
+  },
+  {
+   "en": "internal globus pallidus (GPi, Gpi)",
+   "zh": "内侧苍白球核",
+   "abbrev": [
+    "GPi, Gpi"
+   ],
+   "source_line": 3377
+  },
+  {
+   "en": "internal segment of the globus pallidus (GPi)",
+   "zh": "内侧苍白球",
+   "abbrev": [
+    "GPi"
+   ],
+   "source_line": 3384
+  },
+  {
+   "en": "% A genetically identified type of mouse retinal ganglion cell called JAMB (J-RGC)3 JamB retinal ganglion cell (J-RGC)",
+   "zh": "JamB 视网膜神经节细胞",
+   "abbrev": [
+    "J-RGC",
+    "J-RGC"
+   ],
+   "source_line": 3493
+  },
+  {
+   "en": "Janus kinase-signal transducer and activator of transcription (JAK/STAT)",
+   "zh": "两面神激酶-信号转导和转录激活因子",
+   "abbrev": [
+    "JAK/STAT"
+   ],
+   "source_line": 3517
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

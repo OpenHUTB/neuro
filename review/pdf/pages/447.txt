@@ -1,0 +1,88 @@
+402    Part IV / Perception
+Figure 17–12  Attention to a visual stimulus alters responses 
+of neurons in visual cortical areas. When we pay attention to 
+a stimulus, we select certain sensory inputs for cognitive pro­
+cessing and ignore or suppress other information. Functional 
+MRI is used in this study to measure the effects of attention 
+to visual stimuli on neural responses in human primary visual 
+(V1) cortex (white dashed lines on the brain anatomical sec­
+tion, lower panel). Moving grating stimuli (upper panel) were 
+presented simultaneously to the right and left visual fields 
+while subjects stared at a central fixation point (black dot). The 
+subjects performed a motion discrimination task, attending 
+(without moving their eyes) to one of the two oriented grat­
+ings. When stimuli were attended in the right visual field, neural 
+activity (red) increased significantly in the left hemisphere, but 
+not in the right hemisphere, even though the stimuli were pre­
+sented to both eyes. When the subject attended to the grating 
+in the left visual field, a similar focus of activity occurred in the 
+right V1 cortex, and activity dropped in the left hemisphere (not 
+shown). (Adapted from Gandhi, Heeger, and Boynton, 1999.)
+retina, and cochlea, respectively. The organization of 
+these nuclei is thus said to be somatotopic, retinotopic, 
+or tonotopic. Nuclei in the auditory system are tono­
+topic because the cochlear hair cells of the inner ear are 
+arranged to create an orderly shift in frequency sen­
+sitivity from cell to cell (Figure 26–2). Neurons in the 
+primary sensory areas of the cerebral cortex maintain 
+these location-specific features of a stimulus, and the 
+functional maps of these early cortical areas are like­
+wise somatotopic, retinotopic, or tonotopic.
+Sensory information flows serially through hier­
+archical pathways, including multiple levels of the 
+cerebral cortex, before ending in brain regions that are 
+concerned with cognition and action. Forming the per­
+cepts that inform these regions requires integration of 
+lower-level inputs that report only information from 
+small areas of the sense organ. Neurons in the cerebral 
+cortex are specialized to integrate and so detect spe­
+cific features of stimuli beyond merely their location 
+in the sense organ. Such neurons are said to be tuned to 
+combined stimulus features represented by ensembles 
+of sensory receptors. These neurons respond preferen­
+tially to stimulus properties such as the orientation of 
+edges (eg, simultaneous activation of specific groups 
+of receptors), direction of motion, or tonal sequences 
+of frequencies (temporal pattern of receptor activa­
+tion). Central auditory neurons are less selective for 
+frequency and more selective for certain kinds of 
+sound. For example, some neurons are specific for 
+vocalizations by members of the same species. In each 
+successive stage of cortical processing, the spatial 
+organization of stimuli is progressively lost as neurons 
+become less concerned with the descriptive features of 
+stimuli and more concerned with properties of behav­
+ioral importance. Details of these central sensory trans­
+formations are presented in succeeding chapters that 
+describe specific sensory systems.
+Sensory Information Is Processed in Parallel 
+Pathways in the Cerebral Cortex
+Distributed spatial coding is ubiquitous in sensory sys­
+tems for two reasons. First, it takes advantage of the 
+parallel architecture of the nervous system. There are 
+approximately 100 million neurons in each primary 
+sensory area of the cerebral cortex, and the possible 
+number of combinatorial patterns of neural activity far 
+exceeds the number of atoms in the universe. Second, each 
+neuron codes the intensity and timing of a stimulus as 
+well as its location in the receptor sheet. It fires only 
+when many of its excitatory synapses receive action 
+potentials and most of the inhibitory synapses do not, 
+firing in response to specific patterns of stimulation 
+but not to others. Since many cortical neurons receive 
+input from 1,000 to 10,000 synapses, the information 
+coding potential is enormous.
+One of the most important insights into feature 
+detection in the cortex arose from combined physi­
+ological and anatomical studies of the cortical visual 
+pathways by Mortimer Mishkin and Leslie Ungerlei­
+der in the early 1980s. They discovered that sensory 
+information arriving in the primary visual areas is 
+divided in two parallel pathways.
+One pathway carries information needed for clas­
+sification of images, while the other conveys informa­
+tion needed for immediate action. Visual features that 
+identify what an object is are transmitted in a ventral 
+pathway to the temporal lobe and eventually to the hip­
+pocampus and entorhinal cortex. Visual information 
+Attention 

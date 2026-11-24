@@ -1,0 +1,104 @@
+Chapter 15 / Transmitter Release    333
+What could account for the small, fixed size of the 
+miniature end-plate potential? Del Castillo and Katz 
+first tested the possibility that each event represents 
+a response to the opening of a single ACh receptor-
+channel. However, application of very small amounts 
+of ACh to the frog muscle end-plate elicited depolar­
+izing postsynaptic responses that were much smaller 
+than the 0.5 mV response of a miniature end-plate 
+potential. This finding made it clear that the miniature 
+end-plate potential represents the opening of more 
+than one ACh receptor-channel. In fact, Katz and 
+Miledi were later able to estimate the voltage response 
+to the elementary current through a single ACh 
+receptor-channel as being only approximately 0.3 μV 
+(Chapter 12). Based on this estimate, a miniature end-
+plate potential of 0.5 mV would represent the sum­
+mation of the elementary currents of approximately 
+2,000 channels. Later work showed that a miniature 
+end-plate potential is the response to the synchronous 
+release of approximately 5,000 molecules of ACh.
+What is the relationship of the large end-plate 
+potential evoked by nerve stimulation and the small, 
+spontaneous miniature end-plate responses? This ques­
+tion was first addressed by del Castillo and Katz in a 
+study of synaptic signaling at the nerve-muscle synapse 
+bathed in a solution low in Ca2+. Under this condition, 
+the end-plate potential is reduced markedly, from the 
+normal 70 mV to about 0.5 to 2.5 mV. Moreover, the 
+amplitude of each successive end-plate potential now 
+varies randomly from one stimulus to the next; often, 
+no response can be detected at all (termed failures). 
+However, the minimum response above zero—the unit 
+end-plate potential in response to a presynaptic action 
+potential—is identical in amplitude (approximately 0.5 
+mV) and shape to the spontaneous miniature end-plate 
+potentials. Importantly, the amplitude of each end-plate 
+potential is an integral multiple of the unit potential 
+(Figure 15–6).
+Now del Castillo and Katz could ask: How does the 
+rise of intracellular Ca2+ that accompanies each action 
+potential affect the release of transmitter? They found 
+that increasing the external Ca2+ concentration does not 
+change the amplitude of the unit synaptic potential. 
+However, the proportion of failures decreases and the 
+incidence of higher-amplitude responses (composed of 
+multiple quantal units) increases. These observations 
+show that an increase in external Ca2+ concentration 
+does not enhance the size of a quantum of transmitter 
+(that is, the number of ACh molecules in each quantum) 
+but rather acts to increase the average number of quanta 
+that are released in response to a presynaptic action 
+potential. The greater the Ca2+ influx into the terminal, 
+the larger the number of transmitter quanta released.
+Thus, three findings led del Castillo and Katz to 
+conclude that transmitter is released in packets with a 
+fixed amount of transmitter, a quantum: The amplitude 
+of the end-plate potential varies in a stepwise manner 
+at low levels of ACh release, the amplitude of each step 
+increase is an integral multiple of the unit potential, 
+and the unit potential has the same mean amplitude 
+and shape as that of the spontaneous miniature end-
+plate potentials. Moreover, by analyzing the statistical 
+distribution of end-plate potential amplitudes, del 
+Castillo and Katz and other subsequent researchers 
+were able to show that a single action potential pro­
+duced a transient increase in the probability that a 
+given quantum of transmitter is released according to 
+a random process, similar to that governing the out­
+come of a coin toss (Box 15–1).
+In the absence of an action potential, the rate of 
+quantal release is low—only one quantum per second 
+is released spontaneously at the end-plate. In contrast, 
+the firing of an action potential releases approximately 
+150 quanta, each approximately 0.5 mV in amplitude, 
+resulting in a large end-plate potential. Thus, the influx 
+of Ca2+ into the presynaptic terminal during an action 
+potential dramatically increases the rate of quantal 
+release by a factor of 150,000, triggering the synchro­
+nous release of about 150 quanta in about 1 ms.
+Transmitter Is Stored and Released by 
+Synaptic Vesicles
+What morphological features of the cell might account 
+for the quantal release of transmitter? The physiologi­
+cal observations indicating that transmitter is released 
+in fixed quanta coincided with the discovery, through 
+electron microscopy, of accumulations of small clear 
+vesicles in the presynaptic terminal. Del Castillo and 
+Katz speculated that the vesicles were organelles for 
+the storage of transmitter, each vesicle stored one 
+quantum of transmitter (amounting to several thou­
+sand molecules), and each vesicle released its entire 
+contents into the synaptic cleft in an all-or-none man­
+ner at sites specialized for release.
+The sites of release, the active zones, contain a 
+cloud of synaptic vesicles that cluster above a fuzzy 
+electron-dense material attached to the internal face of 
+the presynaptic membrane (see Figure 15–4A). At all 
+synapses, the vesicles are typically clear, small, and 
+ovoid, with a diameter of approximately 40 nm (in dis­
+tinction with the large dense-core vesicles described in 
+Chapter 16). Although most synaptic vesicles do not 
+contact the active zone, some are physically bound. 
+These are called the docked vesicles and are thought to 

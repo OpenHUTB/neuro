@@ -1,0 +1,94 @@
+Chapter 52 / Learning and Memory    1303
+AMN
+AMN
+control
+M.S.
+control
+M.S. 
+10
+8
+6
+4
+2
+0
+Percent font-speciﬁc priming
+B
+A
+Figure 52–10  The right occipital cortex is required for visual 
+priming for words. (Adapted from Vaidya et al. 1998.)
+A. Structural magnetic resonance imaging depicts the near-
+complete removal of the right occipital cortex in a patient, M.S., 
+who suffered pharmacologically intractable epilepsy with a right 
+occipital cortical focus.
+B. Font-specific priming is a form of visual priming in which the 
+individual is better able to identify a briefly flashed word when 
+the type font is identical to an earlier presentation, compared 
+to identification when the font is different. Priming is measured 
+as performance when the font is the same minus performance 
+when the font is different. Font-specific priming is intact in 
+amnesic patients (AMN) and their controls as well as in the 
+controls for patient M.S., but not in M.S. himself. The patient 
+M.S. has normal explicit memory, even for visual cues (data 
+not shown), but lacks implicit memory for specific properties 
+of visually presented words.
+Implicit Memory Supports a Range of 
+Behaviors in Humans and Animals
+Just as there are many ways in which explicit memory 
+guides behavior, there are also many ways in which 
+nonexplicit forms of memory, those without conscious 
+awareness, can influence behavior. Implicit memory 
+refers to forms of knowledge that guide behavior with­
+out conscious awareness. Priming, for example, is the 
+automatic influence of exposure to one cue on process­
+ing of a later cue.
+Priming can be classified as conceptual or per­
+ceptual. Conceptual priming provides enhanced access 
+to task-relevant semantic knowledge because that 
+knowledge has been used before. It is correlated with 
+decreased activity in left prefrontal regions that sub­
+serve initial retrieval of semantic knowledge. In con­
+trast, perceptual priming occurs within a specific sensory 
+modality and depends on cortical modules that oper­
+ate on sensory information about the form and struc­
+ture of words and objects.
+Damage to unimodal sensory regions of cortex 
+impairs modality-specific perceptual priming. For 
+example, one patient with an extensive surgical lesion 
+of the right occipital lobe failed to demonstrate visual 
+priming for words but had normal explicit memory 
+(Figure 52–10). This condition is the reverse of that 
+found in amnesic patients such as H.M., suggesting 
+that the neural mechanisms of priming are distinct 
+from those for explicit memory. The fact that percep­
+tual priming can be intact in patients with amnesia due 
+to medial temporal damage further suggests that it is 
+distinct from explicit memory.
+Different Forms of Implicit Memory Involve 
+Different Neural Circuits
+Other forms of implicit memory subserve the learn­
+ing of habits and motor, perceptual, and cognitive 
+skills and the formation and expression of conditioned 
+responses. In general, these forms of implicit memory 
+are characterized by incremental learning, which pro­
+ceeds gradually with repetition and, in some cases, is 
+driven by reinforcement.
+The learning of habits, motor skills, and condi­
+tioned responses can take place independently of 
+the medial temporal lobe system. For example, H.M. 
+was able to acquire new visuomotor skills, like the 
+mirror-tracing task (see Figure 52–3). Therefore, early 
+theories posited that these forms of memory gener­
+ally do not depend on the medial temporal lobe but, 
+rather, depend on the basal ganglia and cerebellum 
+(see Chapters 37 and 38). However, subsequent work 
+suggested that this is not a general rule and that the 
+medial temporal lobe is required for forms of implicit 
+learning that store relational associations, even when 
+such associations are learned through repetition and 
+appear to take place without conscious awareness.
+It is now thought that several kinds of incremental 
+implicit learning involve the medial temporal lobes. 
+For example, Turk-Browne and colleagues investi­
+gated implicit learning of regularities between visual 
+cues, called statistical learning. In a typical statistical 
+learning task, human subjects are presented with a 

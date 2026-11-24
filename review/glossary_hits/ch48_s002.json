@@ -1,0 +1,348 @@
+{
+ "unit_id": "ch48_s002",
+ "entries": [
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "acetylcholinesterase (AChE)",
+   "zh": "乙酰胆碱酯酶",
+   "abbrev": [
+    "AChE"
+   ],
+   "source_line": 147
+  },
+  {
+   "en": "Acetylcholine receptor (AChR)",
+   "zh": "乙酰胆碱受体",
+   "abbrev": [
+    "AChR"
+   ],
+   "source_line": 150
+  },
+  {
+   "en": "functional connectivity",
+   "zh": "功能连接 functional electrical stimulation (FES) && 功能性电刺激",
+   "abbrev": [],
+   "source_line": 2547
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "Synaptobrevin (synaptic vesicle-associated membrane protein, VAMP)",
+   "zh": "小突触囊泡蛋白 (突触小泡缔合性膜蛋白)",
+   "abbrev": [],
+   "source_line": 7011
+  },
+  {
+   "en": "vesicular ACh transporter (VAChT)",
+   "zh": "囊泡乙酰胆碱转运蛋白",
+   "abbrev": [
+    "VAChT"
+   ],
+   "source_line": 7665
+  },
+  {
+   "en": "vesicular soluble N-ethylmaleimide–sensitive factor attachment protein receptors (v-SNAREs)",
+   "zh": "囊泡可溶性N-乙基马来酰亚胺敏感因子附着受体",
+   "abbrev": [
+    "v-SNAREs"
+   ],
+   "source_line": 7680
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "% 昼夜节律转录因子 BMAL1",
+   "zh": "脑和肌肉芳烃受体核转位蛋白1",
+   "abbrev": [],
+   "source_line": 839
+  },
+  {
+   "en": "bone morphogenetic protein receptors (BMPR)",
+   "zh": "骨形态发生蛋白受体",
+   "abbrev": [
+    "BMPR"
+   ],
+   "source_line": 854
+  },
+  {
+   "en": "fibroblast growth factor (FGF)",
+   "zh": "成纤维细胞生长因子",
+   "abbrev": [
+    "FGF"
+   ],
+   "source_line": 2363
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "gap junction",
+   "zh": "细胞间隙连接",
+   "abbrev": [],
+   "source_line": 2607
+  },
+  {
+   "en": "induced pluripotent stem (iPS)",
+   "zh": "诱导的多能性干细胞",
+   "abbrev": [
+    "iPS"
+   ],
+   "source_line": 3239
+  },
+  {
+   "en": "left flexor motor neurons (lFmn)",
+   "zh": "左屈肌运动神经元",
+   "abbrev": [
+    "lFmn"
+   ],
+   "source_line": 3879
+  },
+  {
+   "en": "low-density lipoprotein receptor-related protein 4 (LRP4)",
+   "zh": "低密度脂蛋白受体相关蛋白",
+   "abbrev": [
+    "LRP4"
+   ],
+   "source_line": 4008
+  },
+  {
+   "en": "motor neurons (MN)",
+   "zh": "运动神经元",
+   "abbrev": [
+    "MN"
+   ],
+   "source_line": 4496
+  },
+  {
+   "en": "motor neuron pool",
+   "zh": "运动神经元池",
+   "abbrev": [],
+   "source_line": 4499
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "perinodal astroglial processes (PNP)",
+   "zh": "神经结节周围的星状胶质细胞突起",
+   "abbrev": [
+    "PNP"
+   ],
+   "source_line": 5329
+  },
+  {
+   "en": "postsynaptic density 95 (PSD-95)",
+   "zh": "突触后密度蛋白95",
+   "abbrev": [
+    "PSD-95"
+   ],
+   "source_line": 5623
+  },
+  {
+   "en": "Preganglionic autonomic motor neurons (PGC)",
+   "zh": "节前自主运动神经元",
+   "abbrev": [
+    "PGC"
+   ],
+   "source_line": 5676
+  },
+  {
+   "en": "rab-interacting molecules (RIMs)",
+   "zh": "Rab相互作用分子",
+   "abbrev": [
+    "RIMs"
+   ],
+   "source_line": 5913
+  },
+  {
+   "en": "rapsyn",
+   "zh": "受体相连突触蛋白",
+   "abbrev": [],
+   "source_line": 5955
+  },
+  {
+   "en": "right flexor motor neurons (rFmn)",
+   "zh": "右屈肌运动神经元",
+   "abbrev": [
+    "rFmn"
+   ],
+   "source_line": 6166
+  },
+  {
+   "en": "survival motor neuron (SMN)",
+   "zh": "运动神经元生存",
+   "abbrev": [
+    "SMN"
+   ],
+   "source_line": 6977
+  },
+  {
+   "en": "visuomovement neuron",
+   "zh": "视觉运动神经元",
+   "abbrev": [],
+   "source_line": 7734
+  },
+  {
+   "en": "% 起神经递质作用的一种胺，存在于外周和中枢神经系统的许多突触中，包括神经肌接头之中 acetylcholine (ACh)",
+   "zh": "乙酰胆碱",
+   "abbrev": [
+    "ACh"
+   ],
+   "source_line": 144
+  },
+  {
+   "en": "body tilt with respect to earth vertical or body-in-space (BS)",
+   "zh": "身体相对于地球垂直倾斜或身体在空间中倾斜",
+   "abbrev": [
+    "BS"
+   ],
+   "source_line": 848
+  },
+  {
+   "en": "bone morphogenetic protein (BMP)",
+   "zh": "骨形态发生蛋白",
+   "abbrev": [
+    "BMP"
+   ],
+   "source_line": 851
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "epidermal growth factor (EGF)",
+   "zh": "表皮细胞生长因子",
+   "abbrev": [
+    "EGF"
+   ],
+   "source_line": 2168
+  },
+  {
+   "en": "extracellular signal-regulated kinase",
+   "zh": "细胞外信号调节激酶",
+   "abbrev": [],
+   "source_line": 2276
+  },
+  {
+   "en": "Free nerve endings",
+   "zh": "游离神经末梢",
+   "abbrev": [],
+   "source_line": 2501
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "growth associated protein 43 (GAP-43)",
+   "zh": "神经生长相关蛋白-43",
+   "abbrev": [
+    "GAP-43"
+   ],
+   "source_line": 2858
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "induced pluripotent stem cells (iPSCs)",
+   "zh": "诱导性多功能干细胞",
+   "abbrev": [
+    "iPSCs"
+   ],
+   "source_line": 3248
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

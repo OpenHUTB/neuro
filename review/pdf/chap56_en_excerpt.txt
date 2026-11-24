@@ -1,0 +1,162 @@
+56
+Decision-Making and Consciousness
+motor output through the higher-order cognitive pro­
+cess of decision-making. In doing so, we are afforded 
+a glimpse of the building blocks of higher thought and 
+consciousness.
+Outside neuroscience, the term cognitive typically 
+connotes some distinction from reflexes and dedicated 
+routines, and yet as we shall see, neuroscience recog­
+nizes the rudiments of cognition in simple behaviors 
+that display two types of flexibility—contingency and 
+freedom from immediacy. Contingency means that a 
+stimulus does not command or initiate an action in the 
+way it does for a reflex. A stimulus might motivate a 
+particular behavior, but the action may be delayed, 
+pending additional information, or it may never occur. 
+This freedom from immediacy of action means there 
+are operations that transpire over time scales that are 
+not immediately beholden to changes in the environ­
+ment or the real-time demands of control of the body.
+Both types of flexibility—contingency and time—
+are on display when we make decisions. Of course, 
+not all decisions invoke cognition. Many behavioral 
+routines—swimming, walking, feeding, and grooming—
+have branch points that may be called decisions, but 
+they proceed in an orderly manner without much flex­
+ibility or control of tempo. They are governed mainly 
+by the time steps of nervous transmission and are 
+dedicated for the most part to particular input–output 
+relationships. The point of drawing these distinctions 
+is not to establish sharp boundaries around decision-
+making, but to help us focus on aspects of decisions 
+that make them a model for cognition.
+For present purposes, we will use the following 
+definition: A decision is a commitment to a proposi­
+tion, action, or plan based on evidence (sensory input), 
+Perceptual Discriminations Require a Decision Rule
+A Simple Decision Rule Is the Application of a Threshold 
+to a Representation of the Evidence
+Perceptual Decisions Involving Deliberation 
+Mimic Aspects of Real-Life Decisions Involving 
+Cognitive Faculties
+Neurons in Sensory Areas of the Cortex Supply the Noisy 
+Samples of Evidence to Decision-Making
+Accumulation of Evidence to a Threshold Explains the Speed 
+Versus Accuracy Trade-Off
+Neurons in the Parietal and Prefrontal Association Cortex 
+Represent a Decision Variable
+Perceptual Decision-Making Is a Model for Reasoning From 
+Samples of Evidence
+Decisions About Preference Use Evidence About Value
+Decision-Making Offers a Framework for Understanding 
+Thought Processes, States of Knowing, and 
+States of Awareness
+Consciousness Can be Understood Through the Lens of 
+Decision Making
+Highlights
+I
+n the earlier chapters, we have seen how sensory 
+input is transformed into neural activity that is 
+then processed by the brain to give rise to immedi­
+ate percepts and how those percepts can be stored as 
+short- and long-term memories (Chapters 52–54). We 
+have also examined in detail how movement is con­
+trolled by the spinal cord and brain. Here, we begin 
+to consider one of the most challenging aspects of 
+neuroscience: the transformation of sensory input to 
+
+Chapter 56 / Decision-Making and Consciousness    1393
+prior knowledge (memory), and expected outcomes. 
+The commitment is provisional. It does not necessitate 
+behavior, and it can be modified. We can change our 
+mind. The critical component is that some considera­
+tion of evidence leads to a change in the state of the 
+organism that we liken to a provisional implementa­
+tion of an action, strategy, or new mental process.
+Such propositions can be represented as a plan 
+of action: I decide to turn to the right, to leave safe 
+shelter, to look for water, to choose a path least likely 
+to encounter a predator, to approach a stranger, or 
+to seek information in a book. The concept of a plan 
+emphasizes freedom from immediacy. Moreover, not 
+all plans come to fruition. Not all thought leads to 
+action, but it is useful to conceive of thought as a type 
+of plan of action. This view invites us to consider know­
+ing as the result of directed—mostly nonconscious—
+interrogation, rather than an emergent property of 
+neural representations.
+Decision-making has been studied in simple organ­
+isms, notably worms, flies, bees, and leeches, as well as 
+in mammals from mice to primates. Simpler organisms 
+are appealing because they have smaller nervous sys­
+tems, but they lack the behavioral repertory required 
+to study decisions that entail forms of cognition. The 
+hope is that the biological insights from these species 
+will inform our understanding of the processes char­
+acterized in mammals, especially primates. This is a 
+laudable goal because, to paraphrase Plato, decision-
+making offers our best shot at carving cognitive func­
+tion at its joints—to identify the common principles 
+that support its normal function and to elucidate their 
+mechanisms so they may be repaired in disease.
+In this chapter, we focus primarily on perceptual 
+decisions made by primates in contrived settings. The 
+principles extend naturally to reasoning from evidence 
+and to value-based decisions concerning preference. In 
+the last part of the chapter, we derive insights about 
+broader aspects of cognition. Viewed through the 
+lens of decision-making, brain states associated with 
+knowing and being consciously aware may be closer 
+to a neurobiological explanation than is commonly 
+thought.
+Perceptual Discriminations Require 
+a Decision Rule
+Until recently, decision-making was studied primarily 
+by economists and political scientists. However, psy­
+chologists and neuroscientists working in the field of 
+perception have been long concerned with decisions. 
+Indeed, the simplest type of decision involves the 
+detection of a weak stimulus, such as a dim light or a 
+faint sound, odor, or touch. The decision a subject must 
+make is whether or not the stimulus is present—yes 
+or no. In the laboratory, there is no uncertainty about 
+where and when the stimulus is likely to be present. 
+Such experiments were therefore used to infer the fun­
+damental sensitivities of a sensory system from behav­
+ior, a subfield of psychology known as psychophysics. 
+Detection experiments played a role in inferring signal-
+to-noise properties of sensory neurons that transduce 
+light touch, faint sounds, and dim lights. In the last 
+case, such experiments provided evidence that the 
+visual system is capable of detecting the dimmest of 
+light, a single photon, subject to background noise of 
+photoreceptors. In other words, it is as efficient as pos­
+sible, given the laws of physics.
+The psychophysical investigation of perception 
+began with Ernst Weber and Gustav Fechner in the 
+19th century. They were interested in measuring the 
+smallest detectable difference in intensity between 
+two sensory stimuli. Such measurements can reveal 
+fundamental principles of sensory processing with­
+out ever recording from a neuron. It turns out they 
+also lay the foundation for the neuroscience of decision-
+making, because every yes/no answer is a choice 
+based on the sensory evidence.
+In Chapter 17, we learned how psychophysicists 
+conceptualize the detection problem (Box 17–1). On 
+any one trial, the state of the world is either stimulus 
+present or stimulus absent. The decision is based on 
+a sample of noisy evidence. If the stimulus is present, 
+the evidence is a random sample drawn from the prob­
+ability distribution of signal + noise. If the stimulus 
+is absent, the evidence is a sample from the noise-
+only distribution (Figure 56–1A). The brain does not 
+directly perceive a stimulus but receives a neural rep­
+resentation of the sample. As a result, some of the noise 
+arises from the neural activity involved in forming this 
+representation. It is the job of the brain to decide from 
+which distribution the sample came, using informa­
+tion encoded in neural firing rates. However, the brain 
+does not have access to the distributions, just the one 
+sample in

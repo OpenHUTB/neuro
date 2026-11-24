@@ -1,0 +1,92 @@
+354    Part III / Synaptic Transmission
+terminal (including the Aplysia S-type K+ channel 
+discussed in Chapter 14). This action increases the 
+duration of the presynaptic action potential, thereby 
+increasing Ca2+ influx by enabling the voltage-dependent 
+Ca2+ channels to remain open for a longer period. In 
+other cells, activation of presynaptic ionotropic recep­
+tors increases transmitter release. Activation of pre­
+synaptic Ca2+-permeable ionotropic receptor-channels, 
+including presynaptic NMDA-type glutamate recep­
+tors, can increase release by directly enhancing Ca2+ 
+influx. Activation of presynaptic ionotropic receptor-
+channels that are not permeable to Ca2+ can indirectly 
+increase presynaptic Ca2+ levels by depolarizing the 
+terminal and activating voltage-gated Ca2+ channels.
+Thus, presynaptic terminals are endowed with a 
+variety of mechanisms that allow for the fine-tuning 
+of the strength of synaptic transmission. Although we 
+know a fair amount about the mechanisms of short-
+term changes in synaptic strength—changes that last 
+seconds, minutes, and hours—we are only beginning 
+to learn about their functional roles. The mechanisms 
+that support changes that persist for days, weeks, 
+and longer also remain mysterious. These long-term 
+changes often require alterations in gene expression 
+and growth of presynaptic and postsynaptic structures 
+in addition to alterations in Ca2+ influx and enhance­
+ment of transmitter release from existing terminals. 
+We will discuss how such changes may contribute to 
+different forms of long-term learning and memory in 
+Chapters 53 and 54.
+Highlights
+  1.  Chemical neurotransmission is the primary 
+mechanism by which neurons communicate, and 
+process information; it occurs throughout the 
+nervous system. Release of neurotransmitter is 
+Figure 15–16  Axo-axonic synapses can inhibit or facilitate 
+transmitter release by the presynaptic cell.
+A. An inhibitory neuron (c1) forms a synapse on an axon terminal 
+of neuron a. Release of transmitter by cell c1 activates metabo­
+tropic receptors on the terminal, thus inhibiting the Ca2+ current in 
+the terminal and reducing the amount of transmitter released by 
+cell a onto cell b. The reduction of transmitter release from cell a in 
+turn reduces the amplitude of the excitatory postsynaptic potential 
+in cell b, a process termed presynaptic inhibition.
+B. A facilitating neuron (c2) forms a synapse on an axon ter­
+minal of neuron a. Release of transmitter by cell c2 activates 
+metabotropic receptors on the terminal, thus decreasing a 
+K+ current in the terminals and thereby prolonging the action 
+potential and increasing Ca2+ influx into cell a. This increases 
+transmitter release from cell a onto cell b, thereby increasing 
+the size of the EPSP in cell b, a process termed presynaptic 
+facilitation.
+A  Presynaptic inhibition
+B  Presynaptic facilitation
+Presynaptic
+Postsynaptic
+Presynaptic
+Postsynaptic
+a
+a
+b
+b
+c2
+c1
+Presynaptic
+action
+potential
+Presynaptic
+action
+potential
+Postsynaptic
+potential
+Control
+Control
+Control
+Inhibited
+Inhibited
+Ca2+ current
+in presynaptic 
+neuron
+Postsynaptic
+potential
+Facilitated
+Facilitated
+Ca2+ current
+in presynaptic 
+neuron
+Prolongation of
+Ca2+ current
+Prolongation of
+action potential

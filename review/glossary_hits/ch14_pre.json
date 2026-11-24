@@ -1,0 +1,350 @@
+{
+ "unit_id": "ch14_pre",
+ "entries": [
+  {
+   "en": "Mas-related G protein-coupled receptor (Mrgpr)",
+   "zh": "Mas相关三磷酸鸟苷结合蛋白偶联受体",
+   "abbrev": [
+    "Mrgpr"
+   ],
+   "source_line": 4146
+  },
+  {
+   "en": "GTP-bindingprotein (G protein, GTP, Guanosine triphosphate)",
+   "zh": "三磷酸鸟苷结合蛋白",
+   "abbrev": [],
+   "source_line": 2874
+  },
+  {
+   "en": "noradrenergic neurons (A1)",
+   "zh": "去甲肾上腺素能神经元",
+   "abbrev": [
+    "A1"
+   ],
+   "source_line": 4826
+  },
+  {
+   "en": "pentameric ligand-gated ion channels (pLGIC)",
+   "zh": "五聚体配体门控离子通道",
+   "abbrev": [
+    "pLGIC"
+   ],
+   "source_line": 5293
+  },
+  {
+   "en": "hyperpolarization-activated cyclic nucleotide-gated channel (HCN)",
+   "zh": "超极化激活环核苷酸门控阳离子通道",
+   "abbrev": [
+    "HCN"
+   ],
+   "source_line": 3169
+  },
+  {
+   "en": "cyclic nucleotide–gated channel",
+   "zh": "环核苷酸门控离子通道",
+   "abbrev": [],
+   "source_line": 1578
+  },
+  {
+   "en": "Ephrin type-B receptor 6 (EphB6)",
+   "zh": "酪氨酸蛋白激酶受体B6",
+   "abbrev": [
+    "EphB6"
+   ],
+   "source_line": 2156
+  },
+  {
+   "en": "Excitatory PostSynaptic Potential (EPSP)",
+   "zh": "兴奋性突触后电位",
+   "abbrev": [
+    "EPSP"
+   ],
+   "source_line": 2234
+  },
+  {
+   "en": "field excitatory postsynaptic potential (fEPSP)",
+   "zh": "兴奋性突触后电位场",
+   "abbrev": [
+    "fEPSP"
+   ],
+   "source_line": 2372
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "metabotropic glutamate receptor (mGluR)",
+   "zh": "代谢型谷氨酸受体",
+   "abbrev": [
+    "mGluR"
+   ],
+   "source_line": 4343
+  },
+  {
+   "en": "miniature Excitatory PostSynaptic Potential (mEPSP)",
+   "zh": "微兴奋性突触后电位",
+   "abbrev": [
+    "mEPSP"
+   ],
+   "source_line": 4424
+  },
+  {
+   "en": "muscle-specific trk-related receptor with a kringle domain(MuSK)",
+   "zh": "跨膜受体蛋白酪氨酸激酶",
+   "abbrev": [
+    "MuSK"
+   ],
+   "source_line": 4550
+  },
+  {
+   "en": "noradrenergic (NA)",
+   "zh": "去甲肾上腺素能",
+   "abbrev": [
+    "NA"
+   ],
+   "source_line": 4823
+  },
+  {
+   "en": "norepinephrine transporter (NET)",
+   "zh": "去甲肾上腺素转运蛋白",
+   "abbrev": [
+    "NET"
+   ],
+   "source_line": 4832
+  },
+  {
+   "en": "Receptor tyrosine kinase",
+   "zh": "受体酪氨酸激酶",
+   "abbrev": [],
+   "source_line": 6000
+  },
+  {
+   "en": "type 5 metabotropic glutamate receptor (mGluR5)",
+   "zh": "代谢5型谷氨酸受体",
+   "abbrev": [
+    "mGluR5"
+   ],
+   "source_line": 7467
+  },
+  {
+   "en": "% 术语表 % 安装英文字母的顺序进行排列（但不区分大小写） % 空格、数字在英文字符之前，特殊符号在英文符号之后 % 参考： https://zhuanlan.zhihu.com/p/273186198 %chap:preface %tablehtbp % 2tabular@#1@#2tabular %换行指令 % % 名词列表 tab:0_1 1.0 %设置表格内行间距 %4.5mm longtablelll % 参考：https://blog.csdn.net/weixin_43849277/article/details/115249293 % 设置标题的字体 % 字体设为small（对应五号字体，还有其他选择） % bf表示加粗显示 % stretch=1.25表示1.25倍行距 % justification=raggedright设置左对齐，默认情况应该就是左对齐，不齐可能是设置了首部缩进。 font=large,bf,stretch=1.25 % https://blog.csdn.net/maths_girl/article/details/107030167 *专用名词中英对照表 tab:0_1 英文（缩略词）",
+   "zh": "中文",
+   "abbrev": [],
+   "source_line": 24
+  },
+  {
+   "en": "Acetylcholine receptor (AChR)",
+   "zh": "乙酰胆碱受体",
+   "abbrev": [
+    "AChR"
+   ],
+   "source_line": 150
+  },
+  {
+   "en": "biochemical cascade",
+   "zh": "生化级联响应",
+   "abbrev": [],
+   "source_line": 823
+  },
+  {
+   "en": "cytoplasmic polyadenylation element binding protein (CPEB)",
+   "zh": "胞质聚腺苷酸化元件结合蛋白",
+   "abbrev": [
+    "CPEB"
+   ],
+   "source_line": 1602
+  },
+  {
+   "en": "epidermal growth factor (EGF)",
+   "zh": "表皮细胞生长因子",
+   "abbrev": [
+    "EGF"
+   ],
+   "source_line": 2168
+  },
+  {
+   "en": "excitatory postsynaptic currents (EPSCs)",
+   "zh": "兴奋性突触后电流",
+   "abbrev": [
+    "EPSCs"
+   ],
+   "source_line": 2231
+  },
+  {
+   "en": "extracellular signal-regulated kinase",
+   "zh": "细胞外信号调节激酶",
+   "abbrev": [],
+   "source_line": 2276
+  },
+  {
+   "en": "fibroblast growth factor (FGF)",
+   "zh": "成纤维细胞生长因子",
+   "abbrev": [
+    "FGF"
+   ],
+   "source_line": 2363
+  },
+  {
+   "en": "G protein-coupled receptors",
+   "zh": "G-蛋白偶联受体",
+   "abbrev": [],
+   "source_line": 2580
+  },
+  {
+   "en": "guanylate kinase associated protein (GK-associated protein)",
+   "zh": "鸟苷酸激酶相关蛋白",
+   "abbrev": [],
+   "source_line": 2886
+  },
+  {
+   "en": "Ligand-gated channel",
+   "zh": "配体门控通道",
+   "abbrev": [],
+   "source_line": 3924
+  },
+  {
+   "en": "mitogen-activated/ERK kinase (MEK)",
+   "zh": "有丝分裂原活化/细胞外信号调节激酶",
+   "abbrev": [
+    "MEK"
+   ],
+   "source_line": 4439
+  },
+  {
+   "en": "noradrenaline",
+   "zh": "去甲肾上腺素",
+   "abbrev": [],
+   "source_line": 4820
+  },
+  {
+   "en": "norepinephrine (NE)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NE"
+   ],
+   "source_line": 4829
+  },
+  {
+   "en": "Normetanephrine (NM)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NM"
+   ],
+   "source_line": 4835
+  },
+  {
+   "en": "PTEN-induced putative kinase 1 (PINK1)",
+   "zh": "蛋白酪氨酸磷酸酶基因诱导假定激酶1",
+   "abbrev": [
+    "PINK1"
+   ],
+   "source_line": 5570
+  },
+  {
+   "en": "Poly A binding protein",
+   "zh": "多聚腺苷酸结合蛋白",
+   "abbrev": [],
+   "source_line": 5576
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "Suppressor of cytokine signaling 3 (SOCS3)",
+   "zh": "细胞因子信号通路抑制因子3",
+   "abbrev": [
+    "SOCS3"
+   ],
+   "source_line": 6971
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "% 当垂体前叶受到促肾上腺皮质激素释放激素的作用时释放的一种激素，可刺激肾上腺释放皮质醇 adrenocorticotropic hormone (ACTH)",
+   "zh": "促肾上腺皮质激素",
+   "abbrev": [
+    "ACTH"
+   ],
+   "source_line": 228
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "cAMP response element binding protein (CREB)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CREB"
+   ],
+   "source_line": 973
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

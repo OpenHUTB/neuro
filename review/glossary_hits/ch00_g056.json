@@ -1,0 +1,326 @@
+{
+ "unit_id": "ch00_g056",
+ "entries": [
+  {
+   "en": "Pacinian corpuscle",
+   "zh": "环层小体, 帕西尼安小球",
+   "abbrev": [],
+   "source_line": 5097
+  },
+  {
+   "en": "Orexinergic Neurons",
+   "zh": "促食欲素能神经元",
+   "abbrev": [],
+   "source_line": 5018
+  },
+  {
+   "en": "Ortrud Steinlein",
+   "zh": "奥特鲁施泰因莱因",
+   "abbrev": [],
+   "source_line": 5037
+  },
+  {
+   "en": "Oswald Steward",
+   "zh": "奥斯瓦尔德斯图尔德",
+   "abbrev": [],
+   "source_line": 5043
+  },
+  {
+   "en": "orbital frontal cortex (OFC, OF11)",
+   "zh": "眶额皮层",
+   "abbrev": [
+    "OFC, OF11"
+   ],
+   "source_line": 5012
+  },
+  {
+   "en": "outer subventricular zone (OSVZ)",
+   "zh": "室下外侧区",
+   "abbrev": [
+    "OSVZ"
+   ],
+   "source_line": 5061
+  },
+  {
+   "en": "organism biology",
+   "zh": "有机体生物学",
+   "abbrev": [],
+   "source_line": 5021
+  },
+  {
+   "en": "oxygen saturation (SaO2)",
+   "zh": "血氧饱和度",
+   "abbrev": [
+    "SaO2"
+   ],
+   "source_line": 5079
+  },
+  {
+   "en": "Pablo Picasso",
+   "zh": "巴勃罗毕加索",
+   "abbrev": [],
+   "source_line": 5091
+  },
+  {
+   "en": "outer fiberlayer (OFL)",
+   "zh": "外纤维层",
+   "abbrev": [
+    "OFL"
+   ],
+   "source_line": 5058
+  },
+  {
+   "en": "outsider artist",
+   "zh": "世外艺术家",
+   "abbrev": [],
+   "source_line": 5064
+  },
+  {
+   "en": "distortion-product otoacoustic emissions",
+   "zh": "畸变产物耳声发射",
+   "abbrev": [],
+   "source_line": 1830
+  },
+  {
+   "en": "noradrenergic neurons (A1)",
+   "zh": "去甲肾上腺素能神经元",
+   "abbrev": [
+    "A1"
+   ],
+   "source_line": 4826
+  },
+  {
+   "en": "optokinetic response",
+   "zh": "眼动响应",
+   "abbrev": [],
+   "source_line": 5009
+  },
+  {
+   "en": "% 组织者细胞是胚胎的组织中心，它们会引导其他的细胞根据需要发育，这个过程即为“胚胎诱导”。 organizer",
+   "zh": "组织者细胞",
+   "abbrev": [],
+   "source_line": 5025
+  },
+  {
+   "en": "Orphan receptor",
+   "zh": "孤儿受体",
+   "abbrev": [],
+   "source_line": 5031
+  },
+  {
+   "en": "otoacoustic emissions",
+   "zh": "耳声发射",
+   "abbrev": [],
+   "source_line": 5046
+  },
+  {
+   "en": "Otto Loewi",
+   "zh": "奥托勒维",
+   "abbrev": [],
+   "source_line": 5052
+  },
+  {
+   "en": "pacemaker potential",
+   "zh": "起搏电位",
+   "abbrev": [],
+   "source_line": 5094
+  },
+  {
+   "en": "transient receptor potential ankyrin (TRPA)",
+   "zh": "瞬时受体电位锚定蛋白",
+   "abbrev": [
+    "TRPA"
+   ],
+   "source_line": 7334
+  },
+  {
+   "en": "cAMP response element binding protein (CREB)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CREB"
+   ],
+   "source_line": 973
+  },
+  {
+   "en": "glutamatergic neurons",
+   "zh": "谷氨酸能神经元",
+   "abbrev": [],
+   "source_line": 2768
+  },
+  {
+   "en": "inner subventricular zone (ISVZ)",
+   "zh": "室下内侧区",
+   "abbrev": [
+    "ISVZ"
+   ],
+   "source_line": 3302
+  },
+  {
+   "en": "Isthmic Organizer",
+   "zh": "组织中心",
+   "abbrev": [],
+   "source_line": 3470
+  },
+  {
+   "en": "organizer region",
+   "zh": "组织区",
+   "abbrev": [],
+   "source_line": 5028
+  },
+  {
+   "en": "otoferlin",
+   "zh": "耳畸蛋白",
+   "abbrev": [],
+   "source_line": 5049
+  },
+  {
+   "en": "oval window",
+   "zh": "卵圆窗",
+   "abbrev": [],
+   "source_line": 5067
+  },
+  {
+   "en": "overcorrection",
+   "zh": "过度矫正",
+   "abbrev": [],
+   "source_line": 5070
+  },
+  {
+   "en": "oxytocin (OXY)",
+   "zh": "催产素",
+   "abbrev": [
+    "OXY"
+   ],
+   "source_line": 5082
+  },
+  {
+   "en": "Receptor potential",
+   "zh": "受体电位",
+   "abbrev": [],
+   "source_line": 5997
+  },
+  {
+   "en": "transient receptor potential (TRP)",
+   "zh": "瞬时受体电位",
+   "abbrev": [
+    "TRP"
+   ],
+   "source_line": 7331
+  },
+  {
+   "en": "transient receptor potential melastatin (TRPM)",
+   "zh": "瞬时受体电位M型",
+   "abbrev": [
+    "TRPM"
+   ],
+   "source_line": 7337
+  },
+  {
+   "en": "transient receptor potential vanilloid (TRPV)",
+   "zh": "瞬时受体电位香草醛受体",
+   "abbrev": [
+    "TRPV"
+   ],
+   "source_line": 7340
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "cAMP response element (CRE)",
+   "zh": "环磷酸腺苷应答元件",
+   "abbrev": [
+    "CRE"
+   ],
+   "source_line": 970
+  },
+  {
+   "en": "compound nerve action potential",
+   "zh": "复合神经动作电位",
+   "abbrev": [],
+   "source_line": 1376
+  },
+  {
+   "en": "% 结膜细胞？ % https://mp.weixin.qq.com/s?__biz=MzI2ODcxMzIzMg==&mid=2247493433&idx=1&sn=474b194be6c318343874056a203c05e0&chksm=eae9cb46dd9e4250fb6d2ae524a50bdc28d9601352a5f16e21d03ae5a1996d6da4b3af9f1412&scene=27 conjunctive cell",
+   "zh": "联合细胞",
+   "abbrev": [],
+   "source_line": 1425
+  },
+  {
+   "en": "cytoplasmic polyadenylation element binding protein (CPEB)",
+   "zh": "胞质聚腺苷酸化元件结合蛋白",
+   "abbrev": [
+    "CPEB"
+   ],
+   "source_line": 1602
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  },
+  {
+   "en": "Ephrin type-B receptor 6 (EphB6)",
+   "zh": "酪氨酸蛋白激酶受体B6",
+   "abbrev": [
+    "EphB6"
+   ],
+   "source_line": 2156
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

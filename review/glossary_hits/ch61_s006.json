@@ -1,0 +1,344 @@
+{
+ "unit_id": "ch61_s006",
+ "entries": [
+  {
+   "en": "major depressive disorder",
+   "zh": "重性抑郁障碍",
+   "abbrev": [],
+   "source_line": 4080
+  },
+  {
+   "en": "deep brain stimulation (DBS)",
+   "zh": "深部脑刺激",
+   "abbrev": [
+    "DBS"
+   ],
+   "source_line": 1704
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  },
+  {
+   "en": "dorsomedial prefrontal cortex (DMPFC)",
+   "zh": "背内侧前额叶皮层",
+   "abbrev": [
+    "DMPFC"
+   ],
+   "source_line": 1897
+  },
+  {
+   "en": "inferior posterior regions of prefrontal cortex (IPPFC)",
+   "zh": "后下部前额叶皮层",
+   "abbrev": [
+    "IPPFC"
+   ],
+   "source_line": 3269
+  },
+  {
+   "en": "medial frontal cortex (mF10)",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [
+    "mF10"
+   ],
+   "source_line": 4204
+  },
+  {
+   "en": "medial prefrontal cortex",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [],
+   "source_line": 4232
+  },
+  {
+   "en": "prefrontal cortex (F46)",
+   "zh": "前额叶皮层",
+   "abbrev": [
+    "F46"
+   ],
+   "source_line": 5670
+  },
+  {
+   "en": "ventrolateral prefrontal cortex (VLPFC, F47)",
+   "zh": "腹外侧前额叶皮层",
+   "abbrev": [
+    "VLPFC, F47"
+   ],
+   "source_line": 7628
+  },
+  {
+   "en": "major depression",
+   "zh": "重性抑郁",
+   "abbrev": [],
+   "source_line": 4077
+  },
+  {
+   "en": "anaclitic depression",
+   "zh": "依附性抑郁症",
+   "abbrev": [],
+   "source_line": 403
+  },
+  {
+   "en": "frontoinsular cortex (FI)",
+   "zh": "前岛叶皮层",
+   "abbrev": [
+    "FI"
+   ],
+   "source_line": 2525
+  },
+  {
+   "en": "Generalized anxiety disorder (GAD)",
+   "zh": "广泛性焦虑障碍",
+   "abbrev": [
+    "GAD"
+   ],
+   "source_line": 2634
+  },
+  {
+   "en": "intracortical microstimulation (ICMS)",
+   "zh": "皮层内微刺激",
+   "abbrev": [
+    "ICMS"
+   ],
+   "source_line": 3390
+  },
+  {
+   "en": "Nucleus accumbens (NAcc)",
+   "zh": "伏隔核",
+   "abbrev": [
+    "NAcc"
+   ],
+   "source_line": 4847
+  },
+  {
+   "en": "posterior parietal cortex (PP)",
+   "zh": "后顶叶皮层",
+   "abbrev": [
+    "PP"
+   ],
+   "source_line": 5525
+  },
+  {
+   "en": "Posterior Parietal Cortex (PPC)",
+   "zh": "后顶叶皮层",
+   "abbrev": [
+    "PPC"
+   ],
+   "source_line": 5617
+  },
+  {
+   "en": "Social anxiety disorder",
+   "zh": "社交焦虑症",
+   "abbrev": [],
+   "source_line": 6642
+  },
+  {
+   "en": "-melanocyte-stimulating hormone (-MSH)",
+   "zh": "-黑素细胞刺激素",
+   "abbrev": [
+    "-MSH"
+   ],
+   "source_line": 70
+  },
+  {
+   "en": "% 一种以情绪障碍为特征的精神性情绪障碍，也称为心境障碍（mood disorder），例如重性抑郁症（major depression）和双相障碍（bipolar disorder） affective disorder",
+   "zh": "情感障碍",
+   "abbrev": [],
+   "source_line": 239
+  },
+  {
+   "en": "anterior cingulate cortex (ACC)",
+   "zh": "前扣带皮层",
+   "abbrev": [
+    "ACC"
+   ],
+   "source_line": 482
+  },
+  {
+   "en": "Anxiety Sensitivity Index",
+   "zh": "焦虑度",
+   "abbrev": [],
+   "source_line": 539
+  },
+  {
+   "en": "Attention deficit hyperactivity disorder (ADHD)",
+   "zh": "注意缺陷多动障碍",
+   "abbrev": [
+    "ADHD"
+   ],
+   "source_line": 630
+  },
+  {
+   "en": "autism spectrum disorder (ASD)",
+   "zh": "孤独症谱系障碍",
+   "abbrev": [
+    "ASD"
+   ],
+   "source_line": 639
+  },
+  {
+   "en": "autosomal dominant nocturnal frontal lobe epilepsy (ADNFLE)",
+   "zh": "常染色体显性遗传夜间额叶癫痫",
+   "abbrev": [
+    "ADNFLE"
+   ],
+   "source_line": 663
+  },
+  {
+   "en": "Barrel cortex",
+   "zh": "桶状皮层",
+   "abbrev": [],
+   "source_line": 707
+  },
+  {
+   "en": "Beck Anxiety Inventory",
+   "zh": "贝克焦虑问卷",
+   "abbrev": [],
+   "source_line": 764
+  },
+  {
+   "en": "cognitive map",
+   "zh": "认知地图",
+   "abbrev": [],
+   "source_line": 1332
+  },
+  {
+   "en": "conditioned stimulus (CS)",
+   "zh": "条件刺激",
+   "abbrev": [
+    "CS"
+   ],
+   "source_line": 1385
+  },
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "cortical plate (CP)",
+   "zh": "皮层板",
+   "abbrev": [
+    "CP"
+   ],
+   "source_line": 1486
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "corticospinal tract (CST)",
+   "zh": "皮层脊髓束",
+   "abbrev": [
+    "CST"
+   ],
+   "source_line": 1492
+  },
+  {
+   "en": "deep cerebellar nucleus (DCN)",
+   "zh": "小脑深部核团",
+   "abbrev": [
+    "DCN"
+   ],
+   "source_line": 1707
+  },
+  {
+   "en": "DMD",
+   "zh": "进行性肌营养不良症",
+   "abbrev": [],
+   "source_line": 1833
+  },
+  {
+   "en": "dorsal anterior cingulate cortex (dACC)",
+   "zh": "背前扣带皮层",
+   "abbrev": [
+    "dACC"
+   ],
+   "source_line": 1863
+  },
+  {
+   "en": "dorsal premotor cortex (PMd)",
+   "zh": "背侧前运动皮层",
+   "abbrev": [
+    "PMd"
+   ],
+   "source_line": 1879
+  },
+  {
+   "en": "dysarthria",
+   "zh": "构音障碍",
+   "abbrev": [],
+   "source_line": 1963
+  },
+  {
+   "en": "dysdiadochokinesia",
+   "zh": "轮替运动障碍",
+   "abbrev": [],
+   "source_line": 1966
+  },
+  {
+   "en": "dystonia",
+   "zh": "肌张力障碍",
+   "abbrev": [],
+   "source_line": 1972
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

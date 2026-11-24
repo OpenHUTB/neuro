@@ -1,0 +1,338 @@
+{
+ "unit_id": "ch19_s003_ss003",
+ "entries": [
+  {
+   "en": "primary somatosensory cortex (S-I, S1)",
+   "zh": "初级躯体感觉皮层",
+   "abbrev": [
+    "S-I, S1"
+   ],
+   "source_line": 5717
+  },
+  {
+   "en": "body tilt with respect to earth vertical or body-in-space (BS)",
+   "zh": "身体相对于地球垂直倾斜或身体在空间中倾斜",
+   "abbrev": [
+    "BS"
+   ],
+   "source_line": 848
+  },
+  {
+   "en": "secondary somatosensory cortex (S-II, S2)",
+   "zh": "次级躯体感觉皮层",
+   "abbrev": [
+    "S-II, S2"
+   ],
+   "source_line": 6398
+  },
+  {
+   "en": "ventrolateral component of the ventromedial hypothalamus (VMHvl)",
+   "zh": "下丘脑腹内侧的腹外侧部分",
+   "abbrev": [
+    "VMHvl"
+   ],
+   "source_line": 7619
+  },
+  {
+   "en": "enhanced green fluorescent protein (eGFP)",
+   "zh": "增强型绿色荧光蛋白",
+   "abbrev": [
+    "eGFP"
+   ],
+   "source_line": 2141
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "green fluorescent protein (GFP)",
+   "zh": "绿色荧光蛋白",
+   "abbrev": [
+    "GFP"
+   ],
+   "source_line": 2840
+  },
+  {
+   "en": "primary somatosensory cortex",
+   "zh": "初级体感皮层",
+   "abbrev": [],
+   "source_line": 5549
+  },
+  {
+   "en": "% tdTomato是tandem dimer Tomato的缩写，是Dr.Roger Tsien的实验室研发出的一种红色荧光蛋白。 % https://www.biomart.cn/webinars/list/2852.htm tdTomato",
+   "zh": "红色荧光蛋白",
+   "abbrev": [],
+   "source_line": 7069
+  },
+  {
+   "en": "V1",
+   "zh": "初级视觉皮层",
+   "abbrev": [],
+   "source_line": 7528
+  },
+  {
+   "en": "ventral lateral aspect of the ventromedial hypothalamic nucleus (vlVMH)",
+   "zh": "下丘脑腹内侧核的腹侧侧面",
+   "abbrev": [
+    "vlVMH"
+   ],
+   "source_line": 7573
+  },
+  {
+   "en": "visuomovement neuron",
+   "zh": "视觉运动神经元",
+   "abbrev": [],
+   "source_line": 7734
+  },
+  {
+   "en": "angle of the foot in space",
+   "zh": "脚在空间中的角度",
+   "abbrev": [],
+   "source_line": 456
+  },
+  {
+   "en": "Brodmann area (Cg25)",
+   "zh": "布罗德曼 25 区",
+   "abbrev": [
+    "Cg25"
+   ],
+   "source_line": 899
+  },
+  {
+   "en": "Excited-Excited neuron (EE neuron)",
+   "zh": "双耳兴奋神经元",
+   "abbrev": [
+    "EE neuron"
+   ],
+   "source_line": 2237
+  },
+  {
+   "en": "growth associated protein 43 (GAP-43)",
+   "zh": "神经生长相关蛋白-43",
+   "abbrev": [
+    "GAP-43"
+   ],
+   "source_line": 2858
+  },
+  {
+   "en": "% 意思和“神经支配数”相同 innervation ratio",
+   "zh": "神经支配比例",
+   "abbrev": [],
+   "source_line": 3309
+  },
+  {
+   "en": "low-density lipoprotein receptor-related protein 4 (LRP4)",
+   "zh": "低密度脂蛋白受体相关蛋白",
+   "abbrev": [
+    "LRP4"
+   ],
+   "source_line": 4008
+  },
+  {
+   "en": "mammalian target of rapamycin (mTOR)",
+   "zh": "哺乳动物雷帕霉素靶蛋白",
+   "abbrev": [
+    "mTOR"
+   ],
+   "source_line": 4086
+  },
+  {
+   "en": "mammalian target of rapamycin complex 1 (mTORC1)",
+   "zh": "哺乳动物雷帕霉素靶蛋白复合体1",
+   "abbrev": [
+    "mTORC1"
+   ],
+   "source_line": 4089
+  },
+  {
+   "en": "% 神经突触前膜胞内蛋白13 mammalian uncoordinated-13 (Munc13)",
+   "zh": "哺乳动物非协调蛋白13",
+   "abbrev": [
+    "Munc13"
+   ],
+   "source_line": 4093
+  },
+  {
+   "en": "medial nucleus of the dorsolateral thalamus (DLM)",
+   "zh": "丘脑背外侧内侧核",
+   "abbrev": [
+    "DLM"
+   ],
+   "source_line": 4226
+  },
+  {
+   "en": "movement-related neuron",
+   "zh": "运动相关神经元",
+   "abbrev": [],
+   "source_line": 4520
+  },
+  {
+   "en": "Pial surface",
+   "zh": "软脑膜表面",
+   "abbrev": [],
+   "source_line": 5443
+  },
+  {
+   "en": "posterior parietal cortex (PP)",
+   "zh": "后顶叶皮层",
+   "abbrev": [
+    "PP"
+   ],
+   "source_line": 5525
+  },
+  {
+   "en": "Posterior Parietal Cortex (PPC)",
+   "zh": "后顶叶皮层",
+   "abbrev": [
+    "PPC"
+   ],
+   "source_line": 5617
+  },
+  {
+   "en": "principal sensory trigeminal nucleus",
+   "zh": "三叉神经感觉主核",
+   "abbrev": [],
+   "source_line": 5736
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "Spinal trigeminal nucleus (STN)",
+   "zh": "三叉神经脊髓核",
+   "abbrev": [
+    "STN"
+   ],
+   "source_line": 6709
+  },
+  {
+   "en": "trigeminal motor nucleus",
+   "zh": "三叉神经运动核",
+   "abbrev": [],
+   "source_line": 7388
+  },
+  {
+   "en": "V2",
+   "zh": "二级视觉皮层",
+   "abbrev": [],
+   "source_line": 7531
+  },
+  {
+   "en": "V3",
+   "zh": "三级视觉皮层",
+   "abbrev": [],
+   "source_line": 7534
+  },
+  {
+   "en": "V4",
+   "zh": "四级视觉皮层",
+   "abbrev": [],
+   "source_line": 7537
+  },
+  {
+   "en": "% 腹侧视丘 Ventrolateral thalamus",
+   "zh": "丘脑腹外侧核",
+   "abbrev": [],
+   "source_line": 7638
+  },
+  {
+   "en": "visuotopic map",
+   "zh": "视觉拓扑映射",
+   "abbrev": [],
+   "source_line": 7737
+  },
+  {
+   "en": "a disintegrin and metalloproteinase (ADAM)",
+   "zh": "一种去整合蛋白和金属蛋白酶",
+   "abbrev": [
+    "ADAM"
+   ],
+   "source_line": 79
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "% 研究心境（mood）和情绪（emotion）神经基础的科学 affective neuroscience",
+   "zh": "情感神经科学",
+   "abbrev": [],
+   "source_line": 243
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

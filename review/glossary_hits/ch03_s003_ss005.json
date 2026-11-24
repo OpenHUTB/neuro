@@ -1,0 +1,336 @@
+{
+ "unit_id": "ch03_s003_ss005",
+ "entries": [
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "compound muscle action potential (CMAP)",
+   "zh": "复合肌肉动作电位",
+   "abbrev": [
+    "CMAP"
+   ],
+   "source_line": 1373
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "all-or-none",
+   "zh": "全有或全无",
+   "abbrev": [],
+   "source_line": 319
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "compound nerve action potential",
+   "zh": "复合神经动作电位",
+   "abbrev": [],
+   "source_line": 1376
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "left flexor motor neurons (lFmn)",
+   "zh": "左屈肌运动神经元",
+   "abbrev": [
+    "lFmn"
+   ],
+   "source_line": 3879
+  },
+  {
+   "en": "motor neurons (MN)",
+   "zh": "运动神经元",
+   "abbrev": [
+    "MN"
+   ],
+   "source_line": 4496
+  },
+  {
+   "en": "motor neuron pool",
+   "zh": "运动神经元池",
+   "abbrev": [],
+   "source_line": 4499
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "Preganglionic autonomic motor neurons (PGC)",
+   "zh": "节前自主运动神经元",
+   "abbrev": [
+    "PGC"
+   ],
+   "source_line": 5676
+  },
+  {
+   "en": "rab-interacting molecules (RIMs)",
+   "zh": "Rab相互作用分子",
+   "abbrev": [
+    "RIMs"
+   ],
+   "source_line": 5913
+  },
+  {
+   "en": "right flexor motor neurons (rFmn)",
+   "zh": "右屈肌运动神经元",
+   "abbrev": [
+    "rFmn"
+   ],
+   "source_line": 6166
+  },
+  {
+   "en": "survival motor neuron (SMN)",
+   "zh": "运动神经元生存",
+   "abbrev": [
+    "SMN"
+   ],
+   "source_line": 6977
+  },
+  {
+   "en": "visuomovement neuron",
+   "zh": "视觉运动神经元",
+   "abbrev": [],
+   "source_line": 7734
+  },
+  {
+   "en": "action potential (AP)",
+   "zh": "动作电位",
+   "abbrev": [
+    "AP"
+   ],
+   "source_line": 163
+  },
+  {
+   "en": "% 昼夜节律转录因子 BMAL1",
+   "zh": "脑和肌肉芳烃受体核转位蛋白1",
+   "abbrev": [],
+   "source_line": 839
+  },
+  {
+   "en": "compound action potentials",
+   "zh": "复合动作电位",
+   "abbrev": [],
+   "source_line": 1370
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "Fluorescent false neurotransmitter (FFN)",
+   "zh": "荧光假神经递质",
+   "abbrev": [
+    "FFN"
+   ],
+   "source_line": 2412
+  },
+  {
+   "en": "Hering-Breuer reflex",
+   "zh": "肺牵张反射（黑-伯反射，黑林-伯鲁反射）",
+   "abbrev": [],
+   "source_line": 3032
+  },
+  {
+   "en": "movement-related neuron",
+   "zh": "运动相关神经元",
+   "abbrev": [],
+   "source_line": 4520
+  },
+  {
+   "en": "neurotransmitter sodium symporter (NSS)",
+   "zh": "神经递质钠转运体",
+   "abbrev": [
+    "NSS"
+   ],
+   "source_line": 4692
+  },
+  {
+   "en": "neural cell adhesion molecule (NCAM)",
+   "zh": "神经细胞粘附分子",
+   "abbrev": [
+    "NCAM"
+   ],
+   "source_line": 4712
+  },
+  {
+   "en": "neuropilins",
+   "zh": "神经轴突指导分子",
+   "abbrev": [],
+   "source_line": 4763
+  },
+  {
+   "en": "Projection interneuron",
+   "zh": "投射中间神经元",
+   "abbrev": [],
+   "source_line": 5757
+  },
+  {
+   "en": "Receptor potential",
+   "zh": "受体电位",
+   "abbrev": [],
+   "source_line": 5997
+  },
+  {
+   "en": "sensor molecule",
+   "zh": "受体分子",
+   "abbrev": [],
+   "source_line": 6418
+  },
+  {
+   "en": "sensory threshold",
+   "zh": "受体分子",
+   "abbrev": [],
+   "source_line": 6424
+  },
+  {
+   "en": "sensorimotor transformation",
+   "zh": "感觉-运动转换",
+   "abbrev": [],
+   "source_line": 6477
+  },
+  {
+   "en": "stretch reflex",
+   "zh": "牵张反射",
+   "abbrev": [],
+   "source_line": 6821
+  },
+  {
+   "en": "Suppressor of cytokine signaling 3 (SOCS3)",
+   "zh": "细胞因子信号通路抑制因子3",
+   "abbrev": [
+    "SOCS3"
+   ],
+   "source_line": 6971
+  },
+  {
+   "en": "synaptic cleft",
+   "zh": "突触间隙",
+   "abbrev": [],
+   "source_line": 7005
+  },
+  {
+   "en": "transient receptor potential (TRP)",
+   "zh": "瞬时受体电位",
+   "abbrev": [
+    "TRP"
+   ],
+   "source_line": 7331
+  },
+  {
+   "en": "transient receptor potential ankyrin (TRPA)",
+   "zh": "瞬时受体电位锚定蛋白",
+   "abbrev": [
+    "TRPA"
+   ],
+   "source_line": 7334
+  },
+  {
+   "en": "transient receptor potential melastatin (TRPM)",
+   "zh": "瞬时受体电位M型",
+   "abbrev": [
+    "TRPM"
+   ],
+   "source_line": 7337
+  },
+  {
+   "en": "transient receptor potential vanilloid (TRPV)",
+   "zh": "瞬时受体电位香草醛受体",
+   "abbrev": [
+    "TRPV"
+   ],
+   "source_line": 7340
+  },
+  {
+   "en": "-melanocyte-stimulating hormone (-MSH)",
+   "zh": "-黑素细胞刺激素",
+   "abbrev": [
+    "-MSH"
+   ],
+   "source_line": 70
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

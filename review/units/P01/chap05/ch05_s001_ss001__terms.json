@@ -1,0 +1,28 @@
+{"schema_version":"1.0","unit_id":"ch05_s001_ss001","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":75,"line_end":75,"original":"为了处理感官信息以用于决策和行为","replacement":"为了处理感觉信息以用于决策和行为","category":"术语统一","severity":"minor","rationale":"sensory information 在本小节标题（line 72“感觉信息”）与正文出现两种译法：标题作“感觉信息”、line 76“外部感觉线索”、line 85“感觉刺激”均用“感觉”，唯 line 75 作“感官信息”；“感官”对应 sense organs（line 74“通过感官”才是 senses 的正确译法），不宜修饰 information。","confidence":0.75,"basis":"英文摘录 chap05_en_excerpt.txt:121“Sensory Information Is Encoded by Neural Activity”、:125“sensory information”；全书“感觉信息”299 处 vs“感官信息”69 处"},
+  {"id":"g002","line_start":81,"line_end":81,"original":"通过感光器对一小块视野区域","replacement":"通过光感受器对一小块视野区域","category":"术语统一","severity":"minor","rationale":"photoreceptor 在 chap0/preface.tex 中英对照表中登记为“光感受器”，本处作“感光器”与权威对照表不符。按 style_rules 第二节“名词译法以 chap0/preface.tex 中英对照表为准”统一；该译法在全书另有 32 处，需后续批量同步，本单元仅就地修正。","confidence":0.65,"basis":"chap0/preface.tex:5437“photoreceptors && 光感受器”；英文摘录 chap05_en_excerpt.txt:137“photoreceptor responses”"},
+  {"id":"g003","line_start":83,"line_end":83,"original":"包括物体甚至个人面孔的识别","replacement":"包括物体甚至个体面孔的识别","category":"术语翻译错误","severity":"minor","rationale":"英文为 individual faces，individual 在此指“单个的/个体的”而非“个人的”（personal），译“个人面孔”语义偏移；且后文同类并列项为“物体”，用“个体面孔”保持“类别—个体”对应。","confidence":0.75,"basis":"英文摘录 chap05_en_excerpt.txt:146“including the identification of objects and even individual faces”"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"感觉信息","en":"sensory information","source":"pdf","line_start":72},
+  {"kind":"concept","zh":"神经编码","en":"neural coding","source":"pdf","line_start":76},
+  {"kind":"concept","zh":"神经表征","en":"neural representation","source":"pdf","line_start":76},
+  {"kind":"concept","zh":"编码","en":"encoding","source":"pdf","line_start":77},
+  {"kind":"concept","zh":"感觉线索","en":"sensory cues","source":"pdf","line_start":76},
+  {"kind":"concept","zh":"电信号","en":"electrical signals","source":"pdf","line_start":75},
+  {"kind":"concept","zh":"光感受器","en":"photoreceptor","source":"glossary","line_start":81},
+  {"kind":"concept","zh":"视野","en":"visual field","source":"pdf","line_start":81},
+  {"kind":"concept","zh":"初级视觉皮层","en":"primary visual cortex (V1)","source":"glossary","line_start":82},
+  {"kind":"concept","zh":"高阶视觉区域","en":"higher-order visual areas","source":"pdf","line_start":83},
+  {"kind":"concept","zh":"动作电位","en":"action potential","source":"glossary","line_start":85},
+  {"kind":"concept","zh":"映射","en":"map","source":"glossary","line_start":84},
+  {"kind":"style","zh":"每句一行排版","en":"one sentence per line","source":"glossary","line_start":74},
+  {"kind":"abbrev","zh":"本小节无缩写（V1 等未出现）","en":"none","source":"inferred","line_start":82}
+ ],
+ "conflicts":[
+  {"en":"sensory information","variants":["感觉信息","感官信息"],"proposed_canonical":"感觉信息","basis":"本节标题及 line 76/85 均用“感觉”；“感官”对应 sense organs（line 74）。全书“感觉信息”299 处、“感官信息”69 处，宜以“感觉信息”为准，涉及 multiple 章节的批量统一"},
+  {"en":"photoreceptor","variants":["光感受器","感光器"],"proposed_canonical":"光感受器","basis":"chap0/preface.tex:5437 术语表登记为“光感受器”，且 style_rules 规定以对照表为准；但正文“感光器”32 处远多于“光感受器”4 处，属全书层面待统一，本单元先按对照表修正"},
+  {"en":"individual faces","variants":["个体面孔","个人面孔"],"proposed_canonical":"个体面孔","basis":"individual 在此与 objects（类别物体）对举，指单个个体；全书“个人面孔”仅 2 处且均指 individual face，无“个体面孔”用例"}
+ ],
+ "notes":"1) line 84“触觉编码在代表身体表面的映射中”缺谓语，属语法问题，未在本单元出 patch，留给语法 agent。2) line 82“以定义场景的边缘和形状……为基础”语序杂糅，同为语法问题，未处理。3) line 76“主要领域”对应 a major area of research，指研究领域，不适用 CHANGELOG“部分领域→区域”的解剖学语境，故保留“领域”。4) 本节“高阶视觉区域”忠实对应 higher-order visual areas（区别于 chap24 的“高层视觉处理”= high-level visual processing），二者概念不同，不构成冲突，未统一。5) “映射”与术语表 retinotopic map→“视网膜映射”、chap21“视野的神经映射”一致，保留。6) 若采纳 g002，建议连同全书 32 处“感光器”一并同步，否则会出现新旧混用。"}

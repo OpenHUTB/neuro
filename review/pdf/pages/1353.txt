@@ -1,0 +1,104 @@
+1308    Part VIII / Learning, Memory, and Cognition
+Unlike most other forms of conditioning, taste aver­
+sion develops even when the unconditioned response 
+(poison-induced nausea) occurs after a long delay, up 
+to hours after the CS (specific taste). This makes bio­
+logical sense because the ill effects of infected foods 
+and naturally occurring toxins usually follow inges­
+tion only after some delay. For most species, including 
+humans, taste-aversion conditioning occurs only when 
+certain tastes are associated with illness. Taste aversion 
+develops poorly if a taste is followed by a painful stim­
+ulus that does not produce nausea. Also, animals do 
+not develop an aversion to a visual or auditory stimu­
+lus that has been paired with nausea.
+Errors and Imperfections in Memory Shed 
+Light on Normal Memory Processes
+Memory allows us to revisit our personal past; pro­
+vides access to a vast network of facts, associations, 
+and concepts; and supports learning and adaptive 
+behavior. But memory is not perfect. We often forget 
+events rapidly or gradually, sometimes distort the 
+past, and occasionally remember events that we would 
+prefer to forget. In the 1930s, the British psychologist 
+Frederic Bartlett reported experiments in which peo­
+ple read and tried to remember complex stories. He 
+showed that people often misremember many features 
+of the stories, often distorting information based on 
+their expectations of what should have happened. For­
+getting and distortion can provide important insights 
+into the workings of memory.
+Memory’s imperfections have been classified 
+into seven basic categories, dubbed the “seven sins of 
+memory”: transience, absent-mindedness, blocking, 
+misattribution, suggestibility, bias, and persistence. 
+Here, we focus on six of these.
+Absent-mindedness results from a lack of attention 
+to immediate experience. Absent-mindedness during 
+encoding is a likely source of common memory fail­
+ures such as forgetting where one recently placed an 
+object. Absent-mindedness also occurs when we forget 
+to carry out a particular task such as picking up grocer­
+ies on the way home from the office, even though we 
+initially encoded the relevant information.
+Blocking refers to a temporary inability to access 
+information stored in memory. People often have par­
+tial awareness of a sought-after word or image but are 
+nonetheless unable to recall the entire word accurately 
+or completely. Sometimes, it feels like a blocked word 
+is on “the tip of the tongue”—we are aware of the ini­
+tial letter of the word, the number of syllables in it, or 
+a like-sounding word. Determining which information 
+is correct and which is incorrect requires a great deal of 
+conscious effort.
+Absent-mindedness and blocking are sins of omis­
+sion: At a moment when we need to remember infor­
+mation, it is inaccessible. However, memory is also 
+characterized by sins of commission, situations in 
+which some form of memory is present but wrong.
+Misattribution refers to the association of a memory 
+with an incorrect time, place, or person. False recogni­
+tion, a type of misattribution, occurs when individu­
+als report that they “remember” items or events that 
+never happened. Such false memories have been docu­
+mented in controlled experiments where people claim 
+to have seen or heard words or objects that had not 
+been presented previously but are similar in meaning 
+or appearance to what was actually presented. Stud­
+ies using positron emission tomography imaging and 
+fMRI have shown that many brain regions show simi­
+lar levels of activity during both true and false recog­
+nition, which may be one reason why false memories 
+sometimes feel like real ones.
+Suggestibility refers to the tendency to incorporate 
+new information into memory, usually as a result of 
+leading questions or suggestions about what may have 
+been experienced. Research using hypnotic suggestion 
+indicates that various kinds of false memories can be 
+implanted in highly suggestible individuals, such as 
+remembering hearing loud noises at night. Studies 
+with young adults have also shown that repeated sug­
+gestions about a childhood experience can produce 
+memories of events that never occurred. These find­
+ings are important theoretically because they highlight 
+that memory is not simply a “playback” of past experi­
+ences (Box 52–1). Despite these important theoretical 
+and practical implications, next to nothing is known 
+about the neural bases of suggestibility.
+Bias refers to distortions and unconscious influ­
+ences on memory that reflect one’s general knowl­
+edge and beliefs. People often misremember the past 
+to make it consistent with what they presently believe, 
+know, or feel. This idea is consistent with the idea of 
+“predictive coding” supported by studies showing 
+that even low-level neural mechanisms of perception 
+and sensation are shaped by expectations. The specific 
+brain mechanisms by which expectations influence 
+memory are not well understood.
+Persistence refers to obsessive memory, constant 
+remembering of information or events that we might 
+want to forget. Neuroimaging studies have illuminated 
+some neurobiological factors that contribute to persis­
+tent emotional memories. Some key results implicate 
+the amygdala, the almond-shaped structure near the 
+hippocampus long known to be involved in emotional 

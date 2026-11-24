@@ -1,0 +1,101 @@
+Chapter 10 / Propagated Signaling: The Action Potential    233
+With moderate synaptic stimulation, full-blown action 
+potentials are first generated at the trigger zone at the 
+initial segment of the axon and then propagate back 
+into the dendrites, serving as a signal to the synaptic 
+regions that the cell has fired.
+Conduction of the action potential down the 
+axon is mediated primarily by voltage-gated Na+ 
+and K+ channels that function much like those in 
+the squid axon. In myelinated axons, the nodes of 
+Ranvier have a high density of Na+ channels but a 
+low density of voltage-activated K+ channels. There 
+is a higher density of voltage-activated K+ chan­
+nels under the myelin sheath near the two ends of 
+each internodal segment. The normal function of 
+these K+ channels is to suppress generation of action 
+potentials in portions of the axon membrane under 
+the myelin sheath. In demyelinating diseases, these 
+channels become exposed and thus may inhibit the 
+ability of the bare axon to conduct action potentials 
+(Chapters 9 and 57).
+Presynaptic nerve terminals at chemical synapses 
+have a high density of voltage-gated Ca2+ channels, 
+most commonly Cav2.1 (P/Q-type) channels, Cav2.2 
+(N-type) channels, or a mixture of the two. Arrival of 
+an action potential in the terminal opens these chan­
+nels, causing an influx of Ca2+ that triggers transmitter 
+release (Chapter 15).
+Neuronal Excitability Is Plastic
+The expression, localization, and functional state of 
+voltage-gated ion channels controlling the rate and 
+pattern of action potential firing in a particular neu­
+ron are not always fixed, but can change in response 
+to changes in the neuron’s synaptic input, its activity, 
+or its environment, as well as in response to injury or 
+disease. For example, synaptic input that causes chan­
+nel phosphorylation via second messenger pathways 
+can lead to transient changes in a channel’s functional 
+properties, which in turn modulate cell excitability 
+(Chapter 14). Plasticity can also occur on a longer time 
+scale, such as when increased activity of a neuronal 
+network as a whole leads to decreased excitability of 
+individual neurons—a homeostatic feedback system. 
+In some cases, activity-induced structural changes, 
+such as change in length of the axon initial segment 
+or its migration relative to the soma, can also affect 
+excitability. The molecular mechanisms of homeostatic 
+changes in neuronal excitability are not well under­
+stood but likely involve intracellular calcium signaling 
+pathways that control transcription or cellular traf­
+ficking of specific ion channels. Dysfunction of such 
+regulatory pathways may underlie some types of epi­
+lepsy and hyperexcitability associated with conditions 
+such as neuropathic pain.
+Highlights
+  1.  An action potential is a transient depolariza­
+tion of membrane voltage lasting about 1 ms 
+that is produced when ions move across the cell 
+membrane through voltage-gated channels and 
+thereby change the charge separation across the 
+membrane.
+  2.  The depolarizing phase of the action potential 
+results from rapid, regenerative opening of 
+voltage-activated Na+ channels. Repolarization 
+is due to inactivation of Na+ channels and activa­
+tion of K+ channels.
+  3.  The sharp threshold for action potential gen­
+eration occurs at a voltage at which inward Na+ 
+channel current just exceeds outward currents 
+through leak channels and voltage-gated K+ 
+channels.
+  4.  The refractory period reflects Na+ channel inacti­
+vation and K+ channel activation continuing after 
+the action potential. The refractory period limits 
+the action potential firing rate.
+  5.  The conformational changes of channel proteins 
+underlying voltage-dependent activation and 
+inactivation are not yet completely understood, 
+but key regions involved in channel gating have 
+been identified.
+  6.  Voltage-gated sodium channels select for sodium 
+on the basis of size, charge, and energy of hydra­
+tion of the ion.
+  7.  Most neurons express multiple kinds of voltage-
+gated Na+, Ca2+, K+, HCN, and Cl− channels, with 
+especially large diversity in the properties of K+ 
+channels.
+  8.  The diversity of voltage-dependent channels 
+reflects the expression of multiple genes, forma­
+tion of heteromeric channels from multiple gene 
+products, alternative splicing of gene transcripts, 
+mRNA editing, and combination of pore-forming 
+subunits with a variety of accessory proteins.
+  9.  Activity of some voltage-gated ion channels can 
+be modulated by cytoplasmic Ca2+.
+10.  The diversity in expression of voltage-gated ion 
+channels results in differences in excitability 
+properties of different types of neurons and in 
+different regions of the same neuron.
+11.  The regional expression and functional state of 
+ion channels can be regulated in response to cell 

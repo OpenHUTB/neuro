@@ -1,0 +1,55 @@
+594    Part IV / Perception
+Viewing the object
+Reaching for the object
+Preferred 
+object
+Fix
+Fix
+Fix
+Hold
+Fix
+Hold
+50
+0
+Spike/s
+Nonpreferred 
+object
+Figure 25–14  Neurons in the ante­
+rior intraparietal cortex respond 
+selectively to specific shapes. The 
+neuron shown here is selective for 
+a rectangle, whether viewing the 
+object or reaching for it. The neuron 
+is not responsive to the cylinder in 
+either case. (Reproduced, with per­
+mission, from Murata et al. 2000.)
+Figure 25–13  Pathways involved in visual processing 
+for action.  The dorsal visual pathway (blue) extends 
+to the posterior parietal cortex and then to the frontal 
+cortex. The ventral visual pathway (pink) is considered in 
+Chapter 24. There are bidirectional projections from the 
+inferior temporal cortex to the prefrontal cortex. 
+(Abbreviations: AIP, anterior intraparietal cortex; FEF, 
+frontal eye field; IT, inferior temporal cortex; LIP, lateral 
+intraparietal cortex; MIP, medial intraparietal cortex; 
+MST, medial superior temporal cortex; MT, middle tem­
+poral cortex; PF, prefrontal cortex; PMd, PMv, dorsal 
+and ventral premotor cortices; TEO, occipitotemporal 
+cortex; VIP, ventral intraparietal cortex; V1–V4, areas of 
+visual cortex.)
+IT
+V3
+V1
+V4
+V2
+FEF
+PF
+PMv
+PMd
+TEO
+MT/
+MST
+AIP
+VIP
+MIP
+LIP

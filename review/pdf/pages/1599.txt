@@ -1,0 +1,71 @@
+1554    Part IX / Diseases of the Nervous System
+A
+Control
+Control
+C
+Spinocerebellar ataxia 1
+D
+Spinocerebellar ataxia 6
+B
+Parkinson disease
+Huntington disease
+Control
+Control
+20 µm
+20 µm
+Figure 63–4  Neuropathological features of selected neuro­
+degenerative disorders.
+A. Comparison of a normal spiny neuron from the caudate 
+nucleus and a spiny neuron affected by Huntington disease. 
+Note the marked recurving of terminal dendritic branches in 
+the diseased neuron. (Image of Huntington neuron reproduced, 
+with permission, from Marian Di Figlia and J.-P. Vonsattel.)
+B. A pigmented dopaminergic neuron in the substantia 
+nigra with a classic cytoplasmic inclusion (Lewy body). The 
+circular cytoplasmic inclusion is surrounded by a clear halo. 
+Recent electron-microscopic and biochemical evidence 
+indicates that the primary components of Lewy bodies 
+are synuclein, ubiquitin, and abnormally phosphorylated 
+neurofilaments that form a nonmembrane-bounded 
+compacted skein in the cell body. Extracellular 
+Lewy bodies occur following neuronal cell death and 
+disintegration.
+C. A neuron with a typical nuclear inclusion, almost as large as 
+the nucleolus, and another Purkinje cell with a sizable vacuole 
+and axonal swelling known as a torpedo.
+D. Because spinocerebellar ataxia type 6 results from a repeat 
+expansion in CACNA1A, which encodes a calcium channel, 
+CACNA1A labeling occurs diffusely throughout the cytoplasm 
+rather than in the nucleus.
+of the ubiquitin-proteasome degradation pathway 
+suggests that expansion of the glutamine tract alters 
+the folding state of the native protein, which in turn 
+recruits the activity of the protein-folding and degrada­
+tion machinery. When that machinery cannot process 
+the protein molecules, they accumulate, eventually 
+forming aggregates. Evidence in support of this idea 
+first came from observations in cell culture that over­
+production of chaperones reduces protein aggregation 
+and mitigates the toxicity of expanded glutamine tracts 
+in proteins. In contrast, blocking the proteasome inhib­
+its protein degradation and thus enhances aggregation 
+and toxicity. Genetic studies in flies and mice provide 
+even more compelling evidence. Overproduction of at 
+least one chaperone, such as Hsp70, Hsp40, or tetratri­
+copeptide protein 2, suppresses polyglutamine toxicity 
+in Drosophila and reduces degeneration in mouse mod­
+els of Parkinson disease and several types of ataxia. 
+Conversely, loss of chaperone function worsens the 
+neurodegenerative phenotypes (Figure 63–5).
+The importance of the ubiquitin-proteasome path­
+way and protein degradation in the SCAs is further 
+supported by genetic modification in animal models. 
+In a Drosophila model of SCA1, haploinsufficiency for 
+ubiquitin, ubiquitin carrier enzymes, or a ubiquitin 
+carboxyl-terminal hydrolase worsens neurodegen­
+eration. It appears that inclusions are part of the cell’s 
+attempt to sequester the mutant protein and thereby 
+limit its toxic effects. Cells that are unable to form 
+aggregates suffer the worst damage from polyglu­
+tamine toxicity. Indeed, the knock-in mouse models 
+of SCA types 1 and 7 show conclusively that cells that 

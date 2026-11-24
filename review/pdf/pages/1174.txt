@@ -1,0 +1,106 @@
+Chapter 45 / Patterning the Nervous System    1129
+soon be possible to learn whether there are criti­
+cal early differences between humans and other 
+species that contribute to the complexity of the 
+human brain and to human brain disorders.
+ Joshua R. Sanes 
+Thomas M. Jessell 
+Selected Reading
+Anderson C, Stern CD. 2016. Organizers in development. 
+Curr Top Dev Biol 117:435–454.
+Catela C, Shin MM, Dasen JS. 2015. Assembly and function 
+of spinal circuits for motor control. Annu Rev Cell Dev 
+Biol 31:669–698.
+Dessaud E, McMahon AP, Briscoe J. 2008. Pattern formation in 
+the vertebrate neural tube: a sonic hedgehog morphogen-
+regulated transcriptional network. Development 135: 
+2489–2503.
+Goulding M. 2009. Circuits controlling vertebrate locomotion: 
+moving in a new direction. Nat Rev Neurosci 10:507–518.
+Hamburger V. 1988. The Heritage of Experimental Embryology. Hans 
+Spemann and the Organizer. New York: Oxford Univ. Press.
+Kiecker C, Lumsden A. 2012. The role of organizers in pattern­
+ing the nervous system. Annu Rev Neurosci 35:347–367.
+Ozair MZ, Kintner C, Brivanlou AH. 2013. Neural induction 
+and early patterning in vertebrates. Wiley Interdiscip Rev 
+Dev Biol 2:479–498.
+Rakic P. 2002. Evolving concepts of cortical radial and areal 
+specification. Prog Brain Res 136:265–280.
+Sur M, Rubenstein JL. 2005. Patterning and plasticity of the 
+cerebral cortex. Science 310:805–810.
+References
+Addison M, Wilkinson DG. 2016. Segment identity and cell 
+segregation in the vertebrate hindbrain. Curr Top Dev 
+Biol 117:581–596.
+Bell E, Wingate RJ, Lumsden A. 1999. Homeotic transforma­
+tion of rhombomere identity after localized Hoxb1 misex­
+pression. Science 284:2168–2171.
+Cholfin JA, Rubenstein JL. 2007. Patterning of frontal cor­
+tex subdivisions by Fgf17. Proc Natl Acad Sci U S A 
+104:7652–7657.
+Dasen JS. 2017. Master or servant? Emerging roles for motor 
+neuron subtypes in the construction and evolution of 
+locomotor circuits. Curr Opin Neurobiol 42:25–32.
+Dasen JS, Tice BC, Brenner-Morton S, Jessell TM. 2005. A Hox 
+regulatory network establishes motor neuron pool iden­
+tity and target-muscle connectivity. Cell 123:477–491.
+Goulding M, Lanuza G, Sapir T, Narayan S. 2002. The formation 
+of sensorimotor circuits. Curr Opin Neurobiol 12:505–515.
+Hamasaki T, Leingartner A, Ringstedt T, O’Leary DD. 2004. 
+EMX2 regulates sizes and positioning of the primary sen­
+sory and motor areas in neocortex by direct specification 
+of cortical progenitors. Neuron 43:359–372.
+Horng S, Sur M. 2006. Visual activity and cortical rewiring: 
+activity-dependent plasticity of cortical networks. Prog 
+Brain Res 157:3–11.
+Ille F, Atanasoski S, Falkm S, et al. 2007. Wnt/BMP signal 
+integration regulates the balance between proliferation 
+and differentiation of neuroepithelial cells in the dorsal 
+spinal cord. Dev Biol 304:394–408.
+Kiecker C, Lumsden A. 2005. Compartments and their 
+boundaries in vertebrate brain development. Nat Rev 
+Neurosci 6:553–564.
+Levine AJ, Brivanlou AH. 2007. Proposal of a model of mam­
+malian neural induction. Dev Biol 308:247–256.
+Lim Y, Golden JA. 2007. Patterning the developing dienceph­
+alon. Brain Res Rev 53:17–26.
+Liu A, Niswander LA. 2005. Bone morphogenetic protein 
+signalling and vertebrate nervous system development. 
+Nat Rev Neurosci 6:945–954.
+Lupo G, Harris WA, Lewis KE. 2006. Mechanisms of ven­
+tral patterning in the vertebrate nervous system. Nat Rev 
+Neurosci 7:103–114.
+Mallamaci A, Stoykova A. 2006. Gene networks controlling 
+early cerebral cortex arealization. Eur J Neurosci 23:847–856.
+Nordstrom U, Maier E, Jessell TM, Edlund T. 2006. An early 
+role for WNT signaling in specifying neural patterns of 
+Cdx and Hox gene expression and motor neuron subtype 
+identity. PLoS Biol 4:1438–1452.
+Rash BG, Grove EA. 2006. Area and layer patterning in the 
+developing cerebral cortex. Curr Opin Neurobiol 16:25–34.
+Schlaggar BL, O’Leary DDM. 1991. Potential of visual cortex 
+to develop an array of functional units unique to soma­
+tosensory cortex. Science 252:1556–1560.
+Sharma J, Angelucci A, Sur M. 2000. Induction of visual ori­
+entation modules in auditory cortex. Nature 404:841–847.
+Song MR, Pfaff SL. 2005. Hox genes: the instructors working 
+at motor pools. Cell 123:363–365.
+Stamataki D, Ulloa F, Tsoni SV, Mynett A, Briscoe J. 2005. A 
+gradient of Gli activity mediates graded Sonic Hedgehog 
+signaling in the neural tube. Genes Dev 19:626–641.
+Struder M, Lumsden A, Ariza-McNaughton L, Bradley A, 
+Krumlauf R. 1996. Altered segmental identity and abnor­
+mal migration of motor neurons in mice lacking Hoxb-1. 
+Nature 384:630–634.
+von Melchner L, Pallas SL, Sur M. 2000. Visual behaviour 
+mediated by retinal projections directed to the auditory 
+pathway. Nature 404:871–876.
+Wolpert L, Beddington R, Brockes J, Jessell TM, Lawrence 
+PA, Meyerowitz E. 1998. Principles of Development. New 
+York: Oxford Univ Press.
+Wolpert L, Smith J, Jessell T, Lawrence P, Robertson E, 
+Meyerowitz E. 2006. Principles of Development, 3rd ed. 
+New York: Oxford Univ. Press.
+Wurst W, Bally-Cuif L. 2001. Neural plate patterning: 
+upstream and downstream of the isthmic organizer. Nat 
+Rev Neurosci 2:99–108.

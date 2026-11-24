@@ -1,0 +1,106 @@
+Chapter 45 / Patterning the Nervous System    1117
+Figure 45–8  Distinct precursor popu­
+lations form along the dorsoventral 
+axis of the developing spinal cord.
+A. The neural plate is generated from 
+ectodermal cells that overlie the noto­
+chord (N) and the future somites (S). 
+It is flanked by the epidermal 
+ectoderm. (See also Figure 45–1)
+B. The neural plate folds dorsally at its 
+midline to form the neural fold. Floor 
+plate cells (blue) differentiate at the 
+ventral midline of the neural tube.
+C. The neural tube forms by fusion of 
+the dorsal tips of the neural folds. Roof 
+plate cells form at the dorsal midline 
+of the neural tube. Neural crest cells 
+migrate from the neural tube into and 
+past the somites before populating the 
+sensory and sympathetic ganglia.
+D. Distinct classes of neurons are gener­
+ated at different dorsoventral positions 
+in the embryonic spinal cord. Ventral 
+interneurons (V0–V3) and motor neu­
+rons (MN) differentiate from progenitor 
+domains in the ventral spinal cord. Six 
+classes of early dorsal interneurons 
+(D1–D6) develop in the dorsal half of 
+the spinal cord. (Adapted from 
+Goulding et al. 2002.)
+Roof plate
+D1
+D2
+D3
+D4
+D5
+D6
+V0
+V1
+V2
+MN
+V3
+Notochord
+Floor plate
+A  Neural plate
+B  Neural fold
+C  Neural tube
+D  Embryonic spinal cord
+S
+S
+Ectoderm
+N
+S
+S
+S
+S
+N
+Roof plate
+Floor plate
+Neural crest
+N
+induces ventral neurons, and signals from ectoderm 
+induce the roof plate, which induces dorsal neurons. 
+This strategy ensures that inductive signals are posi­
+tioned appropriately to control neural cell fate and 
+pattern over a prolonged period of development, as 
+tissues grow and cells move.
+The Ventral Neural Tube Is Patterned by Sonic 
+Hedgehog Protein Secreted from the Notochord and 
+Floor Plate
+Within the ventral half of the neural tube, the identity 
+and position of developing motor neurons and local 
+interneurons depend on the inductive activity of the 
+Shh protein, which is secreted by the notochord and 
+subsequently by the floor plate. Shh is a member of 
+a family of secreted proteins related to the Drosophila 
+hedgehog protein, which had been discovered ear­
+lier and shown to control many aspects of embryonic 
+development.
+Shh signaling is necessary for the induction of 
+each of the neuronal classes generated in the ventral 
+half of the spinal cord. How can a single inductive 
+signal specify the fate of at least half a dozen neuronal 
+classes? The answer lies in the ability of Shh to act as a 
+morphogen—a signal that can direct different cell fates 
+at different concentration thresholds. The secretion of 
+Shh from the notochord and floor plate establishes a 
+ventral-to-dorsal gradient of Shh protein activity in the 
+ventral neural tube, such that progenitor cells occupy­
+ing different dorsoventral positions within the neural 
+epithelium are exposed to small (two- to three-fold) 
+differences in ambient Shh signaling activity. Different 
+levels of Shh signaling activity direct progenitor cells 
+in different ventral domains to differentiation as motor 
+neurons and interneurons (Figure 45–9A).
+These findings raise two additional questions. 
+How is the spread of Shh protein within the ventral 
+neural epithelium controlled in such a precise manner? 
+And how are small differences in Shh signaling activ­
+ity converted into all-or-none decisions about the iden­
+tity of progenitor cells in the ventral neural tube?
+Active Shh protein is synthesized from a larger 
+precursor protein, cleaved through an unusual auto­
+catalytic process that involves a serine protease-like 
+activity resident within the carboxy terminus of the 
+precursor protein. Cleavage generates an amino 

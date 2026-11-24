@@ -1,0 +1,72 @@
+214    Part II / Cell and Molecular Biology of Cells of the Nervous System
+Figure 10–2  The negative feedback mechanism of the voltage clamp.
+The voltage clamp permits the experimenter to “clamp” 
+the membrane potential at predetermined levels, pre­
+venting changes in membrane current from influencing 
+the membrane potential. By controlling the membrane 
+potential, one can measure the effect of changes in mem­
+brane potential on the membrane conductance of indi­
+vidual ion species.
+The voltage clamp is connected to a pair of elec­
+trodes (one intracellular and one extracellular) used to 
+measure the membrane potential and another pair of 
+electrodes used to pass current across the membrane 
+(Figure 10–2A). Through the use of a negative feedback 
+amplifier, the voltage clamp is able to pass the correct 
+amount of current across the cell membrane to rap­
+idly step the membrane to a constant predetermined 
+potential.
+Depolarization opens voltage-gated Na+ and K+ 
+channels, initiating movement of Na+ and K+ across the 
+membrane. This change in membrane current ordinarily 
+would change the membrane potential, but the voltage 
+clamp maintains the membrane potential at the prede­
+termined (commanded) level.
+When Na+ channels open in response to a moder­
+ate depolarizing voltage step, an inward ionic current 
+Box 10–1  Voltage-Clamp Technique
+axon core. The negative feedback ensures that the volt­
+age output of the amplifier will drive a current across the 
+resistance of the current electrode that eliminates any 
+difference between Vm and the command potential. To 
+accurately measure the current–voltage relationship of the 
+cell membrane, the membrane potential must be uniform 
+along the entire surface of the axon. This is made possible 
+by the highly conductive internal current electrode, which 
+short-circuits the axoplasmic resistance, reducing axial 
+resistance to near zero (see Chapter 9). This low-resistance 
+pathway eliminates all variations in electrical potential 
+along the axon core.
+A. Membrane potential (Vm) is measured by two elec­
+trodes, one intracellular and one in the bath, connected to 
+an amplifier. The membrane potential signal is displayed 
+on an oscilloscope and also fed into the negative terminal 
+of the feedback amplifier. The command potential, which 
+is selected by the experimenter and can be of any desired 
+amplitude and waveform, is fed into the positive terminal 
+of the feedback amplifier. The feedback amplifier subtracts 
+the membrane potential from the command potential and 
+amplifies any difference between these two signals. The 
+voltage output of the amplifier is connected to an internal 
+current electrode, a thin wire that runs the length of the 
+4. Measure compensatory
+current
+1. Measure membrane 
+potential (Vm)
+2. Compare Vm to desired 
+(command) potential
+3. When Vm and command potential differ, 
+inject or withdraw current from the axon
+Feedback
+ampliﬁer
+Command
+potential
+Membrane
+potential
+ampliﬁer
+Signal
+generator
+Axon
++–
++–
+A

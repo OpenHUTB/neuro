@@ -1,0 +1,342 @@
+{
+ "unit_id": "ch55_s004_ss003",
+ "entries": [
+  {
+   "en": "Broca’s aphasia",
+   "zh": "布洛卡失语症",
+   "abbrev": [],
+   "source_line": 896
+  },
+  {
+   "en": "conduction aphasia",
+   "zh": "传导性失语症",
+   "abbrev": [],
+   "source_line": 1388
+  },
+  {
+   "en": "primary auditory cortex (A1)",
+   "zh": "初级听觉皮层",
+   "abbrev": [
+    "A1"
+   ],
+   "source_line": 5837
+  },
+  {
+   "en": "transcortical motor aphasia",
+   "zh": "经皮层运动型失语症",
+   "abbrev": [],
+   "source_line": 7301
+  },
+  {
+   "en": "dorsal premotor cortex (PMd)",
+   "zh": "背侧前运动皮层",
+   "abbrev": [
+    "PMd"
+   ],
+   "source_line": 1879
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  },
+  {
+   "en": "dorsomedial prefrontal cortex (DMPFC)",
+   "zh": "背内侧前额叶皮层",
+   "abbrev": [
+    "DMPFC"
+   ],
+   "source_line": 1897
+  },
+  {
+   "en": "frontoinsular cortex (FI)",
+   "zh": "前岛叶皮层",
+   "abbrev": [
+    "FI"
+   ],
+   "source_line": 2525
+  },
+  {
+   "en": "global aphasia",
+   "zh": "全面性失语症",
+   "abbrev": [],
+   "source_line": 2732
+  },
+  {
+   "en": "inferior posterior regions of prefrontal cortex (IPPFC)",
+   "zh": "后下部前额叶皮层",
+   "abbrev": [
+    "IPPFC"
+   ],
+   "source_line": 3269
+  },
+  {
+   "en": "medial frontal cortex (mF10)",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [
+    "mF10"
+   ],
+   "source_line": 4204
+  },
+  {
+   "en": "medial prefrontal cortex",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [],
+   "source_line": 4232
+  },
+  {
+   "en": "perisylvian language area (PSL)",
+   "zh": "外侧裂周语言区",
+   "abbrev": [
+    "PSL"
+   ],
+   "source_line": 5344
+  },
+  {
+   "en": "posterior parietal cortex (PP)",
+   "zh": "后顶叶皮层",
+   "abbrev": [
+    "PP"
+   ],
+   "source_line": 5525
+  },
+  {
+   "en": "Posterior Parietal Cortex (PPC)",
+   "zh": "后顶叶皮层",
+   "abbrev": [
+    "PPC"
+   ],
+   "source_line": 5617
+  },
+  {
+   "en": "prefrontal cortex (F46)",
+   "zh": "前额叶皮层",
+   "abbrev": [
+    "F46"
+   ],
+   "source_line": 5670
+  },
+  {
+   "en": "primary motor cortex (M1)",
+   "zh": "初级运动皮层",
+   "abbrev": [
+    "M1"
+   ],
+   "source_line": 5714
+  },
+  {
+   "en": "primary somatosensory cortex (S-I, S1)",
+   "zh": "初级躯体感觉皮层",
+   "abbrev": [
+    "S-I, S1"
+   ],
+   "source_line": 5717
+  },
+  {
+   "en": "Rostral auditory cortex (R)",
+   "zh": "嘴侧听觉皮层",
+   "abbrev": [
+    "R"
+   ],
+   "source_line": 6275
+  },
+  {
+   "en": "Rostrotemporal auditory cortex (R)",
+   "zh": "前颞听觉皮层",
+   "abbrev": [
+    "R"
+   ],
+   "source_line": 6281
+  },
+  {
+   "en": "superior frontal language area (SFL)",
+   "zh": "额上回语言区",
+   "abbrev": [
+    "SFL"
+   ],
+   "source_line": 6931
+  },
+  {
+   "en": "transcortical aphasias",
+   "zh": "经皮层失语症",
+   "abbrev": [],
+   "source_line": 7298
+  },
+  {
+   "en": "V1",
+   "zh": "初级视觉皮层",
+   "abbrev": [],
+   "source_line": 7528
+  },
+  {
+   "en": "ventrolateral prefrontal cortex (VLPFC, F47)",
+   "zh": "腹外侧前额叶皮层",
+   "abbrev": [
+    "VLPFC, F47"
+   ],
+   "source_line": 7628
+  },
+  {
+   "en": "cingulate motor areas (CMA, CMAr)",
+   "zh": "扣带运动区",
+   "abbrev": [
+    "CMA, CMAr"
+   ],
+   "source_line": 1277
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "extrapyramidal motor system",
+   "zh": "锥体外运动系统",
+   "abbrev": [],
+   "source_line": 2282
+  },
+  {
+   "en": "fusimotor system",
+   "zh": "肌梭运动系统",
+   "abbrev": [],
+   "source_line": 2559
+  },
+  {
+   "en": "left hemisphere (LH)",
+   "zh": "左半球",
+   "abbrev": [
+    "LH"
+   ],
+   "source_line": 3885
+  },
+  {
+   "en": "medial superior temporal (MST)",
+   "zh": "内侧颞叶上部",
+   "abbrev": [
+    "MST"
+   ],
+   "source_line": 4259
+  },
+  {
+   "en": "medial temporal (MT)",
+   "zh": "内侧颞叶",
+   "abbrev": [
+    "MT"
+   ],
+   "source_line": 4262
+  },
+  {
+   "en": "motor system",
+   "zh": "运动系统",
+   "abbrev": [],
+   "source_line": 4508
+  },
+  {
+   "en": "olfactory cortex",
+   "zh": "嗅觉皮层",
+   "abbrev": [],
+   "source_line": 4938
+  },
+  {
+   "en": "parietal rostroventral cortex (PR)",
+   "zh": "顶叶头腹侧皮层",
+   "abbrev": [
+    "PR"
+   ],
+   "source_line": 5180
+  },
+  {
+   "en": "parietal ventral cortex (PV)",
+   "zh": "顶叶腹侧皮层",
+   "abbrev": [
+    "PV"
+   ],
+   "source_line": 5183
+  },
+  {
+   "en": "Paul Pierre Broca",
+   "zh": "皮埃尔保尔布洛卡",
+   "abbrev": [],
+   "source_line": 5259
+  },
+  {
+   "en": "Pierre Broca",
+   "zh": "皮埃尔布洛卡",
+   "abbrev": [],
+   "source_line": 5446
+  },
+  {
+   "en": "premotor area",
+   "zh": "前运动区",
+   "abbrev": [],
+   "source_line": 5534
+  },
+  {
+   "en": "premotor cortex",
+   "zh": "前运动皮层",
+   "abbrev": [],
+   "source_line": 5537
+  },
+  {
+   "en": "primary somatosensory cortex",
+   "zh": "初级体感皮层",
+   "abbrev": [],
+   "source_line": 5549
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

@@ -1,0 +1,90 @@
+784    Part V / Movement
+Figure 33–1  The locomotor system. Multiple regions of the 
+central nervous system interact to initiate and regulate loco­
+motion. Locomotor networks in the spinal cord—the central 
+pattern generators (CPGs)—generate the precise timing and 
+patterning of locomotion. Proprioceptive sensory feedback 
+modulates the activity of the locomotor CPG. The initiation 
+of locomotion is mediated by neurons in the mesencephalic 
+locomotor region (MLR) that project to neurons in the medial 
+reticular formation (MRF) in the lower brain stem, which in turn 
+project to the spinal cord. Descending fibers from the 
+vestibular nuclei, pontomedullary reticular formation, and the 
+red nucleus (brain stem nuclei) maintain equilibrium and 
+modulate the ongoing locomotor activity. Cortical activity 
+from the posterior parietal cortex (not illustrated) and the 
+motor cortex is involved in the planning and execution of 
+visually guided locomotion, while the basal ganglia (not illus­
+trated) and cerebellum are important for the selection and 
+coordination of locomotor activity.
+Visual
+signals
+Adjustment
+Spinal
+locomotor
+system
+Limb
+movement
+Spinocerebellar
+pathways
+Visual
+cortex
+Afferent
+signals
+Activation
+Visual guidance
+Cerebellum
+Motor
+cortex
+MRF
+MLR
+Brain stem
+nuclei
+for studying many aspects of locomotor control. How­
+ever, the complexity of the spinal circuits in mammals 
+led to the search for simpler preparations that would 
+allow a better understanding of the synaptic connectiv­
+ity and neuronal properties responsible for the genera­
+tion of locomotion. This search led to the development of 
+the lamprey and the tadpole models (Box 33–1; Figures 
+33–2 and 33–3). Experiments using these species have 
+led to a detailed understanding of the neuronal circuits 
+responsible for generating swimming. Influential work 
+on understanding the processes underlying locomotion 
+has also come from other experimental models, includ­
+ing mouse, rat, turtle, salamander, and zebrafish.
+More recently, the development of molecular-
+genetic techniques has provided a powerful tool to 
+probe the spinal circuits responsible for locomotion in 
+preparations as diverse as zebrafish and mouse. These 
+techniques have allowed researchers to explore more 
+thoroughly both the neuronal circuits in the mamma­
+lian spinal cord responsible for rhythmic, alternating 
+patterns of activity that define over-ground locomo­
+tion and those responsible for swimming.
+The rhythmic pattern of activity is only one ele­
+ment of the complex locomotor behavior observed in 
+most vertebrates, especially mammals, which have 
+evolved to allow them to move quickly and elegantly. 
+This flexibility is provided via feedback and feedfor­
+ward modification of the locomotor patterns generated 
+by spinal networks.
+Feedback information from the body and limbs 
+in the form of cutaneous and proprioceptive inputs 
+is important for regulating aspects of the locomotor 
+cycle, including bending of the body, stride length, 
+and the force produced during propulsion. This infor­
+mation is equally critical in assuring that animals can 
+rapidly and efficiently react to unexpected pertur­
+bations in the environment, such as when hitting a 
+branch during walking or stepping on an unstable 
+surface.
+Feedforward information from supraspinal 
+systems modifies activity according to the goals of 
+the animal and the environment in which it moves. 
+Information from defined structures in the brain 
+stem is important for both the initiation of locomo­
+tion and for regulating general aspects of locomotor 
+activity, including the speed of locomotion, level of 
+muscle activity, and interlimb coupling in animals 
+with limbs. Information from cortical structures 

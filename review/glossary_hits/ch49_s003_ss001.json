@@ -1,0 +1,334 @@
+{
+ "unit_id": "ch49_s003_ss001",
+ "entries": [
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "spike timing–dependent plasticity (STDP)",
+   "zh": "脉冲时序的可塑性",
+   "abbrev": [
+    "STDP"
+   ],
+   "source_line": 6694
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "lateral geniculate nucleus (LGN)",
+   "zh": "外侧膝状体核",
+   "abbrev": [
+    "LGN"
+   ],
+   "source_line": 3789
+  },
+  {
+   "en": "V1",
+   "zh": "初级视觉皮层",
+   "abbrev": [],
+   "source_line": 7528
+  },
+  {
+   "en": "benzodiazepines",
+   "zh": "苯二氮卓类",
+   "abbrev": [],
+   "source_line": 799
+  },
+  {
+   "en": "commissural interneurons (CIN)",
+   "zh": "连合中间神经元",
+   "abbrev": [
+    "CIN"
+   ],
+   "source_line": 1338
+  },
+  {
+   "en": "excitatory postsynaptic currents (EPSCs)",
+   "zh": "兴奋性突触后电流",
+   "abbrev": [
+    "EPSCs"
+   ],
+   "source_line": 2231
+  },
+  {
+   "en": "Excitatory PostSynaptic Potential (EPSP)",
+   "zh": "兴奋性突触后电位",
+   "abbrev": [
+    "EPSP"
+   ],
+   "source_line": 2234
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  },
+  {
+   "en": "field excitatory postsynaptic potential (fEPSP)",
+   "zh": "兴奋性突触后电位场",
+   "abbrev": [
+    "fEPSP"
+   ],
+   "source_line": 2372
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "GABAergic",
+   "zh": "-氨基丁酸能",
+   "abbrev": [],
+   "source_line": 2592
+  },
+  {
+   "en": "glutamatergic neurons",
+   "zh": "谷氨酸能神经元",
+   "abbrev": [],
+   "source_line": 2768
+  },
+  {
+   "en": "heterosynaptic plasticity",
+   "zh": "异突触可塑性",
+   "abbrev": [],
+   "source_line": 3050
+  },
+  {
+   "en": "homeostatic plasticity",
+   "zh": "稳态可塑性",
+   "abbrev": [],
+   "source_line": 3097
+  },
+  {
+   "en": "homosynaptic plasticity",
+   "zh": "同突触可塑性",
+   "abbrev": [],
+   "source_line": 3100
+  },
+  {
+   "en": "inhibitory postsynaptic potential (IPSP)",
+   "zh": "抑制性突触后电位",
+   "abbrev": [
+    "IPSP"
+   ],
+   "source_line": 3290
+  },
+  {
+   "en": "long-term depression (LTD)",
+   "zh": "长时程抑制",
+   "abbrev": [
+    "LTD"
+   ],
+   "source_line": 3984
+  },
+  {
+   "en": "long-term potentiation (LTP)",
+   "zh": "长时程增强",
+   "abbrev": [
+    "LTP"
+   ],
+   "source_line": 3993
+  },
+  {
+   "en": "medial geniculate nucleus (MGN)",
+   "zh": "内侧膝状体核",
+   "abbrev": [
+    "MGN"
+   ],
+   "source_line": 4210
+  },
+  {
+   "en": "miniature Excitatory PostSynaptic Potential (mEPSP)",
+   "zh": "微兴奋性突触后电位",
+   "abbrev": [
+    "mEPSP"
+   ],
+   "source_line": 4424
+  },
+  {
+   "en": "Projection interneuron",
+   "zh": "投射中间神经元",
+   "abbrev": [],
+   "source_line": 5757
+  },
+  {
+   "en": "Suppressor of cytokine signaling 3 (SOCS3)",
+   "zh": "细胞因子信号通路抑制因子3",
+   "abbrev": [
+    "SOCS3"
+   ],
+   "source_line": 6971
+  },
+  {
+   "en": "V2",
+   "zh": "二级视觉皮层",
+   "abbrev": [],
+   "source_line": 7531
+  },
+  {
+   "en": "V3",
+   "zh": "三级视觉皮层",
+   "abbrev": [],
+   "source_line": 7534
+  },
+  {
+   "en": "V4",
+   "zh": "四级视觉皮层",
+   "abbrev": [],
+   "source_line": 7537
+  },
+  {
+   "en": "visuomovement neuron",
+   "zh": "视觉运动神经元",
+   "abbrev": [],
+   "source_line": 7734
+  },
+  {
+   "en": "-aminobutyric acid (GABA)",
+   "zh": "-氨基丁酸",
+   "abbrev": [
+    "GABA"
+   ],
+   "source_line": 73
+  },
+  {
+   "en": "GABAB",
+   "zh": "-氨基丁酸B型",
+   "abbrev": [],
+   "source_line": 76
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "Excited-Excited neuron (EE neuron)",
+   "zh": "双耳兴奋神经元",
+   "abbrev": [
+    "EE neuron"
+   ],
+   "source_line": 2237
+  },
+  {
+   "en": "extracellular signal-regulated kinase",
+   "zh": "细胞外信号调节激酶",
+   "abbrev": [],
+   "source_line": 2276
+  },
+  {
+   "en": "GABA transporter (GAT)",
+   "zh": "-氨基丁酸转运蛋白",
+   "abbrev": [
+    "GAT"
+   ],
+   "source_line": 2589
+  },
+  {
+   "en": "glutamate excitotoxicity",
+   "zh": "谷氨酸兴奋性中毒",
+   "abbrev": [],
+   "source_line": 2759
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

@@ -1,0 +1,103 @@
+870    Part V / Movement
+with additional stability, such that unwanted saccades 
+are infrequent.
+If the motor neurons received signals from only 
+the burst cells, the eyes would drift back to the start­
+ing position after a saccade, because there would be 
+no new position signal to hold the eyes against elastic 
+restorative forces. The appropriate tonic innervation is 
+required to keep the eye at the new orbital position. 
+This tonic position signal, the saccadic step, can be 
+generated from the velocity burst signal by the neural 
+equivalent of the mathematical process of integration. 
+Velocity can be computed by differentiating position 
+with respect to time; conversely, position can be com­
+puted by integrating velocity with respect to time.
+For horizontal eye movements, neural integra­
+tion of the velocity signal is performed by the medial 
+vestibular nucleus and nucleus prepositus hypoglossi 
+(Figure 35–8A) in conjunction with the flocculus of 
+the cerebellum. As expected, animals with lesions of 
+these areas make normal horizontal saccades, but the 
+eyes drift back to a middle position after a saccade. 
+Moreover, integration of the horizontal saccadic burst 
+requires coordination of the bilateral nuclei prepositi 
+hypoglossi and medial vestibular nuclei through com­
+missural connections. Thus, a midline lesion of these 
+connections also causes failure of the neural integrator.
+Medium-lead burst neurons in the paramedian 
+pontine reticular formation and neurons of the medial 
+vestibular nucleus and nucleus prepositus hypo­
+glossi project to the ipsilateral abducens nucleus and 
+deliver respectively the pulse and step components of 
+the motor signal. Two populations of neurons in the 
+abducens nucleus receive this signal. One is a group 
+of motor neurons that innervate the ipsilateral lateral 
+rectus muscle. The second group consists of interneu­
+rons whose axons cross the midline and ascend in the 
+medial longitudinal fasciculus to the motor neurons 
+for the contralateral medial rectus, which lie in the ocu­
+lomotor nucleus (Figure 35–8A).
+Thus, medial rectus motor neurons do not receive 
+the pulse and step signals directly. This arrangement 
+allows for precise coordination of corresponding 
+movements of both eyes during horizontal saccades 
+and other conjugate eye movements. The susceptibil­
+ity of the medial longitudinal fasciculus to strokes and 
+multiple sclerosis make it clinically important.
+Several cerebellar structures play an important 
+role in the calibration of the saccade motor signal. 
+First, the oculomotor portion of the dorsal vermis, act­
+ing through the caudal fastigial nucleus, controls the dura­
+tion of the pulse and thus the accuracy of the saccade. 
+The fastigial nucleus increases saccade velocity at the 
+beginning of contraversive saccades and contributes to 
+braking ipsiversive saccades to end the saccade. Sec­
+ond, the flocculus and paraflocculus of the vestibu­
+locerebellum calibrate the neural integrator to ensure 
+that the step is properly matched to the pulse, in order 
+to hold the eyes at the new position after each saccade.
+Vertical Saccades Are Generated in the 
+Mesencephalic Reticular Formation
+The burst neurons responsible for vertical saccades are 
+found in the rostral interstitial nucleus of the medial 
+longitudinal fasciculus in the mesencephalic reticular 
+formation (Figure 35–3). Vertical and torsional neural 
+integration are performed in the nearby interstitial 
+nucleus of Cajal. The pontine and mesencephalic sys­
+tems participate together in the generation of oblique 
+saccades, which have both horizontal and vertical 
+components.
+Purely vertical saccades require activity on both 
+sides of the mesencephalic reticular formation, and 
+communication between the two sides occurs via the 
+posterior commissure. There are not separate omni­
+pause neurons for horizontal and vertical saccades; 
+pontine omnipause cells inhibit both pontine and mes­
+encephalic burst neurons.
+Brain Stem Lesions Result in Characteristic Deficits 
+in Eye Movements
+We can now understand how different brain stem 
+lesions cause characteristic syndromes. Lesions that 
+include the paramedian pontine reticular formation 
+result in paralysis of ipsiversive horizontal gaze of both 
+eyes but spare contraversive and vertical saccades. A 
+lesion of the abducens nucleus has a similar effect, as 
+both abducens motor neurons and interneurons are 
+affected. Lesions that include the midbrain gaze cent­
+ers cause paralysis of vertical gaze. Certain neurologi­
+cal disorders cause degeneration of burst neurons and 
+impair their function, leading to a progressive slowing 
+of saccades.
+Lesions of the medial longitudinal fasciculus dis­
+connect the medial rectus motor neurons from the 
+abducens interneurons (Figure 35–8A). Thus, dur­
+ing conjugate horizontal eye movements, such as sac­
+cades and pursuit, the abducting eye moves normally 
+but adduction of the other eye is impeded. Despite this 
+paralysis in version movements, the medial rectus typi­
+cally acts normally in vergence movements because the 
+motor neurons for vergence lie in the midbrain, as will 
+be discussed later. This syndrome, called an internuclear 
+ophthalmoplegia, is a consequence of a brain stem stroke 
+or demyelinating diseases such as multiple sclerosis.

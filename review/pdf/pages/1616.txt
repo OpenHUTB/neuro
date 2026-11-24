@@ -1,0 +1,75 @@
+Chapter 64 / The Aging Brain    1571
+Figure 64–11  Processing of the amyloid precursor protein, 
+generation of the Aβ peptide, and downstream effects on 
+tau aggregation. The Aβ peptide is produced from the amyloid 
+precursor protein (APP), a transmembrane protein, via cleav­
+age by two enzymes, β-secretase and γ-secretase. (Cleavage 
+by α-secretase prevents Aβ production.) Presenilin is the active 
+enzymatic component of the γ-secretase complex and cleaves 
+APP at several sites within the membrane to produce Aβ 
+peptides of different lengths such as Aβ38, Aβ40, and Aβ42. 
+Several mutations in APP that are just outside of the Aβ region 
+or within the coding sequence of Aβ cause forms of autoso­
+mal dominant Alzheimer disease (AD). The amino acids (blue) 
+in the APP/Aβ amino acid sequence represent the normal 
+amino acids in APP; amino acids in green (below the normal 
+sequence) are those that cause familial AD or cerebral amyloid 
+angiopathy (CAA). Aβ is predominantly produced from APP 
+within endosomes. A variety of molecules and synaptic activity 
+regulate Aβ levels. There is evidence that Aβ aggregation is 
+influenced by the Aβ-binding molecules ApoE and clusterin, 
+which likely interact in the extracellular space of the brain. A 
+variety of molecules and processes affect Aβ clearance from 
+the interstitial fluid (ISF) that is present in the extracellular 
+space of the brain, including neprilysin and insulin-degrading 
+enzyme (IDE), as well as cerebral spinal fluid and interstitial 
+fluid bulk flow. LRP1 and RAGE (receptor for advanced glyca­
+tion end products) appear to influence Aβ transport across the 
+blood–brain barrier. The concentration and type of Aβ influence 
+aggregation (Aβ42 is more fibrillogenic). Once it aggregates 
+into oligomers and fibrils, it can be directly toxic to cells, induce 
+inflammation, and exacerbate the conversion of soluble tau to 
+aggregated tau through mechanisms that remain unclear. In 
+addition to Aβ, a variety of factors influence tau aggregation 
+and toxicity, including tau levels, sequence, and phosphoryla­
+tion state. (Abbreviation: AICD, APP intracellular domain.)
+NL
+RN
+GQN
+G
+K
+P
+Aβ
+aggregates
+Amyloid  
+precursor
+protein (APP)
+Soluble tau
+Insoluble tau
+TEEISEVKMDAEFRHDSGYEVHHQKLVFFAEDVGSNKGAIIGLMVGGVVIATVIVITLVMLKKK
+1
+11
+16
+40 42
+49
+Toxicity
+Toxicity
+Cause of 
+familial 
+AD or
+CAA
+AICD
+Aβ38
+Aβ40
+Aβ42 (prone to aggregate)
+β-Secretase
+α-Secretase
+γ-Secretase
+Aβ
+β-Secretase
+γ-Secretase
+(presenilin component)
+LMVI 
+AATL
+F
+G

@@ -1,0 +1,316 @@
+{
+ "unit_id": "ch30_s004",
+ "entries": [
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "left flexor motor neurons (lFmn)",
+   "zh": "左屈肌运动神经元",
+   "abbrev": [
+    "lFmn"
+   ],
+   "source_line": 3879
+  },
+  {
+   "en": "motor neurons (MN)",
+   "zh": "运动神经元",
+   "abbrev": [
+    "MN"
+   ],
+   "source_line": 4496
+  },
+  {
+   "en": "motor neuron pool",
+   "zh": "运动神经元池",
+   "abbrev": [],
+   "source_line": 4499
+  },
+  {
+   "en": "Preganglionic autonomic motor neurons (PGC)",
+   "zh": "节前自主运动神经元",
+   "abbrev": [
+    "PGC"
+   ],
+   "source_line": 5676
+  },
+  {
+   "en": "right flexor motor neurons (rFmn)",
+   "zh": "右屈肌运动神经元",
+   "abbrev": [
+    "rFmn"
+   ],
+   "source_line": 6166
+  },
+  {
+   "en": "survival motor neuron (SMN)",
+   "zh": "运动神经元生存",
+   "abbrev": [
+    "SMN"
+   ],
+   "source_line": 6977
+  },
+  {
+   "en": "visuomovement neuron",
+   "zh": "视觉运动神经元",
+   "abbrev": [],
+   "source_line": 7734
+  },
+  {
+   "en": "compound nerve action potential",
+   "zh": "复合神经动作电位",
+   "abbrev": [],
+   "source_line": 1376
+  },
+  {
+   "en": "congenital sensory neuropathy",
+   "zh": "先天性感觉性神经病变",
+   "abbrev": [],
+   "source_line": 1416
+  },
+  {
+   "en": "Edinger-Westphal nucleus",
+   "zh": "动眼神经副核",
+   "abbrev": [],
+   "source_line": 1999
+  },
+  {
+   "en": "executive control processes",
+   "zh": "执行控制过程",
+   "abbrev": [],
+   "source_line": 2243
+  },
+  {
+   "en": "feedback control",
+   "zh": "反馈控制",
+   "abbrev": [],
+   "source_line": 2345
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "movement-related neuron",
+   "zh": "运动相关神经元",
+   "abbrev": [],
+   "source_line": 4520
+  },
+  {
+   "en": "ocular motor nerve",
+   "zh": "动眼神经",
+   "abbrev": [],
+   "source_line": 4904
+  },
+  {
+   "en": "% III Oculomotor nerve (oculomotor)",
+   "zh": "动眼神经",
+   "abbrev": [
+    "oculomotor"
+   ],
+   "source_line": 4911
+  },
+  {
+   "en": "oculomotor vermis (OMV)",
+   "zh": "动眼神经小脑蚓体",
+   "abbrev": [
+    "OMV"
+   ],
+   "source_line": 4914
+  },
+  {
+   "en": "principal sensory trigeminal nucleus",
+   "zh": "三叉神经感觉主核",
+   "abbrev": [],
+   "source_line": 5736
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  },
+  {
+   "en": "% 阻遏物沉默转录因子（REST），也称为神经元限制性沉默因子（NRSF），是一种转录抑制因子，在多种恶性肿瘤中均有表达。 REST/NRSF",
+   "zh": "神经元限制性沉默因子",
+   "abbrev": [],
+   "source_line": 6070
+  },
+  {
+   "en": "sensorimotor transformation",
+   "zh": "感觉-运动转换",
+   "abbrev": [],
+   "source_line": 6477
+  },
+  {
+   "en": "sensory prediction error",
+   "zh": "感觉运动误差",
+   "abbrev": [],
+   "source_line": 6483
+  },
+  {
+   "en": "trigeminal motor nucleus",
+   "zh": "三叉神经运动核",
+   "abbrev": [],
+   "source_line": 7388
+  },
+  {
+   "en": "abducens nerve (abducens)",
+   "zh": "外旋神经",
+   "abbrev": [
+    "abducens"
+   ],
+   "source_line": 101
+  },
+  {
+   "en": "abducens nucleus",
+   "zh": "外旋神经核",
+   "abbrev": [],
+   "source_line": 104
+  },
+  {
+   "en": "abduction",
+   "zh": "外转（角膜向外的眼球运动）",
+   "abbrev": [],
+   "source_line": 110
+  },
+  {
+   "en": "% XI accessory nerve",
+   "zh": "副神经",
+   "abbrev": [],
+   "source_line": 127
+  },
+  {
+   "en": "action potential (AP)",
+   "zh": "动作电位",
+   "abbrev": [
+    "AP"
+   ],
+   "source_line": 163
+  },
+  {
+   "en": "% 研究心境（mood）和情绪（emotion）神经基础的科学 affective neuroscience",
+   "zh": "情感神经科学",
+   "abbrev": [],
+   "source_line": 243
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "Amyloid neuropathy",
+   "zh": "淀粉样神经病变",
+   "abbrev": [],
+   "source_line": 387
+  },
+  {
+   "en": "anesthesia dolorosa",
+   "zh": "痛性感觉缺失",
+   "abbrev": [],
+   "source_line": 441
+  },
+  {
+   "en": "anticipatory control",
+   "zh": "超前控制",
+   "abbrev": [],
+   "source_line": 533
+  },
+  {
+   "en": "attractant response",
+   "zh": "引诱响应",
+   "abbrev": [],
+   "source_line": 633
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "autonomous control",
+   "zh": "自动控制",
+   "abbrev": [],
+   "source_line": 654
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

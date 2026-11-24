@@ -1,0 +1,109 @@
+1128    Part VII / Development and the Emergence of Behavior
+Highlights
+  1.  The early vertebrate embryo consists of three 
+layers of cells—ectoderm, mesoderm, and endo­
+derm. The entire nervous system arises from the 
+ectoderm, and more specifically from a central 
+strip of ectoderm called the neural plate.
+  2.  Formation of neural plate within the ectoderm 
+occurs by a process called induction, in which 
+underlying mesodermal cells secrete soluble fac­
+tors that induce a neural program of gene expres­
+sion in neighboring ectodermal cells. Induction 
+involves a “de-repression” mechanism in which 
+mesoderm-derived 
+soluble 
+factors 
+prevent 
+ectoderm-derived bone morphogenetic proteins 
+(BMPs; members of the transforming growth fac­
+tor β family) from suppressing the neural fate.
+  3.  Following induction, the neural plate invaginates 
+from the ectoderm to form a neural tube. The tube 
+gives rise to the central nervous system, while 
+cells at the border between neural tube and ecto­
+derm form neural crest, which migrates through 
+the embryo to form the sensory and autonomic 
+ganglia of the peripheral nervous system.
+  4.  As soon as the neural tube forms, it begins to 
+become regionalized. Regionalization along the 
+anterior-posterior axis leads to a series of subdi­
+visions. The anterior region becomes the brain, 
+and the posterior region becomes the spinal 
+cord. Divisions of the prospective brain gener­
+ate the forebrain, midbrain, and hindbrain. The 
+forebrain divides further to form the telencepha­
+lon, from which cortex, hippocampus, and basal 
+ganglia arise; and the diencephalon, which gives 
+rise to thalamus, hypothalamus, and retina. The 
+hindbrain divides to form the pons and cerebel­
+lum anteriorly and the medulla posteriorly.
+  5.  Anterior-posterior patterning is established 
+by gradients of Wnt signaling, which arise 
+from selective production of Wnts posteriorly 
+and selective production of Wnt inhibitors 
+anteriorly.
+  6.  Subdivisions along the anteroposterior axis are 
+established by groups of cells called organizing 
+centers at defined positions within the neural 
+tube. The organizing centers secrete factors that 
+pattern neighboring regions of the neural tube 
+and specify neuronal types within them. For 
+example, the isthmic organizer at the boundary 
+of the hindbrain and midbrain secretes Wnts and 
+fibroblast growth factors (FGFs). They act differ­
+entially in anterior and posterior regions because 
+the earlier patterning events led to expression of 
+different transcription factors by cells in these 
+regions.
+  7.  Still later, further subdivisions form segments 
+called prosomeres in the forebrain and rhom­
+bomeres in the hindbrain, with differential 
+expression of transcription factors leading to 
+generation of distinct neural types in each.
+  8.  In both the hindbrain and the spinal cord, motor 
+neurons acquire distinct properties according to 
+their anterior-posterior position, differentiating 
+into the groups that innervate distinct muscles. 
+Differential expression of transcription factors 
+called Hox proteins is particularly important in 
+diversification of motor neurons. They act with 
+other transcription and soluble factors to divide 
+motor neurons into columns and pools, with 
+each pool destined to innervate a specific muscle.
+  9.  The neural tube is also patterned along the 
+dorsoventral axis. Similar to anterior-posterior 
+regionalization, patterning results from gradi­
+ents of morphogens. The most important are sonic 
+hedgehog (Shh), which forms a ventral high–
+dorsal low gradient, and BMPs, which form a 
+dorsal high–ventral low gradient. Different lev­
+els of Shh and BMPs induce different transcrip­
+tion factors, which in turn lead to generation of 
+different cell types.
+10.  Regionalization of the cerebral cortex into motor, 
+sensory, and association areas also begins with 
+gradients of morphogens that induce differen­
+tial expression of transcription factors, leading to 
+establishment of a “protomap” of area identity. 
+Interactions among areas along with input from 
+subcortical regions refine the protomap to form 
+definitive cortical areas.
+11.  Several general principles explain many aspects 
+of early neural development: (a) Inductive inter­
+actions lead to subdivision of a uniform set of 
+cells into discrete areas. (b) A small set of soluble 
+factors such as FGFs, BMPs, and Wnts are used 
+multiple times at multiple stages to regionalize 
+the nervous system. (c) Varying levels of these 
+factors lead to expression of different transcrip­
+tion factors, which in turn generate different neu­
+ral cell types. (d) Repressive interactions between 
+cells expressing different transcription factors 
+sharpen boundaries along both anteroposterior 
+and dorsoventral axes.
+12.  Until recently, studies on early stages of neural 
+development have been restricted to experimen­
+tal animals. Recent advances now enable neuro­
+scientists to recapitulate some of these processes 
+using cultured human cells. It should therefore 

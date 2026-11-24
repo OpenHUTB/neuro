@@ -1,0 +1,94 @@
+726    Part V / Movement
+Figure 30–8  Hand path and velocity 
+have stereotypical features. (Adapted, 
+with permission, from Morasso 1981. 
+Copyright © 1981 Springer Nature.)
+A. The subject sits in front of a semicir­
+cular plate and grasps the handle of a 
+two-jointed apparatus that moves in the 
+horizontal plane and records hand posi­
+tion. The subject is instructed to move the 
+hand between various targets (T1–T6).
+B. The paths traced by one subject while 
+moving his hand between targets.
+C. Kinematic data for three hand paths 
+(c, d, and e) shown in panel B. All paths 
+are roughly straight, and all hand speed 
+profiles have the same shape and scale 
+in proportion to the distance covered. 
+In contrast, the profiles for the angular 
+velocity of the elbow and shoulder for the 
+three hand paths differ. The straight hand 
+paths and common profiles for speed 
+suggest that planning is done with refer­
+ence to the hand because these param­
+eters can be linearly scaled. Planning 
+with reference to joints would require 
+computing nonlinear combinations of 
+joint angles.
+A
+B
+T3
+T2
+T4
+T5
+T1
+C
+T3
+T2
+T1
+T6
+T5
+T4
+e
+d
+c
+100
+Elbow (θ)
+Elbow
+Shoulder (α)
+Shoulder
+50
+0
+50
+–50
+–100
+800
+400
+0
+0.5 s
+Joint angle (°)
+Joint angular velocity (°/s)
+Hand speed (mm/s)
+0
+T1      T4
+T1      T5
+T2      T5
+θ
+α
+produce an arc at the hand, both elbow and shoulder 
+joints must be rotated concurrently to produce a straight 
+path. In some directions, the elbow moves more than the 
+shoulder; in others, the reverse occurs. When the hand 
+is moved from one side of the body to the other (Figure 
+30–8, movement from T2 to T5), one or both joints may 
+have to reverse direction in midcourse. The fact that 
+hand trajectories are more invariant than joint trajecto­
+ries suggests that the motor system is more concerned 
+with controlling the hand, even at the cost of generating 
+complex patterns of joint rotations.
+Such task-centered motor plans can account for 
+our ability to perform a specific action, such as writ­
+ing, in different ways with more or less the same result. 
+Handwriting is structurally similar regardless of the size 
+of the letters or the limb or body segment used to pro­
+duce it (Figure 30–9). This phenomenon, termed motor 
+equivalence, suggests that purposeful movements are 
+represented in the brain abstractly rather than as sets 
+of specific joint motions or muscle contractions. Such 
+abstract representations of movement, which are able to 
+drive different effectors, provide a degree of flexibility 
+of action not practical with preset motor programs.
+Motor Planning Can Be Optimal at Reducing Costs
+Why do humans choose one particular manner of per­
+forming a task out of the infinite number of possibilities? 

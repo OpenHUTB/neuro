@@ -1,0 +1,105 @@
+Chapter 54 / The Hippocampus and the Neural Basis of Explicit Memory Storage     1345
+Figure 54–3  (Opposite) A model for the induction of long-
+term potentiation (LTP) at Schaffer collateral synapses. A 
+single high-frequency tetanus induces early LTP. The large depo­
+larization of the postsynaptic membrane (caused by strong activa­
+tion of the α-amino-3-hydroxy-5-methyl-4-isoxazolepropionic 
+acid [AMPA] receptors) relieves the Mg2+ blockade of the 
+N-methyl-d-aspartate (NMDA) receptor-channels (1), allowing 
+Ca2+, Na+, and K+ to flow through these channels. The result­
+ing increase of Ca2+ in the dendritic spine (2) triggers calcium-
+dependent kinases (3)—calcium/calmodulin–dependent kinase 
+(CaMKII) and protein kinase C (PKC)—leading to induction of 
+LTP. Second-messenger cascades activated during induction of 
+LTP have two main effects on synaptic transmission. Phospho­
+rylation through activation of protein kinases, including PKC, 
+enhances current through the AMPA receptor-channels, in part 
+by causing insertion of new receptors into the spine synapses 
+(4). In addition, the postsynaptic cell releases retrograde 
+messengers, such as nitric oxide (NO), that activate protein 
+kinases in the presynaptic terminal to enhance subsequent 
+transmitter release (5). Repeated bouts of tetanic stimula­
+tion induce late LTP. The prolonged increase in Ca2+ influx 
+recruits adenylyl cyclase (6), which generates cyclic adenosine 
+monophosphate (cAMP) that activates protein kinase A (PKA). 
+This leads to the activation of MAP kinase, which translocates 
+to the nucleus where it phosphorylates CREB-1. CREB-1 in 
+turn activates transcription of targets (containing the CRE 
+promoter) that are thought to lead to the growth of 
+new synaptic connections (7). Repeated stimulation also 
+activates translation of mRNA encoding PKMζ, a constitu­
+tively active isoform of PKC (8). This leads to a long-lasting 
+increase in the number of AMPA receptors in the postsynaptic 
+membrane.
+cell is sufficiently depolarized by strong synaptic activ­
+ity to relieve the Mg2+ block. Thus, the NMDA receptor 
+is able to associate presynaptic and postsynaptic activity 
+to recruit plasticity mechanisms that strengthen connec­
+tions between pairs of cells, fulfilling Hebb’s coinci­
+dence requirement for synaptic modification.
+What are the functional consequences of the activa­
+tion of NMDA receptors by strong synaptic excitation? 
+Whereas most AMPA receptor-channels conduct only 
+monovalent cations (Na+ and K+), the NMDA receptor-
+channels have a high permeability to Ca2+ (Chapter 13). 
+Thus, the opening of these channels leads to a significant 
+increase in the Ca2+concentration in the postsynaptic 
+cell. The increase in intracellular Ca2+ activates several 
+downstream signaling pathways—including calcium/
+calmodulin–dependent protein kinase II (CaMKII), pro­
+tein kinase C (PKC), and tyrosine kinases—that lead 
+to changes that enhance the magnitude of the EPSP at 
+Schaffer collateral synapses (Figure 54–3).
+Different Molecular and Cellular Mechanisms 
+Contribute to the Forms of Expression of 
+Long-Term Potentiation
+Neuroscientists often find it useful to distinguish 
+between the induction of LTP (the biochemical reac­
+tions activated by the tetanic stimulation) and the 
+expression of LTP (the long-term changes responsible 
+for enhanced synaptic transmission). The mechanisms 
+for the induction of LTP at the CA3-CA1 synapse are 
+largely postsynaptic. Is the expression of LTP at this 
+synapse caused by an increase in transmitter release, 
+an increased postsynaptic response to a fixed amount 
+of transmitter, or some combination of the two?
+A number of lines of experiments suggest that the 
+form of expression of LTP depends on the type of syn­
+apse and precise pattern of activity that induces LTP. 
+In many cases, the expression of LTP in CA1 neurons 
+in response to Ca2+ influx through NMDA receptor-
+channels depends on an increase in the response of 
+the postsynaptic membrane to glutamate. But stronger 
+patterns of stimulation can elicit forms of LTP at the 
+same synapse whose expression depends on presyn­
+aptic events that enhance transmitter release.
+One of the key pieces of evidence for a postsyn­
+aptic contribution to the expression of LTP at Schaffer 
+collateral synapses comes from an examination of so-
+called “silent synapses.” In some recordings from pairs 
+of hippocampal pyramidal neurons, stimulation of an 
+action potential in one neuron fails to elicit a response 
+in the postsynaptic neuron when that neuron is at its 
+resting potential (approximately −70 mV). This result 
+is not surprising, as each hippocampal presynaptic 
+neuron is connected to only a small number of other 
+neurons. What is surprising is that in some neuronal 
+pairs that appear unconnected when the postsynap­
+tic membrane is initially at –70 mV, stimulation of the 
+same presynaptic neuron is able to elicit a large excita­
+tory postsynaptic current in the second neuron when 
+the second neuron is depolarized under voltage clamp 
+to +30 mV. In such neuronal pairs, the postsynaptic 
+membrane appears to lack functional AMPA recep­
+tors so that the excitatory postsynaptic current (EPSC) 
+is mediated solely by NMDA receptors-channels. As a 
+result, there is no measurable EPSC when the mem­
+brane is held at the cell’s resting potential (−70 mV) 
+because of the strong Mg2+ block of these receptor-
+channels (the synapse is effectively silent). However, 
+a large EPSC can be generated at +30 mV because the 
+depolarization relieves the block (Figure 54–4).
+The key finding from these experiments is seen 
+following the induction of LTP using strong synaptic 
+stimulation. Pairs of neurons initially connected solely 
+by silent synapses now often exhibit large EPSPs at the 

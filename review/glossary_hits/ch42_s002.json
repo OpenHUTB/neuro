@@ -1,0 +1,344 @@
+{
+ "unit_id": "ch42_s002",
+ "entries": [
+  {
+   "en": "noradrenergic neurons (A1)",
+   "zh": "去甲肾上腺素能神经元",
+   "abbrev": [
+    "A1"
+   ],
+   "source_line": 4826
+  },
+  {
+   "en": "hypothalamic–pituitary–adrenal (HPA)",
+   "zh": "下丘脑-垂体-肾上腺",
+   "abbrev": [
+    "HPA"
+   ],
+   "source_line": 3191
+  },
+  {
+   "en": "noradrenergic (NA)",
+   "zh": "去甲肾上腺素能",
+   "abbrev": [
+    "NA"
+   ],
+   "source_line": 4823
+  },
+  {
+   "en": "Pavlovian conditioning",
+   "zh": "巴甫洛夫条件反射",
+   "abbrev": [],
+   "source_line": 5268
+  },
+  {
+   "en": "periaqueductal gray matter (PAG)",
+   "zh": "中脑导水管周围灰质",
+   "abbrev": [
+    "PAG"
+   ],
+   "source_line": 5317
+  },
+  {
+   "en": "ventral lateral aspect of the ventromedial hypothalamic nucleus (vlVMH)",
+   "zh": "下丘脑腹内侧核的腹侧侧面",
+   "abbrev": [
+    "vlVMH"
+   ],
+   "source_line": 7573
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  },
+  {
+   "en": "dorsomedial prefrontal cortex (DMPFC)",
+   "zh": "背内侧前额叶皮层",
+   "abbrev": [
+    "DMPFC"
+   ],
+   "source_line": 1897
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "medial frontal cortex (mF10)",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [
+    "mF10"
+   ],
+   "source_line": 4204
+  },
+  {
+   "en": "medial prefrontal cortex",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [],
+   "source_line": 4232
+  },
+  {
+   "en": "noradrenaline",
+   "zh": "去甲肾上腺素",
+   "abbrev": [],
+   "source_line": 4820
+  },
+  {
+   "en": "norepinephrine (NE)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NE"
+   ],
+   "source_line": 4829
+  },
+  {
+   "en": "norepinephrine transporter (NET)",
+   "zh": "去甲肾上腺素转运蛋白",
+   "abbrev": [
+    "NET"
+   ],
+   "source_line": 4832
+  },
+  {
+   "en": "Normetanephrine (NM)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NM"
+   ],
+   "source_line": 4835
+  },
+  {
+   "en": "ventrolateral component of the ventromedial hypothalamus (VMHvl)",
+   "zh": "下丘脑腹内侧的腹外侧部分",
+   "abbrev": [
+    "VMHvl"
+   ],
+   "source_line": 7619
+  },
+  {
+   "en": "ventrolateral prefrontal cortex (VLPFC, F47)",
+   "zh": "腹外侧前额叶皮层",
+   "abbrev": [
+    "VLPFC, F47"
+   ],
+   "source_line": 7628
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "central gray region (CG)",
+   "zh": "中央灰质区",
+   "abbrev": [
+    "CG"
+   ],
+   "source_line": 1083
+  },
+  {
+   "en": "compound nerve action potential",
+   "zh": "复合神经动作电位",
+   "abbrev": [],
+   "source_line": 1376
+  },
+  {
+   "en": "delay eyeblink conditioning",
+   "zh": "延迟性眨眼条件反射",
+   "abbrev": [],
+   "source_line": 1731
+  },
+  {
+   "en": "dorsomedial nucleus of the hypothalamus (DMH)",
+   "zh": "下丘脑背内侧核",
+   "abbrev": [
+    "DMH"
+   ],
+   "source_line": 1900
+  },
+  {
+   "en": "heterosynaptic plasticity",
+   "zh": "异突触可塑性",
+   "abbrev": [],
+   "source_line": 3050
+  },
+  {
+   "en": "homosynaptic plasticity",
+   "zh": "同突触可塑性",
+   "abbrev": [],
+   "source_line": 3100
+  },
+  {
+   "en": "inferior posterior regions of prefrontal cortex (IPPFC)",
+   "zh": "后下部前额叶皮层",
+   "abbrev": [
+    "IPPFC"
+   ],
+   "source_line": 3269
+  },
+  {
+   "en": "instrumental conditioning",
+   "zh": "工具性条件反射",
+   "abbrev": [],
+   "source_line": 3408
+  },
+  {
+   "en": "lateral hypothalamus (LH)",
+   "zh": "外侧下丘脑",
+   "abbrev": [
+    "LH"
+   ],
+   "source_line": 3795
+  },
+  {
+   "en": "lateral hypothalamus (LH)",
+   "zh": "外侧下丘脑",
+   "abbrev": [
+    "LH"
+   ],
+   "source_line": 3810
+  },
+  {
+   "en": "medial nucleus of the dorsolateral thalamus (DLM)",
+   "zh": "丘脑背外侧内侧核",
+   "abbrev": [
+    "DLM"
+   ],
+   "source_line": 4226
+  },
+  {
+   "en": "movement-related neuron",
+   "zh": "运动相关神经元",
+   "abbrev": [],
+   "source_line": 4520
+  },
+  {
+   "en": "Neuroendocrine cell",
+   "zh": "神经内分泌细胞",
+   "abbrev": [],
+   "source_line": 4733
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "paraventricular hypothalamus",
+   "zh": "下丘脑室旁",
+   "abbrev": [],
+   "source_line": 5149
+  },
+  {
+   "en": "paraventricular nucleus of the hypothalamus (PVH)",
+   "zh": "下丘脑室旁核",
+   "abbrev": [
+    "PVH"
+   ],
+   "source_line": 5155
+  },
+  {
+   "en": "prefrontal cortex (F46)",
+   "zh": "前额叶皮层",
+   "abbrev": [
+    "F46"
+   ],
+   "source_line": 5670
+  },
+  {
+   "en": "Preganglionic autonomic motor neurons (PGC)",
+   "zh": "节前自主运动神经元",
+   "abbrev": [
+    "PGC"
+   ],
+   "source_line": 5676
+  },
+  {
+   "en": "primary somatosensory cortex (S-I, S1)",
+   "zh": "初级躯体感觉皮层",
+   "abbrev": [
+    "S-I, S1"
+   ],
+   "source_line": 5717
+  },
+  {
+   "en": "Projection interneuron",
+   "zh": "投射中间神经元",
+   "abbrev": [],
+   "source_line": 5757
+  },
+  {
+   "en": "relay neuron",
+   "zh": "中继神经元",
+   "abbrev": [],
+   "source_line": 6039
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

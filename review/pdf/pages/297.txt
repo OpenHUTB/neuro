@@ -1,0 +1,95 @@
+252    Part III / Synaptic Transmission
+synapses begin to form, they often initiate the down­
+regulation of electrical transmission.
+Both types of synapses also can coexist in neurons 
+in the mature nervous system. The role of these two 
+types of synapses is perhaps best understood in the 
+circuitry of the retina. There, rod and cone photorecep­
+tors release the neurotransmitter glutamate and form 
+chemical synapses on a class of interneurons called 
+bipolar cells. Each bipolar cell extends its dendrites 
+horizontally, receiving chemical synaptic input from a 
+number of overlying rods and cones that respond to 
+light from a very small region of the visual field. The 
+receptive field of a bipolar neuron, however, extends 
+about twice as far as the receptive field of the photore­
+ceptors from which it receives chemical synaptic input. 
+This is a result of electrical synapses formed between 
+neighboring bipolar cells and between bipolar cells 
+and a second type of interneuron, the amacrine cell 
+(Chapter 22).
+Finally, the efficacy of gap junctions can be regu­
+lated by phosphorylation through different protein 
+kinases, which generally enhances gap-junction cou­
+pling. For example, dopamine and other transmitters 
+can increase or decrease gap-junction coupling by 
+acting on metabotropic G protein–coupled receptors 
+to regulate levels of cAMP and thereby enhance or 
+decrease channel phosphorylation. Such complex sign­
+aling loops are a hallmark of many neural circuits and 
+greatly expand their computational powers.
+Highlights
+1.	 Neurons communicate by two major mechanisms: 
+electrical and chemical synaptic transmission.
+2.	 Electrical synapses are formed at regions of tight 
+apposition called gap junctions, which provide 
+a direct pathway for charge to flow between the 
+cytoplasm of communicating neurons. This results 
+in very rapid synaptic transmission that is suited 
+for synchronizing the activity of populations of 
+neurons.
+3.	 Neurons at electrical synapses are connected 
+through gap-junction channels, which are formed 
+from a pair of hemichannels, called connexons, 
+one each contributed by the presynaptic and post­
+synaptic cells. Each connexon is a hexamer, com­
+posed of six subunits termed connexins.
+4.	 At chemical synapses, a presynaptic action poten­
+tial triggers the release of a chemical transmitter 
+from the presynaptic cell through the process of 
+exocytosis. Transmitter molecules then rapidly 
+diffuse across the synaptic cleft to bind to and 
+activate transmitter receptors in the postsynaptic 
+cell.
+5.	 Although slower than electrical synaptic transmis­
+sion, chemical transmission allows for amplification 
+of the presynaptic action potential through the 
+release of tens of thousands of molecules of trans­
+mitter and the activation of hundreds to thou­
+sands of receptors in the postsynaptic cell.
+6.	 There are two major classes of transmitter recep­
+tors. Ionotropic receptors are ligand-gated ion 
+channels. Binding of transmitter to an extracellu­
+lar binding site triggers a conformational change 
+that opens the channel pore, generating an ionic 
+current that excites (depolarizes) or inhibits 
+(hyperpolarizes) the postsynaptic cell, depend­
+ing on the receptor. Ionotropic receptors underlie 
+fast chemical synaptic transmission that mediates 
+rapid signaling in the nervous system.
+7.	 Metabotropic receptors are responsible for the 
+second major class of chemical synaptic actions. 
+These receptors activate intracellular metabolic 
+signaling pathways, often leading to the synthesis 
+of second messengers, such as cAMP, that regulate 
+levels of protein phosphorylation. Metabotropic 
+receptors underlie slow, modulatory synaptic 
+actions that contribute to changes in behavioral 
+state and arousal.
+ Steven A. Siegelbaum 
+ Gerald D. Fischbach 
+Selected Reading
+Bennett MV, Zukin RS. 2004. Electrical coupling and neu­
+ronal synchronization in the mammalian brain. Neuron 
+19:495–511.
+Colquhoun D, Sakmann B. 1998. From muscle endplate to 
+brain synapses: a short history of synapses and agonist-
+activated ion channels. Neuron 20:381–387.
+Cowan WM, Kandel ER. 2000. A brief history of synapses 
+and synaptic transmission. In: MW Cowan, TC Südhof, 
+CF Stevens (eds). Synapses, pp. 1–87. Baltimore and London: 
+The Johns Hopkins Univ. Press.
+Curti S, O’Brien J. 2016. Characteristics and plasticity of elec­
+trical synaptic transmission. BMC Cell Biol 17:13. Suppl 1.
+Eccles JC. 1976. From electrical to chemical transmission in 
+the central nervous system. The closing address of the 

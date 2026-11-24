@@ -1,0 +1,344 @@
+{
+ "unit_id": "ch47_s007",
+ "entries": [
+  {
+   "en": "% 得名于Wg (wingless) 与Int % wingless-type MMTV integration site family, member 1 wingless-type MMTV integration site family (Wnt)",
+   "zh": "无翅型乳腺瘤病毒整合位点家族",
+   "abbrev": [
+    "wingless",
+    "Wnt"
+   ],
+   "source_line": 7875
+  },
+  {
+   "en": "wingless-type MMTV integration site family, member 1 (Wnt1)",
+   "zh": "无翅型乳腺瘤病毒整合位点家族成员1",
+   "abbrev": [
+    "Wnt1"
+   ],
+   "source_line": 7878
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "Ephrins",
+   "zh": "轴突导向因子",
+   "abbrev": [],
+   "source_line": 2159
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "messenger Ribonucleic Acid (mRNA)",
+   "zh": "信使核糖核酸",
+   "abbrev": [
+    "mRNA"
+   ],
+   "source_line": 4334
+  },
+  {
+   "en": "Netrin",
+   "zh": "轴突导向因子",
+   "abbrev": [],
+   "source_line": 4662
+  },
+  {
+   "en": "PIWI-interacting RNA (piRNA)",
+   "zh": "与Piwi蛋白相作用的核糖核酸",
+   "abbrev": [
+    "piRNA"
+   ],
+   "source_line": 5476
+  },
+  {
+   "en": "RNA-binding protein",
+   "zh": "核糖核酸结合蛋白",
+   "abbrev": [],
+   "source_line": 6196
+  },
+  {
+   "en": "% ？ Staufen",
+   "zh": "双链核糖核酸结合蛋白",
+   "abbrev": [],
+   "source_line": 6764
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "bone morphogenetic protein receptors (BMPR)",
+   "zh": "骨形态发生蛋白受体",
+   "abbrev": [
+    "BMPR"
+   ],
+   "source_line": 854
+  },
+  {
+   "en": "Ephrin type-B receptor 6 (EphB6)",
+   "zh": "酪氨酸蛋白激酶受体B6",
+   "abbrev": [
+    "EphB6"
+   ],
+   "source_line": 2156
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "% A genetically identified type of mouse retinal ganglion cell called JAMB (J-RGC)3 JamB retinal ganglion cell (J-RGC)",
+   "zh": "JamB 视网膜神经节细胞",
+   "abbrev": [
+    "J-RGC",
+    "J-RGC"
+   ],
+   "source_line": 3493
+  },
+  {
+   "en": "Janus kinase-signal transducer and activator of transcription (JAK/STAT)",
+   "zh": "两面神激酶-信号转导和转录激活因子",
+   "abbrev": [
+    "JAK/STAT"
+   ],
+   "source_line": 3517
+  },
+  {
+   "en": "long noncoding RNA (lncRNA)",
+   "zh": "长链非编码核糖核酸",
+   "abbrev": [
+    "lncRNA"
+   ],
+   "source_line": 3978
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "neuropilins",
+   "zh": "神经轴突指导分子",
+   "abbrev": [],
+   "source_line": 4763
+  },
+  {
+   "en": "Non-coding RNA (ncRNA)",
+   "zh": "非编码核糖核酸",
+   "abbrev": [
+    "ncRNA"
+   ],
+   "source_line": 4814
+  },
+  {
+   "en": "rab-interacting molecules (RIMs)",
+   "zh": "Rab相互作用分子",
+   "abbrev": [
+    "RIMs"
+   ],
+   "source_line": 5913
+  },
+  {
+   "en": "Retinal ganglion cells (RGC)",
+   "zh": "视网膜神经节细胞",
+   "abbrev": [
+    "RGC"
+   ],
+   "source_line": 6082
+  },
+  {
+   "en": "retinotopic map",
+   "zh": "视网膜映射",
+   "abbrev": [],
+   "source_line": 6085
+  },
+  {
+   "en": "Roger Sperry",
+   "zh": "罗杰斯佩里",
+   "abbrev": [],
+   "source_line": 6256
+  },
+  {
+   "en": "small noncoding RNA",
+   "zh": "小非编码核糖核酸",
+   "abbrev": [],
+   "source_line": 6629
+  },
+  {
+   "en": "a disintegrin and metalloproteinase (ADAM)",
+   "zh": "一种去整合蛋白和金属蛋白酶",
+   "abbrev": [
+    "ADAM"
+   ],
+   "source_line": 79
+  },
+  {
+   "en": "A kinase attachment proteins",
+   "zh": "A型激酶锚定蛋白",
+   "abbrev": [],
+   "source_line": 82
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "% 一种存在于所有细胞中的细胞骨架蛋白，也是肌纤维中主要的细肌丝蛋白；它通过与肌球蛋白之间特殊外学作用而引起肌肉的收缩 actin, actinin",
+   "zh": "肌动蛋白",
+   "abbrev": [],
+   "source_line": 160
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "% 昼夜节律转录因子 BMAL1",
+   "zh": "脑和肌肉芳烃受体核转位蛋白1",
+   "abbrev": [],
+   "source_line": 839
+  },
+  {
+   "en": "brain derived neurotrophic factor (BDNF)",
+   "zh": "脑源性神经营养因子",
+   "abbrev": [
+    "BDNF"
+   ],
+   "source_line": 878
+  },
+  {
+   "en": "cAMP response element binding protein (CREB)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CREB"
+   ],
+   "source_line": 973
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "complementary DNA (cDNA)",
+   "zh": "互补脱氧核糖核酸",
+   "abbrev": [
+    "cDNA"
+   ],
+   "source_line": 1358
+  },
+  {
+   "en": "congenital sensory neuropathy",
+   "zh": "先天性感觉性神经病变",
+   "abbrev": [],
+   "source_line": 1416
+  },
+  {
+   "en": "CREB binding protein (CBP)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CBP"
+   ],
+   "source_line": 1517
+  },
+  {
+   "en": "cytoplasmic polyadenylation element binding protein (CPEB)",
+   "zh": "胞质聚腺苷酸化元件结合蛋白",
+   "abbrev": [
+    "CPEB"
+   ],
+   "source_line": 1602
+  },
+  {
+   "en": "Dab1",
+   "zh": "磷脂蛋白受体Dab1",
+   "abbrev": [],
+   "source_line": 1617
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

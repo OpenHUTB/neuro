@@ -1,0 +1,87 @@
+Chapter 25 / Visual Processing for Attention and Action    585
+Figure 25–3  Remapping of the receptive field of a visual 
+neuron in the parietal cortex of a monkey in conjunction 
+with saccadic eye movements. (A [left] and B adapted, with 
+permission, from Duhamel, Colby, and Goldberg 1992. A [right] 
+reproduced with permission, from M.E. Goldberg.)
+A. Left: The monkey looks at fixation point 1 (FP1), and the cell 
+responds to the abrupt onset of a task-irrelevant stimulus in the 
+current receptive field (CRF). Successive trials are synchronized 
+on the appearance of the stimulus. (Abbreviations: H, horizontal 
+eye position; V, vertical eye position.) Right: The monkey looks 
+at FP1, and the cell does not respond to a stimulus flashed in 
+the future receptive field (FRF).
+B. The monkey makes a saccade from FP1 to FP2, which will 
+bring the cell’s receptive field onto the stimulus in the FRF. 
+Now the cell fires even before the saccade begins, which 
+means that a corollary discharge of the saccade plan remapped 
+the area of the retina to which the cell responds.
+Saccade
+A  Fixation
+B  Saccade
+50 ms
+Stimulus
+Stim
+100
+spikes/s
+H
+V
+Stim
+H
+V
+Stim
+H
+V
+FP1
+FP1
+FP2
+FP1
+Stimulus in current
+receptive ﬁeld
+CRF
+CRF
+FRF
+CRF
+FRF
+Stimulus in future
+receptive ﬁeld
+Stimulus in future
+receptive ﬁeld
+receptive field remapping described earlier (Figure 
+25–3B). Because disrupting the corollary discharge dis­
+rupts both receptive field remapping and the behav­
+ioral compensation for eye movements, it is likely 
+that the corollary discharge is essential for solving the 
+problem of spatial accuracy for action.
+To determine whether the corollary discharge also 
+provides the information that allows the visual system 
+to perceive the location of objects that appeared before 
+a saccade, the monkey is trained to indicate where it 
+thinks its eyes are directed at the end of the saccade. 
+We can measure where the motor system moved the 
+eye, but what we want to know is the monkey’s per­
+ception of the change in its eye direction with each 
+saccade. This can be determined using a task devel­
+oped for humans by Heiner Deubel and his colleagues 
+and adapted for monkeys. In this task, the monkey 
+looks at a fixation point and then makes a saccade to 
+a target (Figure 25–5A). During the saccade, the target 
+temporarily disappears; when it reappears, it has been 
+displaced to a location left or right of the original tar­
+get. After the trial, the monkey moves a bar to the right 
+or left to indicate the direction of the displacement 
+(Figure 25–5A).
+Over a series of trials, the monkey’s responses 
+are plotted to generate a psychometric curve (Figure 
+25–5B). This curve show the actual intrasaccadic target 
+displacement (horizontal axis) in the same (forward) 
+or opposite (backward) direction as the initial saccade, 
+and how frequently the monkey reports that it was 
+moved forward (vertical axis). The monkey responded 
+that the target had moved forward 100% of the time 
+when the target was 3° to the right. When the target 
+moved 3° to the left, the monkey responded that it had 
+never moved forward. The point on the psychometric 
+curve where the monkey reported forward and back­
+ward displacements with equal frequency (the 50% 
+horizontal line) was taken as the perceptual null point. 

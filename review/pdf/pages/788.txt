@@ -1,0 +1,84 @@
+Chapter 31 / The Motor Unit and Muscle Action    743
+Figure 31–5  (Left) Motor units that exert low forces are 
+recruited before those that exert greater forces. (Adapted, with 
+permission, from Desmedt and Godaux 1977; Milner-Brown, 
+Stein, and Yemm 1973. Copyright © 1973 The Physiological 
+Society.)
+A. Action potentials in two motor units were recorded concur­
+rently with a single intramuscular electrode while the subject 
+gradually increased muscle force. Motor unit 1 began discharg­
+ing action potentials near the beginning of the voluntary con­
+traction, and its discharge rate increased during the contraction. 
+Motor unit 2 began discharging action potentials near the end 
+of the contraction.
+B. Average twitch forces for motor units 1 and 2 as extracted 
+with an averaging procedure during the voluntary contraction.
+C. The plot shows the net muscle forces at which 64 motor 
+units in a hand muscle of one person were recruited (recruit­
+ment threshold) during a voluntary contraction relative to the 
+twitch forces of the individual motor units.
+Muscle
+action 
+potentials
+Unit 1
+Unit 2
+Unit 2
+0.5 mV
+2.5 N
+2.5 s
+Force
+Average
+force
+Average
+force
+A  Action potentials in two motor units
+B  Force produced by the two units
+C  Recruitment of 64 motor units in one muscle
+50 ms
+Time to peak
+Unit 1
+2.5 mN
+10 mN
+Twitch force of motor unit (mN)
+1
+10
+100
+0.2
+2.0
+20
+Recruitment threshold (N)
+The order in which motor units are recruited is 
+highly correlated with several indices of motor unit 
+size, including the size of the motor neuron cell bod­
+ies, the diameter and conduction velocity of the axons, 
+and the amount of force that the muscle fibers can 
+exert. Because individual sources of synaptic input are 
+broadly distributed across most neurons in a motor 
+nucleus, the orderly recruitment of motor neurons is 
+not accomplished by the sequential activation of dif­
+ferent sets of synaptic inputs that target specific motor 
+neurons. Rather, recruitment order is determined by 
+intrinsic differences in the responsiveness of individual 
+motor neurons to relatively uniform synaptic input.
+One of these factors is the anatomical size of a 
+neuron’s soma and dendrites. Smaller neurons have 
+a higher input resistance (Rin) to current and, due 
+to Ohm’s law (∆Vm = Isyn × Rin), experience a greater 
+change in membrane potential (∆Vm) in response to a 
+given synaptic current (Isyn). Consequently, increases 
+in the net excitatory input to a motor nucleus cause 
+the levels of depolarization to reach threshold in 
+an ascending order of motor neuron size: Contrac­
+tion force is increased by recruiting the smallest 
+motor neuron first and the largest motor neuron last 
+(Figure 31–6). This effect is known as the size principle 
+of motor neuron recruitment, a concept enunciated by 
+Elwood Henneman in 1957.
+The size principle has two important consequences 
+for the control of movement by the nervous system. 
+First, the sequence of motor neuron recruitment is 
+determined by the properties of the spinal neurons and 
+not by supraspinal regions of the nervous system. This 
+means that the brain cannot selectively activate spe­
+cific motor units. Second, the axons arising from small 
+motor neurons are thinner than those associated with 

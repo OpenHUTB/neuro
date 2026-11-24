@@ -1,0 +1,86 @@
+64    Part I / Overall Perspective
+inhibition is reciprocal, ensuring that the flexor and 
+extensor pathways always inhibit each other so that 
+only muscles appropriate for the movement and not 
+those opposed to it are recruited.
+Some circuits provide feedback inhibition. For exam­
+ple, a motor neuron may have excitatory connections 
+with both a muscle and an inhibitory interneuron that 
+itself forms a connection with the motor neuron. When 
+the inhibitory interneuron is excited by the motor neu­
+ron, the interneuron is able to limit the ability of the 
+motor neuron to excite the muscle (Figure 3–7B). We 
+will encounter many examples of feedforward and 
+feedback inhibition when we examine more complex 
+behaviors in later chapters.
+Signaling Is Organized in the Same Way in 
+All Nerve Cells
+To produce a behavior, a stretch reflex for example, 
+each participating sensory and motor nerve cell must 
+generate four different signals in sequence, each at a 
+different site within the cell. Despite variations in cell 
+size and shape, transmitter biochemistry, or behavio­
+ral function, almost all neurons can be described by 
+a model neuron that has four functional components 
+Figure 3–8  Most neurons have four functional regions in 
+which different types of signals are generated. Thus, the 
+functional organization of most neurons, regardless of type, 
+can be represented schematically by a model neuron. This 
+model neuron is the physiological expression of Ramón y 
+Cajal’s principle of dynamic polarization. The input, integrative, 
+and conductive signals are all electrical and integral to the cell, 
+whereas the output signal is a chemical substance ejected by 
+the cell into the synaptic cleft. Not all neurons share all of these 
+features; for example, some local interneurons lack a conduc­
+tive component.
+Region:
+Integrative
+Conductive
+Output
+Sensory
+neuron
+Motor
+neuron
+Local
+interneuron
+Projection
+interneuron
+Neuroendocrine
+cell
+Muscle
+Central
+neuron
+Central
+neuron
+Central
+neuron
+Model
+neuron
+Capillary
+Input
+that generate the four types of signals: a receptive 
+component for producing graded input signals, a 
+summing or integrative component that produces 
+a trigger signal, a conducting long-range signaling 
+component that produces all-or-none conducting sig­
+nals, and a synaptic component that produces out­
+put signals to the next neuron in line or to muscle or 
+gland cells (Figure 3–8).
+The different types of signals generated in a neu­
+ron are determined in part by the electrical properties 
+of the cell membrane. Every cell, including a neuron, 
+maintains a certain difference in the electrical potential 
+on either side of the plasma membrane when the cell 
+is at rest. This is called the resting membrane potential. 
+In a typical resting neuron, the voltage of the inside of 
+the cell is about 65 mV more negative than the voltage 
+outside the cell. Because the voltage outside the mem­
+brane is defined as zero, we say the resting membrane 
+potential is –65 mV. The resting potential in different 
+nerve cells ranges from –40 to –80 mV; in muscle cells, 
+it is greater still, about –90 mV. As described in detail 
+in Chapter 9, the resting membrane potential results 
+from two factors: the unequal distribution of electri­
+cally charged ions, in particular the positively charged 
+Na+ and K+ ions, and the selective permeability of the 
+membrane.

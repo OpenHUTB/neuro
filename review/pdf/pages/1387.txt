@@ -1,0 +1,105 @@
+1342    Part VIII / Learning, Memory, Language and Cognition
+providing CA1 with a third source of excitatory input 
+(in addition to the direct and trisynaptic routes from 
+the entorhinal cortex).
+Long-Term Potentiation at Distinct Hippocampal 
+Pathways Is Essential for Explicit Memory Storage
+How is information stored in the hippocampal circuit 
+to provide a long-lasting memory trace? In 1973, Timo­
+thy Bliss and Terje Lømo discovered that a brief period 
+of high-frequency synaptic stimulation causes a persis­
+tent increase in the amplitude of hippocampal excita­
+tory postsynaptic potentials (EPSPs), a process termed 
+long-term potentiation or LTP (Chapter 13). The enhance­
+ment in the EPSP, in turn, increases the probability that 
+the postsynaptic cell will fire action potentials.
+Bliss and Lømo examined the initial stage of the 
+indirect hippocampal pathway—the synapses formed 
+by the perforant pathway from entorhinal cortex layer 
+II neurons with dentate gyrus granule neurons. Subse­
+quent studies showed that brief high-frequency trains 
+of stimulation can induce forms of LTP at nearly all 
+excitatory synapses of this indirect pathway as well 
+as at the direct perforant path synapses with CA3 and 
+CA1 neurons (Figure 54–2). LTP can last for days or 
+even weeks when induced in intact animals using 
+implanted electrodes and can last several hours in iso­
+lated slices of hippocampus and in hippocampal neu­
+rons in cell culture.
+Studies in the different hippocampal pathways 
+have shown that LTP at different synapses is not a 
+single process. Rather, it comprises a family of pro­
+cesses that strengthen synaptic transmission at differ­
+ent hippocampal synapses through distinct cellular 
+and molecular mechanisms. Indeed, even at a single 
+synapse, different forms of LTP can be induced by dif­
+ferent patterns of synaptic activity, although these dis­
+tinct processes share many important similarities.
+All forms of LTP are induced by synaptic activity in 
+the pathway that is being potentiated—that is, LTP is 
+homosynaptic. In addition, LTP is synapse specific; only 
+those synapses that are activated by the tetanic stimu­
+lation are potentiated. However, the various forms of 
+LTP differ in their dependence on specific receptors 
+and ion channels. In addition, different forms of LTP 
+recruit different second-messenger signaling path­
+ways that act at different synaptic sites. Some forms 
+of LTP result from an enhancement of the postsynaptic 
+response to the neurotransmitter glutamate, whereas 
+other forms of LTP result from the enhancement of glu­
+tamate release from the presynaptic terminal, and still 
+other forms of LTP engage both the presynaptic and 
+postsynaptic neurons.
+The similarities and differences in the mechanisms 
+of different forms of LTP can be seen by compar­
+ing LTP at Schaffer collateral, mossy fiber, and direct 
+entorhinal synapses. In all three pathways, synaptic 
+transmission is persistently enhanced in response to 
+a brief tetanic stimulation. However, the contribution 
+of the N-methyl-d-aspartate (NMDA) receptor to the 
+induction of LTP differs in the three pathways. At the 
+Schaffer collateral synapses, the induction of LTP in 
+response to a brief 100-Hz stimulation is completely 
+blocked when the tetanus is applied in the presence of 
+the NMDA receptor antagonist 2-amino-5-phospho­
+novaleric acid (AP5 or APV). In contrast, APV only 
+partially inhibits the induction of LTP at the direct 
+entorhinal synapses with CA1 neurons and has no 
+effect on LTP at the mossy fiber synapses with CA3 
+pyramidal neurons (Figure 54–2).
+Long-term potentiation in the mossy fiber path­
+way is largely presynaptic and is triggered by the large 
+Ca2+ influx into the presynaptic terminals during the 
+tetanus. The Ca2+ influx activates a calcium/calmodulin-
+dependent adenylyl cyclase, thereby increasing the 
+production of cyclic adenosine monophosphate 
+(cAMP) and activating protein kinase A (PKA; see 
+Chapter 14). This leads to the phosphorylation of pre­
+synaptic vesicle proteins that enhance the release of 
+glutamate from the mossy fiber terminals, resulting 
+in an increase in the EPSP. Activity in the postsynaptic 
+cell is not required for this form of LTP. Thus, unlike 
+Hebbian plasticity, mossy fiber LTP is nonassociative.
+In the Schaffer collateral pathway, however, LTP is 
+associative, largely as a result of the properties of the 
+NMDA receptors (Figure 54–3; see also Chapter 13). 
+As is the case with most excitatory synapses in the 
+brain, glutamate released from the Schaffer collat­
+eral terminals activates both α-amino-3-hydroxy-5-
+methyl-4-isoxazolepropionic acid (AMPA) and NMDA 
+receptor-channels in the postsynaptic membrane of 
+CA1 pyramidal neurons. However, unlike the AMPA 
+receptors, activation of the NMDA receptors is associa­
+tive because it requires simultaneous presynaptic and 
+postsynaptic activity. This is because the pore of the 
+NMDA receptor-channel is normally blocked by extra­
+cellular Mg2+ at typical negative resting potentials, 
+which prevents these channels from conducting ions in 
+response to glutamate. For the NMDA receptor-chan­
+nel to function efficiently, the postsynaptic membrane 
+must be depolarized sufficiently to expel the bound 
+Mg2+ by electrostatic repulsion. In this manner, the 
+NMDA receptor-channel acts as a coincidence detec­
+tor: It is functional only when (1) the action potentials 
+in the presynaptic neuron release glutamate that binds 
+to the receptor and (2) the membrane of the postsynaptic 

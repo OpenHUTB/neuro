@@ -1,0 +1,73 @@
+Chapter 24 / High-Level Visual Processing: From Vision to Cognition     581
+Desimone R, Albright TD, Gross CG, Bruce CJ. 1984. Stimu­
+lus selective properties of inferior temporal neurons in the 
+macaque. J Neurosci 8:2051–2062.
+Desimone R, Fleming J, Gross CG. 1980. Prestriate affer­
+ents to inferior temporal cortex: an HRP study. Brain Res 
+184:41–55.
+Farah MJ. 1990. Visual Agnosia: Disorders of Object Recognition 
+and What They Tell Us About Normal Vision. Cambridge, 
+MA: MIT Press.
+Felleman DJ, Van Essen DC. 1991. Distributed hierarchical 
+processing in the primate cerebral cortex. Cereb Cortex 
+1:1–47.
+Freedman DJ, Riesenhuber M, Poggio T, Miller EK. 2002. Vis­
+ual categorization and the primate prefrontal cortex: neu­
+rophysiology and behavior. J Neurophysiol 88:929–941.
+Freiwald WA, Tsao DY. 2010. Functional compartmentaliza­
+tion and viewpoint generalization within the macaque 
+face-processing system. Science 330:845–851.
+Fujita I, Tanaka K, Ito M, Cheng K. 1992. Columns for vis­
+ual features of objects in monkey inferotemporal cortex. 
+Nature 360:343–346.
+Fuster JM, Jervey JP. 1982. Neuronal firing in the inferotem­
+poral cortex of the monkey in a visual memory task. 
+J Neurosci 2:361–375.
+Gross CG, Bender DB, Rocha-Miranda CE. 1969. Visual 
+receptive fields of neurons in inferotemporal cortex of the 
+monkey. Science 166:1303–1306.
+Kosslyn SM. 1994. Image and Brain. Cambridge, MA: MIT 
+Press.
+Leibo JZ, Liao Q, Anselmi F, Freiwald WA, Poggio T. 2017. 
+View-tolerant face recognition and Hebbian learning 
+imply mirror-symmetric neural tuning to head orienta­
+tion. Curr Biol 27:62–67.
+Logothetis NK, Pauls J. 1995. Psychophysical and physiolog­
+ical evidence for viewer-centered object representations in 
+the primate. Cereb Cortex 5:270–288.
+Messinger A, Squire LR, Zola SM, Albright TD. 2001. Neu­
+ronal representations of stimulus associations develop in 
+the temporal lobe during learning. Proc Natl Acad Sci U S A 
+98:12239–12244.
+Miyashita Y, Chang HS. 1988. Neuronal correlate of picto­
+rial short-term memory in the primate temporal cortex. 
+Nature 331:68–70.
+Rainer G, Rao SC, Miller EK. 1999. Prospective coding 
+for objects in primate prefrontal cortex. J Neurosci 
+19:5493–5505.
+Rollenhagen JE, Olson CR. 2000. Mirror-image confusion in 
+single neurons of the macaque inferotemporal cortex. 
+Science 287:1506–1508.
+Sakai K, Miyashita Y. 1991. Neural organization for the long-
+term memory of paired associates. Nature 354:152–155.
+Schwartz EL, Desimone R, Albright TD, Gross CG. 1983. 
+Shape recognition and inferior temporal neurons. Proc 
+Natl Acad Sci U S A 80:5776–5778.
+Suzuki WA, Amaral DG. 2004. Functional neuroanatomy 
+of the medial temporal lobe memory system. Cortex 
+40:220–222.
+Tanaka K. 2003. Columns for complex visual object features 
+in the inferotemporal cortex: clustering of cells with simi­
+lar but slightly different stimulus selectivities. Cereb 
+Cortex 13:90–99.
+Teuber HL. 1968. Disorders of memory following penetrat­
+ing missile wounds of the brain. Neurology 18:287–288.
+Tomita H, Ohbayashi M, Nakahara K, Hasegawa I, Miyashita 
+Y. 1999. Top-down signal from prefrontal cortex in execu­
+tive control of memory retrieval. Nature 401:699–703.
+Tsao DY, Freiwald WA, Tootell RB, Livingstone MS. 2006. A 
+cortical region consisting entirely of face-selective cells. 
+Science 311:670–674.
+Wheeler ME, Petersen SE, Buckner RL. 2000. Memory’s echo: 
+vivid remembering reactivates sensory-specific cortex. 
+Proc Natl Acad Sci U S A 97:11125–11129.

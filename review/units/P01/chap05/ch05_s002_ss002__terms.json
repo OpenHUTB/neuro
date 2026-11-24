@@ -1,0 +1,32 @@
+{"schema_version":"1.0","unit_id":"ch05_s002_ss002","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":294,"line_end":294,"original":"浦肯野细胞突触的平行纤维是可改变的","replacement":"平行纤维与浦肯野细胞之间的突触是可改变的","category":"术语翻译错误","severity":"major","rationale":"原文意为\"平行纤维与浦肯野细胞形成的突触是可改变的\"，现译文把定语关系颠倒成\"浦肯野细胞突触的平行纤维\"，等于说纤维本身可改变，与后文\"突触可塑性\"（323 行）矛盾。","confidence":0.7,"basis":"本小节 323 行\"颗粒细胞和浦肯野细胞突触之间的突触可塑性\"；突触可塑性通行概念"},
+  {"id":"g002","line_start":302,"line_end":302,"original":"称为混合表示","replacement":"称为混合表征","category":"术语统一","severity":"minor","rationale":"representation 在本书统一作\"表征\"（小标题、320 行均用\"表征\"），此处术语名\"混合表示\"应同步为\"混合表征\"。","confidence":0.8,"basis":"preface.tex:6051 representational similarity analysis→表征相似性分析；style_rules 名词译法以中英对照表为准；本行 320 行用\"表征\""},
+  {"id":"g003","line_start":306,"line_end":306,"original":"如此大的表示","replacement":"如此大的表征","category":"术语统一","severity":"minor","rationale":"同一段内 representation 混用\"表示/表征\"，统一为\"表征\"。","confidence":0.8,"basis":"preface.tex:6051；320 行\"极其丰富的表征\""},
+  {"id":"g004","line_start":308,"line_end":308,"original":"三元组的表示将","replacement":"三元组的表征将","category":"术语统一","severity":"minor","rationale":"同上，representation 统一为\"表征\"，避免同段多译名。","confidence":0.78,"basis":"preface.tex:6051；320 行\"表征\""},
+  {"id":"g005","line_start":313,"line_end":313,"original":"这样的表示对于进行推理","replacement":"这样的表征对于进行推理","category":"术语统一","severity":"minor","rationale":"同上，指代前文颗粒细胞群体的 representation，统一为\"表征\"。","confidence":0.78,"basis":"preface.tex:6051；320 行\"表征\""},
+  {"id":"g006","line_start":320,"line_end":320,"original":"这种融合使","replacement":"这种汇聚使","category":"术语统一","severity":"major","rationale":"此处指 318 行的\"汇聚\"（convergence），译为\"融合\"造成同一概念两个译名；且\"融合\"在本段无对应英文概念。","confidence":0.85,"basis":"chap05.tex:212/231/233/234/318 均以\"汇聚\"译 convergence"},
+  {"id":"g007","line_start":322,"line_end":322,"original":"浦肯野细胞提供的读数必须具有适应性","replacement":"浦肯野细胞提供的读出必须具有适应性","category":"术语统一","severity":"minor","rationale":"readout 在 314、317 行均作\"读出\"（317 行并加斜体作为术语），此处\"读数\"为同词异译，统一为\"读出\"。","confidence":0.8,"basis":"chap05.tex:314、317 的\"读出\"；术语 317 行以 \\textit 标出"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"表征","en":"representation","source":"glossary","line_start":320},
+  {"kind":"concept","zh":"颗粒细胞","en":"granule cell","source":"glossary","line_start":282},
+  {"kind":"concept","zh":"苔藓纤维","en":"mossy fiber","source":"glossary","line_start":292},
+  {"kind":"concept","zh":"浦肯野细胞","en":"Purkinje cell (PC)","source":"glossary","line_start":293},
+  {"kind":"concept","zh":"平行纤维","en":"parallel fiber (PF)","source":"glossary","line_start":293},
+  {"kind":"concept","zh":"汇聚","en":"convergence","source":"inferred","line_start":318},
+  {"kind":"concept","zh":"发散前馈连接","en":"divergent feedforward connection","source":"inferred","line_start":305},
+  {"kind":"concept","zh":"混合表征","en":"mixed representation","source":"inferred","line_start":302},
+  {"kind":"concept","zh":"读出","en":"readout","source":"inferred","line_start":317},
+  {"kind":"concept","zh":"突触可塑性","en":"synaptic plasticity","source":"inferred","line_start":323},
+  {"kind":"symbol","zh":"小脑皮层","en":"cerebellar cortex","source":"glossary","line_start":317},
+  {"kind":"concept","zh":"孤独症","en":"autism","source":"glossary","line_start":284},
+  {"kind":"concept","zh":"大卫·马尔","en":"David Marr","source":"glossary","line_start":320}
+ ],
+ "conflicts":[
+  {"en":"representation","variants":["表征","表示"],"proposed_canonical":"表征","basis":"preface.tex:6051 表征相似性分析；小标题与 320 行用\"表征\""},
+  {"en":"convergence","variants":["汇聚","融合"],"proposed_canonical":"汇聚","basis":"chap05.tex:212/231/233/234/318 统一用\"汇聚\""},
+  {"en":"readout","variants":["读出","读数"],"proposed_canonical":"读出","basis":"314、317 行\"读出\"，317 行以斜体标为术语"},
+  {"en":"mixed representation","variants":["混合表示","混合表征"],"proposed_canonical":"混合表征","basis":"representation→表征，术语名内部应一致"}
+ ],
+ "notes":"英文摘录仅含章首导言，无可核对术语，故除 glossary 命中项外标 inferred；未改动任何 tex 文件。"}

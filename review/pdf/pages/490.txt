@@ -1,0 +1,55 @@
+Chapter 19 / Touch    445
+Figure 19–7  Responses of touch receptors to Braille dots 
+scanned by the fingers.  The Braille symbols for the letters A 
+through R were mounted on a drum that was repeatedly rotated 
+against the fingertip of a human subject. Following each revolu­
+tion, the drum was shifted upward so that another portion of the 
+symbols was scanned across the finger. Microelectrodes placed 
+in the median nerve of this subject recorded the responses 
+of the mechanoreceptive fibers innervating the fingertip. The 
+action potentials discharged by the nerve fibers as the Braille 
+symbols moved over the receptive field are represented in these 
+records by small dots; each horizontal row of dots represents the 
+responses of the fiber to a single revolution of the drum. The SA1 
+receptors register the sharpest image of the Braille symbols, 
+representing each Braille dot with a series of action potentials 
+and falling silent when the spaces between Braille symbols pro­
+vide no stimulation. RA1 receptors provide a blurred image of 
+the Braille symbols because their receptive fields are larger, but 
+the individual dot patterns are still recognizable. Neither RA2 nor 
+SA2 receptors are able to encode the spatial characteristics 
+of the Braille patterns because their receptive fields are larger 
+than the dot spacing. The high firing rate of the RA2 fibers 
+reflects the keen sensitivity of Pacinian corpuscles to vibration. 
+(Abbreviations: RA1, rapidly adapting type 1; RA2, rapidly adapt­
+ing type 2; SA1, slowly adapting type 1; SA2, slowly adapting 
+type 2.) (Reproduced, with permission, from Phillips, Johansson, 
+and Johnson 1990. Copyright © 1990 Society for Neuroscience.)
+10 mm
+A
+B
+C
+D
+E
+F
+G
+H
+I
+J
+K
+L
+M
+N
+O
+P
+Q
+R
+Receptive ﬁeld
+200 µm
+shift
+Stimulus
+surface
+SA1
+RA1
+SA2
+RA2

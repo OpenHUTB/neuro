@@ -1,0 +1,104 @@
+740    Part V / Movement
+Figure 31–2  The force exerted by a motor unit varies with 
+the rate at which its neuron generates action potentials.
+A. Traces show the forces exerted by fast- and slow-contracting 
+motor units in response to a single action potential (top trace) 
+and a series of action potentials (set of four traces below). The 
+time to the peak twitch force, or contraction time, is briefer in 
+the faster unit. The rates of the action potentials used to evoke 
+the tetanic contractions range from 17 to 100 Hz in the slow-
+contracting unit to 46 to 100 Hz in the fast-contracting unit. The 
+peak tetanic force evoked by 100-Hz stimulation is greater for 
+the fast-contracting unit. Note the different force scales for the 
+two sets of traces. (Adapted, with permission, from Botterman, 
+Iwamoto, and Gonyea 1986; adapted from Fuglevand, 
+Macefield, and Bigland-Ritchie 1999; and Macefield, Fuglevand, 
+and Bigland-Ritchie 1996.)
+B. Relation between peak force and the rate of action poten­
+tials for fast- and slow-contracting motor units. The absolute 
+force (left plot) is greater for the fast-contracting motor unit at 
+all frequencies. At lower stimulus rates (right plot), the force 
+evoked in the slow-contracting motor unit (longer contraction 
+time) sums to a greater relative force (percent of peak force) 
+than in the fast-contracting motor unit (shorter contraction time).
+and summate (ie, the force varies with the contraction 
+time of the motor unit and the rate at which the action 
+potentials are evoked). At lower rates of stimulation, 
+the ripples in the tetanus denote the peaks of individ­
+ual twitches (Figure 31–2A). The peak force achieved 
+during a tetanic contraction varies as a sigmoidal 
+function of action potential rate, with the shape of the 
+curve depending on the contraction time of the motor 
+unit (Figure 31–2B). Maximal force is reached at lower 
+100 Hz
+60
+56
+46
+200 ms
+400 ms
+100 mN
+40 ms
+40 ms
+Slow twitch
+100 Hz
+25
+21
+17
+5 mN
+Fast twitch
+Fast
+Slow
+0
+20
+40
+60
+80
+100
+0
+100
+200
+300
+400
+500
+Peak force (mN)
+Frequency (Hz)
+0
+20
+40
+60
+80
+100
+20
+0
+40
+60
+80
+100
+Peak force (% maximum)
+Frequency (Hz)
+Fast
+Slow
+300
+200
+100
+500
+400
+0
+Force (mN)
+75
+50
+25
+100
+0
+Force (mN)
+A
+B
+action potential rates for slow-contracting motor units 
+than the rates needed to achieve maximal force in fast-
+contracting units.
+The functional properties of motor units vary across 
+the population and between muscles. At one end of the 
+distribution, motor units have long twitch contraction 
+times and produce small forces, but are less fatigable. 
+At the other end of the distribution, motor units have 
+short contraction times, produce large forces, and are 

@@ -1,0 +1,107 @@
+Chapter 61 / Disorders of Mood and Anxiety    1507
+and environmental risk factors. Although there is an 
+important role for genes in the pathogenesis of mood 
+and anxiety disorders, all of them exhibit non-Mendelian 
+patterns of transmission across generations, including 
+frequent co-occurrence of major depression and anxi­
+ety disorders. Such patterns reflect the complexity of 
+genetic and nongenetic risk factors.
+Molecular genetic studies aimed at discovering 
+the precise DNA sequence variants (alleles) that pre­
+dispose to mood and anxiety disorders have been ini­
+tiated. Such studies are challenging because the risk 
+architecture of these, and indeed all, common psy­
+chiatric disorders is highly polygenic, meaning that 
+population risk appears to involve many thousands of 
+common and rare alleles linked to or contained within 
+many hundreds of genes. Unlike some neurologic dis­
+orders such as Huntington disease, there is no “depres­
+sion gene” or “anxiety gene.” Disease-associated 
+alleles confer small additive effects on the risk of an 
+illness. The risk for any given individual results from 
+genetic loading (comprised of diverse combinations 
+of disease-associated alleles) acting in concert with 
+developmental and environmental factors. This poly­
+genic architecture explains non-Mendelian patterns of 
+transmission and the diverse combinations of depres­
+sive and anxiety symptoms observed within families 
+and across populations.
+The lack of objective diagnostic tests for mood and 
+anxiety disorders means that any study cohort is likely 
+to have some proportion of diagnostic misclassification. 
+As a result, the search for common disease-associated 
+variants by genome-wide association studies (GWAS) 
+and rare disease-associated variants by DNA sequenc­
+ing requires significant statistical power conferred by 
+very large cohorts and by meta-analyses conducted 
+across multiple cohorts. Early results of GWAS have 
+been reported for major depression and bipolar dis­
+order; in both cases, several significant genome-wide 
+loci have been found to date, but not yet enough to 
+identify molecular pathways of pathogenesis with any 
+certainty. Whole-exome sequencing (ie, DNA sequenc­
+ing of all genomic regions that encode proteins) and 
+whole-genome sequencing are being conducted for 
+bipolar disorder.
+The highly polygenic risk architecture of mood 
+and anxiety disorders means that there is no diagnostic 
+value in testing for one or a few risk gene variants that 
+might be associated with these disorders. Rather, poly­
+genic risk scores (PRS), based on the sum of all genetic 
+risk variants for a trait, are emerging as useful tools 
+to stratify individuals in epidemiological and clinical 
+studies by severity of genetic risk. A discrepant PRS 
+within a clinical cohort, eg, showing low depression 
+risk in a study of people with major depression, would 
+suggest misclassification. It is important to emphasize 
+that the polygenic nature of risk for mood and anxiety 
+disorders and the significant contribution of environ­
+mental risk factors mean that, like any genetic test, the 
+PRS provides only a probability.
+As more is learned, the PRS can be combined with 
+other measures to yield a more predictive risk score, 
+just as modern cardiac risk models increasingly include 
+genetic measures, smoking history, lipid levels, and 
+blood pressure. For mood and anxiety disorders, one 
+type of measure that shows early promise is identifica­
+tion of intrinsic patterns of neural connectivity derived 
+from resting-state functional magnetic resonance 
+imaging (fMRI; imaging conducted when subjects are 
+not engaged in task performance). Differing patterns 
+of connectivity could potentially distinguish among 
+different forms of disorder.
+Epidemiological evidence has identified signifi­
+cant developmental risk factors for major depression 
+and anxiety disorders. The best documented is a his­
+tory of physical or sexual abuse early in life, serious 
+child neglect, or other early, severe stressors. Investiga­
+tions of such early stressors have focused on possible 
+roles for altered reactivity of the hypothalamic-
+pituitary-adrenal (HPA) axis. Studies of early stress 
+in animal models suggest that epigenetic regulation 
+of gene expression may have a role in altering devel­
+opmental trajectories. Such results cannot be readily 
+followed up in humans because of lack of access to 
+human brain tissue and thus remain hypothetical.
+Other risk factors for depression and anxiety disor­
+ders include alcohol and other substance use disorders 
+and the presence of other psychiatric disorders, such as 
+attention deficit hyperactivity disorder, learning disor­
+ders, and obsessive-compulsive disorder. There is also 
+evidence that alcoholism and other substance abuse 
+disorders may be initiated by misguided attempts at 
+self-medication of depression or anxiety, in turn wors­
+ening the underlying condition.
+Environmental factors that may trigger new epi­
+sodes of depression or anxiety include life transitions 
+such as marriage, a new job, or retirement. Serious ill­
+ness, whether acute or chronic, is also associated with 
+the onset of major depression and anxiety. Some neu­
+rological disorders are associated with an elevated 
+risk of depression, including Parkinson disease, Alz­
+heimer disease, multiple sclerosis, and stroke. Some 
+prescribed medications, such as interferons, also fre­
+quently trigger depression. When major depression 
+accompanies a chronic illness such as type 2 diabetes 
+or cardiovascular disease, the overall medical out­
+comes are worse, as a result of both the physiological 

@@ -1,0 +1,69 @@
+Chapter 49 / Experience and the Refinement of Synaptic Connections     1213
+Figure 49–1  Early social deprivation has a 
+profound impact on later brain structure and 
+behavior.
+A. Neurocognitive dysfunction is evident in children 
+raised under conditions of social deprivation in 
+orphanages. The incidence of cognitive impairment 
+increases with the duration of stay in the orphanage. 
+(Adapted from Behen et al. 2008.)
+B. Diffusion tensor magnetic resonance imaging 
+(MRI) scans show a well-developed and robust unci­
+nate fasciculus (red region) in a normal child (left), 
+whereas in a socially deprived child (right), it is thin 
+and poorly organized. (Reproduced, with permission, 
+from Eluvathingal et al. 2006. Copyright © 2006 by 
+the AAP.)
+C. Early social interactions impact later social behav­
+ior patterns. Monkeys reared in the presence of 
+their siblings acquire social skills that permit effec­
+tive interactions in later life (left). A monkey reared 
+in isolation never acquires the capacity to interact 
+with others and remains secluded and isolated in 
+later life (right). (Source: Harry F. Harlow. Used with 
+permission.)
+B
+A
+100
+80
+60
+40
+20
+0
+36
+Duration in orphanage (months)
+C
+6
+6–12
+13–20
+21–36
+Incidence of cognitive impairment (%)
+past five decades, researchers have elucidated struc­
+tural and physiological underpinnings of these criti­
+cal periods.
+Development of Binocular Circuits in the 
+Visual Cortex Depends on Postnatal Activity
+Because sensory experience of the world is trans­
+formed into patterns of electrical activity in the brain, 
+one might imagine that electrical signals in neural cir­
+cuits affect the brain’s circuitry. But is this true? And if 
+it is true, what changes occur, and how does activity 
+trigger them?
+Our most detailed understanding of these links 
+comes from studies of the neural circuits that mediate 
+binocular vision. The key figures in the early phases of 
+this work were David Hubel and Torsten Wiesel. Fol­
+lowing their pioneering studies on the structural and 
+functional organization of the visual cortex in cats and 
+monkeys (Chapter 23), they undertook another set of 
+studies on how experience affects the circuits they had 
+delineated.
+Visual Experience Affects the Structure and 
+Function of the Visual Cortex
+In one influential study, Hubel and Wiesel raised a 
+monkey from birth to 6 months of age with one eye­
+lid sutured shut, thus depriving the animal of vision 
+in that eye. When the sutures were removed, it became 
+clear that the animal was blind in the deprived eye, a 
+condition called amblyopia. They then performed elec­
+trophysiological recordings from cells along the visual 

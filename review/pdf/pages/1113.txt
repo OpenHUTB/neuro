@@ -1,0 +1,105 @@
+1068    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+by increases in dopaminergic synaptic transmission and 
+weakened by decreases. These dopaminergic neurons 
+are excited by glutamatergic cells in the prefrontal cor­
+tex and amygdala as well as from cholinergic cells in the 
+laterodorsal tegmental and pedunculopontine nuclei 
+of the hindbrain, and are inhibited by local GABAergic 
+cells within or just caudal to the ventral tegmental area. 
+Brain stimulation is thought to activate dopaminergic 
+neurons in the ventral tegmental area in part through 
+the activation of these hindbrain cholinergic neurons. 
+Blockade of this cholinergic input reduces the rewarding 
+effects of the electrical stimulation. While most attention 
+has focused on dopamine pathways in mediating brain 
+stimulation reward, it is important to emphasize the 
+involvement of non-dopaminergic pathways as well.
+The strength of brain stimulation reward is indi­
+cated by the finding that starving rats provided with 
+brief daily access to food will forego eating to press 
+a lever for brain stimulation. The heedless pursuit of 
+an artificial goal to the detriment of a biological need 
+is one of many parallels between self-stimulation 
+and drug abuse. Indeed, drugs of abuse augment the 
+rewarding effects of activation of dopaminergic path­
+ways with brain stimulation (Figure 43–1C,D). Lower 
+frequencies of stimulating currents accompanied by 
+cocaine or nicotine administration—both of which 
+enhance dopaminergic neurotransmission through 
+different mechanisms—produce a rate of lever press­
+ing equivalent to that obtained during self-stimulation 
+at higher stimulating currents in the absence of these 
+drugs. These results indicate that cocaine and nicotine 
+amplify the effects of neuronal activation elicited by 
+microstimulation.
+Dopamine May Act as a Learning Signal
+An earlier view of the function of dopamine was that 
+it conveyed “hedonic signals” in the brain and that, in 
+humans, it was directly responsible for subjective pleas­
+ure. From this point of view, addiction would reflect 
+the habitual choice of short-term pleasure despite a 
+host of long-term life problems that emerge. In fact, 
+however, new research indicates that the hedonic prin­
+ciple cannot easily explain the persistence of drug use 
+by addicted persons as negative consequences mount.
+The effects of dopamine have proven to be far 
+more complex than was first thought. Dopamine can 
+be released by aversive as well as by rewarding stim­
+uli, and the short latency component of a dopamine 
+neuron’s response may not be related to the reward­
+ing or aversive qualities of a stimulus at all. Moreover, 
+rodents lacking dopamine—rats in which dopamine is 
+depleted by 6-hydroxydopamine and mice genetically 
+engineered so that they cannot produce dopamine—
+continue to exhibit hedonic responses to sucrose. 
+Dopamine delivery itself is not currently considered to 
+produce hedonic qualities. Instead, the degree to which a 
+particular sensory stimulus is rewarding is thought to be 
+processed by a broad network of brain areas, spanning 
+sensory cortices of different modalities, association cor­
+tex, prefrontal cortex (in particular, orbitofrontal regions), 
+and many subcortical areas such as the amygdala, hip­
+pocampus, nucleus accumbens, and ventral pallidum.
+Many of the brain areas whose activity is modu­
+lated by reward anticipation or receipt receive dopa­
+minergic input. What information do dopaminergic 
+neurons transmit to these brain areas? Wolfram Schultz 
+and his colleagues discovered that dopaminergic neu­
+rons often have a complex and changing pattern of 
+responses to rewards during learning. In one experi­
+ment, Schultz trained monkeys to expect juice at a 
+fixed interval after a visual or auditory cue. Before the 
+monkeys learned the predictive cues, the appearance 
+of the juice was unexpected and produced a transient 
+increase in firing above basal levels by ventral teg­
+mental area dopaminergic neurons. As the monkeys 
+learned that certain cues predict the juice, the timing 
+of the firing changed. The neurons no longer fired in 
+response to presentation of the juice—the reward—
+but earlier, in response to a predictive visual or audi­
+tory cue. If a cue was presented but the reward was 
+withheld, firing paused at the time the reward would 
+have been presented. In contrast, if a reward exceeded 
+expectation or was unexpected, because it appeared 
+without a prior cue, firing was enhanced (Figure 43–2).
+These observations suggest that dopamine release 
+in the forebrain serves not as a pleasure signal but as 
+a prediction error signal. A burst of dopamine would 
+signify a reward or reward-related stimulus that had 
+not been predicted; pauses would signify that the 
+predicted reward is less than expected or absent. If 
+a reward is just as expected based on environmental 
+cues, dopaminergic neurons would maintain their 
+tonic (baseline) firing rates. Alterations in dopamine 
+release are thus thought to modify future responses 
+to stimuli to maximize the likelihood of obtaining 
+rewards and to minimize fruitless pursuits. For natural 
+rewards, like the sweet juice consumed by the mon­
+keys in Schultz’s experiments, once the environmental 
+cues for a reward are learned, dopaminergic neuron 
+firing returns toward baseline levels. Schultz has inter­
+preted this to mean that as long as nothing changes in 
+the environment, there is nothing more to learn and 
+therefore no need to alter behavioral responses.
+Experiments using functional magnetic resonance 
+imaging in humans have provided further evidence 

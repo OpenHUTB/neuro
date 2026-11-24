@@ -1,0 +1,100 @@
+Chapter 27 / The Vestibular System    647
+linking vestibular nuclei response properties directly 
+to head direction or other spatially tuned cell types, 
+and no direct projections from the vestibular nuclei to 
+the brain areas thought to house these spatially tuned 
+neurons have been identified. Furthermore, vestibular 
+nuclei responses are inappropriate for driving these 
+spatially tuned cells, as these signals need to encom­
+pass the total head movement, rather than individual 
+components during active or passive head movement.
+It has long been recognized that proprioceptive 
+and motor efference cues should participate, together 
+with vestibular signals, to track head direction over 
+time. It has been proposed that internally generated 
+information from vestibular, proprioceptive, and 
+motor efference cues can be utilized to keep track of 
+changes in directional heading. More recent insights 
+have started to shed light on how each of these cues 
+contributes to the final self-motion estimate that can 
+be precisely predicted and quantitatively estimated 
+based on a Bayesian framework. Although as yet dif­
+ficult to define, quantitative internal models govern 
+the relationship of vestibular and other multisensory 
+self-motion cues for computing the spatial properties 
+of navigation circuit cells.
+Clinical Syndromes Elucidate Normal 
+Vestibular Function
+As we have seen, rotation excites hair cells in the semi­
+circular canal whose hair bundles are oriented in the 
+direction of motion and inhibits those in the canals ori­
+ented away from the motion direction. This imbalance 
+in vestibular signals is responsible for the compensa­
+tory eye movements and the sensation of rotation that 
+accompanies head movement. It can also originate 
+from disease of one labyrinth or vestibular nerve, 
+which results in a pattern of afferent vestibular sign­
+aling analogous to that stemming from rotation away 
+from the side of the lesion, that is, more discharge from 
+the intact side. There is accordingly a strong feeling of 
+spinning, called vertigo.
+Caloric Irrigation as a Vestibular Diagnostic Tool
+Nystagmus can be used as a diagnostic indicator of 
+vestibular system integrity. In patients complain­
+ing of dizziness or vertigo, the function of the ves­
+tibular labyrinth is typically assessed by a caloric test 
+(Figure 27–15). Either warm (44°C) or cold (30°C) 
+water is introduced into the external auditory canal. In 
+normal persons, warm water induces nystagmus that 
+beats toward the ear into which the water has been 
+introduced, whereas cold water induces nystagmus 
+that beats away from the ear into which the water has 
+been introduced. This relationship is encapsulated in 
+the mnemonic COWS: Cold water produces nystag­
+mus beating to the Opposite side; Warm water pro­
+duces nystagmus beating to the Same side. In normal 
+persons, the two ears give equal responses. If there is 
+a unilateral lesion in the vestibular pathway, however, 
+nystagmus will be induced and directed toward the 
+side opposite the lesion.
+The vertigo and nystagmus resulting from an 
+acute vestibular lesion typically subside over several 
+days, even if peripheral function does not recover. This 
+is because central compensatory mechanisms restore 
+the balance in vestibular signals in the brain stem, 
+even when peripheral input is permanently lost or 
+unbalanced.
+The loss of input from one labyrinth also means 
+that all vestibular reflexes must be driven by a single 
+labyrinth. For the VOR, this condition is quite effec­
+tive at low speeds because the intact labyrinth can be 
+both excited and inhibited. However, during rapid, 
+high-frequency rotations, inhibition is not sufficient, 
+such that the gain of the reflex is reduced when the 
+head rotates toward the lesioned side. This is the basis 
+of an important clinical test of canal function, the head-
+impulse test. In this test, the head is moved rapidly 
+one time along the axis of rotation of a single canal. If 
+there is a significant decrease in gain owing to canal 
+dysfunction, the movement of the eyes will lag behind 
+that of the head, and there will be a visible catch-up 
+saccade.
+Bilateral Vestibular Hypofunction Interferes With 
+Normal Vision
+Vestibular function is sometimes lost simultaneously 
+on both sides, for example, from ototoxicity owing to 
+aminoglycoside antibiotics such as gentamicin or can­
+cer treatment medications such as cisplatin. The symp­
+toms of bilateral vestibular hypofunction are different 
+from those of unilateral loss. First, vertigo is absent 
+because there is no imbalance in vestibular signals; 
+input is reduced equally from both sides. For the same 
+reason, there is no spontaneous nystagmus. In fact, 
+these patients may have no symptoms when they are 
+at rest and the head is still.
+In humans, receptor and nerve fiber loss due to 
+disease, trauma, or ototoxicity is permanent. How­
+ever, in other animal classes such as amphibians, rep­
+tiles, and birds, spontaneous regeneration does occur 
+over time. Although the differences in regeneration 
+between animal groups is not yet understood, recent 

@@ -1,0 +1,334 @@
+{
+ "unit_id": "ch21_s006",
+ "entries": [
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "Charles Gilbert",
+   "zh": "查尔斯吉尔伯特",
+   "abbrev": [],
+   "source_line": 1199
+  },
+  {
+   "en": "enhanced green fluorescent protein (eGFP)",
+   "zh": "增强型绿色荧光蛋白",
+   "abbrev": [
+    "eGFP"
+   ],
+   "source_line": 2141
+  },
+  {
+   "en": "green fluorescent protein (GFP)",
+   "zh": "绿色荧光蛋白",
+   "abbrev": [
+    "GFP"
+   ],
+   "source_line": 2840
+  },
+  {
+   "en": "lateral geniculate nucleus (LGN)",
+   "zh": "外侧膝状体核",
+   "abbrev": [
+    "LGN"
+   ],
+   "source_line": 3789
+  },
+  {
+   "en": "Projection interneuron",
+   "zh": "投射中间神经元",
+   "abbrev": [],
+   "source_line": 5757
+  },
+  {
+   "en": "Torsten Wiesel",
+   "zh": "托斯坦威泽尔",
+   "abbrev": [],
+   "source_line": 7280
+  },
+  {
+   "en": "V1",
+   "zh": "初级视觉皮层",
+   "abbrev": [],
+   "source_line": 7528
+  },
+  {
+   "en": "vasoactive intestinal peptide (VIP)",
+   "zh": "血管活性肠肽",
+   "abbrev": [
+    "VIP"
+   ],
+   "source_line": 7555
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "body tilt with respect to earth vertical or body-in-space (BS)",
+   "zh": "身体相对于地球垂直倾斜或身体在空间中倾斜",
+   "abbrev": [
+    "BS"
+   ],
+   "source_line": 848
+  },
+  {
+   "en": "commissural interneurons (CIN)",
+   "zh": "连合中间神经元",
+   "abbrev": [
+    "CIN"
+   ],
+   "source_line": 1338
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "GABA transporter (GAT)",
+   "zh": "-氨基丁酸转运蛋白",
+   "abbrev": [
+    "GAT"
+   ],
+   "source_line": 2589
+  },
+  {
+   "en": "GABAergic",
+   "zh": "-氨基丁酸能",
+   "abbrev": [],
+   "source_line": 2592
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "growth associated protein 43 (GAP-43)",
+   "zh": "神经生长相关蛋白-43",
+   "abbrev": [
+    "GAP-43"
+   ],
+   "source_line": 2858
+  },
+  {
+   "en": "lateral magnocellular nucleus of the anterior neostriatum (LMAN)",
+   "zh": "新纹状体前部大细胞核外侧部",
+   "abbrev": [
+    "LMAN"
+   ],
+   "source_line": 3813
+  },
+  {
+   "en": "medial geniculate nucleus (MGN)",
+   "zh": "内侧膝状体核",
+   "abbrev": [
+    "MGN"
+   ],
+   "source_line": 4210
+  },
+  {
+   "en": "movement-related neuron",
+   "zh": "运动相关神经元",
+   "abbrev": [],
+   "source_line": 4520
+  },
+  {
+   "en": "olfactory sensory neurons",
+   "zh": "嗅觉感受神经元",
+   "abbrev": [],
+   "source_line": 4947
+  },
+  {
+   "en": "primary somatosensory cortex (S-I, S1)",
+   "zh": "初级躯体感觉皮层",
+   "abbrev": [
+    "S-I, S1"
+   ],
+   "source_line": 5717
+  },
+  {
+   "en": "pyramidal neurons",
+   "zh": "锥体神经元",
+   "abbrev": [],
+   "source_line": 5898
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "Suppressor of cytokine signaling 3 (SOCS3)",
+   "zh": "细胞因子信号通路抑制因子3",
+   "abbrev": [
+    "SOCS3"
+   ],
+   "source_line": 6971
+  },
+  {
+   "en": "% tdTomato是tandem dimer Tomato的缩写，是Dr.Roger Tsien的实验室研发出的一种红色荧光蛋白。 % https://www.biomart.cn/webinars/list/2852.htm tdTomato",
+   "zh": "红色荧光蛋白",
+   "abbrev": [],
+   "source_line": 7069
+  },
+  {
+   "en": "V2",
+   "zh": "二级视觉皮层",
+   "abbrev": [],
+   "source_line": 7531
+  },
+  {
+   "en": "V3",
+   "zh": "三级视觉皮层",
+   "abbrev": [],
+   "source_line": 7534
+  },
+  {
+   "en": "V4",
+   "zh": "四级视觉皮层",
+   "abbrev": [],
+   "source_line": 7537
+  },
+  {
+   "en": "visual receptive field (vRF)",
+   "zh": "视觉感受野",
+   "abbrev": [
+    "vRF"
+   ],
+   "source_line": 7731
+  },
+  {
+   "en": "visuomovement neuron",
+   "zh": "视觉运动神经元",
+   "abbrev": [],
+   "source_line": 7734
+  },
+  {
+   "en": "-aminobutyric acid (GABA)",
+   "zh": "-氨基丁酸",
+   "abbrev": [
+    "GABA"
+   ],
+   "source_line": 73
+  },
+  {
+   "en": "GABAB",
+   "zh": "-氨基丁酸B型",
+   "abbrev": [],
+   "source_line": 76
+  },
+  {
+   "en": "a disintegrin and metalloproteinase (ADAM)",
+   "zh": "一种去整合蛋白和金属蛋白酶",
+   "abbrev": [
+    "ADAM"
+   ],
+   "source_line": 79
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "angle of the foot in space",
+   "zh": "脚在空间中的角度",
+   "abbrev": [],
+   "source_line": 456
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

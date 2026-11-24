@@ -1,0 +1,105 @@
+1368    Part VIII / Learning, Memory, Language and Cognition
+glutamate receptors in the postsynaptic mem­
+brane or an increase in presynaptic glutamate 
+release, depending on the type of synapse and 
+intensity of tetanic stimulation.
+  5.  LTP has both early and late phases. Early LTP 
+depends on covalent modifications, whereas late 
+LTP depends on new protein synthesis, gene tran­
+scription, and growth of new synaptic connections.
+  6.  Pharmacological and genetic manipulations that 
+disrupt LTP often lead to an impairment of long-
+term memory, indicating that LTP may provide 
+an important cellular mechanism for memory 
+storage.
+  7.  Memories are stored by cell assemblies. LTP may 
+be required for forming event-specific assem­
+blies. Recall of memory may reflect reactivation 
+of the same assemblies that were active during 
+the original event.
+  8.  The hippocampus encodes both spatial and 
+nonspatial signals. Many hippocampal neu­
+rons act as place cells, firing action potentials 
+when an animal visits a particular location in 
+its environment.
+  9.  The entorhinal cortex, the area of the cortex that 
+provides most of the input to hippocampus, also 
+encodes both nonspatial and spatial information. 
+The medial portion of entorhinal cortex contains 
+neurons, called grid cells, that fire when an animal 
+crosses the vertices of a hexagonal grid-like lat­
+tice of spatial locales. Grid cells are organized into 
+semi-independent semi-topographically organ­
+ized modules with distinct grid frequencies. The 
+entorhinal map also contains border cells, object-
+vector cells, head direction cells, and speed cells.
+10.  Within a grid-cell module, pairs of grid cells 
+maintain firing relationships rigidly across envi­
+ronments and experiences, suggesting that grid 
+cells form a universal map that is expressed simi­
+larly in all environments. In contrast, place cells 
+in the hippocampus form maps that are plastic 
+as they are completely uncorrelated between 
+environments.
+11.  Neuropsychiatric disorders such as Alzheimer 
+disease and schizophrenia have been associated 
+with deficits in hippocampal and entorhinal syn­
+aptic function, place-cell properties, and learning 
+and memory. Treatments aimed at restoring such 
+function may yield new therapeutic approaches 
+to disease.
+12.  Despite 
+their 
+clear 
+differences, 
+implicit 
+(Chapter 53) and explicit memory storage rely 
+on a common logic. Both activity-dependent 
+presynaptic facilitation for storing implicit 
+memory and associative long-term potentiation 
+for storing explicit memory rely on the asso­
+ciative properties of specific proteins: Adenylyl 
+cyclase activation in implicit memory requires 
+neurotransmitter plus intracellular Ca2+, whereas 
+NMDA receptor activation in explicit memory 
+requires glutamate plus postsynaptic depolari­
+zation. Such similarities indicate the fundamen­
+tal importance of associative learning rules for 
+memory storage.
+ Edvard I. Moser
+  May-Britt Moser 
+ Steven A. Siegelbaum 
+Selected Reading
+Basu J, Siegelbaum SA. 2015. The corticohippocampal circuit, 
+synaptic plasticity, and memory. Cold Spring Harb Per­
+spect Biol 7:a021733.
+Bliss TV, Collingridge GL. 2013. Expression of NMDA recep­
+tor-dependent LTP in the hippocampus: bridging the 
+divide. Mol Brain 6:5.
+Frey U, Morris RG. 1991. Synaptic tagging and long-term 
+potentiation. Nature 385:533–536.
+Hafting T, Fyhn M, Molden S, Moser M-B, Moser EI. 2005. 
+Microstructure of a spatial map in the entorhinal cortex. 
+Nature 436:801–806.
+Kessels HW, Malinow R. 2009. Synaptic AMPA receptor plas­
+ticity and behavior. Neuron 61:340–350.
+Martin SJ, Grimwood PD, Morris RG. 2000. Synaptic plastic­
+ity and memory: an evaluation of the hypothesis. Annu 
+Rev Neurosci 23:649–711.
+Nicoll RA. 2017. A brief history of long-term potentiation. 
+Neuron 93:281–290.
+Rowland DC, Roudi Y, Moser MB, Moser EI. 2016. Ten years 
+of grid cells. Annu Rev Neurosci 39:19–40.
+Taube JS. 2007. The head direction signal: origins, and sensory-
+motor integration. Annu Rev Neurosci 30:181–207.
+Tonegawa S, Pignatelli M, Roy DS, Ryan TJ. 2015. Memory 
+engram storage and retrieval. Curr Opin Neurobiol 35: 
+101–109.
+References
+Abel T, Nguyen PV, Barad M, Deuel TAS, Kandel ER, Bourtch­
+ouladze R. 1997. Genetic demonstration of a role for PKA 
+in the late phase of LTP and in hippocampal based long-
+term memory. Cell 88:615–626.
+Alme CB, Miao C, Jezek K, Treves A, Moser EI, Moser M-B. 
+2014. Place cells in the hippocampus: eleven maps for 
+eleven rooms. Proc Natl Acad Sci U S A 111:18428–18435.

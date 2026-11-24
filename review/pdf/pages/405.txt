@@ -1,0 +1,118 @@
+360    Part III / Synaptic Transmission
+Table 16–1  Small-Molecule Neurotransmitter Substances 
+and Their Precursors
+Transmitter
+Precursor
+Acetylcholine
+Choline
+Biogenic amines
+  Dopamine
+  Norepinephrine
+  Epinephrine
+  Octopamine
+  Serotonin
+  Histamine
+  Melatonin
+Tyrosine
+Tyrosine via dopamine
+Tyrosine via norepinephrine
+Tyrosine via tyramine
+Tryptophan
+Histidine
+Tryptophan via serotonin
+Amino acids
+  Aspartate
+  γ-Aminobutyric acid
+  Glutamate
+  Glycine
+Oxaloacetate
+Glutamine
+Glutamine
+Serine
+Adenosine triphosphate 
+(ATP)
+Adenosine diphosphate 
+(ADP)
+Adenosine
+ATP
+Endocannabinoids
+Phospholipids
+Nitric oxide
+Arginine
+can contain both small-molecule transmitters and neu­
+ropeptides and do not undergo local recycling follow­
+ing full fusion with the plasma membrane.
+Both types of vesicles are found in most neurons 
+but in different proportions. Small synaptic vesicles 
+are characteristic of neurons that use ACh, glutamate, 
+γ-aminobutyric acid (GABA), and glycine as transmit­
+ters, whereas neurons that use catecholamines and ser­
+otonin as transmitters often have both small and large 
+dense-core vesicles. The adrenal medulla—the tissue 
+in which most discoveries on secretion were made and 
+still widely used as a model for studying exocytosis—
+contains only large dense-core vesicles that contain 
+both catecholamines and neuroactive peptides.
+Only a Few Small-Molecule Substances 
+Act as Transmitters
+A relatively small number of low-molecular-weight 
+substances are generally accepted as neurotransmit­
+ters. These include ACh, the excitatory amino acid glu­
+tamate, the inhibitory amino acids GABA and glycine, 
+amine containing amino acid derivatives, and adenosine 
+triphosphate (ATP) and its metabolites (Table 16–1). A 
+small set of small molecules, such as the gas nitric oxide 
+lipid metabolites are not released from vesicles and tend 
+to break all of the classical rules (Chapter 14).
+The amine messengers share many biochemical sim­
+ilarities. All are charged small molecules that are formed 
+in relatively short biosynthetic pathways and synthe­
+sized either from essential amino acids or from precur­
+sors derived from the major carbohydrate substrates 
+of intermediary metabolism. Like other pathways of 
+intermediary metabolism, synthesis of these neurotrans­
+mitters is catalyzed by enzymes that, with the notable 
+exception of dopamine β-hydroxylase, are cytosolic. 
+ATP, which originates in mitochondria, is abundantly 
+present throughout the cell.
+As in any biosynthetic pathway, the overall syn­
+thesis of amine transmitters typically is regulated at 
+one rate-limiting enzymatic reaction. The rate-limiting 
+step often is characteristic of one type of neuron and 
+usually is absent in other types of mature neurons. The 
+classical small-molecule neurotransmitters released 
+from a particular neuron are thus determined by their 
+presence in the cytosol due to synthesis and reuptake 
+and to the selectivity of the vesicular transporter.
+Acetylcholine
+Acetylcholine is the only low-molecular-weight amin­
+ergic transmitter substance that is not an amino acid or 
+derived directly from one. The biosynthetic pathway 
+for ACh has only one enzymatic reaction, catalyzed by 
+choline acetyltransferase (step 1 below):
+(1)
+Acetyl CoA + choline
+Acetylcholine
+CH3
+CH2
+C
+O
+CH2
+(CH3)3 + CoA
++
+N
+O
+This transferase is the characteristic and limiting 
+enzyme in ACh biosynthesis. Nervous tissue cannot 
+synthesize choline, which is derived from the diet and 
+delivered to neurons through the bloodstream. The 
+co-substrate, acetyl coenzyme A (acetyl CoA), partici­
+pates in many general metabolic pathways and is not 
+restricted to cholinergic neurons.
+Acetylcholine is released at all vertebrate neu­
+romuscular junctions by spinal motor neurons 
+(Chapter 12). In the autonomic nervous system, it is the
+transmitter released by all preganglionic neurons and by 
+parasympathetic postganglionic neurons (Chapter 41). 
+Cholinergic neurons form synapses throughout the 
+brain; those in the nucleus basalis have particularly 

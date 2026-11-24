@@ -1,0 +1,104 @@
+Chapter 44 / Sleep and Wakefulness    1085
+monoaminergic cell groups impair the ability to stay 
+awake under adverse conditions, such lesions have lit­
+tle lasting effect on the amount or timing of wake or 
+sleep.
+Lesions of the orexinergic neurons in the lateral 
+hypothalamus cause narcolepsy, a condition in which 
+sleep–wake states are present in normal amounts but 
+are unstable, as discussed later. In fact, of all of the mon­
+oaminergic cell groups that are thought to contribute to 
+arousal, only lesions of the dopaminergic neurons near 
+the dorsal raphe nucleus cause small but long-lasting 
+reductions in arousal, resulting in about a 20% increase 
+in total sleep time. Interestingly, the ability of drugs 
+such as amphetamine or modafinil to promote wakeful­
+ness appears to depend upon their ability to block dopa­
+mine reuptake, as mice with deletions of the dopamine 
+transporter do not respond to these drugs.
+Because lesions of the ascending monoaminer­
+gic and orexinergic pathways have little if any effect 
+on the total amount of wakefulness, recent work has 
+emphasized the role of glutamatergic, cholinergic, 
+and GABAergic neurons in maintaining wakefulness. 
+Lesions of glutamatergic neurons in the dorsolateral 
+rostral pons, including the parabrachial nucleus and 
+adjacent pedunculopontine tegmental nucleus, cause 
+a comatose state from which the animals cannot be 
+awakened. Lesions confined to the thalamus impair 
+the content of consciousness but have relatively little 
+effect on wake–sleep cycles. On the other hand, lesions 
+of the posterior lateral hypothalamus cause profound 
+sleepiness, which cannot be accounted for by dam­
+age to the orexinergic or histaminergic neurons in this 
+region. Glutamatergic neurons in the supramammil­
+lary region, which activate the cortex, and GABAergic 
+neurons in the lateral hypothalamus that inhibit sleep-
+promoting circuits, may account for this arousal effect. 
+Finally, large bilateral lesions of the basal forebrain 
+also can produce coma, similar to lesions of the dorso­
+lateral pons. Optogenetic or chemogenetic activation 
+of cholinergic, GABAergic, or glutamatergic neurons 
+in the basal forebrain indicates that neurons of all three 
+types may produce arousal.
+Thus, the current view of the ascending arousal 
+system is that the crucial components are glutamater­
+gic neurons in the dorsolateral pons, supramammil­
+lary hypothalamus, and basal forebrain; cholinergic 
+neurons in the dorsolateral pons and basal forebrain; 
+and GABAergic neurons in the lateral hypothala­
+mus and basal forebrain. These are likely to be aug­
+mented by modulatory pathways containing orexin 
+and monoamines, needed to allow full and sustained 
+wakefulness particularly under adverse conditions 
+(Figure 44–3).
+Damage to the Ascending Arousal System 
+Causes Coma
+Consciousness depends upon the activity of the cer­
+ebral hemispheres during the awake state. Hence, loss 
+of consciousness occurs when there is injury to the 
+ascending arousal system or to both cerebral hemi­
+spheres, or there is a severe metabolic derangement 
+(eg, low blood sugar, inadequate oxygenation, various 
+forms of drug intoxication) that affects both the arousal 
+system and its cortical targets. A patient who cannot 
+be awakened, even by vigorous stimulation, is said to 
+be in a coma. Those who can be partially awakened by 
+such stimuli are said to be stuporous or obtunded.
+The clinical approach to a comatose or obtunded 
+patient is first to determine if there is injury to the 
+ascending arousal system. Because of the proximity of 
+the arousal pathways to those that control eye move­
+ment and pupillary responses, as well as respiration 
+and some motor responses (Chapter 40), clinicians 
+examine these brain stem functions carefully. If these 
+functions are intact, it is likely that the problem is due 
+to a metabolic condition, which can be assessed by var­
+ious blood and spinal fluid tests. In addition, a com­
+puted tomographic (CT) scan of the brain is needed to 
+look for pathology affecting both cerebral hemispheres 
+(eg, a large tumor or blood clot).
+Circuits Composed of Mutually Inhibitory Neurons 
+Control Transitions From Wake to Sleep and From 
+Non-REM to REM Sleep
+In contrast to coma, sleep is a temporary, reversible loss 
+of consciousness produced by specific brain circuitry 
+that inhibits the ascending arousal system. Neurons in 
+the ventrolateral preoptic nucleus contain the inhibi­
+tory neurotransmitters GABA and galanin and project 
+extensively to most parts of the ascending arousal sys­
+tem. These preoptic neurons fire slowest during wake­
+fulness, increase their firing as animals fall asleep, and 
+fire fastest during deep sleep after a period of sleep 
+deprivation.
+Similarly, GABAergic neurons in the nearby 
+median preoptic nucleus also promote sleep and pro­
+ject to some components of the arousal system. Lesions 
+of these preoptic neurons result in fragmented sleep 
+and cause animals to lose as much as half of their total 
+sleep. Of clinical relevance, elderly people often have 
+fragmented sleep, and those with the most fragmented 
+sleep show the greatest loss of the sleep-promoting 
+ventrolateral preoptic galanin neurons in postmortem 
+examination. In addition, a population of GABAergic 
+neurons in the parafacial zone, a region near the facial 

@@ -1,0 +1,338 @@
+{
+ "unit_id": "ch17_s003",
+ "entries": [
+  {
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "zh": "功能性核磁共振成像",
+   "abbrev": [
+    "fMRI"
+   ],
+   "source_line": 2550
+  },
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "Maurizio Corbetta",
+   "zh": "毛里齐奥科尔贝塔",
+   "abbrev": [],
+   "source_line": 4155
+  },
+  {
+   "en": "perisylvian language area (PSL)",
+   "zh": "外侧裂周语言区",
+   "abbrev": [
+    "PSL"
+   ],
+   "source_line": 5344
+  },
+  {
+   "en": "primary somatosensory cortex (S-I, S1)",
+   "zh": "初级躯体感觉皮层",
+   "abbrev": [
+    "S-I, S1"
+   ],
+   "source_line": 5717
+  },
+  {
+   "en": "retrosplenial complex (RSC)",
+   "zh": "压后皮层复合体",
+   "abbrev": [
+    "RSC"
+   ],
+   "source_line": 6091
+  },
+  {
+   "en": "Boold Oxygen-Level Dependent (BOLD)",
+   "zh": "血氧水平依赖",
+   "abbrev": [
+    "BOLD"
+   ],
+   "source_line": 860
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "compound nerve action potential",
+   "zh": "复合神经动作电位",
+   "abbrev": [],
+   "source_line": 1376
+  },
+  {
+   "en": "Excitatory PostSynaptic Potential (EPSP)",
+   "zh": "兴奋性突触后电位",
+   "abbrev": [
+    "EPSP"
+   ],
+   "source_line": 2234
+  },
+  {
+   "en": "field excitatory postsynaptic potential (fEPSP)",
+   "zh": "兴奋性突触后电位场",
+   "abbrev": [
+    "fEPSP"
+   ],
+   "source_line": 2372
+  },
+  {
+   "en": "functional connectivity",
+   "zh": "功能连接 functional electrical stimulation (FES) && 功能性电刺激",
+   "abbrev": [],
+   "source_line": 2547
+  },
+  {
+   "en": "inhibitory postsynaptic potential (IPSP)",
+   "zh": "抑制性突触后电位",
+   "abbrev": [
+    "IPSP"
+   ],
+   "source_line": 3290
+  },
+  {
+   "en": "lateral intraparietal area, ventral portion (LIPv)",
+   "zh": "侧顶叶腹侧部",
+   "abbrev": [
+    "LIPv"
+   ],
+   "source_line": 3804
+  },
+  {
+   "en": "Marc Jeannerod",
+   "zh": "马库斯赖希勒",
+   "abbrev": [],
+   "source_line": 4116
+  },
+  {
+   "en": "miniature Excitatory PostSynaptic Potential (mEPSP)",
+   "zh": "微兴奋性突触后电位",
+   "abbrev": [
+    "mEPSP"
+   ],
+   "source_line": 4424
+  },
+  {
+   "en": "Projection interneuron",
+   "zh": "投射中间神经元",
+   "abbrev": [],
+   "source_line": 5757
+  },
+  {
+   "en": "secondary somatosensory cortex (S-II, S2)",
+   "zh": "次级躯体感觉皮层",
+   "abbrev": [
+    "S-II, S2"
+   ],
+   "source_line": 6398
+  },
+  {
+   "en": "somatic motor system",
+   "zh": "躯体运动系统",
+   "abbrev": [],
+   "source_line": 6663
+  },
+  {
+   "en": "superior frontal language area (SFL)",
+   "zh": "额上回语言区",
+   "abbrev": [
+    "SFL"
+   ],
+   "source_line": 6931
+  },
+  {
+   "en": "V1",
+   "zh": "初级视觉皮层",
+   "abbrev": [],
+   "source_line": 7528
+  },
+  {
+   "en": "ventrolateral component of the ventromedial hypothalamus (VMHvl)",
+   "zh": "下丘脑腹内侧的腹外侧部分",
+   "abbrev": [
+    "VMHvl"
+   ],
+   "source_line": 7619
+  },
+  {
+   "en": "ventrolateral preoptic neuron",
+   "zh": "腹外侧视前神经元",
+   "abbrev": [],
+   "source_line": 7631
+  },
+  {
+   "en": "central autonomic network",
+   "zh": "中枢自主神经网络",
+   "abbrev": [],
+   "source_line": 1071
+  },
+  {
+   "en": "central neuron",
+   "zh": "中枢神经元",
+   "abbrev": [],
+   "source_line": 1089
+  },
+  {
+   "en": "central visual pathway",
+   "zh": "中枢视觉通路",
+   "abbrev": [],
+   "source_line": 1098
+  },
+  {
+   "en": "commissural interneurons (CIN)",
+   "zh": "连合中间神经元",
+   "abbrev": [
+    "CIN"
+   ],
+   "source_line": 1338
+  },
+  {
+   "en": "compound action potentials",
+   "zh": "复合动作电位",
+   "abbrev": [],
+   "source_line": 1370
+  },
+  {
+   "en": "compound muscle action potential (CMAP)",
+   "zh": "复合肌肉动作电位",
+   "abbrev": [
+    "CMAP"
+   ],
+   "source_line": 1373
+  },
+  {
+   "en": "excitatory postsynaptic currents (EPSCs)",
+   "zh": "兴奋性突触后电流",
+   "abbrev": [
+    "EPSCs"
+   ],
+   "source_line": 2231
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "Horace Barlow",
+   "zh": "霍勒斯巴洛",
+   "abbrev": [],
+   "source_line": 3106
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "long-range projection neuron",
+   "zh": "长程投射神经元",
+   "abbrev": [],
+   "source_line": 3981
+  },
+  {
+   "en": "movement-related neuron",
+   "zh": "运动相关神经元",
+   "abbrev": [],
+   "source_line": 4520
+  },
+  {
+   "en": "olfactory sensory neurons",
+   "zh": "嗅觉感受神经元",
+   "abbrev": [],
+   "source_line": 4947
+  },
+  {
+   "en": "parietal ventral cortex (PV)",
+   "zh": "顶叶腹侧皮层",
+   "abbrev": [
+    "PV"
+   ],
+   "source_line": 5183
+  },
+  {
+   "en": "primary auditory cortex (A1)",
+   "zh": "初级听觉皮层",
+   "abbrev": [
+    "A1"
+   ],
+   "source_line": 5837
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

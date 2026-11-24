@@ -1,0 +1,82 @@
+Chapter 10 / Propagated Signaling: The Action Potential    215
+B. Voltage clamp of a neuronal cell body using the whole-
+cell mode of a patch-clamp amplifier. The patch pipette is 
+sealed onto the cell and the membrane under the pipette 
+is ruptured, providing electrical continuity between the 
+inside of the cell and the pipette. An electrode in the 
+pipette controls Vm, with an amplifier providing current (I ) 
+through a feedback resistor (Rf) to clamp the electrode 
+(and therefore the pipette solution and the inside of 
+the cell) to the command voltage (Vc), which is applied to 
+the other amplifier input. The voltage on the output of the 
+amplifier (Vo) is proportional to current flowing through the 
+electrode and through the membrane.
+develops because Na+ ions are driven through these 
+channels by their electrochemical driving force. This 
+Na+ influx would normally depolarize the membrane by 
+increasing the positive charge on the inside of the mem­
+brane and reducing the positive charge on the outside.
+The voltage clamp intervenes in this process by 
+simultaneously withdrawing positive charges from the 
+cell and depositing them in the external solution. By 
+generating a current that is equal and opposite to the 
+ionic current through the membrane, the voltage-clamp 
+circuit automatically prevents the ionic current from 
+changing the membrane potential from the commanded 
+value. As a result, the net amount of charge separated by 
+the membrane does not change, and therefore, no sig­
+nificant change in Vm occurs.
+The voltage clamp is a negative feedback system, 
+a type of system in which the value of the output of the 
+system (Vm in this case) is fed back as the input to the 
+system and compared to a reference value (the com­
+mand signal). Any difference between the command 
+signal and the output signal activates a “controller” 
+(the feedback amplifier in this case) that automatically 
+reduces the difference. Thus, the actual membrane 
+potential automatically and precisely follows the com­
+mand potential.
+For example, assume that an inward Na+ current 
+through the voltage-gated Na+ channels ordinarily 
+causes the membrane potential to become more positive 
+than the command potential. The input to the feedback 
+amplifier is equal to (Vcommand – Vm). The amplifier gener­
+ates an output voltage equal to this error signal multi­
+plied by the gain of the amplifier. Thus, both the input 
+and the resulting output voltage at the feedback ampli­
+fier will be negative.
+This negative output voltage will make the inter­
+nal current electrode negative, withdrawing net positive 
+charge from the cell through the voltage-clamp circuit. 
+As the current flows around the circuit, an equal amount 
+of net positive charge will be deposited into the external 
+solution through the other current electrode.
+Today, most voltage-clamp experiments use a patch-
+clamp amplifier. The patch-clamp technique uses a feed­
+back amplifier to control the voltage in a saline-filled 
+micropipette and measures the current flowing through 
+a patch of membrane to which the pipette is sealed. This 
+allows the functional properties of single ion channels to 
+be analyzed (see Box 8–1 and Figure 10–9).
+If the pipette is sealed onto a cell and the patch 
+under the membrane is ruptured by a pulse of suction, 
+the result is a “whole-cell patch clamp” recording in 
+which the intracellular voltage of the cell is controlled 
+by the patch-clamp amplifier and the current flowing 
+through the entire cell membrane is measured (Figure 
+10–2B). Whole-cell patch clamp recording allows voltage-
+clamp measurements in small cell bodies of neurons and 
+is widely used to study the electrophysiological proper­
+ties of neurons in cell culture, in brain slice preparations, 
+and, recently, in vivo.
+Cell
+Patch
+pipette
+Ampliﬁer
+Rf
+Vo
+Vc
+Iout
+I
+B
++–

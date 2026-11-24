@@ -1,0 +1,353 @@
+{
+ "unit_id": "ch45_s005_ss002",
+ "entries": [
+  {
+   "en": "wingless-type MMTV integration site family, member 1 (Wnt1)",
+   "zh": "无翅型乳腺瘤病毒整合位点家族成员1",
+   "abbrev": [
+    "Wnt1"
+   ],
+   "source_line": 7878
+  },
+  {
+   "en": "% 得名于Wg (wingless) 与Int % wingless-type MMTV integration site family, member 1 wingless-type MMTV integration site family (Wnt)",
+   "zh": "无翅型乳腺瘤病毒整合位点家族",
+   "abbrev": [
+    "wingless",
+    "Wnt"
+   ],
+   "source_line": 7875
+  },
+  {
+   "en": "Ephrin type-B receptor 6 (EphB6)",
+   "zh": "酪氨酸蛋白激酶受体B6",
+   "abbrev": [
+    "EphB6"
+   ],
+   "source_line": 2156
+  },
+  {
+   "en": "homeodomain protein",
+   "zh": "同源异型结构域蛋白",
+   "abbrev": [],
+   "source_line": 3091
+  },
+  {
+   "en": "Janus kinase-signal transducer and activator of transcription (JAK/STAT)",
+   "zh": "两面神激酶-信号转导和转录激活因子",
+   "abbrev": [
+    "JAK/STAT"
+   ],
+   "source_line": 3517
+  },
+  {
+   "en": "muscle-specific trk-related receptor with a kringle domain(MuSK)",
+   "zh": "跨膜受体蛋白酪氨酸激酶",
+   "abbrev": [
+    "MuSK"
+   ],
+   "source_line": 4550
+  },
+  {
+   "en": "Suppressor of cytokine signaling 3 (SOCS3)",
+   "zh": "细胞因子信号通路抑制因子3",
+   "abbrev": [
+    "SOCS3"
+   ],
+   "source_line": 6971
+  },
+  {
+   "en": "Hox genes",
+   "zh": "同源异型基因",
+   "abbrev": [],
+   "source_line": 3139
+  },
+  {
+   "en": "Hox protein (HOX protein)",
+   "zh": "同源异型蛋白",
+   "abbrev": [
+    "HOX protein"
+   ],
+   "source_line": 3142
+  },
+  {
+   "en": "lateral motor columns (LMC)",
+   "zh": "外侧运动柱",
+   "abbrev": [
+    "LMC"
+   ],
+   "source_line": 3816
+  },
+  {
+   "en": "mitogen-activated/ERK kinase (MEK)",
+   "zh": "有丝分裂原活化/细胞外信号调节激酶",
+   "abbrev": [
+    "MEK"
+   ],
+   "source_line": 4439
+  },
+  {
+   "en": "PTEN-induced putative kinase 1 (PINK1)",
+   "zh": "蛋白酪氨酸磷酸酶基因诱导假定激酶1",
+   "abbrev": [
+    "PINK1"
+   ],
+   "source_line": 5570
+  },
+  {
+   "en": "Receptor tyrosine kinase",
+   "zh": "受体酪氨酸激酶",
+   "abbrev": [],
+   "source_line": 6000
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "aristaless related homeobox (ARX)",
+   "zh": "Aristaless相关同源异型盒基因",
+   "abbrev": [
+    "ARX"
+   ],
+   "source_line": 585
+  },
+  {
+   "en": "% 昼夜节律转录因子 BMAL1",
+   "zh": "脑和肌肉芳烃受体核转位蛋白1",
+   "abbrev": [],
+   "source_line": 839
+  },
+  {
+   "en": "extracellular signal-regulated kinase",
+   "zh": "细胞外信号调节激酶",
+   "abbrev": [],
+   "source_line": 2276
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "left flexor motor neurons (lFmn)",
+   "zh": "左屈肌运动神经元",
+   "abbrev": [
+    "lFmn"
+   ],
+   "source_line": 3879
+  },
+  {
+   "en": "medial division of the posteromedial bed nucleus of the stria terminalis (BNSTmpm)",
+   "zh": "终纹床核后侧的内侧分裂",
+   "abbrev": [
+    "BNSTmpm"
+   ],
+   "source_line": 4198
+  },
+  {
+   "en": "mesenchymal cell",
+   "zh": "间充质细胞",
+   "abbrev": [],
+   "source_line": 4328
+  },
+  {
+   "en": "motor neurons (MN)",
+   "zh": "运动神经元",
+   "abbrev": [
+    "MN"
+   ],
+   "source_line": 4496
+  },
+  {
+   "en": "motor neuron pool",
+   "zh": "运动神经元池",
+   "abbrev": [],
+   "source_line": 4499
+  },
+  {
+   "en": "Phosphatase and tensin homolog (PTEN)",
+   "zh": "蛋白酪氨酸磷酸酶基因",
+   "abbrev": [
+    "PTEN"
+   ],
+   "source_line": 5407
+  },
+  {
+   "en": "Preganglionic autonomic motor neurons (PGC)",
+   "zh": "节前自主运动神经元",
+   "abbrev": [
+    "PGC"
+   ],
+   "source_line": 5676
+  },
+  {
+   "en": "right flexor motor neurons (rFmn)",
+   "zh": "右屈肌运动神经元",
+   "abbrev": [
+    "rFmn"
+   ],
+   "source_line": 6166
+  },
+  {
+   "en": "survival motor neuron (SMN)",
+   "zh": "运动神经元生存",
+   "abbrev": [
+    "SMN"
+   ],
+   "source_line": 6977
+  },
+  {
+   "en": "tyrosine kinase (Trk)",
+   "zh": "酪氨酸激酶",
+   "abbrev": [
+    "Trk"
+   ],
+   "source_line": 7400
+  },
+  {
+   "en": "tyrosine kinases (trk)",
+   "zh": "酪氨酸激酶",
+   "abbrev": [
+    "trk"
+   ],
+   "source_line": 7473
+  },
+  {
+   "en": "ventral spinocerebellar tract (VSCT)",
+   "zh": "腹侧脊髓小脑束神经元",
+   "abbrev": [
+    "VSCT"
+   ],
+   "source_line": 7606
+  },
+  {
+   "en": "ventrolateral component of the ventromedial hypothalamus (VMHvl)",
+   "zh": "下丘脑腹内侧的腹外侧部分",
+   "abbrev": [
+    "VMHvl"
+   ],
+   "source_line": 7619
+  },
+  {
+   "en": "visuomovement neuron",
+   "zh": "视觉运动神经元",
+   "abbrev": [],
+   "source_line": 7734
+  },
+  {
+   "en": "a disintegrin and metalloproteinase (ADAM)",
+   "zh": "一种去整合蛋白和金属蛋白酶",
+   "abbrev": [
+    "ADAM"
+   ],
+   "source_line": 79
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "apoptosis activating factor-1 (Apaf-1)",
+   "zh": "凋亡蛋白酶激活因子1",
+   "abbrev": [
+    "Apaf-1"
+   ],
+   "source_line": 554
+  },
+  {
+   "en": "bone morphogenetic protein receptors (BMPR)",
+   "zh": "骨形态发生蛋白受体",
+   "abbrev": [
+    "BMPR"
+   ],
+   "source_line": 854
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

@@ -1,0 +1,84 @@
+Chapter 32 / Sensory-Motor Integration in the Spinal Cord    771
+Golgi tendon organs are slender encapsulated struc­
+tures approximately 1 mm long and 0.1 mm in diameter 
+located at the junction between skeletal muscle fibers 
+and tendon. Each capsule encloses several braided col­
+lagen fibers connected in series to a group of muscle 
+fibers.
+Each tendon organ is innervated by a single Ib axon 
+that branches into many fine endings inside the capsule; 
+these endings become intertwined with the collagen fas­
+cicles (Figure 32–7A).
+Stretching of the tendon organ straightens the col­
+lagen fibers, thus compressing the Ib nerve endings and 
+causing them to fire. Because the nerve endings are so 
+closely associated with the collagen fibers, even very small 
+stretches of the tendons can compress the nerve endings.
+Whereas muscle spindles are most sensitive to 
+changes in length of a muscle, tendon organs are most 
+sensitive to changes in muscle tension. Contraction of 
+the muscle fibers connected to the collagen fiber bundle 
+containing the receptor is a particularly potent stimulus 
+to a tendon organ. The tendon organs are thus readily 
+activated during normal movements. This has been 
+demonstrated by recordings from single Ib axons in 
+humans making voluntary finger movements and in 
+cats walking normally.
+Studies in anesthetized animal preparations have 
+shown that the average level of activity in the popula­
+tion of tendon organs in a muscle is a good index of the 
+total force in a contracting muscle (Figure 32–7B). This 
+close agreement between firing frequency, and force is 
+consistent with the view that the tendon organs continu­
+ously measure the force in a contracting muscle.
+Box 32–4  Golgi Tendon Organs
+Figure 32–7A  When the Golgi tendon organ is stretched 
+(usually because of contraction of the muscle), the Ib 
+afferent axon is compressed by collagen fibers (see 
+enlargement) and its rate of firing increases.  (Adapted, 
+with permission, from Schmidt 1983; inset adapted, with per­
+mission, from Swett and Schoultz 1975.)
+Figure 32–7B  The discharge rate of a population of 
+Golgi tendon organs signals the force in a muscle. 
+Linear regression lines show the relationship between 
+discharge rate and force for Golgi tendon organs of the 
+soleus muscle of the cat. (Adapted, with permission, from 
+Crago, Houk, and Rymer 1982.)
+Muscle
+ﬁbers
+Ib afferent
+axon
+Ib axon
+Collagen ﬁber
+A
+Capsule
+Tendon
+250 µm
+0
+5
+10
+Force (N)
+15
+25
+Discharge rate (ips)
+150
+100
+50
+20
+B
+excites motor neurons that innervate flexor muscles of 
+the stimulated limb, whereas another inhibits motor 
+neurons that innervate the limb’s extensor muscles 
+(Figure 32–1B). This reflex can produce an opposite 
+effect in the contralateral limb, that is, excitation of 
+extensor motor neurons and inhibition of flexor motor 
+neurons. This crossed-extension reflex serves to enhance 
+postural support during withdrawal of a foot from a 
+painful stimulus. Activation of the extensor muscles in 
+the opposite leg counteracts the increased load caused 
+by lifting the stimulated limb. Thus, flexion-withdrawal 
+is a complete, albeit simple, motor act.
+Although flexion reflexes are relatively stereo­
+typed, both the spatial extent and the force of muscle 
+contraction depend on stimulus intensity. Touching 
+a stove that is slightly hot may produce moderately 

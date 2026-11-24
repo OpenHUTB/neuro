@@ -1,0 +1,98 @@
+Chapter 46 / Differentiation and Survival of Nerve Cells    1151
+Figure 46–19  Neurons and other cells express a conserved 
+death program. Different cellular insults trigger a genetic cas­
+cade that involves a series of death effector genes. These death 
+genes and pathways have been conserved in the evolution 
+of species from worms to humans. The core death pathway 
+activates a set of proteolytic enzymes, the caspases. Caspases 
+cleave many downstream and essential protein substrates 
+(see Figure 46–20), resulting in the death of cells by a process 
+termed apoptosis. Genetic analysis of the worm Caenorhabditis 
+elegans indicates that the Ced-9 protein acts upstream and 
+inhibits the activity of Ced-4 and Ced-3, two proteins that pro­
+mote cell death. Many vertebrate homologs of Ced-9, the Bcl-2 
+family of proteins, have been identified. Some of these pro­
+teins, such as Bcl-2 itself, inhibit cell death, but others promote 
+cell death by antagonizing the actions of Bcl-2. The Bcl-2 class 
+proteins act upstream of Apaf-1 (a vertebrate homolog of 
+Ced-4) and the caspases (vertebrate homologs of Ced-3).
+Neurotrophin signaling is relayed from the axon 
+terminal to the cell body of the neuron through a process 
+that involves internalization of a complex of neurotro­
+phin bound to Trk receptors. The retrograde transport 
+of this complex occurs in a class of endocytotic vesi­
+cles called signaling endosomes. The transport of these 
+vesicles brings activated Trk receptors into cellular 
+compartments able to activate signaling pathways and 
+transcriptional programs essential for neuronal sur­
+vival, maturation, and synaptic differentiation.
+The picture is more complex for neurons in the 
+central nervous system. The survival of motor neurons, 
+for example, is not dependent on a single neurotrophic 
+factor. Instead, different classes of motor neurons 
+require neurotrophins, GDNF, and interleukin-6–like 
+proteins expressed by muscles or peripheral glial cells. 
+The survival of these neuronal classes depends on the 
+exposure of axons to local neurotrophic factors.
+Neurotrophic Factors Suppress a Latent Cell 
+Death Program
+Neurotrophic factors were once believed to promote 
+the survival of neural cells by stimulating their metab­
+olism in beneficial ways, hence their name. It is now 
+evident, however, that neurotrophic factors suppress 
+a latent death program present in all cells of the body, 
+including neurons.
+This biochemical pathway can be considered a sui­
+cide program. Once it is activated, cells die by apopto­
+sis (Greek, falling away): They round up, form blebs, 
+condense their chromatin, and fragment their nuclei. 
+Apoptotic cell deaths are distinguishable from necro­
+sis, which typically results from acute traumatic injury 
+and involves rapid lysis of cell membranes without 
+activation of the cell death program.
+The first clue that deprivation of neurotrophic fac­
+tors kills neurons by unleashing an active biochemical 
+program emerged from studies that assessed neuronal 
+survival after inhibition of RNA and protein synthesis. 
+Exposure of sympathetic neurons to protein synthesis 
+inhibitors was found to prevent the death of sympa­
+thetic neurons triggered by removal of NGF. These 
+results sparked the idea that neurons have the ability 
+to synthesize proteins that are lethal and that NGF pre­
+vents their synthesis, thereby suppressing an endog­
+enous cell death program.
+Key insights into the biochemical nature of the 
+endogenous cell death program emerged from genetic 
+studies of the nematode Caenorhabditis elegans. During 
+the development of C. elegans, a precise number of cells 
+is generated and a fixed number of these cells die—the 
+same number from embryo to embryo. The findings 
+prompted a screen for genes that block or enhance 
+cell death, which led to the identification of the cell 
+death (ced) genes. Two of these genes, ced-3 and ced-4, 
+are needed for the death of neurons; in their absence, 
+every one of the cells destined to die instead survives. 
+A third gene, ced-9, is needed for survival and works 
+by antagonizing the activities of ced-3 and ced-4 (Figure 
+46–19). Thus, in the absence of ced-9, many additional 
+cells die, even though these deaths still depend on 
+ced-3 and ced-4 activity.
+The cell death pathway in C. elegans has been con­
+served in mammals. Similar proteins and pathways 
+control the apoptotic death of central and peripheral 
+neurons, indeed of all developing cells. The worm 
+ced-9 gene encodes a protein that is related to mem­
+bers of the mammalian Bcl-2 family, which protect 
+Death 
+signal
+Cell death
+Humans
+C. elegans
+Egl-1
+Ced-9
+Ced-4
+Ced-3
+BAD
+Bcl-2
+Apaf-1
+Caspase

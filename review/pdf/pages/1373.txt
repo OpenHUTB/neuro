@@ -1,0 +1,98 @@
+1328    Part VIII / Learning, Memory, Language and Cognition
+A
+1 x 5-HT
+5 x 5-HT 
+Initiation
+Capture
+Sensory
+neuron
+Motor
+neuron
+A
+Motor
+neuron
+B
+B
+EPSP amplitude (% change)
+Control
++ Rp-cAMPS
++ Emetine
+Capture requires PKA
+Maintenance of facilitation requires local protein synthesis
+Time (h)
+01
+1
+4
+12
+24
+48
+72
+0
+50
+100
+0
+4
+12
+24
+48
+72
+0
+50
+PKA inhibitor
+(Rp-cAMPS)
+Local protein synthesis 
+inhibitor (Emetine)
+Figure 53–11  Long-term facilitation requires 
+both cyclic adenosine monophosphate 
+(cAMP)-dependent phosphorylation and local 
+protein synthesis. (Adapted, with permission, from 
+Casadio et al. 1999.)
+A. Five pulses of serotonin (5-HT) are applied to the 
+synapses on motor neuron A, and a single pulse is 
+applied to those of cell B. Inhibitors of protein kinase 
+A (PKA; Rp-cAMPS) or local protein synthesis 
+(emetine) are applied to synapses on cell B.
+B. Rp-cAMPS blocks the capture of long-term 
+facilitation completely at the synapses on neuron 
+B. Emetine has no effect on the capture of facilitation 
+or the growth of new synaptic connections 
+measured 24 hours after 5-HT application, but by 
+72 hours, it fully blocks synaptic enhancement. 
+The outgrowth of new synaptic connections is 
+retracted, and long-term facilitation decays after 
+1 day if capture is not maintained by local protein 
+synthesis. (Abbreviations: EPSP, excitatory post­
+synaptic potential; Rp-cAMPS, Rp-diaster-eomer of 
+adenosine cyclic 3′,5′-phosphorothioate.)
+lasts days, weeks, or even years. How can learning-
+induced alterations in the molecular composition of 
+a synapse be maintained for such a long time? Most 
+hypotheses posit some type of self-sustained mecha­
+nism that modulates synaptic strength and structure.
+Si and his colleagues made the surprising discov­
+ery that the neuronal isoform of Aplysia CPEB appears 
+to have self-sustaining properties that resemble those 
+of prion proteins. Prions were discovered by Stanley 
+Prusiner, who demonstrated that these proteins were 
+the causative agents of Creutzfeldt-Jakob disease, a 
+devastating neurodegenerative human disease, and 
+mad cow disease. Prion proteins can exist in two forms: 
+a soluble form and an aggregated form that is capable 
+of self-perpetuation. Aplysia CPEB also has two con­
+formational states, a soluble form that is inactive and 
+an aggregated form that is active. This switch depends 
+on an N-terminal domain of CPEB that is rich in glu­
+tamine, similar to prion domains in other proteins.
+In a naïve synapse, CPEB exists in the soluble, 
+inactive state, and its resting level of expression is 
+low. However, in response to serotonin, the local syn­
+thesis of CPEB increases until a threshold concentra­
+tion is reached that switches CPEB to the aggregated, 
+active state, which is then capable of activating the 
+translation of dormant mRNAs. Once the active state 
+is established, it becomes self-perpetuating by recruit­
+ing soluble CPEB to the aggregates, maintaining its 
+ability to activate the translation of dormant mRNAs. 
+Although dormant mRNAs are made in the cell body 
+and distributed throughout the cell, they are translated 
+only at synapses that have active CPEB aggregates.

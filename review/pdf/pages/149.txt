@@ -1,0 +1,85 @@
+104    Part I / Overall Perspective
+faces. Considerable research is devoted to identifying 
+principles upon which the structure of the visual hier­
+archy is based. The development of artificial neural 
+network models in machine vision has proven to be an 
+instructive analogy for addressing this issue.
+From the retina, to the thalamus, to the primary 
+visual cortex, onto the highest visual areas associated 
+with cognition in inferotemporal cortex, visual neu­
+rons respond selectively to particular patterns of light, 
+dark, and color in regions of the visual field called their 
+receptive fields. From the lowest to highest stages of 
+visual processing, neurons have increasingly larger 
+receptive fields and higher degrees of selectivity. At 
+each stage, neurons with a particular type of selectivity 
+tend to have receptive fields that tile the visual scene, 
+providing full coverage for the selected feature. More­
+over, the arrangement of the receptive fields in each 
+visual brain area is topographically matched to the 
+layout of the image of the external world on the retina, 
+that is, the cortex forms a map of the visual field.
+As receptive fields enlarge and selectivity increases, 
+neural responses depend less on the precise location of 
+the selected object or pattern and more on its overall 
+features. In general, neurons in higher stages of visual 
+processing respond more selectively to a larger portion 
+of the visual field and depend less on features such 
+as location, size, and orientation. This correlates with 
+our ability to recognize objects independent of their 
+location, size, and orientation in a scene. At the high­
+est stages of the hierarchy, neurons can, for example, 
+respond selectively to particular faces located across 
+Figure 5–5  The cerebellum receives input from 
+many regions of the brain and spinal cord. 
+These inputs, known collectively as mossy fibers, 
+are recoded in a vast number of granule cells, 
+an example of divergent connectivity, allowing 
+for many possible mixtures of the input signals. 
+Dendrites of Purkinje cells receive convergent 
+input from hundreds of thousands of granule cells 
+relayed by their axons, known as parallel fibers. 
+Parallel fiber to Purkinje cell synapses are modifi­
+able, which is believed to be an important mecha­
+nism underlying motor and possibly other forms 
+of learning.
+the visual field, independent of the size of the face or 
+its angular pose (ie, head direction).
+The ideas of tiling, increased receptive field size, 
+increased selectivity, and decreased dependence on 
+view-dependent factors are central to the construction 
+of artificial networks for machine vision. Such net­
+works can reach human-level performance on some 
+object recognition tasks. Furthermore, the pattern 
+of errors that the machines make on difficult images 
+matches, to some degree, the errors made by human 
+subjects. Nonhuman primates can also perform these 
+tasks at levels comparable to humans, and interest­
+ingly, recordings from different visual areas along the 
+object recognition pathway correspond to activity seen 
+in the artificial networks at similar stages in visual pro­
+cessing (Figure 5–4).
+Diverse Neuronal Representations in the 
+Cerebellum Provide a Basis for Learning
+The most abundant class of neurons in our brains are the 
+roughly 50 billion granule cells at the input stage of 
+the cerebellum, composing more than half of all the neu­
+rons in the brain. The cerebellum is a hindbrain struc­
+ture vital for motor coordination but also implicated 
+in the adaptive regulation of autonomic, sensory, and 
+cognitive functions (Figure 5–5). Malfunction of cerebel­
+lar circuits may contribute to various neurological dis­
+orders, including autism. In contrast to the thousands 
+of inputs that most brain neurons receive, each granule 
+cell receives just a handful of inputs (four on average).
+Parallel
+ﬁbers
+Purkinje
+cell
+Granule
+cells
+Mossy
+ﬁbers
+Input 1
+Input 2
+Input 3

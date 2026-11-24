@@ -1,0 +1,102 @@
+1232    Part VII / Development and the Emergence of Behavior
+Days with prisms
+0
+0
+20
+40
+60
+80
+100
+120
+140
+160
+10
+20
+30
+40
+50
+B  The effect of incremental change
+A  The effect of early experience
+600
+500
+400
+300
+200
+100
+0
+–20
+0
+20
+40
+60
+80
+Age 
+(days)
+Adolescence
+Adulthood
+Auditory map shift (ITD, µs) 
+Auditory map shift (ITD, µs) 
+Auditory map shift (ITD, µs) 
+Sensitive period
+Prior prism 
+exposure in 
+adolescence
+6°
+11°
+17°
+23°
+C  The effect of hunting
+No hunting
+With hunting
+5
+10
+15
+20
+25
+30
+Figure 49–20  Different behavioral conditions have different 
+effects on the realignment of visual and auditory neural 
+maps in the mature barn owl.
+A. The remodeling of the auditory maps that results from wear­
+ing prism goggles for a brief period during adolescence leaves 
+a neural trace that can be reactivated in the adult. When these 
+birds are fitted with the goggles as adults, the auditory map 
+is still able to realign with the visual map. (Abbreviation: ITD, 
+interaural time difference.) (Reproduced, with permission, from 
+Knudsen 2002. Copyright © 2002 Springer Nature.)
+B. When an animal is fitted with a series of prisms, each of 
+which produces a small displacement in the visual image, the 
+auditory map is successfully brought into alignment. The dot­
+ted line shows the extent of realignment if the animal is fitted 
+with a 23° prism on day 0. (Reproduced, with permission, from 
+Linkenhoker and Knudsen 2002. Copyright © 2002 Springer 
+Nature.)
+C. If an adult owl has the opportunity to hunt live prey while 
+wearing prism goggles, auditory remapping occurs, perhaps 
+because of enhanced motivation to sharpen perception. 
+(Reproduced, with permission, from Bergan et al. 2005. 
+Copyright © 2005 Society for Neuroscience.)
+of circuitry in adults? The plasticity observed in adults 
+is modest and slow compared to that seen during the 
+critical period, and its mechanisms differ in some 
+respects from those for earlier deprivation. These 
+differences result from two factors. First, from early 
+postnatal life into adolescence, the molecular environ­
+ment in the brain is conducive to axonal growth, and 
+cellular mechanisms are optimal for promoting the 
+formation, strengthening, weakening, and elimina­
+tion of synapses. Under these conditions, circuits can 
+readily change in response to experience. Conversely, 
+in mature circuits, molecular and structural elements 
+promote stability and impede plasticity. Second, in a 
+developing circuit, no particular pattern of connectiv­
+ity is firmly entrenched, so there is less to overcome. 
+The connections specified by genetic determinants are 
+less precise, and the connections themselves are rela­
+tively weak. The patterns of neural activity that result 
+from experience sharpen and even realign these pat­
+terns of connectivity.
+In sum, experience during critical periods has a 
+potent effect on circuits because the cellular and molec­
+ular conditions are optimal for plasticity and because 
+the instructed pattern of connectivity does not have 

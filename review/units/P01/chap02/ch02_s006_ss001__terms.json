@@ -1,0 +1,38 @@
+{"schema_version":"1.0","unit_id":"ch02_s006_ss001","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":750,"line_end":750,"original":"2 个基因副本","replacement":"2 个基因拷贝",
+   "category":"term-unification","severity":"minor","rationale":"同一概念（gene copy）在 748 行作“异常拷贝”、本行作“副本”，2 行内不一致；且本章“拷贝数变异”体系以“拷贝”为正名，故统一为“拷贝”。","confidence":0.85,"basis":"章内 748 行“异常拷贝”；拷贝数变异术语体系（chap02 228–230 行）"},
+  {"id":"g002","line_start":757,"line_end":757,"original":"进行了强制性检测","replacement":"进行了强制性筛查",
+   "category":"term-translation","severity":"major","rationale":"newborn screening 的通行译名与全书用例均为“筛查”，“检测”在此弱化了人群筛查含义。","confidence":0.8,"basis":"全书用例：chap26 757/1128 行、chap62 417–418 行“筛查”；医学通行译法"},
+  {"id":"g003","line_start":763,"line_end":763,"original":"谷氨酸残基的病理性显性扩张","replacement":"谷氨酰胺残基的病理性显性扩张",
+   "category":"term-translation","severity":"critical","rationale":"亨廷顿病/SCA 为 CAG 编码的谷氨酰胺（glutamine）重复扩张，非谷氨酸（glutamate/glutamic acid）；“谷氨酸残基”是概念性误译，会误导机制理解。","confidence":0.93,"basis":"preface.tex 2771 行 glutamine=谷氨酰胺、glutamic acid=谷氨酸；多聚谷氨酰胺疾病通行定义"},
+  {"id":"g004","line_start":764,"line_end":764,"original":"这些多谷氨酸重复疾病","replacement":"这些多聚谷氨酰胺重复疾病",
+   "category":"term-translation","severity":"critical","rationale":"polyglutamine repeat diseases 的标准译名为“多聚谷氨酰胺重复疾病”，与 763 行同一机制；现译“多谷氨酸”把 glutamine 误作 glutamic acid。","confidence":0.92,"basis":"preface.tex 2771 行 glutamine=谷氨酰胺；polyglutamine (polyQ) 通行译法"},
+  {"id":"g005","line_start":763,"line_end":763,"original":"脊髓小脑性共济失调","replacement":"脊髓小脑共济失调",
+   "category":"term-unification","severity":"minor","rationale":"术语表登记 spinocerebellar ataxias (SCAs) 为“脊髓小脑共济失调”，此处多一“性”字，属同一英文的第二种写法。","confidence":0.7,"basis":"preface.tex 6722 行；style_rules 第二节“名词译法以中英对照表为准”"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"苯丙酮尿症","en":"phenylketonuria (PKU)","source":"glossary","line_start":745},
+  {"kind":"abbrev","zh":"PKU","en":"PKU","source":"glossary","line_start":745},
+  {"kind":"concept","zh":"苯丙氨酸羟化酶","en":"phenylalanine hydroxylase (PAH)","source":"inferred","line_start":748},
+  {"kind":"concept","zh":"基因型","en":"genotype","source":"glossary","line_start":754},
+  {"kind":"concept","zh":"表现型","en":"phenotype","source":"glossary","line_start":754},
+  {"kind":"concept","zh":"纯合子","en":"homozygote","source":"inferred","line_start":754},
+  {"kind":"concept","zh":"杂合子","en":"heterozygote","source":"inferred","line_start":749},
+  {"kind":"concept","zh":"拷贝（基因拷贝）","en":"copy (gene copy)","source":"inferred","line_start":748},
+  {"kind":"concept","zh":"新生儿筛查","en":"newborn screening","source":"inferred","line_start":757},
+  {"kind":"concept","zh":"多聚谷氨酰胺重复疾病","en":"polyglutamine repeat disease","source":"inferred","line_start":764},
+  {"kind":"concept","zh":"脊髓小脑共济失调","en":"spinocerebellar ataxia (SCA)","source":"glossary","line_start":763},
+  {"kind":"concept","zh":"亨廷顿病","en":"Huntington's disease","source":"glossary","line_start":763},
+  {"kind":"concept","zh":"三核苷酸重复疾病","en":"triplet repeat diseases","source":"glossary","line_start":764},
+  {"kind":"concept","zh":"离子通道病","en":"channelopathy","source":"glossary","line_start":765},
+  {"kind":"style","zh":"人名：阿斯比约恩$\\cdot$佛林","en":"Asbjorn Folling","source":"glossary","line_start":745}
+ ],
+ "conflicts":[
+  {"en":"gene copy","variants":["拷贝","副本"],"proposed_canonical":"拷贝","basis":"748 行“异常拷贝”与 750 行“副本”指同一概念；拷贝数变异体系以“拷贝”为正名"},
+  {"en":"glutamine residue / polyglutamine","variants":["谷氨酸残基","多谷氨酸","谷氨酰胺"],"proposed_canonical":"谷氨酰胺（多聚谷氨酰胺）","basis":"preface.tex 2771 行 glutamine=谷氨酰胺；glutamic acid=谷氨酸，二者不可混用"},
+  {"en":"screening","variants":["检测","筛查"],"proposed_canonical":"筛查","basis":"全书筛查类语境统一用“筛查”（chap26、chap62、chap56）"},
+  {"en":"spinocerebellar ataxia","variants":["脊髓小脑性共济失调","脊髓小脑共济失调"],"proposed_canonical":"脊髓小脑共济失调","basis":"preface.tex 6722 行术语表登记"},
+  {"en":"single-gene trait","variants":["单基因特征","（突变）性状"],"proposed_canonical":"单基因特征","basis":"chap02 内 trait 绝大多数译“特征”（15、22、26、50、51 行），173 行“性状”为例外；本小节未改，留待章级统一"}
+ ],
+ "notes":"本小节核心概念集中在 PKU 及其遗传学解释。表现型/基因型在 chap02 已全书统一为“表现型”，不改。748 行“编码苯丙氨酸羟化酶的苯丙酮尿症基因……该基因编码的苯丙氨酸羟化酶”重复冗赘，属语法问题，留给语法 agent。745 行人名分隔用 $\\cdot$，术语表无点号，但改动会增减命令，按约束未提 patch。"}

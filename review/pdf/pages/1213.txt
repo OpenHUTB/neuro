@@ -1,0 +1,65 @@
+1168    Part VII / Development and the Emergence of Behavior
+A  Normal
+Optics
+Connectivity
+Action
+A
+A
+P
+P
+A
+P
+D
+V
+D
+V
+D
+V
+A
+P
+D
+V
+B  Inverted
+Retina
+Field of view
+Tectum
+Retina
+Field of view
+Tectum
+Figure 47–9  Roger Sperry’s classical experiments on  
+regeneration in the visual system provided evidence for 
+chemoaffinity in the wiring of connections.
+A. In the visual system of the frog, the lens projects an inverted 
+visual image onto the retina and the optic nerve then transfers 
+the image, with an additional inversion, to the optic tectum. 
+The spatial arrangement of retinal inputs to the tectum allows 
+for this transfer. Neurons in the anterior retina project axons 
+to the posterior tectum, while neurons in the posterior retina 
+project to the anterior tectum. Similarly, neurons in the dorsal 
+retina project to the ventral tectum, and neurons in the ventral 
+retina project to the dorsal tectum. As a result, visually guided 
+behaviors (here catching a fly) are accurate. (Abbreviations: A, 
+anterior; D, dorsal; P, posterior; V, ventral.)
+B. If the optic nerve is cut and the eye is surgically rotated in its 
+socket before the nerve regenerates, visually guided behavior 
+is aberrant. When a fly is presented overhead, the frog per-
+ceives it as below, and vice versa. The inversion of behavioral 
+reflexes results from the connection of regenerating retinal 
+axons to their original targets, even though these connections 
+now transfer an inverted, inappropriate map of the world into 
+the brain.
+The Growth of Retinal Ganglion Axons Is 
+Oriented in a Series of Discrete Steps
+Sperry’s experiment implied the existence of axon 
+guidance cues but did not reveal where they were or 
+how they worked. For a time, one prominent view 
+was that recognition occurred mostly at or near 
+the target and that mechanical forces or long-range 
+chemotactic factors sufficed to get axons to the vicin-
+ity of the target.
+We now know that axons reach distant targets in 
+a series of discrete steps, making frequent decisions at 
+closely spaced intervals along their route. To illustrate 
+this point, we shall trace in greater detail the path that 
+Sperry was trying to understand, that of a retinal axon 
+growing to the optic tectum.

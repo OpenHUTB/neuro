@@ -1,0 +1,62 @@
+Chapter 47 / The Growth and Guidance of Axons    1161
+Figure 47–4  The morphologies of 
+neurons are preserved in dissoci-
+ated cell culture. Cerebellar Purkinje 
+neurons and hippocampal pyramidal 
+neurons have distinctive patterns of 
+dendritic branching. These basic pat-
+terns are recapitulated when these 
+two classes of neurons are isolated 
+and grown in dissociated cell culture. 
+(Image upper left: Dr. David Becker; 
+upper right reproduced, with permis-
+sion, from Yoshio Hirabayashi; lower 
+left reproduced, with permission, 
+from Terry E. Robinson; lower right 
+reproduced, with permission, from 
+Kelsey Martin.)
+In the brain
+Grown in culture
+Purkinje
+cell
+Pyramidal
+cell
+nominally identical cells (Figure 47–5C). Two groups 
+of molecules have been identified that mediate this 
+self-/non–self-discrimination: clustered protocadher-
+ins in mammals and DS-CAMs in Drosophila. Although 
+they are unrelated structurally, they share several fea-
+tures (Figure 47–5D).
+First, both are encoded by large, complex genes that 
+generate large numbers of isoforms. Drosophila Dscam1 
+encodes around 38,000 distinct proteins through alterna-
+tive splicing, and the clustered protocadherins encode 
+around 60 proteins that can assemble into thousands of 
+distinct multimers. Second, nearly all of the isoforms 
+bind homophilically; for example, protocadherin γa1 on 
+the surface of one dendrite binds well to protocadherin 
+γa1 on a neighboring membrane, but poorly if at all to 
+other isoforms. Third, in ways that remain incompletely 
+understood, each neuron within a population expresses 
+a random subset of all possible Dscam1 or protocad-
+herin isoforms. Given the large number of isoforms, 
+it is unlikely that individual neurons express identical 
+sets of isoforms on their cell surface. The upshot is that 
+dendrites of each neuron in a population bind homo-
+philically to sibling dendrites, leading to repulsion and 
+self-avoidance, whereas they bind poorly to dendrites 
+of neighboring neurons, enabling other recognition sys-
+tems to foster synaptogenesis.
+Together, the mechanisms we have described, and 
+many others, establish an overall arborization pattern 
+through a combination of intrinsic and extracellular 
+mechanisms. For dendrites, the extrinsic patterning 
+signals determine neuronal morphology. For axons, 
+which we consider next, the signals guide the axons to 
+their targets.
+The Growth Cone Is a Sensory Transducer  
+and a Motor Structure
+Once an axon forms, it begins to grow toward its syn-
+aptic target. The key neuronal element responsible for 
+axonal growth is a specialized structure at the tip of the 
+axon called the growth cone. Both axons and dendrites 

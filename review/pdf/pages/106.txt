@@ -1,0 +1,82 @@
+Chapter 3 / Nerve Cells, Neural Circuitry, and Behavior    61
+neurons that do not innervate muscle directly but that 
+command action indirectly. A useful characterization 
+of motor and sensory neurons alike is their temporal 
+fidelity to matters outside the nervous system. Their 
+activity keeps up with changes in external stimuli and 
+dynamical forces exerted by the body musculature. 
+Sensory neurons supply the brain with data, whereas 
+motor neurons convert ideation into praxis. Together 
+they compose our interface with the world.
+Interneurons comprise the most numerous func­
+tional category and are subdivided into two classes: 
+relay and local. Relay or projection interneurons 
+have long axons and convey signals over consider­
+able distances, from one brain region to another. Local 
+interneurons have short axons because they form con­
+nections with nearby neurons in local circuits. Since 
+almost every neuron can be regarded as an interneu­
+ron, the term is often used to distinguish between 
+neurons that project to another neuron within a local 
+circuit as opposed to neurons that project to a separate 
+neural structure. The term is also sometimes used as 
+shorthand for an inhibitory neuron, especially in stud­
+ies of cortical circuits, but for clarity, the term inhibitory 
+interneuron should be used when appropriate.
+Each functional classification can be subdivided 
+further. Sensory system interneurons can be classified 
+according to the type of sensory stimuli to which they 
+Figure 3–4  Sensory neurons can be subdivided into function­
+ally distinct groups. For example, at least 13 types of retinal gan­
+glion cells are distinguished based on the size and shape of their 
+dendrites combined with the depth within the retina at which they 
+receive their inputs. The inner plexiform layer contains the connec­
+tions between interneurons of the retina (bipolar and amacrine 
+cells) and the ganglion cells. (Reproduced, with permission, from 
+Dacey et al. 2003. Copyright © 2003 Elsevier.)
+respond; these initial classifications can be broken 
+down still further, according to location, density, and 
+size as well as patterns of gene expression. Indeed, 
+our view of neuronal complexity is rapidly evolving 
+due to advances in mRNA sequence analysis that have 
+enabled the molecular profiling of individual neurons. 
+Such analyses have recently revealed a much greater 
+heterogeneity of neuronal types than previously thought 
+(Figure 3–4).
+Glial Cells Support Nerve Cells
+Glial cells greatly outnumber neurons—there are 2 
+to 10 times more glia than neurons in the vertebrate 
+central nervous system. Although the name for these 
+cells derives from the Greek for glue, glia do not com­
+monly hold nerve cells together. Rather they surround 
+the cell bodies, axons, and dendrites of neurons. Glia 
+differ from neurons morphologically; they do not form 
+dendrites and axons.
+Glia also differ functionally. Although they arise 
+from the same embryonic precursor cells, they do not 
+have the same membrane properties as neurons and 
+thus are not electrically excitable. Hence, they are not 
+directly involved in electrical signaling, which is the 
+function of nerve cells. Yet they play a role in allow­
+ing electrical signals to move quickly along the axons 
+Dendritic
+ﬁeld size 
+and 
+complexity
+Position of
+dendrites
+in inner 
+plexiform
+layer
+Ganglion
+cell layer
+Midget
+Parasol
+Large sparse
+Giant sparse
+Monostratiﬁed
+Bistratiﬁed
+Broad thorny
+Narrow thorny
+Small
+Large

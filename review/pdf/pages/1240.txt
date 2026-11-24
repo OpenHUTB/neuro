@@ -1,0 +1,51 @@
+Figure 48–12  Agrin induces aggregation of acetylcholine 
+(ACh) receptors at synaptic sites.
+A. Agrin is a large (~400 kDa) extracellular matrix proteoglycan. 
+Alternative splicing includes a “z” exon that confers the ability 
+to cluster ACh receptors. When released by a nerve terminal, 
+agrin binds Lrp4 on the muscle membrane, activating the 
+membrane-associated receptor tyrosine kinase MuSK and 
+triggering an intracellular cascade that results in ACh receptor 
+clustering. Key intracellular signaling molecules are Dok7, Crk, 
+and CrkL. These signal to rapsyn, a cytoplasmic ACh receptor–
+associated protein, which physically interacts with and clusters 
+the ACh receptors. (Adapted, with permission, from DeChiara 
+et al. 1996.)
+B. Few ACh receptor clusters form on myofibers grown in 
+culture under control conditions, but addition of agrin induces 
+ACh receptor clustering. (Adapted, with permission, from 
+Misgeld et al. 2005.)
+C. Muscles from wild-type neonatal mice and from three mutant 
+types. Muscles were labeled for ACh receptors (green) and 
+motor axons (brown). In wild-type mice, ACh receptor clusters 
+have formed under each nerve terminal by birth, whereas in agrin 
+mutants, most clusters have dispersed. ACh receptor clusters 
+are also absent in MuSK, Dok7, and rapsyn mutant mice. When 
+the genes for agrin and ChAT (choline acetyltransferase) are 
+mutated, clusters of ACh receptors remain, indicating that agrin 
+works by counteracting receptor dispersion mediated by ACh. 
+All mutant conditions also show axonal abnormalities, reflecting 
+defects in retrograde signaling to the motor axon. (Abbreviation:
+ MuSK, muscle-specific trk-related receptor with a kringle 
+domain.) (Adapted, with permission, from Gautam et al. 1996.)
+C
+Wild type
+Agrin mutant
+MuSK mutant
+Agrin / ChAT mutant
+ACh receptors
+Rapsyn
+Lrp4
+ACh receptors
+MuSK
+MuSK
+MuSK
+Rapsyn
+Lrp4
+Agrin
+z
+Agrin
+Cultured muscle ﬁber
+Cultured muscle ﬁber + agrin
+A
+B

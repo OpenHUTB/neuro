@@ -1,0 +1,68 @@
+{
+ "unit_id": "ch43_pre",
+ "entries": [
+  {
+   "en": "% 术语表 % 安装英文字母的顺序进行排列（但不区分大小写） % 空格、数字在英文字符之前，特殊符号在英文符号之后 % 参考： https://zhuanlan.zhihu.com/p/273186198 %chap:preface %tablehtbp % 2tabular@#1@#2tabular %换行指令 % % 名词列表 tab:0_1 1.0 %设置表格内行间距 %4.5mm longtablelll % 参考：https://blog.csdn.net/weixin_43849277/article/details/115249293 % 设置标题的字体 % 字体设为small（对应五号字体，还有其他选择） % bf表示加粗显示 % stretch=1.25表示1.25倍行距 % justification=raggedright设置左对齐，默认情况应该就是左对齐，不齐可能是设置了首部缩进。 font=large,bf,stretch=1.25 % https://blog.csdn.net/maths_girl/article/details/107030167 *专用名词中英对照表 tab:0_1 英文（缩略词）",
+   "zh": "中文",
+   "abbrev": [],
+   "source_line": 24
+  },
+  {
+   "en": "reward prediction error (RPE)",
+   "zh": "奖励预测误差",
+   "abbrev": [
+    "RPE"
+   ],
+   "source_line": 6106
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

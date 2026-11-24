@@ -1,0 +1,113 @@
+{
+ "unit_id": "ch06_s003_ss002",
+ "applied": [
+  {
+   "unit_id": "ch06_s003_ss002",
+   "line_start": 552,
+   "original": "认识到海马体受损会导致丧失形成新",
+   "replacement": "研究者认识到海马体受损会导致丧失形成新",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "该句以动词短语“认识到……”开头独立成句，缺少主语，前句主语为“一项重要发现”，不能自然承接，形成残句。",
+   "basis": "style_rules §一.2；汉语无主句在此语境不可接受",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s003_ss002",
+   "line_start": 553,
+   "original": "这些发现导致了这样的想法",
+   "replacement": "这些发现引出了这样的观点",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“导致”通常带消极结果，与中性的“想法/观点”搭配不合汉语习惯，宜用“引出/产生”。",
+   "basis": "style_rules §一.3",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s003_ss002",
+   "line_start": 554,
+   "original": "在定位的传统中，这些和其他类型的记忆被映射到不同的大脑区域，基于患者大脑中受损的位置以及他们表现出的行为症状。",
+   "replacement": "在定位的传统中，根据患者大脑中受损的位置以及他们表现出的行为症状，这些和其他类型的记忆被映射到不同的大脑区域。",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "“基于……”状语后置且以逗号独立收尾，读来割裂；汉语宜将依据性状语前置，主动宾结构随之清晰。",
+   "basis": "style_rules §一.4；原英文依据状语在前",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s003_ss002",
+   "line_start": 557,
+   "original": "有助于揭示这种二分法过于简单化了",
+   "replacement": "有助于表明这种二分法过于简单",
+   "category": "句式杂糅",
+   "severity": "major",
+   "rationale": "“揭示”后接完整小句与“过于简单化了”的“了”叠加，句式与语气杂糅，语义重复且不合语法；改为“表明……过于简单”。",
+   "basis": "style_rules §一.5",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s003_ss002",
+   "line_start": 559,
+   "original": "受试者在扫描时会收到一系列刺激",
+   "replacement": "受试者在扫描时会被呈现一系列刺激",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“收到刺激”为 receive stimuli 的直译，汉语习惯说“呈现/给予刺激”。",
+   "basis": "style_rules §一.3；心理学实验通行表述",
+   "confidence": 0.65,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s003_ss002",
+   "line_start": 561,
+   "original": "刺激最初被编码时的血氧水平依赖响应然后根据它随后是被记住还是被遗忘来排序。",
+   "replacement": "然后根据刺激随后是被记住还是被遗忘，对刺激最初被编码时的血氧水平依赖响应进行排序。",
+   "category": "语序不当",
+   "severity": "major",
+   "rationale": "“然后”置于句中且“根据它”指代对象不明（应是刺激而非响应），全句主谓宾错位；调整为状语前置、以“对……进行排序”收束。",
+   "basis": "style_rules §一.4、§一.6",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s003_ss002",
+   "line_start": 564,
+   "original": "陈述性记忆由不止一个大脑系统提供",
+   "replacement": "陈述性记忆由不止一个大脑系统支持",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“记忆由……系统提供”动宾搭配不当，原意为 supported/served by multiple systems，宜作“支持”。",
+   "basis": "style_rules §一.3",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s003_ss002",
+   "line_start": 575,
+   "original": "功能性核磁共振成像研究被认为依赖于陈述性记忆的任务通常会募集海马体以外的区域",
+   "replacement": "功能性核磁共振成像研究表明，被认为依赖于陈述性记忆的任务通常会募集海马体以外的区域",
+   "category": "成分残缺",
+   "severity": "major",
+   "rationale": "“功能性核磁共振成像研究被认为依赖于陈述性记忆的任务”缺少连接谓语，主语“研究”与谓语“募集”之间语义断裂；补“表明”并断句后可读。",
+   "basis": "style_rules §一.2",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s003_ss002",
+   "line_start": 578,
+   "original": "主要是，他们对最初强调的",
+   "replacement": "最重要的是，它们对最初强调的",
+   "category": "指代不明",
+   "severity": "minor",
+   "rationale": "“他们”指代上文“这些研究/结果”应为“它们”；“主要是，”为 mostly 直译，作句首状语宜作“最重要的是”。",
+   "basis": "style_rules §一.6、§一.3",
+   "confidence": 0.7,
+   "agent": "grammar"
+  }
+ ]
+}

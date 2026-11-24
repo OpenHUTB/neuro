@@ -1,0 +1,59 @@
+Chapter 20 / Pain    487
+Thunberg’s illusion, first demonstrated in 1896, is a 
+strong, often painful heat felt after placing the hand on a 
+grill of alternating warm and cool bars (Figure 20–15A).
+One hypothesis proposes that this illusory sensa­
+tion occurs as a result of differential grill responses of 
+two classes of spinothalamic tract neurons, one sensitive 
+to innocuous and another to noxious cold. This finding 
+has led to a model of pain perception based on a central 
+disinhibition or unmasking process in the cerebral cor­
+tex. The model predicts perceptual similarities between 
+grill-evoked and cold-evoked pain, a prediction that 
+has been verified psychophysically. The thalamocortical 
+integration of pain and temperature stimuli may explain 
+the burning sensation felt when nociceptors are acti­
+vated by cold.
+To identify the anatomical site of the unmasking 
+phenomenon described above, positron emission tomog­
+raphy (PET) was used to compare the cortical areas acti­
+vated by Thunberg’s grill with those activated by cool, 
+warm, noxious cold, and noxious heat stimuli separately. 
+All thermal stimuli activate the insula and somatosen­
+sory cortices. The anterior cingulate cortex is activated by 
+Thunberg’s grill and by noxious heat and cold, but not by 
+discrete warm and cool stimuli (Figure 20–15B).
+Box 20–1  Localizing Illusory Pain in the Cerebral Cortex
+Figure 20–15A  Thunberg’s thermal grill.  The stimulus 
+surface (20 × 14 cm) is made of 15 sterling silver bars, 
+each 1 cm wide, set approximately 3 mm apart. Under­
+neath each bar are three longitudinally spaced thermoelec­
+tric (Peltier) elements (1 cm2), and on top of each bar is a 
+thermocouple. Alternate (even- and odd-numbered) bars 
+can be controlled independently. (Adapted, with permis­
+sion, from Craig and Bushnell 1994. Copyright © 1994 
+AAAS.)
+Figure 20–15B  Cortical areas 
+activated by Thunberg’s grill.  The 
+anterior cingulate and insula regions 
+of the cerebral cortex are activated 
+when the hand is placed on the grill 
+but not when warm and cool stimuli 
+are applied separately. (Reproduced, 
+with permission, from Craig AD, 
+Reiman EM, Evans A, et al. 1996. 
+Functional imaging of an illusion of 
+pain. Nature 384:258–260. Copyright 
+© 1996 Springer Nature.)
+A
+Anterior cingulate
+B
+Insula
+Noxious
+cold
+Grill
+(cool and warm)
+Noxious
+heat
+Warm
+Cool

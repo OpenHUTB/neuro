@@ -1,0 +1,86 @@
+772    Part V / Movement
+Figure 32–8  The reflex actions of Ib sensory fibers from 
+Golgi tendon organs are modulated during locomotion.
+A. The Ib inhibitory interneuron receives input from tendon 
+organs, muscle spindles (not shown), joint and cutaneous 
+receptors, and descending pathways.
+B. The action of Ib sensory fibers on extensor motor neurons 
+is reversed from inhibition to excitation when walking is 
+initiated. When the animal is resting, stimulation of Ib fibers 
+from the ankle extensor muscle inhibits ankle extensor 
+motor neurons through Ib inhibitory interneurons, as shown 
+by the hyperpolarization in the record. During walking, the 
+Ib inhibitory interneurons are inhibited while excitatory 
+interneurons that receive input from Ib sensory fibers are 
+facilitated by the command system for walking, thus open­
+ing a Ib excitatory pathway from the Golgi tendon organs to 
+motor neurons.
+Extensor
+muscle
+Joint
+receptor
+Flexor
+muscle
+Golgi
+tendon
+organ
+Ib afferent
+Joint afferent
+Cutaneous
+afferent
+Motor
+neuron
+Descending
+pathways
+4 mV
+100 ms
+Stimulate Ib afferents
+at 200 Hz
+Intracellular recording from
+ankle extensor motor neuron
+A  Convergence onto Ib interneurons
+B  Reversal of action of Ib afferents
+Resting
+Locomotion
+Cutaneous
+receptor
+Ib afferent
+Ib afferent
+Excitatory
+interneuron
+To extensor
+muscle
+To extensor
+muscle
+Ib inhibitory
+interneuron
+Ib inhibitory
+interneuron
+fast withdrawal only at the wrist and elbow, whereas 
+touching a very hot stove invariably leads to a force­
+ful contraction at all joints, leading to rapid with­
+drawal of the entire limb. The duration of the reflex 
+usually increases with stimulus intensity, and the con­
+tractions produced in a flexion reflex always outlast 
+the stimulus.
+Because of the similarity of the flexion-withdrawal 
+reflex to stepping, it was once thought that the flexion 
+reflex is important in producing contractions of flexor 
+muscles during walking. We now know, however, 
+that a major component of the neural control system 
+for walking is a set of intrinsic spinal circuits that do 
+not require sensory stimuli (Chapter 33). Nevertheless, 
+in mammals, the intrinsic spinal circuits that control 
+walking share many of the interneurons involved in 
+flexion reflexes.
+Convergence of Sensory Inputs on Interneurons 
+Increases the Flexibility of Reflex Contributions 
+to Movement
+The Ib inhibitory interneuron is not the only interneu­
+ron that receives convergent input from many different 
+sensory modalities. An enormous diversity of sensory 
+information converges on interneurons in the spinal 
+cord, enabling them to integrate information from 
+muscle, joints, and skin.
+Interneurons activated by groups I and II sensory 
+fibers have received special attention. It was thought 

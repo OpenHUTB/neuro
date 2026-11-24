@@ -1,0 +1,105 @@
+Chapter 37 / The Cerebellum    925
+strength of parallel fibers involved in generating those 
+errors, namely those that drove Purkinje simple-spike 
+firing at the time of the climbing-fiber activity (Figure 
+37–11B). With successive movements, the parallel-fiber 
+inputs conveying the flawed central command are 
+increasingly suppressed, a more appropriate pattern of 
+simple-spike activity emerges, and eventually move­
+ment errors disappear, along with the climbing-fiber 
+error signal. Although this kind of result is consistent 
+with the theory of cerebellar learning, it stops short of 
+proving that the neural and behavioral learning was 
+caused by long-term depression of the synapses from 
+parallel fibers onto Purkinje cells.
+The Cerebellum Is Necessary for Motor Learning in 
+Several Different Movement Systems
+The cerebellum is involved in learning a wide variety 
+of movements, ranging from limb and eye movements 
+to walking. In each movement system, motor learning 
+operates to improve the feedforward control of move­
+ment. Errors render motor control transiently depend­
+ent on sensory feedback, and motor learning restores 
+the ideal situation where performance is accurate 
+without relying on sensory feedback.
+Adaptation of limb movements that rely on eye–
+hand coordination can be demonstrated by having 
+people wear prisms that deflect the light path side­
+ways. When a person plays darts while wearing prism 
+goggles that displace the entire visual field to the left, 
+the initial dart throw lands to the left side of the tar­
+get by an amount proportional to the strength of the 
+prisms. The subject gradually adapts to the distortion 
+through practice; within 10 to 30 throws, the darts land 
+on target (Figure 37–12). When the prisms are removed, 
+the adaptation persists, and the darts hit to the right of 
+the target by roughly the same distance as the initial 
+prism-induced error. Patients with a damaged cerebel­
+lar cortex or inferior olive are severely impaired or 
+unable to adapt at all in this test.
+Classical conditioning of the eye-blink response 
+also depends on an intact cerebellum. In this form of 
+associative learning, a puff of air is directed at the cor­
+nea, causing the eye to blink at the end of a neutral 
+stimulus such as a tone. If the tone and the puff are 
+paired repeatedly with a fixed duration of the tone, 
+then the brain learns the tone’s predictive power and 
+the tone alone is sufficient to cause a blink. Michael 
+Mauk and his colleagues have shown that the brain 
+also can learn about the timing of the stimulus so that 
+the eye blink occurs at the right time. It is even possible 
+to learn to blink at different times in response to tones 
+of different frequencies.
+All forms of conjugate eye movement require the 
+cerebellum for correct performance, and each form is 
+subject to motor learning that involves the cerebel­
+lum. For example, the vestibulo-ocular reflex normally 
+keeps the eyes fixed on a target when the head is rotated 
+(Chapter 27). Motion of the head in one direction is 
+sensed by the vestibular labyrinth, which initiates eye 
+movements in the opposite direction to prevent visual 
+images from slipping across the retina. When humans 
+and experimental animals wear glasses that change the 
+size of a visual scene, the vestibulo-ocular reflex ini­
+tially fails to keep images stable on the retina because 
+the amplitude of the reflex is inappropriate to the new 
+conditions. After the glasses have been worn continu­
+ously for several days, however, the size of the reflex 
+becomes progressively reduced (for miniaturizing 
+glasses) or increased (for magnifying glasses) (Figure 
+37–13A). These changes are required to prevent images 
+from slipping across the retina because magnified (or 
+miniaturized) images also move faster (or slower). The 
+performance of the baseline vestibulo-ocular reflex 
+does not depend heavily on the cerebellum, but its 
+adaptation does and can be blocked in experimental 
+animals by lesions of the lateral part of the vestibu­
+locerebellum called the floccular complex.
+Saccadic eye movements also depend on the integ­
+rity of Purkinje cells in the oculomotor vermis in lobules 
+V, VI, and VII of the vermis (Figure 37–2C). These cells 
+discharge prior to and during saccades, and lesions 
+of the vermis cause saccades to become hypermetric, 
+much as we see in the arm movements of cerebellar 
+patients. The outputs from neurons of the vermis con­
+cerned with saccades are transmitted through a very 
+small region of the caudal fastigial nucleus to the sac­
+cade generator in the reticular formation.
+The same Purkinje cells participate in a form of 
+motor learning called saccadic adaptation. This adap­
+tation is demonstrated by having a monkey fixate on a 
+target straight ahead and then displaying a new target 
+at an eccentric location. During the saccade to the new 
+target, the experimenter moves the new target to a more 
+eccentric location. Initially, the subject needs to make a 
+second saccade to fixate on the target. Gradually, over 
+several hundred trials, the first saccade grows in ampli­
+tude so that it brings the eye directly to the final loca­
+tion of the target (Figure 37–13B). Recordings during 
+saccadic adaptation have revealed that climbing fiber 
+inputs to the Purkinje cells in the oculomotor vermis 
+signal saccadic errors during learning, and the simple-
+spike firing rate of the same cells adapts gradually 
+along with the monkey’s eye movements. Thus, the 
+oculomotor vermis is a likely site for motor learning 
+of the amplitude of saccadic eye movements. The story 

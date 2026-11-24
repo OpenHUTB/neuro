@@ -1,0 +1,31 @@
+{"schema_version":"1.0","unit_id":"ch04_s008_ss002","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":727,"line_end":727,"original":"海马下托（分为","replacement":"下托复合体（分为",
+   "category":"terminology","severity":"major","rationale":"原文将整体区域名“海马下托”与其中的子结构“下托”并列（“海马下托（分为下托、前下托和旁下托）”），等于用同一名称指称整体与部分，语义自相矛盾。整体应为“下托复合体”（subicular complex），其下分为下托、前下托、旁下托，与前下托/旁下托的构词系列一致。",
+   "confidence":0.62,"basis":"内部逻辑+神经解剖通行译名（subicular complex＝下托复合体）；glossary 仅有 subiculum→海马下托、presubiculum→前下托，未收 complex"},
+  {"id":"g002","line_start":726,"line_end":726,"original":"亚区域","replacement":"子区域",
+   "category":"consistency","severity":"minor","rationale":"同一小节内 subregion 出现两种译名：第 725 行“最简单的子区域是齿状回”，第 726 行“海马体的亚区域称为阿蒙角1…”。全书仅 chap01 另有 1 处“子区域”、无“亚区域”，故统一为“子区域”。",
+   "confidence":0.78,"basis":"本小节内部+全书检索：子区域 2 处（chap01、chap04 第 725 行），亚区域仅此 1 处"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"海马体结构","en":"hippocampal formation","source":"pdf","line_start":720},
+  {"kind":"concept","zh":"海马体","en":"hippocampus","source":"inferred","line_start":723},
+  {"kind":"concept","zh":"齿状回","en":"dentate gyrus (DG)","source":"glossary","line_start":723},
+  {"kind":"concept","zh":"海马下托","en":"subiculum","source":"glossary","line_start":723},
+  {"kind":"concept","zh":"下托","en":"subiculum proper","source":"inferred","line_start":727},
+  {"kind":"concept","zh":"前下托","en":"presubiculum","source":"glossary","line_start":727},
+  {"kind":"concept","zh":"旁下托","en":"parasubiculum","source":"inferred","line_start":727},
+  {"kind":"concept","zh":"内嗅皮层","en":"entorhinal cortex (Ent)","source":"glossary","line_start":723},
+  {"kind":"concept","zh":"阿蒙角","en":"cornu Ammonis (CA) / Ammon's horn","source":"glossary","line_start":726},
+  {"kind":"concept","zh":"颗粒细胞","en":"granule cell","source":"glossary","line_start":725},
+  {"kind":"concept","zh":"锥体细胞","en":"pyramidal cell","source":"glossary","line_start":726},
+  {"kind":"concept","zh":"子区域","en":"subregion","source":"inferred","line_start":725},
+  {"kind":"style","zh":"阿蒙角1/2/3（数字紧贴，全书另有“阿蒙角3 区”“阿蒙角1 区域”）","en":"CA1, CA2, CA3","source":"inferred","line_start":726},
+  {"kind":"style","zh":"解剖结构名以 \\textit{} 标记（齿状回、海马体、海马下托、内嗅皮层、锥体细胞）","en":"italicized anatomical terms","source":"inferred","line_start":723},
+  {"kind":"style","zh":"第 4 层 / 第 2 层（阿拉伯数字，数字与汉字间留空格）","en":"layer 4 / layer 2","source":"inferred","line_start":729}
+ ],
+ "conflicts":[
+  {"en":"subiculum","variants":["海马下托","下托","下托复合体（整体）"],"proposed_canonical":"下托（本部）；整体称下托复合体","basis":"第 723、727 行用“海马下托”指整体，第 727、747、748 行又用“下托”指同一结构或其一分为三的本部，属同词多译且整体/部分同名；术语表 decision 需在全书层面二次确认"},
+  {"en":"subregion","variants":["子区域","亚区域"],"proposed_canonical":"子区域","basis":"第 725/726 行同段并用；全书仅 chap01 另 1 处“子区域”，无其他“亚区域”"}
+ ],
+ "notes":"本节以解剖名词为主，无缩写与符号。海马体结构（hippocampal formation）与海马体（hippocampus）的区分见第 676 行作者自注，视为既定体例，未改动。第 725 行“它有一个称为颗粒细胞的主要神经元”语序与单复数不合汉语习惯（principal neurons are granule cells），属语法范畴，未提术语 patch。"}

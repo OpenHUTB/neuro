@@ -1,0 +1,329 @@
+{
+ "unit_id": "ch19_s005",
+ "entries": [
+  {
+   "en": "primary somatosensory cortex (S-I, S1)",
+   "zh": "初级躯体感觉皮层",
+   "abbrev": [
+    "S-I, S1"
+   ],
+   "source_line": 5717
+  },
+  {
+   "en": "secondary somatosensory cortex (S-II, S2)",
+   "zh": "次级躯体感觉皮层",
+   "abbrev": [
+    "S-II, S2"
+   ],
+   "source_line": 6398
+  },
+  {
+   "en": "visuomovement neuron",
+   "zh": "视觉运动神经元",
+   "abbrev": [],
+   "source_line": 7734
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "Brodmann area (Cg25)",
+   "zh": "布罗德曼 25 区",
+   "abbrev": [
+    "Cg25"
+   ],
+   "source_line": 899
+  },
+  {
+   "en": "dorsal root ganglion (DRG)",
+   "zh": "背根神经节",
+   "abbrev": [
+    "DRG"
+   ],
+   "source_line": 1885
+  },
+  {
+   "en": "dystonia",
+   "zh": "肌张力障碍",
+   "abbrev": [],
+   "source_line": 1972
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "Multiple sclerosis",
+   "zh": "多发性硬化",
+   "abbrev": [],
+   "source_line": 4535
+  },
+  {
+   "en": "percentage of maximum score possible (POMP)",
+   "zh": "可能的最大分数百分比",
+   "abbrev": [
+    "POMP"
+   ],
+   "source_line": 5305
+  },
+  {
+   "en": "peripheral nervous system",
+   "zh": "周围神经系统",
+   "abbrev": [],
+   "source_line": 5338
+  },
+  {
+   "en": "posterior parietal cortex (PP)",
+   "zh": "后顶叶皮层",
+   "abbrev": [
+    "PP"
+   ],
+   "source_line": 5525
+  },
+  {
+   "en": "Posterior Parietal Cortex (PPC)",
+   "zh": "后顶叶皮层",
+   "abbrev": [
+    "PPC"
+   ],
+   "source_line": 5617
+  },
+  {
+   "en": "somatic motor system",
+   "zh": "躯体运动系统",
+   "abbrev": [],
+   "source_line": 6663
+  },
+  {
+   "en": "Spinal proprioceptor",
+   "zh": "脊髓本体感受器",
+   "abbrev": [],
+   "source_line": 6706
+  },
+  {
+   "en": "Thermal nociceptor",
+   "zh": "温度性伤害感受器",
+   "abbrev": [],
+   "source_line": 7165
+  },
+  {
+   "en": "V1",
+   "zh": "初级视觉皮层",
+   "abbrev": [],
+   "source_line": 7528
+  },
+  {
+   "en": "-aminobutyric acid (GABA)",
+   "zh": "-氨基丁酸",
+   "abbrev": [
+    "GABA"
+   ],
+   "source_line": 73
+  },
+  {
+   "en": "GABAB",
+   "zh": "-氨基丁酸B型",
+   "abbrev": [],
+   "source_line": 76
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "alien hand syndrome (AHS)",
+   "zh": "异己手综合症",
+   "abbrev": [
+    "AHS"
+   ],
+   "source_line": 325
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "anesthesia dolorosa",
+   "zh": "痛性感觉缺失",
+   "abbrev": [],
+   "source_line": 441
+  },
+  {
+   "en": "Attention deficit hyperactivity disorder (ADHD)",
+   "zh": "注意缺陷多动障碍",
+   "abbrev": [
+    "ADHD"
+   ],
+   "source_line": 630
+  },
+  {
+   "en": "Complete androgen insensitivity syndrome (CAIS)",
+   "zh": "完全型雄激素不敏感综合症",
+   "abbrev": [
+    "CAIS"
+   ],
+   "source_line": 1361
+  },
+  {
+   "en": "congenital sensory neuropathy",
+   "zh": "先天性感觉性神经病变",
+   "abbrev": [],
+   "source_line": 1416
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "% ‌DaVinci stereopsis‌是一种基于视觉系统的立体视觉现象，主要涉及双眼视差和深度感知。该现象由达芬奇（Da Vinci）提出，并通过随机点立体图进行研究。实验表明，当成对物体与背景深度之间的视差为零时，非成对物体的深度感会显著下降，这提示达芬奇立体知觉的形成包含背景匹配的加工‌ DaVinci stereopsis",
+   "zh": "达芬奇立体视觉",
+   "abbrev": [],
+   "source_line": 1685
+  },
+  {
+   "en": "dysdiadochokinesia",
+   "zh": "轮替运动障碍",
+   "abbrev": [],
+   "source_line": 1966
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  },
+  {
+   "en": "extrapyramidal motor system",
+   "zh": "锥体外运动系统",
+   "abbrev": [],
+   "source_line": 2282
+  },
+  {
+   "en": "fusimotor system",
+   "zh": "肌梭运动系统",
+   "abbrev": [],
+   "source_line": 2559
+  },
+  {
+   "en": "GABA transporter (GAT)",
+   "zh": "-氨基丁酸转运蛋白",
+   "abbrev": [
+    "GAT"
+   ],
+   "source_line": 2589
+  },
+  {
+   "en": "GABAergic",
+   "zh": "-氨基丁酸能",
+   "abbrev": [],
+   "source_line": 2592
+  },
+  {
+   "en": "Gustatory afferent nerve",
+   "zh": "味觉传入神经",
+   "abbrev": [],
+   "source_line": 2898
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "% A genetically identified type of mouse retinal ganglion cell called JAMB (J-RGC)3 JamB retinal ganglion cell (J-RGC)",
+   "zh": "JamB 视网膜神经节细胞",
+   "abbrev": [
+    "J-RGC",
+    "J-RGC"
+   ],
+   "source_line": 3493
+  },
+  {
+   "en": "Korbinian Brodmann",
+   "zh": "科比尼安布罗德曼",
+   "abbrev": [],
+   "source_line": 3729
+  },
+  {
+   "en": "left flexor motor neurons (lFmn)",
+   "zh": "左屈肌运动神经元",
+   "abbrev": [
+    "lFmn"
+   ],
+   "source_line": 3879
+  },
+  {
+   "en": "likely gene disrupting (LGD)",
+   "zh": "可能的基因破坏",
+   "abbrev": [
+    "LGD"
+   ],
+   "source_line": 3930
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

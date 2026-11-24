@@ -1,0 +1,107 @@
+Chapter 42 / Emotion    1049
+Figure 42–2  Early theories of the emotional brain.  (Adapted, 
+with permission, from LeDoux 1996.)
+   William James’s peripheral feedback theory. James proposed 
+that information about emotionally competent stimuli is pro­
+cessed in sensory systems and transmitted to the motor cortex 
+to produce responses in the body. Feedback signals to the cor­
+tex convey sensory information about the body responses. The 
+cortical processing of this sensory feedback is the “feeling,” 
+according to James.
+  The Cannon-Bard central theory. Walter Cannon and Philip 
+Bard proposed that emotions are explained by processes within 
+the central nervous system. In their model, sensory information 
+is transmitted to the thalamus where it is then relayed to both 
+the hypothalamus and the cerebral cortex. The hypothalamus 
+evaluates the emotional qualities of the stimulus, and its 
+descending connections to the brain stem and spinal cord give 
+rise to somatic responses, while the thalamocortical pathways 
+give rise to conscious feelings.
+   The Papez circuit. James Papez refined the Cannon-Bard theory 
+by adding additional anatomical specificity. He proposed that the 
+cingulate cortex is the cortical region that receives hypothalamic 
+output in the creation of feelings. The outputs of the hypothalamus 
+reach the cingulate via the anterior thalamus, and the outputs of 
+the cingulate reach the hypothalamus via the hippocampus.
+Hypothalamus
+Hippocampus
+Anterior
+thalamus
+Feeling
+Feeling
+Feeling
+Emotional
+stimulus
+Emotional
+stimulus
+Emotional
+stimulus
+Bodily
+response
+Peripheral feedback theory
+Central theory
+Papez circuit
+Bodily
+response
+Hypothalamus
+Thalamus
+Thalamus
+Bodily
+response
+Cerebral cortex
+Sensory
+cortex
+Motor
+cortex
+Sensory
+cortex
+Cingulate
+cortex
+went on to expand the neural circuitry of feelings con­
+siderably beyond the Cannon-Bard theory by interpos­
+ing a new set of structures between the hypothalamus 
+and the cerebral cortex. He argued that signals from 
+the hypothalamus go first to the anterior thalamus 
+and then to the cingulate cortex, where signals from 
+the hypothalamus and sensory cortex converge. This 
+convergence accounts for the conscious experience of 
+feeling in Papez’s theory. The sensory cortex then pro­
+jects to both the cingulate cortex and the hippocampus, 
+which in turn makes connections with the mammillary 
+bodies of the hypothalamus, thus completing the loop 
+(Figure 42–2).
+The hypothalamus is currently receiving intense 
+interest in studies of emotion in animals, particularly 
+in experiments using optogenetics to manipulate the 
+activity of precise cell populations. These studies have 
+shown that specific populations in the mouse ventro­
+medial hypothalamus are necessary and sufficient for 
+defensive emotion states. Thus the hypothalamus does 
+not merely orchestrate emotional behaviors, but is part 
+of the neural circuitry that constitutes the emotion state 
+itself. The role of the hypothalamus in emotion is much 
+less studied in humans, in part because functional 
+magnetic resonance imaging (fMRI) does not have the 
+spatial resolution to investigate specific hypothalamic 
+nuclei, let alone neuronal subpopulations within them.
+In the late 1930s, Heinrich Klüver and Paul Bucy 
+removed the temporal lobes of monkeys bilaterally, 
+thus lesioning all temporal cortex as well as subcortical 
+structures like the amygdala and hippocampus, and 
+found a variety of psychological disturbances, includ­
+ing alterations in feeding habits (the monkeys put ined­
+ible objects in their mouth) and sexual behavior (they 
+attempted to have sex with inappropriate partners, like 
+members of other species). In addition, the monkeys 
+had a striking lack of concern for previously feared 
+objects (eg, humans and snakes). This remarkable set 
+of findings came to be known as the Klüver-Bucy syn­
+drome and already suggested that the amygdala might 
+be important for emotion (although it was not the only 
+structure lesioned in these experiments).
+Building on the Cannon-Bard and Papez models 
+and the findings of Klüver and Bucy, Paul MacLean 
+suggested in 1950 that emotion is the product of the 
+“visceral brain.” According to MacLean, the visceral 
+brain includes the various cortical areas that had long 
+been referred to as the limbic lobe, so named by Paul 

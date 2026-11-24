@@ -1,0 +1,104 @@
+Chapter 6 / Imaging and Behavior    123
+possible to arrive at a more complete understanding of 
+neural mechanisms at the network level.
+What does it mean then to find BOLD activity 
+in a region during a task? The multiplicity of map­
+pings between brain and behavior poses serious chal­
+lenges to interpretation of fMRI results (Figure 6–3). 
+One fundamental consideration is the type of inference. 
+Most fMRI studies use forward inference, in which an 
+experiment compares BOLD activity between task con­
+ditions that manipulate the engagement of a particular 
+mental process (eg, comparing the effects of face versus 
+nonface stimuli to study face recognition). Brain regions 
+that differ between these conditions can be inferred to 
+take part in the manipulated process. Forward infer­
+ence relies on a task manipulation and therefore allows 
+a researcher to infer that differences in brain activity are 
+related to the mental process of interest.
+With reverse inference, differences in neural activity 
+are the basis for inferring which specific mental process 
+is active, even when the conditions that gave rise to the 
+differences were not designed to manipulate that pro­
+cess. For example, in the previous face versus nonface 
+contrast, a researcher might interpret differential activ­
+ity in the striatum as evidence that faces are rewarding. 
+This kind of reverse inference is often unjustified, as 
+reward was neither measured nor manipulated—the 
+interpretation is based on other studies that manipu­
+lated reward and found striatal activity. The problem 
+arises because each brain region generally supports 
+more than one function, meaning that it is unclear from 
+the observation of activity alone which function(s) 
+were engaged. Indeed, the striatum is also strongly 
+implicated in movement, so perhaps faces are engag­
+ing motor rather than reward processes? The logically 
+sound conclusion in this example, reflecting forward 
+inference, is that the striatum is involved in some (as 
+yet unresolved) aspect of face recognition.
+One solution therefore is not to use reverse infer­
+ence in fMRI studies. However, there are some situ­
+ations in which reverse inference can be desirable or 
+even necessary. For example, reverse inference can 
+allow researchers to perform exploratory analyses and 
+generate new hypotheses, even from data that were 
+collected for other purposes. This may be especially 
+important for getting the most out of fMRI data that 
+are hard to collect, such as from children, the elderly, 
+and patients (Box 6–2). Motivated by this need, sta­
+tistical tools have been developed to support reverse 
+inference. For example, the web-based tool Neuro­
+synth uses a large database of published studies to 
+assign a probability that a specific mental process (eg, 
+reward) is involved given that BOLD activity has been 
+observed in a particular region (eg, striatum).
+It is also important to make a distinction between 
+a correlation of brain activity with behavior versus a 
+cause-and-effect relationship between the brain activ­
+ity and the behavior. If a brain region is selectively 
+and consistently involved in a specific mental process, 
+this correlation does not license the conclusion that 
+it plays a necessary or sufficient role in the process. 
+With respect to sufficiency, the brain region might (and 
+likely does) work with one or more other brain regions 
+to accomplish the process. With respect to necessity, 
+activity in the region might be a secondary by-product 
+of processing elsewhere.
+One approach to bolstering the interpretation of an 
+fMRI study is to evaluate how the findings converge 
+with those from more invasive methods, such as elec­
+trical stimulation in epilepsy patients. Because every 
+tool has limitations, including other correlational 
+measures such as neuronal recordings, this principle 
+of converging evidence is central to advancing under­
+standing of how the brain supports behavior. In addi­
+tion to converging evidence across studies and tools, 
+there are also efforts to manipulate brain function 
+simultaneously with fMRI, using transcranial mag­
+netic stimulation or real-time neurofeedback.
+Future Progress Depends on Technological 
+and Conceptual Advances
+Functional MRI is the best technology we have so far 
+for probing the healthy human brain. It allows meas­
+urement of the whole brain at reasonably high reso­
+lution as well as many aspects of the mind in large 
+subject samples without harm. However, in other 
+ways, it is far from what we ultimately need if we are 
+to obtain a deeper and more precise understanding of 
+how the brain works. When compared to tools avail­
+able in animals, fMRI provides relatively noisy, slow, 
+and indirect measurements of neuronal activity and 
+circuit dynamics.
+Efforts are underway to address these limitations, 
+both technically and biologically. On the technical 
+front, multiband imaging sequences can enhance the 
+temporal and spatial resolution of fMRI data by ena­
+bling the acquisition of multiple slices through the 
+brain in parallel. However, faster measurements are 
+inherently limited by the slow speed of the hemody­
+namic response and smaller voxels still average across 
+hundreds of thousands of neurons.
+On the biological front, we have a rudimentary 
+understanding of how BOLD activity emerges from 
+physiological mechanisms in the brain, such as single 
+neuron activity, population activity, the function of 

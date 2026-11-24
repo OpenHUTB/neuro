@@ -1,0 +1,4 @@
+{"schema_version":"1.0","unit_id":"ch02_s006","agent":"grammar","status":"flagged",
+ "patches":[{"id":"g001","line_start":740,"line_end":740,"original":"研究为社会行为","replacement":"研究对社会行为",
+   "category":"搭配不当","severity":"minor","rationale":"“为……提供见解”介词与宾语搭配不合汉语习惯：“为”引出受益对象，而“见解”是对某一问题/论题的看法，应用“对……（提供/提出）见解”。改为“对”后为“对人类遗传综合症的研究对社会行为的基础提供了初步见解”，介词与宾语搭配成立。","confidence":0.66,"basis":"现代汉语介词搭配习惯（对……提供见解 / 为……提供依据、参考）；style_rules.md 第 3 条搭配不当"}],
+ "inventory":[],"conflicts":[],"notes":"本小节正文仅 740 行为 \\section 标题，741 行为空行。标题中“综合症”按 CHANGELOG 最新决策（综合征→综合症）保留，未作改动；标题是否需要“生物学基础”等增补属内容层面，未提。"}

@@ -1,0 +1,340 @@
+{
+ "unit_id": "ch64_s006",
+ "entries": [
+  {
+   "en": "sporadic AD",
+   "zh": "散发性阿尔茨海默病",
+   "abbrev": [],
+   "source_line": 6728
+  },
+  {
+   "en": "autosomal dominant nocturnal frontal lobe epilepsy (ADNFLE)",
+   "zh": "常染色体显性遗传夜间额叶癫痫",
+   "abbrev": [
+    "ADNFLE"
+   ],
+   "source_line": 663
+  },
+  {
+   "en": "amyloid precursor protein (APP)",
+   "zh": "淀粉样前体蛋白",
+   "abbrev": [
+    "APP"
+   ],
+   "source_line": 393
+  },
+  {
+   "en": "cerebral amyloid angiopathy (CAA)",
+   "zh": "脑淀粉样血管病变",
+   "abbrev": [
+    "CAA"
+   ],
+   "source_line": 1132
+  },
+  {
+   "en": "fibrous astrocyte",
+   "zh": "纤维性星形胶质细胞",
+   "abbrev": [],
+   "source_line": 2366
+  },
+  {
+   "en": "Alzheimer disease (AD)",
+   "zh": "阿尔茨海默病",
+   "abbrev": [
+    "AD"
+   ],
+   "source_line": 338
+  },
+  {
+   "en": "autosomal dominant (AD)",
+   "zh": "常染色体显性",
+   "abbrev": [
+    "AD"
+   ],
+   "source_line": 660
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "familial advanced sleep-phase syndrome",
+   "zh": "家族性睡眠时相提前综合症",
+   "abbrev": [],
+   "source_line": 2322
+  },
+  {
+   "en": "frontotemporal dementia with Parkinson disease type 17 (FTPD17)",
+   "zh": "额颞叶痴呆伴帕金森病17型",
+   "abbrev": [
+    "FTPD17"
+   ],
+   "source_line": 2534
+  },
+  {
+   "en": "mild cognitive impairment (MCI)",
+   "zh": "轻度认知损伤",
+   "abbrev": [
+    "MCI"
+   ],
+   "source_line": 4415
+  },
+  {
+   "en": "perinodal astroglial processes (PNP)",
+   "zh": "神经结节周围的星状胶质细胞突起",
+   "abbrev": [
+    "PNP"
+   ],
+   "source_line": 5329
+  },
+  {
+   "en": "Alois Alzheimer",
+   "zh": "阿尔茨海默",
+   "abbrev": [],
+   "source_line": 328
+  },
+  {
+   "en": "central neuron",
+   "zh": "中枢神经元",
+   "abbrev": [],
+   "source_line": 1089
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "% https://en.wiktionary.org/wiki/glycipan % 蛋白聚糖的一种形式 glycipan",
+   "zh": "一种蛋白聚糖",
+   "abbrev": [],
+   "source_line": 2788
+  },
+  {
+   "en": "Lewy body dementia",
+   "zh": "路易体痴呆",
+   "abbrev": [],
+   "source_line": 3909
+  },
+  {
+   "en": "likely gene disrupting (LGD)",
+   "zh": "可能的基因破坏",
+   "abbrev": [
+    "LGD"
+   ],
+   "source_line": 3930
+  },
+  {
+   "en": "neuropil",
+   "zh": "神经胶质细胞",
+   "abbrev": [],
+   "source_line": 4760
+  },
+  {
+   "en": "oligodendrocyte-myelin glycoprotein (OMgp)",
+   "zh": "髓鞘少突胶质细胞糖蛋白",
+   "abbrev": [
+    "OMgp"
+   ],
+   "source_line": 4965
+  },
+  {
+   "en": "percentage of maximum score possible (POMP)",
+   "zh": "可能的最大分数百分比",
+   "abbrev": [
+    "POMP"
+   ],
+   "source_line": 5305
+  },
+  {
+   "en": "peripheral nervous system",
+   "zh": "周围神经系统",
+   "abbrev": [],
+   "source_line": 5338
+  },
+  {
+   "en": "peronial myoatrophy (Charcot-Marie-Tooth, CMT)",
+   "zh": "遗传性神经性肌萎缩",
+   "abbrev": [],
+   "source_line": 5347
+  },
+  {
+   "en": "Usher syndrome",
+   "zh": "遗传性耳聋-色素性视网膜炎综合症",
+   "abbrev": [],
+   "source_line": 7516
+  },
+  {
+   "en": "a disintegrin and metalloproteinase (ADAM)",
+   "zh": "一种去整合蛋白和金属蛋白酶",
+   "abbrev": [
+    "ADAM"
+   ],
+   "source_line": 79
+  },
+  {
+   "en": "% 研究心境（mood）和情绪（emotion）神经基础的科学 affective neuroscience",
+   "zh": "情感神经科学",
+   "abbrev": [],
+   "source_line": 243
+  },
+  {
+   "en": "Amyloid neuropathy",
+   "zh": "淀粉样神经病变",
+   "abbrev": [],
+   "source_line": 387
+  },
+  {
+   "en": "apolipoprotein E (ApoE, APOE)",
+   "zh": "载脂蛋白E",
+   "abbrev": [
+    "ApoE, APOE"
+   ],
+   "source_line": 551
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "autosomal recessive (AR)",
+   "zh": "常染色体隐性",
+   "abbrev": [
+    "AR"
+   ],
+   "source_line": 666
+  },
+  {
+   "en": "dentatorubro-pallidoluysian atrophy (DRPLA)",
+   "zh": "齿状核红核苍白球路易体萎缩症",
+   "abbrev": [
+    "DRPLA"
+   ],
+   "source_line": 1755
+  },
+  {
+   "en": "frontotemporal dementia",
+   "zh": "额颞痴呆",
+   "abbrev": [],
+   "source_line": 2531
+  },
+  {
+   "en": "F-Actin",
+   "zh": "纤维状肌动蛋白",
+   "abbrev": [],
+   "source_line": 2577
+  },
+  {
+   "en": "genetic markers of calcium transients (GCaMPs)",
+   "zh": "钙瞬变的遗传标记",
+   "abbrev": [
+    "GCaMPs"
+   ],
+   "source_line": 2640
+  },
+  {
+   "en": "glial cell (G)",
+   "zh": "胶质细胞",
+   "abbrev": [
+    "G"
+   ],
+   "source_line": 2720
+  },
+  {
+   "en": "glial-fibrillary acidic protein (GFAP)",
+   "zh": "胶质纤维酸性蛋白",
+   "abbrev": [
+    "GFAP"
+   ],
+   "source_line": 2729
+  },
+  {
+   "en": "growth associated protein 43 (GAP-43)",
+   "zh": "神经生长相关蛋白-43",
+   "abbrev": [
+    "GAP-43"
+   ],
+   "source_line": 2858
+  },
+  {
+   "en": "horizontal component of the ground reaction force (GRFh)",
+   "zh": "地面反作用力的水平分量",
+   "abbrev": [
+    "GRFh"
+   ],
+   "source_line": 3112
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "lipoprotein-related protein 4 (LPR4)",
+   "zh": "脂蛋白相关蛋白4",
+   "abbrev": [
+    "LPR4"
+   ],
+   "source_line": 3946
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

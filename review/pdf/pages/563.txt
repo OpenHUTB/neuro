@@ -1,0 +1,104 @@
+518    Part IV / Perception
+Another aspect of the population code is the vari­
+ability of a neuron’s response to the same stimulus. 
+Repeated presentation of a stimulus to a neuron sensi­
+tive to that stimulus will elicit a range of responses. 
+The most sensitive part of a neuron’s tuning curve lies 
+not at the peak but along the flanks, where the tuning 
+curve is steepest. Here, small changes in the value of 
+a stimulus produce the strongest change in response. 
+Changes in stimulus value must, however, be suffi­
+cient to elicit a change in response that significantly 
+exceeds the normal variability in the response of the 
+neuron. One can compare that amount of change to 
+the perceptual discrimination threshold. When many 
+neurons contribute to the discrimination, the signal-
+to-noise ratio increases, a process known as probabil­
+ity summation, and the critical difference in stimulus 
+value required for a significant change in neuronal 
+response is less.
+When the brain represents a piece of information, 
+an important consideration is the number of neurons 
+that participate in that representation. Although all 
+information about a visual stimulus is present in the 
+retina, the retinal representation is not sufficient for 
+object recognition. At the other end of the visual path­
+way, some neurons in the temporal lobe are selective 
+for complex objects, such as faces. Can an individual 
+cell represent something as complex as a particular 
+face? Such a hypothetical neuron has been dubbed a 
+“grandmother cell” because it would represent exclu­
+sively a person’s grandmother, or a “pontifical cell” 
+because it would represent the apex of a hierarchical 
+cognitive pathway.
+The nervous system does not, however, represent 
+entire objects by the activity of single neurons. Instead, 
+some cells represent parts of an object, and an ensemble 
+of neurons represents an entire object. Each member of 
+the ensemble may participate in different ensembles 
+that are activated by different objects. This arrange­
+ment is known as a distributed code. Distributed codes 
+can involve a few neurons or many. In any case, a dis­
+tributed code requires complex connectivity between 
+the cells representing a face and those representing the 
+name and experiences associated with that person.
+The foregoing discussion assumes that neurons 
+signal information by their firing rate and their line 
+labels. An alternative hypothesis is that the timing of 
+action potentials itself carries information, analogous 
+to Morse code. The code might be read from the syn­
+chronous firing of different sets of neurons over time. 
+At one instant, one group of cells might fire together 
+followed by the synchronous firing of another group. 
+Over a single train of action potentials, a single cell 
+could participate in many such ensembles. Whether 
+sensory information is represented this way and 
+whether the nervous system carries more informa­
+tion than that represented by firing rate alone are not 
+known.
+Highlights
+  1.  Vision is a constructive process fundamentally 
+different from the mere recording of visual input 
+as in a camera. Rather, the brain uses visual input 
+to infer information about the world around it, 
+including information about objects, such as 
+their sizes, shapes, distances, and identities and 
+how rapidly they are moving.
+  2.  The tuning of neural circuits for visual features 
+such as contrast, orientation, and motion often 
+matches the distribution of the feature in the 
+natural environment. This suggests an evolu­
+tionary, ethologically driven origin for the neural 
+circuitry.
+  3.  Visual circuitry, and thus vision, are modulated 
+by individual visual experience.
+  4.  Vision makes extensive use of parallel process­
+ing. The higher visual centers form two distinct 
+pathways. The dorsal pathway, located in pari­
+etal cortex, is involved in motion perception, 
+attention, and visually guided action. The ventral 
+pathway, located in temporal cortex, processes 
+form and objects. Further subdivisions of the 
+ventral pathway are specialized, for example, for 
+recognizing faces. These pathways, although dis­
+tinct, communicate with each other; this is likely 
+important for the perception of objects as coher­
+ent wholes.
+  5.  Parallel processing starts at the retina. Distinct 
+retinal circuits analyze each point of the visual 
+input for different local features including local 
+contrasts of achromatic bright versus dark, 
+red versus green, and blue versus yellow. The 
+information is sent out through distinct classes 
+of retinal ganglion cells (magnocelluar, parvo­
+celluar, and koniocellular, respectively, for the 
+three features noted) whose axons form the 
+optic nerves.
+  6.  The optic nerves from the two eyes regroup at the 
+optic chiasm such that all fibers from the left vis­
+ual hemifield project to the right hemisphere of 
+the brain, and vice versa. However, the parallel 
+retinal channels remain anatomically segregated 
+by eye and by visual feature, past a thalamic relay 
+station, the lateral geniculate nucleus (LGN), up 
+to primary visual cortex (V1).

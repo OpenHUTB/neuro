@@ -1,0 +1,77 @@
+Chapter 33 / Locomotion    787
+C. The isolated lumbar (L1–L6) spinal cord from a newborn 
+rat or mouse. Motor activity is recorded in flexor-related 
+L2 ventral roots and extensor-related L5 ventral roots on 
+either side of the cord. Locomotor-like activity is induced 
+by application of N-methyl-D-aspartate (NMDA) and sero­
+tonin (5-hydroxytryptamine, 5-HT) to the bathing solution. 
+Flexor-extensor alternation is seen as out-of-phase activ­
+ity between L2 and L5 ventral roots on the same side of 
+the cord (1 and 4; 2 and 3), and left–right alternations are 
+seen as out-of-phase activity between L2–L2 and L5–L5 
+ventral roots on either side of the cord (1 and 2; 3 and 4). 
+(Adapted, with permission, from Kiehn et al. 1999; data 
+from O Kiehn.)
+D. In vitro tadpole preparation, in which the spinal cord 
+remains in situ, showing ventral root recordings on the right 
+side (1) and on the left side (2 and 3). side of the spinal cord. 
+The swimming rhythm in the nervous system of the para­
+lyzed animal was induced by a brief stimulation of the skin 
+on the head. (Data from L Picton and KT Silar.)
+In Vitro Preparations Are Used to Study Central 
+Organization of Networks
+With in vitro preparations, the spinal cord or brain stem 
+is removed from the animal and placed in a bath that is 
+perfused with artificial cerebrospinal fluid (rodent, lam­
+prey, and turtle) (Figure 33–2C). Alternatively, the brain 
+stem and spinal cord are left in situ in the animal that is 
+paralyzed or immobilized and kept in vitro (tadpole and 
+zebrafish) (Figure 33–2D).
+In all cases, no rhythmic afferent inputs occur in the 
+cord, and motor activity is recorded in peripheral nerves 
+or, more often, in the ventral roots where the motor neu­
+rons have their axons leaving the spinal cord.
+Locomotion is induced chemically, either by appli­
+cation of glutamatergic or serotonergic receptor agonists 
+or a combination of both, or electrically by stimulating 
+the brain stem or peripheral afferents. Rhythm and pat­
+tern generation, circuit connectivity, cellular properties 
+of interneurons and motor neurons, and circuit neuro­
+modulation are studied with conventional electrophysi­
+ological methods, imaging, and anatomical tracing, or 
+with molecular genetic methods that allow manipula­
+tion and recording of identified populations of neurons.
+2
+C  Isolated spinal cord
+D  In situ spinal cord
+1
+2
+3
+1
+2
+3
+4
+100 ms
+Lumbar spinal cord
+L1
+L2
+L3
+L4
+L5
+L6
+1
+2
+3
+4
+3
+1
+wave of activity (Figure 33–3A) that propagates from 
+rostral to caudal body segments during forward pro­
+gression. This pattern can be recorded as an electromy­
+ogram (EMG) during locomotion in the intact animal 
+(Figure 33–3B) and as an electroneurogram in the 
+isolated spinal cord (Figure 33–3C). Activity in more 
+caudal roots occurs later than that in more rostral roots, 
+and the activity on each side of the body is reciprocal.
+In limbed animals, the pattern of muscle activity is 
+more complex and serves to support the body as well 

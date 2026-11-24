@@ -1,0 +1,75 @@
+Chapter 60 / Disorders of Thought and Volition in Schizophrenia    1497
+1980s, it lacked a plausible molecular or cellular mech­
+anism that might explain how synaptic pruning might 
+go awry in schizophrenia. Recent genetic analysis may 
+have provided a solution.
+Unbiased, large-scale genetic studies have found 
+that the strongest association with risk for schizophre­
+nia lies within the major histocompatibility (MHC) 
+locus on chromosome 6. The MHC locus encodes 
+many proteins involved in immune function. Fine 
+mapping of the locus pinpointed the largest genetic 
+association signal to the genes encoding complement 
+factor C4, a component of the classic complement 
+cascade that, outside the brain, is involved in tag­
+ging microbes and damaged cells for engulfment and 
+destruction by phagocytic cells. Subsequent analysis 
+showed that the risk for schizophrenia is elevated as 
+a function of increased expression in the brain of C4A 
+(one of two isoforms). This finding adds support to the 
+overpruning hypothesis because one function of the 
+complement system in brain is to tag weak or ineffi­
+cient synapses for removal by microglia (Figure 60–7).
+Elevated expression of the complement factor C4A 
+involved in synaptic pruning is certainly not the only 
+mechanism leading to schizophrenia. As with any 
+polygenic disorder, no one gene is necessary or suf­
+ficient for the disease phenotype. Thus, not everyone 
+with schizophrenia has a high-risk C4A genotype, and 
+not everyone with a high-risk C4A genotype develops 
+schizophrenia. Many other genes are implicated in the 
+risk for schizophrenia. Several such risk factors other 
+than C4 are involved in regulation of the complement 
+cascade, but the vast majority are not. Many of the 
+genes associated with schizophrenia that have been 
+identified to date are involved in various aspects of 
+the structure and function of synapses; several encode 
+ion channels. Thus, it seems likely that the genetic risk 
+for schizophrenia involves, at least in part, synaptic 
+function, synaptic plasticity, and synaptic pruning, 
+and overpruning of synapses during adolescence is 
+one plausible mechanism that should be explored fur­
+ther in studies of youth at high risk for schizophrenia. 
+Nevertheless, other pathways, as yet less well charac­
+terized, may also turn out to be important. We have a 
+long way to go in understanding the pathogenesis of 
+schizophrenia.
+Antipsychotic Drugs Act on Dopaminergic 
+Systems in the Brain
+All current antipsychotic drugs produce their thera­
+peutic effects by blocking D2 dopamine receptors in 
+the forebrain. These drugs have many other effects at 
+Development of schizophrenia symptoms
+B  Microglial phagocytosis 
+     of complement-tagged 
+     synapses
+A  High levels of C4A
+C  Overpruning
+C4
+C3b
+Microglial
+cell
+Figure 60–7  Complement factors and microglia have a 
+role in synapse elimination. Maturation and plasticity of the 
+nervous system involve both synaptogenesis and elimination 
+of weak synapses. Complement factor 3b (C3b) is thought to 
+serve as a “punishment signal” that identifies weak synapses 
+for phagocytosis by microglia. Complement factor 4 (C4), a 
+component of the complement cascade, is synthesized by 
+neurons and astrocytes and recruits C3b to weak synapses. In 
+humans, a complex genomic locus on chromosome 6 contains 
+varying numbers of copies of the genes that encode the com­
+plement factor C4 proteins, C4A and C4B. Variants within this 
+locus that give rise to high levels of C4A expression in brain 
+increase schizophrenia risk. (Reproduced, with permission, 
+from Christina Usher and Beth Stevens.)

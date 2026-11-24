@@ -1,0 +1,72 @@
+1152    Part VII / Development and the Emergence of Behavior
+Figure 46–20  Neurotrophic factors suppress caspase 
+activation and cell death. (Adapted from Jesenberger and 
+Jentsch 2002.)
+A. Two types of pathways trigger cell death: extrinsic activation 
+of surface membrane death receptors and intrinsic activation of 
+a mitochondrial pathway. Both pathways result in activation of 
+caspases such as caspase-8 and caspase-9, which initiate a 
+proteolytic cleavage cascade that converges at the level of 
+caspase-3 activation. Cleavage of the caspase precursor 
+removes the caspase prodomain and produces a proteolytically 
+active enzyme conformation.
+   The extrinsic pathway involves activation of death receptors 
+by ligands such as tumor necrosis factor receptor 1 or 
+Fas/CD95. The intrinsic pathway involves stress-induced signals 
+such as DNA damage that initiate the release of cytochrome c 
+from the mitochondrial intermembrane space. Cytochrome c 
+binds to Apaf-1 and recruits and activates caspase-9.
+B. Binding of neurotrophins to Trk receptors recruits the PI3 
+kinase pathway and Akt and suppresses the cell death pathway 
+by inhibiting caspase-9. This pathway is inhibited in developing 
+neurons by neurotrophic factors, explaining why withdrawal of 
+these factors leads to apoptosis. (Abbreviations: NGF, nerve 
+growth factor; P, phosphate.)
+Caspase-8
+Intrinsic
+death 
+signal
+DNA fragmentation
+Chromatin condensation
+Extrinsic
+death 
+signal
+Cytochrome c
+Mitochondria
+Apaf-1
+Caspase-9
+Caspase-3
+Cell death
+Intrinsic
+death 
+signal
+A
+B
+Cytochrome c
+Mitochondria
+Apaf-1
+Caspase-9
+Caspase-3
+Cell death
+Akt
+PI3
+DNA fragmentation
+Chromatin condensation
+TrkA
+NGF
+P
+P
+P
+P
+lymphocytes and other cells from apoptotic death. The 
+worm ced-3 gene encodes a protein closely related to a 
+class of mammalian cysteine proteases called caspases. 
+The worm ced-4 gene encodes a protein that is func­
+tionally related to a mammalian protein called apopto­
+sis activating factor-1 (Apaf-1).
+The mammalian apoptotic cell death pathway 
+works in a way that resembles the worm pathway 
+(Figure 46–20). The morphological and histochemical 
+changes that accompany the apoptosis of mamma­
+lian cells result from the activation of caspases, which 
+cleave specific aspartic acid residues within cellular 

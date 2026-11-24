@@ -1,0 +1,62 @@
+418    Part IV / Perception
+Figure 18–7  Afferent fibers innervating Merkel cells 
+respond continuously to pressure on the skin.
+A. 1. An individual slowly adapting type 1 (SA1) mechanorecep­
+tive fiber innervates a cluster of 22 Merkel cells (each labeled 
+with enhanced green fluorescent protein [eGFP]) in a touch 
+dome of the hairy skin. Left: In vivo epifluorescent images of 
+the isolated skin-nerve recording preparation. Asterisk (*) indi­
+cates the location of the associated guard hair within the touch 
+dome. Right: Confocal z-series projections of the entire touch 
+dome innervated by the SA1 fiber. Arrowheads are used to 
+align Merkel cells in the two images. 2. The SA1 fiber responds 
+to 5-second duration steps of pressure (measured in kilopas­
+cals [kPa]) applied over the touch dome (upper records) with 
+irregular, slowly adapting spike trains (recorded extracellularly), 
+whose mean frequency of firing is proportional to the applied 
+force (lower records). The neuron fires at its highest rate at the 
+start of stimulation and fires fewer spikes during maintained 
+pressure. (Reproduced, with permission, from Wellnitz et al. 
+2010.)
+B. A model of sensory transduction in SA1 mechanorecep­
+tors. Pressure on the skin opens Piezo2 channels (blue) in the 
+Merkel cell and in the peripheral neurite of the SA1 fiber that 
+receives synaptic input from the Merkel cell. Piezo2 channels 
+in the neurite open at the onset of stimulation (1) generating 
+the initial dynamic response to touch (2). Skin deformation 
+simultaneously activates Piezo2 channels in the Merkel cell (3), 
+depolarizing it and allowing voltage-gated CaV channels in the 
+Merkel cell (4) to open and release neurotransmitter continu­
+ously (5). Binding of the neurotransmitter further depolarizes 
+the SA1 neurite, producing sustained firing in the principal axon 
+(6). (Reproduced, with permission, from Maksimovic et al. 
+2014. Copyright © 2014 Springer Nature.)
+A
+B
+1
+2
+Stimulus pressure
+SA1 ﬁber activity
+1 s
+40 µm
+50 kPa
+400 µV
+Pressure
+Merkel cell
+Nucleus
+Piezo2
+Cav
+SAI afferent
+Dynamic
+Static
+Merkel cell clustering
+Stimuli
+Time
+1
+2
+3
+4
+5
+6
+2
+6

@@ -1,0 +1,320 @@
+{
+ "unit_id": "ch49_s003",
+ "entries": [
+  {
+   "en": "V1",
+   "zh": "初级视觉皮层",
+   "abbrev": [],
+   "source_line": 7528
+  },
+  {
+   "en": "V2",
+   "zh": "二级视觉皮层",
+   "abbrev": [],
+   "source_line": 7531
+  },
+  {
+   "en": "V3",
+   "zh": "三级视觉皮层",
+   "abbrev": [],
+   "source_line": 7534
+  },
+  {
+   "en": "V4",
+   "zh": "四级视觉皮层",
+   "abbrev": [],
+   "source_line": 7537
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "David Hubel",
+   "zh": "大卫休伯尔",
+   "abbrev": [],
+   "source_line": 1648
+  },
+  {
+   "en": "functional connectivity",
+   "zh": "功能连接 functional electrical stimulation (FES) && 功能性电刺激",
+   "abbrev": [],
+   "source_line": 2547
+  },
+  {
+   "en": "gap junction",
+   "zh": "细胞间隙连接",
+   "abbrev": [],
+   "source_line": 2607
+  },
+  {
+   "en": "induced pluripotent stem cells (iPSCs)",
+   "zh": "诱导性多功能干细胞",
+   "abbrev": [
+    "iPSCs"
+   ],
+   "source_line": 3248
+  },
+  {
+   "en": "neural cell adhesion molecule (NCAM)",
+   "zh": "神经细胞粘附分子",
+   "abbrev": [
+    "NCAM"
+   ],
+   "source_line": 4712
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "olfactory cortex",
+   "zh": "嗅觉皮层",
+   "abbrev": [],
+   "source_line": 4938
+  },
+  {
+   "en": "primary somatosensory cortex (S-I, S1)",
+   "zh": "初级躯体感觉皮层",
+   "abbrev": [
+    "S-I, S1"
+   ],
+   "source_line": 5717
+  },
+  {
+   "en": "primary auditory cortex (A1)",
+   "zh": "初级听觉皮层",
+   "abbrev": [
+    "A1"
+   ],
+   "source_line": 5837
+  },
+  {
+   "en": "Rostral auditory cortex (R)",
+   "zh": "嘴侧听觉皮层",
+   "abbrev": [
+    "R"
+   ],
+   "source_line": 6275
+  },
+  {
+   "en": "Rostrotemporal auditory cortex (R)",
+   "zh": "前颞听觉皮层",
+   "abbrev": [
+    "R"
+   ],
+   "source_line": 6281
+  },
+  {
+   "en": "secondary somatosensory cortex (S-II, S2)",
+   "zh": "次级躯体感觉皮层",
+   "abbrev": [
+    "S-II, S2"
+   ],
+   "source_line": 6398
+  },
+  {
+   "en": "Torsten Wiesel",
+   "zh": "托斯坦威泽尔",
+   "abbrev": [],
+   "source_line": 7280
+  },
+  {
+   "en": "visual experience",
+   "zh": "视觉经验",
+   "abbrev": [],
+   "source_line": 7722
+  },
+  {
+   "en": "-melanocyte-stimulating hormone (-MSH)",
+   "zh": "-黑素细胞刺激素",
+   "abbrev": [
+    "-MSH"
+   ],
+   "source_line": 70
+  },
+  {
+   "en": "affordance",
+   "zh": "功能可供性",
+   "abbrev": [],
+   "source_line": 249
+  },
+  {
+   "en": "% 眼视网膜内网层的一种神经元，其神经突起侧向地投射 amacrine cell",
+   "zh": "无长突细胞",
+   "abbrev": [],
+   "source_line": 349
+  },
+  {
+   "en": "anterior cingulate cortex (ACC)",
+   "zh": "前扣带皮层",
+   "abbrev": [
+    "ACC"
+   ],
+   "source_line": 482
+  },
+  {
+   "en": "axo-axonic synapse",
+   "zh": "轴–轴突触",
+   "abbrev": [],
+   "source_line": 685
+  },
+  {
+   "en": "Barrel cortex",
+   "zh": "桶状皮层",
+   "abbrev": [],
+   "source_line": 707
+  },
+  {
+   "en": "basket cell",
+   "zh": "篮状细胞",
+   "abbrev": [],
+   "source_line": 751
+  },
+  {
+   "en": "border cell",
+   "zh": "边界细胞",
+   "abbrev": [],
+   "source_line": 863
+  },
+  {
+   "en": "burst cell",
+   "zh": "爆发细胞",
+   "abbrev": [],
+   "source_line": 932
+  },
+  {
+   "en": "% 主要集中在耳蜗前腹侧核靠腹侧部,主要接受来自耳蜗顶部的低频纤维投射 bushy cell",
+   "zh": "多毛细胞",
+   "abbrev": [],
+   "source_line": 936
+  },
+  {
+   "en": "B-cell lymphoma-2 (Bcl-2)",
+   "zh": "B细胞淋巴瘤-2基因",
+   "abbrev": [
+    "Bcl-2"
+   ],
+   "source_line": 939
+  },
+  {
+   "en": "Cajal-Retzius cells",
+   "zh": "卡-雷氏细胞",
+   "abbrev": [],
+   "source_line": 949
+  },
+  {
+   "en": "Calyx of Held",
+   "zh": "花萼突触",
+   "abbrev": [],
+   "source_line": 964
+  },
+  {
+   "en": "cartwheel cell",
+   "zh": "车轮细胞",
+   "abbrev": [],
+   "source_line": 1015
+  },
+  {
+   "en": "cell assembly",
+   "zh": "细胞集合",
+   "abbrev": [],
+   "source_line": 1056
+  },
+  {
+   "en": "cell death (ced)",
+   "zh": "细胞死亡",
+   "abbrev": [
+    "ced"
+   ],
+   "source_line": 1059
+  },
+  {
+   "en": "cell line",
+   "zh": "细胞系",
+   "abbrev": [],
+   "source_line": 1062
+  },
+  {
+   "en": "central visual pathway",
+   "zh": "中枢视觉通路",
+   "abbrev": [],
+   "source_line": 1098
+  },
+  {
+   "en": "chandelier cell",
+   "zh": "吊灯细胞",
+   "abbrev": [],
+   "source_line": 1160
+  },
+  {
+   "en": "chromaffin cell",
+   "zh": "嗜铬细胞",
+   "abbrev": [],
+   "source_line": 1262
+  },
+  {
+   "en": "connectional specificity",
+   "zh": "连接特异性",
+   "abbrev": [],
+   "source_line": 1394
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

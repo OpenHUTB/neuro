@@ -1,0 +1,82 @@
+756    Part V / Movement
+Figure 31–16  A single muscle can 
+influence the motion about many 
+joints.
+A. Muscles that cross one joint can 
+accelerate an adjacent body seg­
+ment. For example, at the beginning 
+of the swing phase while running, 
+the hip flexor muscles are activated 
+to accelerate the thigh forward (red 
+arrow). This action causes the lower 
+leg to rotate backward (blue arrow) 
+and the knee joint to flex. To control 
+the knee joint flexion during the first 
+part of the swing phase, the knee 
+extensor muscles are activated and 
+undergo a lengthening contraction to 
+accelerate the lower leg forward (red 
+arrow) while it continues to rotate 
+backward (blue arrow).
+B. Many muscles cross more than 
+one joint to exert an effect on more 
+than one body segment. For example, 
+the hamstring muscles of the leg 
+accelerate the hip in the direction of 
+extension and the knee in the direc­
+tion of flexion (red arrows). During 
+running, at the end of the swing 
+phase, the hamstring muscles are 
+activated and undergo lengthening 
+contractions to control the forward 
+rotation of the leg (hip flexion and 
+knee extension). This strategy is more 
+economical than activating individual 
+muscles at the hip and knee joints to 
+control the forward rotation of the leg.
+can be displaced linearly (eg, the scapula on the trunk), 
+adding to the degrees of freedom about a joint.
+The off-axis attachment of muscles enhances the 
+flexibility of the skeletal motor system; the same move­
+ment can be achieved by activating different combina­
+tions of muscles. However, this additional flexibility 
+requires the nervous system to control the unwanted 
+actions. A solution used by the nervous system is to 
+organize relations among selected muscles to produce 
+specific actions. A particular sequence of muscle acti­
+vations is known as a muscle synergy, and movement is 
+produced through the coordinated activation of these 
+synergies. For example, EMG recordings of human 
+subjects suggest that variations of movements with the 
+same general purpose, such as grasping various objects 
+with the hand, reaching and pointing in different direc­
+tions, or walking and running at several speeds, are con­
+trolled by approximately five muscle synergies.
+The number of muscles that participate in a move­
+ment also varies with the speed of the movement. For 
+example, slow lifting of a load requires only that the 
+muscle torque slightly exceed the load torque (see Figure 
+31–14), and thus, only the flexor muscle is activated. This 
+strategy is used when lifting a handheld weight with the 
+elbow flexor muscles. In contrast, to perform this move­
+ment rapidly with an abrupt termination at an intended 
+joint angle, both the flexor and extensor muscles must be 
+activated. First, the flexor muscle is activated to acceler­
+ate the limb in the direction of flexion, followed by acti­
+vation of the extensor muscle to accelerate the limb in 
+the direction of extension, and finally a burst of activity 
+by the flexor muscle to increase the angular momentum 
+of the limb and the handheld weight in the direction 
+of flexion so that it arrives at the desired joint angle 
+(Figure 31–15B). The amount of extensor muscle activity 
+increases with the speed of the movement.
+Increases in movement speed introduce another 
+factor that the nervous system must control: unwanted 
+accelerations in other body segments. Because body 
+parts are connected to one another, motion in one part 
+can induce motion in another. The induced motion is 
+often controlled with lengthening contractions, such as 
+A
+B
+Direction of force exerted by muscle
+Direction of rotation of limb segment

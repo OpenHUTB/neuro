@@ -1,0 +1,167 @@
+62
+Disorders Affecting Social Cognition: 
+Autism Spectrum Disorder
+Advances in Basic and Translational Science Provide a Path to 
+Elucidate the Pathophysiology of Autism Spectrum Disorder
+Highlights
+M
+ental retardation, now referred to widely 
+as intellectual disability, is currently defined 
+as having an IQ below 70 accompanied by 
+marked deficits in adaptive functioning. Both terms 
+have been broadly used to label a variety of cognitive 
+impairments linked to prenatal or early postnatal brain 
+abnormalities. For decades, subsets of individuals with 
+rare intellectual disability syndromes, such as Rett syn­
+drome or fragile X syndrome, have been characterized 
+by their genetic etiologies. We are now beginning to 
+elucidate the complex genetics of more prevalent neu­
+rodevelopmental disorders without distinct physical 
+features that distinguish them, including so-called 
+idiopathic or nonsyndromic forms of autism spectrum 
+disorder (ASD). The combination of insights result­
+ing from the intensive study of rare genetic syndromes 
+coupled with successes in unraveling the genet­
+ics underlying idiopathic ASD has transformed our 
+understanding of normal and pathological develop­
+ment of the human brain.
+Common to all of these disorders are mental 
+impairments that persist throughout life, hampering 
+development and learning. Generally speaking, even 
+if all mental functions seem to be affected, conditions 
+with distinct etiologies and natural histories can be dif­
+ferentiated because some cognitive domains tend to be 
+Autism Spectrum Disorder Phenotypes Share Characteristic 
+Behavioral Features
+Autism Spectrum Disorder Phenotypes Also Share 
+Distinctive Cognitive Abnormalities
+Social Communication Is Impaired in Autism Spectrum 
+Disorder: The Mind Blindness Hypothesis
+Other Social Mechanisms Contribute to Autism 
+Spectrum Disorder
+People With Autism Show a Lack of Behavioral Flexibility
+Some Individuals With Autism Have Special Talents
+Genetic Factors Increase Risk for Autism 
+Spectrum Disorder
+Rare Genetic Syndromes Have Provided Initial Insights Into 
+the Biology of Autism Spectrum Disorders
+Fragile X Syndrome
+Rett Syndrome
+Williams Syndrome
+Angelman Syndrome and Prader-Willi Syndrome
+Neurodevelopmental Syndromes Provide Insight Into 
+the Mechanisms of Social Cognition
+The Complex Genetics of Common Forms of Autism 
+Spectrum Disorder Are Being Clarified
+Genetics and Neuropathology Are Illuminating the Neural 
+Mechanisms of Autism Spectrum Disorder
+Genetic Findings Can Be Interpreted Using Systems 
+Biological Approaches
+Autism Spectrum Disorder Genes Have Been Studied in 
+a Variety of Model Systems
+Postmortem and Brain Tissue Studies Provide Insight 
+Into Autism Spectrum Disorder Pathology
+
+1524    Part IX / Diseases of the Nervous System
+more impaired than others. And indeed, these differ­
+ences are reified in diagnostic schemes that draw dis­
+tinctions between developmental abnormalities that 
+affect primarily general cognition, social cognition, or 
+perception. These differential cognitive and behavioral 
+vulnerabilities may provide useful clues about the ori­
+gin and developmental time course of specific mental 
+functions in normal development.
+In this chapter, we focus principally on neurode­
+velopmental disorders that include abnormalities in 
+social functioning, including ASD, fragile X syndrome, 
+Williams syndrome, Rett syndrome, and Angelman 
+and Prader-Willi syndromes. These conditions all 
+impair highly sophisticated brain functions includ­
+ing social awareness and communication. ASD is a 
+prime focus for several reasons: the high prevalence 
+in the population; the overlap in genetic risks with 
+other common neuropsychiatric conditions, including 
+schizophrenia; and the absence of a defining neuropa­
+thology. They are also exemplars of the etiological and 
+phenotypic heterogeneity common to many psychiat­
+ric syndromes. In this respect, ASD is a paradigmatic 
+neuropsychiatric syndrome.
+Autism Spectrum Disorder Phenotypes Share 
+Characteristic Behavioral Features
+Profound social disability has probably always been 
+with us, but the characterization of autism as a medi­
+cal syndrome was first described in the literature in 
+1943 by Leo Kanner and in 1944 by Hans Asperger. 
+Today, clinicians and researchers think of autism as a 
+spectrum of disorders with two defining but highly 
+variable diagnostic features: impaired social com­
+munication and stereotyped behaviors with highly 
+restricted interests.
+Until recently, the term “Asperger syndrome” was 
+used to describe individuals who met these two diag­
+nostic criteria, but in whom language acquisition was 
+not delayed and IQ was in the normal range. In the 
+most recent edition of the standard psychiatric diagnos­
+tic manual, Diagnostic and Statistical Manual of Mental 
+Disorders, Fifth Edition (DSM-5), Asperger syndrome 
+along with a distinct disorder known as pervasive 
+developmental disorder not otherwise specified—
+designed to capture individuals with deficits in social 
+communication who did not meet full criteria in other 
+areas—were eliminated in favor of including variations 
+within a single spectrum construct.
+Autism spectrum disorder is present in at least 
+1.5% of the population. Rigorous epidemiological 
+studies estimate prevalence as high as 2.6% for the full 
+spectrum of social disability, far higher than estimated 
+only decades ago. The reasons for the increase in the 
+prevalence over a relatively short time frame are of 
+considerable interest and active debate, particularly 
+among the lay public. Within the scientific community, 
+a consensus has emerged that this increase reflects a 
+combination of changing diagnostic criteria, increased 
+awareness among families and health care profession­
+als, “diagnostic substitution” (in which individuals 
+who formerly would have been diagnosed with intel­
+lectual disability are now more likely to be identified as 
+socially disabled), and some true increase in incidence. 
+These issues will be discussed below with regard to 
+genetic risks.
+Autism spectrum disorders occur predomi­
+nantly in males, although the typically cited 4:1 
+male-to-female ratio has recently been called into 
+question based on concerns about male bias in the 
+approaches used to ascertain the diagnosis, includ­
+ing the diagnostic instruments. Even accounting for 
+these challenges, however, the cumulative evidence 
+suggests a ratio bias of at least 2:1 to 3:1 male excess. 
+Individuals across the IQ spectrum are affected, and 
+based on current diagnostic practices, about half of 
+all individuals with ASD also have intellectual dis­
+ability. By definition, ASD must be detectable before 
+3 years of age, but recent studies have shown that it 
+is possible to identify affected children in high-risk 
+families well within the first year of life. ASD occurs 
+in all countries and cultures and in every socioeco­
+nomic group.
+Although ASD clearly affects the brain, no defini­
+tive biological markers have yet been identified; thus, 
+diagnosis is based on behavioral criteria. This does not 
+mean that there are not strong biological correlates, 
+including specific gene mutations and neuroimaging 
+findings, but none of these are sufficiently specific or 
+predictive to be useful as an alternative to the gold 
+standard of clinical assessment. Moreover, because 
+behavior is variable during development and depends 
+on a number of factors—age, environment, social con­
+text, and availability and duration of remedial help—
+no single behavior is likely ever to be conclusively 
+diagnostic.
+Like other neurodevelopmental syndromes, ASD 
+typically endures throughout life. However, in recent 
+longitudinal studies, approximately 10% of clearly 
+affected children showed improvement, with little or 
+no evidence of social disability later in life. Autism is 
+not progressive. On the contrary, special educational 
+programs and professional support often lead to 
+improvements in behavior and adaptive function

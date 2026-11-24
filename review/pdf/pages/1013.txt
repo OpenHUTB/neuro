@@ -1,0 +1,56 @@
+968    Part V / Movement
+Figure 39–10  A motor brain–machine interface (BMI) can 
+control a prosthetic arm with 10 degrees of freedom.
+A. Examples of different hand configurations directed by the 
+BMI. The 10 degrees of freedom are three-dimensional arm 
+translation, three-dimensional wrist orientation, and four-
+dimensional hand shaping.
+B. A subject uses the prosthetic arm to pick up an object and 
+move it.
+C. Objects of different shapes and sizes are used to test the 
+generalization ability of the BMI. (Adapted from Wodlinger 
+et al. 2015.)
+and visual feedback together led to more accurate 
+movements than either type of sensory feedback alone.
+Furthermore, electrical microstimulation in the pri­
+mary somatosensory cortex can also be used to provide 
+tactile information. Nonhuman primates moved a BMI-
+directed cursor under visual feedback to hit different 
+visual targets, each of which elicited a different stimula­
+tion frequency. Subjects learned to use differences in the 
+stimulation feedback to distinguish the rewarded target 
+from the unrewarded targets. This demonstrates that 
+electrical microstimulation can also be used to provide 
+somatosensory feedback during BMI control.
+Finally, surrogate somatosensory information was 
+delivered via electrical microstimulation to a person 
+with paralysis and compromised sensory afferents. 
+The person reported naturalistic sensations at differ­
+ent locations of his hand and fingers corresponding to 
+different locations of stimulation in the primary soma­
+tosensory cortex.
+BMIs Can Be Used to Advance 
+Basic Neuroscience
+BMIs are becoming an increasingly important experi­
+mental tool for addressing basic scientific questions 
+about brain function. For example, cochlear implants 
+have provided insight into how the brain processes 
+sounds and speech, how the development of these 
+mechanisms is shaped by language acquisition, and 
+how neural plasticity allows the brain to interpret a 
+few channels of stimulation carrying impoverished 
+auditory information. Similarly, motor and communi­
+cation BMIs are helping to elucidate the neural mecha­
+nisms underlying sensorimotor control. Such scientific 
+findings can then be used to refine the design of BMIs.
+The key benefit of BMIs for basic science is that 
+they can simplify the brain’s input and output interface 
+with the outside world, without simplifying the com­
+plexities of brain processing that one wishes to study. 
+Scoop
+Fingers spread
+Thumb extension
+Pinch
+A  Robotic hand conﬁgurations
+B  Using the robotic hand to grasp objects
+C  Sample objects grasped by the robotic hand

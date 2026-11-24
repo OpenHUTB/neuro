@@ -1,0 +1,77 @@
+Chapter 54 / The Hippocampus and the Neural Basis of Explicit Memory Storage     1365
+Figure 54–15  Place cells form independent maps for differ­
+ent environments. Rate maps showing firing patterns of a sin­
+gle hippocampal place cell in different square enclosures, each 
+located in a different room. The rat was tested in one familiar (F) 
+and 11 novel (N) rooms (recordings only shown for four of the 
+novel rooms). The top row shows firing rate maps, whereas the 
+bottom row shows trajectories of the animal’s movement with 
+firing locations in red. The cell was active only in some of the 
+rooms (F, N1, N2, N3), where the firing locations were different. 
+When the rat was returned to the familiar room at the end of 
+the experiment, the cell’s firing field had a similar location to 
+the initial recording in the familiar room, indicating that a given 
+cell’s spatial firing pattern in the same environment is stable. 
+(Adapted, with permission, from Alme et al. 2014.)
+Taken together, these discoveries point to a net­
+work of functionally dedicated cells in the medial 
+entorhinal cortex reminiscent of the feature detectors 
+of the sensory cortices. The functional specificity of 
+each cell type stems from the cell’s representation of a 
+specific feature of behavior. In this sense, the entorhi­
+nal cell types differ from cells in most other associa­
+tion cortices, which integrate information from many 
+sources in ways that are not straightforward to decode.
+What are the key differences between space-coding 
+cells in the hippocampus and the medial entorhinal 
+cortex? A striking property of all entorhinal cell types 
+is the rigidity of their firing patterns. Ensembles of co-
+localized grid cells maintain the same intrinsic firing 
+pattern regardless of context or environment. When a 
+pair of grid cells has overlapping grid fields in one envi­
+ronment, their grid fields overlap also in other environ­
+ments. If their grid fields are opposite, or “out of phase,” 
+they will be opposite in other environments as well. A 
+similar rigidity is seen in head direction cells and bor­
+der cells: Cells with similar orientation in one environ­
+ment have similar orientations in other environments. 
+Speed cells also maintain their unique tuning to running 
+speed across environments. These findings suggest that 
+the medial entorhinal cortex, or modules of this cortical 
+circuit, may operate like a universal map of space that 
+disregards the details of the environment. By doing so, 
+the entorhinal map differs strongly from the place-cell 
+map of the hippocampus.
+F
+N1
+N2
+N5
+N3
+F
+The firing pattern of a hippocampal place cell is very 
+sensitive to changes in the environment. The place fields 
+of a given place cell in the hippocampus often switch 
+to encode a completely different spatial locale when 
+an animal’s environment undergoes a major change, a 
+process referred to as “remapping.” Sometimes even 
+minor changes in sensory or motivational inputs are 
+sufficient to elicit remapping. The lack of correlation 
+of hippocampal place maps for different environments 
+(Figure 54–15) is thought to facilitate storage of discrete 
+memories and minimize the risk that one memory will 
+be confused with another, a process termed interfer­
+ence. For an explicit memory system like the hippocam­
+pus, with millions of events to be stored, this may be a 
+huge advantage. For accurate and fast representation of 
+an animal’s position in space, as occurs in the medial 
+entorhinal cortex, it may instead be beneficial to use a 
+more stereotyped code that is less sensitive to environ­
+mental context or nonspatial sensory stimuli.
+Place Cells Are Part of the Substrate for 
+Spatial Memory
+In addition to representing the animal’s current loca­
+tion, place cells are thought to also store the memory 
+of a location in position-related firing patterns that 
+are evoked in the absence of the sensory inputs that 
+originally elicited the firing. For example, as an animal 
+sleeps after running repeated laps along a linear maze, 

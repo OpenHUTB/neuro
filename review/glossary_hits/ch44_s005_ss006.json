@@ -1,0 +1,324 @@
+{
+ "unit_id": "ch44_s005_ss006",
+ "entries": [
+  {
+   "en": "% 深度睡眠的最深阶段，脑电图呈现慢波 stage N3",
+   "zh": "非快速眼动阶段 3",
+   "abbrev": [],
+   "source_line": 6735
+  },
+  {
+   "en": "sleep apnea, cessation of breathing",
+   "zh": "睡眠呼吸暂停",
+   "abbrev": [],
+   "source_line": 6602
+  },
+  {
+   "en": "parasomnia",
+   "zh": "异态睡眠",
+   "abbrev": [],
+   "source_line": 5140
+  },
+  {
+   "en": "rapid eye movement (REM)",
+   "zh": "快速眼动",
+   "abbrev": [
+    "REM"
+   ],
+   "source_line": 5946
+  },
+  {
+   "en": "central pattern generators (CPGs)",
+   "zh": "中枢模式发生器",
+   "abbrev": [
+    "CPGs"
+   ],
+   "source_line": 1095
+  },
+  {
+   "en": "electroencephalogram (EEG)",
+   "zh": "脑电图",
+   "abbrev": [
+    "EEG"
+   ],
+   "source_line": 2054
+  },
+  {
+   "en": "how pathway",
+   "zh": "方法通路",
+   "abbrev": [],
+   "source_line": 3130
+  },
+  {
+   "en": "intracranial electroencephalography (iEEG)",
+   "zh": "颅内脑电图",
+   "abbrev": [
+    "iEEG"
+   ],
+   "source_line": 3418
+  },
+  {
+   "en": "left CPG (lF)",
+   "zh": "左中枢模式发生器",
+   "abbrev": [
+    "lF"
+   ],
+   "source_line": 3876
+  },
+  {
+   "en": "major depressive disorder",
+   "zh": "重性抑郁障碍",
+   "abbrev": [],
+   "source_line": 4080
+  },
+  {
+   "en": "right CPG (rF)",
+   "zh": "右中枢模式发生器",
+   "abbrev": [
+    "rF"
+   ],
+   "source_line": 6160
+  },
+  {
+   "en": "utilization behavior",
+   "zh": "使用性行为",
+   "abbrev": [],
+   "source_line": 7519
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "% 一种以情绪障碍为特征的精神性情绪障碍，也称为心境障碍（mood disorder），例如重性抑郁症（major depression）和双相障碍（bipolar disorder） affective disorder",
+   "zh": "情感障碍",
+   "abbrev": [],
+   "source_line": 239
+  },
+  {
+   "en": "anaclitic depression",
+   "zh": "依附性抑郁症",
+   "abbrev": [],
+   "source_line": 403
+  },
+  {
+   "en": "arousal",
+   "zh": "觉醒",
+   "abbrev": [],
+   "source_line": 591
+  },
+  {
+   "en": "Attention deficit hyperactivity disorder (ADHD)",
+   "zh": "注意缺陷多动障碍",
+   "abbrev": [
+    "ADHD"
+   ],
+   "source_line": 630
+  },
+  {
+   "en": "autism spectrum disorder (ASD)",
+   "zh": "孤独症谱系障碍",
+   "abbrev": [
+    "ASD"
+   ],
+   "source_line": 639
+  },
+  {
+   "en": "autobiographical memory",
+   "zh": "自传式记忆",
+   "abbrev": [],
+   "source_line": 645
+  },
+  {
+   "en": "% 习惯上将较易以量的变化来表达身体的发育称为身体的生长（physical growth），而将与质相联系的行为型及机能的系列变化多称为行为发育（behavior development）。 behavior development",
+   "zh": "行为发育",
+   "abbrev": [],
+   "source_line": 774
+  },
+  {
+   "en": "bone morphogenetic protein (BMP)",
+   "zh": "骨形态发生蛋白",
+   "abbrev": [
+    "BMP"
+   ],
+   "source_line": 851
+  },
+  {
+   "en": "bone morphogenetic protein receptors (BMPR)",
+   "zh": "骨形态发生蛋白受体",
+   "abbrev": [
+    "BMPR"
+   ],
+   "source_line": 854
+  },
+  {
+   "en": "casein-1 kinase epsilon or delta",
+   "zh": "酪蛋白-1激酶或",
+   "abbrev": [],
+   "source_line": 1018
+  },
+  {
+   "en": "center of pressure (CoP)",
+   "zh": "压力中心",
+   "abbrev": [
+    "CoP"
+   ],
+   "source_line": 1068
+  },
+  {
+   "en": "channelopathies",
+   "zh": "离子通道病",
+   "abbrev": [],
+   "source_line": 1166
+  },
+  {
+   "en": "Characteristic Deficit",
+   "zh": "典型缺陷",
+   "abbrev": [],
+   "source_line": 1178
+  },
+  {
+   "en": "Cheyne-Stokes respiration",
+   "zh": "潮式呼吸",
+   "abbrev": [],
+   "source_line": 1214
+  },
+  {
+   "en": "chordin",
+   "zh": "脊索发生素",
+   "abbrev": [],
+   "source_line": 1247
+  },
+  {
+   "en": "Complete androgen insensitivity syndrome (CAIS)",
+   "zh": "完全型雄激素不敏感综合症",
+   "abbrev": [
+    "CAIS"
+   ],
+   "source_line": 1361
+  },
+  {
+   "en": "coincidence detector",
+   "zh": "同时发生探测器",
+   "abbrev": [],
+   "source_line": 1413
+  },
+  {
+   "en": "conscious awareness",
+   "zh": "意识觉知",
+   "abbrev": [],
+   "source_line": 1434
+  },
+  {
+   "en": "continuous positive airway pressure (CPAP)",
+   "zh": "持续气道正压",
+   "abbrev": [
+    "CPAP"
+   ],
+   "source_line": 1446
+  },
+  {
+   "en": "cyclic nucleotide–gated channel",
+   "zh": "环核苷酸门控离子通道",
+   "abbrev": [],
+   "source_line": 1578
+  },
+  {
+   "en": "designer receptors exclusively activated by designer drugs (DREADDs)",
+   "zh": "设计药物激活的设计受体",
+   "abbrev": [
+    "DREADDs"
+   ],
+   "source_line": 1773
+  },
+  {
+   "en": "Diagnostic and Statistical Manual of Mental Disorders",
+   "zh": "《精神疾病诊断和统计手册》",
+   "abbrev": [],
+   "source_line": 1797
+  },
+  {
+   "en": "Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5)",
+   "zh": "《精神疾病诊断和统计手册（第五版）》",
+   "abbrev": [
+    "DSM-5"
+   ],
+   "source_line": 1800
+  },
+  {
+   "en": "% 特定物种的雄性和雌性在行为上往往表现出性别差异。 % 这种二态性行为（dimorphic behaviors）大致可分为两类：一类是“纯”二态性行为，即 2 种性别表现出不重叠的运动模式，以达到相似的目标； % 另一类是“混合”二态性行为，即其中某些行为是两性共有的，而其他行为则不一致。 sexually dimorphic behavior",
+   "zh": "性二态行为",
+   "abbrev": [],
+   "source_line": 1842
+  },
+  {
+   "en": "Dravet syndrome",
+   "zh": "婴儿严重肌阵挛性癫痫",
+   "abbrev": [],
+   "source_line": 1932
+  },
+  {
+   "en": "dysarthria",
+   "zh": "构音障碍",
+   "abbrev": [],
+   "source_line": 1963
+  },
+  {
+   "en": "dysdiadochokinesia",
+   "zh": "轮替运动障碍",
+   "abbrev": [],
+   "source_line": 1966
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

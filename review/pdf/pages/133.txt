@@ -1,0 +1,89 @@
+88    Part I / Overall Perspective
+Within the neocortex, information passes from 
+one synaptic relay to another using feedforward and 
+feedback connections. In the visual system, for exam­
+ple, feedforward projections from the primary visual 
+cortex to secondary and tertiary visual areas originate 
+mainly in layer III and terminate mainly in layer IV 
+of the target cortical area. In contrast, feedback projec­
+tions to earlier stages of processing originate from cells 
+in layers V and VI and terminate in layers I, II, and VI 
+(Figure 4–12).
+The cerebral cortex is organized functionally into 
+columns of cells that extend from the white matter to 
+the surface of the cortex. (This columnar organization 
+is not particularly evident in standard histological 
+preparations and was first discovered in electrophysi­
+ological studies.) Each column is about one-third of a 
+millimeter in diameter. The cells in each column form 
+a computational module with a highly specialized 
+function. Neurons within a column tend to have very 
+similar response properties, presumably because 
+they form a local processing network. The larger the 
+area of cortex dedicated to a function, the greater the 
+number of computational columns that are dedicated 
+to that function (Chapter 23). The highly discrimina­
+tive sense of touch in the fingers is a result of many 
+cortical columns in the large area of cortex dedicated 
+to processing somatosensory information from the 
+hand.
+Beyond the identification of the cortical column, a 
+second major insight from the early electrophysiologi­
+cal studies was that the somatosensory cortex contains 
+not one but several somatotopic maps of the body sur­
+face. The primary somatosensory cortex (anterior pari­
+etal cortex) has four complete maps of the skin, one 
+each in Brodmann areas 3a, 3b, 1, and 2. The thalamus 
+sends, in parallel, a lot of deep receptor information 
+(eg, from muscles) to area 3a and most of its cutane­
+ous information to areas 3b and 1. Area 2 receives 
+input from these thalamorecipient cortical areas and 
+may be responsible for our integrated perception of 
+three-dimensional solid objects, termed stereogno­
+sis. Neurons in the primary somatosensory cortex 
+project to neurons in adjacent areas, and these neu­
+rons in turn project to other adjacent cortical regions 
+(Figure 4–13). At higher levels in the hierarchy of 
+cortical connections, somatosensory information is 
+used in motor control, eye–hand coordination, and 
+memory related to touch.
+The cortical areas involved in the early stages of 
+sensory processing are concerned primarily with a 
+single sensory modality. Such regions are called pri­
+mary sensory or unimodal (sensory) association areas. 
+Information from the unimodal association areas con­
+verges on multimodal association areas of the cortex 
+concerned with combining sensory modalities (Figure 
+4–13). These multimodal association areas, which are 
+heavily interconnected with the hippocampus, appear 
+to be particularly important for two functions: (1) the 
+production of a unified percept and (2) the representa­
+tion of the percept in memory (we will return to this at 
+the end of this chapter).
+Thus, from the mechanical pressure on a recep­
+tor in the skin to the perception that a finger has been 
+touched by a friend shaking your hand, somatosen­
+sory information is processed in a series of increasingly 
+more complex circuits (networks) from the dorsal root 
+ganglia to the somatosensory cortex, to unimodal asso­
+ciation areas, and finally to multimodal association 
+areas. One of the primary purposes of somatosensory 
+information is to guide directed movement. As one 
+might imagine, there is a close linkage between the 
+somatosensory and motor functions of the cortex.
+Figure 4–12  Ascending and descending cortical pathways 
+are distinguished by the organization of their origins and 
+terminations within the cortical layers. Ascending or feed­
+forward pathways generally originate in superficial layers of 
+the cortex and invariably terminate in layer IV. Descending or 
+feedback pathways generally originate from deep layers and 
+terminate in layers I and VI. (Adapted, with permission, from 
+Felleman and Van Essen 1991.)
+Ascending
+Descending
+Multilaminar
+Superﬁcial
+layers (I–III)
+Layer IV
+Deep (Infragranular)
+layers (V, VI)

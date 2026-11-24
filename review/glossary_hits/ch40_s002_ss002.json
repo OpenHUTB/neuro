@@ -1,0 +1,345 @@
+{
+ "unit_id": "ch40_s002_ss002",
+ "entries": [
+  {
+   "en": "ventrolateral component of the ventromedial hypothalamus (VMHvl)",
+   "zh": "下丘脑腹内侧的腹外侧部分",
+   "abbrev": [
+    "VMHvl"
+   ],
+   "source_line": 7619
+  },
+  {
+   "en": "periaqueductal gray matter (PAG)",
+   "zh": "中脑导水管周围灰质",
+   "abbrev": [
+    "PAG"
+   ],
+   "source_line": 5317
+  },
+  {
+   "en": "ventral lateral aspect of the ventromedial hypothalamic nucleus (vlVMH)",
+   "zh": "下丘脑腹内侧核的腹侧侧面",
+   "abbrev": [
+    "vlVMH"
+   ],
+   "source_line": 7573
+  },
+  {
+   "en": "principal sensory trigeminal nucleus",
+   "zh": "三叉神经感觉主核",
+   "abbrev": [],
+   "source_line": 5736
+  },
+  {
+   "en": "lateral magnocellular nucleus of the anterior neostriatum (LMAN)",
+   "zh": "新纹状体前部大细胞核外侧部",
+   "abbrev": [
+    "LMAN"
+   ],
+   "source_line": 3813
+  },
+  {
+   "en": "Preganglionic autonomic motor neurons (PGC)",
+   "zh": "节前自主运动神经元",
+   "abbrev": [
+    "PGC"
+   ],
+   "source_line": 5676
+  },
+  {
+   "en": "trigeminal motor nucleus",
+   "zh": "三叉神经运动核",
+   "abbrev": [],
+   "source_line": 7388
+  },
+  {
+   "en": "ventral spinocerebellar tract (VSCT)",
+   "zh": "腹侧脊髓小脑束神经元",
+   "abbrev": [
+    "VSCT"
+   ],
+   "source_line": 7606
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "Edinger-Westphal nucleus",
+   "zh": "动眼神经副核",
+   "abbrev": [],
+   "source_line": 1999
+  },
+  {
+   "en": "left flexor motor neurons (lFmn)",
+   "zh": "左屈肌运动神经元",
+   "abbrev": [
+    "lFmn"
+   ],
+   "source_line": 3879
+  },
+  {
+   "en": "primary somatosensory cortex (S-I, S1)",
+   "zh": "初级躯体感觉皮层",
+   "abbrev": [
+    "S-I, S1"
+   ],
+   "source_line": 5717
+  },
+  {
+   "en": "right flexor motor neurons (rFmn)",
+   "zh": "右屈肌运动神经元",
+   "abbrev": [
+    "rFmn"
+   ],
+   "source_line": 6166
+  },
+  {
+   "en": "ventrolateral preoptic neuron",
+   "zh": "腹外侧视前神经元",
+   "abbrev": [],
+   "source_line": 7631
+  },
+  {
+   "en": "ventromedial hypothalamus (VMH)",
+   "zh": "腹内侧下丘脑",
+   "abbrev": [
+    "VMH"
+   ],
+   "source_line": 7641
+  },
+  {
+   "en": "abducens nucleus",
+   "zh": "外旋神经核",
+   "abbrev": [],
+   "source_line": 104
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "central autonomic network",
+   "zh": "中枢自主神经网络",
+   "abbrev": [],
+   "source_line": 1071
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "central neuron",
+   "zh": "中枢神经元",
+   "abbrev": [],
+   "source_line": 1089
+  },
+  {
+   "en": "commissural interneurons (CIN)",
+   "zh": "连合中间神经元",
+   "abbrev": [
+    "CIN"
+   ],
+   "source_line": 1338
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "dorsal premotor cortex (PMd)",
+   "zh": "背侧前运动皮层",
+   "abbrev": [
+    "PMd"
+   ],
+   "source_line": 1879
+  },
+  {
+   "en": "dorsal spinocerebellar tract (DSCT)",
+   "zh": "脊髓小脑背侧束",
+   "abbrev": [
+    "DSCT"
+   ],
+   "source_line": 1888
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  },
+  {
+   "en": "dorsomedial prefrontal cortex (DMPFC)",
+   "zh": "背内侧前额叶皮层",
+   "abbrev": [
+    "DMPFC"
+   ],
+   "source_line": 1897
+  },
+  {
+   "en": "dorsomedial nucleus of the hypothalamus (DMH)",
+   "zh": "下丘脑背内侧核",
+   "abbrev": [
+    "DMH"
+   ],
+   "source_line": 1900
+  },
+  {
+   "en": "dorsomedial thalamus (dmTHAL)",
+   "zh": "背内侧丘脑",
+   "abbrev": [
+    "dmTHAL"
+   ],
+   "source_line": 1906
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "Gustatory afferent nerve",
+   "zh": "味觉传入神经",
+   "abbrev": [],
+   "source_line": 2898
+  },
+  {
+   "en": "% XII hypoglossal nerve",
+   "zh": "舌下神经",
+   "abbrev": [],
+   "source_line": 3176
+  },
+  {
+   "en": "hypoglossal nucleus",
+   "zh": "舌下神经核",
+   "abbrev": [],
+   "source_line": 3179
+  },
+  {
+   "en": "Hypoglossal nucleus (nXIIts)",
+   "zh": "舌下神经核",
+   "abbrev": [
+    "nXIIts"
+   ],
+   "source_line": 3182
+  },
+  {
+   "en": "% A genetically identified type of mouse retinal ganglion cell called JAMB (J-RGC)3 JamB retinal ganglion cell (J-RGC)",
+   "zh": "JamB 视网膜神经节细胞",
+   "abbrev": [
+    "J-RGC",
+    "J-RGC"
+   ],
+   "source_line": 3493
+  },
+  {
+   "en": "lateral geniculate nucleus (LGN)",
+   "zh": "外侧膝状体核",
+   "abbrev": [
+    "LGN"
+   ],
+   "source_line": 3789
+  },
+  {
+   "en": "lateral hypothalamic area (LHA)",
+   "zh": "下丘脑外侧区",
+   "abbrev": [
+    "LHA"
+   ],
+   "source_line": 3792
+  },
+  {
+   "en": "lateral hypothalamus (LH)",
+   "zh": "外侧下丘脑",
+   "abbrev": [
+    "LH"
+   ],
+   "source_line": 3795
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

@@ -1,0 +1,99 @@
+Chapter 22 / Low-Level Visual Processing: The Retina    531
+encoded by a decrease in firing rate. If the ganglion 
+cell fired at a maintained rate of 10 spikes per second 
+and then decreased its rate, it would take about 100 ms 
+for the postsynaptic neuron to notice the change in fre­
+quency of action potentials. In contrast, an increase in 
+firing rate to 200 spikes per second is noticeable within 
+only 5 ms.
+Many Ganglion Cells Respond Strongly 
+to Edges in the Image
+To probe the responses of a ganglion cell in more detail, 
+one can test how the cell’s firing varies with the loca­
+tion and time course of a small spot of light focused on 
+different portions of the retina.
+A typical ganglion cell is sensitive to light in a 
+compact region of the retina near the cell body called 
+the cell’s receptive field. Within that area, one can often 
+distinguish a center region and surround region where 
+light produces opposite responses in the cell. An ON 
+cell, for example, fires faster when a bright spot is 
+focused in the cell’s receptive field center but decreases 
+its firing when the spot is focused on the surround. 
+If light covers both the center and the surround, the 
+response is much weaker than for center-only illumi­
+nation. A bright spot on the center combined with a 
+dark annulus covering the surround elicits very strong 
+firing. For an OFF cell, these relationships are reversed; 
+the cell is strongly excited by a dark spot and a bright 
+annulus (Figure 22–10).
+The output produced by a population of retinal 
+ganglion cells thus enhances regions of spatial contrast 
+in the input, such as an edge between two areas of dif­
+ferent intensity, and gives less emphasis to regions of 
+homogeneous illumination.
+The Output of Ganglion Cells Emphasizes Temporal 
+Changes in Stimuli
+When an effective light stimulus appears, a ganglion 
+cell’s firing typically increases sharply from the rest­
+ing level to a peak and then relaxes to an intermediate 
+rate. When the stimulus turns off, the firing rate drops 
+sharply then gradually recovers to the resting level.
+The rapidity of decline from the peak to the rest­
+ing level varies among ganglion cell types. Transient 
+neurons produce a burst of spikes only at the onset of 
+the stimulus, whereas sustained neurons maintain an 
+almost steady firing rate for several seconds during 
+stimulation (Figure 22–10).
+In general, however, the output of ganglion cells 
+favors temporal changes in visual input over periods 
+of constant light intensity. In fact, when an image is 
+stabilized on the retina with an eye-tracking device, it 
+fades from view within seconds. Fortunately, this never 
+happens in normal vision; even when we attempt to fix 
+our gaze, small automatic eye movements (saccades) 
+continually scan the image across the retina and pre­
+vent the world from disappearing (Chapter 25).
+Retinal Output Emphasizes Moving Objects
+Based on these observations, we can understand more 
+generally the response of ganglion cells to visual 
+inputs. For example, the edges of a moving object elicit 
+strong firing in the ganglion cell population because 
+these are the only regions of spatial contrast and the 
+only regions where the light intensity changes over 
+time (Figure 22–11).
+We can easily appreciate why the retina selectively 
+responds to these features. The outline of an object is 
+particularly useful for inferring its shape and identity. 
+Similarly, objects that move or change suddenly are 
+more worthy of immediate attention than those that 
+do not. Retinal processing thus extracts low-level fea­
+tures of the scene that are useful for guiding behavior 
+and selectively transmits those to the brain. In fact, the 
+rejection of features that are constant either in space or 
+in time accounts for the spatiotemporal sensitivity of 
+human perception (Box 22–1).
+Several Ganglion Cell Types Project to the Brain 
+Through Parallel Pathways
+Several different types of ganglion cells have been iden­
+tified on the basis of their morphology and responses to 
+light. The ON and OFF cells occur in every vertebrate 
+retina, and in the primate retina, two major classes of 
+cells, the P-cells and M-cells, each include ON and OFF 
+types (see Figure 22–2B). At any given distance from 
+the fovea, the receptive fields of M-cells (Latin magno, 
+large) are much larger than those of P-cells (Latin parvo, 
+small). The M-cells also have faster and more transient 
+responses than P-cells. Some ganglion cells are intrinsi­
+cally light-sensitive owing to expression of the visual 
+pigment melanopsin.
+In total, more than 20 types of ganglion cells have 
+been described. The population of each type covers 
+the retina in a tiled fashion, such that any point on the 
+retina lies within the receptive field center of at least 
+one ganglion cell. One can envision that the signals 
+from each population together send a distinct neural 
+representation of the visual field to the brain. In this 
+view, the optic nerve conveys 20 or more neural repre­
+sentations that differ in polarity (ON or OFF), spatial 
+resolution (fine or coarse), temporal responsiveness 

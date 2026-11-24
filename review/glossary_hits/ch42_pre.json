@@ -1,0 +1,322 @@
+{
+ "unit_id": "ch42_pre",
+ "entries": [
+  {
+   "en": "Positive and Negative Affect Schedule (PANAS)",
+   "zh": "正性负性情绪量表",
+   "abbrev": [
+    "PANAS"
+   ],
+   "source_line": 5638
+  },
+  {
+   "en": "Social Avoidance and Distress Scale",
+   "zh": "社交回避及苦恼量表",
+   "abbrev": [],
+   "source_line": 6645
+  },
+  {
+   "en": "% 研究心境（mood）和情绪（emotion）神经基础的科学 affective neuroscience",
+   "zh": "情感神经科学",
+   "abbrev": [],
+   "source_line": 243
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "Charles Darwin",
+   "zh": "查尔斯达尔文",
+   "abbrev": [],
+   "source_line": 1193
+  },
+  {
+   "en": "Preganglionic autonomic motor neurons (PGC)",
+   "zh": "节前自主运动神经元",
+   "abbrev": [
+    "PGC"
+   ],
+   "source_line": 5676
+  },
+  {
+   "en": "sympathetic nervous system (SNS)",
+   "zh": "交感神经系统",
+   "abbrev": [
+    "SNS"
+   ],
+   "source_line": 6996
+  },
+  {
+   "en": "Beck Anxiety Inventory",
+   "zh": "贝克焦虑问卷",
+   "abbrev": [],
+   "source_line": 764
+  },
+  {
+   "en": "heart rate variability",
+   "zh": "心率变异性",
+   "abbrev": [],
+   "source_line": 2985
+  },
+  {
+   "en": "movement-related neuron",
+   "zh": "运动相关神经元",
+   "abbrev": [],
+   "source_line": 4520
+  },
+  {
+   "en": "Neuroendocrine cell",
+   "zh": "神经内分泌细胞",
+   "abbrev": [],
+   "source_line": 4733
+  },
+  {
+   "en": "organism biology",
+   "zh": "有机体生物学",
+   "abbrev": [],
+   "source_line": 5021
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  },
+  {
+   "en": "somatic motor system",
+   "zh": "躯体运动系统",
+   "abbrev": [],
+   "source_line": 6663
+  },
+  {
+   "en": "the biology of the mind",
+   "zh": "心理生物学",
+   "abbrev": [],
+   "source_line": 7143
+  },
+  {
+   "en": "unconditioned stimulus (US)",
+   "zh": "非条件刺激",
+   "abbrev": [
+    "US"
+   ],
+   "source_line": 7498
+  },
+  {
+   "en": "% 术语表 % 安装英文字母的顺序进行排列（但不区分大小写） % 空格、数字在英文字符之前，特殊符号在英文符号之后 % 参考： https://zhuanlan.zhihu.com/p/273186198 %chap:preface %tablehtbp % 2tabular@#1@#2tabular %换行指令 % % 名词列表 tab:0_1 1.0 %设置表格内行间距 %4.5mm longtablelll % 参考：https://blog.csdn.net/weixin_43849277/article/details/115249293 % 设置标题的字体 % 字体设为small（对应五号字体，还有其他选择） % bf表示加粗显示 % stretch=1.25表示1.25倍行距 % justification=raggedright设置左对齐，默认情况应该就是左对齐，不齐可能是设置了首部缩进。 font=large,bf,stretch=1.25 % https://blog.csdn.net/maths_girl/article/details/107030167 *专用名词中英对照表 tab:0_1 英文（缩略词）",
+   "zh": "中文",
+   "abbrev": [],
+   "source_line": 24
+  },
+  {
+   "en": "-melanocyte-stimulating hormone (-MSH)",
+   "zh": "-黑素细胞刺激素",
+   "abbrev": [
+    "-MSH"
+   ],
+   "source_line": 70
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "Albany",
+   "zh": "奥尔巴尼",
+   "abbrev": [],
+   "source_line": 285
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "associative learning",
+   "zh": "联想学习",
+   "abbrev": [],
+   "source_line": 621
+  },
+  {
+   "en": "% 昼夜节律转录因子 BMAL1",
+   "zh": "脑和肌肉芳烃受体核转位蛋白1",
+   "abbrev": [],
+   "source_line": 839
+  },
+  {
+   "en": "body tilt with respect to earth vertical or body-in-space (BS)",
+   "zh": "身体相对于地球垂直倾斜或身体在空间中倾斜",
+   "abbrev": [
+    "BS"
+   ],
+   "source_line": 848
+  },
+  {
+   "en": "central autonomic network",
+   "zh": "中枢自主神经网络",
+   "abbrev": [],
+   "source_line": 1071
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "conditioned stimulus (CS)",
+   "zh": "条件刺激",
+   "abbrev": [
+    "CS"
+   ],
+   "source_line": 1385
+  },
+  {
+   "en": "congenital sensory neuropathy",
+   "zh": "先天性感觉性神经病变",
+   "abbrev": [],
+   "source_line": 1416
+  },
+  {
+   "en": "corticotropin-releasing hormone (CRH)",
+   "zh": "促肾上腺皮质激素释放激素",
+   "abbrev": [
+    "CRH"
+   ],
+   "source_line": 1504
+  },
+  {
+   "en": "delay eyeblink conditioning",
+   "zh": "延迟性眨眼条件反射",
+   "abbrev": [],
+   "source_line": 1731
+  },
+  {
+   "en": "Diagnostic and Statistical Manual of Mental Disorders",
+   "zh": "《精神疾病诊断和统计手册》",
+   "abbrev": [],
+   "source_line": 1797
+  },
+  {
+   "en": "Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5)",
+   "zh": "《精神疾病诊断和统计手册（第五版）》",
+   "abbrev": [
+    "DSM-5"
+   ],
+   "source_line": 1800
+  },
+  {
+   "en": "experience sampling",
+   "zh": "经验采样",
+   "abbrev": [],
+   "source_line": 2246
+  },
+  {
+   "en": "extrapyramidal motor system",
+   "zh": "锥体外运动系统",
+   "abbrev": [],
+   "source_line": 2282
+  },
+  {
+   "en": "fusimotor system",
+   "zh": "肌梭运动系统",
+   "abbrev": [],
+   "source_line": 2559
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "growth associated protein 43 (GAP-43)",
+   "zh": "神经生长相关蛋白-43",
+   "abbrev": [
+    "GAP-43"
+   ],
+   "source_line": 2858
+  },
+  {
+   "en": "hormonal action",
+   "zh": "荷尔蒙作用",
+   "abbrev": [],
+   "source_line": 3121
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

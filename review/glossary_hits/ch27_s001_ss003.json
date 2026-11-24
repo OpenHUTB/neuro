@@ -1,0 +1,328 @@
+{
+ "unit_id": "ch27_s001_ss003",
+ "entries": [
+  {
+   "en": "body tilt with respect to earth vertical or body-in-space (BS)",
+   "zh": "身体相对于地球垂直倾斜或身体在空间中倾斜",
+   "abbrev": [
+    "BS"
+   ],
+   "source_line": 848
+  },
+  {
+   "en": "gravitoinertial acceleration (GIA)",
+   "zh": "重力-惯性加速度",
+   "abbrev": [
+    "GIA"
+   ],
+   "source_line": 2837
+  },
+  {
+   "en": "% 所以叫毛细胞，是因为这种细胞有一个发状纤维束 hair bundle",
+   "zh": "发状纤维束",
+   "abbrev": [],
+   "source_line": 2924
+  },
+  {
+   "en": "canal signals",
+   "zh": "半规管信号",
+   "abbrev": [],
+   "source_line": 976
+  },
+  {
+   "en": "descending vestibular nucleus",
+   "zh": "前庭神经下核",
+   "abbrev": [],
+   "source_line": 1770
+  },
+  {
+   "en": "Head direction cell",
+   "zh": "头部朝向细胞",
+   "abbrev": [],
+   "source_line": 2982
+  },
+  {
+   "en": "horizontal component of the ground reaction force (GRFh)",
+   "zh": "地面反作用力的水平分量",
+   "abbrev": [
+    "GRFh"
+   ],
+   "source_line": 3112
+  },
+  {
+   "en": "hyperpolarization-activated cyclic nucleotide-gated channel (HCN)",
+   "zh": "超极化激活环核苷酸门控阳离子通道",
+   "abbrev": [
+    "HCN"
+   ],
+   "source_line": 3169
+  },
+  {
+   "en": "lateral magnocellular nucleus of the anterior neostriatum (LMAN)",
+   "zh": "新纹状体前部大细胞核外侧部",
+   "abbrev": [
+    "LMAN"
+   ],
+   "source_line": 3813
+  },
+  {
+   "en": "percentage of maximum score possible (POMP)",
+   "zh": "可能的最大分数百分比",
+   "abbrev": [
+    "POMP"
+   ],
+   "source_line": 5305
+  },
+  {
+   "en": "piezo type mechanosensitive ion channel component 1, Piezo1",
+   "zh": "压电型机械敏感离子通道组件1",
+   "abbrev": [],
+   "source_line": 5455
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  },
+  {
+   "en": "Suppressor of cytokine signaling 3 (SOCS3)",
+   "zh": "细胞因子信号通路抑制因子3",
+   "abbrev": [
+    "SOCS3"
+   ],
+   "source_line": 6971
+  },
+  {
+   "en": "% ‌Tetraspan membrane protein in hair-cell stereocilia‌，也被称为Lhfpl5（Lipoma HMGIC fusion partner-like 5 protein），是一种跨膜蛋白，主要表达在听觉系统的内耳毛细胞立体纤毛上。该蛋白在维持毛细胞的机械敏感性和听觉功能中起着重要作用‌ % 官方命名法 LHFPL5 基因 tetraspan membrane protein in hair-cell stereocilia (TMHS, LHFPL5)",
+   "zh": "毛细胞静纤毛中的四跨膜蛋白",
+   "abbrev": [
+    "TMHS, LHFPL5"
+   ],
+   "source_line": 7134
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "% 动作电位的最后部分，即出现在细胞膜强烈去极化之后的超极化过程，也称为回射（undershoot） after-hyperpolarization",
+   "zh": "后超极化",
+   "abbrev": [],
+   "source_line": 253
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "body angle relative to the foot (BF)",
+   "zh": "身体相对于脚的角度",
+   "abbrev": [
+    "BF"
+   ],
+   "source_line": 845
+  },
+  {
+   "en": "% 主要集中在耳蜗前腹侧核靠腹侧部,主要接受来自耳蜗顶部的低频纤维投射 bushy cell",
+   "zh": "多毛细胞",
+   "abbrev": [],
+   "source_line": 936
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "compensatory response",
+   "zh": "补偿响应",
+   "abbrev": [],
+   "source_line": 1349
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "dorsolateral striatum (DLS)",
+   "zh": "背外侧纹状体",
+   "abbrev": [
+    "DLS"
+   ],
+   "source_line": 1894
+  },
+  {
+   "en": "dorsomedial striatum (DMS)",
+   "zh": "背内侧纹状体",
+   "abbrev": [
+    "DMS"
+   ],
+   "source_line": 1903
+  },
+  {
+   "en": "elevation, supraduction",
+   "zh": "上转（角膜向上的眼球运动）",
+   "abbrev": [],
+   "source_line": 2076
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  },
+  {
+   "en": "extracellular signal-regulated kinase",
+   "zh": "细胞外信号调节激酶",
+   "abbrev": [],
+   "source_line": 2276
+  },
+  {
+   "en": "extrapyramidal motor system",
+   "zh": "锥体外运动系统",
+   "abbrev": [],
+   "source_line": 2282
+  },
+  {
+   "en": "fiber tract",
+   "zh": "纤维束",
+   "abbrev": [],
+   "source_line": 2357
+  },
+  {
+   "en": "fibroblast growth factor (FGF)",
+   "zh": "成纤维细胞生长因子",
+   "abbrev": [
+    "FGF"
+   ],
+   "source_line": 2363
+  },
+  {
+   "en": "fibrous astrocyte",
+   "zh": "纤维性星形胶质细胞",
+   "abbrev": [],
+   "source_line": 2366
+  },
+  {
+   "en": "fusimotor system",
+   "zh": "肌梭运动系统",
+   "abbrev": [],
+   "source_line": 2559
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "granule cell",
+   "zh": "颗粒细胞",
+   "abbrev": [],
+   "source_line": 2828
+  },
+  {
+   "en": "Gustatory afferent nerve",
+   "zh": "味觉传入神经",
+   "abbrev": [],
+   "source_line": 2898
+  },
+  {
+   "en": "hair cell",
+   "zh": "毛细胞",
+   "abbrev": [],
+   "source_line": 2927
+  },
+  {
+   "en": "horizontal plane",
+   "zh": "水平面",
+   "abbrev": [],
+   "source_line": 3118
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

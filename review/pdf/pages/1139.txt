@@ -1,0 +1,79 @@
+1094    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+Figure 44–9  Narcolepsy is associated with a loss of hypo­
+thalamic neurons that produce the orexin neuropeptides. A 
+dramatic loss of orexinergic neurons (green dots) is evident in 
+these drawings of sections through the brain at the level of the 
+mammillary bodies in an individual with narcolepsy (right) com­
+pared to a normal brain (left). (Reproduced, with permission, 
+from Crocker et al. 2005. Copyright © 2005 American Academy 
+of Neurology.)
+neurotransmitter, has become clear only in the last two 
+decades. Narcolepsy typically begins in the teen years 
+as moderate to severe sleepiness every day, even with 
+ample amounts of sleep at night. People with narco­
+lepsy can easily fall asleep in class, while driving, or 
+during other activities when sleep might be embar­
+rassing or dangerous. Unlike sleep apnea, their sleep is 
+restorative, and they often feel much more alert after a 
+15- to 20-minute nap.
+In addition, in people with narcolepsy, elements of 
+REM sleep often occur during wakefulness. For exam­
+ple, at night, while falling asleep or waking up, an 
+individual with narcolepsy might find himself unable 
+to move (sleep paralysis) or may have vivid dream-like 
+hallucinations (hypnagogic or hypnopompic hallucinations) 
+superimposed on wakefulness. Even more mysteri­
+ously, during the day, when surprised with a good 
+joke or by unexpectedly seeing a friend, a person with 
+narcolepsy can develop cataplexy, emotionally trig­
+gered muscle weakness that is similar to the paralysis 
+of REM sleep. Mild cataplexy can cause weakness of 
+the face and neck, but when severe, the individual can 
+lose all muscle control, collapse to the ground, and be 
+unable to move for 1 to 2 minutes.
+Narcolepsy remained mysterious until the late 
+1990s when a new family of peptide neurotransmitters, 
+Control
+Internal
+capsule
+Internal
+capsule
+Fornix
+Fornix
+3rd
+ventricle
+3rd
+ventricle
+Medial
+mammillary
+nucleus
+Medial
+mammillary
+nucleus
+Narcolepsy
+orexins (also known as hypocretins), was discovered. 
+There are two orexin peptides, derived from the same 
+mRNA precursor, and they are found only in cells in 
+the posterior lateral hypothalamus. It was soon found 
+that loss of orexin signaling in animals or humans 
+could reproduce the entire narcolepsy phenotype. 
+People with narcolepsy show a highly selective loss 
+of more than 90% of their orexin neurons, while other 
+types of hypothalamic neurons are spared. This cell 
+loss is probably due to an autoimmune attack as it is 
+linked to genes that affect immune function and has 
+been triggered by seasonal influenza epidemics and 
+use of a certain influenza vaccine. Recently, researchers 
+discovered that people with narcolepsy have immune 
+cells (T lymphocytes) that target the orexin neuropep­
+tides (Figure 44–9).
+Orexinergic neurons promote wakefulness and 
+suppress REM sleep, in part by activating monoamin­
+ergic neurons in the locus ceruleus and dorsal raphe as 
+well as REM-off GABAergic neurons in the periaque­
+ductal gray matter, all of which inhibit the REM sleep 
+generating neurons in the pons. Thus, people and ani­
+mals with loss of orexinergic neurons have great dif­
+ficulty remaining awake for long periods, and REM 
+sleep is disinhibited, such that REM sleep (or com­
+ponents of REM sleep, such as motor atonia during 

@@ -1,0 +1,104 @@
+250    Part III / Synaptic Transmission
+In presynaptic neurons neurons without active zones, 
+the distinction between neuronal and hormonal trans­
+mission becomes blurred. For example, the neurons in 
+the autonomic nervous system that innervate smooth 
+muscle reside at some distance from their postsynaptic 
+cells and do not have specialized release sites in their 
+terminals. Synaptic transmission between these cells 
+is slower and relies on a more widespread diffusion 
+of transmitter. Furthermore, the same transmitter sub­
+stance can be released differently from different cells. 
+A substance can be released from one cell as a conven­
+tional transmitter acting directly on neighboring cells. 
+From other cells, it can be released in a less focused 
+way as a modulator, producing a more diffuse action; 
+and from still other cells, it can be released into the 
+blood stream as a neurohormone.
+Although a variety of chemicals serve as neuro­
+transmitters, including both small molecules and pep­
+tides (Chapter 16), the action of a transmitter depends 
+on the properties of the postsynaptic receptors that 
+recognize and bind the transmitter, not the chemical 
+properties of the transmitter. For example, ACh can 
+excite some postsynaptic cells and inhibit others, and 
+at still other cells, it can produce both excitation and 
+inhibition. It is the receptor that determines the action 
+of ACh, including whether a cholinergic synapse is 
+excitatory or inhibitory.
+Within a group of closely related animals, a trans­
+mitter substance binds conserved families of recep­
+tors and is often associated with specific physiological 
+functions. In vertebrates, ACh acts on excitatory ACh 
+receptors at all neuromuscular junctions to trigger con­
+traction while also acting on inhibitory ACh receptors 
+to slow the heart.
+The distinction between the transmitting and 
+receptive processes is not absolute; many presynap­
+tic terminals contain transmitter receptors that can 
+modify the release process. In some instances, these 
+presynaptic receptors are activated by the transmitter 
+released from the same presynaptic terminal. In other 
+instances, the presynaptic terminal can be contacted 
+by presynaptic terminals from other classes of neurons 
+that release distinct neurotransmitters.
+The notion of a receptor was introduced in the late 
+19th century by the German bacteriologist Paul Ehrlich 
+to explain the selective action of toxins and other phar­
+macological agents and the great specificity of immu­
+nological reactions. In 1900, Ehrlich wrote: “Chemical 
+substances are only able to exercise an action on the 
+tissue elements with which they are able to establish 
+an intimate chemical relationship … [This relationship] 
+must be specific. The [chemical] groups must be 
+adapted to one another … as lock and key.”
+In 1906, the English pharmacologist John Langley 
+postulated that the sensitivity of skeletal muscle to 
+curare and nicotine was caused by a “receptive mol­
+ecule.” A theory of receptor function was later devel­
+oped by Langley’s students (in particular, A.V. Hill 
+and Henry Dale), a development that was based on 
+concurrent studies of enzyme kinetics and cooperative 
+interactions between small molecules and proteins. As 
+we shall see in the next chapter, Langley’s “receptive 
+molecule” has been isolated and characterized as the 
+ACh receptor of the neuromuscular junction.
+All receptors for chemical transmitters have two 
+biochemical features in common:
+1.	 They are membrane-spanning proteins. The 
+region exposed to the external environment of 
+the cell recognizes and binds the transmitter from 
+the presynaptic cell.
+2.	 They carry out an effector function within the target 
+cell. The receptors typically influence the opening 
+or closing of ion channels.
+Activation of Postsynaptic Receptors Gates Ion 
+Channels Either Directly or Indirectly
+Neurotransmitters control the opening of ion channels 
+in the postsynaptic cell either directly or indirectly. 
+These two classes of transmitter actions are medi­
+ated by receptor proteins derived from different gene 
+families.
+Receptors that gate ion channels directly, such as 
+the ACh receptor at the neuromuscular junction, are 
+composed of four or five subunits that form a sin­
+gle macromolecule. Such receptors contain both an 
+extracellular domain that forms the binding site for 
+the transmitter and a membrane-spanning domain 
+that forms an ion-conducting pore (Figure 11–9A). 
+This kind of receptor is often referred to as ionotropic 
+because the receptor directly controls ion flux. Upon 
+binding neurotransmitter, the receptor undergoes a 
+conformational change that opens the ion channel. 
+The actions of ionotropic receptors, also called receptor-
+channels or ligand-gated channels, are discussed in detail 
+in Chapters 12 and 13.
+Receptors that gate ion channels indirectly, like 
+the several types of receptors for norepinephrine or 
+dopamine in neurons of the cerebral cortex, are nor­
+mally composed of one or at most two subunits that 
+are distinct from the ion channels they regulate. These 
+receptors, which commonly have seven membrane-
+spanning α-helixes, act by altering intracellular meta­
+bolic reactions and are often referred to as metabotropic 
+receptors. Activation of these receptors often stimulates 

@@ -1,0 +1,103 @@
+1518    Part IX / Diseases of the Nervous System
+and also suggests new interpretations of such stimuli 
+that help the patient cope with the experience. Where 
+possible and when tolerable to patients, gradual transi­
+tion to real-world exposures to phobic stimuli can be 
+employed.
+Exposure therapy produces extinction learning in 
+analogy with studies of animal behavior. The memory 
+of the phobic stimulus is not erased, but the fearful 
+response is suppressed by new information that the 
+stimulus and the context in which it is experienced 
+are not dangerous. Animal physiology and lesioning 
+studies and human imaging studies demonstrate that 
+the prefrontal cortex is required for extinction learn­
+ing and that the hippocampus is required for learning 
+new contexts for familiar events or stimuli (eg, that a 
+helicopter flying overhead does not portend an attack).
+Electroconvulsive Therapy Is Highly Effective 
+Against Depression
+Although it still conjures up negative images in the 
+popular imagination, electroconvulsive therapy (ECT) 
+administered with modern anesthesia is medically 
+safe and a tolerable patient experience, and it remains 
+a highly effective intervention for the acute treatment 
+of serious major depressive disorder. It is most often 
+used when depressive symptoms are severe and medi­
+cations and psychotherapies have proven ineffective. 
+It is also effective in both the depressed and manic 
+phases of bipolar disorder. It is not effective for anxiety 
+disorders in the absence of a mood disorder and is not 
+used to treat them clinically.
+Generally, six to eight treatments are given, most 
+commonly on an outpatient basis. Patients are anes­
+thetized, and electrical stimulation is administered 
+just above the threshold to produce electroencephalo­
+graphic evidence of a generalized seizure. The major 
+side effect is a variable degree of anterograde and 
+retrograde amnesia. Amnesia can be minimized, but 
+not eliminated, by placing the electrodes unilaterally 
+and using the lowest level of electrical stimulation 
+needed. Rodents given ECT exhibit massive release 
+of neurotransmitters, which causes significant activa­
+tion of gene expression, presumably leading to large-
+scale neural plasticity. However, the precise molecules, 
+cells, and circuits involved in the therapeutic response 
+remain unknown.
+Newer Forms of Neuromodulation Are Being 
+Developed to Treat Depression
+Other forms of therapeutic electrical stimulation of 
+the brain are being explored, motivated by the desire 
+to improve upon the therapeutic effects of ECT while 
+diminishing its side effects. These approaches are often 
+described as “neuromodulation.”
+Transcranial magnetic stimulation (TMS) employs a 
+device on the scalp to deliver brief pulses of rapidly 
+alternating magnetic stimulation. This induces cur­
+rents to flow within axons in regions of cerebral cor­
+tex beneath the device. Daily administration of TMS 
+over the left prefrontal cortex is safe and was effective 
+enough to have received regulatory approval by the 
+US Food and Drug Administration. Nonetheless, in 
+subsequent trials, its efficacy appears to be only mod­
+est. Additional clinical experiments are under way 
+aimed at improving efficacy.
+Alternative therapies under development include 
+magnetic seizure therapy, an alternative to ECT in 
+which a magnetic field is the used to produce a seizure. 
+The hope for this experimental therapy is to reproduce 
+the efficacy of ECT with less anterograde and retro­
+grade amnesia.
+Deep brain stimulation (DBS), mentioned above, is 
+an invasive neuromodulatory treatment in wide use for 
+treatment of the motor symptoms of Parkinson disease 
+and of essential tremor. For treatment of Parkinson dis­
+ease, an electrode is typically placed within the subtha­
+lamic nucleus, a component of basal ganglia circuitry 
+involved in motor control that is well understood com­
+pared with circuits that regulate mood. A DBS electrode 
+is connected by a wire that exits the skull and travels 
+under the scalp and skin of the neck to a controller and 
+battery pack that resides in the chest, much like a car­
+diac pacemaker battery. The rate at which the electrode 
+stimulates its target can be controlled externally and is 
+typically adjusted by the treatment team to optimize 
+the therapeutic response. During the past decade, clini­
+cal trials of DBS have been extended from Parkinson 
+disease and other movement disorders to psychiatric 
+disorders. In addition to its use in treatment-refractory 
+depression, DBS is being studied for the treatment of 
+obsessive-compulsive disorder.
+Several locations in the brain have been targets 
+for DBS to treat depression. As described in Figure 
+61–4, the rostral anterior (subgenual) cingulate cortex 
+is activated by sadness. Accordingly, it has been used 
+as a DBS target for treatment-resistant depression (Figure 
+61–8). In some clinical series, 60% of treatment-resist­
+ant patients achieved stable improvement with stim­
+ulation of the subgenual cingulate cortex. However, 
+similar levels of efficacy using this target could not be 
+replicated in a large multisite clinical trial. Differences 
+in patient selection, interindividual differences in brain 
+anatomy, or small differences in electrode placement 
+may account for the disparate results seen to date. To 

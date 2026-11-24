@@ -1,0 +1,49 @@
+160    Part II / Cell and Molecular Biology of Cells of the Nervous System
+Figure 7–21  Microglia interact with and sculpt synaptic ele­
+ments in the healthy brain. Two-photon imaging in the olfac­
+tory bulb of adult mice shows microglial processes expressing 
+a fractalkine receptor–GFP fusion (CX3CR1-GFP) (green) con­
+necting to tdTomato-labeled neurons (red). (Reproduced, with 
+permission, from Hong and Stevens 2016.)
+Figure 7–20  Large numbers of microglia reside in the 
+mammalian central nervous system. The micrograph on 
+the left shows microglia (in brown, immunocytochemistry) in 
+the cerebral cortex of an adult mouse. The blue blobs are the 
+nuclei of nonmicroglial cells. The microglial cells have fine, lacy 
+processes, as shown in the higher magnification micrograph 
+on the right. (Reproduced, with permission, from Berry et al. 
+2002.)
+and dying cells and toxic proteins, actions that are criti­
+cal for preventing further damage and maintaining 
+brain homeostasis. Although critical for the immune 
+response to infection or trauma, microglia also con­
+tribute to pathological neuroinflammation by releas­
+ing cytokines and neurotoxic proteins and by inducing 
+neurotoxic reactive astrocytes. They also contribute to 
+synapse loss and dysfunction in models of Alzheimer 
+disease and neurodegenerative disease.
+Choroid Plexus and Ependymal Cells Produce 
+Cerebrospinal Fluid
+The function of neurons and glia is tightly regulated 
+by the extracellular environment of the CNS. Intersti­
+tial fluid (ISF) fills spaces between neurons and glia in 
+the parenchyma. Cerebrospinal fluid (CSF) bathes the 
+brain’s ventricles, the subarachnoid space of the brain 
+and spinal cord, and the major cisterns of the CNS. The 
+ISF and CSF deliver nutrients to cells in the CNS, main­
+tain ion homeostasis, and serve as a removal system 
+for metabolic waste products. In conjunction with the 
+meningeal layers that surround the brain and spinal 
+cord, the CSF provides a cushion that protects CNS 
+tissues from mechanical damage. The fluid environ­
+ment of the CNS is maintained by endothelial cells of 
+the blood–brain barrier and choroid plexus epithelial 
+cells of the blood–CSF barrier. These barriers not only 
+serve to regulate the extracellular environment of the 
+brain and spinal cord but also relay critical information 
+between the CNS and the periphery.
+The cells of the choroid plexus and the ependymal 
+layer contribute to CSF production, composition, and 
+dynamics. The choroid plexuses appear as epithelial 
+invaginations soon after neural tube closure where 
+the lateral, third, and fourth ventricles will eventually 

@@ -1,0 +1,317 @@
+{
+ "unit_id": "ch35_s002",
+ "entries": [
+  {
+   "en": "Hermann Helmholtz",
+   "zh": "赫尔曼亥姆霍兹",
+   "abbrev": [],
+   "source_line": 3038
+  },
+  {
+   "en": "elevation, supraduction",
+   "zh": "上转（角膜向上的眼球运动）",
+   "abbrev": [],
+   "source_line": 2076
+  },
+  {
+   "en": "Hermann von Helmholtz",
+   "zh": "赫尔曼冯亥姆霍兹",
+   "abbrev": [],
+   "source_line": 3041
+  },
+  {
+   "en": "vestibulo-ocular reflexes (VOR)",
+   "zh": "前庭-眼动反射",
+   "abbrev": [
+    "VOR"
+   ],
+   "source_line": 7692
+  },
+  {
+   "en": "abduction",
+   "zh": "外转（角膜向外的眼球运动）",
+   "abbrev": [],
+   "source_line": 110
+  },
+  {
+   "en": "depression, infraduction",
+   "zh": "下转（角膜向下的眼球运动）",
+   "abbrev": [],
+   "source_line": 1764
+  },
+  {
+   "en": "Edwin Landott",
+   "zh": "爱德华兰德",
+   "abbrev": [],
+   "source_line": 2027
+  },
+  {
+   "en": "Raymond Dodge",
+   "zh": "雷蒙德道奇",
+   "abbrev": [],
+   "source_line": 5973
+  },
+  {
+   "en": "visuomovement neuron",
+   "zh": "视觉运动神经元",
+   "abbrev": [],
+   "source_line": 7734
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "Edinger-Westphal nucleus",
+   "zh": "动眼神经副核",
+   "abbrev": [],
+   "source_line": 1999
+  },
+  {
+   "en": "Edward Tolman",
+   "zh": "爱德华托尔曼",
+   "abbrev": [],
+   "source_line": 2024
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  },
+  {
+   "en": "extrapyramidal motor system",
+   "zh": "锥体外运动系统",
+   "abbrev": [],
+   "source_line": 2282
+  },
+  {
+   "en": "fusimotor system",
+   "zh": "肌梭运动系统",
+   "abbrev": [],
+   "source_line": 2559
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "% A genetically identified type of mouse retinal ganglion cell called JAMB (J-RGC)3 JamB retinal ganglion cell (J-RGC)",
+   "zh": "JamB 视网膜神经节细胞",
+   "abbrev": [
+    "J-RGC",
+    "J-RGC"
+   ],
+   "source_line": 3493
+  },
+  {
+   "en": "left flexor motor neurons (lFmn)",
+   "zh": "左屈肌运动神经元",
+   "abbrev": [
+    "lFmn"
+   ],
+   "source_line": 3879
+  },
+  {
+   "en": "motor neurons (MN)",
+   "zh": "运动神经元",
+   "abbrev": [
+    "MN"
+   ],
+   "source_line": 4496
+  },
+  {
+   "en": "motor neuron pool",
+   "zh": "运动神经元池",
+   "abbrev": [],
+   "source_line": 4499
+  },
+  {
+   "en": "motor system",
+   "zh": "运动系统",
+   "abbrev": [],
+   "source_line": 4508
+  },
+  {
+   "en": "movement-related neuron",
+   "zh": "运动相关神经元",
+   "abbrev": [],
+   "source_line": 4520
+  },
+  {
+   "en": "ocular motor nerve",
+   "zh": "动眼神经",
+   "abbrev": [],
+   "source_line": 4904
+  },
+  {
+   "en": "% III Oculomotor nerve (oculomotor)",
+   "zh": "动眼神经",
+   "abbrev": [
+    "oculomotor"
+   ],
+   "source_line": 4911
+  },
+  {
+   "en": "oculomotor vermis (OMV)",
+   "zh": "动眼神经小脑蚓体",
+   "abbrev": [
+    "OMV"
+   ],
+   "source_line": 4914
+  },
+  {
+   "en": "olfactory sensory neurons",
+   "zh": "嗅觉感受神经元",
+   "abbrev": [],
+   "source_line": 4947
+  },
+  {
+   "en": "Preganglionic autonomic motor neurons (PGC)",
+   "zh": "节前自主运动神经元",
+   "abbrev": [
+    "PGC"
+   ],
+   "source_line": 5676
+  },
+  {
+   "en": "pyramidal motor system",
+   "zh": "锥体运动系统",
+   "abbrev": [],
+   "source_line": 5895
+  },
+  {
+   "en": "Retinal ganglion cells (RGC)",
+   "zh": "视网膜神经节细胞",
+   "abbrev": [
+    "RGC"
+   ],
+   "source_line": 6082
+  },
+  {
+   "en": "right flexor motor neurons (rFmn)",
+   "zh": "右屈肌运动神经元",
+   "abbrev": [
+    "rFmn"
+   ],
+   "source_line": 6166
+  },
+  {
+   "en": "somatic motor system",
+   "zh": "躯体运动系统",
+   "abbrev": [],
+   "source_line": 6663
+  },
+  {
+   "en": "survival motor neuron (SMN)",
+   "zh": "运动神经元生存",
+   "abbrev": [
+    "SMN"
+   ],
+   "source_line": 6977
+  },
+  {
+   "en": "vergence movement",
+   "zh": "聚散运动",
+   "abbrev": [],
+   "source_line": 7647
+  },
+  {
+   "en": "abducens nucleus",
+   "zh": "外旋神经核",
+   "abbrev": [],
+   "source_line": 104
+  },
+  {
+   "en": "active sensing",
+   "zh": "主动感知",
+   "abbrev": [],
+   "source_line": 166
+  },
+  {
+   "en": "active transport",
+   "zh": "主动运输",
+   "abbrev": [],
+   "source_line": 169
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

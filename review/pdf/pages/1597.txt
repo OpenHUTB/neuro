@@ -1,0 +1,102 @@
+1552    Part IX / Diseases of the Nervous System
+become vulnerable. Indeed, studies of animal mod­
+els show that even a doubling in concentration can be 
+the difference between phenotypic manifestation and 
+apparent normality. It is therefore conceivable that the 
+neurons affected in each disease have more dysfunc­
+tional protein than do the less vulnerable neurons. 
+Although not detectable by current immunolabeling 
+techniques, this incremental increase would never­
+theless be sufficient to interfere with cellular function 
+if the neuron was exposed to the toxic protein over 
+decades.
+Other major contributors to selective vulnerabil­
+ity might be variations in the levels of proteins that 
+interact with or help dispose of the mutant proteins. 
+Variations in the genes encoding such proteins could 
+contribute to the clinical variability that is so promi­
+nent among ataxia families.
+Why are neurons affected before other cells? As 
+the organism ages, slight insults that have small det­
+rimental effects could be exacerbated by the extra 
+challenge the toxic protein presents to the protein-
+folding machinery. Because neurons are postmitotic, 
+they might be especially sensitive to perturbations 
+in the balance of intracellular factors. If the organism 
+could survive the neurological assault long enough, 
+other tissues might also eventually show signs of 
+distress.
+Animal Models Are Productive Tools for 
+Studying Neurodegenerative Diseases
+Animal models have proven extremely valuable for 
+probing the pathogenesis of various neurodegenera­
+tive diseases and investigating therapies. The mouse 
+has been the favored animal for modeling neurologi­
+cal disorders, but the Drosophila fly and the worm 
+Caenorhabditis elegans have also proven useful in 
+delineating genetic pathways.
+Mouse Models Reproduce Many Features of 
+Neurodegenerative Diseases
+With the exception of the autosomal recessive juvenile 
+forms of Parkinson disease, the neurodegenerative dis­
+eases discussed here primarily reflect gain-of-function 
+mutations. Thus, most of the genetically engineered 
+mice that model these diseases are created using one 
+of two techniques. In the transgenic approach, an allele 
+harboring the mutant gene is overexpressed, whereas 
+in the knock-in approach, a human mutation, such 
+as an expanded CAG tract, is inserted into an endog­
+enous mouse locus to promote expression of the gene 
+product at the correct time in development and in the 
+right cells.
+In some transgenic models, such as those gener­
+ated for SCA types 1, 2, 3, and 7 and DRPLA, a full-
+length cDNA with either wild type or expanded alleles 
+is overexpressed either in a particular class of neurons 
+or in a larger population of cells (Figure 63–3). In other 
+transgenic models of SCA3 and in models of SBMA, 
+truncated versions of the coding regions are expressed. 
+Both full-length and truncated huntingtin have been 
+used in transgenic models.
+Knock-in mice have been generated for Hunting­
+ton disease, SBMA, and SCA types 1 and 7. These mod­
+els confirm that sequences other than the expanded 
+glutamine tract can produce toxic protein. Moreover, 
+the same expansion in two different host proteins can 
+affect cells differently. For example, in humans, 33 
+repeats cause SCA2, whereas 44 to 52 CAG repeats 
+may or may not develop SCA3 (Figure 63–1 and Table 
+63–2). In mouse models, however, the relationship 
+of the length of the tract to the rest of the protein is 
+a good predictor of toxicity: Severe, widespread, non­
+selective neuronal dysfunction occurs in transgenic 
+mice bearing a truncated protein with a relatively 
+large glutamine tract. In contrast, mice that express 
+full-length proteins containing the same CAG repeat 
+length develop a milder neurological syndrome that 
+progresses more slowly. Weakly expressing promot­
+ers also tend to produce more selective neuronal dys­
+function. In some cases, expression of the full-length 
+protein with even a moderately large expansion does 
+not cause neurological dysfunction, but a truncated 
+version bearing a similar repeat size does produce the 
+disease phenotype. In sum, a glutamine tract of a cer­
+tain length is more toxic when expressed in isolation 
+or flanked by short peptide sequences, that is, when it 
+occupies a larger proportion of the protein.
+In SCA1 knock-in mice with 78 glutamine repeats, 
+neurological dysfunction is barely detectable; only 
+when the repeat length is expanded to approximately 
+154 glutamines does a neurological phenotype become 
+apparent. Longer repeats are necessary to see a phe­
+notype during the short life span of a mouse because 
+polyglutamine toxicity takes time to exert its effects. In 
+transgenic mice, however, massive overproduction of 
+the mutant protein compensates for a moderate repeat 
+length and brevity of exposure. Indeed, in mice, even 
+overproduction of wild type ataxin-1 results in mild 
+neurological dysfunction, and overexpression of wild 
+type human α-synuclein is enough to cause parkinso­
+nian symptoms.
+Analysis of brain tissue from humans and various 
+experimental mice reveals that misfolded proteins 

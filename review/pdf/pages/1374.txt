@@ -1,0 +1,93 @@
+Chapter 53 / Cellular Mechanisms of Implicit Memory Storage and the Biological Basis of Individuality    1329
+Figure 53–12  A self-perpetuating 
+switch for protein synthesis at axon 
+terminals in Aplysia maintains long-
+term synaptic facilitation. Five pulses 
+of serotonin (5-HT) set up a signal that 
+goes back to the nucleus to activate 
+synthesis of mRNA. Newly transcribed 
+mRNAs and newly synthesized pro­
+teins in the cell body are then sent to 
+all terminals by fast axonal transport. 
+However, only those terminals that 
+have been marked by at least one 
+pulse of serotonin can use the proteins 
+to grow the new synapses needed for 
+long-term facilitation. The marking of a 
+terminal involves two substances: (1) 
+protein kinase A (PKA), which is neces­
+sary for the immediate synaptic growth 
+initiated by the proteins transported to 
+the terminals, and (2) phosphoinositide 
+3 kinase (PI3 kinase), which initiates 
+the local translation of mRNAs required 
+to maintain synaptic growth and long-
+term facilitation past 24 hours. Some 
+of the mRNAs at the terminals encode 
+cytoplasmic polyadenylation element 
+binding protein (CPEB), a regulator of 
+local protein synthesis. In the basal 
+state, CPEB is thought to exist in a 
+largely inactive conformation as a 
+soluble monomer that cannot bind to 
+mRNAs. Through some as yet unspeci­
+fied mechanism activated by serotonin 
+and PI3 kinase, some copies of CPEB 
+convert to an active conformation that 
+forms aggregates. The aggregates 
+function like prions in that they are able 
+to recruit monomers to join the aggre­
+gate, thereby activating the monomers. 
+The CPEB aggregates bind the cyto­
+plasmic polyadenylation element (CPE) 
+site of mRNAs. This binding recruits 
+the poly(A) polymerase machinery 
+and allows poly(A) tails of adenine 
+nucleotides (A) to be added to dormant 
+mRNAs. The polyadenylated mRNAs 
+can now be recognized by ribosomes, 
+allowing the translation of these 
+mRNAs to several proteins. For exam­
+ple, in addition to CPEB, this leads to 
+the local synthesis of N-actin and tubu­
+lin, which stabilize newly grown synap­
+tic structures. (Model based on Bailey, 
+Kandel, and Si 2004.)
+Whereas conventional prion mechanisms are 
+pathogenic—the aggregated state of most prion pro­
+teins causes cell death—the Aplysia CPEB is a new form 
+of a prion-like protein, one whose aggregated state 
+5x
+5-HT
+1x
+5-HT
+N-Actin, 
+tubulin
+Motor
+neuron
+Motor
+neuron
+Sensory
+neuron
+mRNA
+mRNA
+CPE
+Inactive (soluble) CPEB
+Active (aggregated) CPEB
+1x 5-HT
+CPE
+AAA
+CPE
+AAA
+mRNA
+AAA
+PKA
+PI3 kinase
+MAPK 
+PKA
+A
+CRE
+plays an important physiological function. The active 
+self-perpetuating form of Aplysia CPEB maintains long-
+term molecular changes in a synapse that are necessary 
+for the persistence of memory storage (Figure 53–12).

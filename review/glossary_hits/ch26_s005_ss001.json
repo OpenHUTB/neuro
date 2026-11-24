@@ -1,0 +1,328 @@
+{
+ "unit_id": "ch26_s005_ss001",
+ "entries": [
+  {
+   "en": "% 所以叫毛细胞，是因为这种细胞有一个发状纤维束 hair bundle",
+   "zh": "发状纤维束",
+   "abbrev": [],
+   "source_line": 2924
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "Best Frequency (BF)",
+   "zh": "最佳频率",
+   "abbrev": [
+    "BF"
+   ],
+   "source_line": 811
+  },
+  {
+   "en": "extracellular signal-regulated kinase",
+   "zh": "细胞外信号调节激酶",
+   "abbrev": [],
+   "source_line": 2276
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "mitogen-activated/ERK kinase (MEK)",
+   "zh": "有丝分裂原活化/细胞外信号调节激酶",
+   "abbrev": [
+    "MEK"
+   ],
+   "source_line": 4439
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  },
+  {
+   "en": "% 耳蜗调谐曲线又叫频率-阈值曲线，是指刺激声频率与阈值间的函数关系曲线。 tuning curve",
+   "zh": "调谐曲线",
+   "abbrev": [],
+   "source_line": 7449
+  },
+  {
+   "en": "-melanocyte-stimulating hormone (-MSH)",
+   "zh": "-黑素细胞刺激素",
+   "abbrev": [
+    "-MSH"
+   ],
+   "source_line": 70
+  },
+  {
+   "en": "burst cell",
+   "zh": "爆发细胞",
+   "abbrev": [],
+   "source_line": 932
+  },
+  {
+   "en": "% 主要集中在耳蜗前腹侧核靠腹侧部,主要接受来自耳蜗顶部的低频纤维投射 bushy cell",
+   "zh": "多毛细胞",
+   "abbrev": [],
+   "source_line": 936
+  },
+  {
+   "en": "fiber tract",
+   "zh": "纤维束",
+   "abbrev": [],
+   "source_line": 2357
+  },
+  {
+   "en": "fibroblast growth factor (FGF)",
+   "zh": "成纤维细胞生长因子",
+   "abbrev": [
+    "FGF"
+   ],
+   "source_line": 2363
+  },
+  {
+   "en": "fibrous astrocyte",
+   "zh": "纤维性星形胶质细胞",
+   "abbrev": [],
+   "source_line": 2366
+  },
+  {
+   "en": "formant frequencies",
+   "zh": "共振峰频率",
+   "abbrev": [],
+   "source_line": 2446
+  },
+  {
+   "en": "hair cell",
+   "zh": "毛细胞",
+   "abbrev": [],
+   "source_line": 2927
+  },
+  {
+   "en": "horizontal component of the ground reaction force (GRFh)",
+   "zh": "地面反作用力的水平分量",
+   "abbrev": [
+    "GRFh"
+   ],
+   "source_line": 3112
+  },
+  {
+   "en": "low-threshold mechanoreceptors (LTMR)",
+   "zh": "低阈值机械感受器",
+   "abbrev": [
+    "LTMR"
+   ],
+   "source_line": 4011
+  },
+  {
+   "en": "place cell",
+   "zh": "位置细胞",
+   "abbrev": [],
+   "source_line": 5482
+  },
+  {
+   "en": "rapidly adapting low-threshold mechanoreceptors (RALTMRs)",
+   "zh": "快适应低阈值机械感受器",
+   "abbrev": [
+    "RALTMRs"
+   ],
+   "source_line": 5952
+  },
+  {
+   "en": "sound-pressure level (SPL)",
+   "zh": "声压级",
+   "abbrev": [
+    "SPL"
+   ],
+   "source_line": 6676
+  },
+  {
+   "en": "stimulus-response (S-R)",
+   "zh": "刺激响应",
+   "abbrev": [
+    "S-R"
+   ],
+   "source_line": 6815
+  },
+  {
+   "en": "Suppressor of cytokine signaling 3 (SOCS3)",
+   "zh": "细胞因子信号通路抑制因子3",
+   "abbrev": [
+    "SOCS3"
+   ],
+   "source_line": 6971
+  },
+  {
+   "en": "% ‌Tetraspan membrane protein in hair-cell stereocilia‌，也被称为Lhfpl5（Lipoma HMGIC fusion partner-like 5 protein），是一种跨膜蛋白，主要表达在听觉系统的内耳毛细胞立体纤毛上。该蛋白在维持毛细胞的机械敏感性和听觉功能中起着重要作用‌ % 官方命名法 LHFPL5 基因 tetraspan membrane protein in hair-cell stereocilia (TMHS, LHFPL5)",
+   "zh": "毛细胞静纤毛中的四跨膜蛋白",
+   "abbrev": [
+    "TMHS, LHFPL5"
+   ],
+   "source_line": 7134
+  },
+  {
+   "en": "tractography",
+   "zh": "纤维束成像",
+   "abbrev": [],
+   "source_line": 7292
+  },
+  {
+   "en": "accessory optic system",
+   "zh": "辅助光学系统",
+   "abbrev": [],
+   "source_line": 136
+  },
+  {
+   "en": "% 眼视网膜内网层的一种神经元，其神经突起侧向地投射 amacrine cell",
+   "zh": "无长突细胞",
+   "abbrev": [],
+   "source_line": 349
+  },
+  {
+   "en": "anterolateral system",
+   "zh": "前外侧系统",
+   "abbrev": [],
+   "source_line": 524
+  },
+  {
+   "en": "Area Under Curve (AUC)",
+   "zh": "曲线下面积",
+   "abbrev": [
+    "AUC"
+   ],
+   "source_line": 563
+  },
+  {
+   "en": "attractant response",
+   "zh": "引诱响应",
+   "abbrev": [],
+   "source_line": 633
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "basal ganglia",
+   "zh": "基底神经节",
+   "abbrev": [],
+   "source_line": 720
+  },
+  {
+   "en": "basal ganglia nuclei",
+   "zh": "基底核",
+   "abbrev": [],
+   "source_line": 723
+  },
+  {
+   "en": "basal nucleus of Meynert (BM)",
+   "zh": "迈纳特基底核",
+   "abbrev": [
+    "BM"
+   ],
+   "source_line": 726
+  },
+  {
+   "en": "Basal temporal",
+   "zh": "基底颞叶",
+   "abbrev": [],
+   "source_line": 732
+  },
+  {
+   "en": "basilar artery",
+   "zh": "基底动脉",
+   "abbrev": [],
+   "source_line": 745
+  },
+  {
+   "en": "basket cell",
+   "zh": "篮状细胞",
+   "abbrev": [],
+   "source_line": 751
+  },
+  {
+   "en": "biochemical cascade",
+   "zh": "生化级联响应",
+   "abbrev": [],
+   "source_line": 823
+  },
+  {
+   "en": "bone morphogenetic protein (BMP)",
+   "zh": "骨形态发生蛋白",
+   "abbrev": [
+    "BMP"
+   ],
+   "source_line": 851
+  },
+  {
+   "en": "bone morphogenetic protein receptors (BMPR)",
+   "zh": "骨形态发生蛋白受体",
+   "abbrev": [
+    "BMPR"
+   ],
+   "source_line": 854
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

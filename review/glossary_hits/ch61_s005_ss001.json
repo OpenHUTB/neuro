@@ -1,0 +1,354 @@
+{
+ "unit_id": "ch61_s005_ss001",
+ "entries": [
+  {
+   "en": "selective serotonin reuptake inhibitors (SSRI)",
+   "zh": "选择性5-羟色胺再吸收抑制剂",
+   "abbrev": [
+    "SSRI"
+   ],
+   "source_line": 6404
+  },
+  {
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "zh": "功能性核磁共振成像",
+   "abbrev": [
+    "fMRI"
+   ],
+   "source_line": 2550
+  },
+  {
+   "en": "positron emission tomography (PET)",
+   "zh": "正电子发射断层成像",
+   "abbrev": [
+    "PET"
+   ],
+   "source_line": 5603
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  },
+  {
+   "en": "polygenic risk scores (PRS)",
+   "zh": "多基因风险评分",
+   "abbrev": [
+    "PRS"
+   ],
+   "source_line": 5579
+  },
+  {
+   "en": "posttraumatic stress disorder (PTSD)",
+   "zh": "创伤后应激障碍",
+   "abbrev": [
+    "PTSD"
+   ],
+   "source_line": 5650
+  },
+  {
+   "en": "single-photon emission computed tomography (SPECT)",
+   "zh": "单光子发射计算机断层扫描",
+   "abbrev": [
+    "SPECT"
+   ],
+   "source_line": 6578
+  },
+  {
+   "en": "substantia nigra and ventral tegmental area of the midbrain (SN/VTA)",
+   "zh": "黑质/中脑腹侧被盖区",
+   "abbrev": [
+    "SN/VTA"
+   ],
+   "source_line": 6876
+  },
+  {
+   "en": "ventrolateral prefrontal cortex (VLPFC, F47)",
+   "zh": "腹外侧前额叶皮层",
+   "abbrev": [
+    "VLPFC, F47"
+   ],
+   "source_line": 7628
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "central autonomic network",
+   "zh": "中枢自主神经网络",
+   "abbrev": [],
+   "source_line": 1071
+  },
+  {
+   "en": "Charles Darwin",
+   "zh": "查尔斯达尔文",
+   "abbrev": [],
+   "source_line": 1193
+  },
+  {
+   "en": "Cocaine- and amphetamineregulated transcript (CART)",
+   "zh": "可卡因和苯丙胺调节转录物",
+   "abbrev": [
+    "CART"
+   ],
+   "source_line": 1320
+  },
+  {
+   "en": "dorsal anterior cingulate cortex (dACC)",
+   "zh": "背前扣带皮层",
+   "abbrev": [
+    "dACC"
+   ],
+   "source_line": 1863
+  },
+  {
+   "en": "dorsal premotor cortex (PMd)",
+   "zh": "背侧前运动皮层",
+   "abbrev": [
+    "PMd"
+   ],
+   "source_line": 1879
+  },
+  {
+   "en": "dorsomedial prefrontal cortex (DMPFC)",
+   "zh": "背内侧前额叶皮层",
+   "abbrev": [
+    "DMPFC"
+   ],
+   "source_line": 1897
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "medial frontal cortex (mF10)",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [
+    "mF10"
+   ],
+   "source_line": 4204
+  },
+  {
+   "en": "medial prefrontal cortex",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [],
+   "source_line": 4232
+  },
+  {
+   "en": "mid-subcallosal cingulate (Mid-SCC)",
+   "zh": "中下胼胝体扣带皮层",
+   "abbrev": [
+    "Mid-SCC"
+   ],
+   "source_line": 4412
+  },
+  {
+   "en": "regional cerebral metabolic rate for glucose (rCMRglc)",
+   "zh": "区域大脑葡萄糖代谢率",
+   "abbrev": [
+    "rCMRglc"
+   ],
+   "source_line": 6024
+  },
+  {
+   "en": "serotonin reuptake transporter",
+   "zh": "5-羟色胺再摄取转运蛋白",
+   "abbrev": [],
+   "source_line": 6492
+  },
+  {
+   "en": "sympathetic nervous system (SNS)",
+   "zh": "交感神经系统",
+   "abbrev": [
+    "SNS"
+   ],
+   "source_line": 6996
+  },
+  {
+   "en": "ventral premotor cortex (PMv)",
+   "zh": "腹侧前运动皮层",
+   "abbrev": [
+    "PMv"
+   ],
+   "source_line": 7603
+  },
+  {
+   "en": "ventrolateral component of the ventromedial hypothalamus (VMHvl)",
+   "zh": "下丘脑腹内侧的腹外侧部分",
+   "abbrev": [
+    "VMHvl"
+   ],
+   "source_line": 7619
+  },
+  {
+   "en": "anterior cingulate cortex (ACC)",
+   "zh": "前扣带皮层",
+   "abbrev": [
+    "ACC"
+   ],
+   "source_line": 482
+  },
+  {
+   "en": "Brodmann area (Cg25)",
+   "zh": "布罗德曼 25 区",
+   "abbrev": [
+    "Cg25"
+   ],
+   "source_line": 899
+  },
+  {
+   "en": "computed tomographic (CT)",
+   "zh": "计算机断层扫描",
+   "abbrev": [
+    "CT"
+   ],
+   "source_line": 1379
+  },
+  {
+   "en": "deep brain stimulation (DBS)",
+   "zh": "深部脑刺激",
+   "abbrev": [
+    "DBS"
+   ],
+   "source_line": 1704
+  },
+  {
+   "en": "designer receptors exclusively activated by designer drugs (DREADDs)",
+   "zh": "设计药物激活的设计受体",
+   "abbrev": [
+    "DREADDs"
+   ],
+   "source_line": 1773
+  },
+  {
+   "en": "frontoinsular cortex (FI)",
+   "zh": "前岛叶皮层",
+   "abbrev": [
+    "FI"
+   ],
+   "source_line": 2525
+  },
+  {
+   "en": "functional connectivity",
+   "zh": "功能连接 functional electrical stimulation (FES) && 功能性电刺激",
+   "abbrev": [],
+   "source_line": 2547
+  },
+  {
+   "en": "Generalized anxiety disorder (GAD)",
+   "zh": "广泛性焦虑障碍",
+   "abbrev": [
+    "GAD"
+   ],
+   "source_line": 2634
+  },
+  {
+   "en": "inferior posterior regions of prefrontal cortex (IPPFC)",
+   "zh": "后下部前额叶皮层",
+   "abbrev": [
+    "IPPFC"
+   ],
+   "source_line": 3269
+  },
+  {
+   "en": "Laterodorsal tegmental nucleus",
+   "zh": "背外侧被盖核",
+   "abbrev": [],
+   "source_line": 3849
+  },
+  {
+   "en": "laterodorsal tegmental nucleus (LDT)",
+   "zh": "背外侧被盖核",
+   "abbrev": [
+    "LDT"
+   ],
+   "source_line": 3852
+  },
+  {
+   "en": "likely gene disrupting (LGD)",
+   "zh": "可能的基因破坏",
+   "abbrev": [
+    "LGD"
+   ],
+   "source_line": 3930
+  },
+  {
+   "en": "major depressive disorder",
+   "zh": "重性抑郁障碍",
+   "abbrev": [],
+   "source_line": 4080
+  },
+  {
+   "en": "operant conditioning",
+   "zh": "操作性条件反射",
+   "abbrev": [],
+   "source_line": 4984
+  },
+  {
+   "en": "predorsal premotor cortex (pre-PMd)",
+   "zh": "背前前运动皮层",
+   "abbrev": [
+    "pre-PMd"
+   ],
+   "source_line": 5667
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

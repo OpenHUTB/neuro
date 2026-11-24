@@ -1,0 +1,76 @@
+Chapter 7 / The Cells of the Nervous System    137
+chapter.) The smooth endoplasmic reticulum also acts 
+as a regulated internal Ca2+ store throughout the neu­
+ronal cytoplasm (see the discussion of Ca2+ release in 
+Chapter 14).
+A specialized portion of the rough endoplasmic 
+reticulum forms the nuclear envelope, a spherical flat­
+tened cisterna that surrounds chromosomal DNA and 
+its associated proteins (histones, transcription factors, 
+polymerases, and isomerases) and defines the nucleus 
+(Figure 7–3). Because the nuclear envelope is continu­
+ous with other portions of the endoplasmic reticulum 
+and other membranes of the vacuolar apparatus, it is 
+presumed to have evolved as an invagination of the 
+plasmalemma to ensheathe eukaryotic chromosomes. 
+The nuclear envelope is interrupted by nuclear pores, 
+where fusion of the inner and outer membranes of the 
+envelope results in the formation of hydrophilic chan­
+nels through which proteins and RNA are exchanged 
+between the cytoplasm proper and the nuclear 
+cytoplasm.
+Even though nucleoplasm and cytoplasm are 
+continuous domains of cytosol, only molecules with 
+molecular weights less than 5,000 can pass through 
+the nuclear pores freely by diffusion. Larger molecules 
+B
+A
+10 µm
+0.5 µm
+Figure 7–4  Golgi and endoplasmic 
+reticulum membranes extend from 
+the cell body into dendrites.
+A. The Golgi complex (solid arrow) 
+appears under the light microscope as 
+several filaments that extend into the 
+dendrites (open arrow) but not into the 
+axon. The arrowheads at the bottom 
+indicate the axon hillock. For this micro­
+graph, a large neuron of the brain stem 
+was immunostained with antibodies 
+specifically directed against the Golgi 
+complex. (Reproduced, with permission, 
+from De Camilli et al. 1986. Copyright © 
+1986 Rockefeller University Press.)
+B. Smooth endoplasmic reticulum 
+(arrowhead) extends into the neck of 
+a dendritic spine, while another mem­
+brane compartment sits at the origin 
+of the spine (arrow). (Reproduced, 
+with permission, from Cooney et al. 
+2002. Copyright © 2002 Society for 
+Neuroscience.)
+need help. Some proteins have special nuclear localiza­
+tion signals, domains that are composed of a sequence 
+of basic amino acids (arginine and lysine) that are 
+recognized by soluble proteins called nuclear import 
+receptors (importins). At a nuclear pore, this complex is 
+guided into the nucleus by another group of proteins 
+called nucleoporins.
+The cytoplasm of the nerve cell body extends into 
+the dendritic tree without functional differentiation. 
+Generally, all organelles in the cytoplasm of the cell 
+body are also present in dendrites, although the densi­
+ties of the rough endoplasmic reticulum, Golgi com­
+plex, and lysosomes rapidly diminish with distance 
+from the cell body. In dendrites, the smooth endoplas­
+mic reticulum is prominent at the base of thin pro­
+cesses called spines (Figures 7–4 and 7–5), the receptive 
+portion of excitatory synapses. Concentrations of pol­
+yribosomes in dendritic spines mediate local protein 
+synthesis (see below).
+In contrast to the continuity of the cell body 
+and dendrites, a sharp functional boundary exists 
+between the cell body at the axon hillock, where 
+the axon emerges. The organelles that compose the 
+main biosynthetic machinery for proteins in the 

@@ -1,0 +1,332 @@
+{
+ "unit_id": "ch19_s003",
+ "entries": [
+  {
+   "en": "ventrolateral component of the ventromedial hypothalamus (VMHvl)",
+   "zh": "下丘脑腹内侧的腹外侧部分",
+   "abbrev": [
+    "VMHvl"
+   ],
+   "source_line": 7619
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "medial nucleus of the dorsolateral thalamus (DLM)",
+   "zh": "丘脑背外侧内侧核",
+   "abbrev": [
+    "DLM"
+   ],
+   "source_line": 4226
+  },
+  {
+   "en": "primary somatosensory cortex",
+   "zh": "初级体感皮层",
+   "abbrev": [],
+   "source_line": 5549
+  },
+  {
+   "en": "ventral spinocerebellar tract (VSCT)",
+   "zh": "腹侧脊髓小脑束神经元",
+   "abbrev": [
+    "VSCT"
+   ],
+   "source_line": 7606
+  },
+  {
+   "en": "anterolateral system",
+   "zh": "前外侧系统",
+   "abbrev": [],
+   "source_line": 524
+  },
+  {
+   "en": "central neuron",
+   "zh": "中枢神经元",
+   "abbrev": [],
+   "source_line": 1089
+  },
+  {
+   "en": "medulla nuclei",
+   "zh": "延髓网状结构",
+   "abbrev": [],
+   "source_line": 4278
+  },
+  {
+   "en": "medullary reticular formation",
+   "zh": "延髓网状结构",
+   "abbrev": [],
+   "source_line": 4284
+  },
+  {
+   "en": "paramedian pontine reticular formation (PPRF)",
+   "zh": "脑桥旁正中网状结构",
+   "abbrev": [
+    "PPRF"
+   ],
+   "source_line": 5134
+  },
+  {
+   "en": "primary somatosensory cortex (S-I, S1)",
+   "zh": "初级躯体感觉皮层",
+   "abbrev": [
+    "S-I, S1"
+   ],
+   "source_line": 5717
+  },
+  {
+   "en": "Spinal proprioceptor",
+   "zh": "脊髓本体感受器",
+   "abbrev": [],
+   "source_line": 6706
+  },
+  {
+   "en": "ventral lateral aspect of the ventromedial hypothalamic nucleus (vlVMH)",
+   "zh": "下丘脑腹内侧核的腹侧侧面",
+   "abbrev": [
+    "vlVMH"
+   ],
+   "source_line": 7573
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  },
+  {
+   "en": "dorsomedial prefrontal cortex (DMPFC)",
+   "zh": "背内侧前额叶皮层",
+   "abbrev": [
+    "DMPFC"
+   ],
+   "source_line": 1897
+  },
+  {
+   "en": "dorsomedial nucleus of the hypothalamus (DMH)",
+   "zh": "下丘脑背内侧核",
+   "abbrev": [
+    "DMH"
+   ],
+   "source_line": 1900
+  },
+  {
+   "en": "dorsomedial thalamus (dmTHAL)",
+   "zh": "背内侧丘脑",
+   "abbrev": [
+    "dmTHAL"
+   ],
+   "source_line": 1906
+  },
+  {
+   "en": "Gustatory afferent nerve",
+   "zh": "味觉传入神经",
+   "abbrev": [],
+   "source_line": 2898
+  },
+  {
+   "en": "information transfer rate (ITR)",
+   "zh": "信息传递率",
+   "abbrev": [
+    "ITR"
+   ],
+   "source_line": 3281
+  },
+  {
+   "en": "long-range projection neuron",
+   "zh": "长程投射神经元",
+   "abbrev": [],
+   "source_line": 3981
+  },
+  {
+   "en": "medial frontal cortex (mF10)",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [
+    "mF10"
+   ],
+   "source_line": 4204
+  },
+  {
+   "en": "medial prefrontal cortex",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [],
+   "source_line": 4232
+  },
+  {
+   "en": "medial reticular formation (MRF)",
+   "zh": "内侧网状结构",
+   "abbrev": [
+    "MRF"
+   ],
+   "source_line": 4241
+  },
+  {
+   "en": "median nerve",
+   "zh": "正中神经",
+   "abbrev": [],
+   "source_line": 4250
+  },
+  {
+   "en": "mesencephalic reticular formation",
+   "zh": "中脑网状结构",
+   "abbrev": [],
+   "source_line": 4325
+  },
+  {
+   "en": "olfactory sensory neurons",
+   "zh": "嗅觉感受神经元",
+   "abbrev": [],
+   "source_line": 4947
+  },
+  {
+   "en": "peripheral nervous system",
+   "zh": "周围神经系统",
+   "abbrev": [],
+   "source_line": 5338
+  },
+  {
+   "en": "pontomedullary reticular formation (PMRF)",
+   "zh": "桥髓网状结构",
+   "abbrev": [
+    "PMRF"
+   ],
+   "source_line": 5632
+  },
+  {
+   "en": "Projection interneuron",
+   "zh": "投射中间神经元",
+   "abbrev": [],
+   "source_line": 5757
+  },
+  {
+   "en": "proprioception",
+   "zh": "本体感觉",
+   "abbrev": [],
+   "source_line": 5769
+  },
+  {
+   "en": "proprioceptors",
+   "zh": "本体感受器",
+   "abbrev": [],
+   "source_line": 5772
+  },
+  {
+   "en": "secondary somatosensory cortex (S-II, S2)",
+   "zh": "次级躯体感觉皮层",
+   "abbrev": [
+    "S-II, S2"
+   ],
+   "source_line": 6398
+  },
+  {
+   "en": "Somatosensory cortex",
+   "zh": "体感皮层",
+   "abbrev": [],
+   "source_line": 6660
+  },
+  {
+   "en": "superficial radial nerves",
+   "zh": "浅桡神经",
+   "abbrev": [],
+   "source_line": 6956
+  },
+  {
+   "en": "Suppressor of cytokine signaling 3 (SOCS3)",
+   "zh": "细胞因子信号通路抑制因子3",
+   "abbrev": [
+    "SOCS3"
+   ],
+   "source_line": 6971
+  },
+  {
+   "en": "sympathetic nervous system (SNS)",
+   "zh": "交感神经系统",
+   "abbrev": [
+    "SNS"
+   ],
+   "source_line": 6996
+  },
+  {
+   "en": "ventral posterior lateral nucleus",
+   "zh": "腹后外侧核",
+   "abbrev": [],
+   "source_line": 7588
+  },
+  {
+   "en": "ventral posterior medial (VPM)",
+   "zh": "腹后内侧",
+   "abbrev": [
+    "VPM"
+   ],
+   "source_line": 7591
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

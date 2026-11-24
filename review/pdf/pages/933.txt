@@ -1,0 +1,120 @@
+888    Part V / Movement
+Figure 36–3  Automatic postural responses have stereotypical 
+temporal characteristics. Electromyographic (EMG) activity has 
+a characteristic latency. Anterior motion of the platform evokes 
+an EMG response in the hip extensor muscle (anterior biceps 
+femoris) of a cat approximately 40 ms after the onset of platform 
+acceleration (100 ms in a human). This latency is stereotyped and 
+repeatable across subjects and is approximately four times as long 
+as that of the monosynaptic stretch reflex. As the platform moves, 
+the paws are carried forward and the trunk remains behind owing 
+to inertia, causing the center of mass to move backward with 
+increasing velocity with respect to the platform. The velocity of 
+the center of mass peaks and then decreases as the horizontal 
+component of the ground reaction force (GRFh) increases follow­
+ing muscle activation. The delay of approximately 30 ms between 
+the onset of EMG activity and the onset of the active response 
+reflects excitation–contraction coupling and musculoskeletal 
+compliance. The automatic postural response extends the hind 
+limb, propelling the trunk forward and restoring the position of the 
+center of mass with respect to the paws. (Abbreviations: 
+A, anterior; P, posterior.) (Data from J. Macpherson.)
+4.0 cm
+0.25 g
+Platform
+0
+0.5
+1.0
+50 µV
+Anterior biceps 
+femoris EMG
+Position
+Position
+Velocity
+Time (s)
+5 cm/s
+2.5 cm
+1 N
+Left 
+hindlimb
+GRFh
+Passive
+displacement
+Active
+response
+Quiet
+stance
+Balance
+restored
+Center 
+of mass
+Acceleration
+Onset 
+of active 
+force
+EMG 
+onset
+A
+P
+A
+P
+A
+P
+A
+P
+Delay
+Onset platform 
+acceleration
+the greater signal conduction distances from sensory 
+receptors to the central nervous system and thence 
+to leg muscles. The latency of automatic postural 
+responses is shorter than voluntary reaction time but 
+longer than the monosynaptic stretch reflex.
+Postural responses involving a change in support 
+base, such as stepping, have even longer latencies 
+than those that occur when the feet remain in place. 
+The longer time presumably affords greater flexibility 
+in the commands transmitted by long loops through 
+the cortex; for example, the choice of foot to begin the 
+step, the direction of the step, and the path of the step 
+around obstacles.
+Activation of postural muscles results in contrac­
+tion and the development of force in the muscles, lead­
+ing to torque (rotational force) at the joints. The net 
+result is an active response, the ground reaction force 
+(Box 36–1), that restores the center of mass to its origi­
+nal position over the base of support (Figure 36–3). 
+The delay between EMG activation and the active 
+response, approximately 30 ms in the cat and 50 ms 
+in humans, reflects the excitation–contraction coupling 
+time of each muscle as well as the compliance of the 
+musculoskeletal system.
+The amplitude of EMG activity in a particular muscle 
+depends on both the speed and direction of postural dis­
+turbance. The amplitude increases as the speed of a mov­
+able platform under a standing human or cat increases, 
+and it varies in a monotonic fashion as the direction of 
+platform motion is varied systematically. Each muscle 
+responds to a limited set of perturbation directions with 
+a characteristic tuning curve (Figure 36–4).
+Although individual muscles have unique direc­
+tional tuning curves, muscles are not activated inde­
+pendently but instead are activated together in 
+synergies, with characteristic time delays. The muscles 
+within a synergy receive a common command signal 
+during postural responses. In this way, the many mus­
+cles of the body are controlled by just a few signals, 
+reducing the time needed to compute the appropriate 
+postural response (Box 36–2).
+The set of muscles recruited in a postural response 
+to a disturbance depends on the body’s initial stance. 
+The same disturbance elicits very different postural 
+responses in someone standing unaided, standing 
+while grasping a stable support, or crouching on all 
+four limbs. For example, forward sway activates mus­
+cles in the back of the legs and trunk during upright 
+free stance. When the subject is holding onto a stable 
+support, muscles of the arms rather than those of the 
+legs are activated first. When the subject is crouched on 
+toes and fingers, like a cat, muscles in the front of the 
+legs and in the arms are activated (Figure 36–6A).

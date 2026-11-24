@@ -1,0 +1,82 @@
+Chapter 43 / Motivation, Reward, and Addictive States    1069
+Figure 43–2  Dopaminergic neurons report an error in reward 
+prediction. Graphs show firing rates recorded from midbrain 
+dopaminergic neurons in awake, active monkeys. Top: A drop 
+of sweet liquid is delivered without warning to a monkey. The 
+unexpected reward (R) elicits a response in the neurons. The 
+reward can thus be construed as a positive error in reward pre­
+diction. Middle: The monkey has been trained that a conditioned 
+stimulus (CS) predicts a reward. In this record, the reward occurs 
+according to the prediction and does not elicit a response in the 
+neurons because there is no error in the prediction of reward. 
+The neurons are activated by the first appearance of a predicting 
+stimulus but not by the reward. Bottom: A conditioned stimulus 
+predicts a reward that fails to occur. The dopaminergic neurons 
+show a decrease in firing at the time the reward would have 
+occurred. (Reproduced, with permission, from Schultz, Dayan, 
+and Montague 1997. Copyright © 1997 AAAS.)
+Dopaminergic 
+neuron of 
+the midbrain
+Predicted reward
+Unexpected reward
+Reward predicted but does not occur
+(no CS)
+R
+CS
+R
+CS
+(no R)
+0
+1
+2s
+that dopaminergic agonists and antagonists modulate 
+reward learning and the blood oxygen level–dependent 
+(BOLD) signal in the nucleus accumbens. However, in 
+some experiments, mice that lack a dopamine synthe­
+sis gene can still learn where to find a sugar or cocaine 
+reward, suggesting that dopamine is not required for 
+all forms of reward learning. In addition, rodents who 
+receive amphetamines to elevate presynaptic dopa­
+mine levels over a more extended time interval exhibit 
+enhanced “wanting” behavior (ie, increased respond­
+ing in the presence of a Pavlovian cue predicting 
+sucrose reward).
+These considerations have led some investigators to 
+suggest that dopamine has a broader role than simply 
+driving reinforcement learning by providing prediction-
+error signals. Indeed, several recent studies have demon­
+strated considerable variation in the response properties 
+of different subpopulations of midbrain dopaminergic 
+neurons. Some neurons are activated by both rewarding 
+and aversive stimuli, while others are activated prefer­
+entially by one of the two types of stimuli, and still oth­
+ers show opposite responses (activated by rewards and 
+suppressed by aversive stimuli). There is some evidence 
+that these neuronal differences are related to differences 
+in afferent inputs and efferent projections between sub­
+populations of dopaminergic neurons. Understanding 
+the precise role of this complex mixture of dopamine 
+signals—in learning, in driving goal-directed behav­
+ior, and especially in more complex forms of learning 
+that involve longer timescales of sequences of actions 
+to acquire distant rewards—remains an active area of 
+investigation.
+Unlike natural rewards, addictive drugs cause 
+dopamine release in the reward circuitry no matter 
+how often they are consumed, and the magnitude of 
+this release is often greater than that seen with natural 
+rewards—dopamine is released even when the drug no 
+longer produces subjective pleasure. To the brain, con­
+sumption of addictive drugs might always signal “bet­
+ter than expected” and in this way would continue to 
+influence behavior to maximize drug seeking and drug 
+taking. If this idea is correct, it might explain why drug 
+seeking and consumption become compulsive and why 
+the life of the addicted person becomes focused increas­
+ingly on drug taking at the expense of all other pursuits.
+Drug Addiction Is a Pathological Reward State
+Drug addiction is a chronic and sometimes fatal syn­
+drome characterized by compulsive drug seeking and 
+consumption despite serious negative consequences 
+such as medical illness and inability to function in the 

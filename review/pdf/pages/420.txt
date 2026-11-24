@@ -1,0 +1,108 @@
+Chapter 16 / Neurotransmitters    375
+butyrylcholinesterase, which can also degrade other 
+molecules including cocaine and the paralytic drug 
+succinylcholine. However, the precise functions of 
+butyrylcholinesterase are not fully understood.
+Many other enzymatic pathways that degrade 
+released transmitters are not directly involved in ter­
+minating synaptic transmission but are important for 
+controlling the concentration of the transmitter within 
+the neuron or for inactivating transmitter molecules 
+that have diffused away from the synaptic cleft. Many 
+of these degradative enzymes are important clinically—
+they provide sites for drug action and serve as diag­
+nostic indicators. For example, inhibitors of MAO, an 
+intracellular enzyme that degrades amine transmitters, 
+are used to treat depression and Parkinson disease. 
+Catechol-O-methyltransferase (COMT) is another cyto­
+plasmic enzyme that is important for degrading bio­
+genic amines. Measurement of its metabolites provides 
+a useful clinical index of the efficacy of drugs that affect 
+the synthesis or degradation of the biogenic amines 
+in nervous tissue. COMT is thought to play a particu­
+larly critical role in regulating cortical dopamine levels 
+because of the low levels of the dopamine uptake trans­
+porter. The relevance of this enzyme is underscored 
+by the finding that a functional polymorphism in the 
+COMT gene has been related to  cognitive performance.
+Neuropeptides are removed relatively slowly 
+from the synaptic cleft by slow diffusion and prote­
+olysis by extracellular peptidases. In contrast, small-
+molecule transmitters are removed more quickly from 
+the synaptic cleft and extrasynaptic space. The critical 
+mechanism for inactivation of most small molecule 
+neurotransmitters is reuptake at the plasma mem­
+brane. This mechanism serves the dual purposes of 
+terminating the synaptic action of the transmitter as 
+well as recapturing transmitter molecules for subse­
+quent reuse. Although Elliott had hypothesized in 1914 
+that uptake transporters might exist, their discov­
+ery waited until 1958 when F. Barbara Hughes and 
+Benjamin Brodie found that blood platelets accumulated 
+norepinephrine and serotonin, which could compete 
+with each other for uptake. Julius Axelrod,* also a mem­
+ber of Brodie’s group, soon afterward characterized 
+norepinephrine uptake into neurons using a radiola­
+beled substrate.
+High-affinity uptake is mediated by transporter 
+molecules in the membranes of nerve terminals and 
+glial cells. Unlike vesicular transporters, which are 
+powered by the H+ electrochemical gradient in an anti­
+port mechanism, plasma membrane transporters are 
+driven by the Na+ electrochemical gradient through a 
+symport mechanism in which Na+ ions and transmitter 
+move in the same direction.
+Each type of neuron has its own characteristic 
+uptake mechanism. For example, noncholinergic neu­
+rons do not take up choline with high affinity. Cer­
+tain powerful psychotropic drugs can block uptake 
+processes. For example, cocaine blocks the uptake of 
+dopamine, norepinephrine, and serotonin; the tricyclic 
+antidepressants block uptake of serotonin and norepi­
+nephrine. The selective serotonin reuptake inhibitors, 
+such as fluoxetine (Prozac), were an important thera­
+peutic innovation and are generally better tolerated 
+than tricyclic antidepressants, although treatment-
+resistant depression remains a critical problem. The 
+application of appropriate drugs that block transport­
+ers can prolong and enhance synaptic signaling by the 
+biogenic amines and GABA. In some instances, drugs 
+act both on transporters on the neuron’s surface and 
+on vesicular transporters within the cell. For example, 
+amphetamines are actively taken up by the dopamine 
+or other biogenic amine transporters on the external 
+membrane of the neuron as well as by VMAT2.
+Transporter 
+molecules 
+for 
+neurotransmitters 
+belong to two distinct groups that are different in both 
+structure and mechanism. High-resolution structures 
+of bacterial homologs from each of these families have 
+been solved, which has greatly advanced our under­
+standing of transporter mechanisms.
+One group of transporters is the neurotransmitter 
+sodium symporters (NSS), a superfamily of transmem­
+brane proteins that thread through the plasma mem­
+brane 12 times (11 times for many prokaryotic homologs). 
+These proteins are comprised of a pseudo-symmetric 
+inverted repeat in which membrane-spanning segments 
+1 to 5 are homologous to membrane-spanning segments 
+6 to 10. The NSS family includes the transporters of 
+GABA, glycine, norepinephrine, dopamine, serotonin, 
+osmolytes, and amino acids. Crystal structures for the 
+human serotonin transporter and the fly dopamine 
+transporter, which share the same structure and general 
+mechanism as the bacterial homologs crystallized previ­
+ously, have recently been solved.
+The second family consists of transporters of glu­
+tamate. These proteins traverse the plasma membrane 
+eight times and contain two helical hairpins that are 
+*Axelrod received a bachelor’s degree in chemistry and wrote many 
+of his celebrated papers as a technician in Brodie’s lab before 
+entering graduate school and receiving a PhD 21 years later. He was 
+awarded a share of the Nobel Prize in 1970 for his co-discovery of 
+neuronal norepinephrine uptake and his discovery of COMT. His co-
+recipients of the prize that year were Bernard Katz, who described 
+quantal neurotransmission, and Ulf von Euler, who also studied 
+vesicular uptake and epinephrine release.

@@ -1,0 +1,330 @@
+{
+ "unit_id": "ch58_s003_ss003",
+ "entries": [
+  {
+   "en": "Focal seizure",
+   "zh": "局灶性癫痫发作",
+   "abbrev": [],
+   "source_line": 2427
+  },
+  {
+   "en": "paroxysmal depolarizing shift (PDS)",
+   "zh": "阵发性去极化漂移",
+   "abbrev": [
+    "PDS"
+   ],
+   "source_line": 5195
+  },
+  {
+   "en": "absence epilepsy (absence seizure)",
+   "zh": "失神性癫痫",
+   "abbrev": [
+    "absence seizure"
+   ],
+   "source_line": 119
+  },
+  {
+   "en": "Dravet syndrome",
+   "zh": "婴儿严重肌阵挛性癫痫",
+   "abbrev": [],
+   "source_line": 1932
+  },
+  {
+   "en": "% 动作电位的最后部分，即出现在细胞膜强烈去极化之后的超极化过程，也称为回射（undershoot） after-hyperpolarization",
+   "zh": "后超极化",
+   "abbrev": [],
+   "source_line": 253
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "hyperpolarization-activated cyclic nucleotide-gated channel (HCN)",
+   "zh": "超极化激活环核苷酸门控阳离子通道",
+   "abbrev": [
+    "HCN"
+   ],
+   "source_line": 3169
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "local neuron",
+   "zh": "局部神经元",
+   "abbrev": [],
+   "source_line": 3959
+  },
+  {
+   "en": "long-range projection neuron",
+   "zh": "长程投射神经元",
+   "abbrev": [],
+   "source_line": 3981
+  },
+  {
+   "en": "mid-subcallosal cingulate (Mid-SCC)",
+   "zh": "中下胼胝体扣带皮层",
+   "abbrev": [
+    "Mid-SCC"
+   ],
+   "source_line": 4412
+  },
+  {
+   "en": "movement-related neuron",
+   "zh": "运动相关神经元",
+   "abbrev": [],
+   "source_line": 4520
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "peripheral nervous system",
+   "zh": "周围神经系统",
+   "abbrev": [],
+   "source_line": 5338
+  },
+  {
+   "en": "Projection interneuron",
+   "zh": "投射中间神经元",
+   "abbrev": [],
+   "source_line": 5757
+  },
+  {
+   "en": "regional cerebral metabolic rate for glucose (rCMRglc)",
+   "zh": "区域大脑葡萄糖代谢率",
+   "abbrev": [
+    "rCMRglc"
+   ],
+   "source_line": 6024
+  },
+  {
+   "en": "% 阻遏物沉默转录因子（REST），也称为神经元限制性沉默因子（NRSF），是一种转录抑制因子，在多种恶性肿瘤中均有表达。 REST/NRSF",
+   "zh": "神经元限制性沉默因子",
+   "abbrev": [],
+   "source_line": 6070
+  },
+  {
+   "en": "Suppressor of cytokine signaling 3 (SOCS3)",
+   "zh": "细胞因子信号通路抑制因子3",
+   "abbrev": [
+    "SOCS3"
+   ],
+   "source_line": 6971
+  },
+  {
+   "en": "sympathetic nervous system (SNS)",
+   "zh": "交感神经系统",
+   "abbrev": [
+    "SNS"
+   ],
+   "source_line": 6996
+  },
+  {
+   "en": "Todd paralysisc",
+   "zh": "托德瘫痪",
+   "abbrev": [],
+   "source_line": 7259
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "% 前颞叶皮层中的一个呈杏仁状的核团，被认为参与情绪以及某些类型的学习和记忆活动 amygdala; amygdaloid (Am)",
+   "zh": "杏仁核",
+   "abbrev": [
+    "Am"
+   ],
+   "source_line": 384
+  },
+  {
+   "en": "bimodal neuron",
+   "zh": "双模态神经元",
+   "abbrev": [],
+   "source_line": 820
+  },
+  {
+   "en": "brain derived neurotrophic factor (BDNF)",
+   "zh": "脑源性神经营养因子",
+   "abbrev": [
+    "BDNF"
+   ],
+   "source_line": 878
+  },
+  {
+   "en": "central neuron",
+   "zh": "中枢神经元",
+   "abbrev": [],
+   "source_line": 1089
+  },
+  {
+   "en": "commissural interneurons (CIN)",
+   "zh": "连合中间神经元",
+   "abbrev": [
+    "CIN"
+   ],
+   "source_line": 1338
+  },
+  {
+   "en": "commissural neuron",
+   "zh": "连合神经元",
+   "abbrev": [],
+   "source_line": 1341
+  },
+  {
+   "en": "coincidence detector",
+   "zh": "同时发生探测器",
+   "abbrev": [],
+   "source_line": 1413
+  },
+  {
+   "en": "congenital sensory neuropathy",
+   "zh": "先天性感觉性神经病变",
+   "abbrev": [],
+   "source_line": 1416
+  },
+  {
+   "en": "corpus callosum",
+   "zh": "胼胝体",
+   "abbrev": [],
+   "source_line": 1473
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "Dejerine-Sottas infantile neuropathy (Dejerine-Sottas Syndrome)",
+   "zh": "肥大性神经炎，德热里纳-索塔斯婴儿神经病",
+   "abbrev": [],
+   "source_line": 1725
+  },
+  {
+   "en": "electrocorticography (ECoG)",
+   "zh": "脑皮层电图",
+   "abbrev": [
+    "ECoG"
+   ],
+   "source_line": 2051
+  },
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "Excited-Excited neuron (EE neuron)",
+   "zh": "双耳兴奋神经元",
+   "abbrev": [
+    "EE neuron"
+   ],
+   "source_line": 2237
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

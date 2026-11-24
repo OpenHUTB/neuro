@@ -1,0 +1,360 @@
+{
+ "unit_id": "ch07_s004_ss002",
+ "entries": [
+  {
+   "en": "targetmembrane SNAREs (t-SNAREs)",
+   "zh": "靶膜可溶性N-乙基马来酰亚胺敏感因子附着受体",
+   "abbrev": [
+    "t-SNAREs"
+   ],
+   "source_line": 7058
+  },
+  {
+   "en": "vesicular soluble N-ethylmaleimide–sensitive factor attachment protein receptors (v-SNAREs)",
+   "zh": "囊泡可溶性N-乙基马来酰亚胺敏感因子附着受体",
+   "abbrev": [
+    "v-SNAREs"
+   ],
+   "source_line": 7680
+  },
+  {
+   "en": "soluble N-ethylmaleimide-sensitive factor attachment receptors (SNAREs)",
+   "zh": "可溶性N-乙基马来酰亚胺敏感因子附着受体",
+   "abbrev": [
+    "SNAREs"
+   ],
+   "source_line": 6657
+  },
+  {
+   "en": "N-ethylmaleimide-sensitive fusion protein (NSF)",
+   "zh": "N-乙基顺丁烯二酰亚胺敏感性的融合蛋白",
+   "abbrev": [
+    "NSF"
+   ],
+   "source_line": 4880
+  },
+  {
+   "en": "Synaptobrevin (synaptic vesicle-associated membrane protein, VAMP)",
+   "zh": "小突触囊泡蛋白 (突触小泡缔合性膜蛋白)",
+   "abbrev": [],
+   "source_line": 7011
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "vesicular ACh transporter (VAChT)",
+   "zh": "囊泡乙酰胆碱转运蛋白",
+   "abbrev": [
+    "VAChT"
+   ],
+   "source_line": 7665
+  },
+  {
+   "en": "GABA transporter (GAT)",
+   "zh": "-氨基丁酸转运蛋白",
+   "abbrev": [
+    "GAT"
+   ],
+   "source_line": 2589
+  },
+  {
+   "en": "vesicular glutamate transporter (V-GluT, VGlut)",
+   "zh": "囊泡谷氨酸转运蛋白",
+   "abbrev": [
+    "V-GluT, VGlut"
+   ],
+   "source_line": 7671
+  },
+  {
+   "en": "vesicular glutamate transporter 2 (VGLUT2)",
+   "zh": "囊泡谷氨酸转运蛋白2型",
+   "abbrev": [
+    "VGLUT2"
+   ],
+   "source_line": 7674
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "cytoplasmic polyadenylation element binding protein (CPEB)",
+   "zh": "胞质聚腺苷酸化元件结合蛋白",
+   "abbrev": [
+    "CPEB"
+   ],
+   "source_line": 1602
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "Mas-related G protein-coupled receptor (Mrgpr)",
+   "zh": "Mas相关三磷酸鸟苷结合蛋白偶联受体",
+   "abbrev": [
+    "Mrgpr"
+   ],
+   "source_line": 4146
+  },
+  {
+   "en": "Neuroendocrine cell",
+   "zh": "神经内分泌细胞",
+   "abbrev": [],
+   "source_line": 4733
+  },
+  {
+   "en": "set domain containing 1A (SETDIA)",
+   "zh": "组蛋白H3赖氨酸4特异性甲基转移酶",
+   "abbrev": [
+    "SETDIA"
+   ],
+   "source_line": 6498
+  },
+  {
+   "en": "Vesicular GABA Transporter (VGAT)",
+   "zh": "囊泡-氨基丁酸转运体",
+   "abbrev": [
+    "VGAT"
+   ],
+   "source_line": 7668
+  },
+  {
+   "en": "a disintegrin and metalloproteinase (ADAM)",
+   "zh": "一种去整合蛋白和金属蛋白酶",
+   "abbrev": [
+    "ADAM"
+   ],
+   "source_line": 79
+  },
+  {
+   "en": "ATP-binding cassette transporter (ABC transporter)",
+   "zh": "ATP结合盒式转运蛋白",
+   "abbrev": [
+    "ABC transporter"
+   ],
+   "source_line": 95
+  },
+  {
+   "en": "Acetylcholine receptor (AChR)",
+   "zh": "乙酰胆碱受体",
+   "abbrev": [
+    "AChR"
+   ],
+   "source_line": 150
+  },
+  {
+   "en": "cAMP response element binding protein (CREB)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CREB"
+   ],
+   "source_line": 973
+  },
+  {
+   "en": "choline transporter (CHT)",
+   "zh": "胆碱转运蛋白",
+   "abbrev": [
+    "CHT"
+   ],
+   "source_line": 1235
+  },
+  {
+   "en": "CREB binding protein (CBP)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CBP"
+   ],
+   "source_line": 1517
+  },
+  {
+   "en": "glutamatergic neurons",
+   "zh": "谷氨酸能神经元",
+   "abbrev": [],
+   "source_line": 2768
+  },
+  {
+   "en": "glycine transporter (GLYT2)",
+   "zh": "甘氨酸转运蛋白",
+   "abbrev": [
+    "GLYT2"
+   ],
+   "source_line": 2783
+  },
+  {
+   "en": "GTP-bindingprotein (G protein, GTP, Guanosine triphosphate)",
+   "zh": "三磷酸鸟苷结合蛋白",
+   "abbrev": [],
+   "source_line": 2874
+  },
+  {
+   "en": "MECP2 duplication syndrome (MDS)",
+   "zh": "甲基-CpG结合蛋白重复综合症",
+   "abbrev": [
+    "MDS"
+   ],
+   "source_line": 4192
+  },
+  {
+   "en": "muscle-specific trk-related receptor with a kringle domain(MuSK)",
+   "zh": "跨膜受体蛋白酪氨酸激酶",
+   "abbrev": [
+    "MuSK"
+   ],
+   "source_line": 4550
+  },
+  {
+   "en": "neurotransmitter sodium symporter (NSS)",
+   "zh": "神经递质钠转运体",
+   "abbrev": [
+    "NSS"
+   ],
+   "source_line": 4692
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "neuropil",
+   "zh": "神经胶质细胞",
+   "abbrev": [],
+   "source_line": 4760
+  },
+  {
+   "en": "oligodendrocyte-myelin glycoprotein (OMgp)",
+   "zh": "髓鞘少突胶质细胞糖蛋白",
+   "abbrev": [
+    "OMgp"
+   ],
+   "source_line": 4965
+  },
+  {
+   "en": "perinodal astroglial processes (PNP)",
+   "zh": "神经结节周围的星状胶质细胞突起",
+   "abbrev": [
+    "PNP"
+   ],
+   "source_line": 5329
+  },
+  {
+   "en": "rab-interacting molecules (RIMs)",
+   "zh": "Rab相互作用分子",
+   "abbrev": [
+    "RIMs"
+   ],
+   "source_line": 5913
+  },
+  {
+   "en": "receptor for advanced glycation end products (RAGE)",
+   "zh": "晚期糖基化终产物受体",
+   "abbrev": [
+    "RAGE"
+   ],
+   "source_line": 5994
+  },
+  {
+   "en": "Secondary active transport",
+   "zh": "次级主动运输",
+   "abbrev": [],
+   "source_line": 6390
+  },
+  {
+   "en": "synaptotagmin",
+   "zh": "突触结合蛋白",
+   "abbrev": [],
+   "source_line": 7017
+  },
+  {
+   "en": "synaptotagmin-1 (syt1)",
+   "zh": "突触结合蛋白1",
+   "abbrev": [
+    "syt1"
+   ],
+   "source_line": 7020
+  },
+  {
+   "en": "% ‌Tetraspan membrane protein in hair-cell stereocilia‌，也被称为Lhfpl5（Lipoma HMGIC fusion partner-like 5 protein），是一种跨膜蛋白，主要表达在听觉系统的内耳毛细胞立体纤毛上。该蛋白在维持毛细胞的机械敏感性和听觉功能中起着重要作用‌ % 官方命名法 LHFPL5 基因 tetraspan membrane protein in hair-cell stereocilia (TMHS, LHFPL5)",
+   "zh": "毛细胞静纤毛中的四跨膜蛋白",
+   "abbrev": [
+    "TMHS, LHFPL5"
+   ],
+   "source_line": 7134
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

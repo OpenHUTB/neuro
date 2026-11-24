@@ -1,0 +1,12 @@
+{"schema_version":"1.0","unit_id":"ch05_s001_ss002","agent":"grammar","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":92,"line_end":92,"original":"感觉特征的相应是通过激发动作电位来编码信息","replacement":"感觉特征的响应是通过激发动作电位来编码信息的","category":"错别字","severity":"major","rationale":"“相应”（互相呼应、相适应）为“响应”（response）的同音误字，本节讲的是感觉神经元对刺激的响应；“是……来编码信息”的判断句也缺句末“的”，补足后主宾相配。","confidence":0.9,"basis":"词义与汉语判断句“是……的”结构"},
+  {"id":"g002","line_start":93,"line_end":93,"original":"以便做出适当的相应","replacement":"以便做出适当的响应","category":"错别字","severity":"major","rationale":"“做出适当的相应”搭配不成立，“相应”应为“响应”，与上文“对感觉特征的响应”一致。","confidence":0.9,"basis":"词义：相应（形容词）≠响应（名词，response）"},
+  {"id":"g003","line_start":93,"line_end":93,"original":"那些导致决策或产生运动动作的区域","replacement":"那些做出决策或产生运动动作的区域","category":"搭配不当","severity":"minor","rationale":"“导致”多带消极结果（导致失败/导致疾病），与“决策”这一主动过程不搭；英文 lead to decisions 宜译作“做出决策”。","confidence":0.65,"basis":"汉语动宾搭配习惯"},
+  {"id":"g004","line_start":103,"line_end":103,"original":"各种神经系统损伤导致大面积瘫痪的人","replacement":"各种神经系统损伤导致的大面积瘫痪患者","category":"成分残缺","severity":"minor","rationale":"“损伤导致大面积瘫痪的人”缺结构助词“的”，定语界限不清，易误读为“导致（人瘫痪）”；同时“瘫痪的人”宜作“瘫痪患者”，与“临床环境”语域相称。","confidence":0.7,"basis":"汉语语法：定语与中心语之间需“的”"},
+  {"id":"g005","line_start":104,"line_end":104,"original":"为了实现这一点，神经元通过植入的电极记录在顶叶皮层或运动皮层中，并使用在线解码程序来解释记录的神经活动所代表的运动意图。","replacement":"为了实现这一点，研究人员通过植入的电极记录顶叶皮层或运动皮层中的神经元，并使用在线解码程序来解释记录的神经活动所代表的运动意图。","category":"语序不当","severity":"major","rationale":"原句“记录在……皮层中”使“神经元”成了被记录后放置的位置，且“使用在线解码程序”的主语不可能是神经元；改为“研究人员记录……皮层中的神经元”后，处所定语、动作主体与并列谓语“记录……并使用……”均落实。","confidence":0.7,"basis":"汉语语法：处所定语位置与主语一致性"},
+  {"id":"g006","line_start":108,"line_end":108,"original":"这反过来又提供了对记忆存储和检索、规划和决策以及其他认知功能。","replacement":"这反过来又提供了对记忆存储和检索、规划和决策以及其他认知功能的见解。","category":"成分残缺","severity":"major","rationale":"“提供了对……以及其他认知功能”后缺宾语中心语，介词短语“对……”悬空，句子不完整；补“的见解”后与“提供”相配。","confidence":0.85,"basis":"汉语语法：介词短语不能单独作宾语"},
+  {"id":"g007","line_start":109,"line_end":109,"original":"下一节使用一种特别有趣的神经表征来说明这些见解，即啮齿动物海马体中空间位置的编码。","replacement":"下一节使用一种特别有趣的神经表征，即啮齿动物海马体中空间位置的编码，来说明这些见解。","category":"指代不明","severity":"minor","rationale":"“即……”在句法上紧跟“这些见解”，语义上却指代前面的“神经表征”，同谓语序造成指代歧义；将同位语紧贴“神经表征”即可消除。","confidence":0.6,"basis":"汉语语法：同位语须紧邻被说明成分"}
+ ],
+ "inventory":[],"conflicts":[],
+ "notes":"第 100 行“解码程序”与第 104 行“在线解码程序”对应英文 decoding procedures/algorithms，是否统一为“解码方法/解码算法”属术语 agent 职责，未改动。第 93 行“产生运动动作”中“动作”与“运动”语义重复，但删改涉及原文表述，暂且保留。"}

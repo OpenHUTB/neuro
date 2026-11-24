@@ -1,0 +1,352 @@
+{
+ "unit_id": "ch15_s003",
+ "entries": [
+  {
+   "en": "vesicular soluble N-ethylmaleimide–sensitive factor attachment protein receptors (v-SNAREs)",
+   "zh": "囊泡可溶性N-乙基马来酰亚胺敏感因子附着受体",
+   "abbrev": [
+    "v-SNAREs"
+   ],
+   "source_line": 7680
+  },
+  {
+   "en": "soluble N-ethylmaleimide-sensitive factor attachment receptors (SNAREs)",
+   "zh": "可溶性N-乙基马来酰亚胺敏感因子附着受体",
+   "abbrev": [
+    "SNAREs"
+   ],
+   "source_line": 6657
+  },
+  {
+   "en": "targetmembrane SNAREs (t-SNAREs)",
+   "zh": "靶膜可溶性N-乙基马来酰亚胺敏感因子附着受体",
+   "abbrev": [
+    "t-SNAREs"
+   ],
+   "source_line": 7058
+  },
+  {
+   "en": "N-ethylmaleimide-sensitive fusion protein (NSF)",
+   "zh": "N-乙基顺丁烯二酰亚胺敏感性的融合蛋白",
+   "abbrev": [
+    "NSF"
+   ],
+   "source_line": 4880
+  },
+  {
+   "en": "excitatory postsynaptic currents (EPSCs)",
+   "zh": "兴奋性突触后电流",
+   "abbrev": [
+    "EPSCs"
+   ],
+   "source_line": 2231
+  },
+  {
+   "en": "Excitatory PostSynaptic Potential (EPSP)",
+   "zh": "兴奋性突触后电位",
+   "abbrev": [
+    "EPSP"
+   ],
+   "source_line": 2234
+  },
+  {
+   "en": "field excitatory postsynaptic potential (fEPSP)",
+   "zh": "兴奋性突触后电位场",
+   "abbrev": [
+    "fEPSP"
+   ],
+   "source_line": 2372
+  },
+  {
+   "en": "miniature Excitatory PostSynaptic Potential (mEPSP)",
+   "zh": "微兴奋性突触后电位",
+   "abbrev": [
+    "mEPSP"
+   ],
+   "source_line": 4424
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "acetylcholinesterase (AChE)",
+   "zh": "乙酰胆碱酯酶",
+   "abbrev": [
+    "AChE"
+   ],
+   "source_line": 147
+  },
+  {
+   "en": "Acetylcholine receptor (AChR)",
+   "zh": "乙酰胆碱受体",
+   "abbrev": [
+    "AChR"
+   ],
+   "source_line": 150
+  },
+  {
+   "en": "Del Castillo",
+   "zh": "德尔卡斯蒂略",
+   "abbrev": [],
+   "source_line": 1728
+  },
+  {
+   "en": "inhibitory postsynaptic potential (IPSP)",
+   "zh": "抑制性突触后电位",
+   "abbrev": [
+    "IPSP"
+   ],
+   "source_line": 3290
+  },
+  {
+   "en": "Mas-related G protein-coupled receptor (Mrgpr)",
+   "zh": "Mas相关三磷酸鸟苷结合蛋白偶联受体",
+   "abbrev": [
+    "Mrgpr"
+   ],
+   "source_line": 4146
+  },
+  {
+   "en": "peristimulus time histogram",
+   "zh": "刺激时间直方图",
+   "abbrev": [],
+   "source_line": 5341
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  },
+  {
+   "en": "synaptotagmin",
+   "zh": "突触结合蛋白",
+   "abbrev": [],
+   "source_line": 7017
+  },
+  {
+   "en": "synaptotagmin-1 (syt1)",
+   "zh": "突触结合蛋白1",
+   "abbrev": [
+    "syt1"
+   ],
+   "source_line": 7020
+  },
+  {
+   "en": "vesicular ACh transporter (VAChT)",
+   "zh": "囊泡乙酰胆碱转运蛋白",
+   "abbrev": [
+    "VAChT"
+   ],
+   "source_line": 7665
+  },
+  {
+   "en": "a disintegrin and metalloproteinase (ADAM)",
+   "zh": "一种去整合蛋白和金属蛋白酶",
+   "abbrev": [
+    "ADAM"
+   ],
+   "source_line": 79
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "all-or-none",
+   "zh": "全有或全无",
+   "abbrev": [],
+   "source_line": 319
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "cAMP response element binding protein (CREB)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CREB"
+   ],
+   "source_line": 973
+  },
+  {
+   "en": "central neuron",
+   "zh": "中枢神经元",
+   "abbrev": [],
+   "source_line": 1089
+  },
+  {
+   "en": "compound muscle action potential (CMAP)",
+   "zh": "复合肌肉动作电位",
+   "abbrev": [
+    "CMAP"
+   ],
+   "source_line": 1373
+  },
+  {
+   "en": "compound nerve action potential",
+   "zh": "复合神经动作电位",
+   "abbrev": [],
+   "source_line": 1376
+  },
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "left flexor motor neurons (lFmn)",
+   "zh": "左屈肌运动神经元",
+   "abbrev": [
+    "lFmn"
+   ],
+   "source_line": 3879
+  },
+  {
+   "en": "mammalian target of rapamycin (mTOR)",
+   "zh": "哺乳动物雷帕霉素靶蛋白",
+   "abbrev": [
+    "mTOR"
+   ],
+   "source_line": 4086
+  },
+  {
+   "en": "mammalian target of rapamycin complex 1 (mTORC1)",
+   "zh": "哺乳动物雷帕霉素靶蛋白复合体1",
+   "abbrev": [
+    "mTORC1"
+   ],
+   "source_line": 4089
+  },
+  {
+   "en": "% 神经突触前膜胞内蛋白13 mammalian uncoordinated-13 (Munc13)",
+   "zh": "哺乳动物非协调蛋白13",
+   "abbrev": [
+    "Munc13"
+   ],
+   "source_line": 4093
+  },
+  {
+   "en": "motor neurons (MN)",
+   "zh": "运动神经元",
+   "abbrev": [
+    "MN"
+   ],
+   "source_line": 4496
+  },
+  {
+   "en": "motor neuron pool",
+   "zh": "运动神经元池",
+   "abbrev": [],
+   "source_line": 4499
+  },
+  {
+   "en": "motor unit potentials (MUP)",
+   "zh": "运动单位电位波",
+   "abbrev": [
+    "MUP"
+   ],
+   "source_line": 4514
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

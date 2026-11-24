@@ -1,0 +1,306 @@
+{
+ "unit_id": "ch00_g079",
+ "entries": [
+  {
+   "en": "% ‌Tetraspan membrane protein in hair-cell stereocilia‌，也被称为Lhfpl5（Lipoma HMGIC fusion partner-like 5 protein），是一种跨膜蛋白，主要表达在听觉系统的内耳毛细胞立体纤毛上。该蛋白在维持毛细胞的机械敏感性和听觉功能中起着重要作用‌ % 官方命名法 LHFPL5 基因 tetraspan membrane protein in hair-cell stereocilia (TMHS, LHFPL5)",
+   "zh": "毛细胞静纤毛中的四跨膜蛋白",
+   "abbrev": [
+    "TMHS, LHFPL5"
+   ],
+   "source_line": 7134
+  },
+  {
+   "en": "Thomas Graham Brown",
+   "zh": "托马斯格拉汉姆布朗",
+   "abbrev": [],
+   "source_line": 7186
+  },
+  {
+   "en": "Thomas Hunt Morgan",
+   "zh": "托马斯亨特摩尔根",
+   "abbrev": [],
+   "source_line": 7189
+  },
+  {
+   "en": "the law of dynamic polarization",
+   "zh": "动态极化理论",
+   "abbrev": [],
+   "source_line": 7146
+  },
+  {
+   "en": "The Mind of a Mnemonist",
+   "zh": "记忆大师的心灵",
+   "abbrev": [],
+   "source_line": 7149
+  },
+  {
+   "en": "Thermal nociceptor",
+   "zh": "温度性伤害感受器",
+   "abbrev": [],
+   "source_line": 7165
+  },
+  {
+   "en": "Thomas Albright",
+   "zh": "托马斯奥尔布赖特",
+   "abbrev": [],
+   "source_line": 7177
+  },
+  {
+   "en": "% 行为障碍和切除脑组织的总体多少成正比 theory of mass action",
+   "zh": "整体活动理论",
+   "abbrev": [],
+   "source_line": 7159
+  },
+  {
+   "en": "mechanical nociceptor",
+   "zh": "机械性伤害感受器",
+   "abbrev": [],
+   "source_line": 4183
+  },
+  {
+   "en": "the biology of the mind",
+   "zh": "心理生物学",
+   "abbrev": [],
+   "source_line": 7143
+  },
+  {
+   "en": "The processes of neuron",
+   "zh": "神经元突起",
+   "abbrev": [],
+   "source_line": 7152
+  },
+  {
+   "en": "Thomas Bourgeron",
+   "zh": "托马斯波热龙",
+   "abbrev": [],
+   "source_line": 7180
+  },
+  {
+   "en": "Thomas Elliott",
+   "zh": "托马斯艾略特",
+   "abbrev": [],
+   "source_line": 7183
+  },
+  {
+   "en": "threat conditioning",
+   "zh": "威胁条件反射",
+   "abbrev": [],
+   "source_line": 7195
+  },
+  {
+   "en": "tensor veli palatini",
+   "zh": "腭帆张肌",
+   "abbrev": [],
+   "source_line": 7108
+  },
+  {
+   "en": "tetrahydrocannabinol (THC)",
+   "zh": "四氢大麻酚",
+   "abbrev": [
+    "THC"
+   ],
+   "source_line": 7126
+  },
+  {
+   "en": "Theodor Schwann",
+   "zh": "西奥多施旺",
+   "abbrev": [],
+   "source_line": 7155
+  },
+  {
+   "en": "Thomas Reese",
+   "zh": "托马斯里斯",
+   "abbrev": [],
+   "source_line": 7192
+  },
+  {
+   "en": "N-ethylmaleimide-sensitive fusion protein (NSF)",
+   "zh": "N-乙基顺丁烯二酰亚胺敏感性的融合蛋白",
+   "abbrev": [
+    "NSF"
+   ],
+   "source_line": 4880
+  },
+  {
+   "en": "principle of dynamic polarization",
+   "zh": "动态极化原理",
+   "abbrev": [],
+   "source_line": 5730
+  },
+  {
+   "en": "relay neuron",
+   "zh": "中继神经元",
+   "abbrev": [],
+   "source_line": 6039
+  },
+  {
+   "en": "% 寂静性伤害感受器广泛分布于皮肤、肌肉、关节和内脏中，通常的伤害性刺激并不能激活这些感受器，但炎症以及多种化学性刺激能使它们的发放阈值急剧降低，而可被较轻的伤害性刺激所激活，产生痛觉，在次级痛过敏和中枢敏感化中发挥重要作用。 silent nociceptor",
+   "zh": "寂静性伤害性感受器",
+   "abbrev": [],
+   "source_line": 6569
+  },
+  {
+   "en": "terminal arbor",
+   "zh": "末梢分枝",
+   "abbrev": [],
+   "source_line": 7114
+  },
+  {
+   "en": "tetrodotoxin (TTX)",
+   "zh": "河豚毒素",
+   "abbrev": [
+    "TTX"
+   ],
+   "source_line": 7137
+  },
+  {
+   "en": "thalamic relay",
+   "zh": "丘脑中继",
+   "abbrev": [],
+   "source_line": 7140
+  },
+  {
+   "en": "theory of mind",
+   "zh": "心智理论",
+   "abbrev": [],
+   "source_line": 7162
+  },
+  {
+   "en": "% 最早由法国神经学家皮埃尔·弗劳伦斯（Pierre Flourens）提出，认为运动和感觉功能并不是简单地定位于特定的脑区，相反，这些功能也分布于脑的其余部分。对脑部造成的创伤或损毁似乎同等地影响着所有的高级功能。 % https://book.douban.com/people/savigny1779/annotation/3171969/ aggregate field theory",
+   "zh": "整合场理论",
+   "abbrev": [],
+   "source_line": 258
+  },
+  {
+   "en": "delay eyeblink conditioning",
+   "zh": "延迟性眨眼条件反射",
+   "abbrev": [],
+   "source_line": 1731
+  },
+  {
+   "en": "eyelid conditioning",
+   "zh": "眼睑条件反射",
+   "abbrev": [],
+   "source_line": 2298
+  },
+  {
+   "en": "instrumental conditioning",
+   "zh": "工具性条件反射",
+   "abbrev": [],
+   "source_line": 3408
+  },
+  {
+   "en": "operant conditioning",
+   "zh": "操作性条件反射",
+   "abbrev": [],
+   "source_line": 4984
+  },
+  {
+   "en": "Pavlovian conditioning",
+   "zh": "巴甫洛夫条件反射",
+   "abbrev": [],
+   "source_line": 5268
+  },
+  {
+   "en": "perinodal astroglial processes (PNP)",
+   "zh": "神经结节周围的星状胶质细胞突起",
+   "abbrev": [
+    "PNP"
+   ],
+   "source_line": 5329
+  },
+  {
+   "en": "polymodal nociceptor",
+   "zh": "多觉型伤害性感受器",
+   "abbrev": [],
+   "source_line": 5588
+  },
+  {
+   "en": "Synaptobrevin (synaptic vesicle-associated membrane protein, VAMP)",
+   "zh": "小突触囊泡蛋白 (突触小泡缔合性膜蛋白)",
+   "abbrev": [],
+   "source_line": 7011
+  },
+  {
+   "en": "Terje Lømo",
+   "zh": "泰耶洛莫",
+   "abbrev": [],
+   "source_line": 7111
+  },
+  {
+   "en": "tetanus",
+   "zh": "强直刺激",
+   "abbrev": [],
+   "source_line": 7120
+  },
+  {
+   "en": "tetrabenazine",
+   "zh": "丁苯那嗪",
+   "abbrev": [],
+   "source_line": 7123
+  },
+  {
+   "en": "tetramethylammonium (TMA)",
+   "zh": "四甲胺",
+   "abbrev": [
+    "TMA"
+   ],
+   "source_line": 7129
+  },
+  {
+   "en": "thick filament",
+   "zh": "粗肌丝",
+   "abbrev": [],
+   "source_line": 7168
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

@@ -1,0 +1,106 @@
+958    Part V / Movement
+an action potential occurred or to estimate local field 
+potential power), and transmit this information to a 
+nearby receiver incorporated into a prosthetic arm, 
+for example. Power consumption must be minimized 
+for two reasons. First, the more power is consumed, 
+the more power a battery or a wireless charging sys­
+tem would need to provide. Batteries would therefore 
+need to be larger and replaced more often, and deliv­
+ering power wirelessly is challenging. Second, using 
+power generates heat, and the brain can only tolerate a 
+small temperature increase before there are deleterious 
+effects. These trade-offs are similar to those of smart 
+phones, which represent the current best technology 
+available for low-power electronics.
+The final area is so-called supervisory systems. 
+Software running on electronic hardware is at the 
+heart of BMIs. Some software implements the math­
+ematical operations of the neural decoding, while 
+other software must tend to aspects of the BMI’s over­
+all operation. For example, the supervisory software 
+should monitor whether or not a person wishes to use 
+the prosthesis (eg, if the person is sleeping); if neural 
+signals have changed, thereby requiring recalibration 
+of the decoder; and overall BMI performance and 
+safety.
+Having discussed the range of different BMIs and 
+neurotechnologies being developed, in the rest of this 
+chapter we focus on motor and communication BMIs. 
+We first describe different types of decoding algo­
+rithms and how they work. We then describe recent 
+progress in BMI development toward assisting para­
+lyzed people and amputees. Next, we consider how 
+sensory feedback can improve BMI performance and 
+how BMIs can be used as an experimental paradigm to 
+address basic scientific questions about brain function. 
+Finally, we conclude with a cautionary note about ethi­
+cal issues that can arise with BMIs.
+BMIs Leverage the Activity of Many Neurons 
+to Decode Movements
+Various aspects of movement—including position, 
+velocity, acceleration, and force—are encoded in the 
+activity of neurons throughout the motor system 
+(Chapter 34). Even though our understanding of 
+movement encoding in the motor system is incom­
+plete, there is usually a reliable relationship between 
+aspects of movement and neural activity. This reli­
+able relationship allows us to estimate the desired 
+movement from neural activity, a key component of 
+a BMI.
+To study movement encoding, one typically con­
+siders the activity of an individual neuron across 
+repeated movements (referred to as “trials”) to the 
+same target. The activity of the neuron can be averaged 
+across many trials to create a spike histogram for each 
+target (Figure 39–3A). By comparing the spike histo­
+grams for different targets, one can characterize how 
+the neuron’s activity varies with the movement pro­
+duced. One can also assess using the spike histograms 
+whether the neuron is more involved in movement 
+preparation or movement execution.
+In contrast, estimating a subject’s desired move­
+ment from neural activity (referred to as movement 
+decoding) needs to be performed on an individual 
+trial while the neural activity is being recorded. The 
+activity of a single neuron cannot unambiguously 
+provide such information. Thus, the BMI must moni­
+tor the activity of many neurons on a single trial 
+(Figure 39–3B) rather than one neuron on many trials. 
+A desired movement can be decoded from the neural 
+activity associated with either preparation or execu­
+tion of the movement. Whereas preparation activity 
+is related to the movement goal execution activity is 
+related to the moment-by-moment details of move­
+ment (Chapter 34).
+Millions of neurons across multiple brain areas 
+work together to produce a movement as simple as 
+reaching for a cup. Yet in many BMIs, desired move­
+ments can be decoded reasonably accurately from the 
+activity of dozens of neurons recorded from a single brain 
+area. Although this may seem surprising, the fact is that 
+the motor system has a great deal of redundancy—many 
+neurons carry similar information about a desired 
+movement (Chapter 34). This is reasonable because 
+millions of neurons are involved in controlling the con­
+tractions of dozens of muscles. Thus, most of the neu­
+rons in regions of dorsal premotor cortex and primary 
+motor cortex controlling arm movement are informa­
+tive about most arm movements.
+When decoding a movement, the activity of one 
+neuron provides only incomplete information about 
+the movement, whereas the activity of many neurons 
+can provide substantially more accurate information 
+about the movement. This is true for activity associ­
+ated with both movement preparation and execution. 
+There are two reasons why using multiple neurons is 
+helpful for decoding. First, a typical neuron alone can­
+not unambiguously determine the intended movement 
+direction. Consider a neuron whose activity (during 
+either preparation or execution) is related to move­
+ment direction via a cosine function, known as a tuning 
+curve (Figure 39–4A). If this neuron fires at 30 spikes 
+per second, the intended movement direction could 
+be either 120° or 240°. However, by recording from a 
+second neuron whose tuning curve is different from 
+that of the first neuron, the movement direction can be 

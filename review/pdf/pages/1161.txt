@@ -1,0 +1,82 @@
+1116    Part VII / Development and the Emergence of Behavior
+A  Induction of segmental identity
+B  Establishment of mutually exclusive expression
+C  Cell segregation and border sharpening
+D
+Hoxb1
+Krox20
+Dual expressing cell;
+intermediate identity
+Ephrin
+B3
+Eph
+A4
+r4 identity
+r3 identity
+Retinoic
+acid
+Anterior
+Posterior
+Figure 45–7  (Left) Repressive interactions divide the hindbrain 
+into rhombomeres.  The sharp border between hindbrain rhom­
+bomeres 3 and 4 forms in several steps. (Adapted, with permission, 
+from Addison and Wilkinson 2016. Copyright © 2016 Elsevier Inc.)
+A. A gradient of retinoic acid upregulates expression of hoxb1 in 
+anterior cells (blue) and krox20 in posterior cells (yellow), with 
+some cells at the prospective border expressing both genes 
+(green).
+B. Hoxb1 expression and Krox20 expression become mutually exclu­
+sive, thus endowing each cell with a unique molecular identity.
+C. Cells trapped in the wrong domain migrate to sharpen the border.
+D. Inhibitory interactions underlying border formation. Hoxb1 and 
+Krox20 repress each other’s expression in individual cells, so a mod­
+est imbalance in level leads to exclusive expression of one factor. 
+Krox20 then upregulates EphA4 in r3 cells, whereas ephrinB3 is 
+upregulated in r4 cells. EphA4 and ephrinB3 repel each other, driving 
+migration of isolated cells and sharpening the segment border.
+the strategies and principles that establish dorsoven­
+tral pattern. We focus initially on the mechanisms of 
+dorsoventral patterning at caudal levels of the neural 
+tube that give rise to the spinal cord and then describe 
+how similar strategies are used to pattern the forebrain.
+Neurons in the spinal cord serve two major func­
+tions. They relay cutaneous sensory input to higher 
+centers in the brain, and they transform sensory input 
+into motor output. The neuronal circuits that medi­
+ate these functions are segregated anatomically. Cir­
+cuits involved in the processing of cutaneous sensory 
+information are located in the dorsal half of the spinal 
+cord, whereas those involved in the control of motor 
+output are mainly located in the ventral half of the spi­
+nal cord.
+The neurons that form these circuits are generated 
+at different positions along the dorsoventral axis of the 
+spinal cord in a patterning process that begins with the 
+establishment of distinct progenitor cell types. Motor 
+neurons are generated close to the ventral midline, and 
+most of the interneuron classes that control motor out­
+put are generated just dorsal to the position at which 
+motor neurons appear (Figure 45–8). The dorsal half of 
+the neural tube generates projection neurons and local 
+circuit interneurons that process incoming sensory 
+information.
+How are the position and identity of spinal neu­
+rons established? The dorsoventral patterning of the 
+neural tube is initiated by signals from mesodermal 
+and ectodermal cells that lie close to the ventral and 
+dorsal poles of the neural tube and is perpetuated by 
+signals from two midline neural organizing centers. 
+Ventral patterning signals are initially provided by the 
+notochord, a mesodermal cell group that lies immedi­
+ately under the ventral neural tube (Figure 45–1). This 
+signaling activity is transferred to the floor plate, a 
+specialized glial cell group that sits at the ventral mid­
+line of the neural tube itself. Similarly, dorsal signals 
+are provided initially by cells of the epidermal ecto­
+derm that span the dorsal midline of the neural tube, 
+and subsequently by the roof plate, a glial cell group 
+embedded at the dorsal midline of the neural tube 
+(Figure 45–8).
+Thus, neural patterning is initiated through a 
+process of homogenetic induction, in which like begets 
+like: Notochord signals induce the floor plate, which 

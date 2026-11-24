@@ -1,0 +1,166 @@
+51
+Sexual Differentiation of the Nervous System
+The physical differences between men and women 
+that underlie partner recognition and reproduction are 
+obvious to all of us, and their developmental origins 
+are well understood. In contrast, our understanding of 
+behavioral differences between the sexes is primitive. 
+In many cases, their very existence remains contro­
+versial, and the origins of those that have been clearly 
+demonstrated remain unclear.
+In this chapter, we first briefly summarize the 
+embryological basis of sexual differentiation. We then 
+discuss at greater length the behavioral differences 
+between the two sexes, focusing on those differences 
+or dimorphisms for which some neurobiological basis 
+has been found. These dimorphisms include physio­
+logical responses (erection, lactation), drives (maternal 
+behavior), and even more complex behaviors (gender 
+identity). In analyzing these dimorphisms, we will dis­
+cuss three issues.
+First, what are the genetic origins of sexual differ­
+ences? Human males and females have a complement 
+of 23 chromosomal pairs, and only one differs between 
+the sexes. Females have a pair of X chromosomes (and 
+are therefore XX), whereas males have one copy of 
+the X chromosome paired with a Y chromosome (XY). 
+The other 22 chromosome pairs, called autosomes, are 
+shared between males and females. We will see that 
+the initial genetic determinants arise from a single gene 
+on the Y chromosome, while later ones arise indirectly 
+from sex-specific patterns of expression imposed upon 
+other genes as development proceeds.
+Second, how are sexual differences initiated by the 
+Y chromosome translated into differences between the 
+brains of men and women? We will see that key inter­
+mediates are the sex hormones, a set of steroids that 
+Genes and Hormones Determine Physical Differences 
+Between Males and Females
+Chromosomal Sex Directs the Gonadal Differentiation of 
+the Embryo
+Gonads Synthesize Hormones That Promote 
+Sexual Differentiation
+Disorders of Steroid Hormone Biosynthesis Affect 
+Sexual Differentiation
+Sexual Differentiation of the Nervous System Generates 
+Sexually Dimorphic Behaviors
+Erectile Function Is Controlled by a Sexually Dimorphic 
+Circuit in the Spinal Cord
+Song Production in Birds Is Controlled by Sexually 
+Dimorphic Circuits in the Forebrain
+Mating Behavior in Mammals Is Controlled by a Sexually 
+Dimorphic Neural Circuit in the Hypothalamus
+Environmental Cues Regulate Sexually Dimorphic Behaviors
+Pheromones Control Partner Choice in Mice
+Early Experience Modifies Later Maternal Behavior
+A Set of Core Mechanisms Underlies Many Sexual 
+Dimorphisms in the Brain and Spinal Cord
+The Human Brain Is Sexually Dimorphic
+Sexual Dimorphisms in Humans May Arise From 
+Hormonal Action or Experience
+Dimorphic Structures in the Brain Correlate with Gender 
+Identity and Sexual Orientation
+Highlights
+F
+ew words are more loaded with meaning than 
+the word “sex.” Sexual activity is a biological 
+imperative and a major human preoccupation. 
+
+Chapter 51 / Sexual Differentiation of the Nervous System    1261
+includes testosterone and estrogens. These hormones 
+act during embryogenesis as well as postnatally, first 
+organizing the physical development of both genitalia 
+and brain regions, and later activating particular phys­
+iological and behavioral responses. Hormonal regula­
+tion is especially complex because the nervous system, 
+which is profoundly influenced by sex steroids, also 
+controls their synthesis. This feedback loop may help 
+to explain how the external environment, including 
+social and cultural factors, can ultimately shape sexual 
+dimorphism at a neural level.
+Third, what are the crucial neural differences that 
+underlie sexually dimorphic behaviors? Clear physical 
+and molecular differences between the brains of men 
+and women have been found. These differences reflect 
+differences in neural circuitry between the sexes, and 
+in a few cases, these distinctions in connectivity are 
+directly related to behavioral differences. In other 
+cases, however, sexually dimorphic behaviors appear 
+to result from differential usage of the same basic 
+circuits.
+Before proceeding, we must define two words that 
+are commonly used in many ways and sometimes con­
+fused with each other: sex and gender. As a descriptor 
+of biological differences between men and women, 
+the word sex is used in three ways. First, anatomical sex 
+refers to overt differences including the differences in 
+the external genitalia as well as other sexual charac­
+teristics such as the distribution of body hair. Gonadal 
+sex refers to the presence of male or female gonads, the 
+testes or ovaries. Finally, chromosomal sex refers to the 
+distribution of the sex chromosomes between females 
+(XX) and males (XY).
+Whereas sex is a biological term, gender encom­
+passes the collection of social behaviors and mental 
+states that typically differ between males and females. 
+Gender role is the set of behaviors and social manner­
+isms that is typically distributed in a sexually dimor­
+phic fashion within the population. Toy preferences 
+in children as well as distinctive attire are some exam­
+ples of gender roles that can distinguish males from 
+females. Gender identity is the feeling of belonging to 
+the category of the male or female sex. Importantly, 
+gender identity is distinct from sexual orientation, the 
+erotic responsiveness displayed toward members of 
+one or the other sex.
+Are gender and sexual orientation genetically 
+determined? Or are they social constructs molded by 
+cultural expectations and personal experience? As the 
+examples in this chapter will illustrate, we are still far 
+from untangling the contributions of genes and envi­
+ronment to these complex phenomena. However, our 
+recognition that genes and experience interact to shape 
+neural circuits gives us a more realistic framework 
+with which to answer this question compared to our 
+predecessors, who were constrained by the simplis­
+tic view that genes and experience acted in mutually 
+exclusive ways.
+Genes and Hormones Determine Physical 
+Differences Between Males and Females
+Chromosomal Sex Directs the Gonadal 
+Differentiation of the Embryo
+Sex determination is the embryonic process whereby 
+chromosomal sex directs the differentiation of the 
+gonadal sex of the animal. Surprisingly, this process 
+differs in fundamental ways within the animal king­
+dom and even among vertebrates. In most mammals, 
+including humans, however, an XY genotype drives 
+differentiation of the embryonic gonad into testes, 
+whereas an XX genotype leads to ovarian differen­
+tiation. Hormones produced by the testes and ovaries 
+subsequently direct sexual differentiation of the nerv­
+ous system and the rest of the body.
+It is the presence of the Y chromosome rather than 
+the lack of a second X chromosome that is the crucial 
+determinant of male differentiation. This was first evi­
+dent in rare individuals born with two or even three X 
+chromosomes in addition to a Y chromosome (XXY or 
+XXXY). These individuals are men who exhibit male-
+typical traits. In fact, female cells do not have two 
+active X chromosomes. Early in embryogenesis, one 
+of the two X chromosomes in each female cell is cho­
+sen at random for inactivation, and the genes on it are 
+rendered transcriptionally silent. Thus, both male and 
+female cells have a single active X chromosome, and 
+male cells also have a Y chromosome.
+The sex-determining activity of the Y chromosome 
+is encoded by the gene SRY (sex-determining region 
+on Y) whose activity is required for masculinization of 
+the embryonic gonads (Figure 51–1). Inactivation or 
+deletion of SRY leads to complete sex reversal: Indi­
+viduals are chromosomally male (XY) but externally 
+indistinguishable from females. Conversely, in rare 
+instances, SRY translocates to another chromosome 
+(to the X chromosome or an autosome) during sper­
+matogenesis. Such sperm can fertilize eggs to produce 
+indi

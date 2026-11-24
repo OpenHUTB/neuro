@@ -1,0 +1,65 @@
+Chapter 30 / Principles of Sensorimotor Control    731
+C  Perturbing force
+1  Initial exposure
+2  Adaptation
+3  Aftereffects
+B  Null ﬁeld
+A  Experimental setup
+D
+Y
+X
+Hand velocity (x)
+Hand velocity (y)
+–1
+–1
+0
+0
+1
+1
+15 N
+Figure 30–12  Learning improves the accuracy of reaching 
+in a novel dynamic environment. (Adapted, with permission, 
+from Brashers-Krug, Shadmehr, and Bizzi 1996. Copyright © 
+1996 Springer Nature.)
+A. A subject holds a robotic apparatus that measures the position 
+and velocity of the hand and applies forces to the hand.
+B. When the motors are off (null field), the subject makes 
+approximately straight movements from the center of the 
+workspace to targets arrayed in a circle.
+C. A clockwise force is then applied to the hand, shown as a 
+function of hand velocity. This field produces a force propor­
+tional to the speed of the hand that always acts at right angles 
+to the current direction of motion.
+D. Initially, the hand paths are severely perturbed in response to 
+the perturbing force (1). After some time, the subject adapts and 
+can again follow a straight path during the entire movement (2). 
+When the motors are then turned off, movement is again per­
+turbed, but in a direction opposite to the earlier perturbation (3).
+types and effectors, from the eye to whole-body move­
+ments. For example, our normal symmetric pattern of 
+gait seems to rely on error-based learning. When the gait 
+pattern of subjects is perturbed by walking on a split-belt 
+treadmill in which one belt moves faster than the other, 
+they initially limp. However, step by step the gait pat­
+tern naturally regains its symmetry (Figure 30–13), thus 
+showing that error-based learning can drive complex 
+whole-body coordinated movements. There is extensive 
+evidence that fast trial-by-trial error-based learning relies 
+on the cerebellum (Chapter 37).
+Motor adaptation may not be a single unitary 
+process. Recent evidence suggests that adaptation 
+is driven by interacting processes whose outputs are 
+combined. These interacting processes could have dif­
+ferent temporal properties: one process quickly adapt­
+ing to perturbations but also rapidly forgetting what 
+was learned and the other learning more slowly but 
+retaining learning for a longer period (Figure 30–13B). 
+The advantage of such a mechanism is that the learning 
+processes can be matched to the temporal properties 
+of the perturbations, which can range from short-lived 
+(fatigue) to long-lasting (growth).
+Although motor learning often takes much prac­
+tice, once a task is no longer performed, deadapta­
+tion is typically faster. However, the sensory inputs 
+associated with the particular action can be enough to 
+switch behavior. When subjects wear prismatic glasses 

@@ -1,0 +1,96 @@
+264    Part III / Synaptic Transmission
+A minimal reaction model, first proposed by Katz 
+and his colleagues, captures many (but not all) of the 
+key steps of ACh receptor-channel function, in which a 
+closed receptor-channel (R) successively binds two mol­
+ecules of ACh (A) prior to undergoing a rapid confor­
+mational change to an open state (R*). This is followed 
+by a slower conformational change to the nonconduct­
+ing desensitized state (D). The model also incorporates 
+the finding that there is a small probability that an indi­
+vidual receptor may enter the desensitized state even in 
+the absence of ACh. These binding and gating reactions 
+can be summarized by the following scheme:
+A + R
+AR + A
+A2R
+A2R* 
+A + D
+AD + A
+A2D
+A2D* 
+X-ray crystal structure models have now been 
+obtained for all three states of the ACh receptor 
+(described later).
+The Low-Resolution Structure of the Acetylcholine 
+Receptor Is Revealed by Molecular and 
+Biophysical Studies
+The nicotinic ACh receptor at the nerve-muscle syn­
+apse is part of a single macromolecule that includes the 
+pore in the membrane through which ions flow. Where 
+in the molecule is the binding site located? How is the 
+Figure 12–9  The end-plate 
+potential resulting from the 
+opening of acetylcholine 
+receptor-channels opens 
+voltage-gated sodium chan­
+nels. The end-plate potential 
+is normally large enough to 
+open a sufficient number of 
+voltage-gated Na+ channels to 
+exceed the threshold for an 
+action potential. (Adapted from 
+Alberts et al. 1989.)
+ACh binding to 
+receptor-channel
+molecule
+Na+ inﬂow
+K+ outﬂow
+Channel opening
+Depolarization
+(end-plate
+potential)
+Opening of
+voltage-gated
+Na+ channels
+Na+ inﬂow
+Depolarization
+Action potential
+Voltage-gated
+Na+ channel
+Na+
+ACh
+Na+
+ACh
+receptor-
+channel
+K+
+pore of the channel formed? How is ACh binding cou­
+pled to channel gating?
+Insights into these questions have been obtained 
+from molecular and biophysical studies of the ACh 
+receptor proteins and their genes, beginning with the 
+purification of the macromolecule from the electric ray 
+Torpedo marmorata (Figure 12–2). Using different bio­
+chemical approaches, Arthur Karlin and Jean Pierre 
+Changeux purified the receptor from electroplaques, 
+specialized muscle-like cells whose stack-like packing 
+enables their individual EPSPs to summate in series to 
+generate the large voltages (>100 V) used by the elec­
+tric ray to stun its prey. Their studies indicate that the 
+mature nicotinic ACh receptor is a membrane glyco­
+protein formed from five subunits of similar molecu­
+lar weight: two α-subunits and one β-, one γ-, and one 
+δ-subunit (Figure 12–10).
+Karlin and his colleagues identified two extracel­
+lular binding sites for ACh on each receptor protein 
+in the clefts between each α-subunit and its neighbor­
+ing γ- or δ-subunit. One molecule of ACh must bind at 
+each of the two sites for the channel to open efficiently 
+(Figure 12–10). Because α-bungarotoxin binds remark­
+ably tightly to the same binding site on the α-subunit 
+as does ACh, the toxin acts as an irreversible transmit­
+ter antagonist.
+Further insights into the structure of the ACh 
+receptor-channel come from the analysis of the primary 
+amino acid sequence of the receptor’s four different 

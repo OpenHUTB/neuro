@@ -1,0 +1,99 @@
+774    Part V / Movement
+Figure 32–9  The spatial summation technique demon­
+strates how signals from descending inputs and spinal net­
+works are integrated.  This technique was introduced originally 
+for investigation of spinal circuits in the cat in the 1950s, but 
+it is also the basis of later investigations of the human spinal 
+mechanisms of motor control. It relies on the spatial summa­
+tion of synaptic inputs (see Figure 13–14), as illustrated here 
+using the reciprocal Ia inhibitory pathway and corticospinal tract 
+(CST).
+A. The diagram shows the experimental setups for testing for 
+convergence of excitatory reciprocal Ia and corticospinal path­
+ways onto Ia inhibitory interneurons in the spinal cord.
+B. In acute experiments on the cat spinal cord, supramaximal 
+stimuli were applied separately to corticospinal fiber tracts (1) 
+and Ia axons (3); each stimulus elicited an inhibitory postsyn­
+aptic potential (IPSP) in the motor neuron. Next, the intensities 
+of the two stimuli were reduced to just submaximal levels, at 
+which point each pathway failed to elicit an IPSP in the motor 
+neuron (2, 4). Then, when the two sets of submaximal stimuli 
+were paired, they elicited an IPSP in the motor neuron (5), lead­
+ing to the conclusion that the two input pathways converge on 
+the same interneurons. This was confirmed by direct recording 
+from a Ia inhibitory interneuron. (AP, action potential).
+C. In humans, direct intracellular recording from interneurons 
+and motor neurons is not possible, but recording of H-reflexes 
+(Box 32–4, Figure 32–4) and transcutaneous stimulation of the 
+corticospinal tract have provided indirect evidence for conver­
+gence similar to that demonstrated in cats (see part B). The 
+electromyogram (EMG) record of the H-reflex provides a meas­
+ure of the excitability of the spinal motor neurons (1). When 
+the CST and antagonist Ia fibers were stimulated separately at 
+supramaximal levels, the H-reflex amplitude was diminished 
+due to the compound IPSPs elicited in the motor neurons 
+(2, 4). Next, the stimuli to these two excitatory pathways to 
+the inhibitory interneurons were reduced until neither stimu­
+lus alone elicited a reduction in amplitude of the H-reflex (3, 5). 
+Then, the two submaximal stimuli were timed to produce 
+synchronous subthreshold excitatory postsynaptic potentials 
+(EPSPs) in the inhibitory interneurons (6). Because this protocol 
+caused suppression of the H-reflex, one may conclude that 
+the CST and Ia afferents converge on the same Ia inhibitory 
+interneurons.
+EPSP
+AP
+IPSP
+1  CST supramaximal
+2  CST submaximal
+1  Control-only H-reﬂex
+2  H + CST supramaximal
+3  H + CST submaximal
+4  H + Ia supramaximal
+5  H + Ia submaximal
+5  CST + Ia submaximal
+6  H + CST + 
+     Ia submaximal
+3  Ia supramaximal
+4  Ia submaximal
+1
+2
+5
+3
+4
+Stimulation of CST and Ia ﬁbers
+H-reﬂex response
+Motor neuron response
+H-reﬂex
+B
+C
+Stimulus
+Corticospinal
+tract
+A
+Intracellular
+recording
+EMG
+recording
+Intracellular
+recording
+Motor 
+neuron
+Ia afferents 
+from 
+antagonist
+Ia agonist
+Ia inhibitory 
+interneuron
+direct excitatory connections with spindles, are co-
+activated with alpha motor neurons.
+Furthermore, when subjects attempt to make slow 
+movements at a constant velocity, the firing of the Ia 
+fibers mirrors the small deviations in velocity in the 
+trajectory of the movements (sometimes the muscle 
+shortens quickly and at other times more slowly). 
+When the velocity of flexion increases transiently, 
+the rate of firing in the fibers decreases because the 
+muscle is shortening more rapidly and therefore exerts 
+less tension on the intrafusal fibers. When the veloc­
+ity decreases, firing increases because the muscle is 

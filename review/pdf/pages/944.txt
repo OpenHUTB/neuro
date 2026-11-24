@@ -1,0 +1,101 @@
+Chapter 36 / Posture    899
+0
+0.5
+1.0
+Platform tilt (deg)
+RMS body sway (deg)
+0
+0.5
+1.0
+0
+2
+4
+6
+8
+Platform tilt (deg)
+Vestibular
+Somatosensory
+Control
+Weighting
+FS
+BS
+BF
+bs
+bf 
+Vestibular
+Somatosensory
+fs
+Internal model
+Sensory
+signals
+Estimate of
+physical reality
+(foot in space)
+Gravitational
+vertical
+1
+2
+0
+2
+4
+6
+8
+BS
+BF
+Physical 
+reality
+bs – bf
+Vestibular 
+loss subject
+1.5
+A  Internal model for estimating physical reality
+B  Dynamic weighting of sensory inputs
+Body sway angle
+Platform 
+tilt angle
+Figure 36–12  Many types of sensory signals are integrated 
+and weighted in an internal model that optimizes balance 
+and orientation. (Adapted from Peterka 2002.)
+A. The simple example of a person standing on a tilted sur­
+face illustrates how the nervous system might estimate 
+physical variables that are not sensed directly. The physical 
+variables are body tilt with respect to earth vertical or body-
+in-space (BS), and body angle relative to the foot (BF). The 
+angle of the foot in space (FS) is simply the difference BS 
+− BF. The neural estimate of body in space (bs) comes from 
+vestibular and other receptors that detect tilt of the body 
+relative to gravity. The neural estimate of body angle to foot 
+(bf) comes from somatosensory signals related to ankle joint 
+angle. The internal model for estimating physical reality, bs − 
+bf, produces a neural estimate of the foot in space (fs). Such 
+estimates of the physical world are continually updated based 
+on experience.
+B. Sensory information is weighted dynamically to maintain 
+balance and orientation under varying conditions. The figure 
+illustrates findings from an experiment in which human 
+subjects stood blindfolded on a platform that slowly rotated 
+continuously in the toes-up or toes-down direction at ampli­
+tudes of up to 8° (peak to peak). 1. Comparison of body sway 
+during surface oscillations in a subject with loss of vestibular 
+function and a group of control subjects. Body-sway angle is 
+measured relative to gravitational vertical during platform tilt 
+and expressed as root mean square (RMS) sway in degrees. 
+The dashed line represents equal platform and body sway; 
+for example, for a platform tilt of 4°, an equal amount of body 
+sway is 1° RMS. In control subjects, the body and platform 
+sway are equal for small platform tilts up to 2°, suggesting 
+that people normally use somatosensory signals to remain 
+perpendicular to the platform (minimizing changes in ankle 
+angle). With larger platform tilts, body sway does not increase 
+much beyond 0.5° RMS. In contrast, subjects with vestibular 
+loss sway even more than the platform (1.5° RMS of body tilt 
+at 4° of platform tilt) and cannot remain standing at platform 
+tilts above 4°. Thus, when both vestibular and visual signals are 
+absent, a person attempts to maintain his position only relative 
+to the support surface and has difficulty maintaining balance 
+as that surface moves. 2. In control subjects, as platform tilt 
+increases, the influence of somatosensory input decreases 
+with increasing platform tilt while the influence of vestibular 
+input increases. At larger tilt angles, the greater influence of 
+vestibular input minimizes the degree of body sway away from 
+gravitational vertical.

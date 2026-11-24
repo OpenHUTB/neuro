@@ -1,0 +1,98 @@
+744    Part V / Movement
+Figure 31–6  The size principle of 
+motor neuron recruitment.  Two motor 
+neurons of different sizes have the same 
+resting membrane potential (Vr) and 
+receive the same excitatory synaptic 
+current (Isyn) from a spinal interneuron. 
+Because the small motor neuron has a 
+smaller surface area, it has fewer parallel 
+ion channels and therefore a higher input 
+resistance (Rhigh). According to Ohm’s 
+law (V = IR), Isyn in the small neuron 
+produces a large excitatory postsynaptic 
+potential (EPSP) that reaches threshold, 
+resulting in the discharge of an action 
+potential. However, the axon of the small 
+motor neuron has a small diameter and 
+thus conducts the action potential at a 
+relatively low velocity (Vslow) and to fewer 
+muscle fibers. In contrast, the large motor 
+neuron has a larger surface area, which 
+results in a lower transmembrane resist­
+ance (Rlow) and a smaller EPSP that does 
+not reach threshold in response to Isyn; 
+however, when synaptic input does reach 
+threshold, the action potential is con­
+ducted relatively rapidly (Vfast) (Chapter 9).
+Figure 31–7  Muscle force can be adjusted by varying the 
+number of active motor units and their discharge rate. Each 
+line shows the discharge rate (pulses per second [pps]) for a 
+single motor unit in a hand muscle over a range of finger forces 
+(maximal voluntary contraction [MVC]). The finger force was 
+produced by the action of a single hand muscle. The leftmost 
+point of each line indicates the threshold force at which the 
+motor unit is recruited, whereas the rightmost point corre­
+sponds to the peak force at which the motor unit could be iden­
+tified. The range of discharge rates was often less for motor 
+units with lower recruitment thresholds. Increases in finger 
+force were produced by concurrent increases in discharge rate 
+and the number of activated motor units. (Adapted, with per­
+mission, from Moritz et al. 2005.)
+Small-diameter
+motor neuron
+Large-diameter
+motor neuron
+Spinal
+interneuron
+Isyn
+Isyn
+Rlow
+Rhigh
+Vslow
+Vfast
+Action 
+potential
+0
+Em
+EPSP
+Threshold
+Rest
+EPSP
+Threshold
+0
+Em
+Rest
+large motor neurons and innervate fewer muscle fibers. 
+Because the number of muscle fibers innervated by a 
+motor neuron is a key determinant of motor unit force, 
+motor units are activated in order of increasing strength, 
+so the earliest recruited motor units are the weakest ones.
+As suggested by Edgar Adrian in the 1920s, the 
+muscle force at which the last motor unit in a motor 
+nucleus is recruited varies between muscles. In some 
+hand muscles, all the motor units have been recruited 
+when the force reaches approximately 60% of maximum 
+during a slow muscle contraction. In the biceps brachii, 
+deltoid, and tibialis anterior muscles, recruitment con­
+tinues up to approximately 85% of the maximal force. 
+Beyond the upper limit of motor unit recruitment, 
+changes in muscle force depend solely on variations in 
+the rate at which motor neurons generate action poten­
+tials. Over most of the operating range of a muscle, 
+the force it exerts depends on concurrent changes in 
+discharge rate and the number of active motor units 
+(Figure 31–7). Except at low forces, however, variation in 
+Finger force (% MVC)
+0
+20
+40
+60
+80
+100
+0
+10
+20
+30
+40
+Discharge rate (pps)

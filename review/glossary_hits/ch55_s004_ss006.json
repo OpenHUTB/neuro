@@ -1,0 +1,342 @@
+{
+ "unit_id": "ch55_s004_ss006",
+ "entries": [
+  {
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "zh": "功能性核磁共振成像",
+   "abbrev": [
+    "fMRI"
+   ],
+   "source_line": 2550
+  },
+  {
+   "en": "Alzheimer disease (AD)",
+   "zh": "阿尔茨海默病",
+   "abbrev": [
+    "AD"
+   ],
+   "source_line": 338
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  },
+  {
+   "en": "sporadic AD",
+   "zh": "散发性阿尔茨海默病",
+   "abbrev": [],
+   "source_line": 6728
+  },
+  {
+   "en": "supplementary motor cortex (SMC)",
+   "zh": "辅助运动皮层",
+   "abbrev": [
+    "SMC"
+   ],
+   "source_line": 6968
+  },
+  {
+   "en": "ventrolateral prefrontal cortex (VLPFC, F47)",
+   "zh": "腹外侧前额叶皮层",
+   "abbrev": [
+    "VLPFC, F47"
+   ],
+   "source_line": 7628
+  },
+  {
+   "en": "Alois Alzheimer",
+   "zh": "阿尔茨海默",
+   "abbrev": [],
+   "source_line": 328
+  },
+  {
+   "en": "basal ganglia",
+   "zh": "基底神经节",
+   "abbrev": [],
+   "source_line": 720
+  },
+  {
+   "en": "Broca’s aphasia",
+   "zh": "布洛卡失语症",
+   "abbrev": [],
+   "source_line": 896
+  },
+  {
+   "en": "dorsal premotor cortex (PMd)",
+   "zh": "背侧前运动皮层",
+   "abbrev": [
+    "PMd"
+   ],
+   "source_line": 1879
+  },
+  {
+   "en": "dorsomedial prefrontal cortex (DMPFC)",
+   "zh": "背内侧前额叶皮层",
+   "abbrev": [
+    "DMPFC"
+   ],
+   "source_line": 1897
+  },
+  {
+   "en": "functional connectivity",
+   "zh": "功能连接 functional electrical stimulation (FES) && 功能性电刺激",
+   "abbrev": [],
+   "source_line": 2547
+  },
+  {
+   "en": "inferior posterior regions of prefrontal cortex (IPPFC)",
+   "zh": "后下部前额叶皮层",
+   "abbrev": [
+    "IPPFC"
+   ],
+   "source_line": 3269
+  },
+  {
+   "en": "medial frontal cortex (mF10)",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [
+    "mF10"
+   ],
+   "source_line": 4204
+  },
+  {
+   "en": "medial prefrontal cortex",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [],
+   "source_line": 4232
+  },
+  {
+   "en": "presupplementary motor area (pre-SMA)",
+   "zh": "前辅助运动区",
+   "abbrev": [
+    "pre-SMA"
+   ],
+   "source_line": 5695
+  },
+  {
+   "en": "pre-supplementary motor area (Pre-SMA)",
+   "zh": "前辅助运动区",
+   "abbrev": [
+    "Pre-SMA"
+   ],
+   "source_line": 5704
+  },
+  {
+   "en": "quantitative magnetic resonance imaging (qMRI)",
+   "zh": "定量磁共振成像",
+   "abbrev": [
+    "qMRI"
+   ],
+   "source_line": 5910
+  },
+  {
+   "en": "supplementary motor area (SMA)",
+   "zh": "辅助运动区",
+   "abbrev": [
+    "SMA"
+   ],
+   "source_line": 6965
+  },
+  {
+   "en": "transcortical motor aphasia",
+   "zh": "经皮层运动型失语症",
+   "abbrev": [],
+   "source_line": 7301
+  },
+  {
+   "en": "ventral premotor cortex (PMv)",
+   "zh": "腹侧前运动皮层",
+   "abbrev": [
+    "PMv"
+   ],
+   "source_line": 7603
+  },
+  {
+   "en": "Wernicke's aphasia",
+   "zh": "韦尼克失语症",
+   "abbrev": [],
+   "source_line": 7808
+  },
+  {
+   "en": "anterior cingulate cortex (ACC)",
+   "zh": "前扣带皮层",
+   "abbrev": [
+    "ACC"
+   ],
+   "source_line": 482
+  },
+  {
+   "en": "anterolateral system",
+   "zh": "前外侧系统",
+   "abbrev": [],
+   "source_line": 524
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "cingulate motor areas (CMA, CMAr)",
+   "zh": "扣带运动区",
+   "abbrev": [
+    "CMA, CMAr"
+   ],
+   "source_line": 1277
+  },
+  {
+   "en": "congenital sensory neuropathy",
+   "zh": "先天性感觉性神经病变",
+   "abbrev": [],
+   "source_line": 1416
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "dorsal anterior cingulate cortex (dACC)",
+   "zh": "背前扣带皮层",
+   "abbrev": [
+    "dACC"
+   ],
+   "source_line": 1863
+  },
+  {
+   "en": "inferotemporal cortex",
+   "zh": "下颞皮层",
+   "abbrev": [],
+   "source_line": 3278
+  },
+  {
+   "en": "Montreal Neurological Institute space (MNI)",
+   "zh": "蒙特利尔神经研究所空间",
+   "abbrev": [
+    "MNI"
+   ],
+   "source_line": 4469
+  },
+  {
+   "en": "movement-related neuron",
+   "zh": "运动相关神经元",
+   "abbrev": [],
+   "source_line": 4520
+  },
+  {
+   "en": "parietal rostroventral cortex (PR)",
+   "zh": "顶叶头腹侧皮层",
+   "abbrev": [
+    "PR"
+   ],
+   "source_line": 5180
+  },
+  {
+   "en": "parietal ventral cortex (PV)",
+   "zh": "顶叶腹侧皮层",
+   "abbrev": [
+    "PV"
+   ],
+   "source_line": 5183
+  },
+  {
+   "en": "peripheral nervous system",
+   "zh": "周围神经系统",
+   "abbrev": [],
+   "source_line": 5338
+  },
+  {
+   "en": "posterior parietal cortex (PP)",
+   "zh": "后顶叶皮层",
+   "abbrev": [
+    "PP"
+   ],
+   "source_line": 5525
+  },
+  {
+   "en": "premotor cortex",
+   "zh": "前运动皮层",
+   "abbrev": [],
+   "source_line": 5537
+  },
+  {
+   "en": "progressive supranuclear palsy",
+   "zh": "进行性核上性麻痹",
+   "abbrev": [],
+   "source_line": 5558
+  },
+  {
+   "en": "Posterior Parietal Cortex (PPC)",
+   "zh": "后顶叶皮层",
+   "abbrev": [
+    "PPC"
+   ],
+   "source_line": 5617
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

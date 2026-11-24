@@ -1,0 +1,336 @@
+{
+ "unit_id": "ch08_s002_ss001",
+ "entries": [
+  {
+   "en": "Christopher Koch",
+   "zh": "克里斯托弗米勒",
+   "abbrev": [],
+   "source_line": 1259
+  },
+  {
+   "en": "Acetylcholine receptor (AChR)",
+   "zh": "乙酰胆碱受体",
+   "abbrev": [
+    "AChR"
+   ],
+   "source_line": 150
+  },
+  {
+   "en": "llarge conductance voltage-and calcium-activated K+ (BK channels)",
+   "zh": "大电导钙激活钾离子通道",
+   "abbrev": [
+    "BK channels"
+   ],
+   "source_line": 3768
+  },
+  {
+   "en": "TWIK—Related K+ Channel 1 (TREK-1)",
+   "zh": "弱内向整流相关的钾离子通道 1",
+   "abbrev": [
+    "TREK-1"
+   ],
+   "source_line": 7458
+  },
+  {
+   "en": "Bert Sakmann",
+   "zh": "伯特萨克曼",
+   "abbrev": [],
+   "source_line": 805
+  },
+  {
+   "en": "Christopher Koch",
+   "zh": "克里斯托弗科赫",
+   "abbrev": [],
+   "source_line": 1256
+  },
+  {
+   "en": "Donald Rudin",
+   "zh": "唐纳德鲁丁",
+   "abbrev": [],
+   "source_line": 1851
+  },
+  {
+   "en": "hyperpolarization-activated cyclic nucleotide-gated channel (HCN)",
+   "zh": "超极化激活环核苷酸门控阳离子通道",
+   "abbrev": [
+    "HCN"
+   ],
+   "source_line": 3169
+  },
+  {
+   "en": "vesicular ACh transporter (VAChT)",
+   "zh": "囊泡乙酰胆碱转运蛋白",
+   "abbrev": [
+    "VAChT"
+   ],
+   "source_line": 7665
+  },
+  {
+   "en": "a disintegrin and metalloproteinase (ADAM)",
+   "zh": "一种去整合蛋白和金属蛋白酶",
+   "abbrev": [
+    "ADAM"
+   ],
+   "source_line": 79
+  },
+  {
+   "en": "% 起神经递质作用的一种胺，存在于外周和中枢神经系统的许多突触中，包括神经肌接头之中 acetylcholine (ACh)",
+   "zh": "乙酰胆碱",
+   "abbrev": [
+    "ACh"
+   ],
+   "source_line": 144
+  },
+  {
+   "en": "acetylcholinesterase (AChE)",
+   "zh": "乙酰胆碱酯酶",
+   "abbrev": [
+    "AChE"
+   ],
+   "source_line": 147
+  },
+  {
+   "en": "channelopathies",
+   "zh": "离子通道病",
+   "abbrev": [],
+   "source_line": 1166
+  },
+  {
+   "en": "cyclic nucleotide–gated channel",
+   "zh": "环核苷酸门控离子通道",
+   "abbrev": [],
+   "source_line": 1578
+  },
+  {
+   "en": "designer receptors exclusively activated by designer drugs (DREADDs)",
+   "zh": "设计药物激活的设计受体",
+   "abbrev": [
+    "DREADDs"
+   ],
+   "source_line": 1773
+  },
+  {
+   "en": "epithelial sodium channels (ENac)",
+   "zh": "上皮钠离子通道",
+   "abbrev": [
+    "ENac"
+   ],
+   "source_line": 2180
+  },
+  {
+   "en": "Erwin Neher",
+   "zh": "厄温内尔",
+   "abbrev": [],
+   "source_line": 2201
+  },
+  {
+   "en": "Fluorescent false neurotransmitter (FFN)",
+   "zh": "荧光假神经递质",
+   "abbrev": [
+    "FFN"
+   ],
+   "source_line": 2412
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "Mas-related G protein-coupled receptor (Mrgpr)",
+   "zh": "Mas相关三磷酸鸟苷结合蛋白偶联受体",
+   "abbrev": [
+    "Mrgpr"
+   ],
+   "source_line": 4146
+  },
+  {
+   "en": "movement-related neuron",
+   "zh": "运动相关神经元",
+   "abbrev": [],
+   "source_line": 4520
+  },
+  {
+   "en": "neurotransmitter sodium symporter (NSS)",
+   "zh": "神经递质钠转运体",
+   "abbrev": [
+    "NSS"
+   ],
+   "source_line": 4692
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "Paul Mueller",
+   "zh": "保罗穆勒",
+   "abbrev": [],
+   "source_line": 5256
+  },
+  {
+   "en": "pentameric ligand-gated ion channels (pLGIC)",
+   "zh": "五聚体配体门控离子通道",
+   "abbrev": [
+    "pLGIC"
+   ],
+   "source_line": 5293
+  },
+  {
+   "en": "piezo type mechanosensitive ion channel component 1, Piezo1",
+   "zh": "压电型机械敏感离子通道组件1",
+   "abbrev": [],
+   "source_line": 5455
+  },
+  {
+   "en": "Postganglionic neurons",
+   "zh": "节后神经元",
+   "abbrev": [],
+   "source_line": 5647
+  },
+  {
+   "en": "pS",
+   "zh": "皮西门子",
+   "abbrev": [],
+   "source_line": 5846
+  },
+  {
+   "en": "small conductance calcium-activated potassium channel (SK channel)",
+   "zh": "小电导钙激活K+通道",
+   "abbrev": [
+    "SK channel"
+   ],
+   "source_line": 6626
+  },
+  {
+   "en": "trace amine-associated receptors (TAAR)",
+   "zh": "微量胺相关受体",
+   "abbrev": [
+    "TAAR"
+   ],
+   "source_line": 7289
+  },
+  {
+   "en": "% TMC1和TMC2主要定位在耳蜗的毛细胞的立体纤毛的顶端，参与机械转导过程。 transmembrane channel-like proteins 1 and 2 (TMC1/2)",
+   "zh": "跨膜离子通道样蛋白1/2",
+   "abbrev": [
+    "TMC1/2"
+   ],
+   "source_line": 7357
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "bimodal neuron",
+   "zh": "双模态神经元",
+   "abbrev": [],
+   "source_line": 820
+  },
+  {
+   "en": "% 昼夜节律转录因子 BMAL1",
+   "zh": "脑和肌肉芳烃受体核转位蛋白1",
+   "abbrev": [],
+   "source_line": 839
+  },
+  {
+   "en": "central neuron",
+   "zh": "中枢神经元",
+   "abbrev": [],
+   "source_line": 1089
+  },
+  {
+   "en": "choline acetyltransferase (ChAT)",
+   "zh": "胆碱乙酰转移酶",
+   "abbrev": [
+    "ChAT"
+   ],
+   "source_line": 1232
+  },
+  {
+   "en": "commissural interneurons (CIN)",
+   "zh": "连合中间神经元",
+   "abbrev": [
+    "CIN"
+   ],
+   "source_line": 1338
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

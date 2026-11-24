@@ -1,0 +1,103 @@
+Chapter 57 / Diseases of the Peripheral Nerve and Motor Unit    1441
+Figure 57–10  (Opposite) Two forms of muscular dystro­
+phy are caused by deletion mutations in the dystrophin 
+gene. (After Hoffman and Kunkel 1989.)
+A. The relative position of the DMD gene within the Xp21 
+region of the X chromosome. An enlargement of this locus 
+shows the 79 exons (light blue lines) and introns (dark blue 
+lines) defining the gene with about 2.0 × 106 base pairs. Tran­
+scription of the gene gives rise to mRNA (about 14 × 103 base 
+pairs), and translation of this mRNA gives rise to the protein 
+dystrophin (molecular weight 427,000).
+B. A deletion that disrupts the reading frame results in the 
+clinically severe Duchenne muscular dystrophy, whereas a 
+deletion that preserves the reading frame usually results 
+in the clinically milder Becker muscular dystrophy. In both 
+cases, the gene is transcribed into mRNA and the exons 
+flanking the deletion are spliced together. 1. If the borders 
+of neighboring exons do not maintain the translational read­
+ing frame, then incorrect amino acids are inserted into the 
+growing polypeptide chain until an abnormal stop codon 
+is reached, causing premature termination of the protein. 
+The truncated protein may be unstable, may fail to be local­
+ized in the membrane, or may fail to bind to glycoproteins. 
+Functional dystrophin is then almost totally absent. 2. If the 
+deletion preserves the reading frame, a dystrophin mol­
+ecule is produced with an internal deletion but intact ends. 
+Although the protein is smaller than normal and may be 
+present in less than normal amounts, it can often suffice to 
+preserve some muscle function.
+C. One approach to correcting a deletion of the DMD gene is 
+to induce formation of an mRNA transcript that skips one or 
+more exons to restore the reading frame. For example, when 
+there is a deletion of exons 48, 49, and 50, the splicing of exon 
+47 to exon 51 yields a transcript that is out of frame, in which a 
+stop codon is introduced, preventing production of dystrophin. 
+However, addition of an antisense oligonucleotide (ASO) that 
+binds exon 51 and prevents its splicing will promote the in-
+frame splicing of exon 47 to exon 52. Although this transcript is 
+slightly shorter than normal, as is the resulting dystrophin pro­
+tein, the protein will nonetheless function well enough to ame­
+liorate the muscle degeneration. Another therapeutic approach 
+is to deliver a short form of the dystrophin gene (mini- or micro-
+dystrophin, ~30% of the full-length protein) to the muscle using 
+adeno-associated virus (AAV); full-length dystrophin is too large 
+to be delivered within the AAV.
+excessive electrical activity in skeletal muscle and, as 
+a consequence, myotonia. As discussed below, direct 
+mutations in the same Cl– channel gene can lead to a 
+similar abnormal pattern of muscle activity.
+Some Inherited Diseases of Skeletal Muscle 
+Arise From Genetic Defects in Voltage-Gated Ion 
+Channels
+The electrical excitability of skeletal muscle is essen­
+tial to the rapid and nearly synchronous contraction 
+of an entire muscle fiber. The depolarizing end-plate 
+potential at the neuromuscular junction triggers an 
+action potential that propagates longitudinally along 
+the surface of the muscle fiber and radially inward 
+along the transverse tubules, invaginations of the fiber 
+membrane in apposition with the sarcoplasmic reticu­
+lum (Chapter 31).
+Depolarization of the transverse tubules induces 
+a conformational change in L-type voltage-gated Ca2+ 
+channels that is directly transmitted to Ca2+ release 
+channels (the ryanodine receptors) in the sarcoplasmic 
+reticulum, causing the channels to open. The release 
+of Ca2+ from the sarcoplasmic reticulum raises myo­
+plasmic Ca2+ and thus activates adenosine triphos­
+phate (ATP)-dependent movement of actin-myosin 
+filaments.
+Normally, one action potential is generated in 
+a muscle fiber for each end-plate potential. Repo­
+larization of the muscle action potential depends 
+on inactivation of Na+ channels and the opening of 
+delayed-rectifier voltage-gated K+ channels similar to 
+those in axons. This repolarization is also augmented 
+by Cl– influx through the ClC-1 Cl– channels. Inherited 
+muscle diseases arise from mutations in any one of 
+these channels.
+The electrical coupling of the end-plate potential 
+to depolarization of the transverse tubules is disrupted 
+in several inherited diseases of muscle. These disor­
+ders reflect a variety of defects in excitability, ranging 
+from complete failure of action potential generation to 
+prolonged bursts of repetitive discharges in response 
+to a single stimulus (Figure 57–12). The derangements 
+of muscle fiber excitability are transient and result in 
+periodic paralysis from reduced excitability or myoto­
+nia from hyperexcitability. Between episodes, muscle 
+function is normal. These are rare diseases of skeletal 
+muscle, with a prevalence of 1 per 100,000 or less. 
+Inheritance is autosomal dominant, except for one 
+form of myotonia.
+Weakness may be so severe during an attack of 
+periodic paralysis that a patient is bedridden for hours, 
+unable to raise an arm or leg off the bed. Fortunately, 
+during such attacks, the muscles of respiration and 
+swallowing are spared, so life-threatening respiratory 
+arrest does not occur; consciousness and sensation are 
+also spared. Attack frequency varies from almost daily 
+to only a few in a lifetime.
+During an attack, the resting potential of affected 
+muscles is depolarized from a normal value of –90 mV 

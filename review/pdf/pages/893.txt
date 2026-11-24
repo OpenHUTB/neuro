@@ -1,0 +1,98 @@
+848    Part V / Movement
+Figure 34–20  Limb muscles and primary motor cortical 
+neurons are broadly tuned to the direction of reaching.
+A. Plots show the activity of posterior deltoid of the right arm, 
+a shoulder extensor, during arm movements in eight directions 
+(see panel C) (central panel displays mean hand trajectories). 
+The muscle is initially maximally active for movements at 270° 
+(towards the body, preferred direction = 250°) and diminishes 
+for movements in other directions. Black lines denote the 
+mean activity of the muscle across multiple trials, and data are 
+aligned on movement onset (vertical thin line). (Abbreviation: 
+EMG, electromyography.)
+B. Raster plots show the firing pattern of a single primary 
+motor cortex neuron during whole-arm movements in eight 
+directions. The neuron discharges at the maximal rate for move­
+ments near 135° and 180° and at lesser intensities for move­
+ments in other directions. The cell’s lowest firing rate is for 
+movements opposite the cell’s preferred direction. Each row of 
+thin tics in each raster plot represents the activity in a single 
+trial, aligned at the time of movement onset (time 0); thick 
+tics, time of target appearance. (Reproduced, with permission, 
+from Georgopoulos et al. 1982. Copyright © 1982 Society for 
+Neuroscience.)
+C. Hand trajectories when reaching from a central position in 
+the horizontal plane.
+D. Peak joint power (joint muscular torques multiplied by 
+joint velocity) for movements performed in different spatial 
+directions (shoulder and elbow power added together). 
+A large amount of power is required to reach away from the 
+body and to the upper left and to reach toward the body and to 
+the lower right. (Right X-axis is at 0°.)
+E. Preferred directions of proximal-limb muscles tend to be for 
+movements that require greater muscular power, reflecting 
+the obvious link between muscle use and the physical require­
+ments of the motor task. Each dot represents an individual 
+muscle binned into 22.5° sectors; the blue dot represents the 
+preferred direction of the muscle displayed in panel A.
+F. Distribution of preferred directions of neurons in primary motor 
+cortex (M1). Each dot represents an individual neuron, and the 
+blue dot represents the preferred direction of the neuron displayed 
+in panel B. (Adapted, with permission, from Scott et al. 2001.)
+Normalized rectiﬁed EMG
+Preferred
+direction
+0
+–500
+1000
+500
+0
+–500
+1000
+500
+0
+–500
+1000
+500
+0
+–500
+1000
+500
+0
+–500
+1000
+500
+0
+–500
+1000
+500
+0
+–500
+1000
+500
+0
+–500
+1000
+500
+Preferred
+direction
+Onset of
+movement
+Onset of
+movement
+Right
+Left
+Toward
+Away
+Right
+Left
+Toward
+Away
+B  Primary motor cortex cell activity
+A  Posterior deltoid EMG activity
+C  Hand motion
+D  Joint power
+E  Muscle activity
+F  M1 Activity
+0.1 W
+100 ms

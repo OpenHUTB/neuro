@@ -1,0 +1,101 @@
+Chapter 13 / Synaptic Integration in the Central Nervous System     299
+lodged in its pore; it only conducts when gluta­
+mate is released and the postsynaptic membrane 
+is sufficiently depolarized to expel the Mg2+ ion 
+by electrostatic repulsion.
+  6.  Calcium influx through the NMDA receptor dur­
+ing strong synaptic activation can trigger intra­
+cellular signaling cascades, leading to long-term 
+synaptic plasticity, which can potentiate synap­
+tic transmission for a period of hours to days, 
+providing a potential mechanism for memory 
+storage.
+  7.  Inhibitory synaptic actions in the brain are medi­
+ated by the binding of GABA to both ionotropic 
+(GABAA) and metabotropic (GABAB) receptors. 
+The GABAA receptors are pentamers, whose 
+subunits are homologous to those of the nicotinic 
+ACh receptors. Glycine ionotropic receptors are 
+structurally similar to GABAA receptors and are 
+largely confined to inhibitory synapses in the spi­
+nal cord.
+  8.  Binding of GABA or glycine to its receptor acti­
+vates a Cl− selective channel. In most cells, the Cl− 
+equilibrium potential is slightly negative to the 
+resting potential. As a result, inhibitory synaptic 
+actions hyperpolarize the cell membrane away 
+from threshold for firing an action potential.
+  9.  The decision as to whether a neuron fires an 
+action potential depends on spatial and temporal 
+summation of the various excitatory and inhibi­
+tory inputs and is determined by the size of the 
+resulting depolarization at the axon initial seg­
+ment, the region of the neuron with the lowest 
+threshold.
+10.  Dendrites also have voltage-gated channels, ena­
+bling them to fire local action potentials in some 
+circumstances. This can amplify the size of the 
+local EPSP to produce a larger depolarization at 
+the cell body.
+ Rafael Yuste 
+ Steven A. Siegelbaum 
+Selected Reading
+Arundine M, Tymianski M. 2004. Molecular mechanisms of 
+glutamate-dependent neurodegeneration in ischemia and 
+traumatic brain injury. Cell Mol Life Sci 61:657–668.
+Basu J, Siegelbaum SA. 2015. The corticohippocampal circuit, 
+synaptic plasticity, and memory. Cold Spring Harb Per­
+spect Biol 7:11.
+Colquhoun D, Sakmann B. 1998. From muscle endplate to 
+brain synapses: a short history of synapses and agonist-
+activated ion channels. Neuron 20:381–387.
+Granger AJ, Gray JA, Lu W, Nicoll RA. 2011. Genetic analy­
+sis of neuronal ionotropic glutamate receptor subunits. 
+J Physiol 589:4095–4101.
+Herring BE, Nicoll RA. 2016. Long-term potentiation: from 
+CaMKII to AMPA receptor trafficking. Annu Rev Physiol 
+78:351–365.
+Karnani M, Agetsuma M, Yuste R. 2014. A blanket of inhibi­
+tion: functional inferences from dense inhibitory connec­
+tivity. Curr Opin Neurobiol 26:96–102.
+Martenson JS, Tomita S. 2015. Synaptic localization of neuro­
+transmitter receptors: comparing mechanisms for AMPA 
+and GABAA receptors. Curr Opin Pharmacol 20:102–108.
+Mayer ML. 2016. Structural biology of glutamate receptor 
+ion channel complexes. Curr Opin Struct Biol 41:119–127.
+Olsen RW, Sieghart W. 2009. GABAA receptors: subtypes pro­
+vide diversity of function and pharmacology. Neurophar­
+macology 56:141–148.
+Peters A, Palay SL, Webster HD. 1991. The Fine Structure of the 
+Nervous System. New York: Oxford Univ. Press.
+Sheng M, Hoogenraad CC. 2007. The postsynaptic architec­
+ture of excitatory synapses: a more quantitative view. Ann 
+Rev Biochem 76:823–847.
+Stuart GJ, Spruston N. 2015. Dendritic integration: 60 years 
+of progress. Nat Neurosci 18:1713–1721.
+Valbuena S, Lerma J. 2016. Non-canonical signaling, the hid­
+den life of ligand-gated ion channels. Neuron 92:316–329.
+References
+Araya R, Vogels T, Yuste R. 2014. Activity-dependent den­
+dritic spine neck changes are correlated with synaptic 
+strength. Proc Natl Acad Sci U S A 111:E2895–E2904.
+Armstrong N, Sun Y, Chen GQ, Gouaux E. 1998. Structure of 
+a glutamate-receptor ligand-binding core in complex with 
+kainate. Nature 395:913–917.
+Bormann J, Hamill O, Sakmann B. 1987. Mechanism of 
+anion permeation through channels gated by glycine and 
+γ-aminobutyric acid in mouse cultured spinal neurones. 
+J Physiol 385:243–286.
+Cash S, Yuste R. 1999. Linear summation of excitatory inputs 
+by CA1 pyramidal neurons. Neuron 22:383–394.
+Coombs JS, Eccles JC, Fatt P. 1955. The specific ionic conduct­
+ances and the ionic movements across the motoneuronal 
+membrane that produce the inhibitory post-synaptic 
+potential. J Physiol 130:326–373.
+Eccles JC. 1964. The Physiology of Synapses. New York: Academic.
+Eckert R, Randall D, Augustine G. 1988. Propagation and 
+transmission of signals. In: Animal Physiology: Mechanisms 
+and Adaptations, 3rd ed., pp. 134–176. New York: Freeman.
+Finkel AS, Redman SJ. 1983. The synaptic current evoked in 
+cat spinal motoneurones by impulses in single group Ia 
+axons. J Physiol 342:615–632.

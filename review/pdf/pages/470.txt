@@ -1,0 +1,74 @@
+Chapter 18 / Receptors of the Somatosensory System    425
+A  Probe with blunt object
+100
+Afferent
+ﬁber
+recording
+Force
+(grams)
+50
+30
+100
+50
+30
+Squeeze
+1 s
+B  Pinprick
+C  Pinch with serrated forceps
+Figure 18–11  Mechanical nociceptors respond to stimuli 
+that puncture, squeeze, or pinch the skin. Sensations of 
+sharp, pricking pain result from stimulation of Aδ fibers with 
+free nerve endings in the skin. These receptors respond to 
+sharp objects that puncture the skin (B), but not to strong 
+pressure from a blunt probe (A). The strongest responses are 
+produced by pinching the skin with serrated forceps that dam­
+age the tissue in the region of contact (C). (Adapted, with per­
+mission, from Perl 1968.)
+(Figure 18–11) or by pulling hairs in hairy skin. Many 
+of these fibers also respond to temperatures above 
+45°C (113°F) that burn the skin; these Aδ fibers also 
+express the heat-sensitive TRPV2 channel.
+Nociceptors innervated by C fibers produce dull, 
+burning pain that is diffusely localized and poorly 
+tolerated. The most common type encompasses poly­
+modal nociceptors that respond to a variety of nox­
+ious mechanical, thermal, and chemical stimuli, such 
+as pinch or puncture, noxious heat and cold, and 
+irritant chemicals applied to the skin. As detailed in 
+Chapter 20, most C-polymodal nociceptors express 
+TRPV1 and/or TRPA1 receptors. Electrical stimulation 
+of these fibers in humans evokes prolonged sensations 
+of burning pain. In the viscera, nociceptors are acti­
+vated by distension or swelling, producing sensations 
+of intense pain.
+Itch Is a Distinctive Cutaneous Sensation
+Itch is a common sensory experience that is confined 
+to the skin, the ocular conjunctiva, and the mucosa. It 
+has some properties in common with pain and, until 
+recently, was thought to result from low firing rates 
+in nociceptive fibers. Like pain, itch is inherently 
+unpleasant whatever its intensity; even at the expense 
+of inducing pain, we attempt to eliminate it by 
+scratching.
+Recent studies by Diana Bautista and Sarah Wil­
+son indicate that C fibers that express both TRPV1 
+and TRPA1 receptors mediate itch sensations evoked 
+by pruritic (itch-producing) agents. Itch induced by 
+intradermal injection of histamine or by procedures 
+that release endogenous histamine activates a sub­
+set of TRPV1-expressing neurons that also contain 
+the H1 histamine receptor; these itch sensations are 
+blocked by antihistamines. Histamine-independent 
+itch appears to be mediated by C fiber DRGs that 
+express TRPA1 channels. Itch sensations in this path­
+way are triggered by dry skin or by pruritogens that 
+bind to members of the Mas-related G protein–coupled 
+receptor (Mrgpr) family, such as the antimalarial drug 
+chloroquine.
+How can TRPA1 receptors mediate itch when they 
+are also involved in sensing noxious cold temperatures 
+(<15°C)? Why do some TRPV1-expressing fibers medi­
+ate itch sensations rather than sensations of noxious 
+heat? The answer lies in the use of combinatorial codes 
+by small-diameter sensory nerve fibers. For example, 
+noxious cold is sensed when both TRPA1 and TRPM8 

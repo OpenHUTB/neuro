@@ -1,0 +1,84 @@
+106    Part I / Overall Perspective
+movements of the eye but also exhibit sustained action 
+potential firing needed to hold the eye in fixed posi­
+tion. For example, a motor neuron that projects to an 
+eye muscle that moves that eye to the left will fire at a 
+high rate when gaze is maintained left of center and at 
+a low rate when gaze is maintained right of center. The 
+puzzle is that the premotor neurons in the superior col­
+liculus and brain stem that project to the oculomotor 
+neurons only fire transiently before eye movements. 
+They do not show any sustained activity related to eye 
+position. How then is this sustained activity generated?
+An early conjecture, now strongly supported, is 
+that steady eye position signals are computed by brain 
+stem neurons that integrate the transient eye velocity 
+signals. Such neurons receive velocity information and 
+provide the steady output to the oculomotor neurons 
+that maintain eye position. Lesions or inactivation of 
+certain brain stem nuclei in monkeys, including the 
+medial vestibular nucleus and the nucleus prepositus 
+hypoglossi, result in a failure to maintain steady hori­
+zontal eye position following eye movements, suggest­
+ing that the neural integrator circuit lies within these 
+structures. Damage to these brain stem structures in 
+humans leads to the same problem, known clinically 
+as gaze-evoked nystagmus (Chapter 35).
+How do neural circuits perform integration? One 
+possibility is that integration is supported by spe­
+cialized intrinsic neuronal properties that effectively 
+lengthen neuronal membrane time constants, allowing 
+brief inputs to generate sustained output. A variety of 
+candidate mechanisms have been described involv­
+ing different voltage-activated ion channels. However, 
+studies using intracellular recordings, which allow 
+for direct control over the membrane voltage of the 
+recorded neuron, have shown that sustained position-
+related signals persist even when the neuron’s voltage-
+activated channels are blocked. A second possibility 
+is that integration arises from interactions among a 
+network of synaptically coupled neurons. Intracellular 
+recordings in goldfish support this idea by showing 
+that levels of synaptic input vary with eye position.
+The question of what types of neural networks are 
+capable of performing integration has been explored 
+extensively in theoretical studies. One class of models 
+that has been considered relies on recurrent connec­
+tivity, specifically a population of neurons that excite 
+each other. A weakly coupled network of this type 
+responds to an input pulse with activity that rapidly 
+decays away. Increasing the strength of the recurrent 
+excitation adds back some of the activity that would 
+Figure 5–6  Recurrent circuitry and sustained neural activity 
+are required for maintaining eye position.
+A. Above: A saccadic eye movement consists of a rapid move­
+ment change in eye velocity to bring a target back to the center 
+of gaze. This is followed by a sustained change in eye position 
+to maintain the fovea on the target. The dashed blue line 
+shows the location of the target, and the gray line shows the 
+eye movement and subsequent fixation on the target at its new 
+position. Below: An oculomotor neuron exhibits a brief burst 
+of activity related to eye velocity along with sustained activity 
+related to eye position.
+B. Recurrent excitation can explain how a brief pulse of input, 
+such as an eye velocity signal, can lead to a persistent change in 
+firing rate through a process akin to mathematical integration.
+Eye velocity
+Oculomotor neuron
+Eye velocity
+R
+L
+Eye position
+Persistent change
+in ﬁring rate
+Self-sustaining
+recurrent
+excitation
+Input
+500 ms
+500 ms
+A  
+B  
+Target position
+Firing rate
+Firing rate

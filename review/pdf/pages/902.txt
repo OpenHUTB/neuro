@@ -1,0 +1,107 @@
+Chapter 34 / Voluntary Movement: Motor Cortices    857
+can be dissociated in time. Neural recording 
+studies have found correlates of these two stages 
+differentially distributed across many movement-
+related cortical areas.
+  3.  The overall computational problem that the 
+motor system must resolve to control voluntary 
+movement is to convert sensory information 
+about the current state of the world and the body 
+into plans for action and ultimately into patterns 
+of muscle activity that generate the causal forces 
+required to execute the desired movement(s), 
+while avoiding or correcting for errors.
+  4.  Representational models of voluntary motor con­
+trol such as the sensorimotor coordinate transfor­
+mation hypothesis assume that the motor system 
+directly plans and controls specific features or 
+parameters of intended movements. Single 
+neurons and neural populations express those 
+parameters in their activity and perform defin­
+able computations to effect the transformations 
+between the controlled movement parameters in 
+corresponding coordinate frameworks.
+  5.  Dynamical systems models of voluntary motor 
+control, in contrast, assume that motor circuits 
+find empirical solutions for the computations 
+underlying the planning and execution of move­
+ments by evolutionary and individual adaptive 
+processes. One recent theory, optimal feedback 
+control, proposes that planning and execution 
+of voluntary movements involve three func­
+tional processes, namely, state estimation, task 
+selection, and a control policy. Single neurons 
+and neural populations contribute to voluntary 
+motor control by participating in the computa­
+tions underlying these three processes.
+  6.  Distributed frontoparietal circuits in cerebral cor­
+tex play a pivotal role in voluntary control. There 
+are substantial reciprocal axonal interconnections 
+between frontal and parietal cortical regions, par­
+tially segregated based on body part (eg, hand, 
+arm, eye). Frontal motor and parietal cortical 
+regions both directly influence spinal process­
+ing through the corticospinal tract and indirectly 
+through brain stem descending pathways.
+  7.  Posterior parietal cortex plays a prominent role in 
+identifying potential goals and objects in the envi­
+ronment, state estimation of the body, and sensory 
+guidance of motor actions. Important sources of 
+sensory signals are transmitted from visual cor­
+tex through the dorsal visual pathway and from 
+primary somatosensory cortex. Behavioral goals 
+and objects are represented in many parietal sub­
+regions, but how they are represented (relative 
+to the orientation of the eye, head, or arm) varies 
+across subregions. The presence of multiple rep­
+resentations provides a rich basis for defining the 
+movement-relevant properties and the locations 
+of objects in the world and relative to the body 
+that can be used to select and guide movement.
+  8.  Premotor and prefrontal cortices play a promi­
+nent role in task selection and motor planning. 
+The dorsal and ventral premotor regions are often 
+implicated when external sensory information 
+plays a dominant role in selecting motor actions. 
+In contrast, more medial premotor regions, such 
+as the supplementary and cingulate motor areas, 
+may play a more dominant role when internal 
+desires are more critical in selecting and initiat­
+ing a motor action. However, this dichotomy is 
+not absolute, and multiple premotor and pre­
+frontal cortical areas all contribute to the control 
+of voluntary behavior in a broad range of con­
+texts and conditions.
+  9.  Primary motor cortex in primates has a represen­
+tation of the entire body along its mediolateral 
+axis, with larger cortical territories associated 
+with the hand and face relative to other body 
+parts. This cortical region also provides a large 
+component of the corticospinal tract and has pro­
+jections to both interneurons and alpha motor 
+neurons in the spinal cord.
+10.  Neural activity that reflects the causal forces 
+and the spatiotemporal features of muscle activ­
+ity necessary to move the limb is particularly 
+prominent in the primary motor cortex and can 
+be rapidly altered to correct movement errors 
+or to compensate for displacements of the limb 
+away from the desired movement if the limb is 
+perturbed. However, neural activity in primary 
+motor cortex can also show more complex prop­
+erties, reflecting changes based on the behavioral 
+context, performance goals and constraints, and 
+features such as movement kinematics. These 
+properties of primary motor cortex activity may 
+reflect the formation of a task-specific control 
+policy within the motor system.
+11.  Although parietal, premotor, and primary motor 
+cortical regions play prominent roles in state esti­
+mation, motor planning, and motor execution, 
+respectively, they are not uniquely responsible 
+for any one aspect; they are instead distributed 
+to some degree across most or all of these cortical 
+regions.
+12.  The cortical motor system is adaptive and can 
+undergo changes in its functional architecture 
+to adapt to long-term changes in the physical 

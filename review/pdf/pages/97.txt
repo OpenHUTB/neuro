@@ -1,0 +1,101 @@
+52    Part I / Overall Perspective
+have seen dramatic progress, leading to the 
+identification of dozens of definitive risk genes 
+and chromosomal regions.
+3.	 The maturation of the field of psychiatric genetics 
+and genomics over the past decade has revealed 
+the frailty of testing pre-specified candidate genes. 
+These types of studies have now been supplanted 
+by genome-wide scans of both common and rare 
+alleles. Coupled with rigorous statistical frame­
+works and consensus statistical thresholds, these 
+are yielding highly reliable and reproducible 
+results.
+4.	 At present, the cumulative evidence suggests that 
+the full range of genetic variations underlies com­
+plex behavioral syndromes, including common 
+and rare, transmitted and de novo, germline and 
+somatic, and sequence and chromosomal struc­
+tural variation. However, the relative contribu­
+tions of these various types of genetic changes 
+vary for a given disorder.
+5.	 A striking finding from recent advances in the 
+genetics of human behavior has been the over­
+lap of genetic risks for syndromes with distinct 
+symptoms and natural histories. Understanding 
+how and why an identical mutation may lead to 
+highly diverse phenotypic outcomes in differ­
+ent individuals will be a major challenge for the 
+future.
+6.	 Findings across common psychiatric disorders 
+point to extremely high rates of genetic hetero­
+geneity. This, coupled with the biological pleiot­
+ropy of the risk genes that have been identified to 
+date, as well as the dynamism and complexity of 
+human brain development, all point to important 
+challenges ahead in moving from an understand­
+ing of risk genes to an understanding of behav­
+ior. Similarly, at present, an important distinction 
+can be made between illuminating the biology of 
+risk genes and unraveling the pathophysiology of 
+behavioral syndromes.
+Glossary1
+Allele. Humans carry two sets of chromosomes, one 
+from each parent. Equivalent genes in the two sets 
+might be different, for example, because of single 
+nucleotide polymorphisms. An allele is one of the two 
+(or more) forms of a particular gene.
+Centromere. Chromosomes contain a compact region 
+known as a centromere, where sister chromatids (the 
+two exact copies of each chromosome that are formed 
+after replication) are joined.
+Cloning. The process of generating sufficient copies of a 
+particular piece of DNA to allow it to be sequenced or 
+studied in some other way.
+Complementary DNA (cDNA). A DNA sequence made 
+from a messenger RNA molecule, using an enzyme 
+called reverse transcriptase. cDNAs can be used experi­
+mentally to determine the sequence of messenger 
+RNAs after their introns (non–protein-coding sections) 
+have been spliced out.
+Conservation of genes. Genes that are present in two 
+distinct species are said to be conserved, and the two 
+genes from the different species are called orthologous 
+genes. Conservation can be detected by measuring the 
+similarity of the two sequences at the base (RNA or 
+DNA) or amino acid (protein) level. The more simi­
+larities there are, the more highly conserved the two 
+sequences.
+Copy number variation (CNV). A deletion or duplication 
+of a limited genetic region that results in an individual 
+having more or fewer than the usual two copies of 
+some genes. Copy number variations are observed in 
+some neurological and psychiatric disorders.
+CRISPR (Clustered Regularly Interspaced Short Palindro­
+mic Repeats). An enzyme-RNA system in which the 
+enzyme cleaves target sequences that match an RNA 
+guide; the RNA guide can be engineered to recognize 
+a desired gene or sequences within a cell for mutation.
+Euchromatin. The gene-rich regions of a genome (see 
+also heterochromatin).
+Eukaryote. An organism with cells that have a com­
+plex internal structure, including a nucleus. Animals, 
+plants, and fungi are all eukaryotes.
+Genome. The complete DNA sequence of an organism.
+Genotype. The set of genes that an individual carries; 
+usually refers to the particular pair of alleles (alterna­
+tive forms of a gene) that a person has at a given region 
+of the genome.
+Haplotype. A particular combination of alleles (alter­
+native forms of genes) or sequence variations that 
+are closely linked—that is, are likely to be inherited 
+together—on the same chromosome.
+Heterochromatin. Compact, gene-poor regions of a 
+genome, which are enriched in simple sequence repeats.
+Introns and exons. Genes are transcribed as continuous 
+sequences, but only some segments of the resulting mes­
+senger RNA molecules contain information that encodes 
+a protein product. These segments are called exons. The 
+regions between exons are known as introns and are 
+spliced from the RNA before the product is made.
+1Based on Bork P, Copley R. 2001. Genome speak. Nature 409:815.

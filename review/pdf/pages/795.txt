@@ -1,0 +1,90 @@
+750    Part V / Movement
+Figure 31–10  The cross-bridge cycle. Several nonactivating 
+states are followed by several activating states triggered by 
+Ca2+. The cycle begins at the top (step 1) with the binding of 
+adenosine triphosphate (ATP) to the myosin head. The myosin 
+head detaches from actin (step 2), ATP is cleaved to phosphate 
+(Pi) and adenosine diphosphate (ADP) (step 3), and the myosin 
+becomes weakly bound to actin (step 4). The binding of Ca2+ to 
+troponin causes tropomyosin to slide over actin and enables the 
+two myosin heads to close (step 5). This results in the release 
+of Pi and the extension of the myosin neck, the power stroke of 
+the cross-bridge cycle (step 6). Each cross-bridge exerts a force 
+of approximately 2 pN during a structural change (step 7) and 
+the release of ADP (step 8). (•, strong binding; ∼, weak binding; 
+Mf, cross-bridge force of myosin; and Mf*, force-bearing state 
+of myosin.) (Adapted, with permission, from Gordon, Regnier, 
+and Homsher 2001.)
+Ca2+
+Thin
+ﬁlament
+Thick
+ﬁlament 
+ATP
+Ca2+ regulated 
+strong attachment
+1
+4
+5
+6
+Activating
+states
+ATP binding
+A~M•ATP
+A~M•ADP•Pi
+A•M•ADP•Pi
+Pi
+A•Mf*•ADP
+A•Mf•ADP
+A•Mf
+M•ATP
+M•ADP•Pi
+2
+4
+6
+7
+8
+Actin
+detachment
+ADP release
+Actin
+ATP
+cleavage
+Isometric
+rate-limiting
+step
+Weak
+attachment
+Non-activating
+states
+ADP
+8
+7
+Power
+stroke 
+2
+ADP
+Pi
+Myosin heads
+Tropomyosin
+Troponin
+Binding sites 
+exposed
+3
+ADP
+1
+3
+5
+Muscle Torque Depends on 
+Musculoskeletal Geometry
+The anatomy of a muscle has a pronounced effect on 
+its force capacity, range of motion, and shortening 
+velocity. The anatomical features that influence func­
+tion include the arrangement of the sarcomeres in 
+each muscle fiber, the organization of the muscle fib­
+ers within the muscle, and the location of the mus­
+cle’s attachments on the skeleton. These features vary 
+widely among muscles.
+At the level of a single muscle fiber, the number 
+of sarcomeres in series and in parallel can vary. The 
+number of sarcomeres in series determines the length 

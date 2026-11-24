@@ -1,0 +1,84 @@
+Chapter 33 / Locomotion    803
+transient changes in the amplitude of the muscle bursts 
+but rarely produces any changes in the timing of the 
+step cycle. Activation of the LVN primarily enhances 
+responses in ipsilateral extensor muscles during their 
+natural period of activity in the stance phase. In con­
+trast, stimulation of the red nucleus generally pro­
+duces transient increases in activity in contralateral 
+flexor muscles, again during their natural period of 
+activity in the swing phase.
+Stimulation of the PMRF produces more complex 
+and widespread responses that may modify activity in 
+flexor muscles during the swing phase and in extensor 
+muscles during the stance phase across all four limbs in 
+a coordinated pattern (Figure 33–13). In flexor muscles, 
+activity is generally facilitated by PMRF stimulation, 
+but in extensor muscles, it may be facilitated or sup­
+pressed depending on the exact site stimulated. This 
+phase-dependent nature of the responses is thought to 
+be mediated by activation of interneurons in the spinal 
+CPG. Stimulation of these three structures at higher 
+strengths, or with longer trains, may produce changes 
+in the timing of the step cycle as well as in the magni­
+tude of EMG activity.
+During locomotion, neurons within the LVN, 
+PMRF, and red nucleus are phasically modulated at 
+the frequency of the step cycle. Neurons in the LVN 
+are generally activated in phase with ipsilateral exten­
+sor muscles, whereas neurons in the red nucleus are 
+generally active during the contralateral swing phase. 
+Neurons in the PMRF have more complicated periods 
+of activity and may discharge in relation to ipsilateral 
+or contralateral flexor or extensor muscles.
+Brain stem structures also contribute to more com­
+plex activities during locomotion. For example, the red 
+nucleus contributes to the complex modifications in 
+muscle activity required for precise modifications of 
+5 s
+5 s
+A  Stimulation sites
+B  Muscle activation
+MLR
+NRGc
+NRPo
+IC
+CNF
+PPN
+NRMc
+1 Stim MLR
+5 Stim MLR+NRMc
+2 Stim NRGc
+4 Stim NRMc
+lSol
+rSol
+lSol
+rSol
+lSol
+rSol
+3 Stim MLR +NRGc
+Figure 33–12  Locomotor activity is modified by the level of 
+postural tone. (Adapted, with permission, from Takakusaki 
+et al. 2016.)
+A. Transverse sections of the brain stem of the cat at three 
+different rostrocaudal levels. Colored areas indicate the 
+regions stimulated during the trials shown in part B. 
+(Abbreviations: CNF, cuneiform nucleus; IC, inferior colliculus; 
+MLR, mesencephalic locomotor region; NRPo, nucleus reticu­
+laris pontis oralis; NRGc, nucleus reticularis gigantocellularis; 
+NRMc, nucleus reticularis magnocellularis; PPN, pedunculo­
+pontine nucleus.)
+B. Effects of stimulating the different regions of the brain stem 
+indicated in part A in the decerebrate cat.
+1. Stimulation of the MLR (CNF/PPN) (green bar) produces 
+rhythmic activation in the left and right hindlimb extensor soleus 
+muscles (Sol).
+2.  Tonic stimulation of the NRGc (red bar) in the medulla 
+results in a loss of muscle tone in the extensor muscles.
+3. Stimulation of the NRGc during CNF-induced 
+locomotion reduces muscle tone and thereby inhibits 
+locomotion.
+4.  Tonic stimulation of the NRMc (blue bar) in the ventral 
+medulla produces an increase in muscle tone.
+5. Stimulation of the NRMc during MLR stimulation results in 
+increased vigor of locomotion.

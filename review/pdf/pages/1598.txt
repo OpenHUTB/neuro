@@ -1,0 +1,72 @@
+Chapter 63 / Genetic Mechanisms in Neurodegenerative Diseases of the Nervous System    1553
+Figure 63–3  Progressive Purkinje cell pathology in spi­
+nocerebellar ataxia type 1 transgenic mice. Cerebellar 
+sections from a wild type mouse and mice expressing a 
+spinocerebellar ataxia type 1 (SCA1) transgene with 82 glu­
+tamines in Purkinje cells at 12 and 22 weeks of age. Calbindin 
+immunofluorescence staining marks the Purkinje cells and 
+their extensive dendritic arbors. In SCA1, there is progressive 
+loss of dendrites, thinning of the molecular layer, and Purkinje 
+cell displacement (arrowheads). (Images reproduced, with 
+permission, from H.T. Orr.)
+Wild type
+12 weeks
+Purkinje
+cell layer
+Purkinje
+cell layer
+Molecular 
+layer
+22 weeks
+200 µm
+Spinocerebellar ataxia 1
+tend to accumulate in various neurons, often form­
+ing visible aggregates (Figure 63–4). Lewy bodies 
+and abnormal accumulation of α-synuclein develop 
+in mouse models of Parkinson disease, just as in 
+humans. Although protein accumulation is common 
+to all these neurodegenerative disorders, the loca­
+tion of the accumulated protein in the cell varies, 
+and location within the cell is a factor in the protein’s 
+pathogenicity. For example, mutant ataxin-1 that 
+accumulates in the cytoplasm instead of the nucleus 
+(because its nuclear localization signal is disabled) 
+exerts no detectable toxic effects.
+The fact that mutant proteins accumulate both in 
+mouse models that do not overproduce the proteins 
+and in human patients who carry a single mutant allele 
+suggests that neurons have difficulty clearing the pro­
+teins. This hypothesis is supported by the finding that 
+ubiquitin and proteasome components, the machinery 
+of protein degradation, are found with protein aggre­
+gates in both human and mouse tissues.
+Invertebrate Models Manifest Progressive 
+Neurodegeneration
+Several invertebrate models have been used to study 
+polyglutamine proteins, α-synuclein, parkin, and PINK1. 
+The similarities in the pathogenic effects of these pro­
+teins across species are remarkable.
+Flies with high levels of human α-synuclein develop 
+progressive degeneration of dopaminergic neurons 
+and have α-synuclein–immunoreactive cytoplasmic 
+aggregates reminiscent of Lewy bodies. As in the 
+mouse model, high levels of α-synuclein in flies car­
+rying either the wild-type or mutant allele induce this 
+phenotype. Additionally, flies with PINK1 or parkin 
+mutations have dopaminergic neuron defects and 
+motor abnormalities. Overexpression of wild type or 
+mutant ataxin-1 in flies induces progressive neuronal 
+degeneration that correlates with protein levels, but of 
+course is more severe for flies with the mutant protein.
+Polyglutamine toxicity has also been evaluated in 
+the nematode C. elegans by expressing an amino ter­
+minal fragment of huntingtin containing glutamine 
+tracts of different lengths. Neuronal dysfunction and 
+cell death occur in worms expressing expanded tracts 
+embedded within a truncated protein.
+The Pathogenesis of Neurodegenerative 
+Diseases Follows Several Pathways
+Protein Misfolding and Degradation Contribute to 
+Parkinson Disease
+The gradual accumulation of neurodegenerative dis­
+ease proteins along with chaperones and components 

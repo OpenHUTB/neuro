@@ -1,0 +1,75 @@
+666    Part IV / Perception
+Neurons in 
+the superior 
+colliculus
+–90
+0
+1
+2
+3
+4
+5
+A  Directional tuning of neurons in the ferret
+–20
+0
++20
+R20
+0
+L20
+Speaker elevation (deg)
+Response (% of max)
+–80
+–60
+–40
++20
+–20
++40
+50
+100
+0
+0
+Speaker azimuth (deg)
+Response (% of max)
+0
+20
+40
+0
+20
+40
+100
+50
+Left
+Right
+B   Directional tuning of a neuron in the barn owl
+Superior 
+colliculus
+neuron
+V
+Figure 28–8  A spatial map of sound is formed in the supe­
+rior colliculus.
+A. Neurons in the ferret’s superior colliculus are directionally 
+tuned to sound in the horizontal plane. The illustration shows the 
+firing rate profiles of collicular neurons 1 through 5 as a function 
+of where the sounds are located, plotted in polar coordinates 
+centered on the head. The drawing on the right shows the loca­
+tion of the recorded neurons in the colliculus. Note that neuron 1 
+responds best to sounds in front of the animal, whereas neurons 
+that are located progressively more caudally in the colliculus 
+gradually shift their responses to sounds that originate farther 
+contralaterally. (Adapted, with permission, from King 1999.)
+B. The normalized responses of a neuron in the superior col­
+liculus of a barn owl to noise bursts presented at various 
+locations along the horizon are plotted below (bottom right). The 
+yellow areas in these tuning curves indicate where responses 
+exceed 50% of the maximum. The sensitivity of the neuron to 
+a particular location along the horizon or a particular elevation 
+(top right) creates a discrete best auditory area in space for this 
+neuron (top middle), shown as the colored ellipse on a plot of 
+spatial locations with respect to a point straight in front of the 
+owl. The neuron also responds to visual cues from the same 
+area (the box labeled V). The photo illustrates the neuron’s best 
+area in space with respect to the position of the head (the 
+intersection of the vertical and horizontal dotted lines indicates 
+where the owl’s head is pointing). The recording site for this 
+neuron is also shown. (Adapted, with permission, from Cohen 
+and Knudsen 1999. Copyright © 1999 Elsevier Science.)

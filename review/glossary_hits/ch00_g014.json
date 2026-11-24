@@ -1,0 +1,330 @@
+{
+ "unit_id": "ch00_g014",
+ "entries": [
+  {
+   "en": "Chondroitin sulphate proteoglycans (CSPG)",
+   "zh": "硫酸软骨素蛋白多糖",
+   "abbrev": [
+    "CSPG"
+   ],
+   "source_line": 1241
+  },
+  {
+   "en": "ciliary neurotrophic factor (CNTF)",
+   "zh": "睫状神经营养因子",
+   "abbrev": [
+    "CNTF"
+   ],
+   "source_line": 1274
+  },
+  {
+   "en": "chronic traumatic encephalopathy (CTE)",
+   "zh": "慢性创伤性脑病",
+   "abbrev": [
+    "CTE"
+   ],
+   "source_line": 1268
+  },
+  {
+   "en": "Chippendale side chair",
+   "zh": "奇彭代尔式侧椅",
+   "abbrev": [],
+   "source_line": 1223
+  },
+  {
+   "en": "choline acetyltransferase (ChAT)",
+   "zh": "胆碱乙酰转移酶",
+   "abbrev": [
+    "ChAT"
+   ],
+   "source_line": 1232
+  },
+  {
+   "en": "chondriosome hexokinase (MthK)",
+   "zh": "线粒体已糖激酶",
+   "abbrev": [
+    "MthK"
+   ],
+   "source_line": 1238
+  },
+  {
+   "en": "cingulate motor areas (CMA, CMAr)",
+   "zh": "扣带运动区",
+   "abbrev": [
+    "CMA, CMAr"
+   ],
+   "source_line": 1277
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "Charles F. Stevens",
+   "zh": "查尔斯史蒂芬斯",
+   "abbrev": [],
+   "source_line": 1196
+  },
+  {
+   "en": "Charles Gilbert",
+   "zh": "查尔斯吉尔伯特",
+   "abbrev": [],
+   "source_line": 1199
+  },
+  {
+   "en": "choline transporter (CHT)",
+   "zh": "胆碱转运蛋白",
+   "abbrev": [
+    "CHT"
+   ],
+   "source_line": 1235
+  },
+  {
+   "en": "Christopher Koch",
+   "zh": "克里斯托弗科赫",
+   "abbrev": [],
+   "source_line": 1256
+  },
+  {
+   "en": "Christopher Koch",
+   "zh": "克里斯托弗米勒",
+   "abbrev": [],
+   "source_line": 1259
+  },
+  {
+   "en": "brain derived neurotrophic factor (BDNF)",
+   "zh": "脑源性神经营养因子",
+   "abbrev": [
+    "BDNF"
+   ],
+   "source_line": 878
+  },
+  {
+   "en": "Charles Darwin",
+   "zh": "查尔斯达尔文",
+   "abbrev": [],
+   "source_line": 1193
+  },
+  {
+   "en": "Charles Gross",
+   "zh": "查尔斯格罗斯",
+   "abbrev": [],
+   "source_line": 1202
+  },
+  {
+   "en": "Charles Sherrington",
+   "zh": "查尔斯谢林顿",
+   "abbrev": [],
+   "source_line": 1205
+  },
+  {
+   "en": "Chiara Cirelli",
+   "zh": "基娅拉奇雷利",
+   "abbrev": [],
+   "source_line": 1217
+  },
+  {
+   "en": "vesicular ACh transporter (VAChT)",
+   "zh": "囊泡乙酰胆碱转运蛋白",
+   "abbrev": [
+    "VAChT"
+   ],
+   "source_line": 7665
+  },
+  {
+   "en": "Charles Bonnet",
+   "zh": "查尔斯庞奈",
+   "abbrev": [],
+   "source_line": 1190
+  },
+  {
+   "en": "Cholecystokinin (CCK)",
+   "zh": "胆囊收缩素",
+   "abbrev": [
+    "CCK"
+   ],
+   "source_line": 1226
+  },
+  {
+   "en": "Chorda tympani nerve",
+   "zh": "鼓索神经",
+   "abbrev": [],
+   "source_line": 1244
+  },
+  {
+   "en": "chromosomal sex",
+   "zh": "染色体性别",
+   "abbrev": [],
+   "source_line": 1265
+  },
+  {
+   "en": "Chemoattractant",
+   "zh": "化学引诱物",
+   "abbrev": [],
+   "source_line": 1208
+  },
+  {
+   "en": "Chemorepellent",
+   "zh": "化学排斥物",
+   "abbrev": [],
+   "source_line": 1211
+  },
+  {
+   "en": "Cheyne-Stokes respiration",
+   "zh": "潮式呼吸",
+   "abbrev": [],
+   "source_line": 1214
+  },
+  {
+   "en": "chordin",
+   "zh": "脊索发生素",
+   "abbrev": [],
+   "source_line": 1247
+  },
+  {
+   "en": "chromaffin cell",
+   "zh": "嗜铬细胞",
+   "abbrev": [],
+   "source_line": 1262
+  },
+  {
+   "en": "Neurotrophic Factors",
+   "zh": "神经素营养因子",
+   "abbrev": [],
+   "source_line": 4695
+  },
+  {
+   "en": "ABC1 transporter",
+   "zh": "ABC转运蛋白",
+   "abbrev": [],
+   "source_line": 89
+  },
+  {
+   "en": "ATP-binding cassette transporter (ABC transporter)",
+   "zh": "ATP结合盒式转运蛋白",
+   "abbrev": [
+    "ABC transporter"
+   ],
+   "source_line": 95
+  },
+  {
+   "en": "choroid plexus (CP)",
+   "zh": "脉络丛",
+   "abbrev": [
+    "CP"
+   ],
+   "source_line": 1253
+  },
+  {
+   "en": "% 结膜细胞？ % https://mp.weixin.qq.com/s?__biz=MzI2ODcxMzIzMg==&mid=2247493433&idx=1&sn=474b194be6c318343874056a203c05e0&chksm=eae9cb46dd9e4250fb6d2ae524a50bdc28d9601352a5f16e21d03ae5a1996d6da4b3af9f1412&scene=27 conjunctive cell",
+   "zh": "联合细胞",
+   "abbrev": [],
+   "source_line": 1425
+  },
+  {
+   "en": "dopamine transporter (DAT)",
+   "zh": "多巴胺转运蛋白",
+   "abbrev": [
+    "DAT"
+   ],
+   "source_line": 1854
+  },
+  {
+   "en": "GABA transporter (GAT)",
+   "zh": "-氨基丁酸转运蛋白",
+   "abbrev": [
+    "GAT"
+   ],
+   "source_line": 2589
+  },
+  {
+   "en": "glycine transporter (GLYT2)",
+   "zh": "甘氨酸转运蛋白",
+   "abbrev": [
+    "GLYT2"
+   ],
+   "source_line": 2783
+  },
+  {
+   "en": "nerve growth factor (NGF)",
+   "zh": "神经生长因子",
+   "abbrev": [
+    "NGF"
+   ],
+   "source_line": 4659
+  },
+  {
+   "en": "norepinephrine transporter (NET)",
+   "zh": "去甲肾上腺素转运蛋白",
+   "abbrev": [
+    "NET"
+   ],
+   "source_line": 4832
+  },
+  {
+   "en": "serotonin reuptake transporter",
+   "zh": "5-羟色胺再摄取转运蛋白",
+   "abbrev": [],
+   "source_line": 6492
+  },
+  {
+   "en": "serotonin transporter",
+   "zh": "5-羟色胺转运蛋白",
+   "abbrev": [],
+   "source_line": 6495
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

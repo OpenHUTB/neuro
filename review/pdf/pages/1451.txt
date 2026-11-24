@@ -1,0 +1,83 @@
+1406    Part VIII / Learning, Memory, Language and Cognition
+Figure 56–9, a monkey had to decide whether to look 
+at a red or a green target, only one of which would 
+lead to a reward. Before committing to red or green, 
+the monkey was shown four shapes. Each served as an 
+indicator about the location of the reward. The monkey 
+had learned to associate predictive value with a total 
+of 10 shapes, half of which favored reward at red, the 
+other half at green. The shapes also differed in the reli­
+ability with which they predicted the reward location. 
+The monkey learned to rely on these shapes rationally, 
+making its decisions by combining evidence from each 
+shape and by giving the more informative shapes more 
+leverage on the choices.
+While the monkeys made their decisions, neu­
+ral activity was recorded from the same parietal 
+area studied in the motion task. As before, the neu­
+rons responded in a way that revealed the forma­
+tion of the decision for or against the choice target in 
+their response field. When the red target was in the 
+response field, the neuron assigned positive values 
+20
+30
+40
+50
+60
+70
+200
+400
+600
+800
+0
+–200
+0
+Time (ms)
+Firing rate (spikes/s)
+Saccade
+Motion
+onset
+Chose target in
+response ﬁeld
+Chose target outside
+response ﬁeld
+Strong
+motion
+Weak
+motion
+Pure 
+noise
+RF
+LIP
+Figure 56–8  Neurons in the lateral intraparietal area (LIP) 
+represent the accumulation of noisy evidence.  These neural 
+recordings were obtained while a monkey performed the reac­
+tion time version of the motion task. The traces are average fir­
+ing rates from 55 neurons. The neurons were of the same type 
+shown in Figure 56–7A.
+     The traces show average responses to three motion 
+strengths: strong (red), weak (purple), and zero (pure noise, 
+gray). The solid traces are from trials in which the monkey 
+chose the target in the neuron’s response field (RF; right 
+choice). The dashed traces are from trials in which the mon­
+key chose the target outside the neuron’s response field (left 
+choice). For the nonzero strengths, the direction of random 
+dot motion was the direction the monkey chose (ie, only cor­
+rect choices are shown). The responses in the plot on the left, 
+which are aligned to the start of random dot motion, exhibit a 
+gradual buildup of activity, leading to rightward choices, and 
+a gradual decline in activity, leading to leftward choices. The 
+rate of this buildup and decline reflects the strength and direc­
+tion of motion. The responses on the right are to the same 
+dot motion but are now aligned to the moment the monkey 
+makes its eye movement (saccade) to indicate its choice 
+and reveal its reaction time. The responses reach a common 
+level just before the monkey makes its choice, consistent 
+with the idea that a threshold applied to the firing rate estab­
+lishes the termination of these trials. The responses do not 
+reach a common level before leftward choices because these 
+decisions were terminated when a separate population of 
+neurons, with the left choice target in their response fields, 
+reached a threshold firing rate. (Adapted, with permission, 
+from Roitman and Shadlen 2002. Copyright © 2002 Society 
+for Neuroscience.)

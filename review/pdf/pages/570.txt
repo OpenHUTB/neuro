@@ -1,0 +1,78 @@
+Chapter 22 / Low-Level Visual Processing: The Retina    525
+Figure 22–4  The blind spot of the human retina. Locate the 
+blind spot in your left eye by shutting the right eye and fixating 
+the cross with the left eye. Hold the book about 12 inches from 
+your eye and move it slightly nearer or farther until the circle on 
+the left disappears. Now place a pencil vertically on the page 
+and sweep it sideways over the circle. Note the pencil appears 
+unbroken, even though no light can reach your retina from 
+the region of the circle. Next, move the pencil lengthwise and 
+observe what happens when its tip enters the circle. (Adapted, 
+with permission, from Hurvich 1981.)
+Figure 22–5  Rod and cone photoreceptors have similar 
+structures.
+A. Both rod and cone cells have specialized regions called the 
+outer and inner segments. The outer segment is attached to 
+the inner segment by a cilium and contains the light-transducing 
+apparatus. The inner segment holds mitochondria and much of 
+the machinery for protein synthesis.
+B. The outer segment consists of a stack of membranous discs 
+that contain the light-absorbing photopigments. In both types of 
+cells, these discs are formed by infolding of the plasma mem­
+brane. In rods, however, the folds pinch off from the membrane 
+so that the discs are free-floating within the outer segment, 
+whereas in cones, the discs remain part of the plasma membrane. 
+(Adapted, with permission, from O’Brien 1982. Copyright © 1982 
+AAAS; Young 1970.)
+A  Morphology of photoreceptors   
+B  Outer segment of photoreceptors
+Outer
+segment
+Inner 
+segment
+Axon and
+synaptic
+terminal
+Cell body
+Cilium
+Mitochondria
+Nucleus
+Discs         
+Cone
+Rod
+Free-ﬂoating
+discs
+Cytoplasmic 
+space
+Cone
+Rod
+Folding of
+outer cell
+membrane
+Connecting
+cilium
+Folding of
+outer cell
+membrane
+Rods and cones also differ in function, most impor­
+tantly in their sensitivity to light. Rods can signal the 
+absorption of a single photon and are responsible for 
+vision under dim illumination such as moonlight. But 
+as the light level increases toward dawn, the electri­
+cal response of rods becomes saturated and the cells 
+cease to respond to variations in intensity. Cones are 
+much less sensitive to light; they make no contribution 
+to night vision but are solely responsible for vision in 
+daylight. Their response is considerably faster than 
+that of rods. Primates have only one type of rod but 
+three kinds of cone photoreceptors, distinguished by 
+the range of wavelengths to which they respond: the 
+L (long-wave), M (medium-wave), and S (short-wave) 
+cones (Figure 22–6).
+The human retina contains approximately 100 million 
+rods and 5 million cones, but the two cell types are 
+differently distributed. The central fovea contains no 
+rods but is densely packed with small cones. A few 
+millimeters outside the fovea, rods greatly outnum­
+ber cones. All photoreceptors become larger and more 
+widely spaced toward the periphery of the retina. 

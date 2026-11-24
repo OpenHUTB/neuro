@@ -1,0 +1,65 @@
+{
+ "unit_id": "ch05_s002",
+ "applied": [
+  {
+   "unit_id": "ch05_s002",
+   "line_start": 193,
+   "original": "由于许多揭示精细解剖结构的新方法",
+   "replacement": "由于出现了许多揭示精细解剖结构的新方法",
+   "category": "成分残缺",
+   "severity": "major",
+   "rationale": "“由于＋名词短语”后缺少谓语中心，介词结构悬空，全句没有交代“因何而扩展”；补出“出现了”使因果关系完整。",
+   "basis": "汉语“由于”引导原因分句需有谓词性成分；本行原句“由于……新方法，……知识……正在迅速扩展”缺谓语。",
+   "confidence": 0.82,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_s002",
+   "line_start": 209,
+   "original": "4 种基本的神经回路图案。",
+   "replacement": "4 种基本的神经回路模式。",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "pattern 在此指连接的组织方式，“图案”多指装饰性图形，宜作“模式”；仅改 \\caption 文字，不涉及环境结构。",
+   "basis": "本小节正文用“连接基序/模式”描述连接组织方式；style_rules 术语一致性要求。",
+   "confidence": 0.62,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_s002",
+   "line_start": 211,
+   "original": "描述了少量的突触前神经元连接到大量的神经元",
+   "replacement": "描述了少量的突触前神经元连接到大量的突触后神经元",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "发散连接的两端应为突触前与突触后神经元，原句后项只作“大量的神经元”，与前半“突触前神经元”不对称，语义不完整。",
+   "basis": "同段 212、233 行均以“突触前/突触后神经元”成对表述。",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_s002",
+   "line_start": 223,
+   "original": "这种微调",
+   "replacement": "这种精细平衡",
+   "category": "指代不明",
+   "severity": "minor",
+   "rationale": "上文只提到“兴奋和抑制的接近平衡”，并未出现“微调”，指代对象缺失；改为“这种精细平衡”使指代明确。",
+   "basis": "222 行“兴奋和抑制的接近平衡……可以增强……计算能力”为唯一可能指代对象。",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_s002",
+   "line_start": 219,
+   "original": "神经放电增加",
+   "replacement": "神经元放电增加",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "firing 指神经元发放动作电位；“神经放电”搭配不合术语习惯，改为“神经元放电”，与本章 firing patterns 的表述衔接。",
+   "basis": "preface.tex:2384 “firing rate→激活率”；CHANGELOG “发射频率→激活率”；本章标题 Neural Firing Patterns。",
+   "confidence": 0.7,
+   "agent": "terms"
+  }
+ ]
+}

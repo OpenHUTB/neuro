@@ -1,0 +1,105 @@
+288    Part III / Synaptic Transmission
+Like the nicotinic ACh receptor-channels, the 
+GABAA and glycine receptor-channels are pentamers. 
+The GABAA receptors are usually composed of two α-, 
+two β-, and one γ- or δ-subunit and are activated by 
+the binding of two molecules of GABA in clefts formed 
+between the two α- and β-subunits. The glycine recep­
+tors are composed of three α- and two β-subunits and 
+require the binding of up to three molecules of ligand 
+to open. The transmembrane topology of each GABAA 
+and glycine receptor subunit is similar to that of a 
+nicotinic ACh receptor subunit, consisting of a large 
+extracellular ligand-binding domain followed by four 
+hydrophobic transmembrane α-helices (labeled M1, 
+M2, M3, and M4), with the M2 helix forming the lin­
+ing of the channel pore (Figure 13–4A). However, the 
+amino acids flanking the M2 domain are strikingly 
+different from those of the nicotinic ACh receptor. As 
+discussed in Chapter 12, the pore of the ACh recep­
+tor contains rings of negatively charged acidic residues 
+that help the channel select for cations over anions. In 
+contrast, the GABA and glycine receptor-channels con­
+tain either neutral or positively charged basic residues 
+at the homologous positions, which contribute to the 
+selectivity of these channels for anions.
+Most of the major classes of receptor subunits are 
+encoded by multiple related genes. Thus, there are six 
+types of GABAA α-subunits (α1–α6), three β-subunits 
+(β1–β3), three γ-subunits (γ1–γ3), and one δ-subunit. 
+The genes for these different subtypes are often dif­
+ferentially expressed in different types of neurons, 
+endowing their inhibitory synapses with distinct 
+properties. The possible combinatorial arrangements 
+of these subunits in a fully assembled pentameric 
+receptor provides an enormous potential diversity of 
+receptors.
+The GABAA and glycine receptors play important 
+roles in disease and in the actions of drugs. GABAA 
+receptors are the target for several types of drugs that 
+are clinically important and socially abused, includ­
+ing general anesthetics, benzodiazepines, barbiturates, 
+and alcohol. General anesthetics, either gases or inject­
+able compounds, induce loss of consciousness and 
+are therefore widely used during surgery. Benzodiaz­
+epines are antianxiety agents and muscle relaxants that 
+include diazepam (Valium), lorazepam (Ativan), and 
+clonazepam (Klonopin). Zolpidem (Ambien) is a ben­
+zodiazepine compound that promotes sleep. The bar­
+biturates comprise a distinct group of hypnotics that 
+includes phenobarbital and secobarbital.
+The different classes of compounds—GABA, gen­
+eral anesthetics, benzodiazepines, barbiturates, and 
+alcohol—bind to different sites on the receptor but 
+act similarly to increase the opening of the GABA 
+receptor-channel. For example, whereas GABA binds 
+to a cleft between the α- and β-subunits, benzodiaz­
+epines bind to a cleft between the α- and γ-subunits. 
+In addition, the binding of any one of these classes of 
+drug influences the binding of the others. For exam­
+ple, a benzodiazepine (or a barbiturate) binds more 
+strongly to the receptor-channel when GABA also is 
+bound, and this tight binding helps stabilize the chan­
+nel in the open state. In this manner, the various com­
+pounds all enhance inhibitory synaptic transmission.
+How do these different compounds, all acting on 
+GABAA receptors to promote channel opening, pro­
+duce such diverse behavioral and psychological effects, 
+for example, reducing anxiety versus promoting sleep? 
+It turns out that many of these compounds bind selec­
+tively to specific subunit types, which can be expressed 
+in different types of neurons in different regions of 
+the brain. For example, zolpidem binds selectively to 
+GABAA receptors containing the α1- subunit. In con­
+trast, the anxiolytic effect of benzodiazepines requires 
+binding to the α2- and γ-subunits.
+In addition to being important pharmacological 
+targets, the GABAA and glycine receptors are targets 
+of disease and poisons. Missense mutations in the 
+α-subunit of the glycine receptor underlie an inher­
+ited neurological disorder called familial startle disease 
+(or hyperekplexia), characterized by abnormally high 
+muscle tone and exaggerated responses to noise. These 
+mutations decrease the opening of the glycine receptor 
+and so reduce the normal levels of inhibitory transmis­
+sion in the spinal cord. The poison strychnine, a plant 
+alkaloid compound, causes convulsions by blocking 
+the glycine receptor and decreasing inhibition. Non­
+sense mutations that result in truncations of GABAA 
+receptor α- and γ-subunits have been implicated in 
+congenital forms of epilepsy.
+Chloride Currents Through GABAA and Glycine 
+Receptor-Channels Normally Inhibit the 
+Postsynaptic Cell
+The function of GABA receptors is intimately linked to 
+their biophysical properties. Eccles and his colleagues 
+determined the ionic mechanism of the IPSP in spinal 
+motor neurons by systematically changing the level 
+of the resting membrane potential in a motor neuron 
+while stimulating a presynaptic inhibitory interneuron 
+(Figure 13–11).
+When the motor neuron membrane is held at the 
+normal resting potential (−65 mV), a small hyperpo­
+larizing potential is generated when the presynaptic 
+interneuron is stimulated. When the motor neuron 
+membrane is held at −70 mV, no change in potential 

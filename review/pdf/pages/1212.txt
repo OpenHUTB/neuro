@@ -1,0 +1,107 @@
+Chapter 47 / The Growth and Guidance of Axons    1167
+idea that electrical signals can be used to change the 
+way current flows in a computer without the need 
+to resolder connections. Likewise, patterns of activ-
+ity and experience can strengthen or weaken neural 
+connections without requiring the formation of new 
+axonal pathways. Then why not consider that congru-
+ent activity, called resonance by Weiss, is involved in 
+establishing appropriate connections?
+Today, few scientists believe that stereotaxis or 
+resonance is a crucial force in initial patterning of 
+neuronal circuits. The tipping point that shifted opin-
+ion in favor of the molecular view was an experi-
+ment performed with frogs and other amphibia in the 
+1940s by Roger Sperry (ironically, a student of Weiss). 
+Sperry manipulated the information carried from the 
+eye to the brain by the axons of retinal ganglion cells. 
+These axons terminate in their target areas—the lat-
+eral geniculate body in the thalamus and the superior 
+colliculus (called optic tectum in lower vertebrates) in 
+the midbrain—in such a way that an orderly retino-
+topic map of the visual field is created.
+Because of the optics of the eye, the visual image 
+on the retina is an inversion of the visual field. The 
+retinal ganglion cells reinvert the image by the pattern 
+in which their axons terminate in the optic tectum, 
+the main visual center in the brain of frogs (Figure 
+47–9A). If the optic nerve is cut, the animal is blinded. 
+In lower vertebrates, cut retinal axons can reestab-
+lish projections to the tectum, whereupon vision is 
+restored. This is not the case in mammals, as we will 
+discuss in Chapter 50.
+Sperry’s key experiment was to sever the optic 
+nerve in a frog and then rotate the eye in its socket 
+by 180° before regeneration of the nerve. Remarkably, 
+the frog exhibited orderly responses to visual input, 
+but the behavior was wrong. When the frog was pre-
+sented with a fly on the ground, it jumped up, and 
+when offered a fly above its head, it struck downward 
+(Figure 47–9B). Importantly, the animal never learned 
+to correct its mistakes. Sperry suggested—and later 
+verified with anatomical and physiological methods—
+that the retinal axons had reinnervated their original 
+tectal targets, even though these connections pro-
+vided the brain with erroneous spatial information 
+that led to aberrant behavior. The inference of these 
+experiments was that recognition between axons and 
+their targets relied on molecular matching rather 
+than functional validation and refinement of random 
+connections.
+But Weiss’s ideas are by no means obsolete. 
+Indeed, we now recognize that the activity of neu-
+ral circuits can play a crucial role in shaping connec-
+tivity. The current view is that molecular matching 
+predominates during embryonic development and 
+that activity and experience modify circuits after they 
+have formed. In this chapter and the next, we describe 
+the molecular cues that guide the formation of neural 
+connections, and then in Chapter 49, we examine the 
+role of activity and experience in the fine-tuning of 
+synaptic connections.
+Sperry’s conjecture, often called the chemospeci-
+ficity hypothesis, prompted developmental neurobiol-
+ogists to search for axonal and synaptic “recognition 
+molecules.” Success was limited for the first few dec-
+ades, in part because these molecules are present in 
+small amounts and on discrete subsets of neurons 
+and there were no effective methods for isolating 
+rare molecules from complex tissues. Eventually 
+advances in biochemical and molecular-biological 
+methods made this task more feasible, and many 
+proteins involved in the guidance of axons to their 
+targets have now been discovered. These proteins 
+typically consist of paired ligands and receptors: The 
+ligands are presented by cells along the pathway an 
+axon follows and the receptors by the growth cone 
+itself.
+In the most general terms, guidance cues can be 
+presented on cell surfaces, in the extracellular matrix, 
+or in soluble form. As described above (Figure 47–8), 
+they interact with receptors embedded in the growth 
+cone membrane to promote or inhibit outgrowth of the 
+axon. Most receptors have an extracellular domain that 
+selectively binds the cognate ligand and an intracellular 
+domain that couples to the cytoskeleton, either directly 
+or through intermediates such as second messengers. 
+The ligands can speed or slow growth. Ligands pre-
+sented to one side of the growth cone can result in local 
+activation or inhibition, leading to turning. In this way, 
+the local distribution of environmental cues determines 
+the pathway of the advancing growth cone.
+As a result of these recent discoveries, axon 
+guidance—a process that appeared mysterious years 
+ago—can now be viewed as the orderly consequence 
+of protein–protein interactions that instruct the growth 
+cone to grow, turn, branch, or stop (Figures 47–10, 11). 
+This limited set of instructions is sufficient, when pre-
+sented with spatial precision, to choreograph growth 
+cone behaviors with exquisite subtlety. Axonal guid-
+ance can therefore be explained by describing how 
+and where ligands are presented and how the growth 
+cone integrates this information to generate an orderly 
+response. In the rest of the chapter, we illustrate les-
+sons learned by describing the journeys of two types of 
+axons: those of retinal ganglion neurons and those of a 
+particular class of sensory relay neurons in the spinal 
+cord.

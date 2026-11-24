@@ -1,0 +1,50 @@
+Chapter 54 / The Hippocampus and the Neural Basis of Explicit Memory Storage     1341
+Figure 54–1  The cortico-hippocampal synaptic circuit is 
+important for declarative memory. Information arrives in the 
+hippocampus from the entorhinal cortex through the perforant 
+pathways, which provide both direct and indirect input to 
+pyramidal neurons in area CA1, the major output neurons of the 
+hippocampus. (Arrows denote the direction of impulse flow.) 
+The indirect trisynaptic pathway has three component connec­
+tions. Neurons in layer II of the entorhinal cortex send their 
+axons through the perforant path to make excitatory synapses 
+onto the granule cells of the dentate gyrus. The granule cells 
+project through the mossy fiber pathway and make excitatory 
+synapses with the pyramidal cells in area CA3 of the hippocam­
+pus. The CA3 cells excite the pyramidal cells in CA1 by means 
+of the Schaffer collateral pathway. In the direct pathway, 
+neurons in layer III of the entorhinal cortex project through 
+the perforant path to make excitatory synapses on the 
+distal dendrites of CA3 and CA1 pyramidal neurons without 
+inter vening synapses (shown only for CA1).
+Dentate 
+region
+Entorhinal 
+cortex
+CA3
+Mossy ﬁber pathway
+Schaffer collateral 
+pathway
+Dentate 
+region
+Perforant pathway
+from entorhinal cortex
+CA1
+Granule
+cell
+Direct
+Trisynaptic
+CA3
+CA1
+Hippocampus
+Fornix
+Direct
+Trisynaptic
+Finally, neurons in the relatively small CA2 region, 
+located between CA3 and CA1, receive information 
+from entorhinal cortex layer II through both a direct 
+pathway and an indirect pathway via the dentate 
+gyrus and CA3. The CA2 region also receives strong 
+input from hypothalamic nuclei that release oxy­
+tocin and vasopressin, hormones important for social 
+behavior. In turn, CA2 sends a strong output to CA1, 

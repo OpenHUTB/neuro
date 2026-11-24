@@ -1,0 +1,76 @@
+Chapter 49 / Experience and the Refinement of Synaptic Connections     1223
+Figure 49–11  The branching of thalamocortical fibers in the 
+visual cortex of kittens changes after the closure of an eye.  
+(Adapted, with permission, from Antonini and Stryker 1993. 
+Copyright © 1993 AAAS.)
+A. During normal postnatal development, the axons of 
+lateral geniculate nucleus cells branch widely in the visual 
+cortex. The branching eventually becomes confined to a 
+small region.
+B. After one eye is closed, the terminal arbors of neurons in the 
+pathway from that eye are dramatically smaller compared to 
+those of the open eye.
+A  Normal development
+B  Development after eye closure
+Mature
+Closed eye
+Open eye
+Young
+precede the large-scale axonal rearrangements. So 
+rather than causing the physiological changes, axonal 
+remodeling may contribute to making these changes 
+enduring and irreversible. The question then becomes: 
+How do alterations in synaptic structure and function 
+within the cortex lead to alterations in the input?
+One idea is that synaptic activity regulates the 
+secretion of neurotrophic factors by cortical neurons. 
+Such factors may then regulate survival of some neu­
+rons at the expense of others (Chapter 46) or promote 
+the expansion of some axonal arbors at the expense of 
+others. One such factor, brain-derived neurotrophic 
+factor (BDNF) is synthesized and secreted by cortical 
+neurons, and administering excess BDNF or interfer­
+ing with its receptor trkB modifies the formation of 
+ocular dominance columns. Nevertheless, interpreting 
+the actions of BDNF is not straightforward. BDNF and 
+trkB signaling affect the cortex in many ways, includ­
+ing enhancing the growth of thalamocortical axons. 
+BDNF can also speed the maturation of inhibitory cir­
+cuits, which, as noted above, can influence plasticity. 
+It remains unclear whether BDNF is a specific catalyst 
+of the competition that preferentially promotes expan­
+sion of some arbors.
+Synaptic Stabilization Contributes to Closing 
+the Critical Period
+A hallmark of critical periods is that the interval in 
+which experience affects the development of neural 
+circuits is limited. What brings this period of height­
+ened plasticity to a close?
+Since synapses and circuits are labile during criti­
+cal periods, investigators have sought developmental 
+changes in cortex that could lead to stabilization. One 
+parameter is the state of myelination of axons, which 
+occurs around the time the critical period closes. For­
+mation of myelin creates physical barriers to sprouting 
+and axonal growth. Moreover, as discussed in detail in 
+Chapter 50, myelin contains factors such as Nogo and 
+myelin-associated glycoprotein that actively inhibit 
+growth of axons. In mutant mice lacking Nogo or one 
+of its receptors, NogoR, the critical period remains 
+open into adulthood, suggesting that the appearance 
+of these receptors normally contributes to closing the 
+critical period (Figure 49–12).
+Another possible agent of closure is the perineu­
+ronal net, a web of glycosaminoglycans that wraps 
+certain classes of inhibitory neurons. These nets form 
+around the time that the critical period closes. Infusion 
+of the enzyme chondroitinase, which digests perineu­
+ronal nets, maintains plasticity. Thus, critical periods 
+may close once molecular barriers to synaptic growth 
+and rearrangement come into play.
+Additional agents of closure may be intrinsic to 
+the neurons. In Chapter 50, we will see that neuronal 
+growth programs decrease with age, and in Chapter 51, 
+we will describe epigenetic mechanisms that “lock 
+in” experience-dependent patterns of gene expression 
+established in early postnatal life.

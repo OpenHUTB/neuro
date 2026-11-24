@@ -1,0 +1,92 @@
+844    Part V / Movement
+The effects of primary motor cortex (M1) lesions differ 
+across species. Large lesions in cats do not cause paraly­
+sis; the animals can move and walk on a flat open sur­
+face. However, they have severe difficulties using visual 
+information to navigate within a complex environment, 
+avoid obstacles, or climb the rungs of a ladder. In cats, 
+the pyramidal tract neurons in M1 are much more 
+strongly activated when an animal must modify its nor­
+mal stepping motion to clear an obstacle under visual 
+guidance than during normal unimpeded locomotion 
+over a flat, featureless surface (Chapter 33).
+Large M1 lesions in monkeys have more drastic 
+consequences, including initial paralysis and usually 
+the permanent loss of independent movements of the 
+thumb and fingers. Monkeys nevertheless recover some 
+ability to make clumsy movements of the hands and 
+arms and to walk and climb.
+More focal lesions of M1 typically result in mus­
+cle weakness, slowing and imprecision of movements, 
+and discoordination of multi-joint motions, perhaps as 
+a result of selective perturbations of the control circuitry 
+for specific muscles or muscle groups. Lesions limited 
+to part of the motor map, such as the contralateral arm, 
+leg, or face, lead to paralysis of that body part. There 
+is diminished use of the affected body part, and move­
+ments of the distal extremities are much more affected 
+than those of the proximal arm and trunk.
+The severity of the deficits also depends on the 
+level of required skill. Control of fine motor skills, such 
+as independent movements of the fingers and hand and 
+precision grip, is abolished. Any residual control of the 
+fingers and the hand is usually reduced to clumsy, claw-
+like, synchronous flexion and extension motions of all 
+fingers, not unlike the unskilled grasps of young infants. 
+Remaining motor functions, such as postural activity, 
+locomotion, reaching, and grasping objects with the 
+whole hand, are often clumsy.
+In humans, large motor cortex lesions are particu­
+larly devastating, resulting in severe motor deficits or 
+complete paralysis of affected body parts, usually with 
+limited potential for recovery. This presumably reflects 
+the increased importance in humans of descending sig­
+nals from M1 onto spinal interneuronal circuits and spi­
+nal motor neurons and a diminished capacity of other 
+cortical and subcortical motor structures to compensate 
+for the loss of those descending M1 signals.
+Box 34–3  Lesions in Primary Motor Cortex Lead to Impairments in Motor Execution
+those for more proximal parts of the arm. The termi­
+nal of a CM cell axon often branches and terminates 
+on spinal motor neurons for several different agonist 
+muscles and can also influence the contractile activ­
+ity of still more muscles through synapses on spinal 
+interneurons (Figure 34–17B,C). This termination pat­
+tern is organized to produce coordinated patterns of 
+activity in a muscle field of agonist and antagonist mus­
+cles. Most frequently, a CM cell axon directly excites 
+the spinal motor neurons for several agonist muscles 
+and indirectly suppresses the activity of some antago­
+nist muscles through spinal inhibitory interneurons 
+(Figure 34–17C). The fact that CM cells are more prom­
+inent in humans than in other species may be one of 
+the reasons why lesions of M1 in humans have a more 
+profound effect on voluntary motor control compared 
+to other mammals (Box 34–3).
+The complexity of the motor map in M1—as 
+revealed by short trains of electrical stimuli and ana­
+tomical and neurophysiological studies of direct and 
+indirect M1 descending outputs targeting single mus­
+cles and small muscle groups—shows how motor 
+commands from M1 to the spinal motor apparatus are 
+able to control movements of every part of the body, 
+with special focus on the fingers, hand, arm, face, and 
+mouth in primates.
+Activity in the Primary Motor Cortex Reflects Many 
+Spatial and Temporal Features of Motor Output
+As already noted, a given action such as reaching 
+for an object can be described on many levels, rang­
+ing from the hand’s spatial trajectory and velocity to 
+its joint-centered causal forces and muscle activity 
+(Figure 34–1A). Representational models assume that 
+the motor system directly plans and controls specific 
+parameters of movement. They predict that different 
+neural populations encode the intended movement 
+in a parameter space (ie, hand or joint motion or joint 
+muscular torque) and perform the transformations 
+between them. Dynamical models predict that neural 
+circuits control movements through changes in their 
+activation state from its current state to the desired 
+final state. As their activity changes across time, cor­
+relates of various parameters and properties of the 
+intended movement can be observed in the activity 

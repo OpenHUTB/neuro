@@ -1,0 +1,46 @@
+{
+ "unit_id": "ch03_s003_ss004",
+ "applied": [
+  {
+   "unit_id": "ch03_s003_ss004",
+   "line_start": 562,
+   "original": "亚细胞器官",
+   "replacement": "神经递质分子储存在称为突触小泡的细胞器中，这些囊泡聚集在轴突末梢称为活性区的特殊释放位点。\n",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "英文 subcellular organelle 的规范中文术语是“细胞器”（或“亚细胞结构”），“亚细胞器官”不是通行译法，且“器官”在细胞层面易生歧义。",
+   "basis": "inferred: organelle → 细胞器为细胞生物学通行译名；本句语义为囊泡这类膜性细胞器",
+   "confidence": 0.72,
+   "agent": "terms",
+   "composed_from": [
+    "这些囊泡在轴突末梢的特殊释放位点，称为活性区。",
+    "亚细胞器官",
+    "突触囊泡"
+   ]
+  },
+  {
+   "unit_id": "ch03_s003_ss004",
+   "line_start": 563,
+   "original": "囊泡会移动至并与神经元的细胞膜融合",
+   "replacement": "囊泡会移动至神经元的细胞膜并与之融合",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "“移动至并与……融合”把介词“与”的宾语强行后置共用，读来拗口且易误读为“移动至（某处）并与（某物）融合”；改为“移动至……并与之融合”后两个动作各自带宾语，语序顺畅。",
+   "basis": "汉语并列谓语各自的宾语应就近配置；“与”作介词需紧跟其宾语",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s003_ss004",
+   "line_start": 571,
+   "original": "突触电位具有兴奋性或抑制性效应取决于突触后细胞中受体的类型",
+   "replacement": "突触电位是兴奋性的还是抑制性的，取决于突触后细胞中受体的类型",
+   "category": "成分残缺",
+   "severity": "major",
+   "rationale": "原句以“具有……效应取决于……”直接拼接，缺少“是……还是……”的选择句式标记，主语与谓语界限不清，属“是否”类从句成分残缺；改为选择问形式并用逗号断开，语义（兴奋性抑或抑制性取决于受体类型）才明确。",
+   "basis": "英文原意 Whether a synaptic potential is excitatory or inhibitory depends on the receptor type；“是……还是……”为汉语选择从句的必需框架",
+   "confidence": 0.65,
+   "agent": "grammar"
+  }
+ ]
+}

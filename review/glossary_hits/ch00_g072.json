@@ -1,0 +1,322 @@
+{
+ "unit_id": "ch00_g072",
+ "entries": [
+  {
+   "en": "set domain containing 1A (SETDIA)",
+   "zh": "组蛋白H3赖氨酸4特异性甲基转移酶",
+   "abbrev": [
+    "SETDIA"
+   ],
+   "source_line": 6498
+  },
+  {
+   "en": "sexually dimorphic nucleus of the preoptic area (SDN-POA)",
+   "zh": "视前区性二态核团",
+   "abbrev": [
+    "SDN-POA"
+   ],
+   "source_line": 6513
+  },
+  {
+   "en": "serotonin reuptake transporter",
+   "zh": "5-羟色胺再摄取转运蛋白",
+   "abbrev": [],
+   "source_line": 6492
+  },
+  {
+   "en": "sex-determining region on Y (SRY)",
+   "zh": "Y染色体性别决定区",
+   "abbrev": [
+    "SRY"
+   ],
+   "source_line": 6504
+  },
+  {
+   "en": "sensory prediction error",
+   "zh": "感觉运动误差",
+   "abbrev": [],
+   "source_line": 6483
+  },
+  {
+   "en": "serotonergic neuron",
+   "zh": "5-羟色胺能神经元",
+   "abbrev": [],
+   "source_line": 6489
+  },
+  {
+   "en": "serotonin transporter",
+   "zh": "5-羟色胺转运蛋白",
+   "abbrev": [],
+   "source_line": 6495
+  },
+  {
+   "en": "Sherlock Holmes",
+   "zh": "夏洛克福尔摩斯",
+   "abbrev": [],
+   "source_line": 6532
+  },
+  {
+   "en": "sickle cell anemia",
+   "zh": "镰状细胞贫血",
+   "abbrev": [],
+   "source_line": 6544
+  },
+  {
+   "en": "sensorimotor transformation",
+   "zh": "感觉-运动转换",
+   "abbrev": [],
+   "source_line": 6477
+  },
+  {
+   "en": "settling point model",
+   "zh": "稳定点模型",
+   "abbrev": [],
+   "source_line": 6501
+  },
+  {
+   "en": "Sidney Ochs",
+   "zh": "西德尼奥克斯",
+   "abbrev": [],
+   "source_line": 6550
+  },
+  {
+   "en": "% 由海马体引起的同步神经元活动的快速爆发 sharp-wave ripples (SWRs)",
+   "zh": "尖波涟漪",
+   "abbrev": [
+    "SWRs"
+   ],
+   "source_line": 6523
+  },
+  {
+   "en": "shell shock",
+   "zh": "战斗疲劳症",
+   "abbrev": [],
+   "source_line": 6526
+  },
+  {
+   "en": "Short-term facilitation",
+   "zh": "短时程易化",
+   "abbrev": [],
+   "source_line": 6538
+  },
+  {
+   "en": "Sid Kouider",
+   "zh": "西德欧伊德",
+   "abbrev": [],
+   "source_line": 6547
+  },
+  {
+   "en": "Short-term facilitation",
+   "zh": "短时程易化",
+   "abbrev": [],
+   "source_line": 6553
+  },
+  {
+   "en": "dopamine transporter (DAT)",
+   "zh": "多巴胺转运蛋白",
+   "abbrev": [
+    "DAT"
+   ],
+   "source_line": 1854
+  },
+  {
+   "en": "glycine transporter (GLYT2)",
+   "zh": "甘氨酸转运蛋白",
+   "abbrev": [
+    "GLYT2"
+   ],
+   "source_line": 2783
+  },
+  {
+   "en": "selective serotonin reuptake inhibitors (SSRI)",
+   "zh": "选择性5-羟色胺再吸收抑制剂",
+   "abbrev": [
+    "SSRI"
+   ],
+   "source_line": 6404
+  },
+  {
+   "en": "sensory modality",
+   "zh": "感觉模态",
+   "abbrev": [],
+   "source_line": 6480
+  },
+  {
+   "en": "sex-linked inheritance",
+   "zh": "伴性遗传",
+   "abbrev": [],
+   "source_line": 6507
+  },
+  {
+   "en": "Sexual dimorphism",
+   "zh": "两性异形",
+   "abbrev": [],
+   "source_line": 6510
+  },
+  {
+   "en": "Seymour Benzer",
+   "zh": "西摩本泽",
+   "abbrev": [],
+   "source_line": 6516
+  },
+  {
+   "en": "Seymour Kety",
+   "zh": "西摩凯帝",
+   "abbrev": [],
+   "source_line": 6519
+  },
+  {
+   "en": "Shereshevski",
+   "zh": "舍雷舍夫斯",
+   "abbrev": [],
+   "source_line": 6529
+  },
+  {
+   "en": "ventrolateral preoptic neuron",
+   "zh": "腹外侧视前神经元",
+   "abbrev": [],
+   "source_line": 7631
+  },
+  {
+   "en": "vesicular glutamate transporter (V-GluT, VGlut)",
+   "zh": "囊泡谷氨酸转运蛋白",
+   "abbrev": [
+    "V-GluT, VGlut"
+   ],
+   "source_line": 7671
+  },
+  {
+   "en": "vesicular glutamate transporter 2 (VGLUT2)",
+   "zh": "囊泡谷氨酸转运蛋白2型",
+   "abbrev": [
+    "VGLUT2"
+   ],
+   "source_line": 7674
+  },
+  {
+   "en": "vesicular monoamine transporter (VMAT2)",
+   "zh": "囊泡单胺转运蛋白",
+   "abbrev": [
+    "VMAT2"
+   ],
+   "source_line": 7677
+  },
+  {
+   "en": "visuomovement neuron",
+   "zh": "视觉运动神经元",
+   "abbrev": [],
+   "source_line": 7734
+  },
+  {
+   "en": "ABC1 transporter",
+   "zh": "ABC转运蛋白",
+   "abbrev": [],
+   "source_line": 89
+  },
+  {
+   "en": "ATP-binding cassette transporter (ABC transporter)",
+   "zh": "ATP结合盒式转运蛋白",
+   "abbrev": [
+    "ABC transporter"
+   ],
+   "source_line": 95
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "autosomal dominant nocturnal frontal lobe epilepsy (ADNFLE)",
+   "zh": "常染色体显性遗传夜间额叶癫痫",
+   "abbrev": [
+    "ADNFLE"
+   ],
+   "source_line": 663
+  },
+  {
+   "en": "bimodal neuron",
+   "zh": "双模态神经元",
+   "abbrev": [],
+   "source_line": 820
+  },
+  {
+   "en": "catechol-O-methyltransferase (COMT)",
+   "zh": "儿茶酚氧位甲基转移酶",
+   "abbrev": [
+    "COMT"
+   ],
+   "source_line": 1027
+  },
+  {
+   "en": "choline transporter (CHT)",
+   "zh": "胆碱转运蛋白",
+   "abbrev": [
+    "CHT"
+   ],
+   "source_line": 1235
+  },
+  {
+   "en": "chromosomal sex",
+   "zh": "染色体性别",
+   "abbrev": [],
+   "source_line": 1265
+  },
+  {
+   "en": "% 结膜细胞？ % https://mp.weixin.qq.com/s?__biz=MzI2ODcxMzIzMg==&mid=2247493433&idx=1&sn=474b194be6c318343874056a203c05e0&chksm=eae9cb46dd9e4250fb6d2ae524a50bdc28d9601352a5f16e21d03ae5a1996d6da4b3af9f1412&scene=27 conjunctive cell",
+   "zh": "联合细胞",
+   "abbrev": [],
+   "source_line": 1425
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

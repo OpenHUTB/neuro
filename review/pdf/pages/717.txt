@@ -1,0 +1,117 @@
+672    Part IV / Perception
+Figure 28–12  Temporal and rate coding of time-varying 
+sounds.
+A. Stimulus-synchronized responses of a neuron to periodic 
+click trains recorded from A1 of an awake marmoset. The hori­
+zontal bar below the x-axis indicates the duration of the stimu­
+lus. (Adapted, with permission, from Lu, Liang, and Wang 2001. 
+Copyright © 2001 Springer Nature.)
+B. Nonsynchronized responses of a neuron to periodic click 
+trains recorded from A1 in an awake marmoset. (Adapted, with 
+permission, from Lu, Liang, and Wang 2001. Copyright © 2001 
+Springer Nature.)
+C. Comparison of temporal response properties between 
+primary auditory cortex (A1) and medial geniculate body of 
+the thalamus (MGB). Stimulus-synchronized responses are 
+quantified by vector strength, a measure of the strength of 
+phase-locking. Nonsynchronized responses are quantified by 
+the normalized firing rate (data curves identified as A1 rate and 
+MGB rate). Error bars represent standard error of the mean. 
+(Adapted, with permission, from Bartlett and Wang 2007.)
+0.2
+0.4
+0.6
+Vector strength
+0
+0.2
+0.4
+0.6
+0.8
+1
+Normalized ﬁring rate
+1
+100
+10
+Interclick interval (ms)
+0
+3
+10
+20
+30
+40
+50
+60
+70
+100
+Interclick interval (ms)
+Time (ms)
+0
+500
+1,500
+Time (ms)
+0
+500
+1,500
+A
+C  Transformation from MGB to A1
+Synchronized responses
+(responsive to long intervals)
+B Nonsynchronized responses
+(responsive to short intervals)
+MGB
+A1
+MGB
+A1
+at long interclick intervals, but instead fires increas­
+ingly rapidly as the interclick interval becomes shorter 
+(Figure 28–12B). These two populations of A1 neu­
+rons, referred to as synchronized and nonsynchronized, 
+respectively, have complementary response proper­
+ties. Neurons of the synchronized population explicitly 
+represent slowly occurring sound events by synchro­
+nized neural firing (a temporal code), whereas neurons 
+of the nonsynchronized population implicitly represent 
+rapidly changing sound events by changes in average 
+firing rates (a rate code).
+The nonsynchronized neurons have been observed 
+in the auditory cortex of awake primates and rodents. 
+In A1, neural representation changes from a temporal 
+code to a rate code at the interclick interval of about 25 
+ms, corresponding to a repetition rate of approximately 
+40 Hz (Figure 28–12A,B). This is near the boundary 
+where our perception of a periodic click train changes 
+from being “discrete” to “continuous.”
+The combination of temporal and rate codes to 
+represent the whole range of time-varying sounds 
+is the consequence of a progressive transformation 
+beginning in the auditory nerve, where only a tem­
+poral code (phase-locking) is available. The progres­
+sive reduction in the upper limit of the phase-locking 
+along the ascending auditory pathway is accompanied 
+by the emergence of firing-rate-based representations. 
+In the medial geniculate body of the thalamus, the 
+intersection between temporal and rate codes is at a 
+shorter interclick interval than in A1 (Figure 28–12C). 
+This indicates that neurons in the medial geniculate 
+body can phase-lock to more rapidly time-varying 
+sounds than A1 neurons, but still utilize a rate code 
+to represent rapidly changing sounds beyond their 
+phase-locking limit.
+The prevalence of rate-coding neurons in A1 has 
+important functional implications. It shows that a 
+considerable transition from temporal to rate coding 
+has taken place by the time auditory signals reach the 
+auditory cortex. The importance of the nonsynchro­
+nized neural responses is that they represent trans­
+formed instead of preserved temporal information. 
+It suggests that cortical processing of sound streams 
+operates on a segment-by-segment basis rather than 
+on a moment-by-moment basis, as found in the audi­
+tory nerve. This is necessary for complex integration 
+because higher-level processing tasks require tempo­
+ral integration over a time window. The reduction in 
+A1 of the upper limit of phase-locking is a prerequi­
+site for multisensory integration in the cerebral cortex. 
+Auditory information is encoded at the periphery at a 
+much faster temporal modulation rate than visual or 
+tactile information, but phase-locking is similar across 

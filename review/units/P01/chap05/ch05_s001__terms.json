@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch05_s001",
+  "agent": "terms",
+  "status": "ok",
+  "patches": [],
+  "inventory": [
+    {"kind": "concept", "zh": "神经放电模式", "en": "neural firing patterns", "source": "pdf", "line_start": 70},
+    {"kind": "concept", "zh": "信息编码（编码）", "en": "a code for information / encoding", "source": "pdf", "line_start": 70},
+    {"kind": "concept", "zh": "神经编码", "en": "neural coding", "source": "pdf", "line_start": 70},
+    {"kind": "concept", "zh": "神经回路", "en": "neural circuits", "source": "pdf", "line_start": 70},
+    {"kind": "style", "zh": "章节标题用中文全称、不用英文缩写", "en": "no English abbreviations in headings", "source": "glossary", "line_start": 70},
+    {"kind": "style", "zh": "每句一行、标题独立成行", "en": "one sentence per line", "source": "glossary", "line_start": 70}
+  ],
+  "conflicts": [],
+  "notes": "本单元仅含 section 标题一行（第70行），第71行为空行，故无实质术语冲突，未提 patch。核查结论：（1）\"放电模式\" 与全书 chap03/10/13/15/17 用法一致，无 \"发放模式\" 变体，可作规范译名；（2）英文原文为 \"Neural Firing Patterns Provide a Code for Information\"，现有 \"提供信息编码\" 把 code 译为 \"编码\" 与本章 \"神经编码/编码\" 体例相符，不属误译；（3）\"放电率\"（firing rate）与 CHANGELOG 2.2.2 的 \"发射频率→激活率\" 决策存在全书层面的潜在张力，但本单元未出现该词，故不计入 conflicts，建议由上层统一裁定时一并核对；（4）第70行缺 \\label，属结构问题非术语问题，留给结构/语法审阅；（5）\"提供信息编码\" 略显生硬，若需更贴英文可作 \"为信息提供编码\"，属搭配与语序范畴，留给语法 agent。"
+}

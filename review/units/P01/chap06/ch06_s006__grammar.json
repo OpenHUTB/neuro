@@ -1,0 +1,18 @@
+{"schema_version":"1.0","unit_id":"ch06_s006","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":747,"line_end":747,"original":"导致了","replacement":"带来了",
+   "category":"搭配不当","severity":"minor","rationale":"“导致”多用于消极结果（导致失败/导致疾病），与“基本见解”这一积极宾语搭配不合汉语习惯；此处对应英文 has led to fundamental insights，宜用“带来了”。","confidence":0.92,"basis":"现代汉语动词与宾语的褒贬/语义搭配习惯"},
+  {"id":"g002","line_start":757,"line_end":757,"original":"因为它参与了健康和疾病中的各种心理过程","replacement":"因为大脑参与了健康和疾病中的各种心理过程",
+   "category":"指代不明","severity":"minor","rationale":"前句主语是“功能性核磁共振成像”，若“它”承前指代，则成像技术“参与心理过程”不合逻辑；真正参与心理过程的是人类大脑，故补出主语以消除歧义。","confidence":0.85,"basis":"上下文逻辑主语；英文原意 the brain engages a variety of mental processes"},
+  {"id":"g003","line_start":753,"line_end":753,"original":"而是该区域是否与该行为有关","replacement":"而只能推断该区域是否与该行为有关",
+   "category":"句式杂糅","severity":"minor","rationale":"“不支持推断A，而是B”把“不是……而是……”与“不支持……只能……”两种句式硬拼，后一小句缺谓语，读来不完整；补出“只能推断”使并列结构完整。","confidence":0.8,"basis":"“不是……而是……”句式要求前后项词性/结构一致"},
+  {"id":"g004","line_start":740,"line_end":740,"original":"结合起来，","replacement":"将这两者结合起来，",
+   "category":"成分残缺","severity":"minor","rationale":"“结合起来”前无所结合的对象，动作的受事缺失；补出“这两者”指代上句的磁共振物理学与神经血管耦合生物学，语义完整。","confidence":0.75,"basis":"上句“2 个主要概念”为逻辑宾语"},
+  {"id":"g005","line_start":748,"line_end":748,"original":"一些突出的例子是了解人脑如何处理面孔","replacement":"一些突出的例子包括了解人脑如何处理面孔",
+   "category":"搭配不当","severity":"minor","rationale":"“例子是了解……”以判断句形式连接“例子”与动宾短语，搭配生硬；原文为 examples include，用“包括”更合汉语表述。","confidence":0.68,"basis":"“例子包括……”为常见列举句式"},
+  {"id":"g006","line_start":748,"line_end":748,"original":"从反复试验中学习","replacement":"从试错中学习",
+   "category":"术语翻译错误","severity":"minor","rationale":"trial and error 在心理学/神经科学中的通行译法为“试错”，“反复试验”属直译且易与“重复实验”混淆；仅作局部修正，不涉及全书译名统一。","confidence":0.7,"basis":"心理学通行译名“试错学习（trial-and-error learning）”"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"本小节为“要点”条目式文字，仅就搭配、指代、句式与个别术语提出局部修改；未改动任何 \\textit 等命令。744 行“区域如何作为网络的一部分随着时间的推移相互影响”语序稍显生硬，但语义可通，按“不确定不提”原则未列入。"}

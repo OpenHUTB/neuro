@@ -1,0 +1,79 @@
+1326    Part VIII / Learning, Memory, Language and Cognition
+A
+B
+1 x 5-HT
+5 x 5-HT 
+Initiation
+Capture
+Sensory
+neuron
+Motor
+neuron
+A
+Motor
+neuron
+B
+1  Short-term facilitation
+2  Long-term facilitation
+3  Capture of long-term facilitation
+Cell A
+Cell B
+Cell A
+Cell B
+Cell A
+Cell B
+EPSP amplitude  (% change)
+–50
+50
+0
+100
+150
+10 min
+10 min
+24 h
+24 h
+24 h
+24 h
+24 h
+24 h
+1x
+5-HT
+1x
+5-HT
+SN
+A
+B
+5x
+5-HT
+A
+B
+5x
+5-HT
+A
+B
+Figure 53–10  The long-term facilitation of synaptic 
+transmission is synapse specific. (Adapted, with permission, 
+from Martin et al. 1997.)
+A. The experiment uses a single presynaptic sensory neuron 
+that contacts two postsynaptic motor neurons A and B. The 
+pipette on the left is used to apply five pulses of serotonin 
+(5-HT) to a sensory neuron synapse with motor neuron A, ini­
+tiating long-term facilitation at that synapse. The pipette on the 
+right is used to apply one pulse of 5-HT to a sensory neuron 
+synapse with motor neuron B, allowing this synapse to make 
+use of (capture) new proteins produced in the cell body in 
+response to the five pulses of 5-HT at the synapse with motor 
+neuron A. The image at the right shows the actual appearance 
+of the cells in culture.
+B. 1. One pulse of 5-HT applied to the synapse with motor 
+neuron A produces only short-term (10-minute) facilitation of 
+the excitatory postsynaptic potential (EPSP) in the neuron. 
+By 24 hours, the EPSP has returned to its normal size. There 
+is no significant change in EPSP size in cell B. 2. Application 
+of five pulses of 5-HT to the synapses with cell A produces 
+long-term (24-hour) facilitation of the EPSP in that cell but no 
+change in the size of the EPSP in cell B. 3. When five pulses 
+of 5-HT onto the synapse with cell A are paired with a single 
+pulse of 5-HT onto the synapses with cell B, cell B now 
+displays long-term facilitation and an increase in EPSP size 
+after 24 hours.

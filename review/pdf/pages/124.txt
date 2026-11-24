@@ -1,0 +1,105 @@
+Chapter 4 / The Neuroanatomical Bases by Which Neural Circuits Mediate Behavior    79
+are segregated according to the embryological somites 
+from which muscles, bones, and other components 
+of the body develop (Chapter 45). Axons projecting 
+from the spinal cord to body structures that develop 
+at the same segmental level join with axons entering 
+the spinal cord in the intervertebral foramen to form 
+spinal nerves. Spinal nerves at the cervical level are 
+involved with sensory perception and motor function 
+of the back of the head, neck, and arms; nerves at the 
+thoracic level innervate the upper trunk; lumbar and 
+sacral spinal nerves innervate the lower trunk, back, 
+and legs.
+Each of the four regions of the spinal cord contains 
+multiple segments corresponding approximately to 
+the different vertebrae in each region; there are 8 cer­
+vical segments, 12 thoracic segments, 5 lumbar seg­
+ments, and 5 sacral segments. The actual substance of 
+the mature spinal cord does not look segmented, but 
+the segments of the four spinal regions are nonetheless 
+defined by the number and location of the dorsal and 
+ventral roots that enter or exit the spinal cord. The spi­
+nal cord varies in size and shape along its rostrocaudal 
+axis because of two organizational features.
+First, relatively few sensory axons enter the cord 
+at the sacral level. The number of sensory axons 
+entering the cord increases at progressively higher 
+levels (lumbar, thoracic, and cervical). Conversely, 
+most descending axons from the brain terminate at 
+cervical levels, with progressively fewer descending 
+to lower levels of the spinal cord. Thus, the num­
+ber of fibers in the white matter is highest at cervi­
+cal levels (where there are the highest numbers of 
+both ascending and descending fibers) and lowest at 
+sacral levels. As a result, sacral levels of the spinal 
+cord have much less white matter than gray matter, 
+whereas the cervical cord has more white matter than 
+gray matter (Figure 4–4).
+The second organizational feature is variation in 
+the size of the ventral and dorsal horns. The ventral 
+horn is larger at the levels where the motor nerves 
+innervate the arms and legs. The number of ventral 
+motor neurons dedicated to a body region roughly 
+parallels the dexterity of movements of that region. 
+Thus, a larger number of motor neurons is needed to 
+innervate the greater number of muscles and to regu­
+late the greater complexity of movement in the limbs 
+as compared with the trunk. Likewise, the dorsal horn 
+is larger where sensory nerves from the limbs enter the 
+cord. Limbs have a greater density of sensory recep­
+tors to mediate finer tactile discrimination and thus 
+send more sensory fibers to the cord. These regions 
+of the cord are known as the lumbosacral and cervical 
+enlargements (Figure 4–4).
+Descending to 
+other levels of 
+the spinal cord
+Ventral 
+root
+Information 
+from skin,
+muscles, 
+and joints
+Dorsal
+root
+Dorsal root
+ganglion
+neuron
+Ascending
+to brain
+stem
+Dorsal
+columns
+Figure 4–5  Dorsal root ganglia and spinal nerve roots. The 
+cell bodies of neurons that bring sensory information from the 
+skin, muscles, and joints lie in the dorsal root ganglia, clusters 
+of cells that lie adjacent to the spinal cord. The axons of these 
+neurons are bifurcated into peripheral and central branches. The 
+central branch enters the dorsal portion of the spinal cord.
+The Primary Sensory Neurons of the Trunk and 
+Limbs Are Clustered in the Dorsal Root Ganglia
+The sensory neurons that convey information from the 
+skin, muscles, and joints of the limbs and trunk to the 
+spinal cord are clustered together in dorsal root gan­
+glia within the vertebral column, immediately adja­
+cent to the spinal cord (Figure 4–5). These neurons are 
+pseudo-unipolar in shape; they have a bifurcated axon 
+with central and peripheral branches. The peripheral 
+branch innervates the skin, muscle, or other tissue as 
+a free nerve ending or in association with specialized 
+receptors for sensing touch, proprioception (stretch 
+receptors), pain, and temperature.
+The somatosensory system and its pathways from 
+receptors to perception are more fully described in 
+Chapters 17 to 20. Suffice it to say at this point that there 
+are essentially two somatosensory pathways from the 
+periphery that carry either touch and stretch (epicritic 
+system) or pain and temperature (protopathic system). 
+Epicritic fibers travel in the posterior column–medial 
+lemniscal system (Figure 4–6). The centrally directed 
+axons from neurons in the dorsal root ganglion ascend 
+in the dorsal (or posterior) column white matter and 
+terminate in the gracile nucleus or cuneate nucleus of 
+the medulla. The centrally directed axons of the pain 
+and temperature pathway form the spinothalamic 

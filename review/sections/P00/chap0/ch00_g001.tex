@@ -1,0 +1,92 @@
+% 术语表
+% 安装英文字母的顺序进行排列（但不区分大小写）
+% 空格、数字在英文字符之前，特殊符号在英文符号之后
+
+% 参考： https://zhuanlan.zhihu.com/p/273186198
+%\label{chap:preface}
+%\begin{table}[htbp]
+%	\newcommand{\tabincell}[2]{\begin{tabular}{@{}#1@{}}#2\end{tabular}} %换行指令
+%	\centering
+%	\caption{名词列表 \label{tab:0_1}}
+\renewcommand\arraystretch{1.0}	%设置表格内行间距
+%\setlength{\tabcolsep}{4.5mm}{
+\begin{longtable}{lll}
+% 参考：https://blog.csdn.net/weixin_43849277/article/details/115249293
+% 设置标题的字体
+% 字体设为small（对应五号字体，还有其他选择\tiny\scriptsize\footnotesize\small\normalsize\large\Large\LARGE\huge\Huge）
+% bf表示加粗显示
+% stretch=1.25表示1.25倍行距
+% justification=raggedright设置左对齐，默认情况应该就是左对齐，不齐可能是设置了首部缩进。
+\captionsetup{font={large,bf,stretch=1.25}}
+% https://blog.csdn.net/maths_girl/article/details/107030167
+\caption*{专用名词中英对照表 \label{tab:0_1}} \\
+	\toprule 
+ 英文（缩略词）   && 中文 \\
+ 
+ 	\midrule
+ 	11-cis retinal   && 11-顺式视黄醇   \\
+ 
+ 	\midrule
+ 	\makecell[l]{1-Methyl-4-phenyl-1,2,3,\\6-tetrahydropyridine (MPTP)}   && 焦磷酸甲基酯   \\
+ 	
+ 	\midrule
+ 	\makecell[l]{2-amino-5-phosphonovaleric \\acid (APV)}    && \makecell[l]{2-氨基-5-膦酰基缬草酸}   \\
+ 	
+ 	\midrule
+ 	2-arachidonylglycerol (2-AG)   && 2-花生酰基甘油   \\
+ 	
+ 	\midrule
+ 	\makecell[l]{3,4-methylenedioxy-N-methylamphetamine\\ (MDMA, ecstasy)}   && 二亚甲基双氧安非他明，摇头丸   \\
+ 	
+ 	\midrule
+ 	5$\alpha$-Reductase II deficiency   && 5$\alpha$-还原酶2缺乏症   \\
+ 
+ 	\midrule
+ 	5-hydroxyindoleacetic acid (5-HIAA)     && \href{https://baike.baidu.com/item/5-\%E7\%BE%9F%E5%9F%BA%E5%90%B2%E5%93%9A%E4%B9%99%E9%85%B8/16984024}{5-羟基吲哚乙酸}    \\
+ 	
+ 	\midrule
+ 	5-hydroxytryptophan (5-hydroxytryptamine, 5-HT)     && \href{https://baike.baidu.com/item/5-\%E7%BE%9F%E5%9F%BA%E8%89%B2%E6%B0%A8%E9%85%B8/5687636}{5-羟色氨}    \\
+ 	
+ 	\midrule
+ 	5$\alpha$-Dihydrotestosterone (DHT)    && 5$\alpha$-二氢睾酮   \\
+ 	
+ 	\midrule
+ 	\makecell[l]{6-cyano-7-nitroquinoxaline-\\2,3-dione (CNQX)}    && \makecell[l]{6-氰基-7-硝基喹喔啉\\-2,3-二酮}   \\
+ 	
+ 	\midrule
+ 	6-n-propyl-2-thiouracil (PROP)   && 6-丙基-2-硫代尿嘧啶   \\
+ 	
+ 	\midrule
+ 	7q11.23    && \makecell[l]{第7号染色体\\1区1带\\2亚带3次亚带}   \\
+ 	
+ 	\midrule
+ 	\makecell[l]{8-hydroxy-diprolamino-tetraline\\ (8-OHDPAT)}    && 8-羟基-二丙醇氨基-四氢萘   \\
+ 	
+ 	% 阿尔茨海默病
+ 	\midrule
+ 	\makecell[l]{$\alpha$-amino-3-hydroxy-5-\\methyl-4-isoxazolepropionic acid (AMPA)}   && \makecell[l]{$\alpha$-氨基-3-羟基-5-\\甲基-4-异恶唑丙酸} (AMPA)   \\
+ 	
+ 	\midrule
+ 	$\alpha$-melanocyte-stimulating hormone ($\alpha$-MSH)    && $\alpha$-黑素细胞刺激素   \\
+ 	
+ 	\midrule
+ 	$\gamma$-aminobutyric acid (\href{https://en.wikipedia.org/wiki/GABA}{GABA})    && \href{https://baike.baidu.com/item/%CE%B3-%E6%B0%A8%E5%9F%BA%E4%B8%81%E9%85%B8}{$\gamma$-氨基丁酸}   \\
+ 	
+ 	\midrule
+ 	GABAB    && $\gamma$-氨基丁酸B型   \\
+ 	
+ 	\midrule
+ 	a disintegrin and metalloproteinase (ADAM)    && 一种去整合蛋白和金属蛋白酶   \\
+ 	
+ 	\midrule
+ 	A kinase attachment proteins     && A型激酶锚定蛋白   \\
+ 	
+ 	% 原书错误：Aarvid Carlsson
+ 	\midrule
+ 	Arvid Carlsson     && \href{https://baike.baidu.com/item/%E9%98%BF%E5%B0%94%E7%BB%B4%E5%BE%B7%C2%B7%E5%8D%A1%E5%B0%94%E6%9D%BE/2538679}{阿尔维德$\cdot$卡尔松}   \\
+ 	
+ 	\midrule
+ 	ABC1 transporter     && \href{https://baike.baidu.com/item/ABC%E8%BD%AC%E8%BF%90%E8%9B%8B%E7%99%BD/53177018}{ABC转运蛋白}   \\
+ 	
+ 	\midrule
+ 	\href{https://en.wikipedia.org/wiki/Aaron_Beck}{Aaron Beck}     && \href{https://baike.baidu.com/item/%E4%BA%9A%E4%BC%A6%C2%B7%E8%B4%9D%E5%85%8B}{亚伦$\cdot$贝克}   \\

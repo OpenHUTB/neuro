@@ -1,0 +1,74 @@
+Figure 45–16  Sensory input regu­
+lates the organization of “barrels” 
+in the developing somatosensory 
+cortex in rodents. (Adapted from 
+Schlaggar and O’Leary 1991.)
+A. The barrel area of the rodent 
+somatosensory cortex forms a soma­
+totopic representation of the rows of 
+whiskers on the animal’s snout. Simi­
+lar representations of the whisker 
+field are present upstream—in the 
+brain stem and in the thalamic nuclei 
+that relay somatosensory inputs from 
+the face to the cortex.
+B. A barrel-like cellular organization is 
+induced in developing visual cortex 
+tissue that was grafted at an early 
+postnatal stage into the somatosen­
+sory cortex.
+Face
+B
+Normal development of cortical barrels
+A
+Maturation
+Maturation
+Visual
+cortex
+Barrel development after grafting
+Transplant into
+somatosensory cortex
+Trigeminal
+ganglion
+Brain stem
+Thalamus
+Somatosensory cortex
+Visually responsive
+auditory cortex 
+Normal
+Rewired
+A  Reorganization of thalamic pathways
+B  Orientation maps
+Normal V1 
+ 
+Rewired A1  
+Ablated
+Retina
+Inferior
+colliculus
+Visual
+cortex (V1)
+Auditory
+cortex (A1)
+LGN
+MGN
+Cochlea
+Retina
+Figure 45–17  Rerouting thalamocortical input can recruit 
+cortical areas for new sensory functions. (Adapted, with per­
+mission, from Sharma, Angelucci, and Sur 2000. Copyright © 
+2000 Springer Nature.)
+A. The visual pathway consists of afferent fibers from the retina 
+that innervate the lateral geniculate nucleus (LGN) and superior 
+colliculus. Axons from the LGN project to the primary visual cortex 
+(V1). The auditory pathway projects from the cochlear nucleus (not 
+shown) to the inferior colliculus, and then to the medial geniculate 
+nucleus (MGN) and on to the primary auditory cortex (A1). 
+Ablating the inferior colliculus in neonatal ferrets causes retinal 
+afferents to innervate the MGN. As a consequence, the auditory 
+cortex is reprogrammed to process visual information.
+B. Visual orientation maps similar to those seen in normal V1 
+cortex are observed in rewired A1 auditory cortex of ferrets using 
+optical imaging of intrinsic signals. The different colors represent 
+different receptor field orientations (see bars at right). The pattern 
+of activity in rewired A1 resembles that of normal V1.

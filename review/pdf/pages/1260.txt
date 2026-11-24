@@ -1,0 +1,106 @@
+Chapter 49 / Experience and the Refinement of Synaptic Connections     1215
+Figure 49–3  (Right) Responses of neurons in the primary 
+visual cortex of a monkey to visual stimuli. (Adapted from 
+Hubel and Wiesel 1977.)
+A. A diagonal bar of light is moved leftward across the visual 
+field, traversing the receptive fields of a binocularly responsive 
+cell in area 17 of visual cortex. Receptive fields measured 
+through the right and left eye are drawn separately. The recep­
+tive fields of the two cells are similar in orientation, position, 
+shape, and size, and respond to the same form of stimulus. 
+Recordings (below) show that the cortical neuron responds 
+more effectively to input from the ipsilateral eye. (Abbreviation: 
+F, fixation point.)
+B. The responses of individual cortical neurons in area 17 can 
+be classified into seven groups. Neurons receiving input only 
+from the contralateral eye (C) fall into group 1, whereas neu­
+rons that receive input only from the ipsilateral eye (I) fall into 
+group 7. Other neurons receive inputs from both eyes, but the 
+input from one eye may influence the neuron much more than 
+the other (groups 2 and 6), or the differences may be slight 
+(groups 3 and 5). Some neurons respond equally to input from 
+both eyes (group 4). According to these criteria, the cortical 
+neuron shown in part A falls into group 6.
+C. Responsiveness of neurons in area 17 to stimulation of one 
+or the other eye. 1. The responses of more than 1,000 neurons 
+in area 17 in the left hemisphere of normal adult and juvenile 
+monkeys. Neurons in layer IV that normally receive only monoc­
+ular input have been excluded. 2. The responses of neurons 
+in the left hemisphere of a monkey in which the contralateral 
+(right) eye was closed from the age of 2 weeks to 18 months 
+and then reopened. Most neurons respond only to stimulation 
+of the ipsilateral eye.
+C
+I
+C
+I
+80
+60
+40
+20
+C1  Normal area 17
+A  Movement across the retina
+B  Variation in responses of single cortical cells
+Contralateral (right) eye
+Ipsilateral (left) eye
+Left
+cortex
+C2  Area 17 after closure of contralateral eye
+Number of cells
+Number of cells
+200
+100
+0
+0
+F
+F
+1 s
+C
+I
+C
+I
+C
+I
+C
+I
+C
+I
+Eyes
+Cortical
+cells
+Contralateral
+Ipsilateral
+Contralateral
+Ipsilateral
+Contralateral
+Ipsilateral
+1
+2
+3
+4
+5
+6
+7
+normal eye was expanded (Figure 49–4). Thus, sensory 
+deprivation early in life alters the structure of the cer­
+ebral cortex.
+How are these striking anatomical changes 
+brought about? Does sensory deprivation alter ocular 
+dominance columns after they have been established, 
+or does it interfere with their formation? A columnar 
+organization of the visual cortex is already evident by 
+birth in monkeys, although the mature pattern is not 
+achieved until several weeks after birth (Figure 49–5). 
+Only at this time do the terminals of fibers from the lat­
+eral geniculate nucleus become completely segregated 
+in the cortex. Because the inputs are partially but not 
+completely segregated at the time visual deprivation 
+exerts its effects, we can conclude that the depriva­
+tion perturbs the ability of the inputs to acquire their 
+mature pattern. We shall return to the question of what 
+leads to the initial, experience-independent phases of 
+segregation in a later section of this chapter.
+Patterns of Electrical Activity Organize 
+Binocular Circuits
+How does activity lead to maturation of ocular 
+dominance columns? The crucial factor may be the 

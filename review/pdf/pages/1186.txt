@@ -1,0 +1,103 @@
+Chapter 46 / Differentiation and Survival of Nerve Cells    1141
+Neural Crest Cell Migration in the Peripheral 
+Nervous System Does Not Rely on Scaffolding
+The peripheral nervous system derives from neural 
+crest stem cells, a small group of neuroepithelial cells 
+at the boundary of the neural tube and epidermal ecto­
+derm. Soon after their induction, neural crest cells are 
+transformed from epithelial to mesenchymal cells and 
+begin to detach from the neural tube. They then migrate 
+to many sites throughout the body (Figure 46–9). Neu­
+ral crest cell migration does not rely on scaffolding (ie, 
+radial glial cells or preexisting axon tracts) and thus is 
+called free migration. This form of neuronal migration 
+requires significant cytoarchitectural and cell adhesive 
+changes and differs from most of the migratory events 
+in the central nervous system.
+Neural crest migration is promoted and guided by 
+several families of secreted factors. For example, bone 
+morphogenetic proteins (BMPs), which are critical for 
+neural crest induction at an earlier stage (Chapter 45), 
+are required for neural crest migration at later stages. 
+Exposure of neural epithelial cells to BMPs triggers 
+molecular changes that convert epithelial cells to a 
+mesenchymal state, causing them to delaminate from 
+the neural tube and migrate into the periphery. BMPs 
+trigger changes in neural crest cells by inducing expres­
+sion of transcription factors, notably the zinc finger 
+proteins snail, slug, and twist, which have a conserved 
+role in promoting epithelial-to-mesenchymal transi­
+tions. These transcription factors direct expression of 
+proteins that regulate the properties of the cytoskel­
+eton as well as enzymes that degrade extracellular 
+matrix proteins. These enzymes give neural crest cells 
+the ability to break down the basement membrane sur­
+rounding the epithelium of the neural tube, permitting 
+them to embark on their migratory journey into the 
+periphery.
+As neural crest cells begin to delaminate, their 
+expression of cell adhesion molecules changes. Altera­
+tions in expression of adhesive proteins, notably cad­
+herins, permit neural crest cells to loosen their adhesive 
+contacts with neural tube cells and begin the delami­
+nation process. Neural crest cells also begin to express 
+integrins, receptors for extracellular matrix proteins 
+such as laminins and collagens that are found along 
+peripheral migratory paths.
+The first structures encountered by migrating neu­
+ral crest cells are somites, epithelial cells that later give 
+rise to muscle and cartilage. Neural crest cells pass 
+through the anterior half of each somite but avoid the 
+posterior half (Figure 46–9A). The rostral channeling 
+of migratory neural crest cells is imposed by ephrin B 
+proteins, which are concentrated in the posterior half 
+of each somite. Ephrins provide a repellant signal that 
+interacts with EphB class tyrosine kinase receptors on 
+neural crest cells to prevent their invasion. Neural crest 
+cells that remain within the anterior sclerotome of the 
+somite differentiate into sensory neurons of the dor­
+sal root ganglia; those that migrate around the dorsal 
+region of the somite approach the skin and give rise to 
+melanocytes.
+Differentiation of the neural crest into its various 
+derivatives depends on complex interactions between 
+the distinct cues that cells receive along their journey 
+and intrinsic predispositions that vary along the ros­
+trocaudal axis. Development of sensory neurons is 
+initiated at the time the cells emigrate from the neu­
+ral tube. The cells are exposed to signals from the dor­
+sal neural tube and somites that induce expression of 
+neurogenin, a transcription factor of the bHLH fam­
+ily, which in turn promotes a sensory fate. Subsequent 
+influences diversify the neurons into multiple sensory 
+types, such as nociceptive and proprioceptive neurons 
+(Figure 46–10). In contrast, those neural crest cells that 
+follow a more medial and ventral migratory path are 
+exposed to BMPs secreted from the dorsal aorta. They 
+express the bHLH factor Mash1, which leads to their 
+differentiation into sympathetic neurons.
+Structural and Molecular Innovations Underlie 
+the Expansion of the Human Cerebral Cortex
+No mice or monkeys are reading this book. This is in 
+large part because the human brain is different from 
+that of even our closest relatives, both qualitatively 
+and quantitatively. Yet most studies of mammalian 
+neural development have been carried out on mice, 
+whose brain contains approximately 1,000-fold fewer 
+neurons than those of the human brain and 100-fold 
+fewer than the best-studied nonhuman primate, the 
+rhesus macaque. Recently, however, new methods are 
+making it possible to elucidate some of the molecular 
+and structural features that lead to the expansion of 
+the human brain and particularly the human cerebral 
+cortex.
+Classical anatomical studies made clear that the 
+primate cortex has not only a far larger size and thick­
+ness than that of rodents but also more discrete areas 
+and more layers (Figure 46–11A). In addition, the pack­
+ing density of neurons is higher in primates than in 
+mice, so the difference in neuronal number is greater 
+than would be expected from size alone. One main 
+contributor to the expansion in primates is a large pool 
+of neuronal progenitors. Many of these progenitors are 
+a second type of radial glial cell, called the outer radial 

@@ -1,0 +1,353 @@
+{
+ "unit_id": "ch43_s003",
+ "entries": [
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "likely gene disrupting (LGD)",
+   "zh": "可能的基因破坏",
+   "abbrev": [
+    "LGD"
+   ],
+   "source_line": 3930
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  },
+  {
+   "en": "dorsomedial prefrontal cortex (DMPFC)",
+   "zh": "背内侧前额叶皮层",
+   "abbrev": [
+    "DMPFC"
+   ],
+   "source_line": 1897
+  },
+  {
+   "en": "inferior posterior regions of prefrontal cortex (IPPFC)",
+   "zh": "后下部前额叶皮层",
+   "abbrev": [
+    "IPPFC"
+   ],
+   "source_line": 3269
+  },
+  {
+   "en": "MECP2 duplication syndrome (MDS)",
+   "zh": "甲基-CpG结合蛋白重复综合症",
+   "abbrev": [
+    "MDS"
+   ],
+   "source_line": 4192
+  },
+  {
+   "en": "medial frontal cortex (mF10)",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [
+    "mF10"
+   ],
+   "source_line": 4204
+  },
+  {
+   "en": "medial prefrontal cortex",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [],
+   "source_line": 4232
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "N-ethylmaleimide-sensitive fusion protein (NSF)",
+   "zh": "N-乙基顺丁烯二酰亚胺敏感性的融合蛋白",
+   "abbrev": [
+    "NSF"
+   ],
+   "source_line": 4880
+  },
+  {
+   "en": "prefrontal cortex (F46)",
+   "zh": "前额叶皮层",
+   "abbrev": [
+    "F46"
+   ],
+   "source_line": 5670
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  },
+  {
+   "en": "serotonergic neuron",
+   "zh": "5-羟色胺能神经元",
+   "abbrev": [],
+   "source_line": 6489
+  },
+  {
+   "en": "Usher syndrome",
+   "zh": "遗传性耳聋-色素性视网膜炎综合症",
+   "abbrev": [],
+   "source_line": 7516
+  },
+  {
+   "en": "ventral pallidum (VP)",
+   "zh": "腹侧苍白球",
+   "abbrev": [
+    "VP"
+   ],
+   "source_line": 7582
+  },
+  {
+   "en": "ventrolateral prefrontal cortex (VLPFC, F47)",
+   "zh": "腹外侧前额叶皮层",
+   "abbrev": [
+    "VLPFC, F47"
+   ],
+   "source_line": 7628
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "Calcium-calmodulin (CaM)-dependent protein kinase II (CaMKII)",
+   "zh": "钙/钙调蛋白依赖性蛋白激酶 2",
+   "abbrev": [
+    "CaM",
+    "CaMKII"
+   ],
+   "source_line": 955
+  },
+  {
+   "en": "Complete androgen insensitivity syndrome (CAIS)",
+   "zh": "完全型雄激素不敏感综合症",
+   "abbrev": [
+    "CAIS"
+   ],
+   "source_line": 1361
+  },
+  {
+   "en": "contactin-associated protein-like 2 (Caspr2)",
+   "zh": "接触蛋白相关蛋白2",
+   "abbrev": [
+    "Caspr2"
+   ],
+   "source_line": 1440
+  },
+  {
+   "en": "dopamine transporter (DAT)",
+   "zh": "多巴胺转运蛋白",
+   "abbrev": [
+    "DAT"
+   ],
+   "source_line": 1854
+  },
+  {
+   "en": "external globus pallidus (GPe)",
+   "zh": "外侧苍白球",
+   "abbrev": [
+    "GPe"
+   ],
+   "source_line": 2267
+  },
+  {
+   "en": "extracellular signal-regulated kinase",
+   "zh": "细胞外信号调节激酶",
+   "abbrev": [],
+   "source_line": 2276
+  },
+  {
+   "en": "glutamatergic neurons",
+   "zh": "谷氨酸能神经元",
+   "abbrev": [],
+   "source_line": 2768
+  },
+  {
+   "en": "growth associated protein 43 (GAP-43)",
+   "zh": "神经生长相关蛋白-43",
+   "abbrev": [
+    "GAP-43"
+   ],
+   "source_line": 2858
+  },
+  {
+   "en": "hippocampal formation",
+   "zh": "海马体结构",
+   "abbrev": [],
+   "source_line": 3076
+  },
+  {
+   "en": "induced pluripotent stem (iPS)",
+   "zh": "诱导的多能性干细胞",
+   "abbrev": [
+    "iPS"
+   ],
+   "source_line": 3239
+  },
+  {
+   "en": "induced pluripotent stem cells (iPSCs)",
+   "zh": "诱导性多功能干细胞",
+   "abbrev": [
+    "iPSCs"
+   ],
+   "source_line": 3248
+  },
+  {
+   "en": "internal globus pallidus (GPi, Gpi)",
+   "zh": "内侧苍白球核",
+   "abbrev": [
+    "GPi, Gpi"
+   ],
+   "source_line": 3377
+  },
+  {
+   "en": "internal segment of the globus pallidus (GPi)",
+   "zh": "内侧苍白球",
+   "abbrev": [
+    "GPi"
+   ],
+   "source_line": 3384
+  },
+  {
+   "en": "long-range projection neuron",
+   "zh": "长程投射神经元",
+   "abbrev": [],
+   "source_line": 3981
+  },
+  {
+   "en": "Mas-related G protein-coupled receptor (Mrgpr)",
+   "zh": "Mas相关三磷酸鸟苷结合蛋白偶联受体",
+   "abbrev": [
+    "Mrgpr"
+   ],
+   "source_line": 4146
+  },
+  {
+   "en": "mitogen-activated/ERK kinase (MEK)",
+   "zh": "有丝分裂原活化/细胞外信号调节激酶",
+   "abbrev": [
+    "MEK"
+   ],
+   "source_line": 4439
+  },
+  {
+   "en": "movement-related neuron",
+   "zh": "运动相关神经元",
+   "abbrev": [],
+   "source_line": 4520
+  },
+  {
+   "en": "neural cell adhesion molecule (NCAM)",
+   "zh": "神经细胞粘附分子",
+   "abbrev": [
+    "NCAM"
+   ],
+   "source_line": 4712
+  },
+  {
+   "en": "noradrenergic neurons (A1)",
+   "zh": "去甲肾上腺素能神经元",
+   "abbrev": [
+    "A1"
+   ],
+   "source_line": 4826
+  },
+  {
+   "en": "Orexinergic Neurons",
+   "zh": "促食欲素能神经元",
+   "abbrev": [],
+   "source_line": 5018
+  },
+  {
+   "en": "percentage of maximum score possible (POMP)",
+   "zh": "可能的最大分数百分比",
+   "abbrev": [
+    "POMP"
+   ],
+   "source_line": 5305
+  },
+  {
+   "en": "peronial myoatrophy (Charcot-Marie-Tooth, CMT)",
+   "zh": "遗传性神经性肌萎缩",
+   "abbrev": [],
+   "source_line": 5347
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

@@ -1,0 +1,104 @@
+376    Part III / Synaptic Transmission
+thought to serve a role in gating access of substrate 
+from each side of the membrane (see Figure 8–16). 
+Each group includes several transporters for each 
+transmitter substance; for example, there are multi­
+ple GABA, glycine, and glutamate transporters, each 
+with somewhat different localization, function, and 
+pharmacology.
+The two groups can be distinguished function­
+ally. Although both are driven by the electrochemi­
+cal potential provided by the Na+ gradient, transport 
+of glutamate requires the countertransport of K+, 
+whereas transport by NSS proteins often requires 
+the cotransport of Cl– (or H+ antiport in the case of 
+prokaryotic homologs). During transport of gluta­
+mate, one negatively charged molecule of the trans­
+mitter is imported with three Na+ ions and one proton 
+(symport) in exchange for the export of one K+. This 
+leads to a net influx of two positive charges for each 
+transport cycle, generating an inward current. As 
+a result of this charge transfer, the negative resting 
+potential of the cell generates a large inward driving 
+force that results in an enormous gradient of gluta­
+mate across the cell membrane. In contrast, the NSS 
+proteins transport one to three Na+ ions and one Cl– 
+ion together with their substrates. While under most 
+conditions the electrochemical driving force is suf­
+ficient for NSS transporters to carry transmitter into 
+the cell, thereby increasing the cytoplasmic transmit­
+ter concentration, the concentration of transmitter in 
+the cytoplasm is quite low and ultimately determined 
+by the action of vesicular transporters to load trans­
+mitter into synaptic vesicles.
+A fascinating aspect of the function of the NSS 
+proteins is the ability of these transporters to run 
+backward, allowing them to generate transmitter 
+efflux. This is best characterized for the neurotrans­
+mitter dopamine, as amphetamine and related ana­
+logs lead to massive release of dopamine through 
+a nonexocytotic mechanism. As discussed earlier, 
+at pharmacological doses, amphetamine is actively 
+transported by both the plasma membrane dopa­
+mine transporter (DAT) and the vesicular VMAT2; the 
+latter effect  dissipates the vesicular H+ gradient, lead­
+ing to the escape of dopamine to the cytoplasm. This 
+dopamine then moves “backward”, out of the cell, 
+through DAT, a process that requires phosphoryla­
+tion of its N-terminus. While essential for ampheta­
+mine function, the normal physiological role of this 
+phosphorylation remains a mystery, as it does not 
+seem essential for dopamine uptake. Computational 
+studies suggest that phosphorylation-regulated inter­
+actions of the N-terminus with acidic lipids in the 
+inner leaflet play a role in modulating transporter 
+function. Nevertheless, the ultimate answer may 
+require atomic resolution structures that include the 
+N-terminal domain coupled with biophysical data on 
+N-terminal dynamics.
+Highlights
+  1.  Information carried by a neuron is encoded in 
+electrical signals that travel along its axon to a 
+synapse, where these signals are transformed 
+and carried across the synaptic cleft by one or 
+more chemical messengers.
+  2.  Two major classes of chemical messengers, small-
+molecule transmitters and neuroactive peptides, 
+are packaged in vesicles within the presynaptic 
+neuron. After their synthesis in the cytoplasm, 
+small-molecule transmitters are taken up and 
+highly concentrated in vesicles, where they 
+are protected from degradative enzymes in the 
+cytoplasm.
+  3.  Synaptic vesicles in the periphery are highly 
+concentrated in nerve endings and, in the brain, 
+tend to be at varicosities along the axon at pre­
+synaptic sites. Classical excitatory synapses with 
+ionotropic glutamate receptors are examples 
+of “private” synapses that communicate with a 
+closely apposed postsynaptic structure such as a 
+dendritic spine. In contrast, the dopamine system 
+exemplifies “social” synapses that can interact 
+with extrasynaptic receptors on many neurons.
+  4.  To prevent depletion of small molecule transmit­
+ters during rapid synaptic transmission, most are 
+synthesized locally at terminals.
+  5.  The protein precursors of neuroactive peptides 
+are synthesized only in the cell body, the site 
+of transcription and translation. The neuropep­
+tides are packaged in secretory granules and 
+vesicles that are carried from the cell body to 
+the terminals by axoplasmic transport. Unlike 
+the vesicles that contain small-molecule trans­
+mitters, these vesicles are not refilled at the 
+terminal.
+  6.  The enzymes that regulate transmitter biosynthe­
+sis are under tight regulatory control, and changes 
+in neuronal activity can produce homeostatic 
+changes in the levels and activity of these enzymes. 
+This regulation can occur both posttranslationally 
+in the cytoplasm, as a result of phosphorylation 
+and dephosphorylation reactions, as well as by 
+transcriptional control in the nucleus.
+  7.  Precise mechanisms for terminating transmit­
+ter actions represent a key step in synaptic 

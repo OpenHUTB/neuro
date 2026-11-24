@@ -1,0 +1,103 @@
+1038    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+downstream target of AgRP and POMC neurons. 
+Most notable are the development of marked hyper­
+phagia and obesity in mice genetically engineered to 
+lack MC4R neurons in the PVH and the induction of 
+intense feeding following optogenetic stimulation of 
+AgRP terminals in the PVH, which inhibits the satiety 
+neurons.
+Surprisingly, environmental cues that predict 
+future ingestion of food induce inhibition of AgRP 
+neurons. Indeed, in fasted mice, which have high 
+AgRP neuron activity, presentation of food alone with­
+out ingestion decreases AgRP neuron firing. This is 
+roughly analogous to rapid, feedforward inhibition 
+of vasopressin secretion and thirst neuron activity 
+(mentioned previously). Thus, in addition to receiv­
+ing strong bottom-up feedback signals from the body, 
+the hunger-promoting AgRP neurons also receive top-
+down feedforward information from the environment. 
+The function of this input is not yet clear, but it could 
+serve as an anticipatory signal to limit future ingestion 
+of excessive calories, or as discussed below, it could 
+serve as a reward-related signal to motivate feeding.
+Finally, the complete pathway accounting for reg­
+ulation of hunger by the AgRP and POMC neuron → 
+PVH pathway is presently unknown. It is likely that, 
+via relays through a number of synapses, it affects neu­
+ronal activity in pathways controlling reward as well 
+as perception. This is the case because, in the fasted 
+state, food and cues predictive of food are both more 
+rewarding and much more likely to become the focus of 
+attention. How specificity for a given goal—in this case 
+food—is retained as neural information flows from the 
+highly specific deficiency-regulated homeostatic neu­
+rons in the hypothalamus to the “nonspecific” reward 
+and perception pathways in the accumbens and cortex 
+is one of the great mysteries of motivated behaviors 
+such as hunger and thirst. The solution could provide 
+clues for disorders of motivated behavior like drug 
+addiction.
+Psychological Concepts Are Used to Explain Motivational 
+Drives Such as Hunger
+In a simplified stimulus–response view of behavior, 
+one might assume that neural detection of water or 
+energy deficiency (the stimulus) is hardwired to motor 
+pathways for drinking or eating (the response), and thus 
+analogous to the knee-jerk stretch reflex (Chapter 3). 
+However, this cannot be the case because the responses 
+that can be employed to obtain food, all motivated by 
+the deficiency stimulus, are remarkably varied and 
+complex—to such a degree that they could not be 
+hardwired. Indeed, animals can complete an infinite 
+number of complex operant learning tasks to obtain 
+water or food rewards.
+The challenge to understanding motivational 
+drive is to devise a model that accounts for the ability 
+of deprivation states to induce behavior that is remark­
+ably varied and complex, while remaining completely 
+specific for one goal. Two compelling theories are rel­
+evant. According to incentive motivation theory, defi­
+ciency increases the reward value of food and water. 
+Drive reduction theory posits that deficiency generates 
+an aversive state, the resolution of which is thought 
+to motivate behavior. Notably, these two views are 
+not mutually exclusive and may in some ways be two 
+sides of the same coin.
+Incentive Motivation: Fasting Increases the Reward Value 
+of Food.  The incentive motivation theory is the work 
+of theorists over many years, most recently refined 
+by Frederick Toates and Kent Berridge. Consider eat­
+ing and the hunger drive. Briefly, food is viewed as 
+inherently rewarding. Through learned associations, 
+cues and tasks related to obtaining food also become 
+rewarding; in this way, varied and complex behavioral 
+responses are learned (Figure 41–15A).
+The theory posits that the deprivation state 
+increases the reward value of food and of the related 
+cues and tasks (ie, their incentive salience). Thus, 
+during fasting, the reward value is increased, and all 
+food and cues and tasks related to food are extremely 
+rewarding. After a meal, the reward value is decreased, 
+and only the most inherently palatable foods, for exam­
+ple, ice cream, are still sufficiently rewarding to be 
+eaten. The task of neuroscientists is to determine how 
+deprivation increases reward value. Experimental acti­
+vation of AgRP neurons in an otherwise sated mouse 
+dramatically increases the reward value of food—
+remarkably, the reward value of food is increased to 
+the same extremely high level seen with fasting.
+Drive Reduction: Activity of AgRP Hunger Neurons Can Be 
+Aversive.  As we know from personal experience, the 
+behavioral states created by dehydration and caloric 
+deficiency, namely thirst and hunger, are unpleasant. 
+It was originally proposed many years ago that reduc­
+tion of these states, which relieves this discomfort, is 
+rewarding and hence motivates drinking and feeding. 
+Recently, Scott Sternson’s group has provided compel­
+ling new support for a modified version of this model 
+(Figure 41–15B). Using a behavioral conditioning para­
+digm such as the place preference test, they discovered 
+that optogenetic activation of AgRP neurons in sated 
+mice was aversive. When the same mice were then stud­
+ied in a food-deprived state (which is associated with 

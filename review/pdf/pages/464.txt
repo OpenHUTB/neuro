@@ -1,0 +1,107 @@
+Chapter 18 / Receptors of the Somatosensory System    419
+(Chapter 26) and taste cells in the tongue (Chapter 32). 
+Merkel cells studied in vitro respond to mechanical 
+force such as pressure or suction with depolarizing 
+currents that are similar in time course and conduct­
+ance to those evoked in isolated DRG neurons. They 
+express synaptic release proteins and contain vesicles 
+that release excitatory neurotransmitters during sus­
+tained pressure. Merkel cells express Piezo2 proteins 
+and show increased cytoplasmic Ca2+ levels when 
+stimulated by pressure.
+The importance of Merkel cells for physiologi­
+cal responses to touch is seen in mice that fail to 
+develop Merkel cells in the epidermis (Atoh1 condi­
+tional knockout mice). The firing rates of SA1 fibers 
+in these animals are reduced in amplitude and dura­
+tion compared to wild-type. These experiments indi­
+cate that Merkel cells are responsible for the sustained 
+response to static touch. Recently, Ellen Lumpkin and 
+colleagues used optogenetic stimulation of Merkel 
+cells rather than direct pressure on the skin to dem­
+onstrate that SA1 fibers innervating touch domes 
+use a dual-mechanism to sense pressure on the 
+skin (Figure 18–7B). The initial dynamic response to 
+touch is generated primarily by current flow through 
+Piezo2 channels in the SA1 nerve terminal. The subse­
+quent static response results from excitatory synaptic 
+transmission from Merkel cells that express Piezo2 
+channels and continuously release neurotransmitter 
+during sustained pressure on the skin.
+Hairs that protrude from the surface of the skin 
+provide another important set of touch end organs. 
+Sensory hair fibers are extremely sensitive to motion. 
+Deflection of hairs by light breezes or air puffs evokes 
+one or more action potentials from hair follicle affer­
+ent fibers. Humans can perceive motion of individ­
+ual hairs and localize the sensation to the base of the 
+hair, where it emerges from the skin. Sensory hairs 
+serve an important protective function as they detect 
+objects, other organisms, or obstacles in the environ­
+ment at a distance before they impact the body. Hairs 
+or sensory antennae detect important object features 
+such as texture, curvature, and rigidity that aid rec­
+ognition as friend or foe. These neurons are named 
+rapidly adapting low-threshold mechanoreceptors (RA-
+LTMRs) because they respond to gentle touch or hair 
+movement with brief bursts of spikes when the hair is 
+moved by external forces.
+Hairs are embedded in skin invaginations called 
+hair follicles. Three types of hairs are found in mamma­
+lian skin (Figure 18–8A). The largest, longest, and stiff­
+est hairs (named guard hairs) are the first to emerge 
+from the skin during development. Guard hairs are 
+innervated by the largest-diameter and fastest-conducting 
+sensory nerve fibers (type Aβ); these fibers form 
+lanceolate (comb-like) endings in the epidermis of 
+the follicle surrounding the hair (Figure 18–2H). Aβ 
+RA-LTMR nerve fibers also innervate intermediate-
+sized hairs (called awl/auchene hairs) with lanceolate 
+endings. Awl/auchene hairs are triply innervated: 
+They provide inputs to fast-conducting (Aβ) myeli­
+nated fibers; smaller-diameter, slower-conducting 
+myelinated (Aδ) fibers; and unmyelinated C fibers. 
+The smallest and most numerous hairs (called zigzag 
+or down hairs) are also innervated by Aδ and C fibers.
+Until recently, Aδ and C fibers were thought to 
+mediate only thermal or painful sensations. However, 
+microneurography studies in humans by Johan 
+Wessberg, Håkan Olausson, and Åke Vallbo demon­
+strated that hairy skin is also innervated by unmyeli­
+nated C-LTMR fibers that respond to slowly moving 
+tactile stimuli and are thought to mediate social or 
+pleasurable touch. They may also play a role in pain 
+inhibition in the spinal cord dorsal horn.
+The innervation pattern of hair follicles in the skin 
+illustrates two important principles of sensory inner­
+vation of the body: convergence and divergence. Each 
+individual hair follicle in the skin provides input to 
+multiple sensory afferent fibers. This pattern of over­
+lap provides redundancy of sensory input from a small 
+patch of skin. Shared lines of communication innervate 
+each hair follicle, rather than a single labeled line. Tac­
+tile information from the skin is therefore transmitted 
+in parallel by an ensemble of sensory neurons.
+The skin area innervated by the sensory nerve 
+terminals of a DRG neuron defines the cell’s receptive 
+field, the region of the body that can excite the cell. 
+Each sensory nerve fiber collects information from 
+a wide area of skin because its distal terminals have 
+multiple branches that can be activated independently. 
+This morphology enables each afferent fiber to provide 
+unique patterns of sensory input to the brain.
+The diversity of receptive field sizes and terri­
+tories encompassed by individual classes of DRG 
+neurons is illustrated in Figure 18–8B. Because of 
+the large size of tactile receptive fields, gentle touch 
+excites many different sensory fibers at the site of 
+contact, each conveying a specific sensory message. 
+The smallest tactile receptive fields are the touch 
+domes innervated by SA1 fibers (see Figure 19–8B 
+Aβ SA1). An individual SA1 fiber innervates all of 
+the Merkel cells in a touch dome and typically col­
+lects information from one to three touch domes in 
+adjacent skin regions. Hair follicles innervated by 
+individual RA fibers are spread further apart and 
+the sensory endings differ somewhat in size, with 
+the largest-diameter Aβ fibers encompassing the 

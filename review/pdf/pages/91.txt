@@ -1,0 +1,85 @@
+46    Part I / Overall Perspective
+Studies of Human Genetic Syndromes 
+Have Provided Initial Insights Into the 
+Underpinnings of Social Behavior
+Brain Disorders in Humans Result From 
+Interactions Between Genes and the Environment
+The first gene discovered for a neurological disease in 
+humans clearly illustrates the interaction of genes and 
+environment in determining cognitive and behavioral 
+phenotypes. Phenylketonuria (PKU), described by AsbØrn 
+FØlling in Norway in 1934, affects one in 15,000 children 
+and results in severe impairment of cognitive function.
+Children with this disease have two abnormal 
+copies of the PKU gene that codes for phenylalanine 
+hydroxylase, the enzyme that converts the amino acid 
+phenylalanine to tyrosine. The mutation is recessive 
+and heterozygous carrier individuals have no symp­
+toms. Children who lack normal function in both cop­
+ies of the gene accumulate high blood concentrations 
+of phenylalanine from dietary proteins, which in turn 
+leads to the production of toxic metabolites that inter­
+fere with neuronal function. The specific biochemical 
+processes by which phenylalanine adversely affects 
+the brain are still not understood.
+The PKU phenotype (intellectual disability) results 
+from the interaction of the genotype (the homozy­
+gous pku mutation) and the environment (the diet). 
+The treatment for PKU is thus simple and effective: 
+Social
+recognition
+pathway
+Reward
+pathway
+Vasopressin
+Ventral pallidum
+Social
+recognition
+pathway
+Reward
+pathway
+Vasopressin
+Ventral pallidum
+LS
+VP
+LS
+VP
+A  Montane vole (nonmonogamous)
+B  Prairie vole (monogamous)
+Figure 2–16  Distribution of vasopressin receptors (V1a) in two 
+closely related rodent species. (Adapted, with permission, from 
+Young et al. 2001. Copyright © 2001 Academic Press.)
+A. Receptor expression is high in the lateral septum (LS) but 
+low in the ventral pallidum (VP) in the montane vole, which 
+does not form pair bonds.
+B. Expression is high in the ventral pallidum of the monoga­
+mous prairie vole. Expression of the receptor in the ventral pal­
+lidum allows vasopressin to link the social recognition pathway 
+to the reward pathway.
+developmental delay can be prevented by a low-pro­
+tein diet. The molecular and genetic analysis of gene 
+function in PKU has led to dramatic improvements in 
+the life of affected individuals. Since the early 1960s, 
+the United States has instituted mandatory testing 
+for PKU in newborns. Identifying children with the 
+genetic disorder and modifying their diet before the 
+disease appears prevents many aspects of the disorder.
+Later chapters of this book describe many exam­
+ples of single-gene traits that, like PKU, have led to 
+insights into brain function and dysfunction. Certain 
+themes have emerged from these studies. For example, 
+a number of rare neurodegenerative disorders such as 
+Huntington disease and spinocerebellar ataxia result 
+from the pathological, dominant expansion of gluta­
+mate residues within proteins. The discovery of these 
+polyglutamine repeat disorders highlighted the dan­
+ger to the brain of unfolded and aggregated proteins. 
+The discovery that epileptic seizures can be caused by 
+a variety of mutations in ion channels led to the reali­
+zation that these disorders are primarily disorders of 
+neuronal excitability.
+Rare Neurodevelopmental Syndromes Provide 
+Insights Into the Biology of Social Behavior, 
+Perception, and Cognition
+Neurological and developmental disorders that mani­
+fest themselves in childhood have illuminated the 

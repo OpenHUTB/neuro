@@ -1,0 +1,104 @@
+Chapter 15 / Transmitter Release    351
+response to 20-Hz stimulation. However, a mutation 
+that reduces by approximately two-fold the Ca2+-
+binding affinity of synaptotagmin-1, thus reducing the 
+initial probability of release, converts the depressing 
+synapse into a facilitating one (Figure 15–15B).
+Mechanisms that affect the concentration of free 
+Ca2+ in the presynaptic terminal also affect the amount 
+of transmitter released. For example, the buildup of 
+inactivation of certain voltage-gated K+ channels during 
+high-frequency firing leads to a gradual increase in the 
+duration of the action potential. Prolongation of the action 
+potential increases the time that voltage-gated Ca2+ chan­
+nels stay open, which leads to enhanced entry of Ca2+ and 
+a subsequent increase in transmitter release, resulting in a 
+larger postsynaptic potential (Figure 15–15C). 
+Most studies of the functional implications of short-
+term synaptic dynamics have been performed in vitro 
+or are based on computational results. However, recent 
+in vivo experiments are beginning to shed light on 
+the behavioral importance of short-term plasticity. For 
+example, in vivo recordings in rodents from thalamocor­
+tical synapses have suggested that synaptic depression 
+may contribute to sensory adaptation during repeated 
+whisker stimulation. The time course of this sensory 
+adaptation parallels the attenuation of cortical spiking 
+to whisker stimulation and the synaptic depression of 
+EPSPs at thalamocortical synapses (Figure 15–15D).
+High-frequency stimulation of the presynaptic 
+neuron, which in some cells can generate up to 500 
+to 1,000 action potentials per second, is called tetanic 
+stimulation. Such intense stimulation can cause dra­
+matic changes in synaptic strength. The increase in 
+size of the EPSP during tetanic stimulation is called 
+potentiation; the increase that persists after tetanic 
+stimulation is called posttetanic potentiation (Figure 
+15–15E). In contrast to synaptic facilitation, which 
+lasts milliseconds to seconds, posttetanic potentiation 
+usually lasts several minutes, but it can persist for an 
+hour or more at some synapses.
+Synapses utilize a complex containing Munc13 and 
+RIM, two of the active zone proteins discussed earlier, 
+to counteract vesicle depletion during high-frequency 
+stimulation. The rise in presynaptic Ca2+ during tetanic 
+stimulation activates phospholipase C, which pro­
+duces inositol 1,4,5-trisphosphate (IP3) and diacylg­
+lycerol. Diacylglycerol directly interacts with a protein 
+domain on Munc13 called the C1 domain (homologous 
+to the diacylglycerol-binding domain in protein kinase 
+C but distinct from the C2 domain of synaptotagmin), 
+thereby accelerating the rate of synaptic vesicle recy­
+cling. At the same time, IP3 causes additional release of 
+Ca2+ from intracellular stores, and the increase in Ca2+ 
+further activates Munc13 by binding to its C2 domain, 
+which resembles the C2 domain of synaptotagmin but 
+acts as an agent of short-term synaptic plasticity.
+Activity-Dependent Changes in Intracellular 
+Free Calcium Can Produce Long-Lasting 
+Changes in Release
+Several Ca2+-dependent mechanisms contribute to 
+longer-lasting changes in transmitter release that per­
+sist after a high-frequency tetanus is terminated. Nor­
+mally the rise in Ca2+ in the presynaptic terminal in 
+response to an action potential is rapidly buffered by 
+cytoplasmic Ca2+-binding proteins and mitochondria. 
+Calcium ions are also actively transported out of the 
+neuron by pumps and transporters. However, during 
+tetanic stimulation, so much Ca2+ flows into the axon 
+terminals that the Ca2+ buffering and clearance systems 
+can become saturated.
+This leads to a temporary excess of Ca2+ called 
+residual Ca2+. The residual free Ca2+ enhances synaptic 
+transmission for many minutes or longer by activating 
+certain enzymes that are sensitive to enhanced levels 
+of resting Ca2+, including the Ca2+/calmodulin-dependent 
+protein kinases. Activation of such Ca2+-dependent 
+enzymatic pathways is thought to increase the prim­
+ing of synaptic vesicles in the terminals. Here, then, is 
+the simplest kind of cellular memory! The presynaptic 
+cell can store information about the history of its activ­
+ity in the form of residual free Ca2+ in its terminals (or 
+residual Ca2+ bound to sensor proteins).
+This Ca2+ acts by multiple pathways that have dif­
+ferent half-times of decay. In Chapter 13, we saw how 
+posttetanic potentiation at certain synapses is followed 
+by an even longer-lasting process (also initiated by 
+Ca2+ influx), called long-term potentiation, which can 
+last for many hours or even days. The importance of 
+long-term potentiation for learning and memory will 
+be considered in Chapters 53 and 54.
+Axo-axonic Synapses on Presynaptic Terminals 
+Regulate Transmitter Release
+Synapses are formed on axon terminals as well as the cell 
+body and dendrites of neurons (see Chapter 13). Although 
+axosomatic synaptic actions affect all branches of the 
+postsynaptic neuron’s axon (because they affect the prob­
+ability that the neuron will fire an action potential), axo-
+axonic actions selectively control individual terminals of 
+the axon. One important action of axo-axonic synapses 
+is to increase or decrease Ca2+ influx into the presynaptic 
+terminals of the postsynaptic cell, thereby enhancing or 
+depressing transmitter release, respectively.
+As we saw in Chapter 13, when one neuron releases 
+transmitter that hyperpolarizes the cell body (or 

@@ -1,0 +1,102 @@
+32    Part I / Overall Perspective
+are hemizygous for genes on the X chromosome. A 
+population can have a large number of alleles of a 
+gene; for example, a single gene that affects human 
+eye color, called OCA2, can have alleles that encode 
+shades of blue, green, hazel, or brown. Because of 
+this variation, it is important to distinguish the gen­
+otype of an organism (its genetic makeup) and the 
+phenotype (its appearance). In the broad sense, a gen­
+otype is the entire set of alleles forming the genome 
+of an individual; in the narrow sense, it is the spe­
+cific alleles of one gene. By contrast, a phenotype is 
+a description of a whole organism, and is a result of 
+the expression of the organism’s genotype in a par­
+ticular environment.
+If a mutant phenotype is expressed only when 
+both alleles of a gene are mutated, the resulting pheno­
+type is called recessive. This can occur if individuals are 
+homozygous for the mutant allele or if they are carry­
+ing a different damaging allele in a given gene on each 
+of their chromosomes (so-called compound heterozy­
+gote). Recessive mutations usually result from loss or 
+reduction of a functional protein. Recessive inheritance 
+of mutant traits is commonly observed in humans and 
+experimental animals.
+If a mutant phenotype results from a combination 
+of one mutant and one wild-type allele, the pheno­
+typic trait and mutant allele are said to be dominant. 
+Some mutations are dominant because 50% of the 
+gene product is not enough for a normal phenotype 
+(haploinsufficiency). Other dominant mutations lead 
+to the production of an abnormal protein or to the 
+expression of the wild-type gene product at an inap­
+propriate time or place; if this acts antagonistically 
+to the normal protein product, it is called a dominant 
+negative mutation.
+The difference between genotype and pheno­
+type is evident when considering the consequences 
+of having one normal (wild-type) allele and one 
+mutant allele of the same gene. Recent progress in 
+gene discovery in a range of neurodevelopmental 
+disorders, including autism and epilepsy, has dem­
+onstrated that the human genome is more sensitive 
+to haploinsufficiency than previously appreciated. 
+However, while the complete inactivation of both 
+copies of a gene typically has a reliable effect, the 
+severity and manifestation of haploinsufficiency 
+vary to a greater degree from individual to indi­
+vidual, a phenomenon known as variable, partial, or 
+incomplete penetrance.
+Genetic variations that disturb development, 
+cell function, or behavior in humans fall on a con­
+tinuum between common alleles (also referred to as 
+polymorphisms), which generally have small individual 
+effects on biology and behavior, and rare variants, 
+which may have larger biological effects (Box 2–1). 
+While these categorizations are useful generalizations, 
+there are nonetheless important cases in which com­
+mon polymorphisms carry large disease risks; a com­
+mon variation in the APOE gene, present in 16% of the 
+population, results in a four-fold increase in the risk of 
+late-onset Alzheimer disease.
+Genes Are Conserved Through Evolution
+The nearly complete nucleotide sequence of the human 
+genome was reported in 2001, and the complete nucle­
+otide sequences of many animal genomes have also 
+been decoded. Comparisons between these genomes 
+lead to a surprising conclusion: the unique human spe­
+cies did not result from the invention of unique new 
+human genes.
+Humans and chimpanzees are profoundly differ­
+ent in their biology and behavior, yet they share 99% 
+of their protein-coding genes. Moreover, most of the 
+approximately 20,000 genes in humans are also pre­
+sent in other mammals, such as mice, and over half of 
+all human genes are very similar to genes in inverte­
+brates such as worms and flies (Figure 2–5). The con­
+clusion from this surprising discovery is that ancient 
+genes that humans share with other animals are regu­
+lated in new ways to produce novel human properties, 
+like the capacity to generate complex thoughts and 
+language.
+Because of this conservation of genes throughout 
+evolution, insights from studies of one animal can 
+often be applied to other animals with related genes, 
+an important fact as animal experiments are often pos­
+sible when experiments on humans are not. For exam­
+ple, a gene from a mouse that encodes an amino acid 
+sequence similar to a human gene usually has a similar 
+function to the orthologous human gene.
+Approximately one-half of the human genes have 
+functions that have been demonstrated or inferred 
+from orthologous genes in other organisms (Figure 2–6). 
+A set of genes shared by humans, flies, and even uni­
+cellular yeasts encodes the proteins for intermediary 
+metabolism; synthesis of DNA, RNA, and protein; cell 
+division; and cytoskeletal structures, protein transport, 
+and secretion.
+The evolution from single-cell organisms to mul­
+ticellular animals was accompanied by an expan­
+sion of genes concerned with intercellular signaling 
+and gene regulation. The genomes of multicellular 

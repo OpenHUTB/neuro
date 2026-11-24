@@ -1,0 +1,62 @@
+30    Part I / Overall Perspective
+Figure 2–3  Gene structure and expression.
+A. A gene consists of coding regions (exons) separated by 
+noncoding regions (introns). Its transcription is regulated by 
+noncoding regions such as promoters and enhancers that are 
+frequently found near the beginning of the gene.
+B. Transcription leads to production of a primary single-stranded 
+RNA transcript that includes both exons and introns.
+C. Splicing removes introns from the immature transcript and 
+ligates the exons into a mature messenger RNA (mRNA), 
+which is exported from the nucleus of the cell.
+D. Translation of the mature mRNA produces a protein product.
+permits a fixed number of genes to generate a vastly 
+larger number of neuronal cell types and connections 
+in the brain.
+Although genes specify the initial development 
+and properties of the nervous system, the experience 
+of an individual and the resulting activity in specific 
+neural circuits can itself alter the expression of genes. 
+In this way, environmental influences are incorporated 
+into the structure and function of neural circuits. Some 
+of the principal goals of genetic studies are to unravel 
+the ways that individual genes affect biological pro­
+cesses, the ways that networks of genes influence each 
+other’s activity, and the ways that genes interact with 
+the environment.
+Genes Are Arranged on Chromosomes
+The genes in a cell are arranged in an orderly fashion 
+on long, linear stretches of DNA called chromosomes. 
+Each gene in the human genome is reproducibly 
+located at a characteristic position (locus) on a specific 
+chromosome, and this genetic “address” can be used 
+to associate biological traits with a gene’s effects. Most 
+multicellular animals (including worms, fruit flies, 
+and mice, as well as humans) are diploid; every somatic 
+cell carries two complete sets of chromosomes, one 
+from the mother and the other from the father.
+Humans have about 20,000 genes but only 46 
+chromosomes: 22 pairs of autosomes (chromosomes 
+5′ untranslated
+region
+3′ untranslated
+region
+Intron
+Intron
+Start
+Start
+Exon
+Stop
+Stop
+Promoter
+sequence
+A  Gene structure
+B  Transcription
+C  Splicing
+D  Translation
+Mature
+mRNA
+mRNA
+Protein
+Exon
+Exon

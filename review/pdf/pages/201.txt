@@ -1,0 +1,70 @@
+156    Part II / Cell and Molecular Biology of Cells of the Nervous System
+Figure 7–18  Charcot-Marie-Tooth disease (type 1A) 
+results from increased production of peripheral myelin 
+protein 22.
+A. A patient with Charcot-Marie-Tooth disease shows 
+impaired gait and deformities. (Reproduced, with permis­
+sion, from Charcot’s original description of the disease, 
+Charcot and Marie 1886.)
+In the peripheral nervous system, MAG is expressed 
+by Schwann cells early during production of myelin and 
+eventually becomes a component of mature (compact) 
+myelin. Its early expression, subcellular location, and 
+structural similarity to other surface recognition pro­
+teins suggest that it is an adhesion molecule important 
+for the initiation of the myelination process. Two iso­
+forms of MAG are produced from a single gene through 
+alternative RNA splicing.
+The major protein in mature peripheral myelin, 
+myelin protein zero (MPZ or P0), spans the plasmalemma 
+of the Schwann cell. It has a basic intracellular domain 
+and, like MAG, is a member of the immunoglobulin 
+superfamily. The glycosylated extracellular part of the 
+protein, which contains the immunoglobulin domain, 
+functions as a homophilic adhesion protein dur­
+ing myelin-ensheathing by interacting with identi­
+cal domains on the surface of the apposed membrane. 
+Genetically engineered mice in which the function of 
+P0 has been eliminated have poor motor coordination, 
+tremors, and occasional convulsions.
+Observation of trembler mouse mutants led to the 
+identification of peripheral myelin protein 22 (PMP22). 
+This Schwann cell protein spans the membrane four 
+times and is normally present in compact myelin. 
+PMP22 is altered by a single amino acid in the mutants. 
+A similar protein is found in humans, encoded by a gene 
+on chromosome 17.
+Mutations of the PMP22 gene on chromosome 17 
+produce several hereditary peripheral neuropathies, 
+while a duplication of this gene causes one form of 
+Charcot-Marie-Tooth disease (Figure 7–18). This disease 
+is the most common inherited peripheral neuropathy 
+and is characterized by progressive muscle weakness, 
+greatly decreased conduction in peripheral nerves, and 
+cycles of demyelination and remyelination. Because 
+both duplicated genes are active, the disease results 
+from increased production of PMP22 (a two- to three-
+fold increase in gene dosage). Mutations in a number of 
+genes expressed by Schwann cells can produce inherited 
+peripheral neuropathies.
+In the central nervous system, more than half of 
+the protein in myelin is the proteolipid protein (PLP), 
+which has five membrane-spanning domains. Proteolip­
+ids differ from lipoproteins in that they are insoluble in 
+water. Proteolipids are soluble only in organic solvents 
+because they contain long chains of fatty acids that are 
+covalently linked to amino acid residues throughout the 
+proteolipid molecule. In contrast, lipoproteins are non­
+covalent complexes of proteins with lipids and often 
+serve as soluble carriers of the lipid moiety in the blood.
+Many mutations of PLP are known in humans as 
+well as in other mammals, eg, the jimpy mouse. One 
+example is Pelizaeus-Merzbacher disease, a heterogene­
+ous X-linked disease in humans. Almost all PLP muta­
+tions occur in a membrane-spanning domain of the 
+molecule. Mutant animals have reduced amounts of 
+(mutated) PLP, hypomyelination, and degeneration and 
+death of oligodendrocytes. These observations suggest 
+that PLP is involved in the compaction of myelin.
+A
+Box 7–3  Defects in Myelin Proteins Disrupt Conduction of Nerve Signals (continued)

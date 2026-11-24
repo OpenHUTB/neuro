@@ -1,0 +1,72 @@
+1256    Part VII / Development and the Emergence of Behavior
+Figure 50–18  Regenerated retinal ganglion axons in the 
+optic nerve can form functional synapses. (Adapted, with 
+permission, from Keirstead et al. 1989. Copyright © 1989 
+AAAS.)
+A. A segment of optic nerve in an adult rat was removed, and 
+a segment of sciatic nerve was grafted in its place. The other 
+end of the sciatic nerve was attached to the superior collicu­
+lus. Some retinal ganglion cell axons regenerated through the 
+sciatic nerve and entered the superior colliculus.
+B. Once the axons of the retinal ganglion neurons had regen­
+erated, recordings were made from the superior colliculus. 
+Flashes of light delivered to the eye elicited action potentials 
+in collicular neurons, demonstrating that at least some regen­
+erated axons had formed functional synapses.
+would be of little use if these axons were unable to 
+form functional synapses with their target cells. The 
+same fundamental questions asked about axon regen­
+eration in adults therefore apply to synaptogenesis: 
+Can it happen, and if not, why not?
+It has been difficult to address these questions 
+because axonal regeneration following experimentally 
+induced injury is usually so poor that the axons never 
+reach appropriate target fields. However, several of the 
+studies discussed earlier in this chapter offer hope that 
+synapse formation is possible within the dense adult 
+neuropil. In fact, axon branches that regenerate follow­
+ing injury can form synapses on nearby targets. For 
+example, Aguayo and his colleagues found that retinal 
+axons were able to regrow into the superior colliculus 
+when they were channeled through a peripheral nerve 
+that had been grafted into the optic nerve (Figure 
+50–18A). Remarkably, some collicular neurons fired 
+action potentials when the eye was illuminated, show­
+ing that functional synaptic connections had been 
+reestablished (Figure 50–18B). More recent studies have 
+promoted regeneration of severed axons by enhancing 
+their intrinsic growth programs, as described above, 
+and observed some restoration of function.
+Likewise, neurons that arise endogenously or 
+are implanted by investigators can form and receive 
+synapses. Thus, there is reason to believe that if injured 
+axons can be induced to regenerate, or new neurons 
+supplied to replace lost ones, they will wire up in ways 
+that help restore lost functions and behaviors.
+Highlights
+  1.  When axons are transected, the distal segment 
+degenerates, a process called Wallerian degen­
+eration. The proximal segment and cell body also 
+undergo changes, as do the injured neuron’s syn­
+aptic inputs and targets.
+  2.  It was long thought that Wallerian degeneration 
+was a passive and inevitable consequence of the 
+distal segment being deprived of sustenance 
+from the cell body, but it is not known to be an 
+active, regulated process. Genes called NMNAT 
+and SARM1 are key components of a core sign­
+aling pathway that controls the process. Inter­
+vention in the pathway can slow or even halt 
+degeneration.
+  3.  Axons can regenerate and form new synapses 
+following injury, but in mammals, regeneration is 
+far more widespread and effective in peripheral 
+axons than in central axons.
+Stimulation
+Graft
+A
+B
+Superior
+colliculus
+Optic nerve
+(removed)

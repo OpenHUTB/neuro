@@ -1,0 +1,100 @@
+Chapter 41 / The Hypothalamus: Autonomic, Hormonal, and Behavioral Control of Survival     1023
+Bladder Control
+The micturition reflex is an example of a physiologi­
+cal cycle resulting from coordination between sympa­
+thetic and parasympathetic systems. In this cycle, the 
+bladder is emptied by the parasympathetic pathway, 
+which contracts the bladder and relaxes the urethra. 
+The sympathetic system allows the bladder to fill by 
+stimulating the urethra and inhibiting the parasym­
+pathetic pathway, thus inhibiting the reflex for blad­
+der emptying. The sensory feedback required for this 
+behavior is integrated with the motor outflow at both 
+spinal and supraspinal levels (Figure 41–8).
+Spinal components of the reflex are most influen­
+tial during the storage phase of the micturition cycle, 
+when sympathetic and somatic motor effects predomi­
+nate. When the bladder is full, its distension triggers 
+a sensory signal sufficient to activate the pontine mic­
+turition center (PMC). Descending signals from the 
+PMC then increase parasympathetic outflow. Somatic 
+control of the external urinary sphincter, which con­
+sists of striated muscle, contributes to both phases 
+of the micturition cycle and is a voluntary behavior 
+that originates through forebrain mechanisms (Figure 
+41–8). Patients with spinal cord injuries at the cervi­
+cal or thoracic levels retain the reflex but not voluntary 
+control of urination, because the connections between 
+the bladder and the pons are severed.
+Blood Pressure Regulation
+The baroreceptor reflex is one of the simplest mecha­
+nisms for regulating blood pressure and further illus­
+trates coordinated homeostatic control by antagonist 
+sympathetic and parasympathetic pathways. It pre­
+vents orthostatic hypotension and fainting by com­
+pensating for rapid hydrostatic effects produced by 
+changes in posture. When a recumbent person stands 
+up, the sudden elevation of the head above the heart 
+causes a transient decrease of cerebral blood pressure 
+that is rapidly sensed by baroreceptors in the carotid 
+sinus in the neck (Figure 41–9). Other important pres­
+sure sensors are located in the aortic arch and in the 
+pulmonary circulation.
+When neurons in the ventrolateral medulla detect 
+the decrease in afferent baroreceptor activity produced 
+by low blood pressure, they produce a reflexive sup­
+pression of parasympathetic activity to the heart and 
+stimulation of sympathetic activity to the heart and vas­
+cular system. These changes in autonomic tone restore 
+blood pressure by increasing heart rate, the strength 
+of cardiac contractions, and the overall vascular resist­
+ance to blood flow through arterial vasoconstriction.
+Under the converse condition of elevated arte­
+rial pressure, the increase in baroreceptor activity 
+enhances parasympathetic inhibition of the heart and 
+decreases sympathetic stimulation of cardiac function 
+and vascular resistance. In general, the parasympa­
+thetic component of the baroreceptor reflex has a more 
+rapid onset and is briefer than the sympathetic compo­
+nent. Consequently, parasympathetic activity is criti­
+cal for the rapid response of baroreceptor reflexes but 
+less important than sympathetic activity for long-term 
+blood pressure regulation.
+Visceral Sensory Information Is Relayed to the 
+Brain Stem and Higher Brain Structures
+Visceral sensory information reaches the brain mainly 
+through two cranial nerves (IX and X), which end in 
+caudal segments of the nucleus of the solitary tract 
+(NTS), and through the abdominal splanchnic nerves, 
+which end in the spinal cord (Chapter 40). The splanch­
+nic information is transmitted to the brain through the 
+spinothalamic tract (Chapter 4), which branches out 
+along the way and also sends afferents to the NTS and 
+lateral parabrachial nucleus.
+The NTS relays sensory information in two differ­
+ent directions. First, it projects to networks in the brain 
+stem and spinal cord that control and coordinate auto­
+nomic reflexes (as we saw for the baroreceptor reflex). 
+In this way, visceral sensory signals relayed through 
+the NTS regulate vagal motor control of the heart and 
+gastrointestinal tract directly. Some neurons in the 
+NTS project to neurons in the ventrolateral medullary 
+reticular formation that control blood pressure by dif­
+ferentially regulating blood flow in particular vascular 
+beds (Figure 41–9). Second, the NTS sends ascending 
+projections to the forebrain, relaying visceral informa­
+tion to higher structures (Figure 41–10A). These higher 
+structures, including the hypothalamus, use this infor­
+mation to coordinate autonomic, neuroendocrine, and 
+behavioral responses.
+Visceral sensory information is relayed from 
+the NTS to the forebrain via direct and indirect pro­
+jections (Figure 41–10A). The major indirect path­
+way involves the lateral parabrachial nucleus, which 
+receives afferents from the NTS and sends efferents 
+to higher structures, including the amygdala, hypo­
+thalamus, bed nucleus of the stria terminalis, insular 
+cortex, and infralimbic/prelimbic cortex. The direct 
+projections from the NTS target many of these same 
+forebrain sites. The rostral NTS is an important part 
+of the afferent taste pathway (Chapter 29). Information 

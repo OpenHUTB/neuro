@@ -1,0 +1,104 @@
+506    Part IV / Perception
+are small and visuotopic maps are precisely organ­
+ized (see the next section for the definition of receptive 
+field). At higher levels, however, the receptive fields 
+become larger, the maps less precise, and visuotopic 
+organization is therefore a less reliable basis to deline­
+ate the boundaries of an area.
+Another means to differentiate one area from 
+another, as shown by experiments in monkeys, 
+depends upon the distinctive functional properties 
+exhibited by the neurons in each area. The clearest 
+example of this is an area in the dorsal pathway, the 
+middle temporal area (MT or V5), which contains neu­
+rons with a strong selectivity for the direction of move­
+ment across their receptive fields. Consistent with the 
+idea that the middle temporal area is involved in the 
+analysis of motion, lesions of this area produce deficits 
+in the ability to track moving objects.
+A classical view of the organization of visual corti­
+cal areas is a hierarchical one, where the areas at the 
+bottom of the hierarchy, such as V1 and V2, represent 
+the visual primitives of orientation, direction of move­
+ment, depth, and color. In this view, the top of the 
+ventral pathway’s hierarchy would represent whole 
+objects, with the areas in between representing inter­
+mediate level vision. This idea of “complexification” 
+along the hierarchy suggests a mapping between the 
+levels of visual perception and stages in the sequence 
+of cortical areas. But more recent findings indicate a 
+more complex story, where even the primary visual 
+cortex plays a role in intermediate-level vision, and 
+neurons in the higher areas may process informa­
+tion on components of objects. Moreover, as shown in 
+Figure 21–7, one also has to take into account the fact 
+that there is a powerful reverse flow of information, 
+or feedback, from the “higher” to the “lower” cortical 
+areas. As will be described in Chapter 23, this reverse 
+direction of information contains higher order “top-
+down” cognitive influences including attention, object 
+expectation, perceptual task, perceptual learning, and 
+efference copy. Top-down influences may play a role in 
+scene segmentation, object relationships, and percep­
+tion of object details, as well as object recognition itself.
+The Receptive Fields of Neurons at Successive 
+Relays in the Visual Pathway Provide Clues to 
+How the Brain Analyzes Visual Form
+In 1906, Charles Sherrington coined the term receptive 
+field in his analysis of the scratch withdrawal reflex: 
+“The whole collection of points of skin surface from 
+which the scratch-reflex can be elicited is termed the 
+receptive field of that reflex.” When it became possible 
+to record from single neurons in the eye, H. Keffer 
+Hartline applied the concept of the receptive field in 
+his study of the retina of the horseshoe crab, Limulus: 
+“The region of the retina which must be illuminated 
+in order to obtain a response in any given fiber . . . is 
+termed the receptive field of that fiber.” In the visual 
+system, a neuron’s receptive field represents a small 
+window on the visual field (Figure 21–8).
+But responses to only one spot of light yielded a 
+limited understanding of a cell’s receptive field. Using 
+two small spots of light, both Hartline and Stephen 
+Kuffler, who studied the mammalian retina, found an 
+inhibitory surround or lateral inhibitory region in the 
+receptive field. In 1953, Kuffler observed that “not only 
+the areas from which responses can actually be set up 
+by retinal illumination may be included in a definition 
+of the receptive field but also all areas which show a 
+functional connection, by an inhibitory or excitatory 
+effect on a ganglion cell.” Kuffler thus demonstrated 
+that the receptive fields of retinal ganglion cells have 
+functionally distinct subareas. These receptive fields 
+have a center-surround organization and fall into one 
+of two categories: on-center and off-center. Later work 
+demonstrated that neurons in the LGN have similar 
+receptive fields.
+The on-center cells fire when a spot of light is turned 
+on within a circular central region. Off-center cells fire 
+when a spot of light in the center of their receptive field 
+is turned off. The surrounding annular region has the 
+opposite sign. For on-center cells, a light stimulus any­
+where in the annulus surrounding the center produces 
+a response when the light is turned off, a response 
+termed on-center, off-surround. The center and surround 
+areas are mutually inhibitory (Figure 21–9). When both 
+center and surround are illuminated with diffuse light, 
+there is little or no response. Conversely, a light–dark 
+boundary across the receptive field produces a brisk 
+response. Because these neurons are most sensitive to 
+borders and contours—to differences in illumination 
+as opposed to uniform surfaces—they encode informa­
+tion about contrast in the visual field.
+The size on the retina of a receptive field varies 
+both according to the field’s eccentricity—its posi­
+tion relative to the fovea, the central part of the retina 
+where visual acuity is highest—and the position of 
+neurons along the visual pathway. Receptive fields 
+with the same eccentricity are relatively small at early 
+levels in visual processing and become progressively 
+larger at later levels. The size of the receptive field 
+is expressed in terms of degrees of visual angle; the 
+entire visual field covers nearly 180° (Figure 21–10A). 
+In early relays of visual processing, the receptive 
+fields near the fovea are the smallest. The receptive 

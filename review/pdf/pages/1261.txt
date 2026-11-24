@@ -1,0 +1,52 @@
+1216    Part VII / Development and the Emergence of Behavior
+A  Normal
+B  Deprived: open eye labeled (white)
+C  Deprived: closed eye labeled
+Figure 49–4  Visual deprivation of one eye during a critical period 
+of development reduces the width of the ocular dominance col­
+umns for that eye. (Scale bars = 1 mm) (Adapted, with permission, 
+from Hubel, Wiesel, and LeVay 1977.)
+A. A tangential section through area 17 of the right hemisphere of a 
+normal adult monkey, 10 days after one eye was injected with a 
+radiolabeled amino acid. Radioactivity is localized in stripes (white) 
+in layer IVC of the visual cortex, indicating sites of termination of the 
+axons from the lateral geniculate nucleus that carry input from the 
+injected eye. The alternating unlabeled (dark) stripes indicate sites 
+of termination of the axons carrying signals from the uninjected eye. 
+Labeled and unlabeled stripes are of equal width.
+B. A comparable section through the visual cortex of an 18-month-
+old monkey whose right eye had been surgically closed at 2 weeks 
+of age. Label was injected into the left (open) eye. The wider (white) 
+stripes are the labeled terminals of afferent axons carrying signals 
+from the open eye; the narrow (dark) stripes are terminals of axons 
+with input from the closed eye.
+C. A section comparable to that in part B from an 18-month-old animal 
+whose right eye had been shut at 2 weeks. Label was injected into 
+the closed eye, giving rise to narrow (white) stripes of labeled axon 
+terminals and wide (dark) stripes of unlabeled terminals.
+differences in the proportion of inputs from each eye 
+that converge on common target cells at birth. If by 
+chance the fibers conveying input from one eye are 
+initially more numerous in one local region of cortex, 
+those axons may have an advantage, leading to further 
+segregation.
+How might this occur? An attractive idea, based on 
+a theory first proposed in the 1940s by Donald Hebb, is 
+that synaptic connections are strengthened when pre- 
+and postsynaptic elements are active together. In the 
+case of binocular interactions, neighboring axons from 
+the same eye tend to fire in synchrony because they are 
+activated by the same visual stimulus at any instant. 
+The synchronization of their firing means that they 
+cooperate in the depolarization and excitation of a tar­
+get cell. This cooperative action maintains the viability 
+of those synaptic contacts at the expense of the nonco­
+operating synapses.
+Cooperative activity could also promote branch­
+ing of axons and thus create the opportunity for the 
+formation of additional synaptic connections with cells 
+in the target region. At the same time, the strengthen­
+ing of synaptic contacts made by the axons of one eye 
+will impede the growth of synaptic inputs from the 
+opposite eye. In this sense, fibers from the two eyes 
+may be said to compete for a target cell. Together, 

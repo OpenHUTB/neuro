@@ -1,0 +1,356 @@
+{
+ "unit_id": "ch13_s003_ss002",
+ "entries": [
+  {
+   "en": "% 阿尔茨海默病 -amino-3-hydroxy-5- methyl-4-isoxazolepropionic acid (AMPA)",
+   "zh": "-氨基-3-羟基-5-甲基-4-异恶唑丙酸 (AMPA)",
+   "abbrev": [
+    "AMPA"
+   ],
+   "source_line": 67
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "hyperpolarization-activated cyclic nucleotide-gated channel (HCN)",
+   "zh": "超极化激活环核苷酸门控阳离子通道",
+   "abbrev": [
+    "HCN"
+   ],
+   "source_line": 3169
+  },
+  {
+   "en": "metabotropic glutamate receptor (mGluR)",
+   "zh": "代谢型谷氨酸受体",
+   "abbrev": [
+    "mGluR"
+   ],
+   "source_line": 4343
+  },
+  {
+   "en": "RNA-binding protein",
+   "zh": "核糖核酸结合蛋白",
+   "abbrev": [],
+   "source_line": 6196
+  },
+  {
+   "en": "% ？ Staufen",
+   "zh": "双链核糖核酸结合蛋白",
+   "abbrev": [],
+   "source_line": 6764
+  },
+  {
+   "en": "transmembrane AMPA receptor regulatory proteins (TARP)",
+   "zh": "跨膜AMPA受体调控蛋白",
+   "abbrev": [
+    "TARP"
+   ],
+   "source_line": 7353
+  },
+  {
+   "en": "type 5 metabotropic glutamate receptor (mGluR5)",
+   "zh": "代谢5型谷氨酸受体",
+   "abbrev": [
+    "mGluR5"
+   ],
+   "source_line": 7467
+  },
+  {
+   "en": "cyclic nucleotide–gated channel",
+   "zh": "环核苷酸门控离子通道",
+   "abbrev": [],
+   "source_line": 1578
+  },
+  {
+   "en": "genetically encoded voltage indicators (GEVIs)",
+   "zh": "基因编码的电压指示剂",
+   "abbrev": [
+    "GEVIs"
+   ],
+   "source_line": 2643
+  },
+  {
+   "en": "pentameric ligand-gated ion channels (pLGIC)",
+   "zh": "五聚体配体门控离子通道",
+   "abbrev": [
+    "pLGIC"
+   ],
+   "source_line": 5293
+  },
+  {
+   "en": "PIWI-interacting RNA (piRNA)",
+   "zh": "与Piwi蛋白相作用的核糖核酸",
+   "abbrev": [
+    "piRNA"
+   ],
+   "source_line": 5476
+  },
+  {
+   "en": "complementary DNA (cDNA)",
+   "zh": "互补脱氧核糖核酸",
+   "abbrev": [
+    "cDNA"
+   ],
+   "source_line": 1358
+  },
+  {
+   "en": "cytoplasmic polyadenylation element binding protein (CPEB)",
+   "zh": "胞质聚腺苷酸化元件结合蛋白",
+   "abbrev": [
+    "CPEB"
+   ],
+   "source_line": 1602
+  },
+  {
+   "en": "DeoxyriboNucleic Acid (DNA)",
+   "zh": "脱氧核糖核酸",
+   "abbrev": [
+    "DNA"
+   ],
+   "source_line": 1758
+  },
+  {
+   "en": "Mas-related G protein-coupled receptor (Mrgpr)",
+   "zh": "Mas相关三磷酸鸟苷结合蛋白偶联受体",
+   "abbrev": [
+    "Mrgpr"
+   ],
+   "source_line": 4146
+  },
+  {
+   "en": "MECP2 duplication syndrome (MDS)",
+   "zh": "甲基-CpG结合蛋白重复综合症",
+   "abbrev": [
+    "MDS"
+   ],
+   "source_line": 4192
+  },
+  {
+   "en": "messenger Ribonucleic Acid (mRNA)",
+   "zh": "信使核糖核酸",
+   "abbrev": [
+    "mRNA"
+   ],
+   "source_line": 4334
+  },
+  {
+   "en": "methyl-CpG-binding protein-2 (MECP2)",
+   "zh": "甲基-CpG结合蛋白",
+   "abbrev": [
+    "MECP2"
+   ],
+   "source_line": 4352
+  },
+  {
+   "en": "N-Methyl-D-Aspartate (NMDA)",
+   "zh": "N-甲基-D-天冬氨酸 (NMDA)",
+   "abbrev": [
+    "NMDA"
+   ],
+   "source_line": 4886
+  },
+  {
+   "en": "Poly A binding protein",
+   "zh": "多聚腺苷酸结合蛋白",
+   "abbrev": [],
+   "source_line": 5576
+  },
+  {
+   "en": "% TMC1和TMC2主要定位在耳蜗的毛细胞的立体纤毛的顶端，参与机械转导过程。 transmembrane channel-like proteins 1 and 2 (TMC1/2)",
+   "zh": "跨膜离子通道样蛋白1/2",
+   "abbrev": [
+    "TMC1/2"
+   ],
+   "source_line": 7357
+  },
+  {
+   "en": "TWIK—Related K+ Channel 1 (TREK-1)",
+   "zh": "弱内向整流相关的钾离子通道 1",
+   "abbrev": [
+    "TREK-1"
+   ],
+   "source_line": 7458
+  },
+  {
+   "en": "a disintegrin and metalloproteinase (ADAM)",
+   "zh": "一种去整合蛋白和金属蛋白酶",
+   "abbrev": [
+    "ADAM"
+   ],
+   "source_line": 79
+  },
+  {
+   "en": "Ataxin-1 (ATXN1)",
+   "zh": "共济失调蛋白-1",
+   "abbrev": [
+    "ATXN1"
+   ],
+   "source_line": 624
+  },
+  {
+   "en": "Eric Gouaux",
+   "zh": "埃里克古奥",
+   "abbrev": [],
+   "source_line": 2186
+  },
+  {
+   "en": "glutamatergic neurons",
+   "zh": "谷氨酸能神经元",
+   "abbrev": [],
+   "source_line": 2768
+  },
+  {
+   "en": "glutamine synthetase (GS)",
+   "zh": "谷氨酰胺合成酶",
+   "abbrev": [
+    "GS"
+   ],
+   "source_line": 2774
+  },
+  {
+   "en": "hnRNP (heterogeneous nuclear ribonucleoprotein)",
+   "zh": "异构核糖核蛋白颗粒",
+   "abbrev": [],
+   "source_line": 3082
+  },
+  {
+   "en": "homeodomain protein",
+   "zh": "同源异型结构域蛋白",
+   "abbrev": [],
+   "source_line": 3091
+  },
+  {
+   "en": "KCNJ",
+   "zh": "钾内向整流通道亚家族 J 成员",
+   "abbrev": [],
+   "source_line": 3678
+  },
+  {
+   "en": "llarge conductance voltage-and calcium-activated K+ (BK channels)",
+   "zh": "大电导钙激活钾离子通道",
+   "abbrev": [
+    "BK channels"
+   ],
+   "source_line": 3768
+  },
+  {
+   "en": "likely gene disrupting (LGD)",
+   "zh": "可能的基因破坏",
+   "abbrev": [
+    "LGD"
+   ],
+   "source_line": 3930
+  },
+  {
+   "en": "long noncoding RNA (lncRNA)",
+   "zh": "长链非编码核糖核酸",
+   "abbrev": [
+    "lncRNA"
+   ],
+   "source_line": 3978
+  },
+  {
+   "en": "mammalian target of rapamycin complex 1 (mTORC1)",
+   "zh": "哺乳动物雷帕霉素靶蛋白复合体1",
+   "abbrev": [
+    "mTORC1"
+   ],
+   "source_line": 4089
+  },
+  {
+   "en": "muscle-specific trk-related receptor with a kringle domain(MuSK)",
+   "zh": "跨膜受体蛋白酪氨酸激酶",
+   "abbrev": [
+    "MuSK"
+   ],
+   "source_line": 4550
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "nicotinamide mononucleotide adenyltransferase 1 (NMNAT1)",
+   "zh": "烟酰胺单核苷酸腺嘌呤转移酶1",
+   "abbrev": [
+    "NMNAT1"
+   ],
+   "source_line": 4769
+  },
+  {
+   "en": "Non-coding RNA (ncRNA)",
+   "zh": "非编码核糖核酸",
+   "abbrev": [
+    "ncRNA"
+   ],
+   "source_line": 4814
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

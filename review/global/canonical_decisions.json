@@ -1,0 +1,529 @@
+[
+ {
+  "en": "5-hydroxytryptamine",
+  "canonical_zh": "5-羟色胺",
+  "variants": {
+   "5-羟色胺": 1,
+   "5-羟色胺（5-HT）": 1
+  },
+  "aliases_to_replace": [
+   "5-羟色胺（5-HT）"
+  ],
+  "basis": "majority",
+  "affected_units": [
+   "ch00_g001",
+   "ch04_s003"
+  ]
+ },
+ {
+  "en": "7q11 23",
+  "canonical_zh": "第7号染色体1区1带2亚带3次亚带",
+  "variants": {
+   "第7号染色体长臂1区1带2亚带3次亚带": 1,
+   "第7号染色体1区1带2亚带3次亚带": 1
+  },
+  "aliases_to_replace": [
+   "第7号染色体长臂1区1带2亚带3次亚带"
+  ],
+  "basis": "glossary",
+  "affected_units": [
+   "ch00_g001",
+   "ch02_s006_ss002"
+  ]
+ },
+ {
+  "en": "autism spectrum disorder",
+  "canonical_zh": "孤独症谱系障碍",
+  "variants": {
+   "孤独症谱系障碍": 3,
+   "孤独症谱系障碍（ASD）": 1
+  },
+  "aliases_to_replace": [
+   "孤独症谱系障碍（ASD）"
+  ],
+  "basis": "glossary",
+  "affected_units": [
+   "ch02_s006_ss002",
+   "ch02_s007",
+   "ch02_s007_ss001",
+   "ch02_s007_ss002"
+  ]
+ },
+ {
+  "en": "blood oxygen level dependent",
+  "canonical_zh": "血氧水平依赖",
+  "variants": {
+   "血氧水平依赖": 7,
+   "血氧水平依赖（BOLD）": 1
+  },
+  "aliases_to_replace": [
+   "血氧水平依赖（BOLD）"
+  ],
+  "basis": "majority",
+  "affected_units": [
+   "ch06_s001",
+   "ch06_s001_ss002",
+   "ch06_s002",
+   "ch06_s002_ss002",
+   "ch06_s002_ss004",
+   "ch06_s003_ss001",
+   "ch06_s003_ss002",
+   "ch06_s005"
+  ]
+ },
+ {
+  "en": "blood oxygen level-dependent",
+  "canonical_zh": "血氧水平依赖（BOLD）",
+  "variants": {
+   "血氧水平依赖（BOLD）": 1,
+   "血氧水平依赖": 1
+  },
+  "aliases_to_replace": [
+   "血氧水平依赖"
+  ],
+  "basis": "majority",
+  "affected_units": [
+   "ch06_s004",
+   "ch06_s006"
+  ]
+ },
+ {
+  "en": "charles sherrington",
+  "canonical_zh": "查尔斯·谢灵顿",
+  "variants": {
+   "查尔斯·谢灵顿": 1,
+   "谢林顿": 1
+  },
+  "aliases_to_replace": [
+   "谢林顿"
+  ],
+  "basis": "majority",
+  "affected_units": [
+   "ch01_s001",
+   "ch03_s003_ss002"
+  ]
+ },
+ {
+  "en": "conductive component",
+  "canonical_zh": "传导组件",
+  "variants": {
+   "传导组件": 1,
+   "导电成分": 1
+  },
+  "aliases_to_replace": [
+   "导电成分"
+  ],
+  "basis": "majority",
+  "affected_units": [
+   "ch03_s003",
+   "ch03_s004"
+  ]
+ },
+ {
+  "en": "connectional specificity",
+  "canonical_zh": "连接特异性",
+  "variants": {
+   "突触连接特异性": 1,
+   "连接特异性": 1
+  },
+  "aliases_to_replace": [
+   "突触连接特异性"
+  ],
+  "basis": "glossary",
+  "affected_units": [
+   "ch01_pre",
+   "ch03_s001_ss001"
+  ]
+ },
+ {
+  "en": "copy number variation",
+  "canonical_zh": "拷贝数变异",
+  "variants": {
+   "拷贝数变异": 3,
+   "拷贝数变异（CNV）": 1
+  },
+  "aliases_to_replace": [
+   "拷贝数变异（CNV）"
+  ],
+  "basis": "glossary",
+  "affected_units": [
+   "ch02_s006_ss002",
+   "ch02_s007_ss001",
+   "ch02_s007_ss002",
+   "ch02_s010"
+  ]
+ },
+ {
+  "en": "echo planar imaging",
+  "canonical_zh": "平面回波成像",
+  "variants": {
+   "平面回波成像": 2,
+   "平面回波成像（EPI）": 1
+  },
+  "aliases_to_replace": [
+   "平面回波成像（EPI）"
+  ],
+  "basis": "glossary",
+  "affected_units": [
+   "ch06_s001_ss001",
+   "ch06_s001_ss002",
+   "ch06_s002_ss001"
+  ]
+ },
+ {
+  "en": "firing rate",
+  "canonical_zh": "激活率",
+  "variants": {
+   "激活率": 3,
+   "放电率": 1,
+   "激活率（放电率）": 1
+  },
+  "aliases_to_replace": [
+   "放电率",
+   "激活率（放电率）"
+  ],
+  "basis": "glossary",
+  "affected_units": [
+   "ch03_s005",
+   "ch05_s001_ss002",
+   "ch05_s001_ss003",
+   "ch05_s002_ss003",
+   "ch05_s003_ss001"
+  ]
+ },
+ {
+  "en": "fmri",
+  "canonical_zh": "（未使用英文缩写，正文一律中文全称）",
+  "variants": {
+   "（未使用英文缩写，正文一律中文全称）": 1,
+   "fMRI（本节未使用缩写，统一中文全称）": 1
+  },
+  "aliases_to_replace": [
+   "fMRI（本节未使用缩写，统一中文全称）"
+  ],
+  "basis": "majority",
+  "affected_units": [
+   "ch06_s003_ss001",
+   "ch06_s006"
+  ]
+ },
+ {
+  "en": "fragile x mental retardation protein",
+  "canonical_zh": "脆性X智力迟钝蛋白",
+  "variants": {
+   "脆性X智力迟钝蛋白（FMRP）": 1,
+   "脆性X智力迟钝蛋白": 1
+  },
+  "aliases_to_replace": [
+   "脆性X智力迟钝蛋白（FMRP）"
+  ],
+  "basis": "glossary",
+  "affected_units": [
+   "ch02_s006_ss002",
+   "ch02_s007_ss001"
+  ]
+ },
+ {
+  "en": "functional magnetic resonance imaging",
+  "canonical_zh": "功能性核磁共振成像",
+  "variants": {
+   "功能性核磁共振成像": 15,
+   "功能性核磁共振成像（fMRI）": 2
+  },
+  "aliases_to_replace": [
+   "功能性核磁共振成像（fMRI）"
+  ],
+  "basis": "glossary",
+  "affected_units": [
+   "ch01_s003",
+   "ch06_pre",
+   "ch06_s001",
+   "ch06_s001_ss001",
+   "ch06_s001_ss002",
+   "ch06_s002",
+   "ch06_s002_ss001",
+   "ch06_s002_ss002",
+   "ch06_s002_ss003",
+   "ch06_s002_ss004",
+   "ch06_s003",
+   "ch06_s003_ss001",
+   "ch06_s003_ss002",
+   "ch06_s003_ss003",
+   "ch06_s004",
+   "ch06_s005",
+   "ch06_s006"
+  ]
+ },
+ {
+  "en": "glial cell",
+  "canonical_zh": "胶质细胞",
+  "variants": {
+   "神经胶质细胞": 2,
+   "胶质细胞": 2,
+   "胶质细胞（神经胶质细胞）": 1
+  },
+  "aliases_to_replace": [
+   "神经胶质细胞",
+   "胶质细胞（神经胶质细胞）"
+  ],
+  "basis": "glossary",
+  "affected_units": [
+   "ch03_pre",
+   "ch03_s001",
+   "ch03_s001_ss002",
+   "ch03_s007",
+   "ch06_s005"
+  ]
+ },
+ {
+  "en": "hemodynamic response",
+  "canonical_zh": "血流动力学响应",
+  "variants": {
+   "血流动力学响应": 1,
+   "血流动力学响应（速度慢）": 1
+  },
+  "aliases_to_replace": [
+   "血流动力学响应（速度慢）"
+  ],
+  "basis": "majority",
+  "affected_units": [
+   "ch06_s002_ss002",
+   "ch06_s005"
+  ]
+ },
+ {
+  "en": "henry molaison",
+  "canonical_zh": "亨利·莫莱森",
+  "variants": {
+   "亨利·莫莱森": 1,
+   "人名体例：亨利$\\cdot$莫莱森（\\textit 包裹，间隔号用 $\\cdot$）": 1
+  },
+  "aliases_to_replace": [
+   "人名体例：亨利$\\cdot$莫莱森（\\textit 包裹，间隔号用 $\\cdot$）"
+  ],
+  "basis": "majority",
+  "affected_units": [
+   "ch04_s008",
+   "ch06_s003_ss002"
+  ]
+ },
+ {
+  "en": "initial segment",
+  "canonical_zh": "起始段",
+  "variants": {
+   "起始段": 1,
+   "轴突起始段": 1
+  },
+  "aliases_to_replace": [
+   "轴突起始段"
+  ],
+  "basis": "glossary",
+  "affected_units": [
+   "ch03_s001_ss001",
+   "ch03_s003_ss001"
+  ]
+ },
+ {
+  "en": "italicized proper terms",
+  "canonical_zh": "专有名词用 \\textit{} 包裹",
+  "variants": {
+   "专有名词用 \\textit{} 包裹": 1,
+   "专有名词用 \\textit{} 包裹（脑区、细胞类型）": 1
+  },
+  "aliases_to_replace": [
+   "专有名词用 \\textit{} 包裹（脑区、细胞类型）"
+  ],
+  "basis": "majority",
+  "affected_units": [
+   "ch01_pre",
+   "ch05_s002_ss001"
+  ]
+ },
+ {
+  "en": "messenger rna",
+  "canonical_zh": "信使核糖核酸",
+  "variants": {
+   "信使核糖核酸": 2,
+   "信使核糖核酸（mRNA）": 1
+  },
+  "aliases_to_replace": [
+   "信使核糖核酸（mRNA）"
+  ],
+  "basis": "majority",
+  "affected_units": [
+   "ch02_s002",
+   "ch02_s010",
+   "ch03_s001_ss001"
+  ]
+ },
+ {
+  "en": "nerve cell neuron",
+  "canonical_zh": "神经细胞 / 神经元",
+  "variants": {
+   "神经细胞 / 神经元": 1,
+   "神经细胞与神经元并用": 1
+  },
+  "aliases_to_replace": [
+   "神经细胞与神经元并用"
+  ],
+  "basis": "majority",
+  "affected_units": [
+   "ch03_pre",
+   "ch03_s004"
+  ]
+ },
+ {
+  "en": "node of ranvier",
+  "canonical_zh": "郎飞结",
+  "variants": {
+   "郎飞结": 3,
+   "朗飞节点": 1
+  },
+  "aliases_to_replace": [
+   "朗飞节点"
+  ],
+  "basis": "glossary",
+  "affected_units": [
+   "ch03_s001_ss001",
+   "ch03_s003_ss001",
+   "ch03_s003_ss003",
+   "ch03_s003_ss005"
+  ]
+ },
+ {
+  "en": "one sentence per line",
+  "canonical_zh": "每句一行、术语表登记",
+  "variants": {
+   "每句一行、术语表登记": 1,
+   "每句一行、标题独立成行": 1,
+   "每句一行排版": 1
+  },
+  "aliases_to_replace": [
+   "每句一行、标题独立成行",
+   "每句一行排版"
+  ],
+  "basis": "majority",
+  "affected_units": [
+   "ch03_pre",
+   "ch05_s001",
+   "ch05_s001_ss001"
+  ]
+ },
+ {
+  "en": "personality traits",
+  "canonical_zh": "性格特征",
+  "variants": {
+   "性格特征": 1,
+   "人格特质": 1
+  },
+  "aliases_to_replace": [
+   "人格特质"
+  ],
+  "basis": "majority",
+  "affected_units": [
+   "ch02_s001",
+   "ch02_s008"
+  ]
+ },
+ {
+  "en": "primary somatosensory cortex",
+  "canonical_zh": "初级体感皮层",
+  "variants": {
+   "初级躯体感觉皮层": 3,
+   "初级体感皮层": 1
+  },
+  "aliases_to_replace": [
+   "初级躯体感觉皮层"
+  ],
+  "basis": "glossary",
+  "affected_units": [
+   "ch01_s002",
+   "ch01_s003",
+   "ch04_s002_ss002",
+   "ch04_s004"
+  ]
+ },
+ {
+  "en": "sensory modality",
+  "canonical_zh": "感觉模态",
+  "variants": {
+   "感觉模态": 3,
+   "感觉模态（模式/方式）": 1
+  },
+  "aliases_to_replace": [
+   "感觉模态（模式/方式）"
+  ],
+  "basis": "glossary",
+  "affected_units": [
+   "ch04_pre",
+   "ch04_s002",
+   "ch04_s003",
+   "ch04_s008_ss001"
+  ]
+ },
+ {
+  "en": "somatosensory system",
+  "canonical_zh": "躯体感觉系统",
+  "variants": {
+   "躯体感觉系统": 1,
+   "体感系统": 1
+  },
+  "aliases_to_replace": [
+   "体感系统"
+  ],
+  "basis": "majority",
+  "affected_units": [
+   "ch04_pre",
+   "ch04_s002"
+  ]
+ },
+ {
+  "en": "stretch receptor",
+  "canonical_zh": "牵张感受器",
+  "variants": {
+   "牵张感受器": 1,
+   "牵张受体": 1
+  },
+  "aliases_to_replace": [
+   "牵张受体"
+  ],
+  "basis": "majority",
+  "affected_units": [
+   "ch04_s001",
+   "ch04_s002_ss002"
+  ]
+ },
+ {
+  "en": "subiculum",
+  "canonical_zh": "海马下托",
+  "variants": {
+   "海马下托": 1,
+   "下托": 1
+  },
+  "aliases_to_replace": [
+   "下托"
+  ],
+  "basis": "glossary",
+  "affected_units": [
+   "ch04_s008_ss002",
+   "ch04_s008_ss003"
+  ]
+ },
+ {
+  "en": "visual cue",
+  "canonical_zh": "视觉提示",
+  "variants": {
+   "视觉提示": 2,
+   "视觉提示/线索": 1
+  },
+  "aliases_to_replace": [
+   "视觉提示/线索"
+  ],
+  "basis": "glossary",
+  "affected_units": [
+   "ch06_s003_ss002",
+   "ch06_s003_ss003",
+   "ch06_s005"
+  ]
+ }
+]

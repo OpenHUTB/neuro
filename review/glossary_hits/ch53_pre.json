@@ -1,0 +1,335 @@
+{
+ "unit_id": "ch53_pre",
+ "entries": [
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "Pavlovian conditioning",
+   "zh": "巴甫洛夫条件反射",
+   "abbrev": [],
+   "source_line": 5268
+  },
+  {
+   "en": "Alzheimer disease (AD)",
+   "zh": "阿尔茨海默病",
+   "abbrev": [
+    "AD"
+   ],
+   "source_line": 338
+  },
+  {
+   "en": "sporadic AD",
+   "zh": "散发性阿尔茨海默病",
+   "abbrev": [],
+   "source_line": 6728
+  },
+  {
+   "en": "threat conditioning",
+   "zh": "威胁条件反射",
+   "abbrev": [],
+   "source_line": 7195
+  },
+  {
+   "en": "Alois Alzheimer",
+   "zh": "阿尔茨海默",
+   "abbrev": [],
+   "source_line": 328
+  },
+  {
+   "en": "basal ganglia",
+   "zh": "基底神经节",
+   "abbrev": [],
+   "source_line": 720
+  },
+  {
+   "en": "Clive Waring",
+   "zh": "克里夫韦林",
+   "abbrev": [],
+   "source_line": 1298
+  },
+  {
+   "en": "lateral magnocellular nucleus of the anterior neostriatum (LMAN)",
+   "zh": "新纹状体前部大细胞核外侧部",
+   "abbrev": [
+    "LMAN"
+   ],
+   "source_line": 3813
+  },
+  {
+   "en": "Nonassociative learning",
+   "zh": "非联想学习",
+   "abbrev": [],
+   "source_line": 4802
+  },
+  {
+   "en": "William de Kooning",
+   "zh": "威廉德库宁",
+   "abbrev": [],
+   "source_line": 7843
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "associative learning",
+   "zh": "联想学习",
+   "abbrev": [],
+   "source_line": 621
+  },
+  {
+   "en": "conditioned response (CR)",
+   "zh": "条件反射",
+   "abbrev": [
+    "CR"
+   ],
+   "source_line": 1382
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "delay eyeblink conditioning",
+   "zh": "延迟性眨眼条件反射",
+   "abbrev": [],
+   "source_line": 1731
+  },
+  {
+   "en": "dorsomedial prefrontal cortex (DMPFC)",
+   "zh": "背内侧前额叶皮层",
+   "abbrev": [
+    "DMPFC"
+   ],
+   "source_line": 1897
+  },
+  {
+   "en": "dorsomedial striatum (DMS)",
+   "zh": "背内侧纹状体",
+   "abbrev": [
+    "DMS"
+   ],
+   "source_line": 1903
+  },
+  {
+   "en": "explicit memory",
+   "zh": "外显记忆",
+   "abbrev": [],
+   "source_line": 2249
+  },
+  {
+   "en": "eyelid conditioning",
+   "zh": "眼睑条件反射",
+   "abbrev": [],
+   "source_line": 2298
+  },
+  {
+   "en": "hippocampal formation",
+   "zh": "海马体结构",
+   "abbrev": [],
+   "source_line": 3076
+  },
+  {
+   "en": "instrumental conditioning",
+   "zh": "工具性条件反射",
+   "abbrev": [],
+   "source_line": 3408
+  },
+  {
+   "en": "Ivan Pavlov",
+   "zh": "伊万巴甫洛夫",
+   "abbrev": [],
+   "source_line": 3473
+  },
+  {
+   "en": "% A genetically identified type of mouse retinal ganglion cell called JAMB (J-RGC)3 JamB retinal ganglion cell (J-RGC)",
+   "zh": "JamB 视网膜神经节细胞",
+   "abbrev": [
+    "J-RGC",
+    "J-RGC"
+   ],
+   "source_line": 3493
+  },
+  {
+   "en": "magnocellular ganglion cell",
+   "zh": "大神经节细胞",
+   "abbrev": [],
+   "source_line": 4059
+  },
+  {
+   "en": "mammalian target of rapamycin (mTOR)",
+   "zh": "哺乳动物雷帕霉素靶蛋白",
+   "abbrev": [
+    "mTOR"
+   ],
+   "source_line": 4086
+  },
+  {
+   "en": "mammalian target of rapamycin complex 1 (mTORC1)",
+   "zh": "哺乳动物雷帕霉素靶蛋白复合体1",
+   "abbrev": [
+    "mTORC1"
+   ],
+   "source_line": 4089
+  },
+  {
+   "en": "% 神经突触前膜胞内蛋白13 mammalian uncoordinated-13 (Munc13)",
+   "zh": "哺乳动物非协调蛋白13",
+   "abbrev": [
+    "Munc13"
+   ],
+   "source_line": 4093
+  },
+  {
+   "en": "medial amygdala (MeA)",
+   "zh": "内侧杏仁核",
+   "abbrev": [
+    "MeA"
+   ],
+   "source_line": 4195
+  },
+  {
+   "en": "medial division of the posteromedial bed nucleus of the stria terminalis (BNSTmpm)",
+   "zh": "终纹床核后侧的内侧分裂",
+   "abbrev": [
+    "BNSTmpm"
+   ],
+   "source_line": 4198
+  },
+  {
+   "en": "medial frontal cortex (mF10)",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [
+    "mF10"
+   ],
+   "source_line": 4204
+  },
+  {
+   "en": "medial ganglionic eminence",
+   "zh": "内侧神经节隆起",
+   "abbrev": [],
+   "source_line": 4207
+  },
+  {
+   "en": "medial prefrontal cortex",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [],
+   "source_line": 4232
+  },
+  {
+   "en": "medial superior temporal (MST)",
+   "zh": "内侧颞叶上部",
+   "abbrev": [
+    "MST"
+   ],
+   "source_line": 4259
+  },
+  {
+   "en": "medial temporal (MT)",
+   "zh": "内侧颞叶",
+   "abbrev": [
+    "MT"
+   ],
+   "source_line": 4262
+  },
+  {
+   "en": "neural cell adhesion molecule (NCAM)",
+   "zh": "神经细胞粘附分子",
+   "abbrev": [
+    "NCAM"
+   ],
+   "source_line": 4712
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "operant conditioning",
+   "zh": "操作性条件反射",
+   "abbrev": [],
+   "source_line": 4984
+  },
+  {
+   "en": "perinodal astroglial processes (PNP)",
+   "zh": "神经结节周围的星状胶质细胞突起",
+   "abbrev": [
+    "PNP"
+   ],
+   "source_line": 5329
+  },
+  {
+   "en": "Retinal ganglion cells (RGC)",
+   "zh": "视网膜神经节细胞",
+   "abbrev": [
+    "RGC"
+   ],
+   "source_line": 6082
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

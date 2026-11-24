@@ -1,0 +1,321 @@
+{
+ "unit_id": "ch00_g034",
+ "entries": [
+  {
+   "en": "% https://med.wanfangdata.com.cn/Paper/Detail?id=PeriodicalPaper_zhsjyxzz202309013 hevin",
+   "zh": "高内皮静脉蛋白",
+   "abbrev": [],
+   "source_line": 3054
+  },
+  {
+   "en": "Hering-Breuer reflex",
+   "zh": "肺牵张反射（黑-伯反射，黑林-伯鲁反射）",
+   "abbrev": [],
+   "source_line": 3032
+  },
+  {
+   "en": "hnRNP (heterogeneous nuclear ribonucleoprotein)",
+   "zh": "异构核糖核蛋白颗粒",
+   "abbrev": [],
+   "source_line": 3082
+  },
+  {
+   "en": "high-threshold or high-voltage activated (HVA)",
+   "zh": "高阈值或高压激活",
+   "abbrev": [
+    "HVA"
+   ],
+   "source_line": 3067
+  },
+  {
+   "en": "Hermann von Helmholtz",
+   "zh": "赫尔曼冯亥姆霍兹",
+   "abbrev": [],
+   "source_line": 3041
+  },
+  {
+   "en": "high-threshold mechanoreceptor (HTMR)",
+   "zh": "高阈值机械感受器",
+   "abbrev": [
+    "HTMR"
+   ],
+   "source_line": 3064
+  },
+  {
+   "en": "homeodomain protein",
+   "zh": "同源异型结构域蛋白",
+   "abbrev": [],
+   "source_line": 3091
+  },
+  {
+   "en": "herpes simplex virus (HSV)",
+   "zh": "单纯疱疹病毒",
+   "abbrev": [
+    "HSV"
+   ],
+   "source_line": 3044
+  },
+  {
+   "en": "high vocal center (HVC)",
+   "zh": "高级发声中枢",
+   "abbrev": [
+    "HVC"
+   ],
+   "source_line": 3057
+  },
+  {
+   "en": "Hermann Helmholtz",
+   "zh": "赫尔曼亥姆霍兹",
+   "abbrev": [],
+   "source_line": 3038
+  },
+  {
+   "en": "% high-function autism highfunctioning autism",
+   "zh": "高功能孤独症",
+   "abbrev": [],
+   "source_line": 3061
+  },
+  {
+   "en": "Herbert Jasper",
+   "zh": "赫伯特杰士伯",
+   "abbrev": [],
+   "source_line": 3029
+  },
+  {
+   "en": "heterosynaptic plasticity",
+   "zh": "异突触可塑性",
+   "abbrev": [],
+   "source_line": 3050
+  },
+  {
+   "en": "Hilde Mangold",
+   "zh": "希尔德曼戈尔德",
+   "abbrev": [],
+   "source_line": 3070
+  },
+  {
+   "en": "Hoffimann-reflex (H-reflex)",
+   "zh": "霍夫曼反射（H 反射）",
+   "abbrev": [
+    "H-reflex"
+   ],
+   "source_line": 3085
+  },
+  {
+   "en": "homosynaptic plasticity",
+   "zh": "同突触可塑性",
+   "abbrev": [],
+   "source_line": 3100
+  },
+  {
+   "en": "Henry Laborit",
+   "zh": "亨利拉博里",
+   "abbrev": [],
+   "source_line": 3020
+  },
+  {
+   "en": "Henry Molaison (HM, H.M.)",
+   "zh": "亨利莫莱森",
+   "abbrev": [
+    "HM, H.M."
+   ],
+   "source_line": 3023
+  },
+  {
+   "en": "hip strategy",
+   "zh": "髋关节策略",
+   "abbrev": [],
+   "source_line": 3073
+  },
+  {
+   "en": "hippocampal formation",
+   "zh": "海马体结构",
+   "abbrev": [],
+   "source_line": 3076
+  },
+  {
+   "en": "homeostatic plasticity",
+   "zh": "稳态可塑性",
+   "abbrev": [],
+   "source_line": 3097
+  },
+  {
+   "en": "low-threshold mechanoreceptors (LTMR)",
+   "zh": "低阈值机械感受器",
+   "abbrev": [
+    "LTMR"
+   ],
+   "source_line": 4011
+  },
+  {
+   "en": "rapidly adapting low-threshold mechanoreceptors (RALTMRs)",
+   "zh": "快适应低阈值机械感受器",
+   "abbrev": [
+    "RALTMRs"
+   ],
+   "source_line": 5952
+  },
+  {
+   "en": "Henry Dale",
+   "zh": "亨利戴尔",
+   "abbrev": [],
+   "source_line": 3014
+  },
+  {
+   "en": "Henry Head",
+   "zh": "亨利海德",
+   "abbrev": [],
+   "source_line": 3017
+  },
+  {
+   "en": "Hensen's cells",
+   "zh": "亨森细胞",
+   "abbrev": [],
+   "source_line": 3026
+  },
+  {
+   "en": "Heritability",
+   "zh": "遗传可能性",
+   "abbrev": [],
+   "source_line": 3035
+  },
+  {
+   "en": "Hippocrates",
+   "zh": "希波克拉底",
+   "abbrev": [],
+   "source_line": 3079
+  },
+  {
+   "en": "Hox protein (HOX protein)",
+   "zh": "同源异型蛋白",
+   "abbrev": [
+    "HOX protein"
+   ],
+   "source_line": 3142
+  },
+  {
+   "en": "No mechanoreceptor potential C (NOMPC)",
+   "zh": "无机械感受器电位C",
+   "abbrev": [
+    "NOMPC"
+   ],
+   "source_line": 4189
+  },
+  {
+   "en": "heterochromatin",
+   "zh": "异染色质",
+   "abbrev": [],
+   "source_line": 3047
+  },
+  {
+   "en": "Home plate",
+   "zh": "本垒板",
+   "abbrev": [],
+   "source_line": 3088
+  },
+  {
+   "en": "RNA-binding protein",
+   "zh": "核糖核酸结合蛋白",
+   "abbrev": [],
+   "source_line": 6196
+  },
+  {
+   "en": "stretch reflex",
+   "zh": "牵张反射",
+   "abbrev": [],
+   "source_line": 6821
+  },
+  {
+   "en": "aristaless related homeobox (ARX)",
+   "zh": "Aristaless相关同源异型盒基因",
+   "abbrev": [
+    "ARX"
+   ],
+   "source_line": 585
+  },
+  {
+   "en": "autism spectrum disorder (ASD)",
+   "zh": "孤独症谱系障碍",
+   "abbrev": [
+    "ASD"
+   ],
+   "source_line": 639
+  },
+  {
+   "en": "central chemoreceptor",
+   "zh": "中枢化学感受器",
+   "abbrev": [],
+   "source_line": 1077
+  },
+  {
+   "en": "% 结膜细胞？ % https://mp.weixin.qq.com/s?__biz=MzI2ODcxMzIzMg==&mid=2247493433&idx=1&sn=474b194be6c318343874056a203c05e0&chksm=eae9cb46dd9e4250fb6d2ae524a50bdc28d9601352a5f16e21d03ae5a1996d6da4b3af9f1412&scene=27 conjunctive cell",
+   "zh": "联合细胞",
+   "abbrev": [],
+   "source_line": 1425
+  },
+  {
+   "en": "% 肿瘤坏死因子受体家族的成员Fas(也称为Apo1或CD95)是关键的凋亡受体之一,其配体是一种存在于细胞表面的三聚体内膜蛋白。 Fas Associating Death Domain Containing Protein (FADD)",
+   "zh": "含Fas关联死亡域蛋白",
+   "abbrev": [
+    "也称为Apo1或CD95",
+    "FADD"
+   ],
+   "source_line": 2329
+  },
+  {
+   "en": "% 赫布的理论认为在同一时间被激发的神经元间的联系会被强化。 % 细胞集合 Hebbian plasticity",
+   "zh": "赫布可塑性",
+   "abbrev": [],
+   "source_line": 2993
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

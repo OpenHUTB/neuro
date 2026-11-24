@@ -1,0 +1,102 @@
+Chapter 33 / Locomotion    799
+Figure 33–9  The swing phase of walking is initiated by sen­
+sory feedback from extensor muscles.
+A. In a decerebrate cat, electrical stimulation of group I sensory 
+fibers from ankle extensor muscles inhibits the electromyo­
+gram burst in ipsilateral flexors and prolongs the burst in the 
+ipsilateral extensors during walking. The timing of contralat­
+eral flexor activity is not altered. Stimulating group I fibers 
+from ankle extensors prevents initiation of the swing phase, 
+as can be seen in the position of the leg during the time the 
+fibers were stimulated. The arrow shows the point at which 
+the swing phase would normally have occurred had the ankle 
+extensor afferents not been stimulated. (Adapted, with permis­
+sion, from Whelan, Hiebert, and Pearson 1995. Copyright © 
+Springer-Verlag 1995.)
+B. Mutually inhibiting groups of extensor (Ext) and flexor 
+(Flex) interneurons (Int) constitute a rhythm generator in the 
+afferent pathway regulating the stance phase. Feedback 
+from extensor muscles increases the level of activity in 
+extensor motor neurons (MN) during the stance phase and 
+maintains extensor activity when the extensor muscles are 
+loaded. The feedback is relayed through three excitatory (+) 
+pathways: (1) monosynaptic connections from Ia fibers to 
+extensor motor neurons; (2) disynaptic connections from Ia 
+and Ib fibers to extensor motor neurons; and (3) polysynaptic 
+excitatory pathways that act through the extensor rhythm 
+generator to maintain the extensor motor neurons active in 
+stance phase.
+walking. One important function of these receptors is 
+to detect obstacles and adjust stepping movements to 
+avoid them. A well-studied example is the corrective 
+reaction to stumbling in cats.
+A mild mechanical stimulus applied to the dor­
+sal part of the paw during the swing phase produces 
+excitation of flexor motor neurons and inhibition of 
+extensor motor neurons, leading to rapid flexion of the 
+paw away from the stimulus and elevation of the leg 
+in an attempt to step over the object. Because this cor­
+rective response is readily observed in spinal cats, it 
+must be produced to a large extent by circuits entirely 
+contained within the spinal cord.
+One of the interesting features of the corrective reac­
+tion is that corrective flexion movements are produced 
+only if the paw is stimulated during the swing phase. 
+An identical stimulus applied during the stance phase 
+1500 ms
+Stance
+Extensors
+Ib ﬁbers
+Ia ﬁbers
+Swing
+Stimulus
+Stimulate extensor
+Ib afferents
+Contralateral
+ﬂexor
+A
+B
+Ipsilateral
+extensor
+Ipsilateral
+ﬂexor
+Leg
+position
+Flex
+Int
+Ext
+Int
+Ext
+MN
++
++
++
++
++
++
++
++
++
++
+–
+–
++
+3
+2
+1
+Flex
+MN
+produces the opposite response—excitation of extensor 
+muscles that reinforces the ongoing extensor activity. 
+This extensor action is appropriate; if a flexion reflex 
+were produced during the stance phase, the animal 
+might collapse because it is being supported by the limb. 
+This is an example of a phase-dependent reflex reversal. 
+The same stimulus can excite one group of motor neu­
+rons during one phase of locomotion while activating 
+the antagonist motor neurons during another phase.
+Supraspinal Structures Are Responsible for 
+Initiation and Adaptive Control of Stepping
+Although the basic motor patterns for locomotion 
+are generated in the spinal cord, the initiation, selec­
+tion, and planning of locomotion require activation 

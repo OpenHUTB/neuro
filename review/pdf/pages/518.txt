@@ -1,0 +1,83 @@
+Chapter 20 / Pain    473
+Extracellular 
+side
+Cytoplasmic 
+side
+TRPV4
+TRPA1
+TRPV3
+TRPV1
+TRPM8
+TRPV2
+N
+N
+N
+N
+N
+N
+C
+C
+C
+C
+C
+C
+Receptor temperature range (°C)
+0°
+10°
+20°
+30°
+40°
+50°
+60°
+TRPM8
+TRPV4
+TRPV1
+TRPV2
+B  Thermosensitivity of TRP channels in dorsal root ganglion cells
+C  Pathway to TRP channel opening 
+PKC
+BK
+BK receptor
+TRPV1
+TRPA1
+G protein
+GTP
+Endoplasmic
+reticulum
+PIP2
+IP3
+Ca2+
+Ca2+
+P
+P
+P
+Ca2+
+PLC
+RNA
+28°
+36°
+44°
+51°
+A  Thermosensitivity of TRP channels in Xenopus oocytes
+Figure 20–2  Transient receptor potential ion channels in 
+nociceptive neurons.
+A. Recordings from Xenopus oocytes injected with mRNA encod­
+ing transient receptor potential (TRP) channels reveal the thermo­
+sensitivity of the channels. The temperature (centigrade) at which 
+a specific TRP channel is activated is shown by the downward 
+deflection of the recording. (Photograph on left reproduced, with 
+permission, from Erwin Siegel 1987; traces on the right repro­
+duced, with permission, from Tominaga and Caterina 2004.)
+B. Temperature response profiles of different TRP channels 
+expressed by dorsal root ganglion neurons. (Adapted, with 
+permission, from Jordt, McKemy, and Julius 2003; Dhaka, 
+Viswanath, and Patapoutian 2006.)
+C. Bradykinin (BK) binds to G protein–coupled receptors on 
+the surface of primary afferent neurons to activate phos­
+pholipase C (PLC), leading to the hydrolysis of membrane 
+phosphatidylinositol bisphosphate (PIP2), the production of 
+inositol 1,4,5-trisphosphate (IP3), and the release of Ca2+ 
+from intracellular stores. Activation of protein kinase C (PKC) 
+regulates TRP channel activity. The TRPV1 channel is sensi­
+tized, leading to channel opening and Ca2+ influx. (Source: 
+Bautista et al. 2006.)

@@ -1,0 +1,57 @@
+786    Part V / Movement
+Figure 33–2  Selected animal models used to study 
+locomotor control systems.
+A. Schematic of the cat cerebral hemispheres, brain stem, 
+and spinal cord showing the level of transection for spi­
+nalization (a′-a) and decerebration (b′-b). Decerebration 
+isolates the brain stem and spinal cord from the cerebral 
+hemispheres. Transection at a′-a isolates the lumbar spinal 
+cord from all descending inputs.
+B.  The electromyogram can be used to record locomotor 
+activity during actual movement in intact, decerebrate, or 
+spinal animals.
+mimicking the locomotor-initiating drive from the brain 
+stem. Alternatively, locomotion is induced electrically, 
+by stimulation of the dorsal roots or dorsal columns. 
+Acute spinal preparations are often paralyzed in order 
+to increase recording stability from motor neurons and 
+interneurons in the spinal cord, as well as to discrimi­
+nate between central and peripheral effects.
+In chronic spinal preparations, animals are studied 
+for weeks or months after transection, often with the aim 
+of finding better ways to improve the locomotor capabil­
+ity after spinal cord injury. In both young and adult cats 
+and in young rodents, the hindlimb locomotor capabil­
+ity can often return following training but with no fur­
+ther treatment. In all animals, the locomotor capability 
+is improved dramatically by drug treatments that acti­
+vate the spinal central pattern generator. Electromyo­
+graphic activity, together with behavioral measures, can 
+be recorded before and after transection (Figure 33–2B).
+Box 33–1  Preparations Used to Study the Neuronal Control of Locomotion (continued)
+Spinal cord
+B  Electromyographic activity
+A  Transection
+Cerebral hemisphere
+Mesencephalic
+locomotor
+region
+a′
+a
+Nerves to hindlimbs
+Nerves to forelimbs
+Extensors
+Flexors
+b
+b′
+Stance
+Swing
+Locomotion Requires the Production of a Precise 
+and Coordinated Pattern of Muscle Activation
+Locomotion requires the production of activity in 
+many muscles that need to be coordinated in a precise 
+rhythm and pattern. The rhythm defines the frequency 
+of the cyclic activity, whereas the pattern defines the 
+spatiotemporal activation of muscle groups within a 
+cycle. In swimming animals, such as the lamprey or 
+the tadpole, locomotion is expressed as a traveling 

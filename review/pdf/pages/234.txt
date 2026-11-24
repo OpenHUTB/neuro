@@ -1,0 +1,61 @@
+Chapter 8 / Ion Channels    189
+Neher E, Sakmann B. 1976. Single-channel currents recorded 
+from membrane of denervated frog muscle fibres. Nature 
+260:799–802.
+Nishida M, MacKinnon R. 2002. Structural basis of inward rec­
+tification: cytoplasmic pore of the G protein-gated inward 
+rectifier GIRK1 at 1.8 Å resolution. Cell 111:957–965.
+Noda M, Takahashi H, Tanabe T, et al. 1983. Structural homol­
+ogy of Torpedo californica acetylcholine receptor subunits. 
+Nature 302:528–532.
+Noda M, Shimizu S, Tanabe T, et al. 1984. Primary structure 
+of Electrophorus electricus sodium channel deduced from 
+cDNA sequence. Nature 312:121–127.
+Park E, MacKinnon R. 2018. Structure of the CLC chloride 
+channel from Homo sapiens. eLife 7:36629.
+Payandeh J, Scheuer T, Zheng N, Catterall WA. 2011. The 
+crystal structure of a voltage-gated sodium channel. 
+Nature 475:353–359.
+Peterson BZ, DeMaria CD, Yue DT. 1999. Calmodulin is the 
+Ca2+ sensor for Ca2+-dependent inactivation of L-type 
+calcium channels. Neuron 22:549–558.
+Pongs O, Schwarz JR. 2010. Ancillary subunits associ­
+ated with voltage-dependent K+ channels. Physiol Rev 
+90:755–796.
+Prager-Khoutorsky M, Arkady Khoutorsky A, Bourque CW. 
+2014. Unique interweaved microtubule scaffold mediates 
+osmosensory transduction via physical interaction with 
+TRPV1. Neuron 83:866–878.
+Preston GM, Agre P. 1992. Appearance of water channels in 
+Xenopus oocytes expressing red cell CHIP28 protein. 
+Science 256:385–387.
+Ramsey IS, Moran MM, Chong JA, Clapham DE. 2006. A 
+voltage-gated proton-selective channel lacking the pore 
+domain. Nature 440:1213–1216.
+Rogers CJ, Twyman RE, MacDonald RL. 1994. Benzodiaze­
+pine and β-carboline regulation of single GABAA receptor 
+channels of mouse spinal neurones in culture. J Physiol 
+(Lond) 475:69–82.
+Schofield PR, Darlison MG, Fujita N, et al. 1987. Sequence 
+and functional expression of the GABAA receptor shows 
+a ligand-gated receptor super-family. Nature 328:221–227.
+Tao X, Hite RK, MacKinnon R. 2017. Cryo-EM structure of 
+the open high-conductance Ca2+-activated K+ channel. 
+Nature 541:46–51.
+Voets T, Droogmans T, Wissenbach U, Jannssens A, Flockerzi V, 
+Nillus B. 2004. The principle of temperature-dependent 
+gating in cold- and heat-sensitive TRP channels. Nature 
+430:748–754.
+Wang W, MacKinnon R. 2017. Cryo-EM structure of the 
+open human ether-à-go-go-related K+ channel hERG. Cell 
+169:422–430.
+Wu LJ, Sweet TB, Clapham DE. 2010. Current progress in 
+the mammalian TRP ion channel family. Pharmacol Rev 
+62:381–404.
+Yang N, George AL Jr, Horn R. 1996. Molecular basis of 
+charge movement in voltage-gated sodium channels. 
+Neuron 16:113–122.
+Zhou Y, Morais-Cabral JH, Kaufman A, MacKinnon R. 2001. 
+Chemistry of ion coordination and hydration revealed 
+by a K+ channel-Fab complex at 2.0 Å resolution. Nature 
+414:43–48.

@@ -1,0 +1,74 @@
+Chapter 11 / Overview of Synaptic Transmission    247
+at the extracellular side of the channel, formed by the 
+extracellular loop connecting the first two membrane 
+helixes, has been inferred from functional studies. This 
+loop gate is thought to close isolated hemichannels 
+that are not docked to a hemichannel partner in the 
+apposing cell.
+Electrical Transmission Allows Rapid and 
+Synchronous Firing of Interconnected Cells
+How are electrical synapses useful? As we have seen, 
+electrical synaptic transmission is rapid because it 
+results from the direct passage of current between cells. 
+Speed is important for escape responses. For example, 
+the tail-flip response of goldfish is mediated by a giant 
+neuron in the brain stem (known as the Mauthner 
+cell), which receives sensory input at electrical syn­
+apses. These electrical synapses rapidly depolarize the 
+Mauthner cell, which in turn activates the motor neu­
+rons of the tail, allowing rapid escape from danger.
+Electrical transmission is also useful for orchestrat­
+ing the actions of groups of neurons. Because current 
+crosses the membranes of all electrically coupled cells 
+A
+B
+C
+Recording
+B  Motor cell responses to tail stimulation
+Recording
+Recording
+Tail
+Stimulus
+Release
+of ink
+Tail stimulus
+A
+B
+C
+Ink gland
+Motor neurons
+Sensory neuron
+A  Neural circuit of the inking response
+Figure 11–6  Electrically coupled motor neurons firing 
+together can produce synchronous behaviors. (Adapted, 
+with permission, from Carew and Kandel 1976.)
+A. In the marine snail Aplysia, sensory neurons from the 
+tail ganglion form synapses with three motor neurons that 
+innervate the ink gland. The motor neurons are interconnected 
+by electrical synapses.
+B. A train of stimuli applied to the tail produces a synchronized 
+discharge in all three motor neurons that results in the release 
+of ink.
+at the same time, several small cells can act together 
+as one large cell. Moreover, because of the electrical 
+coupling between the cells, the effective resistance of 
+the network is smaller than the resistance of an indi­
+vidual cell. Thus, from Ohm’s law, the synaptic current 
+required to fire electrically coupled cells is larger than 
+that necessary to fire an individual cell. That is, electri­
+cally coupled cells have a higher firing threshold. Once 
+this high threshold is surpassed, however, electrically 
+coupled cells fire synchronously because voltage-
+activated Na+ currents generated in one cell are very 
+rapidly conducted to other cells.
+Thus, a behavior controlled by a group of electri­
+cally coupled cells has an important adaptive advan­
+tage: It is triggered explosively. For example, when 
+seriously perturbed, the marine snail Aplysia releases 
+massive clouds of purple ink that provide a protective 
+screen. This stereotypic behavior is mediated by three 
+electrically coupled motor cells that innervate the ink 
+gland. Once the action potential threshold is exceeded 
+in these cells, they fire synchronously (Figure 11–6). In 
+certain fish, rapid eye movements (called saccades) are 
+also mediated by electrically coupled motor neurons 

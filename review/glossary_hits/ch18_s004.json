@@ -1,0 +1,342 @@
+{
+ "unit_id": "ch18_s004",
+ "entries": [
+  {
+   "en": "piezo type mechanosensitive ion channel component 1, Piezo1",
+   "zh": "压电型机械敏感离子通道组件1",
+   "abbrev": [],
+   "source_line": 5455
+  },
+  {
+   "en": "hyperpolarization-activated cyclic nucleotide-gated channel (HCN)",
+   "zh": "超极化激活环核苷酸门控阳离子通道",
+   "abbrev": [
+    "HCN"
+   ],
+   "source_line": 3169
+  },
+  {
+   "en": "low-threshold mechanoreceptors (LTMR)",
+   "zh": "低阈值机械感受器",
+   "abbrev": [
+    "LTMR"
+   ],
+   "source_line": 4011
+  },
+  {
+   "en": "rapidly adapting low-threshold mechanoreceptors (RALTMRs)",
+   "zh": "快适应低阈值机械感受器",
+   "abbrev": [
+    "RALTMRs"
+   ],
+   "source_line": 5952
+  },
+  {
+   "en": "Steven Waxman",
+   "zh": "史蒂文韦克斯曼",
+   "abbrev": [],
+   "source_line": 6806
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "high-threshold mechanoreceptor (HTMR)",
+   "zh": "高阈值机械感受器",
+   "abbrev": [
+    "HTMR"
+   ],
+   "source_line": 3064
+  },
+  {
+   "en": "peripheral nervous system",
+   "zh": "周围神经系统",
+   "abbrev": [],
+   "source_line": 5338
+  },
+  {
+   "en": "transient receptor potential (TRP)",
+   "zh": "瞬时受体电位",
+   "abbrev": [
+    "TRP"
+   ],
+   "source_line": 7331
+  },
+  {
+   "en": "transient receptor potential ankyrin (TRPA)",
+   "zh": "瞬时受体电位锚定蛋白",
+   "abbrev": [
+    "TRPA"
+   ],
+   "source_line": 7334
+  },
+  {
+   "en": "transient receptor potential melastatin (TRPM)",
+   "zh": "瞬时受体电位M型",
+   "abbrev": [
+    "TRPM"
+   ],
+   "source_line": 7337
+  },
+  {
+   "en": "transient receptor potential vanilloid (TRPV)",
+   "zh": "瞬时受体电位香草醛受体",
+   "abbrev": [
+    "TRPV"
+   ],
+   "source_line": 7340
+  },
+  {
+   "en": "% voltage-dependent calcium channel voltage-gated Ca^2+ channels (VGCCs, Cav)",
+   "zh": "电压门控~Ca^2+通道",
+   "abbrev": [
+    "VGCCs, Cav"
+   ],
+   "source_line": 7747
+  },
+  {
+   "en": "voltage-gated potassium channels (Kv)",
+   "zh": "电压门控~K+通道",
+   "abbrev": [
+    "Kv"
+   ],
+   "source_line": 7750
+  },
+  {
+   "en": "central chemoreceptor",
+   "zh": "中枢化学感受器",
+   "abbrev": [],
+   "source_line": 1077
+  },
+  {
+   "en": "central neuron",
+   "zh": "中枢神经元",
+   "abbrev": [],
+   "source_line": 1089
+  },
+  {
+   "en": "compound nerve action potential",
+   "zh": "复合神经动作电位",
+   "abbrev": [],
+   "source_line": 1376
+  },
+  {
+   "en": "cyclic nucleotide–gated channel",
+   "zh": "环核苷酸门控离子通道",
+   "abbrev": [],
+   "source_line": 1578
+  },
+  {
+   "en": "dorsal root ganglion (DRG)",
+   "zh": "背根神经节",
+   "abbrev": [
+    "DRG"
+   ],
+   "source_line": 1885
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "llarge conductance voltage-and calcium-activated K+ (BK channels)",
+   "zh": "大电导钙激活钾离子通道",
+   "abbrev": [
+    "BK channels"
+   ],
+   "source_line": 3768
+  },
+  {
+   "en": "No mechanoreceptor potential C (NOMPC)",
+   "zh": "无机械感受器电位C",
+   "abbrev": [
+    "NOMPC"
+   ],
+   "source_line": 4189
+  },
+  {
+   "en": "pentameric ligand-gated ion channels (pLGIC)",
+   "zh": "五聚体配体门控离子通道",
+   "abbrev": [
+    "pLGIC"
+   ],
+   "source_line": 5293
+  },
+  {
+   "en": "proprioceptors",
+   "zh": "本体感受器",
+   "abbrev": [],
+   "source_line": 5772
+  },
+  {
+   "en": "rab-interacting molecules (RIMs)",
+   "zh": "Rab相互作用分子",
+   "abbrev": [
+    "RIMs"
+   ],
+   "source_line": 5913
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  },
+  {
+   "en": "Spinal proprioceptor",
+   "zh": "脊髓本体感受器",
+   "abbrev": [],
+   "source_line": 6706
+  },
+  {
+   "en": "TWIK—Related K+ Channel 1 (TREK-1)",
+   "zh": "弱内向整流相关的钾离子通道 1",
+   "abbrev": [
+    "TREK-1"
+   ],
+   "source_line": 7458
+  },
+  {
+   "en": "action potential (AP)",
+   "zh": "动作电位",
+   "abbrev": [
+    "AP"
+   ],
+   "source_line": 163
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "channelopathies",
+   "zh": "离子通道病",
+   "abbrev": [],
+   "source_line": 1166
+  },
+  {
+   "en": "channelrhodopsin-2",
+   "zh": "光敏感通道蛋白",
+   "abbrev": [],
+   "source_line": 1169
+  },
+  {
+   "en": "compound action potentials",
+   "zh": "复合动作电位",
+   "abbrev": [],
+   "source_line": 1370
+  },
+  {
+   "en": "compound muscle action potential (CMAP)",
+   "zh": "复合肌肉动作电位",
+   "abbrev": [
+    "CMAP"
+   ],
+   "source_line": 1373
+  },
+  {
+   "en": "designer receptors exclusively activated by designer drugs (DREADDs)",
+   "zh": "设计药物激活的设计受体",
+   "abbrev": [
+    "DREADDs"
+   ],
+   "source_line": 1773
+  },
+  {
+   "en": "epithelial sodium channels (ENac)",
+   "zh": "上皮钠离子通道",
+   "abbrev": [
+    "ENac"
+   ],
+   "source_line": 2180
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

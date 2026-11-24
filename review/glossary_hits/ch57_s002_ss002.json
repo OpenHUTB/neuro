@@ -1,0 +1,352 @@
+{
+ "unit_id": "ch57_s002_ss002",
+ "entries": [
+  {
+   "en": "peronial myoatrophy (Charcot-Marie-Tooth, CMT)",
+   "zh": "遗传性神经性肌萎缩",
+   "abbrev": [],
+   "source_line": 5347
+  },
+  {
+   "en": "Dejerine-Sottas infantile neuropathy (Dejerine-Sottas Syndrome)",
+   "zh": "肥大性神经炎，德热里纳-索塔斯婴儿神经病",
+   "abbrev": [],
+   "source_line": 1725
+  },
+  {
+   "en": "Mas-related G protein-coupled receptor (Mrgpr)",
+   "zh": "Mas相关三磷酸鸟苷结合蛋白偶联受体",
+   "abbrev": [
+    "Mrgpr"
+   ],
+   "source_line": 4146
+  },
+  {
+   "en": "myelin basic protein (MBP)",
+   "zh": "髓磷脂碱性蛋白",
+   "abbrev": [
+    "MBP"
+   ],
+   "source_line": 4571
+  },
+  {
+   "en": "peripheral myelin protein 22 (PMP22)",
+   "zh": "外周鞘磷脂蛋白22",
+   "abbrev": [
+    "PMP22"
+   ],
+   "source_line": 5335
+  },
+  {
+   "en": "vacuolar-type H^+-ATPase (V-ATPase)",
+   "zh": "空泡型氢离子三磷酸腺苷转运酶",
+   "abbrev": [
+    "V-ATPase"
+   ],
+   "source_line": 7540
+  },
+  {
+   "en": "ATP-binding cassette transporter (ABC transporter)",
+   "zh": "ATP结合盒式转运蛋白",
+   "abbrev": [
+    "ABC transporter"
+   ],
+   "source_line": 95
+  },
+  {
+   "en": "Amyloid neuropathy",
+   "zh": "淀粉样神经病变",
+   "abbrev": [],
+   "source_line": 387
+  },
+  {
+   "en": "cAMP response element binding protein (CREB)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CREB"
+   ],
+   "source_line": 973
+  },
+  {
+   "en": "cGMP-dependent protein kinase (PKG)",
+   "zh": "环磷酸腺苷依赖蛋白激酶",
+   "abbrev": [
+    "PKG"
+   ],
+   "source_line": 1151
+  },
+  {
+   "en": "congenital sensory neuropathy",
+   "zh": "先天性感觉性神经病变",
+   "abbrev": [],
+   "source_line": 1416
+  },
+  {
+   "en": "CREB binding protein (CBP)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CBP"
+   ],
+   "source_line": 1517
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "GTP-bindingprotein (G protein, GTP, Guanosine triphosphate)",
+   "zh": "三磷酸鸟苷结合蛋白",
+   "abbrev": [],
+   "source_line": 2874
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "adenosine triphosphatases (ATPase)",
+   "zh": "三磷酸腺苷酶",
+   "abbrev": [
+    "ATPase"
+   ],
+   "source_line": 200
+  },
+  {
+   "en": "adenosine triphosphate (ATP)",
+   "zh": "三磷酸腺苷",
+   "abbrev": [
+    "ATP"
+   ],
+   "source_line": 203
+  },
+  {
+   "en": "brain derived neurotrophic factor (BDNF)",
+   "zh": "脑源性神经营养因子",
+   "abbrev": [
+    "BDNF"
+   ],
+   "source_line": 878
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "compound muscle action potential (CMAP)",
+   "zh": "复合肌肉动作电位",
+   "abbrev": [
+    "CMAP"
+   ],
+   "source_line": 1373
+  },
+  {
+   "en": "compound nerve action potential",
+   "zh": "复合神经动作电位",
+   "abbrev": [],
+   "source_line": 1376
+  },
+  {
+   "en": "cytoplasmic polyadenylation element binding protein (CPEB)",
+   "zh": "胞质聚腺苷酸化元件结合蛋白",
+   "abbrev": [
+    "CPEB"
+   ],
+   "source_line": 1602
+  },
+  {
+   "en": "enzyme horseradish peroxidase",
+   "zh": "辣根过氧化物酶",
+   "abbrev": [],
+   "source_line": 2153
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "growth associated protein 43 (GAP-43)",
+   "zh": "神经生长相关蛋白-43",
+   "abbrev": [
+    "GAP-43"
+   ],
+   "source_line": 2858
+  },
+  {
+   "en": "hyperpolarization-activated cyclic nucleotide-gated channel (HCN)",
+   "zh": "超极化激活环核苷酸门控阳离子通道",
+   "abbrev": [
+    "HCN"
+   ],
+   "source_line": 3169
+  },
+  {
+   "en": "Lambert-Eaton syndrome",
+   "zh": "兰伯特-伊顿综合症（肌无力综合症）",
+   "abbrev": [],
+   "source_line": 3741
+  },
+  {
+   "en": "Lambert-Eaton myasthenic syndrome (LEMS)",
+   "zh": "兰伯特-伊顿肌无力综合症",
+   "abbrev": [
+    "LEMS"
+   ],
+   "source_line": 3744
+  },
+  {
+   "en": "likely gene disrupting (LGD)",
+   "zh": "可能的基因破坏",
+   "abbrev": [
+    "LGD"
+   ],
+   "source_line": 3930
+  },
+  {
+   "en": "lipoprotein-related protein 4 (LPR4)",
+   "zh": "脂蛋白相关蛋白4",
+   "abbrev": [
+    "LPR4"
+   ],
+   "source_line": 3946
+  },
+  {
+   "en": "low-density lipoprotein receptor-related protein 4 (LRP4)",
+   "zh": "低密度脂蛋白受体相关蛋白",
+   "abbrev": [
+    "LRP4"
+   ],
+   "source_line": 4008
+  },
+  {
+   "en": "MECP2 duplication syndrome (MDS)",
+   "zh": "甲基-CpG结合蛋白重复综合症",
+   "abbrev": [
+    "MDS"
+   ],
+   "source_line": 4192
+  },
+  {
+   "en": "myelin-associated glycoprotein (MAG)",
+   "zh": "髓磷脂相关糖蛋白",
+   "abbrev": [
+    "MAG"
+   ],
+   "source_line": 4580
+  },
+  {
+   "en": "neuroligin 4X (NLGN4X)",
+   "zh": "神经连接蛋白4X",
+   "abbrev": [
+    "NLGN4X"
+   ],
+   "source_line": 4686
+  },
+  {
+   "en": "Neuroligins (NLs)",
+   "zh": "神经连接蛋白",
+   "abbrev": [
+    "NLs"
+   ],
+   "source_line": 4689
+  },
+  {
+   "en": "perinodal astroglial processes (PNP)",
+   "zh": "神经结节周围的星状胶质细胞突起",
+   "abbrev": [
+    "PNP"
+   ],
+   "source_line": 5329
+  },
+  {
+   "en": "peripheral nervous system",
+   "zh": "周围神经系统",
+   "abbrev": [],
+   "source_line": 5338
+  },
+  {
+   "en": "piezo type mechanosensitive ion channel component 1, Piezo1",
+   "zh": "压电型机械敏感离子通道组件1",
+   "abbrev": [],
+   "source_line": 5455
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  },
+  {
+   "en": "saltatory conduction",
+   "zh": "跳跃式传导",
+   "abbrev": [],
+   "source_line": 6336
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

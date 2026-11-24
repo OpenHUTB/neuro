@@ -1,0 +1,69 @@
+33
+Locomotion
+L
+ocomotion is one of the most fundamental 
+of animal behaviors and is common to all mem­
+bers of the animal kingdom. As one might expect 
+of such an essential behavior, the neural mechanisms 
+responsible for the basic alternating rhythmicity that 
+underlies locomotion are highly conserved throughout 
+the animal kingdom, from invertebrates to vertebrates, 
+and from the early vertebrates to primates. However, 
+while the basic locomotor-generating circuits have 
+been conserved, the evolution of limbs, and then of 
+ever more complex patterns of behavior, has resulted 
+in the development of progressively more complex 
+spinal and supraspinal circuits (Figure 33–1).
+Scientists have been intrigued with the neural 
+mechanisms of locomotion since the beginning of the 
+20th century, when pioneering work by Charles Sher­
+rington and Thomas Graham Brown showed that the 
+isolated spinal cord of the cat is able to generate the 
+basic aspects of locomotor activity and subsequently 
+that this capacity was intrinsic to the spinal cord. 
+Throughout the 20th century, major advances were made 
+in detailing both the rhythm- and pattern-producing 
+capacities of the spinal cord, leading ultimately to the 
+groundbreaking concept of a central pattern genera­
+tor for locomotion in the spinal cord. This single con­
+cept, more than any other, has driven research into 
+the mechanisms underlying locomotor control since 
+the 1970s, allowing a detailed electrophysiological 
+examination of the neuronal mechanisms involved in 
+the control of locomotion that is not possible for most 
+other motor acts.
+Most research throughout the 20th century on the 
+spinal mechanisms mediating locomotion was per­
+formed on the cat, which remains an important model 
+Locomotion Requires the Production of a Precise and 
+Coordinated Pattern of Muscle Activation
+The Motor Pattern of Stepping Is Organized at 
+the Spinal Level
+The Spinal Circuits Responsible for Locomotion Can Be 
+Modified by Experience
+Spinal Locomotor Networks Are Organized Into 
+Rhythm- and Pattern-Generation Circuits
+Somatosensory Inputs From Moving Limbs Modulate 
+Locomotion
+Proprioception Regulates the Timing and Amplitude 
+of Stepping
+Mechanoreceptors in the Skin Allow Stepping to Adjust 
+to Unexpected Obstacles
+Supraspinal Structures Are Responsible for Initiation and 
+Adaptive Control of Stepping
+Midbrain Nuclei Initiate and Maintain Locomotion and 
+Control Speed
+Midbrain Nuclei That Initiate Locomotion Project to 
+Brain Stem Neurons
+The Brain Stem Nuclei Regulate Posture 
+During Locomotion
+Visually Guided Locomotion Involves the Motor Cortex
+Planning of Locomotion Involves the Posterior Parietal Cortex
+The Cerebellum Regulates the Timing and Intensity of 
+Descending Signals
+The Basal Ganglia Modify Cortical and Brain Stem Circuits
+Computational Neuroscience Provides Insights Into 
+Locomotor Circuits
+Neuronal Control of Human Locomotion Is Similar to 
+That of Quadrupeds
+Highlights

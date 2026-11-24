@@ -1,0 +1,102 @@
+Chapter 54 / The Hippocampus and the Neural Basis of Explicit Memory Storage     1353
+Figure 54–7  (Opposite) Long-term potentiation (LTP) and 
+spatial learning and memory are impaired in mice that 
+lack the N-methyl-d-aspartate (NMDA) receptor in the CA1 
+region of the hippocampus. (Reproduced, with permission, 
+from Tsien, Huerta, and Tonegawa 1996.)
+A. A line of mice is bred in which the gene encoding the NR1 
+subunit of the NMDA receptor is selectively deleted in CA1 
+pyramidal neurons. In situ hybridization is used to detect mRNA 
+for the NR1 subunit in hippocampal slices from wild type and 
+mutant mice that contain two floxed NR1 alleles and express 
+Cre recombinase under the control of the CaMKIIα promoter. 
+Note that NR1 mRNA expression (dark staining) is greatly 
+reduced in the CA1 region of the hippocampus but not in CA3 
+and the dentate gyrus (DG).
+B. LTP at the CA1 Schaffer collateral synapses is abolished in 
+these mice. Field excitatory postsynaptic potentials (fEPSPs) 
+were recorded in response to Schaffer collateral stimulation. 
+Tetanic stimulation at 100 Hz for 1 second (arrow) caused a 
+large potentiation in wild type mice but failed to induce LTP in 
+the NMDA receptor knockout (mutant) mice.
+C. Mice that lack the NMDA receptor in CA1 pyramidal neurons 
+have impaired spatial memory. A platform (dashed square) is 
+submerged in an opaque fluid in a circular tank (a Morris water 
+maze). To avoid remaining in the water, the mice have to find 
+the platform using spatial (contextual) cues on the walls sur­
+rounding the tank and then climb onto the platform. The graph 
+shows escape latency or the time required by mice to find the 
+hidden platform in successive trials. The mutant mice display a 
+longer escape latency in every block of trials (four 
+trials per day) than do the wild type mice. Also, mutant mice do 
+not reach the optimal performance attained by the control mice 
+after 12 training days, even though they show some improve­
+ment with training.
+D. After the mice have been trained in the Morris maze, the 
+platform is taken away. In this probe trial, the wild type mice 
+spend a disproportionate amount of time in the quadrant that 
+formerly contained the platform (the target quadrant), indicating 
+that they remember the location of the platform. Mutant mice 
+spend an equal amount of time (25%) in all quadrants; that is, 
+they perform at chance level, indicating deficient memory.
+Finally, although most behavioral tests of LTP have 
+used spatial learning tasks to assess memory, studies 
+have also shown that NMDA receptors, and by infer­
+ence LTP, are necessary for a variety of hippocampal-
+dependent explicit memories. When NMDA receptors 
+in the CA1 area are blocked, mice are not able to master 
+a nonspatial object recognition task, learn complex odor 
+discrimination, or undergo the social transmission of a 
+food preference, in which an animal learns to accept a 
+novel food by observing a conspecific (another animal 
+of its species) consume that same food. Thus, NMDA 
+receptor–dependent LTP is likely required for many, if 
+not all, forms of explicit memory in the hippocampus 
+(most of which include a spatial recognition element).
+Explicit Memory Storage Also Depends on Long-
+Term Depression of Synaptic Transmission
+If synaptic connections could only be enhanced and 
+never attenuated, synaptic transmission might rap­
+idly saturate—the strength of the synaptic connections 
+might reach a point beyond which further enhance­
+ment is not possible. Moreover, uniform synaptic 
+strengthening may lead to a loss of memory specific­
+ity, with one memory interfering with another. Yet 
+individuals are able to learn, store, and recall new 
+memories throughout a lifetime. This paradox led to 
+the suggestion that neurons must have mechanisms to 
+downregulate synaptic function to counteract LTP.
+Such an inhibitory mechanism, termed long-term 
+depression (LTD), was first discovered in the cerebellum, 
+where it is important for motor learning. Since then, 
+LTD has also been characterized at a number of syn­
+apses within the hippocampus. Whereas LTP is typi­
+cally induced by a brief high-frequency tetanus, LTD is 
+induced by prolonged low-frequency synaptic stimu­
+lation (Figure 54–10A). As mentioned above, it can 
+also be induced by a spike pairing protocol in which 
+an EPSP is evoked after an action potential in the post­
+synaptic cell. This suggests a corollary to Hebb’s learn­
+ing rule: Active synapses that do not contribute to the 
+firing of a cell are weakened. Like LTP, a number of 
+molecular and synaptic mechanisms are engaged dur­
+ing the induction and expression of LTD.
+Surprisingly, many forms of LTD require activa­
+tion of the same receptors involved in LTP, namely the 
+NMDA receptors (Figure 54–10A). How can activa­
+tion of a single type of receptor produce both poten­
+tiation and depression? A key difference lies in the 
+experimental protocols used to induce LTP or LTD. 
+Compared to the high-frequency stimulation used to 
+induce LTP, the low-frequency tetanus used to induce 
+LTD produces a relatively modest postsynaptic depo­
+larization and thus is much less effective at relieving 
+the Mg2+ block of the NMDA receptors. As a result, 
+any increase in Ca2+ concentration in the postsynaptic 
+cell is much smaller than the increase observed during 
+induction of LTP and therefore insufficient to activate 
+CaMKII, the enzyme implicated in LTP. Rather, LTD 
+may result from activation of the calcium-dependent 
+phosphatase calcineurin, an enzyme complex that has 
+a higher affinity for Ca2+ compared to that of CaMKII 
+(Chapter 14).

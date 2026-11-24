@@ -1,0 +1,11 @@
+{"schema_version":"1.0","unit_id":"ch02_s007","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":839,"line_end":839,"original":"拥有这些严重罕见变异","replacement":"携带这些严重罕见变异","category":"搭配不当","severity":"minor","rationale":"变异（variant）与“携带”搭配符合遗传学表述习惯，“拥有变异”生硬且易被理解为“占有”。","confidence":0.8,"basis":"汉语动宾搭配习惯；遗传学文献常用“携带变异/等位基因”。"},
+  {"id":"g002","line_start":840,"line_end":840,"original":"已经导致了对精神综合症合理药物开发的一些初步尝试","replacement":"已经促成了针对精神综合症合理药物开发的一些初步尝试","category":"搭配不当","severity":"minor","rationale":"“导致”在汉语中多引致负面结果，此处为中性/积极结果（促成药物研发尝试），应改用“促成”；“对……开发”改为“针对……开发”更合习惯。","confidence":0.75,"basis":"“导致”多用于不良后果的语义限制；“针对……的开发”为常见搭配。"},
+  {"id":"g003","line_start":848,"line_end":848,"original":"高渗透性等位基因","replacement":"高外显率等位基因","category":"术语翻译错误","severity":"major","rationale":"penetrance 在遗传学中的通行译名为“外显率”，“渗透性”为渗透（permeability）之意，属误译；本章第 184 行已使用“外显率”，此处不一致。","confidence":0.9,"basis":"本章 184 行“可变、部分或不完全外显率”；遗传学通行译名 penetrance=外显率。"},
+  {"id":"g004","line_start":848,"line_end":848,"original":"提供了足够的能力来检测","replacement":"提供了足够的检验效能来检测","category":"术语翻译错误","severity":"minor","rationale":"此处 power 指统计检验效能（power to detect），译作“能力”丢失统计学含义，易与一般能力混淆。","confidence":0.7,"basis":"遗传学/统计学语境中 power 通行译为“检验效能”或“统计效能”。"},
+  {"id":"g005","line_start":849,"line_end":849,"original":"为追求它们的生物学后果","replacement":"为探究它们的生物学后果","category":"搭配不当","severity":"minor","rationale":"“追求……后果”动宾搭配不合逻辑，后果只能被探究/追索而非“追求”；原文 pursue 在此义为“探究、追溯”。","confidence":0.75,"basis":"汉语动宾搭配限制；pursue consequences 的语境义为探究。"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"本小节仅做局部语法与措辞修正；penetrance 的全书统一译名由术语 agent 裁定。第 843 行“表现型”与本章其余各处一致，未改。"}

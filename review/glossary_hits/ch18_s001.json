@@ -1,0 +1,354 @@
+{
+ "unit_id": "ch18_s001",
+ "entries": [
+  {
+   "en": "rapidly adapting low-threshold mechanoreceptors (RALTMRs)",
+   "zh": "快适应低阈值机械感受器",
+   "abbrev": [
+    "RALTMRs"
+   ],
+   "source_line": 5952
+  },
+  {
+   "en": "Mas-related G protein-coupled receptor (Mrgpr)",
+   "zh": "Mas相关三磷酸鸟苷结合蛋白偶联受体",
+   "abbrev": [
+    "Mrgpr"
+   ],
+   "source_line": 4146
+  },
+  {
+   "en": "calcitonin gene–related peptide (CGRP)",
+   "zh": "降钙素基因相关肽",
+   "abbrev": [
+    "CGRP"
+   ],
+   "source_line": 952
+  },
+  {
+   "en": "muscle-specific trk-related receptor with a kringle domain(MuSK)",
+   "zh": "跨膜受体蛋白酪氨酸激酶",
+   "abbrev": [
+    "MuSK"
+   ],
+   "source_line": 4550
+  },
+  {
+   "en": "brain derived neurotrophic factor (BDNF)",
+   "zh": "脑源性神经营养因子",
+   "abbrev": [
+    "BDNF"
+   ],
+   "source_line": 878
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "low-threshold mechanoreceptors (LTMR)",
+   "zh": "低阈值机械感受器",
+   "abbrev": [
+    "LTMR"
+   ],
+   "source_line": 4011
+  },
+  {
+   "en": "PTEN-induced putative kinase 1 (PINK1)",
+   "zh": "蛋白酪氨酸磷酸酶基因诱导假定激酶1",
+   "abbrev": [
+    "PINK1"
+   ],
+   "source_line": 5570
+  },
+  {
+   "en": "Receptor tyrosine kinase",
+   "zh": "受体酪氨酸激酶",
+   "abbrev": [],
+   "source_line": 6000
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "cGMP-dependent protein kinase (PKG)",
+   "zh": "环磷酸腺苷依赖蛋白激酶",
+   "abbrev": [
+    "PKG"
+   ],
+   "source_line": 1151
+  },
+  {
+   "en": "ciliary neurotrophic factor (CNTF)",
+   "zh": "睫状神经营养因子",
+   "abbrev": [
+    "CNTF"
+   ],
+   "source_line": 1274
+  },
+  {
+   "en": "enhanced green fluorescent protein (eGFP)",
+   "zh": "增强型绿色荧光蛋白",
+   "abbrev": [
+    "eGFP"
+   ],
+   "source_line": 2141
+  },
+  {
+   "en": "Ephrin type-B receptor 6 (EphB6)",
+   "zh": "酪氨酸蛋白激酶受体B6",
+   "abbrev": [
+    "EphB6"
+   ],
+   "source_line": 2156
+  },
+  {
+   "en": "fibroblast growth factor (FGF)",
+   "zh": "成纤维细胞生长因子",
+   "abbrev": [
+    "FGF"
+   ],
+   "source_line": 2363
+  },
+  {
+   "en": "G protein-coupled receptors",
+   "zh": "G-蛋白偶联受体",
+   "abbrev": [],
+   "source_line": 2580
+  },
+  {
+   "en": "green fluorescent protein (GFP)",
+   "zh": "绿色荧光蛋白",
+   "abbrev": [
+    "GFP"
+   ],
+   "source_line": 2840
+  },
+  {
+   "en": "growth associated protein 43 (GAP-43)",
+   "zh": "神经生长相关蛋白-43",
+   "abbrev": [
+    "GAP-43"
+   ],
+   "source_line": 2858
+  },
+  {
+   "en": "high-threshold mechanoreceptor (HTMR)",
+   "zh": "高阈值机械感受器",
+   "abbrev": [
+    "HTMR"
+   ],
+   "source_line": 3064
+  },
+  {
+   "en": "Janus kinase-signal transducer and activator of transcription (JAK/STAT)",
+   "zh": "两面神激酶-信号转导和转录激活因子",
+   "abbrev": [
+    "JAK/STAT"
+   ],
+   "source_line": 3517
+  },
+  {
+   "en": "nerve growth factor (NGF)",
+   "zh": "神经生长因子",
+   "abbrev": [
+    "NGF"
+   ],
+   "source_line": 4659
+  },
+  {
+   "en": "neurofilament heavy polypeptide (NFH)",
+   "zh": "神经丝重多肽",
+   "abbrev": [
+    "NFH"
+   ],
+   "source_line": 4677
+  },
+  {
+   "en": "peripheral nervous system",
+   "zh": "周围神经系统",
+   "abbrev": [],
+   "source_line": 5338
+  },
+  {
+   "en": "Phosphatase and tensin homolog (PTEN)",
+   "zh": "蛋白酪氨酸磷酸酶基因",
+   "abbrev": [
+    "PTEN"
+   ],
+   "source_line": 5407
+  },
+  {
+   "en": "Spinal proprioceptor",
+   "zh": "脊髓本体感受器",
+   "abbrev": [],
+   "source_line": 6706
+  },
+  {
+   "en": "% tdTomato是tandem dimer Tomato的缩写，是Dr.Roger Tsien的实验室研发出的一种红色荧光蛋白。 % https://www.biomart.cn/webinars/list/2852.htm tdTomato",
+   "zh": "红色荧光蛋白",
+   "abbrev": [],
+   "source_line": 7069
+  },
+  {
+   "en": "adenosine triphosphatases (ATPase)",
+   "zh": "三磷酸腺苷酶",
+   "abbrev": [
+    "ATPase"
+   ],
+   "source_line": 200
+  },
+  {
+   "en": "adenosine triphosphate (ATP)",
+   "zh": "三磷酸腺苷",
+   "abbrev": [
+    "ATP"
+   ],
+   "source_line": 203
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "cAMP response element binding protein (CREB)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CREB"
+   ],
+   "source_line": 973
+  },
+  {
+   "en": "central chemoreceptor",
+   "zh": "中枢化学感受器",
+   "abbrev": [],
+   "source_line": 1077
+  },
+  {
+   "en": "central neuron",
+   "zh": "中枢神经元",
+   "abbrev": [],
+   "source_line": 1089
+  },
+  {
+   "en": "compound muscle action potential (CMAP)",
+   "zh": "复合肌肉动作电位",
+   "abbrev": [
+    "CMAP"
+   ],
+   "source_line": 1373
+  },
+  {
+   "en": "compound nerve action potential",
+   "zh": "复合神经动作电位",
+   "abbrev": [],
+   "source_line": 1376
+  },
+  {
+   "en": "CREB binding protein (CBP)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CBP"
+   ],
+   "source_line": 1517
+  },
+  {
+   "en": "dorsal root ganglion (DRG)",
+   "zh": "背根神经节",
+   "abbrev": [
+    "DRG"
+   ],
+   "source_line": 1885
+  },
+  {
+   "en": "epidermal growth factor (EGF)",
+   "zh": "表皮细胞生长因子",
+   "abbrev": [
+    "EGF"
+   ],
+   "source_line": 2168
+  },
+  {
+   "en": "genetic markers of calcium transients (GCaMPs)",
+   "zh": "钙瞬变的遗传标记",
+   "abbrev": [
+    "GCaMPs"
+   ],
+   "source_line": 2640
+  },
+  {
+   "en": "guanylate kinase associated protein (GK-associated protein)",
+   "zh": "鸟苷酸激酶相关蛋白",
+   "abbrev": [],
+   "source_line": 2886
+  },
+  {
+   "en": "Isolectin B4 (IB4)",
+   "zh": "植物凝集素",
+   "abbrev": [
+    "IB4"
+   ],
+   "source_line": 3467
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

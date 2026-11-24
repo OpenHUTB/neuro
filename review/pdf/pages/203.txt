@@ -1,0 +1,48 @@
+158    Part II / Cell and Molecular Biology of Cells of the Nervous System
+Postsynaptic
+cell
+Presynaptic
+cell
+Astrocyte
+A
+B
+C1
+C2
+Ca2+
+Glutamate
+Glutamate
+transporter
+Glutamate
+Astrocyte
+Ca2+ permeable
+AMPA receptor
+AMPA receptors
+Presynaptic
+cell
+Postsynaptic
+cell
+Figure 7–19  Astrocyte processes are intimately associated 
+with synapses.
+A. Astrocytes occupy discrete volumes. The central astrocyte 
+(green) is shown to occupy a volume distinct from its three neigh­
+bors (red), with only a small overlap (yellow) at the ends of their 
+processes, which are interconnected by gap junctions Bar = 20 μm. 
+(Reproduced, with permission, from Bushong et al. 2002. 
+Copyright © 2002 Society for Neuroscience.)
+B. This high-voltage electron micrograph shows several thick pro­
+cesses emanating from the cell body of an astrocyte and branch­
+ing into extraordinarily fine processes. The typical envelopment 
+of a blood vessel is shown at lower right. (Reproduced, with per­
+mission, from Hama et al. 1994. Copyright © 1994 Wiley.)
+C. The processes of astrocytes are intimately associated with 
+both presynaptic and postsynaptic elements. 1. The close asso­
+ciation between astrocyte processes and synapses is seen in 
+this electron micrograph of hippocampal cells. (Reproduced, 
+with permission, from Ventura and Harris 1999. Copyright © 
+1999 Society for Neuroscience.) 2. Glutamate released from 
+the presynaptic neuron activates not only receptors on the 
+postsynaptic neuron but also AMPA-type (α-amino-3-hydroxy-
+5-methylisoxazole-4-propionate) receptors on astrocytes. 
+Astrocytes remove glutamate from the synaptic cleft by uptake 
+through high-affinity transporters. (Adapted from Gallo and 
+Chittajallu 2001.)

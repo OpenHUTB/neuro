@@ -1,0 +1,56 @@
+Chapter 35 / The Control of Gaze    879
+Figure 35–16  Vergence movements. When the eyes 
+focus on a distant mountain, images of the mountain lie on 
+the foveae, while those of the tree in the forefront occupy 
+different retinal positions, yielding the percept of a double 
+image. When the viewer looks instead at the tree, the ver­
+gence system must rotate each eye inward. Now the tree’s 
+image occupies similar positions on both foveae and is 
+seen as one object, but the mountain’s images occupy 
+different locations on the retinas and appear double. 
+(Reproduced, with permission, from F.A. Miles.)
+be more important for initiating pursuit. This area has 
+neurons that fire in association with ipsiversive smooth 
+pursuit. Electrical stimulation of the frontal eye field 
+initiates ipsiversive pursuit, whereas lesions of this area 
+diminish but do not eliminate smooth pursuit.
+In humans, disruption of the pursuit pathway any­
+where along its course, including lesions at the level 
+of cortical, cerebellar, and brain stem areas, prevents 
+adequate smooth-pursuit eye movements. Instead, 
+moving targets are tracked using a combination of 
+defective smooth-pursuit movements (the velocity is 
+less than that of the target) and small saccades. Patients 
+with brain stem and cerebellar lesions cannot pursue 
+targets moving toward the side of the lesion.
+Patients with parietal deficits that include the 
+motion-sensitive areas have two different types of 
+deficit. The first is a directional deficit that resem­
+bles that of monkeys with lesions of the medial supe­
+rior temporal area: targets moving toward the side 
+of the lesion cannot be tracked. The second is a reti­
+notopic deficit that resembles the deficit of monkeys 
+Focus on mountain
+Focus on tree
+Mountain
+Tree
+Fovea
+Fovea
+with lesions of the middle temporal area: There is an 
+impairment of smooth pursuit of a stimulus limited to 
+the visual hemifield opposite the lesion, regardless of 
+the direction of motion.
+The Vergence System Aligns the Eyes to 
+Look at Targets at Different Depths
+The smooth-pursuit and saccade systems produce 
+conjugate eye movements: Both eyes move in the same 
+direction and at the same speed. In contrast, the ver­
+gence system produces disconjugate movements of 
+the eyes. When we look at an object that is close to us, 
+our eyes converge or rotate toward each other; when 
+we look at an object that is farther away, they diverge 
+or rotate away from each other (Figure 35–16). These 
+disconjugate movements ensure that the image of the 
+object falls on the foveae of both retinas. Whereas 
+the visual system uses slight differences in left and 
+right retinal positions, or retinal disparity, to create a 

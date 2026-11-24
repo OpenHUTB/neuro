@@ -1,0 +1,76 @@
+512    Part IV / Perception
+Figure 21–13  A cortical computational module.  
+A chunk of cortical tissue roughly 1 mm square 
+contains an orientation hypercolumn (a full cycle of 
+orientation columns), one cycle of left- and right-
+eye ocular-dominance columns, and blobs and 
+interblobs. This module would presumably contain 
+all of the functional and anatomical cell types of 
+primary visual cortex, which would be repeated 
+hundreds of times to cover the visual field. 
+(Adapted from Hubel 1988.)
+For every visual attribute to be analyzed at each 
+position in the visual field, there must be adequate til­
+ing, or coverage, of neurons with different functional 
+properties. As one moves in any direction across the 
+cortical surface, the progression of the visuotopic loca­
+tion of receptive fields is gradual, whereas the cycling 
+of columns occurs more rapidly. Any given position in 
+the visual field can therefore be analyzed adequately 
+in terms of the orientation of contours, the color and 
+direction of movement of objects, and stereoscopic 
+depth by a single computational module. The small 
+segment of visual cortex that comprises such a module 
+represents all possible values of all the columnar sys­
+tems (Figure 21–13).
+The columnar systems serve as the substrate for 
+two fundamental types of connectivity along the vis­
+ual pathway. Serial processing occurs in the successive 
+connections between cortical areas, connections that 
+run from the back of the brain forward. At the same 
+time, parallel processing occurs simultaneously in sub­
+sets of fibers that process different submodalities such 
+as form, color, and movement, continuing the neural 
+processing strategy started in the retina.
+Many areas of visual cortex reflect this arrange­
+ment; for example, functionally specific cells in V1 
+communicate with cells of the same specificity in V2. 
+These pathways are not absolutely segregated, how­
+ever, for there is some mixing of information between 
+different visual attributes (Figure 21–14).
+Blobs
+Orientation
+columns
+Orientation
+preference
+Left eye
+Right eye
+Ocular 
+dominance 
+columns:
+Columnar organization confers several advantages. 
+It minimizes the distance required for neurons with 
+similar functional properties to communicate with one 
+another and allows them to share inputs from discrete 
+pathways that convey information about particular sen­
+sory attributes. This efficient connectivity economizes 
+on the use of brain volume and maximizes processing 
+speed. The clustering of neurons into functional groups, 
+as in the columns of the cortex, allows the brain to mini­
+mize the number of neurons required for analyzing 
+different attributes. If all neurons were tuned for every 
+attribute, the resultant combinatorial explosion would 
+require a prohibitive number of neurons.
+Intrinsic Cortical Circuits Transform 
+Neural Information
+Each area of the visual cortex transforms information 
+gathered by the eyes and processed at earlier synap­
+tic relays into a signal that represents the visual scene. 
+This transformation is accomplished by local circuits 
+comprising both excitatory and inhibitory neurons.
+The principal input to the primary visual cortex 
+comes from three parallel pathways that originate 
+in the parvocellular, magnocellular, and the blue/
+yellow channels of koniocellular layers of the LGN 
+(see Figure 21–12). Neurons in the parvocellular lay­
+ers project to cortical layers IVCβ and 6, those in the 

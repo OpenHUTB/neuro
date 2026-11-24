@@ -1,0 +1,75 @@
+Chapter 21 / The Constructive Nature of Visual Processing    515
+Feedback projections are thought to provide a 
+means whereby higher centers in a pathway can influ­
+ence lower ones. The number of neurons projecting 
+from the cortex to the LGN is 10-fold the number pro­
+jecting from the LGN to the cortex. Although this feed­
+back projection is obviously important, its function is 
+largely unknown.
+The activity of the excitatory pyramidal and spiny 
+stellate neurons that mediate information flow into or 
+out of cortical regions is also tightly controlled by local 
+networks of inhibitory interneurons. The spike rates of 
+excitatory neurons are constantly nonlinearly balanced 
+by matched inhibition that maintains the stability of 
+the neural response to an input. Inhibitory interneu­
+rons come in multiple classes distinguished by their 
+morphology and their coexpression of distinct pep­
+tides such as parvalbumin, somatostatin, or vasoactive 
+intestinal polypeptide (VIP). Some of these interneu­
+rons form cascading circuits where interneurons of one 
+class target interneurons of another class, which then 
+target excitatory neurons. This leads to multistep con­
+trol mechanisms in the neural circuit whereby increas­
+ing activity in the first class of inhibitory interneurons 
+reduces activity in the second class, disinhibiting and 
+increasing responses in the excitatory targets at the end 
+of the cascade. Such motifs of inhibitory control are 
+likely to be common to multiple cortical sensory areas.
+In addition to serial feedforward, feedback, and 
+local recurrent connections, fibers that travel parallel 
+to the cortical surface within each layer provide long-
+range horizontal connections (Figure 21–16). These 
+connections and their role in the functional architec­
+ture of cortex were analyzed by Charles Gilbert and 
+Torsten Wiesel, who used intracellular recordings and 
+dye injection to correlate anatomical features with cor­
+tical function. Because the visual cortex is organized 
+visuotopically, the horizontal connections allow target 
+neurons to integrate information over a relatively large 
+area of the visual field and are therefore important in 
+assembling the components of a visual image into a 
+unified percept.
+Integration can also be achieved by other means. 
+The considerable convergence and divergence of con­
+nections at the synaptic relays of the afferent visual 
+pathway imply that the receptive fields of neurons 
+are larger and more complex at each successive relay 
+and thus have an integrative function. Feedback con­
+nections may also support integration, both because of 
+their divergence and because they originate from cells 
+with larger receptive fields.
+Layer V 
+pyramid
+projecting to 
+layers II, III
+Layer V 
+pyramid
+projecting to 
+layer VI
+Layer VI 
+pyramid
+projecting to 
+layer IV
+Layer VI 
+pyramid
+projecting to 
+layers II, III
+I
+II, III
+IVA
+IVB
+IVCα
+IVCβ
+V
+VI

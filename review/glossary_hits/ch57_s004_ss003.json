@@ -1,0 +1,342 @@
+{
+ "unit_id": "ch57_s004_ss003",
+ "entries": [
+  {
+   "en": "TWIK—Related K+ Channel 1 (TREK-1)",
+   "zh": "弱内向整流相关的钾离子通道 1",
+   "abbrev": [
+    "TREK-1"
+   ],
+   "source_line": 7458
+  },
+  {
+   "en": "autosomal dominant nocturnal frontal lobe epilepsy (ADNFLE)",
+   "zh": "常染色体显性遗传夜间额叶癫痫",
+   "abbrev": [
+    "ADNFLE"
+   ],
+   "source_line": 663
+  },
+  {
+   "en": "Congenital muscular dystrophy",
+   "zh": "先天性肌营养不良",
+   "abbrev": [],
+   "source_line": 1410
+  },
+  {
+   "en": "DMD",
+   "zh": "进行性肌营养不良症",
+   "abbrev": [],
+   "source_line": 1833
+  },
+  {
+   "en": "Fukuyama congenital muscular dystrophy",
+   "zh": "福山型先天性肌营养不良",
+   "abbrev": [],
+   "source_line": 2540
+  },
+  {
+   "en": "hyperpolarization-activated cyclic nucleotide-gated channel (HCN)",
+   "zh": "超极化激活环核苷酸门控阳离子通道",
+   "abbrev": [
+    "HCN"
+   ],
+   "source_line": 3169
+  },
+  {
+   "en": "Hypokalemic periodic paralysis (HypoPP)",
+   "zh": "低钾性周期性麻痹",
+   "abbrev": [
+    "HypoPP"
+   ],
+   "source_line": 3185
+  },
+  {
+   "en": "Myotonic dystrophy",
+   "zh": "强直性肌营养不良",
+   "abbrev": [],
+   "source_line": 4598
+  },
+  {
+   "en": "cGMP-dependent protein kinase (PKG)",
+   "zh": "环磷酸腺苷依赖蛋白激酶",
+   "abbrev": [
+    "PKG"
+   ],
+   "source_line": 1151
+  },
+  {
+   "en": "G protein–gated inward-rectifier K+ (GIRK)",
+   "zh": "G蛋白门控的内向整流钾",
+   "abbrev": [
+    "GIRK"
+   ],
+   "source_line": 2583
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "autosomal dominant (AD)",
+   "zh": "常染色体显性",
+   "abbrev": [
+    "AD"
+   ],
+   "source_line": 660
+  },
+  {
+   "en": "compound muscle action potential (CMAP)",
+   "zh": "复合肌肉动作电位",
+   "abbrev": [
+    "CMAP"
+   ],
+   "source_line": 1373
+  },
+  {
+   "en": "cyclic nucleotide–gated channel",
+   "zh": "环核苷酸门控离子通道",
+   "abbrev": [],
+   "source_line": 1578
+  },
+  {
+   "en": "dystroglycan",
+   "zh": "肌营养不良蛋白聚糖",
+   "abbrev": [],
+   "source_line": 1981
+  },
+  {
+   "en": "KCNJ",
+   "zh": "钾内向整流通道亚家族 J 成员",
+   "abbrev": [],
+   "source_line": 3678
+  },
+  {
+   "en": "llarge conductance voltage-and calcium-activated K+ (BK channels)",
+   "zh": "大电导钙激活钾离子通道",
+   "abbrev": [
+    "BK channels"
+   ],
+   "source_line": 3768
+  },
+  {
+   "en": "Mas-related G protein-coupled receptor (Mrgpr)",
+   "zh": "Mas相关三磷酸鸟苷结合蛋白偶联受体",
+   "abbrev": [
+    "Mrgpr"
+   ],
+   "source_line": 4146
+  },
+  {
+   "en": "pentameric ligand-gated ion channels (pLGIC)",
+   "zh": "五聚体配体门控离子通道",
+   "abbrev": [
+    "pLGIC"
+   ],
+   "source_line": 5293
+  },
+  {
+   "en": "peronial myoatrophy (Charcot-Marie-Tooth, CMT)",
+   "zh": "遗传性神经性肌萎缩",
+   "abbrev": [],
+   "source_line": 5347
+  },
+  {
+   "en": "piezo type mechanosensitive ion channel component 1, Piezo1",
+   "zh": "压电型机械敏感离子通道组件1",
+   "abbrev": [],
+   "source_line": 5455
+  },
+  {
+   "en": "vacuolar-type H^+-ATPase (V-ATPase)",
+   "zh": "空泡型氢离子三磷酸腺苷转运酶",
+   "abbrev": [
+    "V-ATPase"
+   ],
+   "source_line": 7540
+  },
+  {
+   "en": "% voltage-dependent calcium channel voltage-gated Ca^2+ channels (VGCCs, Cav)",
+   "zh": "电压门控~Ca^2+通道",
+   "abbrev": [
+    "VGCCs, Cav"
+   ],
+   "source_line": 7747
+  },
+  {
+   "en": "voltage-gated potassium channels (Kv)",
+   "zh": "电压门控~K+通道",
+   "abbrev": [
+    "Kv"
+   ],
+   "source_line": 7750
+  },
+  {
+   "en": "adenosine triphosphatases (ATPase)",
+   "zh": "三磷酸腺苷酶",
+   "abbrev": [
+    "ATPase"
+   ],
+   "source_line": 200
+  },
+  {
+   "en": "adenosine triphosphate (ATP)",
+   "zh": "三磷酸腺苷",
+   "abbrev": [
+    "ATP"
+   ],
+   "source_line": 203
+  },
+  {
+   "en": "autosomal recessive (AR)",
+   "zh": "常染色体隐性",
+   "abbrev": [
+    "AR"
+   ],
+   "source_line": 666
+  },
+  {
+   "en": "Becker muscular dystrophy",
+   "zh": "贝克肌营养不良",
+   "abbrev": [],
+   "source_line": 767
+  },
+  {
+   "en": "% 昼夜节律转录因子 BMAL1",
+   "zh": "脑和肌肉芳烃受体核转位蛋白1",
+   "abbrev": [],
+   "source_line": 839
+  },
+  {
+   "en": "cAMP response element binding protein (CREB)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CREB"
+   ],
+   "source_line": 973
+  },
+  {
+   "en": "compound nerve action potential",
+   "zh": "复合神经动作电位",
+   "abbrev": [],
+   "source_line": 1376
+  },
+  {
+   "en": "congenital sensory neuropathy",
+   "zh": "先天性感觉性神经病变",
+   "abbrev": [],
+   "source_line": 1416
+  },
+  {
+   "en": "CREB binding protein (CBP)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CBP"
+   ],
+   "source_line": 1517
+  },
+  {
+   "en": "Emery-Dreifuss muscular dystrophy",
+   "zh": "埃默里-德赖弗斯肌营养不良",
+   "abbrev": [],
+   "source_line": 2103
+  },
+  {
+   "en": "excitatory postsynaptic currents (EPSCs)",
+   "zh": "兴奋性突触后电流",
+   "abbrev": [
+    "EPSCs"
+   ],
+   "source_line": 2231
+  },
+  {
+   "en": "Excitatory PostSynaptic Potential (EPSP)",
+   "zh": "兴奋性突触后电位",
+   "abbrev": [
+    "EPSP"
+   ],
+   "source_line": 2234
+  },
+  {
+   "en": "field excitatory postsynaptic potential (fEPSP)",
+   "zh": "兴奋性突触后电位场",
+   "abbrev": [
+    "fEPSP"
+   ],
+   "source_line": 2372
+  },
+  {
+   "en": "F-Actin",
+   "zh": "纤维状肌动蛋白",
+   "abbrev": [],
+   "source_line": 2577
+  },
+  {
+   "en": "genetically encoded voltage indicators (GEVIs)",
+   "zh": "基因编码的电压指示剂",
+   "abbrev": [
+    "GEVIs"
+   ],
+   "source_line": 2643
+  },
+  {
+   "en": "likely gene disrupting (LGD)",
+   "zh": "可能的基因破坏",
+   "abbrev": [
+    "LGD"
+   ],
+   "source_line": 3930
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

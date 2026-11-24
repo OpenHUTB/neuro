@@ -1,0 +1,355 @@
+{
+ "unit_id": "ch63_s007_ss002",
+ "entries": [
+  {
+   "en": "cAMP response element binding protein (CREB)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CREB"
+   ],
+   "source_line": 973
+  },
+  {
+   "en": "CREB binding protein (CBP)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CBP"
+   ],
+   "source_line": 1517
+  },
+  {
+   "en": "cAMP response element (CRE)",
+   "zh": "环磷酸腺苷应答元件",
+   "abbrev": [
+    "CRE"
+   ],
+   "source_line": 970
+  },
+  {
+   "en": "% 3型 spinocerebellar ataxias (SCAs)",
+   "zh": "脊髓小脑共济失调",
+   "abbrev": [
+    "SCAs"
+   ],
+   "source_line": 6722
+  },
+  {
+   "en": "cytoplasmic polyadenylation element binding protein (CPEB)",
+   "zh": "胞质聚腺苷酸化元件结合蛋白",
+   "abbrev": [
+    "CPEB"
+   ],
+   "source_line": 1602
+  },
+  {
+   "en": "PIWI-interacting RNA (piRNA)",
+   "zh": "与Piwi蛋白相作用的核糖核酸",
+   "abbrev": [
+    "piRNA"
+   ],
+   "source_line": 5476
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "RNA-binding protein",
+   "zh": "核糖核酸结合蛋白",
+   "abbrev": [],
+   "source_line": 6196
+  },
+  {
+   "en": "% ？ Staufen",
+   "zh": "双链核糖核酸结合蛋白",
+   "abbrev": [],
+   "source_line": 6764
+  },
+  {
+   "en": "Ataxin-1 (ATXN1)",
+   "zh": "共济失调蛋白-1",
+   "abbrev": [
+    "ATXN1"
+   ],
+   "source_line": 624
+  },
+  {
+   "en": "cGMP-dependent protein kinase (PKG)",
+   "zh": "环磷酸腺苷依赖蛋白激酶",
+   "abbrev": [
+    "PKG"
+   ],
+   "source_line": 1151
+  },
+  {
+   "en": "complementary DNA (cDNA)",
+   "zh": "互补脱氧核糖核酸",
+   "abbrev": [
+    "cDNA"
+   ],
+   "source_line": 1358
+  },
+  {
+   "en": "DeoxyriboNucleic Acid (DNA)",
+   "zh": "脱氧核糖核酸",
+   "abbrev": [
+    "DNA"
+   ],
+   "source_line": 1758
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "Suppressor of cytokine signaling 3 (SOCS3)",
+   "zh": "细胞因子信号通路抑制因子3",
+   "abbrev": [
+    "SOCS3"
+   ],
+   "source_line": 6971
+  },
+  {
+   "en": "cyclic adenosine monophosphate (cAMP)",
+   "zh": "环磷酸腺苷",
+   "abbrev": [
+    "cAMP"
+   ],
+   "source_line": 1568
+  },
+  {
+   "en": "GTP-bindingprotein (G protein, GTP, Guanosine triphosphate)",
+   "zh": "三磷酸鸟苷结合蛋白",
+   "abbrev": [],
+   "source_line": 2874
+  },
+  {
+   "en": "huntingtin",
+   "zh": "亨廷顿蛋白",
+   "abbrev": [],
+   "source_line": 3151
+  },
+  {
+   "en": "Janus kinase-signal transducer and activator of transcription (JAK/STAT)",
+   "zh": "两面神激酶-信号转导和转录激活因子",
+   "abbrev": [
+    "JAK/STAT"
+   ],
+   "source_line": 3517
+  },
+  {
+   "en": "Mas-related G protein-coupled receptor (Mrgpr)",
+   "zh": "Mas相关三磷酸鸟苷结合蛋白偶联受体",
+   "abbrev": [
+    "Mrgpr"
+   ],
+   "source_line": 4146
+  },
+  {
+   "en": "phosphate-activated glutaminase (PAG)",
+   "zh": "磷酸激活的谷氨酰胺酶",
+   "abbrev": [
+    "PAG"
+   ],
+   "source_line": 5410
+  },
+  {
+   "en": "Poly A binding protein",
+   "zh": "多聚腺苷酸结合蛋白",
+   "abbrev": [],
+   "source_line": 5576
+  },
+  {
+   "en": "Ptf1a",
+   "zh": "胰腺特异转录因子1Α",
+   "abbrev": [],
+   "source_line": 5856
+  },
+  {
+   "en": "set domain containing 1A (SETDIA)",
+   "zh": "组蛋白H3赖氨酸4特异性甲基转移酶",
+   "abbrev": [
+    "SETDIA"
+   ],
+   "source_line": 6498
+  },
+  {
+   "en": "synaptotagmin",
+   "zh": "突触结合蛋白",
+   "abbrev": [],
+   "source_line": 7017
+  },
+  {
+   "en": "synaptotagmin-1 (syt1)",
+   "zh": "突触结合蛋白1",
+   "abbrev": [
+    "syt1"
+   ],
+   "source_line": 7020
+  },
+  {
+   "en": "ventral spinocerebellar tract (VSCT)",
+   "zh": "腹侧脊髓小脑束神经元",
+   "abbrev": [
+    "VSCT"
+   ],
+   "source_line": 7606
+  },
+  {
+   "en": "adenosine triphosphate (ADP)",
+   "zh": "二磷酸腺苷",
+   "abbrev": [
+    "ADP"
+   ],
+   "source_line": 194
+  },
+  {
+   "en": "adenosine triphosphatases (ATPase)",
+   "zh": "三磷酸腺苷酶",
+   "abbrev": [
+    "ATPase"
+   ],
+   "source_line": 200
+  },
+  {
+   "en": "adenosine triphosphate (ATP)",
+   "zh": "三磷酸腺苷",
+   "abbrev": [
+    "ATP"
+   ],
+   "source_line": 203
+  },
+  {
+   "en": "apoptosis activating factor-1 (Apaf-1)",
+   "zh": "凋亡蛋白酶激活因子1",
+   "abbrev": [
+    "Apaf-1"
+   ],
+   "source_line": 554
+  },
+  {
+   "en": "arrestin",
+   "zh": "抑制蛋白",
+   "abbrev": [],
+   "source_line": 594
+  },
+  {
+   "en": "Calcium-calmodulin (CaM)-dependent protein kinase II (CaMKII)",
+   "zh": "钙/钙调蛋白依赖性蛋白激酶 2",
+   "abbrev": [
+    "CaM",
+    "CaMKII"
+   ],
+   "source_line": 955
+  },
+  {
+   "en": "Capicua (CIC)",
+   "zh": "Capicua转录阻抑蛋白",
+   "abbrev": [
+    "CIC"
+   ],
+   "source_line": 994
+  },
+  {
+   "en": "dorsal spinocerebellar tract (DSCT)",
+   "zh": "脊髓小脑背侧束",
+   "abbrev": [
+    "DSCT"
+   ],
+   "source_line": 1888
+  },
+  {
+   "en": "extracellular signal-regulated kinase",
+   "zh": "细胞外信号调节激酶",
+   "abbrev": [],
+   "source_line": 2276
+  },
+  {
+   "en": "genotypephenotype",
+   "zh": "基因型-表现型",
+   "abbrev": [],
+   "source_line": 2658
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "glutamine (Gln)",
+   "zh": "谷氨酰胺",
+   "abbrev": [
+    "Gln"
+   ],
+   "source_line": 2771
+  },
+  {
+   "en": "glutamine synthetase (GS)",
+   "zh": "谷氨酰胺合成酶",
+   "abbrev": [
+    "GS"
+   ],
+   "source_line": 2774
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

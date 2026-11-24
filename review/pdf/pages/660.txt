@@ -1,0 +1,57 @@
+Chapter 26 / Auditory Processing by the Cochlea    615
+A
+B
+Myosin
+Resting potential
+Resting position
+a
+b
+c
+d
+Ca2+
+K+
++20 mV
++400 nm
+–400 nm
+a
+b
+c
+0
+d
+–7 mV
+Receptor
+potential
+Hair-bundle
+displacement
+Figure 26–12  Adaptation of mechanoelectrical transduction 
+in hair cells. A. Prolonged deflection of the hair bundle in the 
+positive direction (upper trace) elicits an initial depolarization 
+followed by a decline to a plateau and an undershoot at the 
+cessation of the stimulus (lower trace). The four schematic 
+hair-cell bundles illustrate the states of the transduction chan­
+nels before (a) and during the illustrated phases of the adapta­
+tion (b–d). Initially, the stimulation increases tension in the tip 
+link (second bundle), thus opening transduction channels. As 
+stimulation continues, however, a tip link’s upper attachment is 
+thought to slide down the stereocilium, allowing each channel 
+to close during adaptation (third bundle). Prolonged deflection 
+of the hair bundle in the negative direction elicits a comple­
+mentary response. The cell is slightly hyperpolarized at first but 
+shows a rebound depolarization at the end of stimulation; ten­
+sion is restored to the initially slack tip link as myosin molecules 
+actively pull up the link’s upper insertion.
+B. As adaptation proceeds, the sigmoidal relation between 
+hair bundle displacement and the receptor potential of the 
+hair cell shifts to the right along the abscissa, in the direc­
+tion of the new hair-bundle position (dashed line), without 
+substantial changes in the curve’s shape or amplitude. The 
+shift explains why the receptor potential decreases over 
+time as shown in A between states b and c, restoring the 
+membrane potential of the hair cell to near its value when 
+there is no stimulus. This result implies that adaptation 
+restores mechanical sensitivity to small rapid deflections of 
+the hair bundle in the presence of a protracted stimulus that 
+would otherwise saturate mechanoelectrical transduction. 
+The four states of the transduction channels shown in A are 
+marked (a–d). (Adapted, with permission, from Hudspeth 
+and Gillespie 1994.)

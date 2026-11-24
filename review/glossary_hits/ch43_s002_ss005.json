@@ -1,0 +1,331 @@
+{
+ "unit_id": "ch43_s002_ss005",
+ "entries": [
+  {
+   "en": "growth associated protein 43 (GAP-43)",
+   "zh": "神经生长相关蛋白-43",
+   "abbrev": [
+    "GAP-43"
+   ],
+   "source_line": 2858
+  },
+  {
+   "en": "neural cell adhesion molecule (NCAM)",
+   "zh": "神经细胞粘附分子",
+   "abbrev": [
+    "NCAM"
+   ],
+   "source_line": 4712
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "designer receptors exclusively activated by designer drugs (DREADDs)",
+   "zh": "设计药物激活的设计受体",
+   "abbrev": [
+    "DREADDs"
+   ],
+   "source_line": 1773
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "Heritability",
+   "zh": "遗传可能性",
+   "abbrev": [],
+   "source_line": 3035
+  },
+  {
+   "en": "induced pluripotent stem (iPS)",
+   "zh": "诱导的多能性干细胞",
+   "abbrev": [
+    "iPS"
+   ],
+   "source_line": 3239
+  },
+  {
+   "en": "% A genetically identified type of mouse retinal ganglion cell called JAMB (J-RGC)3 JamB retinal ganglion cell (J-RGC)",
+   "zh": "JamB 视网膜神经节细胞",
+   "abbrev": [
+    "J-RGC",
+    "J-RGC"
+   ],
+   "source_line": 3493
+  },
+  {
+   "en": "magnocellular ganglion cell",
+   "zh": "大神经节细胞",
+   "abbrev": [],
+   "source_line": 4059
+  },
+  {
+   "en": "Molecular Genetics",
+   "zh": "分子遗传学",
+   "abbrev": [],
+   "source_line": 4460
+  },
+  {
+   "en": "Montreal Neurological Institute space (MNI)",
+   "zh": "蒙特利尔神经研究所空间",
+   "abbrev": [
+    "MNI"
+   ],
+   "source_line": 4469
+  },
+  {
+   "en": "movement-related neuron",
+   "zh": "运动相关神经元",
+   "abbrev": [],
+   "source_line": 4520
+  },
+  {
+   "en": "nerve growth factor (NGF)",
+   "zh": "神经生长因子",
+   "abbrev": [
+    "NGF"
+   ],
+   "source_line": 4659
+  },
+  {
+   "en": "neural correlate",
+   "zh": "神经相关物",
+   "abbrev": [],
+   "source_line": 4668
+  },
+  {
+   "en": "Neuroendocrine cell",
+   "zh": "神经内分泌细胞",
+   "abbrev": [],
+   "source_line": 4733
+  },
+  {
+   "en": "neuropil",
+   "zh": "神经胶质细胞",
+   "abbrev": [],
+   "source_line": 4760
+  },
+  {
+   "en": "neuropilins",
+   "zh": "神经轴突指导分子",
+   "abbrev": [],
+   "source_line": 4763
+  },
+  {
+   "en": "organism biology",
+   "zh": "有机体生物学",
+   "abbrev": [],
+   "source_line": 5021
+  },
+  {
+   "en": "perinodal astroglial processes (PNP)",
+   "zh": "神经结节周围的星状胶质细胞突起",
+   "abbrev": [
+    "PNP"
+   ],
+   "source_line": 5329
+  },
+  {
+   "en": "peronial myoatrophy (Charcot-Marie-Tooth, CMT)",
+   "zh": "遗传性神经性肌萎缩",
+   "abbrev": [],
+   "source_line": 5347
+  },
+  {
+   "en": "Retinal ganglion cells (RGC)",
+   "zh": "视网膜神经节细胞",
+   "abbrev": [
+    "RGC"
+   ],
+   "source_line": 6082
+  },
+  {
+   "en": "sleep-promoting neuron",
+   "zh": "睡眠促进神经元",
+   "abbrev": [],
+   "source_line": 6605
+  },
+  {
+   "en": "the biology of the mind",
+   "zh": "心理生物学",
+   "abbrev": [],
+   "source_line": 7143
+  },
+  {
+   "en": "TWIK—Related K+ Channel 1 (TREK-1)",
+   "zh": "弱内向整流相关的钾离子通道 1",
+   "abbrev": [
+    "TREK-1"
+   ],
+   "source_line": 7458
+  },
+  {
+   "en": "utilization behavior",
+   "zh": "使用性行为",
+   "abbrev": [],
+   "source_line": 7519
+  },
+  {
+   "en": "wake-promoting neuron",
+   "zh": "觉醒促进神经元",
+   "abbrev": [],
+   "source_line": 7772
+  },
+  {
+   "en": "-melanocyte-stimulating hormone (-MSH)",
+   "zh": "-黑素细胞刺激素",
+   "abbrev": [
+    "-MSH"
+   ],
+   "source_line": 70
+  },
+  {
+   "en": "a disintegrin and metalloproteinase (ADAM)",
+   "zh": "一种去整合蛋白和金属蛋白酶",
+   "abbrev": [
+    "ADAM"
+   ],
+   "source_line": 79
+  },
+  {
+   "en": "abducens nerve (abducens)",
+   "zh": "外旋神经",
+   "abbrev": [
+    "abducens"
+   ],
+   "source_line": 101
+  },
+  {
+   "en": "abducens nucleus",
+   "zh": "外旋神经核",
+   "abbrev": [],
+   "source_line": 104
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "% XI accessory nerve",
+   "zh": "副神经",
+   "abbrev": [],
+   "source_line": 127
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "adeno-associated virus (AAV)",
+   "zh": "腺相关病毒",
+   "abbrev": [
+    "AAV"
+   ],
+   "source_line": 206
+  },
+  {
+   "en": "% 研究心境（mood）和情绪（emotion）神经基础的科学 affective neuroscience",
+   "zh": "情感神经科学",
+   "abbrev": [],
+   "source_line": 243
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "% 刺鼠相关肽、促食欲相关肽 agoutirelated peptide (AgRP)",
+   "zh": "促食欲相关肽",
+   "abbrev": [
+    "AgRP"
+   ],
+   "source_line": 273
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "% 眼视网膜内网层的一种神经元，其神经突起侧向地投射 amacrine cell",
+   "zh": "无长突细胞",
+   "abbrev": [],
+   "source_line": 349
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

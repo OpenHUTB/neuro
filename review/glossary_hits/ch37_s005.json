@@ -1,0 +1,326 @@
+{
+ "unit_id": "ch37_s005",
+ "entries": [
+  {
+   "en": "James Albus",
+   "zh": "詹姆斯阿尔布斯",
+   "abbrev": [],
+   "source_line": 3496
+  },
+  {
+   "en": "heterosynaptic plasticity",
+   "zh": "异突触可塑性",
+   "abbrev": [],
+   "source_line": 3050
+  },
+  {
+   "en": "homosynaptic plasticity",
+   "zh": "同突触可塑性",
+   "abbrev": [],
+   "source_line": 3100
+  },
+  {
+   "en": "Purkinje cell (PC)",
+   "zh": "浦肯野细胞",
+   "abbrev": [
+    "PC"
+   ],
+   "source_line": 5874
+  },
+  {
+   "en": "Climbing fiber (CF)",
+   "zh": "攀缘纤维",
+   "abbrev": [
+    "CF"
+   ],
+   "source_line": 1292
+  },
+  {
+   "en": "David Marr",
+   "zh": "大卫马尔",
+   "abbrev": [],
+   "source_line": 1663
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "Masao Ito",
+   "zh": "马佐伊托",
+   "abbrev": [],
+   "source_line": 4137
+  },
+  {
+   "en": "Mossy fiber",
+   "zh": "苔藓纤维",
+   "abbrev": [],
+   "source_line": 4488
+  },
+  {
+   "en": "Parallel fiber (PF)",
+   "zh": "平行纤维",
+   "abbrev": [
+    "PF"
+   ],
+   "source_line": 5131
+  },
+  {
+   "en": "spike timing–dependent plasticity (STDP)",
+   "zh": "脉冲时序的可塑性",
+   "abbrev": [
+    "STDP"
+   ],
+   "source_line": 6694
+  },
+  {
+   "en": "designer receptors exclusively activated by designer drugs (DREADDs)",
+   "zh": "设计药物激活的设计受体",
+   "abbrev": [
+    "DREADDs"
+   ],
+   "source_line": 1773
+  },
+  {
+   "en": "extracellular signal-regulated kinase",
+   "zh": "细胞外信号调节激酶",
+   "abbrev": [],
+   "source_line": 2276
+  },
+  {
+   "en": "fibroblast growth factor (FGF)",
+   "zh": "成纤维细胞生长因子",
+   "abbrev": [
+    "FGF"
+   ],
+   "source_line": 2363
+  },
+  {
+   "en": "fibrous astrocyte",
+   "zh": "纤维性星形胶质细胞",
+   "abbrev": [],
+   "source_line": 2366
+  },
+  {
+   "en": "% 赫布的理论认为在同一时间被激发的神经元间的联系会被强化。 % 细胞集合 Hebbian plasticity",
+   "zh": "赫布可塑性",
+   "abbrev": [],
+   "source_line": 2993
+  },
+  {
+   "en": "homeostatic plasticity",
+   "zh": "稳态可塑性",
+   "abbrev": [],
+   "source_line": 3097
+  },
+  {
+   "en": "induced pluripotent stem cells (iPSCs)",
+   "zh": "诱导性多功能干细胞",
+   "abbrev": [
+    "iPSCs"
+   ],
+   "source_line": 3248
+  },
+  {
+   "en": "James Gibson",
+   "zh": "詹姆斯吉布森",
+   "abbrev": [],
+   "source_line": 3499
+  },
+  {
+   "en": "James J. DiCarlo",
+   "zh": "詹姆斯迪卡罗",
+   "abbrev": [],
+   "source_line": 3502
+  },
+  {
+   "en": "James J. Gibson",
+   "zh": "詹姆斯吉布森",
+   "abbrev": [],
+   "source_line": 3505
+  },
+  {
+   "en": "James Olds",
+   "zh": "詹姆斯奥尔兹",
+   "abbrev": [],
+   "source_line": 3508
+  },
+  {
+   "en": "James Papez",
+   "zh": "詹姆斯帕佩兹",
+   "abbrev": [],
+   "source_line": 3511
+  },
+  {
+   "en": "James Rothman",
+   "zh": "詹姆斯罗斯曼",
+   "abbrev": [],
+   "source_line": 3514
+  },
+  {
+   "en": "Janus kinase-signal transducer and activator of transcription (JAK/STAT)",
+   "zh": "两面神激酶-信号转导和转录激活因子",
+   "abbrev": [
+    "JAK/STAT"
+   ],
+   "source_line": 3517
+  },
+  {
+   "en": "likely gene disrupting (LGD)",
+   "zh": "可能的基因破坏",
+   "abbrev": [
+    "LGD"
+   ],
+   "source_line": 3930
+  },
+  {
+   "en": "mitogen-activated/ERK kinase (MEK)",
+   "zh": "有丝分裂原活化/细胞外信号调节激酶",
+   "abbrev": [
+    "MEK"
+   ],
+   "source_line": 4439
+  },
+  {
+   "en": "percentage of maximum score possible (POMP)",
+   "zh": "可能的最大分数百分比",
+   "abbrev": [
+    "POMP"
+   ],
+   "source_line": 5305
+  },
+  {
+   "en": "phosphate-activated glutaminase (PAG)",
+   "zh": "磷酸激活的谷氨酰胺酶",
+   "abbrev": [
+    "PAG"
+   ],
+   "source_line": 5410
+  },
+  {
+   "en": "Suppressor of cytokine signaling 3 (SOCS3)",
+   "zh": "细胞因子信号通路抑制因子3",
+   "abbrev": [
+    "SOCS3"
+   ],
+   "source_line": 6971
+  },
+  {
+   "en": "William James",
+   "zh": "威廉詹姆斯",
+   "abbrev": [],
+   "source_line": 7846
+  },
+  {
+   "en": "-melanocyte-stimulating hormone (-MSH)",
+   "zh": "-黑素细胞刺激素",
+   "abbrev": [
+    "-MSH"
+   ],
+   "source_line": 70
+  },
+  {
+   "en": "% 原书错误：Aarvid Carlsson Arvid Carlsson",
+   "zh": "阿尔维德卡尔松",
+   "abbrev": [],
+   "source_line": 86
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "abduction",
+   "zh": "外转（角膜向外的眼球运动）",
+   "abbrev": [],
+   "source_line": 110
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "actor-critic (AC)",
+   "zh": "参与者-评论家",
+   "abbrev": [
+    "AC"
+   ],
+   "source_line": 179
+  },
+  {
+   "en": "affordance",
+   "zh": "功能可供性",
+   "abbrev": [],
+   "source_line": 249
+  },
+  {
+   "en": "% 最早由法国神经学家皮埃尔·弗劳伦斯（Pierre Flourens）提出，认为运动和感觉功能并不是简单地定位于特定的脑区，相反，这些功能也分布于脑的其余部分。对脑部造成的创伤或损毁似乎同等地影响着所有的高级功能。 % https://book.douban.com/people/savigny1779/annotation/3171969/ aggregate field theory",
+   "zh": "整合场理论",
+   "abbrev": [],
+   "source_line": 258
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

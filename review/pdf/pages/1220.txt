@@ -1,0 +1,78 @@
+Chapter 47 / The Growth and Guidance of Axons    1175
+Figure 47–15  The formation of retinotopic maps in vivo 
+depends on ephrin-Eph kinase signaling.
+A. In the retina, EphA receptors are expressed in an  
+anteroposterior (A-P) gradient, and ephrin-B is expressed in a 
+dorsoventral (D-V) gradient. In the tectum, ephrin-A receptors 
+are distributed in an anteroposterior gradient and EphB in a  
+dorsoventral gradient.
+B. Expression of EphA in retinal axons that derive from neu-
+rons in the posterior (temporal) retina directs axon growth to 
+the anterior tectum through avoidance of ephrin-A proteins. In 
+EphA mutant mice, posterior retinal axons are able to project to 
+a more posterior domain within the tectum.
+C. EphB signaling directs the projection of dorsal retinal axons 
+to the ventral tectum. Blocking ephrin-B signaling with soluble 
+EphB protein causes dorsal axons to project to an abnormally 
+dorsal domain within the tectum.
+A
+B  Repulsion: forward signaling
+Ephrin-As
+EphA
+EphA
+Ephrin-A
+Left optic 
+tectum
+Wild type
+EphA mutant
+Ephrin-B signaling blocked
+A
+A
+P
+P
+A
+A
+P
+P
+C  Attraction: reverse signaling
+Ephrin-B
+Ephrin-B
+EphB
+EphB
+Wild type
+V
+V
+D
+D
+Right 
+eye
+D
+V
+A
+P
+D
+V
+A
+P
+D
+V
+A
+P
+D
+V
+D
+V
+caudal tectum, are not perturbed by encounters with 
+excess ephrin-A.
+Conversely, in mice with targeted mutations in 
+the relevant ephA or ephrin-A genes, some posterior 
+retinal axons terminate in inappropriately posterior 
+tectal regions (Figure 47–15B). Anterior retinal axons, 
+which naturally express low levels of EphA proteins, 
+project normally in these mutants. In mice lacking 
+both ephrin-A proteins, these deficits are more severe 
+than with either single mutant. Thus, the interaction of 
+ephrin-A with EphA receptors is crucial for the target-
+ing of retinal axons in the tectum. These ephrin/EphA 
+pairs possess the properties of the recognition mol-
+ecules that Sperry predicted were necessary to direct 

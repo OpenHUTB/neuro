@@ -1,0 +1,312 @@
+{
+ "unit_id": "ch00_g088",
+ "entries": [
+  {
+   "en": "zona limitans intrathalamica (ZLI)",
+   "zh": "限制性间脑区",
+   "abbrev": [
+    "ZLI"
+   ],
+   "source_line": 7931
+  },
+  {
+   "en": "% 一种存在于所有细胞中的细胞骨架蛋白，也是肌纤维中主要的细肌丝蛋白；它通过与肌球蛋白之间特殊外学作用而引起肌肉的收缩 actin, actinin",
+   "zh": "肌动蛋白",
+   "abbrev": [],
+   "source_line": 160
+  },
+  {
+   "en": "-actin",
+   "zh": "肌动蛋白",
+   "abbrev": [],
+   "source_line": 7937
+  },
+  {
+   "en": "-endorphin (-END)",
+   "zh": "-内啡肽",
+   "abbrev": [
+    "-END"
+   ],
+   "source_line": 7940
+  },
+  {
+   "en": "-lipotropin (-LPH)",
+   "zh": "-促脂素",
+   "abbrev": [
+    "-LPH"
+   ],
+   "source_line": 7943
+  },
+  {
+   "en": "dynactin",
+   "zh": "动力肌动蛋白",
+   "abbrev": [],
+   "source_line": 1948
+  },
+  {
+   "en": "Dynactin subunit 1",
+   "zh": "动力肌动蛋白亚单位1",
+   "abbrev": [],
+   "source_line": 1951
+  },
+  {
+   "en": "Endorphin",
+   "zh": "内啡肽",
+   "abbrev": [],
+   "source_line": 2127
+  },
+  {
+   "en": "F-Actin",
+   "zh": "纤维状肌动蛋白",
+   "abbrev": [],
+   "source_line": 2577
+  },
+  {
+   "en": "G-actin",
+   "zh": "球状肌动蛋白",
+   "abbrev": [],
+   "source_line": 2917
+  },
+  {
+   "en": "% https://med.wanfangdata.com.cn/Paper/Detail?id=PeriodicalPaper_zhsjyxzz202309013 hevin",
+   "zh": "高内皮静脉蛋白",
+   "abbrev": [],
+   "source_line": 3054
+  },
+  {
+   "en": "Nebulin",
+   "zh": "伴肌动蛋白",
+   "abbrev": [],
+   "source_line": 4635
+  },
+  {
+   "en": "nebulin",
+   "zh": "伴肌动蛋白",
+   "abbrev": [],
+   "source_line": 4644
+  },
+  {
+   "en": "% https://baijiahao.baidu.com/s?id=1666552686968660296&wfr=spider&for=pc subtractive inhibition",
+   "zh": "减法抑制",
+   "abbrev": [],
+   "source_line": 6898
+  },
+  {
+   "en": "-secretase",
+   "zh": "分泌酶",
+   "abbrev": [],
+   "source_line": 7946
+  },
+  {
+   "en": "% 术语表 % 安装英文字母的顺序进行排列（但不区分大小写） % 空格、数字在英文字符之前，特殊符号在英文符号之后 % 参考： https://zhuanlan.zhihu.com/p/273186198 %chap:preface %tablehtbp % 2tabular@#1@#2tabular %换行指令 % % 名词列表 tab:0_1 1.0 %设置表格内行间距 %4.5mm longtablelll % 参考：https://blog.csdn.net/weixin_43849277/article/details/115249293 % 设置标题的字体 % 字体设为small（对应五号字体，还有其他选择） % bf表示加粗显示 % stretch=1.25表示1.25倍行距 % justification=raggedright设置左对齐，默认情况应该就是左对齐，不齐可能是设置了首部缩进。 font=large,bf,stretch=1.25 % https://blog.csdn.net/maths_girl/article/details/107030167 *专用名词中英对照表 tab:0_1 英文（缩略词）",
+   "zh": "中文",
+   "abbrev": [],
+   "source_line": 24
+  },
+  {
+   "en": "% 最早由法国神经学家皮埃尔·弗劳伦斯（Pierre Flourens）提出，认为运动和感觉功能并不是简单地定位于特定的脑区，相反，这些功能也分布于脑的其余部分。对脑部造成的创伤或损毁似乎同等地影响着所有的高级功能。 % https://book.douban.com/people/savigny1779/annotation/3171969/ aggregate field theory",
+   "zh": "整合场理论",
+   "abbrev": [],
+   "source_line": 258
+  },
+  {
+   "en": "% 多区室模型的核心思想是将神经元的树突、轴突和细胞体分成多个相互连接的区室 % https://www.163.com/dy/article/JIBLORS805118O92.html compartments",
+   "zh": "区室",
+   "abbrev": [],
+   "source_line": 1346
+  },
+  {
+   "en": "% 结膜细胞？ % https://mp.weixin.qq.com/s?__biz=MzI2ODcxMzIzMg==&mid=2247493433&idx=1&sn=474b194be6c318343874056a203c05e0&chksm=eae9cb46dd9e4250fb6d2ae524a50bdc28d9601352a5f16e21d03ae5a1996d6da4b3af9f1412&scene=27 conjunctive cell",
+   "zh": "联合细胞",
+   "abbrev": [],
+   "source_line": 1425
+  },
+  {
+   "en": "% https://mp.weixin.qq.com/s?__biz=MzUxNDI5ODM5OQ==&mid=2247486772&idx=1&sn=21254ba04a61a10c204d8f7116220987&chksm=f9494a44ce3ec35227cf1e2764f6719daa59f0048382d5c67e94e5d9623b1fd4c1e2b3430e40&scene=27 % 向上勾足尖的运动称背屈(dorsal flexion)运动 dorsiflex",
+   "zh": "背屈",
+   "abbrev": [
+    "dorsal flexion"
+   ],
+   "source_line": 1917
+  },
+  {
+   "en": "% endfeet % https://www.bilibili.com/opus/772484829424910341 end-foot",
+   "zh": "终足",
+   "abbrev": [],
+   "source_line": 2132
+  },
+  {
+   "en": "% https://en.wiktionary.org/wiki/glycipan % 蛋白聚糖的一种形式 glycipan",
+   "zh": "一种蛋白聚糖",
+   "abbrev": [],
+   "source_line": 2788
+  },
+  {
+   "en": "% https://zhuanlan.zhihu.com/p/711237930 Golgi cisternae",
+   "zh": "高尔基间隙",
+   "abbrev": [],
+   "source_line": 2810
+  },
+  {
+   "en": "% https://www.airitilibrary.com/Article/Detail/02575655-198501-1-1-28-46-a jimpy mouse",
+   "zh": "神经髓鞘形成不全鼠",
+   "abbrev": [],
+   "source_line": 3545
+  },
+  {
+   "en": "Kinesin motor",
+   "zh": "驱动蛋白",
+   "abbrev": [],
+   "source_line": 3702
+  },
+  {
+   "en": "Neoendorphin",
+   "zh": "新内啡肽",
+   "abbrev": [],
+   "source_line": 4653
+  },
+  {
+   "en": "Nogo",
+   "zh": "勿动蛋白",
+   "abbrev": [],
+   "source_line": 4799
+  },
+  {
+   "en": "Prolactin release-inhibiting hormone (PIH)",
+   "zh": "催乳素分泌抑制因子",
+   "abbrev": [
+    "PIH"
+   ],
+   "source_line": 5742
+  },
+  {
+   "en": "% 阻遏物沉默转录因子（REST），也称为神经元限制性沉默因子（NRSF），是一种转录抑制因子，在多种恶性肿瘤中均有表达。 REST/NRSF",
+   "zh": "神经元限制性沉默因子",
+   "abbrev": [],
+   "source_line": 6070
+  },
+  {
+   "en": "restriction endonuclease",
+   "zh": "限制性核酸内切酶",
+   "abbrev": [],
+   "source_line": 6073
+  },
+  {
+   "en": "% tdTomato是tandem dimer Tomato的缩写，是Dr.Roger Tsien的实验室研发出的一种红色荧光蛋白。 % https://www.biomart.cn/webinars/list/2852.htm tdTomato",
+   "zh": "红色荧光蛋白",
+   "abbrev": [],
+   "source_line": 7069
+  },
+  {
+   "en": "a disintegrin and metalloproteinase (ADAM)",
+   "zh": "一种去整合蛋白和金属蛋白酶",
+   "abbrev": [
+    "ADAM"
+   ],
+   "source_line": 79
+  },
+  {
+   "en": "A kinase attachment proteins",
+   "zh": "A型激酶锚定蛋白",
+   "abbrev": [],
+   "source_line": 82
+  },
+  {
+   "en": "ABC1 transporter",
+   "zh": "ABC转运蛋白",
+   "abbrev": [],
+   "source_line": 89
+  },
+  {
+   "en": "ATP-binding cassette transporter (ABC transporter)",
+   "zh": "ATP结合盒式转运蛋白",
+   "abbrev": [
+    "ABC transporter"
+   ],
+   "source_line": 95
+  },
+  {
+   "en": "Adaptor protein",
+   "zh": "衔接蛋白",
+   "abbrev": [],
+   "source_line": 188
+  },
+  {
+   "en": "agrin",
+   "zh": "聚集蛋白",
+   "abbrev": [],
+   "source_line": 276
+  },
+  {
+   "en": "amyloid plaque",
+   "zh": "淀粉状蛋白斑",
+   "abbrev": [],
+   "source_line": 390
+  },
+  {
+   "en": "amyloid precursor protein (APP)",
+   "zh": "淀粉样前体蛋白",
+   "abbrev": [
+    "APP"
+   ],
+   "source_line": 393
+  },
+  {
+   "en": "ankyrin G (ankG)",
+   "zh": "锚定蛋白G",
+   "abbrev": [
+    "ankG"
+   ],
+   "source_line": 469
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

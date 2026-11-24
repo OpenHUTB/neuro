@@ -1,0 +1,102 @@
+Chapter 43 / Motivation, Reward, and Addictive States    1075
+Figure 43–5  Upregulation of the cAMP-CREB pathway is 
+a molecular mechanism underlying drug tolerance and 
+dependence. Morphine or other μ opioid receptor agonists 
+acutely inhibit the functional activity of the cyclic adenosine 
+monophosphate (cAMP) pathway in brain reward neurons, as 
+indicated, for example, by cellular levels of cAMP or protein 
+kinase A (PKA)–dependent phosphorylation of substrates such 
+as CREB. With continued drug exposure (shading), functional 
+activity of the cAMP-CREB pathway is gradually upregulated 
+and increases far above control levels upon removal of the drug 
+(eg, by administration of the μ opioid receptor antagonist nalox­
+one). These changes in the functional state of the cAMP-CREB 
+pathway are mediated via the induction of adenylyl cyclase 
+and PKA and activation of PKA substrates such as CREB in 
+response to repeated drug administration. Induction of these 
+proteins accounts for the gradual recovery in the functional 
+activity of the cAMP-CREB pathway seen during chronic drug 
+exposure (tolerance and dependence) and for the elevated 
+activity of the cAMP-CREB pathway seen upon removal of the 
+drug (withdrawal). First demonstrated for opiate drugs, similar 
+regulation is seen in response to several other types of drugs 
+of abuse. (Reproduced, with permission, from Nestler et al. 
+2020.)
+Adenylyl cyclase,
+protein kinase A
+induction
+cAMP levels,
+cAMP-dependent
+protein
+phosphorylation
+Tolerance and 
+dependence
+Morphine
+Withdrawal
+Naloxone
+expression or knockdown of ∆FosB in the nucleus 
+accumbens of adult mice have provided direct evi­
+dence that induction of ∆FosB mediates reward sensi­
+tization, including increased drug self-administration 
+and relapse. This is yet another example of a common 
+adaptation to drugs of abuse that contributes to aspects 
+of addiction shared across numerous drugs of abuse.
+CREB and ∆FosB are two of many transcription 
+factors implicated in drug addiction. Ongoing research 
+is focused on characterizing the chromatin regulatory 
+mechanisms through which these factors cooperate to 
+regulate the expression of specific genes in the affected 
+neurons and glia. Work is also underway to understand 
+how these target genes drive their associated behavioral 
+abnormalities via altered expression of proteins involved 
+in synaptic, cell, and circuit function (Figure 43–6).
+Lasting Cellular and Circuit Adaptations Mediate 
+Aspects of the Drug-Addicted State
+Repeated exposure to a drug of abuse can alter a neural 
+circuit in two major ways. One mechanism, referred to 
+as whole-cell or homeostatic plasticity, involves alter­
+ing the intrinsic excitability of a nerve cell that will ulti­
+mately alter functioning of the larger circuit of which it 
+is a part. It is easy to imagine how whole-cell plasticity 
+in neurons within the brain’s reward circuitry might 
+mediate aspects of reward tolerance, sensitization, and 
+dependence and withdrawal.
+The other mechanism is synaptic plasticity, where 
+connections between particular neurons are either 
+strengthened or weakened. These synapse-specific 
+adaptations could mediate the features of addiction 
+that involve maladaptive memories, such as memories 
+of the association of drug exposure with a host of envi­
+ronmental cues. This pathological learning and mem­
+ory can increasingly focus an individual on the drug at 
+the expense of natural rewards. Most attention in the 
+field to date has concentrated on synaptic plasticity.
+Synaptic Plasticity
+As discussed elsewhere in this book, two major forms 
+of synaptic plasticity have been described at gluta­
+matergic synapses: long-term depression (LTD) and 
+long-term potentiation (LTP). Over the past two dec­
+ades, the molecular basis of both adaptations has been 
+established, with distinct mechanisms underlying each 
+of several distinct subtypes of LTD and LTP that occur 
+throughout the nervous system. We now know that 
+several types of drugs of abuse, in particular psycho­
+motor stimulants and opiates, cause LTD- and LTP-like 
+changes at particular classes of glutamatergic synapses 
+in the brain’s reward circuitry, with most work to date 
+focused on the ventral tegmental area and nucleus 
+accumbens.
+Changes in the nucleus accumbens show inter­
+esting time-dependent adaptations as a function of 
+drug withdrawal. At early withdrawal points (hours 
+to days), glutamatergic synapses on neurons of the 
+nucleus accumbens display LTD-like changes, which 
+evolve into LTP-like changes after longer periods of 
+withdrawal (weeks to months). Drug-induced LTD- 
+and LTP-like adaptations in the nucleus accumbens 
+involve morphological changes similar to those in 
+other brain regions (mostly the hippocampus and cer­
+ebral cortex) where LTD and LTP occur in association 
+with morphological changes in individual dendritic 
+spines. During early withdrawal, LTD-like responses 
+occur coincidently with increased numbers of 

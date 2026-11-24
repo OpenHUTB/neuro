@@ -1,0 +1,30 @@
+{"schema_version":"1.0","unit_id":"ch03_s006","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":683,"line_end":683,"original":"可塑性假设，该假说由","replacement":"可塑性假设，该假设由",
+   "category":"term-consistency","severity":"minor",
+   "rationale":"同一句内 hypothesis 先译“假设”、后又用“假说”，同概念两译名；本章第 732 行“工作假设”亦用“假设”，统一为“假设”。",
+   "confidence":0.72,"basis":"style_rules.md §五（同一英文多译名须定唯一规范）；chap03.tex:732 用语"},
+  {"id":"g002","line_start":695,"line_end":695,"original":"功能性可塑性","replacement":"功能可塑性",
+   "category":"term-consistency","severity":"minor",
+   "rationale":"functional plasticity 在第 691 行作“功能可塑性”，此处作“功能性可塑性”，同段不一致；统一为“功能可塑性”。",
+   "confidence":0.8,"basis":"本小节内部对照（691 行）；style_rules.md §五"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"神经回路","en":"neural circuit","source":"pdf","line_start":675},
+  {"kind":"concept","zh":"可塑性","en":"plasticity","source":"glossary","line_start":683},
+  {"kind":"concept","zh":"可塑性假设","en":"plasticity hypothesis","source":"inferred","line_start":683},
+  {"kind":"concept","zh":"兴奋性","en":"excitability","source":"inferred","line_start":687},
+  {"kind":"concept","zh":"信号单元","en":"signaling units","source":"glossary","line_start":679},
+  {"kind":"concept","zh":"化学突触","en":"chemical synapse","source":"inferred","line_start":691},
+  {"kind":"concept","zh":"突触有效性","en":"synaptic efficacy","source":"inferred","line_start":692},
+  {"kind":"concept","zh":"突触修剪","en":"synaptic pruning","source":"inferred","line_start":693},
+  {"kind":"concept","zh":"功能可塑性","en":"functional plasticity","source":"inferred","line_start":695},
+  {"kind":"concept","zh":"关键期","en":"critical period","source":"inferred","line_start":694},
+  {"kind":"style","zh":"人名间隔号（拉蒙·卡哈尔）","en":"Ramón y Cajal","source":"glossary","line_start":683},
+  {"kind":"style","zh":"数字用阿拉伯数字（2 种）","en":"two kinds","source":"inferred","line_start":687}
+ ],
+ "conflicts":[
+  {"en":"functional plasticity","variants":["功能可塑性","功能性可塑性"],"proposed_canonical":"功能可塑性","basis":"同段 691 行已用“功能可塑性”，695 行改从之，避免同段两译名"},
+  {"en":"hypothesis (plasticity hypothesis)","variants":["可塑性假设","该假说"],"proposed_canonical":"假设（可塑性假设）","basis":"同句内自相矛盾；本章 732 行“工作假设”确立“假设”为本章用词"}
+ ],
+ "notes":"本章“响应”为 response 的既定译法（10 处），未改；“有效性”对应 efficacy 在全章一致（478、692 行），故不统一为“突触效能”。英文摘录未覆盖本小节，多数条目标 inferred。"}

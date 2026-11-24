@@ -1,0 +1,110 @@
+Chapter 36 / Posture    893
+0
+–0.2
+0.4
+0.2
+100
+50
+0
+0
+–50
+–100
+0
+1.0
+–1.0
+0.5
+–0.5
+5%
+95% MPF
+95%
+5% MPF
+A  Ankle force precedes pulling force during 
+ 
+voluntary arm pull
+B  Postural muscles are recruited only when needed
+Unsupported stance
+Supported stance
+BIC
+GAS
+HAM
+Time (s)
+Time (s)
+Max. pulling force (%)
+Ankle torque (nm)
+BIC
+GAS
+HAM
+GAS
+HAM
+BIC
+BIC
+C  Center of mass position is controlled during 
+ 
+walking by foot placement 
+Left toe off 
+(step 1)
+Left heel down 
+(step 3)
+Right toe off 
+(step 2)
+Right heel down 
+(step 4)
+CoM at time of:
+Path of 
+the CoM
+Foot placement
+during stepping
+1
+2
+3
+4
+Direction of
+progression
+(increasing time)
+Single
+Single
+Limb
+support
+Double
+Double
+Rigid support
+GAS
+HAM
+Figure 36–8  Anticipatory postural adjustments precede 
+voluntary movement.
+A. The postural component of a voluntary arm pull increases in 
+amplitude and lead time as the pulling force increases. In this 
+experiment, subjects were asked to pull on a handle attached to 
+the wall by a wire. Subjects stood on a force plate and, at a signal, 
+pulled rapidly on the handle to reach a specified peak force varying 
+between 5% and 95% of maximum pulling force. Each pull was 
+preceded by leg muscle activation that produced a rotational force, 
+or torque, about the ankle joints. The larger the pulling force, the 
+larger and earlier was the ankle torque. Traces are aligned at the 
+onset of the pulling force on the handle at time zero. (Abbreviation: 
+MPF, maximum pulling force.) (Adapted, with permission, from Lee, 
+Michaels, and Pai 1990.)
+B. Postural adjustments accompany voluntary movement only when 
+needed. As in part A, subjects were asked to pull on a handle fixed 
+to a wall. Electromyogram traces are aligned at time zero, the onset 
+of activity in the arm muscle (biceps brachii, BIC). During unsup­
+ported stance, the leg muscles—hamstrings (HAM) and gastroc­
+nemius (GAS)—are activated prior to the arm muscle to prevent 
+the body from rotating forward during the arm pull. The red arrow 
+shows the onset of leg gastrocnemius activation, the gray arrow 
+that of the arm biceps brachii. When the subject was supported by a 
+rigid bar at the shoulder, the anticipatory leg muscle activity was not 
+necessary because the body could not rotate forward. Arm activa­
+tion was earlier when anticipatory postural muscle activity was not 
+needed. Shaded areas indicate anticipatory postural responses (red) 
+and the initial arm muscle activation (brown). (Adapted, with per­
+mission, from Cordo and Nashner 1982.)
+C. During walking, the trajectory of the center of mass (CoM) is 
+controlled by foot placement. The body’s center of mass is between 
+the feet, moving forward and from side to side as the subject walks 
+forward. When the body is supported by only one leg (single sup­
+port phase), the CoM is outside the base of support and moves 
+toward the lifting limb. People do not fall while walking because the 
+placement of the foot on the next step decelerates the CoM and 
+propels it back toward the midline. (Adapted from MacKinnon and 
+Winter 1993.)

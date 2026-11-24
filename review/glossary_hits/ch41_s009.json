@@ -1,0 +1,358 @@
+{
+ "unit_id": "ch41_s009",
+ "entries": [
+  {
+   "en": "corticotropin-releasing hormone (CRH)",
+   "zh": "促肾上腺皮质激素释放激素",
+   "abbrev": [
+    "CRH"
+   ],
+   "source_line": 1504
+  },
+  {
+   "en": "noradrenergic neurons (A1)",
+   "zh": "去甲肾上腺素能神经元",
+   "abbrev": [
+    "A1"
+   ],
+   "source_line": 4826
+  },
+  {
+   "en": "Thyrotropin-releasing hormone (TRH)",
+   "zh": "促甲状腺素释放激素",
+   "abbrev": [
+    "TRH"
+   ],
+   "source_line": 7216
+  },
+  {
+   "en": "% 当垂体前叶受到促肾上腺皮质激素释放激素的作用时释放的一种激素，可刺激肾上腺释放皮质醇 adrenocorticotropic hormone (ACTH)",
+   "zh": "促肾上腺皮质激素",
+   "abbrev": [
+    "ACTH"
+   ],
+   "source_line": 228
+  },
+  {
+   "en": "glucocorticoid receptor (GR)",
+   "zh": "糖皮质激素受体",
+   "abbrev": [
+    "GR"
+   ],
+   "source_line": 2753
+  },
+  {
+   "en": "Mas-related G protein-coupled receptor (Mrgpr)",
+   "zh": "Mas相关三磷酸鸟苷结合蛋白偶联受体",
+   "abbrev": [
+    "Mrgpr"
+   ],
+   "source_line": 4146
+  },
+  {
+   "en": "melanocortin-4 receptors (MC4R)",
+   "zh": "黑素皮质素受体4",
+   "abbrev": [
+    "MC4R"
+   ],
+   "source_line": 4298
+  },
+  {
+   "en": "Neuroendocrine cell",
+   "zh": "神经内分泌细胞",
+   "abbrev": [],
+   "source_line": 4733
+  },
+  {
+   "en": "norepinephrine transporter (NET)",
+   "zh": "去甲肾上腺素转运蛋白",
+   "abbrev": [
+    "NET"
+   ],
+   "source_line": 4832
+  },
+  {
+   "en": "Acetylcholine receptor (AChR)",
+   "zh": "乙酰胆碱受体",
+   "abbrev": [
+    "AChR"
+   ],
+   "source_line": 150
+  },
+  {
+   "en": "% 刺鼠相关肽、促食欲相关肽 agoutirelated peptide (AgRP)",
+   "zh": "促食欲相关肽",
+   "abbrev": [
+    "AgRP"
+   ],
+   "source_line": 273
+  },
+  {
+   "en": "Corticotropin-releasing factor (CRF)",
+   "zh": "促皮质素释放因子",
+   "abbrev": [
+    "CRF"
+   ],
+   "source_line": 1498
+  },
+  {
+   "en": "G protein-coupled receptors",
+   "zh": "G-蛋白偶联受体",
+   "abbrev": [],
+   "source_line": 2580
+  },
+  {
+   "en": "Gonadotropin-releasing hormone (GnRH)",
+   "zh": "促性腺激素释放激素",
+   "abbrev": [
+    "GnRH"
+   ],
+   "source_line": 2816
+  },
+  {
+   "en": "growth hormone–releasing hormone (GHRH)",
+   "zh": "生长激素-释放激素",
+   "abbrev": [
+    "GHRH"
+   ],
+   "source_line": 2864
+  },
+  {
+   "en": "hypothalamic–pituitary–adrenal (HPA)",
+   "zh": "下丘脑-垂体-肾上腺",
+   "abbrev": [
+    "HPA"
+   ],
+   "source_line": 3191
+  },
+  {
+   "en": "noradrenaline",
+   "zh": "去甲肾上腺素",
+   "abbrev": [],
+   "source_line": 4820
+  },
+  {
+   "en": "noradrenergic (NA)",
+   "zh": "去甲肾上腺素能",
+   "abbrev": [
+    "NA"
+   ],
+   "source_line": 4823
+  },
+  {
+   "en": "norepinephrine (NE)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NE"
+   ],
+   "source_line": 4829
+  },
+  {
+   "en": "Normetanephrine (NM)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NM"
+   ],
+   "source_line": 4835
+  },
+  {
+   "en": "Preganglionic autonomic motor neurons (PGC)",
+   "zh": "节前自主运动神经元",
+   "abbrev": [
+    "PGC"
+   ],
+   "source_line": 5676
+  },
+  {
+   "en": "Suppressor of cytokine signaling 3 (SOCS3)",
+   "zh": "细胞因子信号通路抑制因子3",
+   "abbrev": [
+    "SOCS3"
+   ],
+   "source_line": 6971
+  },
+  {
+   "en": "Vasopressin receptor 2 (V2R)",
+   "zh": "血管加压素受体 2",
+   "abbrev": [
+    "V2R"
+   ],
+   "source_line": 7561
+  },
+  {
+   "en": "vasopressin receptors (V1a)",
+   "zh": "血管加压素受体",
+   "abbrev": [
+    "V1a"
+   ],
+   "source_line": 7564
+  },
+  {
+   "en": "-melanocyte-stimulating hormone (-MSH)",
+   "zh": "-黑素细胞刺激素",
+   "abbrev": [
+    "-MSH"
+   ],
+   "source_line": 70
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "% 肾上腺的皮质部，在垂体促肾上腺皮质激素（pituitary adrenocorticortropic hormone）的刺激下释放皮质醇 adrenal cortex",
+   "zh": "肾上腺皮质",
+   "abbrev": [],
+   "source_line": 216
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "angiotensin (ANG)",
+   "zh": "血管紧张素",
+   "abbrev": [
+    "ANG"
+   ],
+   "source_line": 453
+  },
+  {
+   "en": "Cholecystokinin (CCK)",
+   "zh": "胆囊收缩素",
+   "abbrev": [
+    "CCK"
+   ],
+   "source_line": 1226
+  },
+  {
+   "en": "Congenital adrenal hyperplasia (CAH)",
+   "zh": "先天性肾上腺皮质增生症",
+   "abbrev": [
+    "CAH"
+   ],
+   "source_line": 1407
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "epidermal growth factor (EGF)",
+   "zh": "表皮细胞生长因子",
+   "abbrev": [
+    "EGF"
+   ],
+   "source_line": 2168
+  },
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "excitatory postsynaptic currents (EPSCs)",
+   "zh": "兴奋性突触后电流",
+   "abbrev": [
+    "EPSCs"
+   ],
+   "source_line": 2231
+  },
+  {
+   "en": "Excitatory PostSynaptic Potential (EPSP)",
+   "zh": "兴奋性突触后电位",
+   "abbrev": [
+    "EPSP"
+   ],
+   "source_line": 2234
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  },
+  {
+   "en": "extracellular signal-regulated kinase",
+   "zh": "细胞外信号调节激酶",
+   "abbrev": [],
+   "source_line": 2276
+  },
+  {
+   "en": "field excitatory postsynaptic potential (fEPSP)",
+   "zh": "兴奋性突触后电位场",
+   "abbrev": [
+    "fEPSP"
+   ],
+   "source_line": 2372
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

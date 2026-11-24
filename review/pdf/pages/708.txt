@@ -1,0 +1,70 @@
+Chapter 28 / Auditory Processing by the Central Nervous System    663
+Figure 28–7  Major components of the ascending and 
+descending auditory pathways.  The auditory pathway is bilat­
+erally symmetrical; the major connections among the nuclei 
+that form the early auditory pathway are shown. The ascending 
+pathway begins in the cochlea and progresses through several 
+parallel pathways through the cochlear nuclei: the cochlear 
+nuclei, the superior olivary nuclei, and the ventral and dorsal 
+nuclei of the lateral lemniscus. These signals converge in the 
+inferior colliculus, which projects to the medial geniculate 
+body of the thalamus and thence to the cerebral cortex (see 
+Figure 28–2). Some of the connections are through excitatory 
+pathways (colored lines) and others through inhibitory path­
+ways (black lines). These same nuclei are also interconnected 
+through descending pathways (blue lines) and bilaterally 
+through commissural projections. (LSO, lateral superior olivary 
+nucleus; MNTB, medial nucleus of the trapezoid body; MSO, 
+medial superior olive; VNTB, ventral nucleus of the trapezoid 
+body).
+Superior 
+olivary 
+complex
+LSO
+MSO
+MNTB
+VNTB
+Dorsal 
+cochlear
+nucleus
+Medial
+olivocochlear
+efferents
+Lateral
+olivocochlear
+efferents
+Ventral 
+cochlear
+nucleus
+Pons
+Medulla
+To inferior colliculus 
+Lateral 
+lemniscus
+Fusiform cells
+Stellate cells
+Bushy cells
+Octopus cells
+Cochlea
+ventral cochlear nucleus. Activity in these efferent fib­
+ers reduces the sensitivity of the cochlea and protects 
+it from damage by loud sounds. Collateral branches 
+of medial olivocochlear neurons terminate on stellate 
+cells in the cochlear nucleus, acting on conventional 
+nicotinic and muscarinic acetylcholine receptors, form­
+ing an excitatory feedback loop.
+Lateral olivocochlear neurons, with cell bodies that 
+lie in and around the lateral superior olive, send their 
+axons exclusively to the ipsilateral cochlea, where they 
+terminate on the afferent fibers from inner hair cells. 
+Charles Liberman and his colleagues demonstrated 
+that these efferents balance the excitability of cochlear 
+nerve fibers at the two ears.
+Ventral and Dorsal Nuclei of the Lateral Lemniscus 
+Shape Responses in the Inferior Colliculus With 
+Inhibition
+Fibers from the cochlear and superior olivary nuclei 
+run in a band, or lemniscus, along the lateral edge of 
+the brain as they ascend from the brainstem to the infe­
+rior colliculus. Along this band of fibers are groups of 
+neurons that form the dorsal and ventral nuclei of the 

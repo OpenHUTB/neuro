@@ -1,0 +1,62 @@
+Chapter 50 / Repairing the Damaged Brain    1255
+Figure 50–17  Restoration of 
+myelination in the central nervous 
+system by transplanted oligo­
+dendrocyte stem cells. In rodents 
+with demyelinated axons, grafts of 
+oligodendrocyte precursor cells can 
+restore myelination to near normal. 
+Sections through central nerve tracts 
+are shown in the images at right. 
+(Adapted, with permission, from 
+Franklin and ffrench-Constant 2008. 
+Copyright © 2008 Springer Nature.)
+or spinal cord in which neurogenesis normally fails to 
+occur. The fact that recovery after stroke and injury is 
+poor demonstrates that spontaneous compensatory 
+neurogenesis, if it occurs in humans, is insufficient for 
+tissue repair. However, injury-induced neurogenesis 
+has been enhanced in experimental animals in several 
+ways. In one, administration of growth factors pro­
+motes neuronal production from progenitors grown in 
+culture. In another, glial cells that retain the capacity to 
+divide, such as Müller glia in the retina or astrocytes 
+in the cortex, are reprogrammed to differentiate into 
+neurons. If such interventions could be adapted to 
+humans, the range of neurons subject to replacement 
+would be greatly increased.
+Transplantation of Nonneuronal Cells or Their 
+Progenitors Can Improve Neuronal Function
+Cells other than neurons are lost after brain injury. 
+Among the most profound losses are those of oligo­
+dendrocytes, the cells that form the myelin sheath 
+around central axons. The stripping of myelin contin­
+ues long after traumatic injury and contributes to pro­
+gressive loss of function of axons that may not have 
+been injured directly.
+Although the adult brain and spinal cord are capa­
+ble of generating new oligodendrocytes and replacing 
+lost myelin, this production is insufficient to restore 
+function in many cases. Since several common neuro­
+logical diseases, most notably multiple sclerosis, are 
+accompanied by a profound state of demyelination, 
+there is strong interest in providing the nervous sys­
+tem with additional oligodendrocyte precursors in 
+order to augment remyelination.
+Neural stem cells, multipotential progenitors, ES 
+cells, and iPS cells can give rise not only to neurons 
+but also to nonneural cells, including oligodendrocytes 
+and their direct precursors. Indeed, at present, human 
+ES cells are being channeled into oligodendrocyte pro­
+genitor cells and implanted into injured spinal cords of 
+experimental animals. Transplanted cells that differen­
+tiate into oligodendrocytes enhance remyelination and 
+substantially improve the locomotor ability of experi­
+mental animals (Figure 50–17).
+Restoration of Function Is the Aim of 
+Regenerative Therapies
+We need to bear in mind that efforts to replace central 
+neurons or to enhance the regeneration of their axons 
+Demyelination 
+Normal 
+Remyelination

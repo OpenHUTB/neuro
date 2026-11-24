@@ -1,0 +1,75 @@
+Chapter 36 / Posture    891
+0
+100
+200
+300
+Time (ms)
+0
+100
+200
+300
+Time (ms)
+ABD
+GAS
+PSP
+PSP
+ABD
+GAS
+Trial 1
+3
+5
+8
+Hip strategy
+(on beam)
+Ankle strategy
+(on platform)
+C  Adaptation of postural response
+A  Stance determines postural response
+B  Platform width affects postural response
+QUAD
+HAM
+HAM
+QUAD
+QUAD
+HAM
+Ankle strategy  
+Hip strategy  
+Narrow 
+beam
+Wide 
+platform
+Adaptation over 
+successive trials 
+on wide platform
+Move to 
+wide platform
+Figure 36–6  Automatic postural responses change with 
+biomechanical conditions.
+A. The backward movement of a platform activates different 
+groups of muscles depending on initial stance. Gray stick 
+figures show initial positions (upright unsupported, quadru­
+pedal, or upright supported). The muscles activated in each 
+postural response are shown in red. (Adapted, with permission, 
+from Dunbar et al. 1986.)
+B. When a subject stands on a narrow beam that is abruptly 
+moved backward, the anterior muscles—abdominals (ABD) 
+and quadriceps (QUAD)—are recruited to flex the trunk and 
+extend the ankles, moving the hips backward (the hip strategy). 
+When the subject instead stands on a wide platform that is 
+moved backward, his posterior muscles—paraspinals (PSP), 
+hamstrings (HAM), and gastrocnemius (GAS)—are activated 
+to bring the body back to the erect position by rotating at the 
+ankles (the ankle strategy). Muscles representative of dif­
+ferent postural responses are highlighted in color. Dashed 
+vertical lines in the plots indicate onset of platform (or beam) 
+acceleration.
+C. Postural strategy adapts after the subject moves from the nar­
+row beam onto the wide platform. On the beam, the quadriceps 
+are activated and the hamstrings are silent; after adaptation to 
+the wide platform, the reverse is observed. The transition from 
+quadriceps to hamstrings activation occurs over a series of trials; 
+the activity in the quadriceps gradually decreases in amplitude, 
+whereas the hamstrings are activated earlier and earlier until, by 
+trial 8, quadriceps activity disappears altogether. Ankle and trunk 
+muscles show similar patterns of adaptation. (B. and C, adapted, 
+with permission, from Horak and Nashner 1986.)

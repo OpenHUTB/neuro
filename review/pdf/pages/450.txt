@@ -1,0 +1,104 @@
+Chapter 17 / Sensory Coding    405
+DiCarlo have pointed out that as these artificial net­
+works evolve the ability to recognize objects and faces, 
+the properties of neuron-like “units” in particular 
+layers begin to resemble the distribution of activity 
+seen in corresponding cortical areas. Such artificial 
+neural networks are trained by machine learning algo­
+rithms that modify the connection strength between 
+units, similar to neuronal learning with repetition and 
+synapse modification.
+Precisely how the brain solves the recognition 
+problem is uncertain. There is currently much evi­
+dence that the neural representation of a stimulus in 
+the initial pathways of sensory systems is an isomor­
+phic representation of the stimulus. Successive synap­
+tic regions transform these initial representations into 
+abstractions of our environment that we are beginning 
+to decipher. In contrast, we barely understand the top-
+down mechanisms by which incoming sensory infor­
+mation invokes memories of past occurrences and 
+activates our prejudices and opinions.
+One view of these processes is Bayesian: Our 
+experience and understanding of the world inform a 
+top-down sensory prior that describes our likely envi­
+ronment. The primary insight of Bayes’s rule is that 
+decisions are made by the likelihood ratio of current 
+evidence from a test stimulus and the subject’s previ­
+ous experience of similar stimuli (priors), all modified 
+by the task contingencies (rewards and hazards). Ongo­
+ing sensory information contributes immediate data, 
+and the two combine to form an up-to-the-moment 
+posterior estimate of our surroundings and our place 
+in them. When we do understand these neural codes 
+and the algorithms and mechanisms that generate and 
+interpret them, it is likely that we will be on the verge 
+of understanding cognition, the way in which informa­
+tion is coded in our memory and our understanding. 
+That is what makes the study of neural coding so chal­
+lenging and exciting.
+Highlights
+1.	 Our sensory systems provide the means by which 
+we perceive the external world, remain alert, form 
+a body image, and regulate our movements. Sen­
+sations arise when external stimuli interact with 
+some of the billion sensory receptors that inner­
+vate every organ of the body. The information 
+detected by these receptors is conveyed to the 
+brain as trains of action potentials traveling along 
+individual sensory axons.
+2.	 All sensory systems respond to four elementary 
+features of stimuli—modality, location, intensity, and 
+duration. The diverse sensations we experience—
+the sensory modalities—reflect different forms 
+of energy that are transformed by receptors into 
+depolarizing or hyperpolarizing electrical signals 
+called receptor potentials. Receptors specialized 
+for particular forms of energy, and sensitive to 
+particular ranges of the energy bandwidth, allow 
+humans to sense many kinds of mechanical, ther­
+mal, chemical, and electromagnetic events.
+3.	 The intensity and duration of stimulation are 
+represented by the amplitude and time course of 
+the receptor potential and by the total number of 
+receptors activated. In order to transmit sensory 
+information over long distances, the receptor 
+potential is transformed into a digital pulse code, 
+sequences of action potentials whose frequency of 
+firing is proportional to the strength of the stimu­
+lus. The pattern of action potentials in peripheral 
+nerves and in the brain gives rise to sensations 
+whose qualities can be measured directly using 
+a variety of psychophysical paradigms such as 
+magnitude estimation, signal detection methods, 
+and discrimination tasks. The temporal features 
+of a stimulus, such as its duration and changes in 
+magnitude, are signaled by the dynamics of the 
+spike train.
+4.	 The location and spatial dimensions of a stimulus 
+are conveyed through each receptor’s receptive 
+field, the precise area in the sensory domain in 
+which stimulation activates the receptor. The iden­
+tity of the active sensory neurons therefore signals 
+not only the modality of a stimulus but also the 
+place where it occurs.
+5.	 These messages are analyzed centrally by several 
+million sensory neurons performing different, 
+specific functions in parallel. Each sensory neu­
+ron extracts highly specific and localized informa­
+tion about the external or internal environment, 
+and in turn has a specific effect on sensation and 
+cognition because it projects to specific places 
+in the brain that have specific sensory, motor, or 
+cognitive functions. To maintain the specificity of 
+each modality within the nervous system, recep­
+tor axons are segregated into discrete anatomical 
+pathways that terminate in unimodal nuclei.
+6.	 Sensory information in the central nervous sys­
+tem is processed in stages, in the sequential relay 
+nuclei of the spinal cord, brain stem, thalamus, 
+and cerebral cortex. Each nucleus integrates sen­
+sory inputs from adjacent receptors and, using 
+networks of inhibitory neurons, emphasizes the 
+strongest signals. After about a dozen synap­
+tic steps in each sensory system, neural activity 

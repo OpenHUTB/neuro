@@ -1,0 +1,63 @@
+Chapter 50 / Repairing the Damaged Brain    1245
+Figure 50–8  Myelin and glial scar com­
+ponents that inhibit regeneration of 
+central axons. (Adapted from Yiu and He 
+2006.)
+   Left: Myelin contains the proteins Nogo-
+A, oligodendrocyte-myelin glycoprotein 
+(OMgp), and myelin-associated glycopro­
+tein (MAG). All three proteins are exposed 
+when myelin breaks down. They can bind 
+to the receptor protein NogoR, which can 
+associate with the neurotrophin receptor 
+p75, as well as an immunoglobulin-like 
+receptor protein PirB. Inactivation of PirB 
+results in a modest enhancement of 
+corticospinal axon regeneration. Right: 
+Chondroitin sulphate proteoglycans 
+(CSPG) are major components of the glial 
+scar and are thought to suppress axon 
+regeneration through interaction with the 
+receptor tyrosine phosphatase PTP-sigma, 
+which activates intracellular mediators 
+such as Rho and ROCK.
+to be capable of partially neutralizing myelin’s ability 
+to inhibit neurite outgrowth. Use of this antibody to 
+isolate the corresponding antigen yielded the protein 
+now called Nogo. Two other proteins, myelin-associated 
+glycoprotein (MAG) and oligodendrocyte-myelin 
+glycoprotein (OMgp), initially isolated as major com­
+ponents of myelin, have also been found to inhibit the 
+growth of some neuronal types.
+Intriguingly, Nogo, MAG, and OMgp bind to 
+common membrane receptors, NogoR and PirB 
+(Figure 50–8). NogoR, as well as related receptors 
+such as LINGO that have been implicated in growth 
+inhibition, all interact with the neurotrophin receptor 
+p75 (Chapter 46). This interaction converts p75 from 
+a growth-promoting to a growth-inhibiting receptor. 
+Perhaps because there are so many growth inhibitory 
+factors and receptors, regeneration of central axons is 
+not greatly enhanced in mutant mice lacking any one 
+of them. However, many of the inhibitory compo­
+nents trigger the same intracellular signaling pathway 
+in which RhoA is activated, thereby stimulating Rho 
+kinase (ROCK); ROCK in turn leads to the collapse of 
+growth cones and blocks actin and tubulin polymeri­
+zation required for neurite growth. Current studies are 
+p75
+NogoR
+PirB
+CSPG
+ROCK
+Rho
+Inhibition of
+axon growth
+Reactive
+astrocyte
+Damaged
+oligodendrocyte
+PTP-Sigma
+MAG
+OMgp
+Nogo-A

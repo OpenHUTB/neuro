@@ -1,0 +1,97 @@
+Chapter 15 / Transmitter Release    327
+Figure 15–3  Transmitter release is regulated by Ca2+ influx 
+into the presynaptic terminals through voltage-gated Ca2+ 
+channels. The voltage-sensitive Na+ and K+ channels in a squid 
+giant synapse were blocked by tetrodotoxin and tetraethyl­
+ammonium. The membrane of the presynaptic terminal was 
+voltage-clamped and membrane potential stepped to six differ­
+ent command levels of depolarization (bottom). The amplitude 
+of the postsynaptic depolarization (top) varies with the size 
+of the presynaptic inward Ca2+ current (middle) because the 
+amount of transmitter release is a function of the concentration 
+of Ca2+ in the presynaptic terminal. The notch in the postsynap­
+tic potential trace is an artifact that results from turning off the 
+presynaptic command potential. (Adapted, with permission, 
+from Llinás and Heuser 1977.)
+positive to the resting level), a 10-mV increase in pre­
+synaptic depolarization produces as much as a 10-fold 
+increase in transmitter release. Depolarization of the 
+presynaptic membrane above an upper limit produces 
+no further increase in the postsynaptic potential.
+Release Is Triggered by Calcium Influx
+Katz and Miledi next turned their attention to Ca2+ 
+ions. Earlier, Katz and José del Castillo had found 
+that increasing the extracellular Ca2+ concentration 
+enhanced transmitter release, whereas lowering the 
+concentration reduced and ultimately blocked syn­
+aptic transmission. Because transmitter release is an 
+intracellular process, these findings implied that Ca2+ 
+must enter the cell to influence transmitter release.
+Previous work on the squid giant axon membrane 
+had identified a class of voltage-gated Ca2+ channels, the 
+opening of which results in a large Ca2+ influx because 
+of the large inward electrochemical driving force on 
+Ca2+. The extracellular Ca2+ concentration, approxi­
+mately 2 mM in vertebrates, is normally four orders 
+of magnitude greater than the intracellular concentra­
+tion, approximately 10−7 M at rest. However, because 
+these Ca2+ channels are sparsely distributed along the 
+axon, they cannot, by themselves, provide enough cur­
+rent to produce a regenerative action potential.
+Katz and Miledi found that the Ca2+ channels were 
+much more abundant at the presynaptic terminal. There, 
+in the presence of tetraethylammonium and tetrodo­
+toxin, a depolarizing current pulse was sometimes able 
+to trigger a regenerative depolarization that required 
+extracellular Ca2+, a calcium spike. Katz and Miledi there­
+fore proposed that Ca2+ serves dual functions. It is a car­
+rier of depolarizing charge during the action potential 
+(like Na+), and it is a special chemical signal—a second 
+messenger—conveying information about changes 
+in membrane potential to the intracellular machinery 
+responsible for transmitter release. Calcium ions are 
+able to serve as an efficient chemical signal because of 
+their low intracellular resting concentration, approxi­
+mately 105-fold lower than the resting concentration of 
+Na+. As a result, the small amount of Ca2+  ions that enter 
+or leave a cell during an action potential can lead to large 
+percentage changes in intracellular Ca2+ that can trigger 
+various biochemical reactions. Proof of the importance 
+of Ca2+ channels in release has come from more recent 
+experiments showing that specific toxins that block Ca2+ 
+channels also block release.
+The properties of the voltage-gated Ca2+ channels 
+at the squid presynaptic terminal were measured by 
+Rodolfo Llinás and his colleagues. Using a voltage 
+clamp, Llinás depolarized the terminal while blocking 
+the voltage-gated Na+ channels with tetrodotoxin and 
+the K+ channels with tetraethylammonium. He found 
+that graded depolarizations activated a graded inward 
+Ca2+ current, which in turn resulted in graded release 
+of transmitter (Figure 15–3). The Ca2+ current is graded 
+because the Ca2+ channels are voltage-dependent like 
+the voltage-gated Na+ and K+ channels. Calcium ion 
+channels in squid terminals differ from Na+ channels, 
+however, in that they do not inactivate quickly but stay 
+open as long as the presynaptic depolarization lasts.
+Calcium channels are largely localized in pre­
+synaptic terminals at active zones, the sites where 
+neurotransmitter is released, exactly opposite the post­
+synaptic receptors (Figure 15–4). This localization is 
+important as Ca2+ ions do not diffuse long distances 
+from their site of entry because free Ca2+ ions are rap­
+idly buffered by Ca2+-binding proteins. As a result, 
+Ca2+ influx creates a sharp local rise in Ca2+ concentra­
+tion at the active zones. This rise in Ca2+ in the presyn­
+aptic terminals can be visualized using Ca2+-sensitive 
+Postsynaptic
+potential
+Presynaptic
+Ca2+ current
+Presynaptic
+command
+potential
+2 mV
+500 nA
+20 mV
+2 ms

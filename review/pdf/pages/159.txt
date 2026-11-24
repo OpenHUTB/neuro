@@ -1,0 +1,109 @@
+114    Part I / Overall Perspective
+another torque that pulls protons away from align­
+ment with the strong field. This misalignment causes 
+precession about the direction of the strong field by 
+allowing the strong field to act as a torque. Complicat­
+ing matters, this precession makes protons a moving 
+target for the weaker magnetic field that is needed to 
+cause misalignment in the first place. This is solved 
+by generating the second field using a transmit coil in 
+the MRI machine, through which alternating current is 
+passed to deliver an RF pulse at the resonant frequency 
+of the protons. This induces a perpendicular magnetic 
+field that rotates in lockstep with the precession. This 
+RF pulse is sustained as long as needed to generate 
+a specified change in the spin orientation of protons 
+away from the strong field direction (eg, 90°). This 
+change is known as the flip angle and is often chosen to 
+maximize signal according to the Ernst equation.
+Once the desired flip angle has been achieved, the 
+RF pulse is stopped in order to measure the compo­
+sition of tissue. At this point, protons are precessing 
+around the strong magnetic field and tilted heavily 
+into the transverse plane. This is akin to a bar mag­
+net spinning on a table, where the north and south 
+poles take turns passing any given location. If a coil is 
+placed nearby, the spinning magnet induces a current 
+in the wire that reverses as the poles alternate. This is 
+what the receiver head coil in an MRI machine meas­
+ures: alternating current induced by protons precess­
+ing synchronously (note: this is the same principle as 
+described earlier for how the transmit coil works, just 
+reversed). The amount of current indicates the concen­
+tration of precessing protons.
+Critically, the frequency of these measured signals 
+reflects the speed of precession, which in turn depends 
+on the strength of the magnetic field experienced by the 
+tissue. This can be used to generate three-dimensional 
+images by imposing different gradients on the magnetic 
+field (think of a staircase from higher to lower strength) 
+that cause the Larmor frequency to vary systematically 
+over space in the brain. During fMRI, one gradient is 
+applied in a specific direction to select a slice of brain 
+tissue. The RF pulse can be tailored to the resonant fre­
+quency for the exact field strength at this gradient step, 
+such that only protons in this slice are excited. The same 
+logic is used with additional gradients in orthogonal 
+directions to impose a two-dimensional matrix on the 
+selected slice, with each unit volume in the matrix or 
+voxel having a unique frequency and phase. The head 
+coil receives a composite signal with a mixture of these 
+frequencies, but the signal can be decomposed to iden­
+tify protons at every voxel in the slice.
+There is another important property of precess­
+ing protons that contributes to MRI: The alternating 
+current induced in the head coil begins to decay right 
+after the RF pulse. There are different sources of decay. 
+One source is that precessing protons give off thermo­
+dynamic energy (heat) to the surrounding tissue, just 
+like a gyroscope will eventually lose energy to fric­
+tion and topple over. As this occurs, the spin orienta­
+tion of protons gradually relaxes back to the direction 
+of the strong magnetic field, causing them to precess 
+less in the transverse plane and thus generate less sig­
+nal. This is called longitudinal relaxation and occurs 
+with time constant T1. A second type of decay occurs 
+while protons are still precessing in the transverse 
+plane. Individual protons are surrounded by a vari­
+able neighborhood of other atoms, which carry their 
+own weak magnetic fields. This subtly changes the 
+field strength the proton experiences, causing its Lar­
+mor frequency to vary unpredictably. Whereas right 
+after the RF pulse protons precess in synchrony, these 
+local interactions cause some protons to precess faster 
+or slower. Because they get increasingly out of sync, 
+the induced current alternates less reliably and signal 
+is lost. This is called transverse relaxation and occurs 
+with time constant T2. This dephasing of protons can 
+also result from inhomogeneities in the strong mag­
+netic field itself, including how it is distorted by tissue 
+placed into the field. The signal decay from both local 
+interactions and field distortions has time constant T2
+* 
+(pronounced “T2-star”).
+These different sources of decay are important 
+because T1 and T2 time constants vary depending 
+on tissue type. MRI can thus exploit signal decay to 
+identify gray matter, white matter, fat, and/or cer­
+ebrospinal fluid. Depending on the configuration and 
+timing of RF pulses, gradients, and other parameters 
+set on the MRI machine (collectively known as a pulse 
+sequence), the signals received from different voxels 
+can highlight the contrast between tissues with differ­
+ent T1 values (T1-weighted image) and/or different T2 
+values (T2-weighted image). For example, white matter 
+is brighter than gray matter in T1-weighted images and 
+vice versa for T2-weighted images.
+The standard pulse sequence for measuring brain 
+function is the echo planar imaging (EPI) sequence. EPI 
+has two desirable properties for fMRI: It is extremely 
+fast, allowing an entire slice to be acquired from 
+one RF pulse in less than 100 ms, and it is sensitive 
+to T2
+*, which, as we will see later, is how MRI meas­
+ures neural activity. When designing an fMRI study, 
+several parameters of the EPI sequence need to be cho­
+sen, including how many slices to acquire in the brain 
+volume (typically 30–90); how much time per volume 
+(repetition time, typically 1–2 s); what voxel resolu­
+tion to use (typically 2–3 mm in each dimension); and 

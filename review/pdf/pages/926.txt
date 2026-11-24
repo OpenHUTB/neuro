@@ -1,0 +1,107 @@
+Chapter 35 / The Control of Gaze    881
+10.  Most large gaze shifts involve head movements 
+as well as eye movements. Because the eye 
+moves faster than the head, it typically reaches 
+the target first. The vestibulo-ocular reflex main­
+tains the eye on target by driving the eye with a 
+velocity opposite to that of the head movement.
+11.  The cerebellum calibrates eye movements based 
+on visual feedback and mediates the learning 
+process that keeps them accurate over time.
+12.  Smooth pursuit is driven by a network that 
+includes the medial vestibular nucleus, the floc­
+culus of the cerebellum, the dorsolateral pontine 
+nucleus, and two motion-selective areas that are 
+found in the superior temporal sulcus of some 
+monkeys—the middle temporal and medial 
+superior temporal areas. Homologous areas in 
+the human brain are located at the parieto-occipital 
+junction. The pursuit area of the frontal eye fields 
+initiates smooth-pursuit movements.
+13.  Although the motor programming of eye move­
+ments is well understood, the great bulk of physi­
+ological research in this field was done with a 
+monkey making a directed saccade to a spot of light. 
+The neural mechanisms underlying the free choice 
+of saccade targets as we explore the visual world are 
+poorly understood. This question, lying at the inter­
+section of cognition and motor control, is one of the 
+great unknowns in neuroscience and will be at the 
+center of oculomotor research in the future.
+ Michael E. Goldberg 
+ Mark F. Walker 
+Selected Reading
+Bisley JW, Goldberg ME. 2010. Attention, intention, and pri­
+ority in the parietal lobe. Annu Rev Neurosci 33:1–21.
+Krauzlis RJ, Goffart L, Hafed ZM. 2017. Neuronal control of 
+fixation and fixational eye movements. Philos Trans R Soc 
+Lond B Biol Sci 372:20160205.
+Leigh RJ, Zee DS. 2015. The Neurology of Eye Movements, 6th 
+ed. Philadelphia: FA Davis.
+Lisberger SG. Visual guidance of smooth-pursuit eye move­
+ments: sensation, action, and what happens in between. 
+Neuron 2010:477–491.
+Sparks D. 2002. The brainstem control of saccadic eye move­
+ments. Nat Rev Neurosci 3:952–964.
+Wurtz RH, Joiner WM, Berman RA. 2011. Neuronal mecha­
+nisms for visual stability: progress and problems. Philos 
+Trans R Soc Lond B Biol Sci 366:492–503.
+Yarbus AL. 1967. Eye Movements and Vision. New York: Plenum.
+References
+Andersen RA, Asanuma C, Essick G, Siegel RM. 1990. Cor­
+ticocortical connections of anatomically and physiologi­
+cally defined subdivisions within the inferior parietal 
+lobule. J Comp Neurol 296:65–113.
+Andersen RA, Cui H. 2009. Intention, action planning, and 
+decision making in parietal-frontal circuits. Neuron 
+63:568–583.
+Barnes GR. 2008. Cognitive processes involved in smooth 
+pursuit eye movements. Brain Cogn 68:309–326.
+Bisley JW, Goldberg ME. 2006. Neural correlates of atten­
+tion and distractibility in the lateral intraparietal area. 
+J Neurophysiol 95:1696–1717.
+Bruce CJ, Goldberg ME. 1985. Primate frontal eye fields. I. 
+Single neurons discharging before saccades. J Neurophysiol 
+53:603–635.
+Büttner-Ennever JA, Büttner U, Cohen B, Baumgartner 
+G. 1982. Vertical gaze paralysis and the rostral intersti­
+tial nucleus of the medial longitudinal fasciculus. Brain 
+105:125–149.
+Büttner-Ennever JA, Cohen B, Pause M, Fries W. 1988. Raphe 
+nucleus of the pons containing omnipause neurons of the 
+oculomotor system in the monkey, and its homologue in 
+man. J Comp Neurol 267:307–321.
+Cannon SC, Robinson DA. 1987. Loss of the neural integra­
+tor of the oculomotor system from brain stem lesions in 
+monkey. J Neurophysiol 57:1383–1409.
+Cohen B, Henn V. 1972. Unit activity in the pontine reticu­
+lar formation associated with eye movements. Brain Res 
+46:403–410.
+Colby CL, Duhamel J-R, Goldberg ME. 1996. Visual, presac­
+cadic and cognitive activation of single neurons in monkey 
+lateral intraparietal area. J Neurophysiol 76:2841–2852.
+Cumming BG, Judge SJ. 1986. Disparity-induced and blur-
+induced convergence eye movement and accommodation 
+in the monkey. J Neurophysiol 55:896–914.
+Curtis CE, Connolly JD. 2008. Saccade preparation signals in 
+the human frontal and parietal cortices. J Neurophysiol 
+99:133–145.
+Dash S, Thier P. 2014. Cerebellum-dependent motor learning: 
+lessons from adaptation of eye movements in primates. 
+Prog Brain Res 210:121–155.
+Demer JL, Miller JM, Poukens V, Vinters HV, Glasgow BJ. 1995. 
+Evidence for fibromuscular pulleys of the recti extraocu­
+lar muscles. Invest Ophthalmol Vis Sci 36:1125–1136.
+Duhamel J-R, Colby CL, Goldberg ME. 1992. The updating 
+of the representation of visual space in parietal cortex by 
+intended eye movements. Science 255:90–92.
+Dürsteler MR, Wurtz RH, Newsome WT. 1987. Directional 
+pursuit deficits following lesions of the foveal representa­
+tion within the superior temporal sulcus of the macaque 
+monkey. J Neurophysiol 57:1262–1287.
+Fuchs AF, Luschei ES. 1970. Firing patterns of abducens neu­
+rons of alert monkeys in relationship to horizontal eye 
+movement. J Neurophysiol 33:382–392.
+Funahashi S, Bruce CJ, Goldman-Rakic PS. 1989. Mnemonic 
+coding of visual space in the monkey’s dorsolateral pre­
+frontal cortex. J Neurophysiol 61:331–349.

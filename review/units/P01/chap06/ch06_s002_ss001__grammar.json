@@ -1,0 +1,16 @@
+{"schema_version":"1.0","unit_id":"ch06_s002_ss001","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":323,"line_end":323,"original":"首先需要通过以下预处理步骤准备分析","replacement":"首先需要经过以下预处理步骤才能分析","category":"句式杂糅","severity":"minor","rationale":"“需要通过……步骤准备分析”把“通过……步骤”与“准备分析”硬拼，动词“准备”悬空、宾语关系不清；标题改为“经过……步骤才能分析”，单句结构完整。","confidence":0.6,"basis":"style_rules.md 第 5 类（句式杂糅）+ 汉语标题表达习惯"},
+  {"id":"g002","line_start":328,"line_end":328,"original":"标准实践包括","replacement":"标准做法包括","category":"搭配不当","severity":"minor","rationale":"standard practice 直译为“标准实践”，“实践”不与“包括……步骤”搭配；此处指常规操作流程，宜作“标准做法”。","confidence":0.7,"basis":"汉语搭配习惯 + 原文英文对照（standard practice）"},
+  {"id":"g003","line_start":328,"line_end":328,"original":"时间过滤","replacement":"时间滤波","category":"术语翻译错误","severity":"minor","rationale":"temporal filtering 在本节正文（第 345、346 行）均作“时间滤波”，此处“时间过滤”为同节内不一致，局部统一为“滤波”。","confidence":0.85,"basis":"同节用词一致性（chap06.tex:345、346）"},
+  {"id":"g004","line_start":332,"line_end":332,"original":"旨在解决由于受试者头部运动而导致的数据中不可避免的噪声","replacement":"旨在应对由受试者头部运动导致的数据中不可避免的噪声","category":"搭配不当","severity":"minor","rationale":"“解决……噪声”动宾搭配不合汉语习惯（噪声只能被消除、抑制或应对）；address 在此为“应对、处理”，改“应对”后搭配成立。","confidence":0.7,"basis":"汉语搭配习惯 + 原文英文（seeks to address）"},
+  {"id":"g005","line_start":340,"line_end":340,"original":"构成每个脑容量的切片","replacement":"构成每个脑体积的切片","category":"术语翻译错误","severity":"major","rationale":"brain volume 指一次采集得到的“脑体积/脑容积”数据，译作“脑容量”在中文里指颅腔容纳量（智力相关指标），与成像语境不符，且与本小节第 333、341 行的“体积”不一致。","confidence":0.85,"basis":"同节前后文（chap06.tex:333“三维脑体积”、341“每个体积”）"},
+  {"id":"g006","line_start":342,"line_end":342,"original":"以估计如果同时获取所有切片时信号会是多少","replacement":"以估计同时获取所有切片时信号会是多少","category":"句式杂糅","severity":"minor","rationale":"“如果……时”把假设句与时间从句硬拼，两个标记重复；删去“如果”后由“……时”单独承担条件—时间关系，句意不变。","confidence":0.78,"basis":"style_rules.md 第 5 类（句式杂糅）"},
+  {"id":"g007","line_start":347,"line_end":347,"original":"提高功能在解剖对齐后跨对象重叠的几率","replacement":"提高功能数据在解剖对齐后跨受试者重叠的几率","category":"成分残缺","severity":"major","rationale":"“提高功能……重叠的几率”中“功能”为形容词性省略，缺少中心语“数据”，读者无法确定重叠的是何物；subject 在本小节其他处均译“受试者”（第 327、351 行），此处“对象”应统一。","confidence":0.7,"basis":"同节术语（chap06.tex:327、351“受试者”）+ 汉语句法（定语需有中心语）"},
+  {"id":"g008","line_start":351,"line_end":351,"original":"数据注册到标准模板","replacement":"数据配准到标准模板","category":"术语翻译错误","severity":"major","rationale":"图像处理中的 registration 通行译名为“配准”，“注册”在中文里指登记注册，与将个体图像对齐到模板空间的操作不符，易致误解。","confidence":0.85,"basis":"医学影像领域通行译法（图像配准）+ 上下文“对齐到标准模板”"},
+  {"id":"g009","line_start":351,"line_end":351,"original":"通常使用简单的转换（例如，位移、旋转、缩放）","replacement":"通常使用简单的变换（例如，平移、旋转、缩放）","category":"术语翻译错误","severity":"minor","rationale":"几何变换（transformation）在影像配准中作“变换”而非“转换”；translation 在本小节第 335 行已作“平移”，此处“位移”（displacement）与“平移”所指不同，宜统一。","confidence":0.75,"basis":"同节用词（chap06.tex:335“平移”）+ 影像配准通行术语"},
+  {"id":"g010","line_start":352,"line_end":352,"original":"与来自同一主题的结构扫描对齐","replacement":"与来自同一受试者的结构扫描对齐","category":"术语翻译错误","severity":"major","rationale":"subject 在此指实验受试者，译作“主题”系 subject 多义词误译（topic 义），与本节“受试者”用法冲突，语义不可解。","confidence":0.92,"basis":"上下文 + 同节术语（chap06.tex:327、332、351“受试者”）"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"本小节未见标点误用与明显错别字；第 346 行“有意义的方差”疑为 variance 的统计学术语误用（此处似指有意义的变化），因无法确证英文原词，未提修改。第 347 行“应用内核”中 kernel 译作“内核”亦偏计算机用语，但改动涉及术语选择，留待术语 agent 判断。"}

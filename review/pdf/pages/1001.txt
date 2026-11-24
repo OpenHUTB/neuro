@@ -1,0 +1,102 @@
+956    Part V / Movement
+Pathological Neural Activity Can Be Regulated by 
+Deep Brain Stimulation and Antiseizure BMIs
+BMIs have been developed to help people with dis­
+orders involving pathological neural activity in the 
+brain, such as Parkinson disease and epilepsy. People 
+with Parkinson disease benefit by having hand and 
+arm tremor reduced. At present, there is no cure for 
+Parkinson disease, and many people become resistant 
+to pharmacological treatments. A deep brain stimula­
+tor (DBS) can help these people by delivering electrical 
+pulses to targeted areas in the brain to disrupt the aber­
+rant neural activity.
+DBS is controlled by a neurostimulator implanted 
+in the chest, with wires to stimulating electrodes in 
+deep brain nuclei (eg, the subthalamic nucleus). The 
+nuclei are continuously stimulated with these elec­
+trodes in order to alter the aberrant neural activity. 
+This method can often greatly reduce Parkinson disease–
+related tremor for years. A DBS applied to different 
+brain areas can also help people with essential tremor, 
+dystonia, chronic pain, major depression, and obsessive-
+compulsive disorder.
+Millions of people experiencing epileptic seizures 
+are currently treated with antiseizure medications or 
+neurosurgery, both of which often result in incomplete 
+or impermanent seizure reduction. Antiseizure BMIs 
+have shown considerable promise for further improv­
+ing quality of life. These fully implanted BMIs operate 
+by continuously monitoring neural activity in a brain 
+region determined to be involved with seizures. They 
+identify unusual activity that is predictive of seizure 
+onset and then respond within milliseconds to disrupt 
+this activity by electrically stimulating the same or a 
+different brain region. This closed-loop response can 
+be fast enough that seizure symptoms are not felt and 
+seizures do not occur.
+Replacement Part BMIs Can Restore Lost Brain 
+Processing Capabilities
+BMIs are capable of restoring more than lost sensory 
+or motor capabilities. They are, in principle, capable of 
+restoring internal brain processing. Of the four catego­
+ries of BMIs, this is the most futuristic. An example is 
+a “replacement part” BMI. The central idea is that if 
+enough is known about the function of a brain region, 
+and if this region is damaged by disease or injury, then 
+it may be possible to replace this brain region.
+Once the normal input activity to a brain region 
+is measured (see next section), the function of the lost 
+brain region could then be modeled in electronic hard­
+ware and software, and the output from this substitute 
+processing center would then be delivered to the next 
+brain region as though no injury had occurred. This 
+would involve, for example, reading out neural activ­
+ity with electrodes, mimicking the brain region’s com­
+putational functions with low-power microelectronic 
+circuits, and then writing in electrical neural activity 
+with stimulating electrodes.
+This procedure might also be used to initiate and 
+guide neural plasticity. A replacement part BMI that 
+is currently being investigated focuses on restoring 
+memory by replacing parts of the hippocampus that 
+are damaged due to injury or disease. Another poten­
+tial application would be to restore the lost functional­
+ity of a brain region damaged by stroke.
+These systems represent the natural evolution of 
+the BMI concept, a so-called “platform technology” 
+because a large number of systems can be envisioned 
+by mixing and matching various write-in, computa­
+tional, and read-out components. The number of neu­
+rological diseases and injuries that BMIs should be able 
+to help address ought to increase as our understanding 
+of the functions of the nervous system and the sophis­
+tication of the technology continue to grow.
+Measuring and Modulating Neural Activity Rely on 
+Advanced Neurotechnology
+Measuring and modulating neural activity involves 
+four broad areas of electronic technologies applied to 
+the nervous system (so-called neurotechnology). The 
+first area is the type of neural sensor; artificial neural 
+sensors are designed with different levels of invasive­
+ness and spatial resolution (Figure 39–2). Sensors that 
+are external to the body, such as an electroencephalogram 
+(EEG) cap, have been used extensively in recent dec­
+ades. The EEG measures signals from many small metal 
+disks (electrodes) applied to the surface of the scalp 
+across the head. Each electrode detects average activ­
+ity from a large number of neurons beneath it.
+More recently, implantable electrode-array tech­
+niques, such as subdural electrocorticography (ECoG) 
+and finely spaced micro-ECoG electrodes, have been 
+used. Since ECoG electrodes are on the surface of the 
+brain and are thus much closer to neurons than EEG 
+electrodes, ECoG has higher spatial and temporal reso­
+lution and thus provides more information with which 
+to control BMIs.
+Most recently, arrays of penetrating intracortical 
+electrodes, which we focus on in this chapter, have been 
+used. The intracortical electrode arrays are made of sil­
+icon or other materials and coated with biocompatible 
+materials. The arrays are implanted on the surface of 
+the brain, with the electrode tips penetrating 1 to 2 mm 

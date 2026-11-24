@@ -1,0 +1,69 @@
+1144    Part VII / Development and the Emergence of Behavior
+A
+B
+Mature 
+progenitor 
+zones
+Cortical layering
+Adult structure
+Development
+Satb2
+Ctip2
+Pax6
+Macaque
+Human
+Mouse
+SVZ
+SP
+VZ
+IZ
+CP
+MZ
+ISVZ
+VZ
+IFL
+CP
+OFL
+OSVZ
+MZ
+I
+IIIa
+IIIb
+IIIbβ
+IIIc
+II
+IVa
+IVb
+Va
+Vb
+VIa
+VIb
+I
+II / III
+IV
+V
+VI
+Figure 46–11  Expansion of the proliferative zones con­
+tributes to cortical specialization in humans and other 
+primates.
+A. The size of the neuroepithelium is initially small in both 
+rodents and humans, but their relative size differs dramatically 
+as development proceeds, owing to increased self-renewal 
+rates and larger numbers of progenitors in humans. The pri­
+mate subventricular zone is greatly enlarged compared to the 
+mouse and becomes subdivided into inner and outer regions, 
+which contain large populations of radial glial cells, both of 
+which generate neurons. In mice, nearly all radial glial cells are 
+of the inner type. (Abbreviations: CP, cortical plate; IFL, inner 
+fiber layer; ISVZ, inner subventricular zone; IZ, intermediate 
+zone; MZ, marginal zone; OFL, outer fiberlayer; OSVZ, outer 
+subventricular zone; SP, subplate; SVZ, subventricular zone; 
+VZ, ventricular zone.) (Adapted, with permission, from 
+Giandomenico and Lancaster 2017.)
+B. Section through an organoid generated from human induced 
+pluripotent stem cells. The area between the white lines is 
+enlarged in the micrograph on the right. The section was stained 
+with antibodies to transcription factors (Satb2, Ctip2, and Pax6) 
+selectively expressed in specific layers in human cortex, demon­
+strating that a layered cortical structure develops in the organoid. 
+(Micrographs reproduced, with permission, from P. Arlotta.)

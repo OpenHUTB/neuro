@@ -1,0 +1,102 @@
+Chapter 34 / Voluntary Movement: Motor Cortices    841
+The Primary Motor Cortex Plays an Important 
+Role in Motor Execution
+Once an individual has decided on a behavioral goal, 
+motor commands must then be communicated to mus­
+cles to move the body. The complexity of this problem 
+cannot be underestimated as it requires precise control 
+of the spatiotemporal patterns of activity of large num­
+bers of muscles acting across many joints to achieve 
+the behavioral goal, while also accounting for the com­
+plex, nonlinear mechanical properties of the musculo­
+skeletal system and forces and loads imposed by the 
+environment. These detailed patterns of muscle activity 
+are coordinated by spinal motor neurons and interneu­
+ronal circuits (Chapter 32). However, the primary motor 
+cortex (M1) plays an important role in generating the 
+motor commands that control that spinal activity, 
+including essential information necessary to select and 
+control the timing and magnitude of muscle activity.
+The Primary Motor Cortex Includes a Detailed Map 
+of the Motor Periphery
+The idea that a local region of the cerebral cortex con­
+tains a motor map of the body dedicated to voluntary 
+motor control dates back to the work of the English 
+neurologist John Hughlings Jackson in the middle of 
+the 19th century. He reached this conclusion while 
+treating patients with epileptic seizures that were 
+characterized by recurring spasmodic involuntary 
+movements that sometimes resembled fragments of 
+purposive voluntary actions and that progressed sys­
+tematically to include different parts of the body dur­
+ing each seizure episode (Chapter 58). Later in the 19th 
+century, improved anesthesia and aseptic surgical tech­
+niques allowed direct experimental study of the cer­
+ebral cortex in experimental animals. Using those new 
+methods, Gustav Fritsch and Eduard Hitzig in Berlin 
+and David Ferrier in England showed that electrical 
+stimulation of the surface of a limited area of cortex 
+in different anesthetized mammalian species evoked 
+movements of parts of the contralateral body. In mon­
+keys, the electric currents needed to evoke movements 
+were lowest in a narrow strip along the rostral bank of 
+the central sulcus, the same region now called primary 
+motor cortex.
+Their experiments demonstrated that within this 
+strip of tissue stimulation of adjacent sites evoked 
+movements in adjacent body parts, starting with the 
+foot, leg, and tail medially, and proceeding to the 
+trunk, arm, hand, face, mouth, and tongue more later­
+ally. When they lesioned a cortical site at which stimu­
+lation had evoked movements of a part of the body, 
+movement of that body part was perturbed or lost 
+after the animal recovered from surgery. These early 
+experiments showed that the motor cortex contains 
+an orderly motor map of major parts of the contralat­
+eral body and that the integrity of the motor map is 
+necessary for voluntary control of the corresponding 
+body parts. Studies in the first half of the 20th century 
+on many species by Clinton Woolsey and on humans 
+undergoing surgery by Wilder Penfield demonstrated 
+that the general topographic organization of the rostral 
+bank of the central sulcus is conserved across many 
+species (Figure 34–16). One important observation 
+was that the motor map is not an exact point-to-point 
+reproduction of the body’s anatomical form. Instead, 
+the most finely controlled body parts, such as the fin­
+gers, face, and mouth, are represented by dispropor­
+tionately large areas, reflecting the larger number of 
+neurons needed for fine motor control.
+Today the best-studied regions of the map are 
+those parts controlling the arm and hand and reveal 
+far more complexity than conveyed in the classic 
+diagrams shown in Figure 34–16A,B. First, neurons 
+controlling the muscles of the digits, hand, and dis­
+tal arm tend to be concentrated within a central zone, 
+whereas those controlling more proximal arm mus­
+cles are located in a horseshoe-shaped ring around the 
+central core (Figure 34–16C). Second, stimulation sites 
+overlap extensively, allowing control of muscles acting 
+across different joints; conversely, each muscle can be 
+activated by stimulating many sites dispersed across 
+the arm/hand motor map. Finally, local horizontal 
+axonal connections link different sites across the motor 
+map, likely allowing coordination of activity across the 
+map during the formation of motor commands.
+Some Neurons in the Primary Motor Cortex Project 
+Directly to Spinal Motor Neurons
+As already noted, while many corticospinal axons in 
+primates terminate only on spinal interneurons, others 
+also synapse directly onto spinal motor neurons. These 
+corticomotoneuronal (CM) cells are found only in the 
+most caudal part of M1 that lies within the anterior 
+bank of the central sulcus. There is extensive overlap 
+in the distribution of the CM cells that project to the 
+spinal motor neuron pools innervating different mus­
+cles (Figure 34–17A).
+CM cells are very rare or absent in nonprimate 
+species and become a progressively larger component 
+of the corticospinal tract in primate phylogeny from 
+prosimians to monkeys, great apes, and humans. In 
+monkeys, more CM cells project to the motor pools 
+for muscles of the digits, hand, and wrist than to 

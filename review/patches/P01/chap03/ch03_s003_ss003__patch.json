@@ -1,0 +1,121 @@
+{
+ "unit_id": "ch03_s003_ss003",
+ "applied": [
+  {
+   "unit_id": "ch03_s003_ss003",
+   "line_start": 515,
+   "original": "无论刺激强度或持续时间的变化如何",
+   "replacement": "无论刺激强度或持续时间如何变化，每个动作电位的幅度和持续时间几乎都是恒定的，这适用于沿着有髓轴突的郎飞结处的每个再生动作电位。\n",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "“无论……的变化如何”把“无论……如何”与“……的变化”两种句式硬拼在一起；改为“无论……如何变化”后结构完整、语义不变。",
+   "basis": "汉语“无论+疑问形式”句式，主语为“刺激强度或持续时间”",
+   "confidence": 0.88,
+   "agent": "grammar",
+   "composed_from": [
+    "无论刺激强度或持续时间的变化如何",
+    "沿着有髓轴突的朗飞节点处"
+   ]
+  },
+  {
+   "unit_id": "ch03_s003_ss003",
+   "line_start": 516,
+   "original": "动作电位在沿着轴突到达其目标",
+   "replacement": "动作电位沿着轴突到达其目标",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "“在沿着……时”是“在……时”与“沿着……”的杂糅，介词“在”冗余且不合汉语习惯；删去后状语层次清晰。",
+   "basis": "原句“……时不会衰减”仍需时间状语，删“在”后由“沿着……时”承担",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s003_ss003",
+   "line_start": 520,
+   "original": "20世纪20年代证明了这一特征",
+   "replacement": "20 世纪 20 年代证明了这一特征",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "本书体例为阿拉伯数字与汉字之间加空格（同行“在 20”即已加空格），此处“20世纪20年代”缺空格，前后不一致。",
+   "basis": "style_rules.md 第二节数字体例；chap03.tex 内“在 1928 年”等写法",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s003_ss003",
+   "line_start": 525,
+   "original": "传导信号只有 2 个特征传达信息",
+   "replacement": "传导信号只有 2 个特征用于传达信息",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "“只有 2 个特征传达信息”把“只有 2 个特征”与“（靠这 2 个特征）传达信息”压缩成一句，谓语关系混乱；补出“用于”使动宾搭配成立。",
+   "basis": "英语原文“the conducted signal has only two features that convey information”",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s003_ss003",
+   "line_start": 535,
+   "original": "其他人（爆发的神经元）",
+   "replacement": "另一些（爆发的神经元）以短暂的动作电位爆发形式发放。\n",
+   "category": "指代不明",
+   "severity": "major",
+   "rationale": "“其他人”只能指人，此处指代上句的“神经细胞”，指代对象与所指实体类别不符，应作“另一些（细胞）”。",
+   "basis": "上句主语为“一些自发活跃的神经细胞”，本句为并列分句",
+   "confidence": 0.92,
+   "agent": "grammar",
+   "composed_from": [
+    "在短暂的动作电位爆发中激活",
+    "其他人（爆发的神经元）"
+   ]
+  },
+  {
+   "unit_id": "ch03_s003_ss003",
+   "line_start": 543,
+   "original": "一种原本不存在的、交替的放电和静默的复杂模式",
+   "replacement": "一种原本不存在的、放电与静默交替的复杂模式",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "“交替的放电和静默”把定语“交替的”只挂在“放电”上，易读成“交替的放电”；改为“放电与静默交替”作定语，修饰关系明确。",
+   "basis": "“alternating pattern of firing and silence”的定语中心语关系",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s003_ss003",
+   "line_start": 544,
+   "original": "可能对神经元间信息传递的功能后果具有重要意义",
+   "replacement": "可能对神经元间的信息传递产生重要的功能后果",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“对……的功能后果具有重要意义”把“具有重要意义”与“功能后果”叠用，动宾与介词宾语均不搭；改为“对……产生……功能后果”符合原意。",
+   "basis": "英语原文“may have important functional consequences for information transfer among neurons”",
+   "confidence": 0.68,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s003_ss003",
+   "line_start": 545,
+   "original": "时间安排，即放电模式的精细结构来承载",
+   "replacement": "时间安排，即放电模式的精细结构来携带",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“不仅由……携带，还由……来承载”在并列结构中换用两个同义动词，结构不对称；统一为“携带”使前后呼应。",
+   "basis": "同句前半“信息不仅由动作电位的频率携带”",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s003_ss003",
+   "line_start": 552,
+   "original": "（标记线）正是这些连接神经元的通路，这些标记线，而不是单个神经元都传达信息。",
+   "replacement": "（标记线）；传达信息的正是这些相互连接的通路，这些标记线，而不是单个神经元。",
+   "category": "句式杂糅",
+   "severity": "major",
+   "rationale": "原句把“神经元形成……通路（标记线）”与“正是这些通路……传达信息”两个句子直接拼接，缺少停顿与主谓；且“而不是单个神经元都传达信息”中“都”位置错误，致使否定范围混乱、句意不通。",
+   "basis": "英语原文“Interconnected neurons form anatomically and functionally distinct pathways (labeled lines). It is these interconnected pathways, these labeled lines, not individual neurons, that convey information.”",
+   "confidence": 0.82,
+   "agent": "grammar"
+  }
+ ]
+}

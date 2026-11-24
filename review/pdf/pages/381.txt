@@ -1,0 +1,90 @@
+336    Part III / Synaptic Transmission
+at an active zone. As we will see later, release prob­
+ability can be powerfully regulated as a function of 
+neuronal activity.
+In the central nervous system, most presynaptic 
+boutons have only a single active zone where an action 
+potential usually releases at most a single quantum 
+of transmitter in an all-or-none manner. However, at 
+some central synapses, such as the calyx of Held, trans­
+mitter is released from a large presynaptic terminal that 
+may contain many active zones and thus can release a 
+large number of quanta in response to a single presyn­
+aptic action potential. Central neurons also vary in 
+of releasable quanta are assumed to be constant. (Any 
+reduction in the store of vesicles is assumed to be quickly 
+replenished after each stimulus.) The product of n and 
+p yields an estimate m of the mean number of quanta 
+that will be released. This mean is called the quantal 
+content or quantal output.
+Calculation of the probability of transmitter release 
+can be illustrated with the following example. Consider 
+a terminal that has a releasable store of five quanta (n = 5). 
+Assuming p = 0.1, then the probability that an individual 
+quantum will not be released from the terminals (q) is 
+1 − p, or 0.9. We can now determine the probability that 
+a stimulus will release no quanta (failure), a single quan­
+tum, or any other number of quanta (up to n).
+The probability that none of the five available 
+quanta will be released by a given stimulus is the prod­
+uct of the individual probabilities that each quantum 
+will not be released: q5 = (0.9)5, or 0.59. We would thus 
+expect to see 59 failures in a hundred stimuli. The prob­
+abilities of observing zero, one, two, three, four, or five 
+quanta are represented by the successive terms of the 
+binomial expansion:
+(q + p)5 = q5 (failures) + 5 q4p (1 quantum) 
++ 10 q3p2 (2 quanta) + 10 q2p3 (3 quanta)
++ 5 qp4 (4 quanta) + p5 (5 quanta).
+Thus, in 100 stimuli, the binomial expansion would 
+predict 33 single unit responses, 7 double responses, 1 
+triple response, and 0 quadruple or quintuple responses.
+Values for the quantal output m vary from approxi­
+mately 100 to 300 at the vertebrate nerve-muscle synapse, 
+the squid giant synapse, and Aplysia central synapses, 
+to as few as 1 to 4 in the synapses of the sympathetic 
+ganglion and spinal cord of vertebrates. The probabil­
+ity of release p also varies, ranging from as high as 0.7 
+at the neuromuscular junction in the frog and 0.9 in the 
+crab down to around 0.1 at some mammalian central 
+synapses. Estimates for n range from as much as 1,000 
+(at the vertebrate nerve-muscle synapse) to 1 (at single 
+terminals of mammalian central neurons).
+This numerical example illustrates a characteristic 
+feature of synapses with simple binomial features—
+their substantial variability. This holds just as strongly 
+whether p is high or low. For example, for p = 0.9 and 
+100 stimuli, the binomial expansion predicts 0 failures, 
+0 single unit responses, 1 double response, 7 triple 
+responses, 33 quadruple responses, and 59 quintuple 
+responses, the mirror-image of the distribution for p = 0.1. 
+Even if each sequential event that supports vesicle 
+release is highly likely, the aggregate strength of the 
+synapse will vary widely.
+Multivesicular Release with Receptor Saturation
+One well-studied mechanism for achieving high synaptic 
+reliability is through the release of multiple vesicles onto 
+a single postsynaptic site. In the extreme, this can release 
+sufficient amounts of transmitter in the synaptic cleft to 
+cause the postsynaptic receptor binding sites to become 
+fully occupied by transmitter (receptor saturation).
+Under these conditions, the postsynaptic response 
+will reach a maximal amplitude. Further release of 
+transmitter, for example in response to a modulatory 
+neurotransmitter, would fail to increase the postsynap­
+tic response. Variability in response size would shrink 
+greatly if, say, three to five vesicles worth of transmit­
+ter activated the same number of receptors as a single 
+vesicle. The postsynaptic response would be highly 
+stereotyped (it would appear to result from release of a 
+single quantum of transmitter) even though the presyn­
+aptic terminal was releasing multiple vesicles. However, 
+the binomial treatment could still retain some useful­
+ness as a way of adding up the contributions of multiple 
+synapses of this kind, so long as each synapse released 
+transmitter simultaneously and independently. But in 
+such a case, n, p, and a would take on biological mean­
+ings different from those in which only a single vesicle 
+could be released per synapse.
+Box 15–1  Synaptic Strength Depends on the Probability of Transmitter Release and 
+Other Quantal Parameters (continued)

@@ -1,0 +1,105 @@
+1190    Part VII / Development and the Emergence of Behavior
+surface opposite the nerve terminal begins to acquire 
+its own specializations. As development proceeds, 
+synaptic components are added and structural signs 
+of synaptic differentiation become apparent in the pre- 
+and postsynaptic cells and in the synaptic cleft. Even­
+tually, the neuromuscular junction acquires its mature 
+and complex form (Figure 48–8).
+Three general features of neuromuscular junction 
+development have provided clues about the molecu­
+lar mechanisms that underlie synapse formation. 
+First, nerve and muscle organize each other’s differ­
+entiation. In principle, the precise apposition of pre- 
+and postsynaptic specializations might be explained 
+by independent programming of nerve and muscle 
+properties. However, in muscle cells cultured alone, 
+acetylcholine (ACh) receptors are generally distrib­
+uted uniformly on the surface, although some are 
+clustered as in mature postsynaptic membranes. Yet, 
+when motor neurons are added to the cultures, they 
+extend neurites that contact the muscle cells more or 
+less randomly, instead of seeking out the ACh receptor 
+clusters. New receptor clusters appear precisely at the 
+points of contact with the presynaptic neurites, while 
+preexisting uninnervated clusters eventually disperse 
+(Figure 48–9). Thus, factors on or released by motor 
+axons exert a profound influence on the synaptic 
+organization of the muscle cell.
+Likewise, muscles signal retrogradely to motor 
+nerve terminals. When motor neurons in culture 
+extend neurites, they assemble and transport synap­
+tic vesicles, some of which form aggregates similar 
+to those found in nerve terminals. When the neurites 
+contact muscle cells, new vesicle clusters form oppo­
+site the muscle membrane, and most of the preexisting 
+clusters disperse.
+These studies also revealed a second feature of 
+neuromuscular development: that motor neurons and 
+muscle cells can synthesize and arrange most syn­
+aptic components without each other’s help. Unin­
+nervated myotubes can synthesize functional ACh 
+receptors and gather them into high-density aggre­
+gates. Likewise, motor axons can form synaptic vesi­
+cles and cluster them into varicosities in the absence of 
+muscle. In fact, vesicles in growth cones can synthesize 
+and release ACh in response to electrical stimulation, 
+before the growth cone has reached its target cells. 
+Thus, the developmental signals that pass between 
+nerve and muscle do not induce wholesale changes 
+in cell properties; rather, they assure that components 
+of the pre- and postsynaptic machinery are organized 
+at the correct time and in the right places. It is useful 
+therefore to think of the intercellular signals that con­
+trol synaptogenesis as organizers rather than inducers.
+A third key feature of neuromuscular junction 
+development is that new synaptic components are 
+added in several distinct steps. The newly formed 
+synapse is not simply a prototype of a fully developed 
+synapse. Although nerve and muscle membrane form 
+close contacts at early stages of synaptogenesis, only 
+later does the synaptic cleft widen and the basal lam­
+ina appear. Similarly, ACh receptors accumulate in the 
+postsynaptic membrane before acetylcholinesterase 
+accumulates in the synaptic cleft, and the postsynap­
+tic membrane acquires junctional folds only after the 
+nerve terminal has matured. Several different axons 
+innervate each myotube around the time of birth, but 
+during early postnatal life, all but one axon withdraws.
+This elaborate sequence is not orchestrated by 
+the simple act of contact between nerve and muscle. 
+Instead, multiple signals pass between the cells—the 
+nerve sends a signal to the muscle that triggers the 
+first steps in postsynaptic differentiation, at which 
+point the muscle sends a signal that triggers the initial 
+steps of nerve terminal differentiation. The nerve then 
+sends further signals to the muscle, and this interac­
+tion continues.
+We now consider retrograde (from muscle to 
+nerve) and anterograde (from nerve to muscle) organ­
+izers in more detail.
+Differentiation of Motor Nerve Terminals Is 
+Organized by Muscle Fibers
+Soon after the growth cone of a motor axon contacts 
+a developing myotube, a rudimentary form of neuro­
+transmission begins. The axon releases ACh in vesic­
+ular packets, the transmitter binds to receptors, and 
+the myotube responds with depolarization and weak 
+contraction.
+The onset of transmission at the new synapse 
+reflects the intrinsic capabilities of each synaptic part­
+ner. Nevertheless, these intrinsic capabilities cannot 
+readily explain the marked increase in the rate of trans­
+mitter release that occurs after nerve-muscle contact is 
+made, nor can they explain the accumulation of syn­
+aptic vesicles and the assembly of active zones in the 
+small portion of the motor axon that contacts the mus­
+cle surface. These developmental steps require signals 
+from muscle to nerve.
+A clue to the source of these signals came from 
+studies on the reinnervation of adult muscle. Although 
+axotomy leaves muscle fibers denervated and leads to 
+insertion of ACh receptors in nonsynaptic regions, the 
+postsynaptic apparatus remains largely intact. It is still 
+recognizable by its synaptic nuclei, junctional folds, 
+and the ACh receptors, which remain far more densely 

@@ -1,0 +1,32 @@
+{"schema_version":"1.0","unit_id":"ch06_s002_ss004","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":463,"line_end":463,"original":"静止连接","replacement":"静息连接","category":"term","severity":"major","rationale":"同一概念 resting-state connectivity 在本段作“静息连接”（行 465）、“静息功能连接”（行 461），本行“静止连接”为孤立异译；“静息”是 resting 的规范译法（“静止”对应 stationary/static），且与行 458“静息状态”一致。","confidence":0.92,"basis":"本小节行 458/461/465 内部一致用法；chap03/10/14/17 等章 resting state 一律作“静息状态”"},
+  {"id":"g002","line_start":480,"line_end":480,"original":"边缘强度","replacement":"边强度","category":"term","severity":"major","rationale":"图论语境下 edge 指图的“边”，“边缘”在中文里指物体边界/图像边缘，属误译；同句已把 vertex 译作“节点”，edge 应作“边”，“边强度”即 edge strength。","confidence":0.85,"basis":"图论通行译法（节点/边/边权）；本句上文“图中的节点”已确立图论语境"},
+  {"id":"g003","line_start":465,"line_end":465,"original":"疾病或失调","replacement":"疾病或障碍","category":"term","severity":"minor","rationale":"原文为 disease or disorder，disorder 在本书临床语境固定译“障碍”（如“进食障碍”“孤独症谱系障碍”“情绪障碍”）；“失调”多对应 dysregulation/imbalance，易与“调节失调”混淆。","confidence":0.72,"basis":"chap06 行 27“进食障碍”、chap02“孤独症谱系障碍”、chap61“情绪障碍”等全书用法"},
+  {"id":"g004","line_start":461,"line_end":461,"original":"大尺度的区域网络","replacement":"大规模区域网络","category":"term","severity":"minor","rationale":"large-scale 在本章行 514 作“大规模的大脑区域网络”，全书绝大多数亦作“大规模”；本行“大尺度的区域网络”为少数异译，统一为“大规模”并删去冗余“的”。","confidence":0.68,"basis":"chap06 行 514 同概念作“大规模”；全书“大规模”用例远多于“大尺度”（后者仅 chap06 行 27、461）"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"功能性核磁共振成像","en":"functional magnetic resonance imaging (fMRI)","source":"glossary","line_start":447},
+  {"kind":"abbrev","zh":"血氧水平依赖","en":"blood oxygen level dependent (BOLD)","source":"glossary","line_start":453},
+  {"kind":"concept","zh":"功能连接","en":"functional connectivity","source":"glossary","line_start":455},
+  {"kind":"concept","zh":"静息状态","en":"resting state","source":"inferred","line_start":458},
+  {"kind":"concept","zh":"种子感兴趣区域","en":"seed region of interest","source":"inferred","line_start":459},
+  {"kind":"concept","zh":"时间进程","en":"time course","source":"inferred","line_start":459},
+  {"kind":"concept","zh":"默认模式网络","en":"default mode network","source":"inferred","line_start":462},
+  {"kind":"concept","zh":"后内侧皮层","en":"posterior medial cortex","source":"inferred","line_start":462},
+  {"kind":"concept","zh":"外侧顶叶皮层","en":"lateral parietal cortex","source":"inferred","line_start":462},
+  {"kind":"concept","zh":"内侧前额叶皮层","en":"medial prefrontal cortex","source":"glossary","line_start":462},
+  {"kind":"concept","zh":"多元模式分析","en":"multivariate pattern analysis (MVPA)","source":"glossary","line_start":477},
+  {"kind":"concept","zh":"图论","en":"graph theory","source":"inferred","line_start":480},
+  {"kind":"concept","zh":"节点与边","en":"node and edge","source":"inferred","line_start":480},
+  {"kind":"concept","zh":"相关模式","en":"correlation pattern","source":"inferred","line_start":478},
+  {"kind":"style","zh":"计数用阿拉伯数字（“2 个部分”“2 个区域”）","en":"Arabic numerals for counts","source":"inferred","line_start":454}
+ ],
+ "conflicts":[
+  {"en":"functional connectivity","variants":["功能连接","功能连通性"],"proposed_canonical":"功能连接","basis":"chap0/preface.tex:2543 中英对照表登记为“功能连接”；本小节 7 处均用“功能连接”，但 chap06 行 311/314 及 chap60 用“功能连通性”，属全书未统一"},
+  {"en":"resting-state connectivity","variants":["静息连接","静止连接","静息功能连接"],"proposed_canonical":"静息连接","basis":"行 458“静息状态”、行 465“静息连接”为内部主流；行 463“静止连接”孤立异译（见 g001）"},
+  {"en":"edge strength","variants":["边缘强度","边强度"],"proposed_canonical":"边强度","basis":"图论中 edge 规范译“边”，vertex 译“节点”；“边缘”对应 border/margin（见 g002）"},
+  {"en":"disorder","variants":["障碍","失调"],"proposed_canonical":"障碍","basis":"全书临床术语固定“障碍”（进食障碍、孤独症谱系障碍、情绪障碍）；“失调”对应 dysregulation"},
+  {"en":"large-scale","variants":["大尺度","大规模"],"proposed_canonical":"大规模","basis":"全书绝大多数作“大规模”（如 chap06 行 514、chap64 行 137）；“大尺度”仅见 chap06 行 27、461（见 g004）"}
+ ],
+ "notes":"未改动任何 .tex。行 468“在休息时”与“静息状态”语义一致且符合汉语习惯，未强制统一；行 460“成分分析”、行 479“体素对”为可接受译法；行 469 全角冒号后多余空格、行 451 句末问号、行 458/477 行尾空格属标点/排版与语法问题，留给语法 agent。本段未出现缩写残留（BOLD/ROI/MVPA 均用中文全称），符合 README“尽量不用英文缩写”体例。"}

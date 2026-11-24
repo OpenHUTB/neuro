@@ -1,0 +1,84 @@
+Figure 22–12  Sinusoid grating displays used in psy­
+chophysical experiments with human subjects. Such 
+stimuli were used in the experiments discussed in 
+Figure 22–13.
+Although small spots of light are useful for probing the 
+receptive fields of single neurons in visual pathways, 
+different stimuli are needed to learn about human visual 
+perception. Grating stimuli are commonly used to probe 
+how our visual system deals with spatial and temporal 
+patterns.
+The subject views a display in which the intensity 
+varies about the mean as a sinusoidal function of space 
+(Figure 22–12). Then the contrast of the display—defined 
+as the peak-to-peak amplitude of the sinusoid divided 
+by the mean—is reduced to a threshold at which the 
+grating is barely visible. This measurement is repeated 
+for gratings of different spatial frequencies.
+When the inverse of this threshold is plotted against 
+the spatial frequency, the resulting contrast sensitivity 
+curve provides a measure of sensitivity of visual percep­
+tion to patterns of different scales (Figure 22–13A). When 
+measured at high light intensity, sensitivity declines 
+sharply at high spatial frequencies, with an absolute 
+threshold at approximately 50 cycles per degree. This 
+sensitivity is limited fundamentally by the quality of the 
+optical image and the spacing of cone cells in the fovea 
+(see Figure 22–1C).
+Interestingly, sensitivity also declines at low spatial 
+frequencies. Patterns with a frequency of approximately 
+5 cycles per degree are most visible. The visual system is 
+said to have band-pass behavior because it rejects all but 
+a band of spatial frequencies.
+One can use the same techniques to measure the 
+sensitivity of individual retinal ganglion cells in pri­
+mates. The results resemble those for human subjects 
+(Figure 22–13), suggesting that these basic features of 
+visual perception are determined by the retina.
+The band-pass behavior can be understood on the 
+basis of spatial antagonism in center-surround recep­
+tive fields. A very fine grating presents many dark and 
+bright stripes within the receptive-field center; their 
+effects cancel one another and thus provide no net exci­
+tation. A very coarse grating presents a single stripe to 
+both the center and surround of the receptive field, and 
+their antagonism again provides the ganglion cell little 
+net excitation. The strongest response is produced by a 
+grating of intermediate spatial frequency that just covers 
+the center with one stripe and most of the surround with 
+stripes of the opposite polarity (Figure 22–13B).
+In dim light, the visual system’s contrast sensitiv­
+ity declines, but more so at high than at low spatial 
+frequencies (Figure 22–13A). Thus, the peak sensitivity 
+shifts to lower spatial frequencies, and eventually the 
+curve loses its peak altogether. In this state, the visual 
+system has so-called low-pass behavior, for it preferen­
+tially encodes stimuli of low spatial frequency. The fact 
+that in dim light the receptive fields of ganglion cells 
+lose their antagonistic surrounds explains the transi­
+tion from band-pass to low-pass spatial filtering 
+(Figure 22–13B).
+Similar experiments can be done to test visual sen­
+sitivity to temporal patterns. Here, the intensity of a test 
+stimulus flickers sinusoidally in time, while the contrast 
+is gradually brought to the threshold level of detection. 
+For humans, contrast sensitivity declines sharply at very 
+high flicker frequencies, but declines also at very low 
+frequencies (Figure 22–14A). Flicker at approximately 
+10 Hz is the most effective stimulus. One finds similar 
+band-pass behavior in the flicker sensitivity of macaque 
+retinal ganglion cells (Figure 22–14B).
+Sensitivity to temporal contrast also depends on 
+the mean light level. For human subjects, the optimum 
+flicker frequency shifts downward at lower stimulus 
+intensities and the peak in the curve becomes less and 
+less prominent (Figure 22–14). The fact that primate reti­
+nal ganglion cells duplicate this behavior suggests that 
+retinal processing limits the performance of the entire 
+visual system in these simple tasks.
+Box 22–1  Spatiotemporal Sensitivity of Human Perception
+Low spatial frequency
+High spatial frequency, 
+high contrast
+High spatial frequency, 
+low contrast

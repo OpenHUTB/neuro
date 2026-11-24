@@ -1,0 +1,113 @@
+1258    Part VII / Development and the Emergence of Behavior
+Beirowski B, Berek L, Adalbert R, et al. 2004. Quantitative 
+and qualitative analysis of Wallerian degeneration using 
+restricted axonal labelling in YFP-H mice. J Neurosci 
+Methods 134:23–35.
+Bradbury EJ, McMahon SB. 2006. Spinal cord repair strate­
+gies: why do they work? Nat Rev Neurosci 7:644–653.
+Bradbury EJ, Moon LD, Popat RJ, et al. 2002. Chondroitinase 
+ABC promotes functional recovery after spinal cord 
+injury. Nature 416:636–640.
+Caroni P, Schwab ME. 1988. Antibody against myelin-
+associated inhibitor of neurite growth neutralizes nonper­
+missive substrate properties of CNS white matter. Neuron 
+1:85–96.
+Conforti L, Gilley J, Coleman MP. 2014. Wallerian degenera­
+tion: an emerging axon death pathway linking injury and 
+disease. Nat Rev Neurosci 15:394–409.
+David S, Aguayo AJ. 1981. Axonal elongation into peripheral 
+nervous system “bridges” after central nervous system 
+injury in adult rats. Science 214:931–933.
+Dimos JT, Rodolfa KT, Niakan KK, et al. 2008. Induced pluri­
+potent stem cells generated from patients with ALS can be 
+differentiated into motor neurons. Science 321:1218–1221.
+Duan X, Qiao M, Bei F, Kim IJ, He Z, Sanes JR. 2015. Subtype-
+specific regeneration of retinal ganglion cells following 
+axotomy: effects of osteopontin and mTOR signaling. 
+Neuron 85:1244–1256.
+Essuman K, Summers DW, Sasaki Y, Mao X, DiAntonio A, 
+Milbrandt J. 2017. The SARM1 toll/interleukin-1 recep­
+tor domain possesses intrinsic NAD+ cleavage activity 
+that promotes pathological axonal degeneration. Neuron 
+93:1334–1343.
+Ferri A, Sanes JR, Coleman MP, Cunningham JM, Kato AC. 
+2003. Inhibiting axon degeneration and synapse loss 
+attenuates apoptosis and disease progression in a mouse 
+model of motoneuron disease. Curr Biol 13:669–673.
+Franklin RJ, ffrench-Constant C. 2008. Remyelination in 
+the CNS: from biology to therapy. Nat Rev Neurosci 
+9:839–855.
+Galtrey CM, Fawcett JW. 2007. The role of chondroitin sulfate 
+proteoglycans in regeneration and plasticity in the central 
+nervous system. Brain Res Rev 54:1–18.
+Gerdts J, Brace EJ, Sasaki Y, DiAntonio A, Milbrandt J. 2015. 
+SARM1 activation triggers axon degeneration locally via 
+NAD+ destruction. Science 348:453–457.
+Gerdts J, Summers DW, Sasaki Y, DiAntonio A, Milbrandt J. 
+2013. Sarm1-mediated axon degeneration requires both 
+SAM and TIR interactions. J Neurosci 33:13569–13580.
+Goldman SA, Kuypers NJ. 2015. How to make an oligoden­
+drocyte. Development 142:3983-3995.
+Guo Z, Zhang L, Wu Z, Chen Y, Wang F, Chen G. 2014. In 
+vivo direct reprogramming of reactive glial cells into 
+functional neurons after brain injury and in an Alzheimer’s 
+disease model. Cell Stem Cell 14:188–202.
+Imayoshi I, Sakamoto M, Ohtsuka T. 2008. Roles of continu­
+ous neurogenesis in the structural and functional integ­
+rity of the adult forebrain. Nat Neurosci 10:1153–1161.
+Jorstad NL, Wilken MS, Grimes WN, et al. 2017. Stimulation 
+of functional neuronal regeneration from Müller glia in 
+adult mice. Nature 548:103–107.
+Keirstead HS, Nistor G, Bernal G, et al. 2005. Human embry­
+onic stem cell-derived oligodendrocyte progenitor cell 
+transplants remyelinate and restore locomotion after spi­
+nal cord injury. J Neurosci 25:4694–4705.
+Keirstead SA, Rasminsky M, Fukuda Y, Carter DA, Aguayo 
+AJ, Vidal-Sanz M. 1989. Electrophysiologic responses in 
+hamster superior colliculus evoked by regenerating reti­
+nal axons. Science 246:255–257.
+Kordower J, Sortwell C. 2000. Neuropathology of fetal 
+nigra transplants for Parkinson’s disease. Prog Brain Res 
+127:333–344.
+Lim DA, Alvarez-Buylla A. 2016. The adult ventricular-
+subventricular zone (V-SVZ) and olfactory bulb (OB) 
+Neurogenesis. Cold Spring Harb Perspect Biol 8:pii: a018820.
+Lois C, Alvarez-Buylla A. 1994. Long-distance neuronal 
+migration in the adult mammalian brain. Science 264: 
+1145–1148.
+Mack TGA, Reiner M, Beirowski B, et al. 2001. Wallerian 
+degeneration of injured axons and synapses is delayed by 
+a Ube4b/Nmnat chimeric gene. Nat Neurosci 4:1199–1206. 
+Magavi SS, Leavitt BR, Macklis JD. 2000. Induction of neuro­
+genesis in the neocortex of adult mice. Nature 405:951–955.
+Magnusson JP, Göritz C, Tatarishvili J, et al. 2014. A latent 
+neurogenic program in astrocytes regulated by Notch 
+signaling in the mouse. Science 346:237–241.
+Maier IC, Schwab ME. 2006. Sprouting, regeneration and 
+circuit formation in the injured spinal cord: factors and 
+activity. Philos Trans R Soc Lond B Biol Sci 361:1611–1634.
+Osterloh JM, Yang J, Rooney TM, et al. 2012. dSarm/Sarm1 
+is required for activation of an injury-induced axon death 
+pathway. Science 337:481–484.
+Schwab ME, Thoenen H. 1985. Dissociated neurons regener­
+ate into sciatic but not optic nerve explants in culture irre­
+spective of neurotrophic factors. J Neurosci 5:2415–2423.
+Schwegler G, Schwab ME, Kapfhammer JP. 1995. Increased 
+collateral sprouting of primary afferents in the myelin-
+free spinal cord. J Neurosci 15:2756–2767.
+Smith PD, Sun F, Park KK, et al. 2009. SOCS3 deletion 
+promotes optic nerve regeneration in vivo. Neuron 
+64:617–623.
+Sohur US, Emsley JG, Mitchell BD, Macklis JD. 2006. Adult 
+neurogenesis and cellular brain repair with neural pro­
+genitors, precursors and stem cells. Philos Trans R Soc 
+Lond B Biol Sci 361:1477–1497.
+Southwell DG, Nicholas CR, Basbaum AI, et al. 2014. 
+Interneurons from embryonic development to cell-based 
+therapy. Science 344:1240622.
+Takahashi K, Tanabe K, Ohnuki M, et al. 2007. Induction of 
+pluripotent stem cells from adult human fibroblasts by 
+defined factors. Cell 131:861–872.
+Takahashi K, Yamanaka S. 2006. Induction of pluripotent 
+stem cells from mouse embryonic and adult fibroblast 
+cultures by defined factors. Cell 126:663–676.

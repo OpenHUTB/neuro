@@ -1,0 +1,108 @@
+878    Part V / Movement
+Figure 35–15  Cortical pathways for 
+smooth-pursuit eye movements in 
+the monkey.  The cerebral cortex pro­
+cesses information about motion in the 
+visual field and sends it to the oculomo­
+tor neurons via the dorsolateral pontine 
+nuclei, the vermis and flocculus of the 
+cerebellum, and the vestibular nuclei. 
+The initiation signal for smooth pursuit 
+may originate in part from the frontal 
+eye field.
+The Smooth-Pursuit System Keeps Moving 
+Targets on the Fovea
+The smooth-pursuit system holds the image of a mov­
+ing target on the fovea by calculating how fast the tar­
+get is moving and moving the eyes at the same speed. 
+Smooth-pursuit movements have a maximum angu­
+lar velocity of approximately 100° per second, much 
+slower than saccades. Drugs, fatigue, alcohol, and even 
+distraction degrade the quality of these movements.
+Smooth pursuit and saccades have very different 
+central control systems. This is best seen when a target 
+jumps away from the center of gaze and then slowly 
+moves back toward it. A smooth-pursuit movement is 
+initiated first because the smooth-pursuit system has 
+a shorter latency and responds to target motion on the 
+peripheral retina as well as on the fovea. The task of 
+the smooth-pursuit system differs from that of the saccade 
+system. Instead of driving the eyes as rapidly as possible 
+to a point in space, it must match the velocity of the eyes 
+to that of a target in space. Therefore, as the target moves 
+back toward the center of gaze, the smooth-pursuit sys­
+tem briefly moves the eye away from the target before 
+the saccade is initiated (Figure 35–6B). The subsequent 
+saccade then brings the eye to the target. Neurons that 
+signal eye velocity for smooth pursuit are found in the 
+medial vestibular nucleus and the nucleus prepositus 
+hypoglossi. They receive projections from the flocculus 
+of the cerebellum and project to the abducens nucleus as 
+well as the oculomotor nuclei in the midbrain.
+Neurons in both the flocculus and vermis transmit 
+an eye-velocity signal that correlates with smooth pur­
+suit. These areas receive signals from the cerebral cor­
+tex relayed by the dorsolateral pontine nucleus (Figure 
+35–15). Thus, lesions in the dorsolateral pons disrupt 
+ipsiversive smooth pursuit.
+Frontal
+eye ﬁeld
+Middle temporal (MT) 
+and medial superior
+temporal (MST) areas
+Striate
+cortex
+Cerebellum
+(ﬂocculus 
+and vermis)
+Dorsolateral
+pontine nuclei/
+Nucleus reticularis 
+tegmenti pontis
+Vestibular
+nuclei
+Motion 
+information
+processed
+Computation 
+of eye velocity
+Translation into 
+motor signals 
+for smooth 
+pursuit
+There are two major cortical inputs to the smooth-
+pursuit system in monkeys. One arises from motion-
+sensitive regions in the superior temporal sulcus and 
+the middle temporal and medial superior temporal 
+areas. The other arises from the frontal eye field.
+The middle temporal and medial superior temporal 
+areas were named because of their position in sulcus-
+free cortex of the owl monkey, a New World monkey. 
+In humans and Old World monkeys, these areas lie in 
+the superior temporal sulcus, at the junction between 
+the occipital and parietal lobes. Neurons in both the 
+middle temporal and medial superior temporal areas 
+calculate the velocity of the target. When the eye accel­
+erates to match the target’s speed, the rate of the target’s 
+motion across the retina decreases. As the speed of the 
+retinal image decreases, neurons in the middle tempo­
+ral area, whose activity signals retinal-image motion, 
+stop firing, even though the target continues to move 
+in space. Neurons in the medial superior temporal area 
+continue to fire even if the target disappears briefly. 
+These neurons have access to a process that adds the 
+speeds of the moving eye and the target moving on the 
+retina to compute the speed of the target in space.
+Lesions of either the middle temporal or medial 
+superior temporal area disrupt the ability of a subject 
+to respond to targets moving in regions of the visual 
+field represented in the damaged cortical area. Lesions 
+of the latter area also diminish smooth-pursuit move­
+ments toward the side of the lesion, no matter where 
+the target lies on the retina.
+The two motion-selective areas provide the sensory 
+information to guide pursuit movements but may not 
+be able to initiate them. Electrical stimulation of either 
+area does not initiate smooth pursuit but can affect pur­
+suit movement, accelerating ipsiversive pursuit and 
+slowing contraversive pursuit. The frontal eye field may 

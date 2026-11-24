@@ -1,0 +1,346 @@
+{
+ "unit_id": "ch02_s006_ss001",
+ "entries": [
+  {
+   "en": "AsbØrn FØlling",
+   "zh": "阿斯比约恩佛林",
+   "abbrev": [],
+   "source_line": 609
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "pku",
+   "zh": "苯丙酮尿症基因",
+   "abbrev": [],
+   "source_line": 5479
+  },
+  {
+   "en": "% 3型 spinocerebellar ataxias (SCAs)",
+   "zh": "脊髓小脑共济失调",
+   "abbrev": [
+    "SCAs"
+   ],
+   "source_line": 6722
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "ventral spinocerebellar tract (VSCT)",
+   "zh": "腹侧脊髓小脑束神经元",
+   "abbrev": [
+    "VSCT"
+   ],
+   "source_line": 7606
+  },
+  {
+   "en": "Ataxin-1 (ATXN1)",
+   "zh": "共济失调蛋白-1",
+   "abbrev": [
+    "ATXN1"
+   ],
+   "source_line": 624
+  },
+  {
+   "en": "cyclic amino acids tyrosine",
+   "zh": "环状氨基酸酪氨酸",
+   "abbrev": [],
+   "source_line": 1571
+  },
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "genetically encoded voltage indicators (GEVIs)",
+   "zh": "基因编码的电压指示剂",
+   "abbrev": [
+    "GEVIs"
+   ],
+   "source_line": 2643
+  },
+  {
+   "en": "genotypephenotype",
+   "zh": "基因型-表现型",
+   "abbrev": [],
+   "source_line": 2658
+  },
+  {
+   "en": "glutamate excitotoxicity",
+   "zh": "谷氨酸兴奋性中毒",
+   "abbrev": [],
+   "source_line": 2759
+  },
+  {
+   "en": "glutamatergic neurons",
+   "zh": "谷氨酸能神经元",
+   "abbrev": [],
+   "source_line": 2768
+  },
+  {
+   "en": "Phenylketonuria (PKU)",
+   "zh": "苯丙酮尿（苯丙酮尿症）",
+   "abbrev": [
+    "PKU"
+   ],
+   "source_line": 5392
+  },
+  {
+   "en": "Phosphatase and tensin homolog (PTEN)",
+   "zh": "蛋白酪氨酸磷酸酶基因",
+   "abbrev": [
+    "PTEN"
+   ],
+   "source_line": 5407
+  },
+  {
+   "en": "PTEN-induced putative kinase 1 (PINK1)",
+   "zh": "蛋白酪氨酸磷酸酶基因诱导假定激酶1",
+   "abbrev": [
+    "PINK1"
+   ],
+   "source_line": 5570
+  },
+  {
+   "en": "rab-interacting molecules (RIMs)",
+   "zh": "Rab相互作用分子",
+   "abbrev": [
+    "RIMs"
+   ],
+   "source_line": 5913
+  },
+  {
+   "en": "% TMC1和TMC2主要定位在耳蜗的毛细胞的立体纤毛的顶端，参与机械转导过程。 transmembrane channel-like proteins 1 and 2 (TMC1/2)",
+   "zh": "跨膜离子通道样蛋白1/2",
+   "abbrev": [
+    "TMC1/2"
+   ],
+   "source_line": 7357
+  },
+  {
+   "en": "triplet repeat diseases",
+   "zh": "三核苷酸重复疾病",
+   "abbrev": [],
+   "source_line": 7397
+  },
+  {
+   "en": "vesicular glutamate transporter (V-GluT, VGlut)",
+   "zh": "囊泡谷氨酸转运蛋白",
+   "abbrev": [
+    "V-GluT, VGlut"
+   ],
+   "source_line": 7671
+  },
+  {
+   "en": "vesicular glutamate transporter 2 (VGLUT2)",
+   "zh": "囊泡谷氨酸转运蛋白2型",
+   "abbrev": [
+    "VGLUT2"
+   ],
+   "source_line": 7674
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "autosomal dominant nocturnal frontal lobe epilepsy (ADNFLE)",
+   "zh": "常染色体显性遗传夜间额叶癫痫",
+   "abbrev": [
+    "ADNFLE"
+   ],
+   "source_line": 663
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "channelopathies",
+   "zh": "离子通道病",
+   "abbrev": [],
+   "source_line": 1166
+  },
+  {
+   "en": "cyclic nucleotide–gated channel",
+   "zh": "环核苷酸门控离子通道",
+   "abbrev": [],
+   "source_line": 1578
+  },
+  {
+   "en": "dorsal spinocerebellar tract (DSCT)",
+   "zh": "脊髓小脑背侧束",
+   "abbrev": [
+    "DSCT"
+   ],
+   "source_line": 1888
+  },
+  {
+   "en": "Ephrin type-B receptor 6 (EphB6)",
+   "zh": "酪氨酸蛋白激酶受体B6",
+   "abbrev": [
+    "EphB6"
+   ],
+   "source_line": 2156
+  },
+  {
+   "en": "epithelial sodium channels (ENac)",
+   "zh": "上皮钠离子通道",
+   "abbrev": [
+    "ENac"
+   ],
+   "source_line": 2180
+  },
+  {
+   "en": "Excited-Excited neuron (EE neuron)",
+   "zh": "双耳兴奋神经元",
+   "abbrev": [
+    "EE neuron"
+   ],
+   "source_line": 2237
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  },
+  {
+   "en": "Focal seizure",
+   "zh": "局灶性癫痫发作",
+   "abbrev": [],
+   "source_line": 2427
+  },
+  {
+   "en": "GABA transporter (GAT)",
+   "zh": "-氨基丁酸转运蛋白",
+   "abbrev": [
+    "GAT"
+   ],
+   "source_line": 2589
+  },
+  {
+   "en": "glutamate transporter (GLT)",
+   "zh": "谷氨酸转运体",
+   "abbrev": [
+    "GLT"
+   ],
+   "source_line": 2777
+  },
+  {
+   "en": "glycine transporter (GLYT2)",
+   "zh": "甘氨酸转运蛋白",
+   "abbrev": [
+    "GLYT2"
+   ],
+   "source_line": 2783
+  },
+  {
+   "en": "gutamate/apartate tansporter (GLAST)",
+   "zh": "谷氨酸/天冬氨酸转运体",
+   "abbrev": [
+    "GLAST"
+   ],
+   "source_line": 2910
+  },
+  {
+   "en": "huntingtin",
+   "zh": "亨廷顿蛋白",
+   "abbrev": [],
+   "source_line": 3151
+  },
+  {
+   "en": "Huntington",
+   "zh": "亨廷顿病",
+   "abbrev": [],
+   "source_line": 3154
+  },
+  {
+   "en": "Huntington-like 2",
+   "zh": "类亨廷顿病2型",
+   "abbrev": [],
+   "source_line": 3157
+  },
+  {
+   "en": "hyperpolarization-activated cyclic nucleotide-gated channel (HCN)",
+   "zh": "超极化激活环核苷酸门控阳离子通道",
+   "abbrev": [
+    "HCN"
+   ],
+   "source_line": 3169
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

@@ -1,0 +1,100 @@
+Chapter 23 / Intermediate-Level Visual Processing and Visual Primitives     547
+Figure 23–2  Cortical areas involved with intermediate-level 
+visual processing. Many cortical areas in the macaque mon­
+key, including V1, V2, V3, V4, and middle temporal area (MT), 
+are involved with integrating local cues to construct contours 
+and surfaces and segregating foreground from background. 
+The shaded areas extend into the frontal and temporal lobes 
+because cognitive output from these areas, including attention, 
+expectation, and behavioral task, contributes to the process of 
+scene segmentation. (Abbreviations: AIP, anterior intraparietal 
+cortex; FEF, frontal eye fields; IT, inferior temporal cortex; LGN, 
+lateral geniculate nucleus; LIP, lateral intraparietal cortex; MD, 
+medial dorsal nucleus of thalamus; MIP, medial intraparietal 
+cortex; MST, medial superior temporal cortex; MT, middle tem­
+poral cortex; PF, prefrontal cortex; PL, pulvinar; PMd, dorsal 
+premotor cortex; PMv, ventral premotor cortex; SC, superior 
+colliculus; TEO, occipitotemporal cortex; VIP, ventral intrapa­
+rietal cortex; V1, V2, V3, V4, primary, secondary, third, and 
+fourth visual areas.)
+and expectation—is vital to the visual system’s analy­
+sis of complex scenes.
+In this chapter, we examine how the brain’s 
+analysis of the local features in a visual scene, or 
+visual primitives, proceeds in parallel with the analy­
+sis of more global features. Visual primitives include 
+contrast, line orientation, brightness, color, movement, 
+and depth. Each type of visual primitive is subject to 
+the integrative action of intermediate-level processing. 
+Lines with particular orientations are integrated into 
+object contours, local contrast information into sur­
+face brightness and surface segmentation, wavelength 
+selectivity into color constancy, and directional selec­
+tivity into object motion.
+The analysis of visual primitives begins in the 
+retina with the detection of brightness and color and 
+continues in the primary visual cortex with the analy­
+sis of orientation, direction of movement, and stereo­
+scopic depth. Properties related to intermediate-level 
+visual processing are analyzed together with visual 
+primitives in the visual cortex starting in the primary 
+visual cortex (V1), which plays a role in contour inte­
+gration and surface segmentation. Other areas of the 
+visual cortex specialize in different aspects of this task: 
+V2 analyzes properties related to object surfaces, V4 
+integrates information about color and object shape, 
+and V5—the middle temporal area or MT—integrates 
+motion signals across space (Figure 23–2).
+Feedforward 
+Feedback 
+PMd
+PMv
+PF
+FEF
+AIP
+MT/
+MST
+MD
+PL
+LGN
+TEO
+IT
+SC
+VIP
+V1
+V3
+V2
+V4
+Dorsal
+pathway
+Ventral
+pathway
+MIP
+LIP
+Internal Models of Object Geometry Help the 
+Brain Analyze Shapes
+A first step in determining an object’s contour is identi­
+fication of the orientation of local parts of the contour. 
+This step commences in V1, which plays a critical role 
+in both local and global analysis of form.
+Neurons in the visual cortex respond selectively 
+to specific local features of the visual field, including 
+orientation, binocular disparity or depth, and direc­
+tion of movement, as well as to properties already ana­
+lyzed in the retina and lateral geniculate nucleus, such 
+as contrast and color. Orientation selectivity, the first 
+emergent property identified in the receptive fields of 
+cortical neurons, was discovered by David Hubel and 
+Torsten Wiesel in 1959.
+Neurons in both the retina (Chapter 22) and the 
+lateral geniculate nucleus (Chapter 21) have circular 
+receptive fields with a center-surround organization. 
+They respond to the light–dark contrasts of edges or 
+lines in the visual field but are not selective for the ori­
+entations of those edges (see Figure 21–9). In the visual 
+cortex, however, neurons respond selectively to lines 
+of particular orientations. Each neuron responds to a 
+narrow range of orientations, approximately 40°, and 
+different neurons respond optimally to distinct orien­
+tations. Hubel and Wiesel proposed that this orienta­
+tion selectivity reflects the arrangement of the inputs 

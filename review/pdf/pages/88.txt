@@ -1,0 +1,69 @@
+Chapter 2 / Genes and Behavior    43
+Figure 2–13  Molecular events that drive circadian rhythm. 
+The genes that control the circadian clock are regulated by two 
+nuclear proteins, PER and TIM. These proteins slowly accumu­
+late and then bind to one another to form dimers. Once they 
+form dimers, they enter the nucleus and shut off the expres­
+sion of circadian genes including their own. They do so by inhib­
+iting CLOCK and CYCLE, which stimulate the transcription of 
+per and tim genes.
+PER protein is highly unstable; most of it is degraded so quickly 
+that it never has a chance to repress CLOCK-dependent per 
+transcription. The degradation of PER is regulated by at least 
+two different phosphorylation events by different protein 
+kinases. When PER binds to TIM, PER is protected from deg­
+radation. As CLOCK drives more and more per and tim expres­
+sion, enough PER and TIM eventually accumulate that the two 
+can bind and stabilize each other, at which point they enter 
+the nucleus where their own transcription is repressed. As a 
+result, per and tim mRNA levels fall; thereafter, PER and TIM 
+protein levels fall and CLOCK can (once again) drive expression 
+of per and tim mRNA. During daylight, TIM protein is degraded 
+by signaling pathways that are regulated by light (including 
+cryptochrome), so PER/TIM complexes form only at night. The 
+CLOCK protein induces PER and TIM expression but is inhib­
+ited by PER and TIM proteins.
+0
+12
+Dusk
+Dawn
+6
+Light
+Dark
+18
+PER/TIM dimers
+enter the nucleus 
+and repress 
+transcription of 
+per and tim genes
+PER proteins are 
+unstable, but PER/TIM 
+complexes are stable
+Repression by
+PER/TIM 
+complexes 
+is lost
+Without stabilization 
+provided by TIM,
+PER is degraded
+Transcription of
+per and tim genes
+resumes
+PER
+PER/TIM
+complex
+TIM
+PER
+TIM
+Ribosome
+Cryptochrome
+(inactive, active)
+CYC/CLOCK
+Light activates cryptochrome,
+which destroys TIM protein
+Gene and 
+promoter
+mRNA
+Protein
+PER and TIM proteins are
+synthesized in the cytoplasm

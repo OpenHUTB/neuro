@@ -1,0 +1,68 @@
+1138    Part VII / Development and the Emergence of Behavior
+Figure 46–6  Neurons migrate along radial glial cells. After 
+their generation from radial glial cells, newly generated neurons 
+in the embryonic cerebral cortex extend a leading process that 
+wraps around the shaft of the radial glial cell, thus using the 
+radial glial cells as scaffolds during their migration from the 
+ventricular zone to the pial surface of cortex.
+Outer surface
+Inner surface
+Radial glial
+cell 
+Ventricular
+proliferative
+zone 
+Migrating
+neuron
+Leading
+process
+Process
+of radial
+glial cell 
+Trailing
+process 
+Embryonic cortex
+(Greek, smooth brain, referring to the characteristic 
+smoothing of the cortical surface in patients with the 
+disorder), neurons leave the ventricular zone but fail 
+to complete their migration into the cortical plate. As a 
+result, the mature cortex is typically reduced from six 
+to four neuronal layers, and the arrangement of neu­
+rons in each remaining layer is disordered. Occasion­
+ally, lissencephaly is accompanied by the presence of 
+an additional group of neurons in the subcortical white 
+matter. Patients with lissencephalies from mutations 
+in the Lis1 and doublecortin genes often suffer severe 
+intellectual disability and intractable epilepsy. The 
+Lis1 and doublecortin proteins have been localized 
+to microtubules, suggesting that they are involved in 
+microtubule-dependent nuclear movement, although 
+their precise functions in neuronal migration remain 
+unclear.
+Mutations that disrupt the reelin signaling path­
+way disrupt the final stage of neuronal migration 
+through the cortical subplate. The reelin protein is 
+secreted from the Cajal-Retzius cells, a class of neu­
+rons found in the preplate and marginal zone. Signals 
+from these cells are crucial for the migration of cortical 
+neurons. In mice lacking functional reelin, neurons fail 
+to detach from their radial glial scaffolds and pile up 
+underneath the cortical plate, disobeying the inside-
+out migratory rule. As a consequence, the normal lay­
+ering of cell types is partially inverted and the marginal 
+zone is lost. Reelin acts through cell-surface receptors 
+that include the ApoE receptor 2 and the very-low-
+density lipoprotein receptor. The binding of reelin to 
+these receptors activates an intracellular protein, Dab1, 
+which transduces reelin signals. Not surprisingly, the 
+loss of proteins that transduce reelin signals produces 
+similar migratory phenotypes.
+Cortical Interneurons Arise Subcortically and 
+Migrate Tangentially to Cortex
+Progenitor cells in the cortical ventricular zone were ini­
+tially believed to give rise to all cortical neurons. How­
+ever, as better molecular labels for distinct neuronal 
+types became available, it was found that interneurons 
+arise in the ventricular zone of subcortical structures. 
+Most of them originate in regions of the ventral telen­
+cephalon called the ganglionic eminences (Figure 46–8).

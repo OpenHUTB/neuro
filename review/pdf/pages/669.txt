@@ -1,0 +1,104 @@
+624    Part IV / Perception
+locking: Each tends to fire during a particular part of 
+the stimulus cycle.
+The central nervous system can therefore gain 
+information about stimulus frequency in two ways. 
+First, there is a place code: The fibers are arrayed in a 
+tonotopic map in which the position is related to char­
+acteristic frequency. Second, there is a frequency code: 
+The phase-locked firing of the fiber provides informa­
+tion about the frequency of the stimulus, at least for 
+frequencies below 3 kHz.
+Sensorineural Hearing Loss Is Common but Is 
+Amenable to Treatment
+Whether mild or profound, most deafness falls into 
+the category of sensorineural hearing loss, often mis­
+named “nerve deafness.” Although hearing loss can 
+result from direct damage to the eighth cranial nerve, 
+for example from an acoustic neuroma, deafness stems 
+primarily from the loss of cochlear hair cells and their 
+afferent fibers.
+The 16,000 hair cells in each human cochlea are 
+not replaced by cell division but must last a lifetime. 
+However, in amphibians and birds, supporting cells 
+can be induced to divide and their progeny to produce 
+new hair cells. In the zebrafish and in birds, some hair 
+cell populations are regenerated continually by the 
+activity of stem or supporting cells. Researchers have 
+recently succeeded in replenishing mammalian hair 
+cells in vitro. Until we understand how hair cells can 
+be restored to the organ of Corti, however, we must 
+cope with hearing loss.
+The past few decades have brought remarkable 
+advances in our ability to treat deafness. For the major­
+ity of patients who have significant residual hearing, 
+hearing aids can amplify sounds to a level sufficient 
+to activate the surviving hair cells. A modern aid is 
+custom-tailored to compensate for each individual’s 
+hearing loss, so that the device amplifies sounds at fre­
+quencies to which the wearer is least sensitive, while 
+providing little or no enhancement to those that can 
+still be heard well.
+When most or all of a person’s cochlear hair cells 
+have degenerated, no amount of amplification can 
+assist hearing. However, a degree of hearing can be 
+restored by bypassing the damaged organ of Corti 
+with a cochlear prosthesis or implant. A user wears a 
+compact unit that picks up sounds, separates their fre­
+quency components, and forwards electronic signals 
+representing these constituents along separate wires 
+to small antennae situated just behind the auricle. The 
+signals are then transmitted transdermally to receiving 
+antennae implanted in the temporal bone. From there, 
+fine wires bear the signals to appropriate electrodes 
+implanted as an array in the cochlea at various posi­
+tions along the scala tympani. Activation of the elec­
+trodes excites action potentials in any nearby axons 
+that have survived the degeneration of the hair cells 
+(Figure 26–19).
+The cochlear prosthesis takes advantage of the tono­
+topic representation of stimulus frequency along the 
+cochlea—the place code (Figure 26–11 and Chapter 28). 
+The axons innervating each segment of the cochlea are 
+concerned with a specific, narrow range of frequen­
+cies. Each electrode in a prosthesis can excite a clus­
+ter of nerve fibers that represent similar frequencies. 
+The stimulated neurons then forward their outputs 
+along the eighth nerve to the central nervous system, 
+where these signals are interpreted as a sound of the 
+frequency represented at that position on the basilar 
+membrane. An array of approximately 20 electrodes 
+can mimic a complex sound by appropriately stimulat­
+ing several clusters of neurons.
+The number of implanted cochlear prostheses 
+worldwide is now approaching 350,000. Their effec­
+tiveness, however, varies widely from person to per­
+son. In the best outcome, an individual can, under 
+quiet conditions, understand speech nearly as well as 
+a normally hearing person and can even conduct tele­
+phone conversations. At the other extreme are patients 
+who derive little benefit from prostheses, presumably 
+because of extensive degeneration of the nerve fibers 
+near the electrode array. Most patients find their pros­
+theses of great value. Even if hearing is not completely 
+restored, the devices help in lip reading and alert 
+patients to noises in the environment.
+Hearing loss is often accompanied by another 
+distressing symptom, tinnitus, or “ringing in the 
+ears.” By interfering with concentration and disrupt­
+ing sleep, tinnitus can exasperate, depress, and even 
+madden its victims. Because on rare occasions tinni­
+tus stems from lesions to the auditory pathways, such 
+as acoustic neuromas, it is important in neurological 
+diagnosis to exclude such causes. Most tinnitus, how­
+ever, is idiopathic: Its cause is uncertain. More and 
+more studies implicate stress as an important factor. 
+Some drugs also trigger the condition; antimalarial 
+drugs related to quinine and aspirin at the high dos­
+ages used in the treatment of rheumatoid arthritis are 
+notorious for this. Often, however, tinnitus occurs at 
+high frequencies to which a damaged ear is no longer 
+sensitive. In these instances, tinnitus may reflect 
+hypersensitivity in the deafferented central nervous 
+system, a phenomenon analogous to phantom limb 
+pain (Chapter 20).

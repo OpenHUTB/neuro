@@ -1,0 +1,320 @@
+{
+ "unit_id": "ch00_g055",
+ "entries": [
+  {
+   "en": "oligodendrocyte-myelin glycoprotein (OMgp)",
+   "zh": "髓鞘少突胶质细胞糖蛋白",
+   "abbrev": [
+    "OMgp"
+   ],
+   "source_line": 4965
+  },
+  {
+   "en": "FMB midget bipolar (IMB)",
+   "zh": "撤光侏儒双极细胞",
+   "abbrev": [
+    "IMB"
+   ],
+   "source_line": 4929
+  },
+  {
+   "en": "Oedipus at Colonus",
+   "zh": "俄狄浦斯在科罗诺斯",
+   "abbrev": [],
+   "source_line": 4923
+  },
+  {
+   "en": "ON midget bipolar (IMB)",
+   "zh": "给光侏儒双极细胞",
+   "abbrev": [
+    "IMB"
+   ],
+   "source_line": 4975
+  },
+  {
+   "en": "optimal linear estimator (OLE)",
+   "zh": "最佳线性估计器",
+   "abbrev": [
+    "OLE"
+   ],
+   "source_line": 5006
+  },
+  {
+   "en": "Oculopharyngeal dystrophy",
+   "zh": "眼咽型肌营养不良",
+   "abbrev": [],
+   "source_line": 4917
+  },
+  {
+   "en": "olfactory sensory neurons",
+   "zh": "嗅觉感受神经元",
+   "abbrev": [],
+   "source_line": 4947
+  },
+  {
+   "en": "Oliver Selfridge",
+   "zh": "奥利弗塞尔弗里奇",
+   "abbrev": [],
+   "source_line": 4959
+  },
+  {
+   "en": "Onuf’s nucleus (Onufrowicz nucleus)",
+   "zh": "奥奴弗罗维奇核",
+   "abbrev": [
+    "Onufrowicz nucleus"
+   ],
+   "source_line": 4978
+  },
+  {
+   "en": "olfactory marker protein",
+   "zh": "嗅觉标记蛋白",
+   "abbrev": [],
+   "source_line": 4944
+  },
+  {
+   "en": "olivary pretectal nucleus",
+   "zh": "橄榄顶盖前核",
+   "abbrev": [],
+   "source_line": 4962
+  },
+  {
+   "en": "omnipause neurons",
+   "zh": "全面停止神经元",
+   "abbrev": [],
+   "source_line": 4968
+  },
+  {
+   "en": "operant conditioning",
+   "zh": "操作性条件反射",
+   "abbrev": [],
+   "source_line": 4984
+  },
+  {
+   "en": "open reading frame (ORF)",
+   "zh": "开放阅读框",
+   "abbrev": [
+    "ORF"
+   ],
+   "source_line": 4987
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "limb-girdle muscular dystrophy (LGMD)",
+   "zh": "肢带型肌营养不良",
+   "abbrev": [
+    "LGMD"
+   ],
+   "source_line": 3936
+  },
+  {
+   "en": "Old World monkeys",
+   "zh": "旧大陆猴",
+   "abbrev": [],
+   "source_line": 4932
+  },
+  {
+   "en": "oligodendrocyte",
+   "zh": "少突胶质细胞",
+   "abbrev": [],
+   "source_line": 4956
+  },
+  {
+   "en": "Becker muscular dystrophy",
+   "zh": "贝克肌营养不良",
+   "abbrev": [],
+   "source_line": 767
+  },
+  {
+   "en": "Congenital muscular dystrophy",
+   "zh": "先天性肌营养不良",
+   "abbrev": [],
+   "source_line": 1410
+  },
+  {
+   "en": "diffuse bipolar cell (DB)",
+   "zh": "弥散双极细胞",
+   "abbrev": [
+    "DB"
+   ],
+   "source_line": 1809
+  },
+  {
+   "en": "dystroglycan",
+   "zh": "肌营养不良蛋白聚糖",
+   "abbrev": [],
+   "source_line": 1981
+  },
+  {
+   "en": "Emery-Dreifuss muscular dystrophy",
+   "zh": "埃默里-德赖弗斯肌营养不良",
+   "abbrev": [],
+   "source_line": 2103
+  },
+  {
+   "en": "Fukuyama congenital muscular dystrophy",
+   "zh": "福山型先天性肌营养不良",
+   "abbrev": [],
+   "source_line": 2540
+  },
+  {
+   "en": "instrumental conditioning",
+   "zh": "工具性条件反射",
+   "abbrev": [],
+   "source_line": 3408
+  },
+  {
+   "en": "Myotonic dystrophy",
+   "zh": "强直性肌营养不良",
+   "abbrev": [],
+   "source_line": 4598
+  },
+  {
+   "en": "OFF Cell",
+   "zh": "撤光细胞",
+   "abbrev": [],
+   "source_line": 4926
+  },
+  {
+   "en": "olfactory cortex",
+   "zh": "嗅觉皮层",
+   "abbrev": [],
+   "source_line": 4938
+  },
+  {
+   "en": "Optic foramen",
+   "zh": "视神经孔",
+   "abbrev": [],
+   "source_line": 5000
+  },
+  {
+   "en": "perinodal astroglial processes (PNP)",
+   "zh": "神经结节周围的星状胶质细胞突起",
+   "abbrev": [
+    "PNP"
+   ],
+   "source_line": 5329
+  },
+  {
+   "en": "principal sensory trigeminal nucleus",
+   "zh": "三叉神经感觉主核",
+   "abbrev": [],
+   "source_line": 5736
+  },
+  {
+   "en": "% 结膜细胞？ % https://mp.weixin.qq.com/s?__biz=MzI2ODcxMzIzMg==&mid=2247493433&idx=1&sn=474b194be6c318343874056a203c05e0&chksm=eae9cb46dd9e4250fb6d2ae524a50bdc28d9601352a5f16e21d03ae5a1996d6da4b3af9f1412&scene=27 conjunctive cell",
+   "zh": "联合细胞",
+   "abbrev": [],
+   "source_line": 1425
+  },
+  {
+   "en": "delay eyeblink conditioning",
+   "zh": "延迟性眨眼条件反射",
+   "abbrev": [],
+   "source_line": 1731
+  },
+  {
+   "en": "DMD",
+   "zh": "进行性肌营养不良症",
+   "abbrev": [],
+   "source_line": 1833
+  },
+  {
+   "en": "eyelid conditioning",
+   "zh": "眼睑条件反射",
+   "abbrev": [],
+   "source_line": 2298
+  },
+  {
+   "en": "glial cell (G)",
+   "zh": "胶质细胞",
+   "abbrev": [
+    "G"
+   ],
+   "source_line": 2720
+  },
+  {
+   "en": "% https://www.airitilibrary.com/Article/Detail/02575655-198501-1-1-28-46-a jimpy mouse",
+   "zh": "神经髓鞘形成不全鼠",
+   "abbrev": [],
+   "source_line": 3545
+  },
+  {
+   "en": "main olfactory epithelium (MOE)",
+   "zh": "主嗅上皮",
+   "abbrev": [
+    "MOE"
+   ],
+   "source_line": 4071
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "neuropil",
+   "zh": "神经胶质细胞",
+   "abbrev": [],
+   "source_line": 4760
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

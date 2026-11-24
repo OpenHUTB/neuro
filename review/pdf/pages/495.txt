@@ -1,0 +1,98 @@
+450    Part IV / Perception
+allowing us to hold on to objects when perturbations 
+cause them to slip unexpectedly. RA1 fibers are silent 
+during steady grasp and usually remain quiet until the 
+object is returned to rest and the grasp released. How­
+ever, if the object is unexpectedly heavy or jolted by 
+external forces and begins to slip from the hand, the 
+RA1 fibers fire in response to the small tangential slip 
+movements of the object. The net result of this RA1 
+activity is that grip force is increased by signals from 
+the motor cortex.
+Tactile Information Is Processed in the Central 
+Touch System
+Sensory afferent fibers innervating the hand transmit 
+tactile and other somatosensory information to the 
+central nervous system through the median, ulnar, 
+and superficial radial nerves. These nerves termi­
+nate ipsilaterally in spinal segments C6 to T1; other 
+branches of these fibers project through the ipsilateral 
+dorsal columns directly to the medulla, where they 
+make synaptic connections to neurons in the cune­
+ate nucleus, the lateral division of the dorsal column 
+nuclei (Figure 19–11).
+Spinal, Brain Stem, and Thalamic Circuits Segregate 
+Touch and Proprioception
+Fibers in the dorsal columns, and neurons in the dor­
+sal column nuclei, are organized topographically, with 
+the upper body (including the hand) represented later­
+ally in the cuneate fascicle and nucleus and the lower 
+body represented medially in the gracile fascicle and 
+nucleus. The somatosensory submodalities of touch 
+and proprioception are also segregated functionally 
+in these regions, as individual spinal and brain stem 
+neurons receive synaptic inputs from afferents of a 
+single type, and neurons of distinct types are spatially 
+separated. The rostral third of the dorsal column nuclei 
+is dominated by neurons that process proprioceptive 
+information from muscle afferents; tactile inputs pre­
+dominate more caudally. Modality segregation is a 
+consistent feature of the projection pathways to the 
+primary somatosensory cortex.
+Neurons in the dorsal column nuclei project their 
+axons across the midline in the medulla to form the 
+medial lemniscus, a prominent fiber tract that transmits 
+tactile and proprioceptive information from the con­
+tralateral side of the body through the pons and mid­
+brain to the thalamus. As a result of this crossing (or 
+decussation) of sensory fibers, the left side of the brain 
+receives somatosensory input from mechanoreceptors 
+on the right side of the body, and vice versa. In tran­
+sit, the somatotopic representation of the body in the 
+medial lemniscus and within the thalamus becomes 
+inverted; the topographic map of the body displays the 
+face medially, the lower body laterally, and the upper 
+body and hands in between.
+Tactile and proprioceptive information from the 
+hand and other regions of the body is processed in dis­
+tinct subnuclei of the thalamus. Touch signals from the 
+limbs and trunk are sent via the medial lemniscus to 
+the ventral posterior lateral (VPL) nucleus, while those 
+from the face and mouth are conveyed to the ventral 
+posterior medial (VPM) nucleus. Proprioceptive infor­
+mation from muscles and joints, including those of the 
+hand, is transmitted to the ventral posterior superior 
+(VPS) nucleus. These nuclei send their outputs to differ­
+ent subregions of the parietal lobe of the cerebral cortex. 
+The VPL and VPM nuclei transmit cutaneous informa­
+tion primarily to area 3b of the primary somatosensory 
+Figure 19–11  (Opposite) Somatosensory information from 
+the limbs and trunk is conveyed to the thalamus and cer­
+ebral cortex by two ascending pathways. Brain slices along 
+the neuraxis from the spinal cord to the cerebrum illustrate the 
+anatomy of the two principal pathways conveying somatosen­
+sory information to the cerebral cortex. The two pathways are 
+separated until they reach the pons, where they are juxtaposed.
+Dorsal column—medial lemniscal system (orange). Touch 
+and limb proprioception signals are conveyed to the spinal cord 
+and brain stem by large-diameter myelinated nerve fibers and 
+transmitted to the thalamus in this system. In the spinal cord, 
+the fibers for touch and proprioception divide, one branch 
+going to the ipsilateral spinal gray matter and the other ascend­
+ing in the ipsilateral dorsal column to the medulla. The second-
+order fibers from neurons in the dorsal column nuclei cross the 
+midline in the medulla and ascend in the contralateral medial 
+lemniscus toward the thalamus, where they terminate in the 
+lateral and medial ventral posterior nuclei. Thalamic neurons in 
+these nuclei convey tactile and proprioceptive information to 
+the primary somatosensory cortex.
+Anterolateral system (brown). Pain, itch, temperature, and 
+visceral information is conveyed to the spinal cord by small-
+diameter myelinated and unmyelinated fibers that terminate in 
+the ipsilateral dorsal horn. This information is conveyed across 
+the midline by neurons within the spinal cord and transmitted 
+to the brain stem and the thalamus in the contralateral ante­
+rolateral system. Anterolateral fibers terminating in the brain 
+stem compose the spinoreticular and spinomesencephalic 
+tracts; the remaining anterolateral fibers form the spinothalamic 
+tract.

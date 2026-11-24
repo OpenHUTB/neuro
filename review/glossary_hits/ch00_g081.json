@@ -1,0 +1,347 @@
+{
+ "unit_id": "ch00_g081",
+ "entries": [
+  {
+   "en": "transient receptor potential ankyrin (TRPA)",
+   "zh": "瞬时受体电位锚定蛋白",
+   "abbrev": [
+    "TRPA"
+   ],
+   "source_line": 7334
+  },
+  {
+   "en": "transient receptor potential vanilloid (TRPV)",
+   "zh": "瞬时受体电位香草醛受体",
+   "abbrev": [
+    "TRPV"
+   ],
+   "source_line": 7340
+  },
+  {
+   "en": "% TMC1和TMC2主要定位在耳蜗的毛细胞的立体纤毛的顶端，参与机械转导过程。 transmembrane channel-like proteins 1 and 2 (TMC1/2)",
+   "zh": "跨膜离子通道样蛋白1/2",
+   "abbrev": [
+    "TMC1/2"
+   ],
+   "source_line": 7357
+  },
+  {
+   "en": "transmembrane AMPA receptor regulatory proteins (TARP)",
+   "zh": "跨膜AMPA受体调控蛋白",
+   "abbrev": [
+    "TARP"
+   ],
+   "source_line": 7353
+  },
+  {
+   "en": "trans-(1S,3R)-1-amino -1,3-cyclopentanedicarboxylic acid (ACPD)",
+   "zh": "反-(1S,3R)-1-氨基-1,3-环戊烷二羧酸",
+   "abbrev": [
+    "1S,3R",
+    "ACPD"
+   ],
+   "source_line": 7378
+  },
+  {
+   "en": "transcortical motor aphasia",
+   "zh": "经皮层运动型失语症",
+   "abbrev": [],
+   "source_line": 7301
+  },
+  {
+   "en": "transcutaneous electrical nerve stimulation (TENS)",
+   "zh": "经皮神经电刺激",
+   "abbrev": [
+    "TENS"
+   ],
+   "source_line": 7316
+  },
+  {
+   "en": "transient receptor potential melastatin (TRPM)",
+   "zh": "瞬时受体电位M型",
+   "abbrev": [
+    "TRPM"
+   ],
+   "source_line": 7337
+  },
+  {
+   "en": "transmembrane inner-ear-expressed gene (TMIE)",
+   "zh": "跨膜内耳表达基因",
+   "abbrev": [
+    "TMIE"
+   ],
+   "source_line": 7360
+  },
+  {
+   "en": "transthyretin",
+   "zh": "甲状腺素视黄质运载蛋白",
+   "abbrev": [],
+   "source_line": 7369
+  },
+  {
+   "en": "trace amine-associated receptors (TAAR)",
+   "zh": "微量胺相关受体",
+   "abbrev": [
+    "TAAR"
+   ],
+   "source_line": 7289
+  },
+  {
+   "en": "transforming growth factor (TGF)",
+   "zh": "转化生长因子",
+   "abbrev": [
+    "TGF"
+   ],
+   "source_line": 7328
+  },
+  {
+   "en": "transient receptor potential (TRP)",
+   "zh": "瞬时受体电位",
+   "abbrev": [
+    "TRP"
+   ],
+   "source_line": 7331
+  },
+  {
+   "en": "Transcranial magnetic stimulation (TMS)",
+   "zh": "经颅磁刺激",
+   "abbrev": [
+    "TMS"
+   ],
+   "source_line": 7304
+  },
+  {
+   "en": "transfer RNA (tRNA)",
+   "zh": "转运核糖核酸",
+   "abbrev": [
+    "tRNA"
+   ],
+   "source_line": 7325
+  },
+  {
+   "en": "transit amplifying cell",
+   "zh": "过渡放大细胞",
+   "abbrev": [],
+   "source_line": 7343
+  },
+  {
+   "en": "fibroblast growth factor (FGF)",
+   "zh": "成纤维细胞生长因子",
+   "abbrev": [
+    "FGF"
+   ],
+   "source_line": 2363
+  },
+  {
+   "en": "nerve growth factor (NGF)",
+   "zh": "神经生长因子",
+   "abbrev": [
+    "NGF"
+   ],
+   "source_line": 4659
+  },
+  {
+   "en": "Repetitive Transcranial Magnetic Stimulation",
+   "zh": "重复经颅磁刺激",
+   "abbrev": [],
+   "source_line": 6048
+  },
+  {
+   "en": "transcortical aphasias",
+   "zh": "经皮层失语症",
+   "abbrev": [],
+   "source_line": 7298
+  },
+  {
+   "en": "Transneuronal degeneration",
+   "zh": "跨神经元变性",
+   "abbrev": [],
+   "source_line": 7366
+  },
+  {
+   "en": "transverse temporal gyri (Heschl's gyrus)",
+   "zh": "颞横回",
+   "abbrev": [
+    "Heschl's gyrus"
+   ],
+   "source_line": 7372
+  },
+  {
+   "en": "epidermal growth factor (EGF)",
+   "zh": "表皮细胞生长因子",
+   "abbrev": [
+    "EGF"
+   ],
+   "source_line": 2168
+  },
+  {
+   "en": "transverse tubules (T tubule)",
+   "zh": "横断管（T 管）",
+   "abbrev": [
+    "T tubule"
+   ],
+   "source_line": 7375
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "growth associated protein 43 (GAP-43)",
+   "zh": "神经生长相关蛋白-43",
+   "abbrev": [
+    "GAP-43"
+   ],
+   "source_line": 2858
+  },
+  {
+   "en": "Janus kinase-signal transducer and activator of transcription (JAK/STAT)",
+   "zh": "两面神激酶-信号转导和转录激活因子",
+   "abbrev": [
+    "JAK/STAT"
+   ],
+   "source_line": 3517
+  },
+  {
+   "en": "muscle-specific trk-related receptor with a kringle domain(MuSK)",
+   "zh": "跨膜受体蛋白酪氨酸激酶",
+   "abbrev": [
+    "MuSK"
+   ],
+   "source_line": 4550
+  },
+  {
+   "en": "PIWI-interacting RNA (piRNA)",
+   "zh": "与Piwi蛋白相作用的核糖核酸",
+   "abbrev": [
+    "piRNA"
+   ],
+   "source_line": 5476
+  },
+  {
+   "en": "Receptor potential",
+   "zh": "受体电位",
+   "abbrev": [],
+   "source_line": 5997
+  },
+  {
+   "en": "% ‌Tetraspan membrane protein in hair-cell stereocilia‌，也被称为Lhfpl5（Lipoma HMGIC fusion partner-like 5 protein），是一种跨膜蛋白，主要表达在听觉系统的内耳毛细胞立体纤毛上。该蛋白在维持毛细胞的机械敏感性和听觉功能中起着重要作用‌ % 官方命名法 LHFPL5 基因 tetraspan membrane protein in hair-cell stereocilia (TMHS, LHFPL5)",
+   "zh": "毛细胞静纤毛中的四跨膜蛋白",
+   "abbrev": [
+    "TMHS, LHFPL5"
+   ],
+   "source_line": 7134
+  },
+  {
+   "en": "tractography",
+   "zh": "纤维束成像",
+   "abbrev": [],
+   "source_line": 7292
+  },
+  {
+   "en": "transcriptional oscillator",
+   "zh": "转录振荡",
+   "abbrev": [],
+   "source_line": 7307
+  },
+  {
+   "en": "transcription factors",
+   "zh": "转录因子",
+   "abbrev": [],
+   "source_line": 7310
+  },
+  {
+   "en": "transitional probability",
+   "zh": "转移概率",
+   "abbrev": [],
+   "source_line": 7346
+  },
+  {
+   "en": "% 运用生物医药研究成果 (前临床及临床)以支持药物开发的过程 translational science",
+   "zh": "转化科学",
+   "abbrev": [
+    "前临床及临床"
+   ],
+   "source_line": 7350
+  },
+  {
+   "en": "A kinase attachment proteins",
+   "zh": "A型激酶锚定蛋白",
+   "abbrev": [],
+   "source_line": 82
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "ankyrin G (ankG)",
+   "zh": "锚定蛋白G",
+   "abbrev": [
+    "ankG"
+   ],
+   "source_line": 469
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

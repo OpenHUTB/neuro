@@ -1,0 +1,174 @@
+\section{后记：终板电流可从等效回路中计算}
+
+通过许多个\textit{乙酰胆碱}受体通道的电流可以用欧姆定律来描述。
+然而，为了描述电流如何产生终板电位，还必须考虑周围膜中静息通道的电导。
+我们还必须考虑膜的电容特性和由细胞内外的 \ce{Na+} 和 \ce{K+} 分布决定的离子电位差。
+
+
+这些不同组件之间的动态关系可以使用相同规则来解释。
+我们在第~\ref{chap:chap9}~章中用于分析仅由细胞膜及其通道的电学特性和电位差组成的电流通路中的电流。
+如图~\ref{fig:12_13}~所示，我们可以用一个具有 3 个并联电流通路的等效回路来表示终板区域：
+（1）1 个用于通过递质门控通道的突触电流，
+（2）1 个用于通过静息通道（非突触膜）的返回电流，和
+（3）1 个用于跨越脂质双层的电容电流。
+为简单起见，我们忽略了周围非突触膜中的电压门控通道。
+
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{chap12/fig_12_13}
+	\caption{终板的等效回路。
+		该回路具有 3 个平行的电流。
+		一种电导通路承载终板电流，由串联的\textit{乙酰胆碱}受体在突触后膜上产生的电位差与\textit{乙酰胆碱}受体（$ g_{\text{EPSP}} $）的电导（$E_{\text{EPSP}}$）组成。
+		另一个电导路径通过非突触膜传输电流，由代表静息电位（$ E_l $）的细胞静息电位与静息通道的电导（$ g_l $）串联组成。
+		与这两条电导通路并联的是膜电容（$ C_m $）。
+		电压表（V） 测量细胞内外之间的电位差。
+		当不存在\textit{乙酰胆碱}时，\textit{乙酰胆碱}受体通道关闭并且不传导电流。
+		这种状态被描述为一个开式的回路，在这个回路中，突触电导没有连接到回路的其余部分。
+		\textit{乙酰胆碱}的结合打开突触通道。
+		此事件在电气上等效于打开连接门控电导通路（$ g_{\text{EPSP}} $）与静息通路（$ g_l $）的开关。
+		在稳定状态下，通过\textit{乙酰胆碱}受体通道的内向电流与通过静息通道的外向电流平衡。
+		根据所示的电导值和电池值，膜将从 −90 毫伏（其静息电位）去极化至 −15 毫伏（终板电位的峰值）。}
+	\label{fig:12_13}
+\end{figure}
+
+
+因为终板电流通过同一离子通道的 \ce{Na+} 和 \ce{K+}流动而传输，我们将 \ce{Na+} 和 \ce{K+} 电流通路合并为一个单一的电导（$ g_{\text{EPSP}} $），代表\textit{乙酰胆碱}受体通道。
+该通路的电导率与打开的通道数成正比，而打开的通道数又取决于突触间隙中递质的浓度。
+在没有递质的情况下，没有通道打开并且电导为 0。
+当一个递质释放的前突触动作电位导致\textit{乙酰胆碱}释放时，该通路的电导增加到大约 $ 5 \times 10^{-6} $ S，大约是代表静息（泄漏）通道（$ g_l $）的并联分支电导的 5 倍。
+
+
+如图~\ref{fig:12_13}~所示，终板电导与细胞（$E_{\text{EPSP}}$）串联，其值由突触电流（0 毫伏）的反转电位给出。
+该值是 \ce{Na+} 和 \ce{K+} 平衡电位的加权代数和（见文本框~\ref{box:12_1}）。
+兴奋性突触后电位（$I_{\text{EPSP}}$）期间的电流由下式给出：
+\begin{equation}\label{excitatory_potential}
+	L_{\text{EPSP}} = g_{\text{EPSP}} \times (V_m - E_{\text{EPSP}}).
+\end{equation}
+
+
+如图~\ref{fig:12_14}~所示，使用这个等式和图~\ref{fig:12_13}~的等效回路，我们现在可以根据其组件分析\textit{兴奋性突触后电位}。
+
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=1.0\linewidth]{chap12/fig_12_14}
+	\caption{终板电位的时间进程由\textit{乙酰胆碱}门控突触电导和肌肉细胞的被动膜特性决定。
+		A. 终板电位和通过\textit{乙酰胆碱}受体通道（$I_{\text{EPSP}}$）、静息（或泄漏）通道（$ I_l $）和电容器（$ I_c $）分量电流的时间过程。
+		只有当膜电位发生变化时才会有电容电流。
+		在稳态下，例如在终板电位的峰值处，通过\textit{乙酰胆碱}受体通道的内向正电荷流与通过静息通道的外向离子电流完全平衡，并且没有电容电流。
+		B. A 部分所示时间 1、2、3 和 4 电流的等效回路（电流的相对大小由箭头长度表示）。}
+	\label{fig:12_14}
+\end{figure}
+
+
+在\textit{兴奋性突触后电位}开始时（动态阶段），因为对 \ce{Na+} 和 \ce{K+} 的电导增加以及在 −90 毫伏静息电位下对 \ce{Na+} 的大内向驱动力，一种内向电流（$I_{\text{EPSP}}$）流过\textit{乙酰胆碱}受体通道 （图~\ref{fig:12_14}B，时间 2）。
+由于电荷在闭环中流动，内向突触电流通过两条并行的通路离开细胞，成为通过静息（或泄漏）通道的外向电流：
+一条是离子电流（$I_l$）通过静息（或泄漏）通道，另一条是电容电流（$I_c$）穿过脂质双分子层。
+%
+因此，
+\begin{equation}\label{ionic_current}
+	I_{\text{EPSP}} = -(I_l + I_c).
+\end{equation}
+
+在\textit{兴奋性突触后电位}的最早阶段，膜电位 $V_m$ 仍接近其静息值 $ E_l $。
+因此，电流通过静止通道（$V_m - E_l$）的向外驱动力很小。
+因此，大部分外向电流以电容电流的形式离开细胞，膜迅速去极化（图~\ref{fig:12_14}B，时间 2）。
+随着细胞去极化，通过静息通道的电流向外驱动力增加，而通过\textit{乙酰胆碱}受体通道的突触电流向内驱动力减小。
+同时，随着突触中\textit{乙酰胆碱}浓度的降低，\textit{乙酰胆碱}受体通道开始关闭，最终通过门控通道的内向电流与通过静息通道的外向电流完全平衡（$I_{\text{EPSP}} = - I_l$）。
+此时，没有电荷流入或流出电容器（$ I_c $ = 0）。
+因为膜电位的变化率与$ I_c $成正比，
+%
+\begin{equation}\label{rate_potential}
+	I_c / C_m = \Delta V_m / \Delta t,
+\end{equation}
+%
+膜电位将达到峰值或新的稳态值，$\Delta V_m / \Delta t = 0 $（图~\ref{fig:12_14}B，时间 3）。
+
+
+随着\textit{乙酰胆碱}受体通道关闭，$I_{\text{EPSP}}$ 进一步降低。
+现在 $I_{\text{EPSP}}$ 和 $ I_l $ 不再处于平衡状态，膜电位开始复极化，因为通过泄漏通道（$ I_l $）的外向电流变得大于内向突触电流。
+在突触动作电位作用的下降阶段的大部分时间里，\textit{乙酰胆碱}受体通道都没有电流，因为它们都已经关闭了。
+相反，电流仅通过膜传导作为由静息通道携带的外向电流，并由内向电容电流平衡（图~\ref{fig:12_14}B，时间 4）。
+
+
+当\textit{兴奋性突触后电位}处于峰值或稳态值时，$ I_c $ = 0，因此可以轻松计算出 $V_m$ 的值。
+通过\textit{乙酰胆碱}受体通道（$I_{\text{EPSP}}$）的内向电流必须与通过静息通道（$ I_l $）的外向电流完全平衡：
+%
+\begin{equation}\label{eq:12_outward_current}
+	I_{\text{EPSP}} + I_1 = 0.
+\end{equation}
+
+
+通过\textit{乙酰胆碱}受体通道（$I_{\text{EPSP}}$）和静息通道（$ I_l $）的电流由欧姆定律给出：
+\begin{equation}\label{eq:12_current_EPSP}
+	I_{\text{EPSP}} = g_{\text{EPSP}} \times (V_m - E_{\text{EPSP}}),
+\end{equation}
+%
+\begin{equation}\label{eq:12_current_resting}
+	I_l = g_l \times (V_m - E_l).
+\end{equation}
+
+将这 2 个表达式代入公式~\ref{eq:12_outward_current}，我们得到：
+\begin{equation}\label{eq:12_outward_current_substituting}
+	g_{\text{EPSP}} \times (V_m - E_{\text{EPSP}}) + 
+	g_l \times (V_m - E_l) = 0.
+\end{equation}
+
+求解 $V_m$，我们得到：
+\begin{equation}\label{eq:12_solving_V_m}
+	V_m = 
+	\frac{
+		(g_{\text{EPSP}} \times E_{\text{EPSP}}) + 
+		(g_l \times E_l)
+	}{
+		g_{\text{EPSP}} + g_l
+	}.
+\end{equation}
+
+这个方程类似于用于计算静息电位和动作电位的方程（第~\ref{chap:chap9}~章）。
+根据公式~\ref{eq:12_solving_V_m}，\textit{兴奋性突触后电位}的峰值电压是\textit{乙酰胆碱}受体通道和静息（泄漏）通道的 2 个细胞的电动势的加权平均值。
+加权因子由 2 个电导的相对大小给出。
+由于 $ g_l $ 是一个常数，$ g_{\text{EPSP}} $ 的值越大（即\textit{乙酰胆碱}通道开放的越多），$V_m$ 将越接近 $E_{\text{EPSP}}$ 的值。
+
+
+我们现在可以计算图~\ref{fig:12_13}~中所示特定情况的峰值\textit{兴奋性突触后电位}，其中 $ g_{\text{EPSP}} = 5 \times 10^{−6}$ S，$ g_l = 1 \times 10^{−6}$ S，$E_{\text{EPSP}}$ = 0 毫伏，$ E_l $ = −90 毫伏。
+将这些值代入公式~\ref{eq:12_solving_V_m}~可得：
+\begin{equation}\label{eq:12_substituting_V_m_1}
+	V_m = 
+	\frac{
+		[
+		(5 \times 10^{-6} \, \textit{S}) \times (0 \, \textit{mV})
+		] 
+		+ 
+		[
+			(1 \times 10^{-6} \, \textit{S}) \times
+			(-90 \, \textit{mV})
+		]
+	}{
+		(5 \times 10^{-6} \, \textit{S})
+		+ 
+		(1 \times 10^{-6} S)
+	}
+\end{equation}
+
+或者
+\begin{equation}\label{eq:12_substituting_V_m_2}
+	V_m = 
+	\frac{
+		(1 \times 10^{-6} \, \textit{S})
+		\times
+		(-90 \, \textit{mV})
+	}{
+		(6 \times 10^{-6} \textit{S})
+	}
+	= -15 \, \textit{mV}.
+\end{equation}
+
+
+\textit{兴奋性突触后电位}的峰值振幅为：
+\begin{equation}\label{peak_amplitude}
+	\delta = V_m - E_1 = -15 \, \textit{mV} - (-90 \, \textit{mV}) = 75.
+\end{equation}
+
+

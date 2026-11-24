@@ -1,0 +1,98 @@
+Chapter 9 / Membrane Potential and the Passive Electrical Properties of the Neuron    197
+diffusion mechanisms discussed earlier. During peri­
+ods of intense neuronal activity, the increased influx 
+of Na+ leads to an increase in Na+-K+ pump activity 
+that generates a prolonged outward current, leading 
+to a hyperpolarizing after-potential that can last for 
+several minutes, until the normal Na+ concentration is 
+restored. The Na+-K+ pump is inhibited by ouabain or 
+digitalis plant alkaloids, an action that is important in 
+the treatment of heart failure.
+The Na+-K+ pump is a member of a large family 
+of pumps known as P-type ATPases (because the phos­
+phoryl group of ATP is temporarily transferred to the 
+pump). P-type ATPases include a Ca2+ pump that trans­
+ports Ca2+ across cell membranes (Figure 9–5A). All cells 
+normally maintain a very low cytoplasmic Ca2+ con­
+centration, between 50 and 100 nM. This concentration 
+is more than four orders of magnitude lower than the 
+external concentration, which is approximately 2 mM 
+Figure 9–5  Pumps and transporters regulate the 
+chemical concentration gradients of Na+, K+, Ca2+, and 
+Cl− ions.
+A. The Na-K+ pump and Ca2+ pump are two examples of active 
+transporters that use the energy of adenosine triphosphate 
+(ATP) hydrolysis to transport ions against their concentration 
+gradient. The α-subunit of a Na-K+ pump or homologous Ca2+ 
+pump (below) has 10 transmembrane segments, a cytoplas­
+mic amino terminus, and a cytoplasmic carboxyl terminus. 
+There are also cytoplasmic loops important for binding ATP 
+(N), ATP hydrolysis and phosphorylation of the pump (P), and 
+transducing phosphorylation to transport (A). The Na+-K+ pump 
+also contains a smaller β-subunit with a single transmembrane 
+domain plus a small accessory integral membrane protein 
+FXYD, which modulates pump kinetics (not shown).
+B. The Na+-Ca2+ exchanger uses the potential energy of the 
+electrochemical gradient of Na+ to transport Ca2+ out of a cell. 
+The Na+-Ca2+ exchanger contains nine transmembrane seg­
+ments, two reentrant membrane loops important for ion trans­
+port, and a large cytoplasmic regulatory loop. Chloride ions are 
+transported into the cell by the Na+-K+-Cl− cotransporter and 
+out of the cell by the K+-Cl− cotransporter. These transporters 
+are members of a family of Cl− transport proteins with 12 trans­
+membrane segments (below).
+In
+Out
+In
+COOH
+A   Primary active transport
+B   Secondary active transport
+H+
+NH2
+K+
+Na+
+ATP ADP
+Na+ – K+ pump
+Na+ – Ca2+
+exchanger
+ATP ADP
+Ca2+ pump
+K+
+Ca2+
+N
+ATP
+P
+Na+ – K+ pump, Ca2+ pump
+A
+COOH
+NH2
+K+ – Cl– cotransporter
+Na+
+Na+
+Cl–
+Na+ – K+ – Cl–
+cotransporter
+K+ – Cl–
+cotransporter
+K+
+Cl–
+Ca2+
+Out
+in mammals. Calcium pumps in the plasma membrane 
+transport Ca2+ out of the cell; other Ca2+ pumps located 
+in internal membranes, such as the smooth endoplas­
+mic reticulum, transport Ca2+ from the cytoplasm into 
+these intracellular Ca2+ stores. Calcium pumps are 
+thought to transport two Ca2+ ions for each ATP mol­
+ecule that is hydrolyzed, with two protons transported 
+in the opposite direction.
+The Na+-K+ pump and Ca2+ pump have similar 
+structures. They are formed from 110 kD α-subunits, 
+whose large transmembrane domain contains 10 
+membrane-spanning α-helixes (Figure 9–5A). In the 
+Na+-K+ pump, an α-subunit associates with an obliga­
+tory β-subunit that is required for proper assembly and 
+membrane expression of the pump. In humans, four 
+genes encode highly related Na+-K+ pump α-subunits 
+(ATP1A1, ATP1A2, ATP1A3, ATP1A4). Mutations in 
+ATP1A2 result in familial hemiplegic migraine, a form 

@@ -1,0 +1,40 @@
+{"schema_version":"1.0","unit_id":"ch06_s001","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":42,"line_end":42,"original":"层特定成像","replacement":"层特异性成像","category":"term","severity":"minor","rationale":"英文原文为 layer-specific imaging，通行译名为“层特异性成像”；“层特定”为生硬直译，且与本节“层特定→层特异”体例不符。","confidence":0.85,"basis":"pdf: chap06_en_excerpt.txt:104 'layer-specific imaging'"},
+  {"id":"g002","line_start":54,"line_end":54,"original":"按钮框","replacement":"按钮盒","category":"term","severity":"major","rationale":"button box 是行为实验中的按键装置，box 应译“盒”而非“框”；“按钮框”为误译，且易与界面控件混淆。","confidence":0.9,"basis":"pdf: chap06_en_excerpt.txt:115 'with a button box'"},
+  {"id":"g003","line_start":77,"line_end":77,"original":"通过应用磁梯度来生成图像，磁梯度可调整","replacement":"通过应用磁场梯度来生成图像，磁场梯度可调整","category":"term","severity":"major","rationale":"magnetic gradient 的规范中文术语为“磁场梯度”，“磁梯度”不是通行术语；同句两处一并统一。","confidence":0.88,"basis":"inferred（核磁共振成像标准术语；原文 magnetic gradients 见 fig 6-1 caption）"},
+  {"id":"g004","line_start":79,"line_end":79,"original":"随时间消散","replacement":"随时间衰减","category":"term","severity":"minor","rationale":"同一物理过程 decay 在图注中先译“消散”（行 79）、后译“衰减”（行 86、89）；统一为“衰减”。","confidence":0.8,"basis":"inferred（同节行 86、89 已用“衰减”）"},
+  {"id":"g005","line_start":80,"line_end":80,"original":"热力学能量","replacement":"热能","category":"term","severity":"major","rationale":"thermal energy 指质子弛豫时释放的热能，“热力学能量”是术语误译（热力学≠thermal）。","confidence":0.75,"basis":"inferred（弛豫物理标准表述）"},
+  {"id":"g006","line_start":80,"line_end":80,"original":"（T2 *）（4）","replacement":"（T2*）（4）","category":"symbol","severity":"minor","rationale":"T2*（T2 star）为单一符号，星号不应与 T2 分离；本行及行 86、89 需统一为 T2*。","confidence":0.8,"basis":"inferred（磁共振符号惯例）"},
+  {"id":"g007","line_start":83,"line_end":83,"original":"基准状态","replacement":"基线状态","category":"term","severity":"major","rationale":"baseline state 在功能性成像中的规范译名为“基线状态”，“基准状态”不通行，且“基准”多用于基准值/基准点。","confidence":0.85,"basis":"inferred（fMRI 标准术语 baseline）"},
+  {"id":"g008","line_start":83,"line_end":83,"original":"充氧血","replacement":"氧合血","category":"term","severity":"major","rationale":"同一概念在行 83 作“充氧血”、行 87 作“氧合血”、行 88 作“含氧血液”，三译并存；统一为生理学通行译名“氧合血”，与“脱氧血”对应。","confidence":0.85,"basis":"inferred（同节行 87 '氧合血'）"},
+  {"id":"g009","line_start":86,"line_end":86,"original":"T2 * 衰减","replacement":"T2* 衰减","category":"symbol","severity":"minor","rationale":"与行 80 统一，T2* 作为整体符号书写，星号前不留空格。","confidence":0.8,"basis":"inferred（磁共振符号惯例）"},
+  {"id":"g010","line_start":88,"line_end":88,"original":"含氧血液","replacement":"氧合血","category":"term","severity":"major","rationale":"同指 oxygenated blood，行 87 已用“氧合血”，此处“含氧血液”为同概念异译；统一为“氧合血”（同句“含氧量”指 oxygen content，保留）。","confidence":0.82,"basis":"inferred（同节行 87 '氧合血'）"},
+  {"id":"g011","line_start":89,"line_end":89,"original":"T2 * 衰减","replacement":"T2* 衰减","category":"symbol","severity":"minor","rationale":"与行 80、86 统一为 T2*。","confidence":0.8,"basis":"inferred（磁共振符号惯例）"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"功能性核磁共振成像","en":"functional magnetic resonance imaging (fMRI)","source":"glossary","line_start":32},
+  {"kind":"concept","zh":"磁共振","en":"magnetic resonance","source":"pdf","line_start":64},
+  {"kind":"concept","zh":"神经血管耦合","en":"neurovascular coupling","source":"pdf","line_start":64},
+  {"kind":"concept","zh":"血氧水平依赖","en":"blood oxygen level dependent (BOLD)","source":"glossary","line_start":86},
+  {"kind":"concept","zh":"纵向磁化","en":"longitudinal magnetization","source":"inferred","line_start":72},
+  {"kind":"concept","zh":"横向磁化","en":"transverse magnetization","source":"inferred","line_start":79},
+  {"kind":"concept","zh":"弛豫","en":"relaxation","source":"inferred","line_start":80},
+  {"kind":"concept","zh":"进动","en":"precession","source":"pdf","line_start":74},
+  {"kind":"concept","zh":"头部线圈","en":"head coil","source":"pdf","line_start":48},
+  {"kind":"concept","zh":"磁场梯度","en":"magnetic gradient","source":"inferred","line_start":77},
+  {"kind":"concept","zh":"基线状态","en":"baseline state","source":"inferred","line_start":83},
+  {"kind":"concept","zh":"层特异性成像","en":"layer-specific imaging","source":"pdf","line_start":42},
+  {"kind":"concept","zh":"按钮盒","en":"button box","source":"pdf","line_start":54},
+  {"kind":"symbol","zh":"T1/T2/T2*","en":"T1, T2, T2* relaxation times","source":"inferred","line_start":80},
+  {"kind":"style","zh":"编号数字用阿拉伯数字（2 个基本概念）","en":"two fundamental concepts","source":"glossary","line_start":64}
+ ],
+ "conflicts":[
+  {"en":"oxygenated blood","variants":["充氧血","氧合血","含氧血液"],"proposed_canonical":"氧合血","basis":"同节三处同指一物，行 87 的“氧合血”为生理学通行译名"},
+  {"en":"magnetic gradient","variants":["磁梯度","磁场梯度"],"proposed_canonical":"磁场梯度","basis":"核磁共振成像标准术语"},
+  {"en":"baseline state","variants":["基准状态","基线状态"],"proposed_canonical":"基线状态","basis":"fMRI 标准术语"},
+  {"en":"layer-specific imaging","variants":["层特定成像","层特异性成像"],"proposed_canonical":"层特异性成像","basis":"英文原文 layer-specific；术语表倾向“特异性”"},
+  {"en":"T2*","variants":["T2 *","T2*"],"proposed_canonical":"T2*","basis":"星号为符号组成部分，不应断开"},
+  {"en":"decay (of transverse magnetization/signal)","variants":["消散","衰减"],"proposed_canonical":"衰减","basis":"同节行 86、89 已用“衰减”，物理含义一致"}
+ ],
+ "notes":"未改动任何 .tex。仅处理术语/符号层面；行 34 重复表述、行 41“会提供了”、行 48“头戴头盔状”、行 56“可能限制”等属语法/准确性问题，留给语法 agent。“孔”（bore）在本节内部一致，未列入冲突。"}

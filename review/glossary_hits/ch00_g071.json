@@ -1,0 +1,309 @@
+{
+ "unit_id": "ch00_g071",
+ "entries": [
+  {
+   "en": "selective serotonin reuptake inhibitors (SSRI)",
+   "zh": "选择性5-羟色胺再吸收抑制剂",
+   "abbrev": [
+    "SSRI"
+   ],
+   "source_line": 6404
+  },
+  {
+   "en": "secondary somatosensory cortex (S-II, S2)",
+   "zh": "次级躯体感觉皮层",
+   "abbrev": [
+    "S-II, S2"
+   ],
+   "source_line": 6398
+  },
+  {
+   "en": "primary somatosensory cortex (S-I, S1)",
+   "zh": "初级躯体感觉皮层",
+   "abbrev": [
+    "S-I, S1"
+   ],
+   "source_line": 5717
+  },
+  {
+   "en": "sequestosome 1",
+   "zh": "选择性自噬接头蛋白1",
+   "abbrev": [],
+   "source_line": 6427
+  },
+  {
+   "en": "Severe Major Depressive Disorder (serious major depressive disorder)",
+   "zh": "重度抑郁症",
+   "abbrev": [],
+   "source_line": 6439
+  },
+  {
+   "en": "Secondary active transport",
+   "zh": "次级主动运输",
+   "abbrev": [],
+   "source_line": 6390
+  },
+  {
+   "en": "Secondary spindle ending",
+   "zh": "次级梭形末梢",
+   "abbrev": [],
+   "source_line": 6401
+  },
+  {
+   "en": "sensorineural hearing loss",
+   "zh": "感音神经性聋",
+   "abbrev": [],
+   "source_line": 6421
+  },
+  {
+   "en": "Scott Sternson",
+   "zh": "斯科特斯特内森",
+   "abbrev": [],
+   "source_line": 6454
+  },
+  {
+   "en": "Primary active transport",
+   "zh": "初级主动运输",
+   "abbrev": [],
+   "source_line": 5707
+  },
+  {
+   "en": "Primary spindle ending",
+   "zh": "初级梭形末梢",
+   "abbrev": [],
+   "source_line": 5720
+  },
+  {
+   "en": "Scarpa's ganglia",
+   "zh": "斯卡帕神经节",
+   "abbrev": [],
+   "source_line": 6378
+  },
+  {
+   "en": "William Scoville",
+   "zh": "威廉斯科维尔",
+   "abbrev": [],
+   "source_line": 6457
+  },
+  {
+   "en": "Schaffer collateral pathway",
+   "zh": "谢弗侧支",
+   "abbrev": [],
+   "source_line": 6442
+  },
+  {
+   "en": "serotonin reuptake transporter",
+   "zh": "5-羟色胺再摄取转运蛋白",
+   "abbrev": [],
+   "source_line": 6492
+  },
+  {
+   "en": "active transport",
+   "zh": "主动运输",
+   "abbrev": [],
+   "source_line": 169
+  },
+  {
+   "en": "Mild Major Depressive Disorder",
+   "zh": "轻度抑郁",
+   "abbrev": [],
+   "source_line": 4418
+  },
+  {
+   "en": "Moderate Major Depressive Disorder",
+   "zh": "中度抑郁",
+   "abbrev": [],
+   "source_line": 4457
+  },
+  {
+   "en": "neural cell adhesion molecule (NCAM)",
+   "zh": "神经细胞粘附分子",
+   "abbrev": [
+    "NCAM"
+   ],
+   "source_line": 4712
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "primary somatosensory cortex",
+   "zh": "初级体感皮层",
+   "abbrev": [],
+   "source_line": 5549
+  },
+  {
+   "en": "sensor molecule",
+   "zh": "受体分子",
+   "abbrev": [],
+   "source_line": 6418
+  },
+  {
+   "en": "sensory threshold",
+   "zh": "受体分子",
+   "abbrev": [],
+   "source_line": 6424
+  },
+  {
+   "en": "severe depression",
+   "zh": "重度抑郁",
+   "abbrev": [],
+   "source_line": 6436
+  },
+  {
+   "en": "schizophrenia",
+   "zh": "精神分裂症",
+   "abbrev": [],
+   "source_line": 6448
+  },
+  {
+   "en": "Schwann cell",
+   "zh": "施旺细胞",
+   "abbrev": [],
+   "source_line": 6451
+  },
+  {
+   "en": "Secondary generalization",
+   "zh": "次级泛化",
+   "abbrev": [],
+   "source_line": 6460
+  },
+  {
+   "en": "canal signals",
+   "zh": "半规管信号",
+   "abbrev": [],
+   "source_line": 976
+  },
+  {
+   "en": "% 结膜细胞？ % https://mp.weixin.qq.com/s?__biz=MzI2ODcxMzIzMg==&mid=2247493433&idx=1&sn=474b194be6c318343874056a203c05e0&chksm=eae9cb46dd9e4250fb6d2ae524a50bdc28d9601352a5f16e21d03ae5a1996d6da4b3af9f1412&scene=27 conjunctive cell",
+   "zh": "联合细胞",
+   "abbrev": [],
+   "source_line": 1425
+  },
+  {
+   "en": "% A genetically identified type of mouse retinal ganglion cell called JAMB (J-RGC)3 JamB retinal ganglion cell (J-RGC)",
+   "zh": "JamB 视网膜神经节细胞",
+   "abbrev": [
+    "J-RGC",
+    "J-RGC"
+   ],
+   "source_line": 3493
+  },
+  {
+   "en": "magnocellular ganglion cell",
+   "zh": "大神经节细胞",
+   "abbrev": [],
+   "source_line": 4059
+  },
+  {
+   "en": "major depressive disorder",
+   "zh": "重性抑郁障碍",
+   "abbrev": [],
+   "source_line": 4080
+  },
+  {
+   "en": "primary auditory cortex (A1)",
+   "zh": "初级听觉皮层",
+   "abbrev": [
+    "A1"
+   ],
+   "source_line": 5837
+  },
+  {
+   "en": "Scala vestibuli",
+   "zh": "前庭阶",
+   "abbrev": [],
+   "source_line": 6375
+  },
+  {
+   "en": "% Secondary antibodies‌（二抗）是生物医学研究中常用的工具，主要用于增强检测的灵敏度和准确性。 % 它们通常与一抗（primary antibodies）结合，帮助在各种检测技术中定位、鉴定和纯化蛋白质。 secondary antibodies",
+   "zh": "二抗",
+   "abbrev": [],
+   "source_line": 6395
+  },
+  {
+   "en": "% 分为前、后、水平 半规管 semicircular canal",
+   "zh": "半规管",
+   "abbrev": [],
+   "source_line": 6412
+  },
+  {
+   "en": "Serous gland",
+   "zh": "浆液腺",
+   "abbrev": [],
+   "source_line": 6430
+  },
+  {
+   "en": "% 脑电图上出现的一个或数个最明显的痫样放电部位,它可以是癫痫病理灶 Seizure focus",
+   "zh": "致痫灶",
+   "abbrev": [],
+   "source_line": 6464
+  },
+  {
+   "en": "serotonin transporter",
+   "zh": "5-羟色胺转运蛋白",
+   "abbrev": [],
+   "source_line": 6495
+  },
+  {
+   "en": "Somatosensory cortex",
+   "zh": "体感皮层",
+   "abbrev": [],
+   "source_line": 6660
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

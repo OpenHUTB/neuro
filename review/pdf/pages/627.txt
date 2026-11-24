@@ -1,0 +1,62 @@
+25
+Visual Processing for Attention and Action
+from information conveyed in several discrete neural 
+pathways from the eyes. When we look at a painting, 
+for example, we explore it with a series of quick eye 
+movements (saccades) that redirect the fovea to differ­
+ent objects of interest in the visual field. The brain must 
+take into account these eye movements in the course of 
+producing an interpretable visual image from the light 
+stimuli in the retina.
+As each saccade brings a new object onto the fovea, 
+the image of the entire visual world shifts on the fovea. 
+These shifts occur several times per second, such that 
+after several minutes the record of movement is a jum­
+ble (Figure 25–1). With such constant movement, visual 
+images should resemble an amateur video in which the 
+image jerks around because the camera operator is not 
+skilled at holding the camera steady. In fact, however, 
+our vision is so stable that we are ordinarily unaware 
+of the visual effects of saccades. This is so because the 
+brain makes continual adjustments to the images fall­
+ing on the retina after each saccade.
+A simple laboratory experiment, shown in Figure 
+25–2, illustrates the biological challenge to the brain.
+Motor Commands for Saccades Are Copied 
+to the Visual System
+The first insight into the brain mechanisms underlying 
+visual stability came from an observation by Hermann 
+von Helmholtz in the 19th century. He saw a patient 
+who could not move his eye horizontally toward his 
+ear because of a paralysis of the lateral rectus muscle. 
+Whenever the patient attempted to look toward his 
+ear, the entire visual world jumped in the opposite 
+direction and then returned to the center of gaze.
+The Brain Compensates for Eye Movements to Create a Stable 
+Representation of the Visual World
+Motor Commands for Saccades Are Copied to the 
+Visual System
+Oculomotor Proprioception Can Contribute to Spatially 
+Accurate Perception and Behavior
+Visual Scrutiny Is Driven by Attention and Arousal Circuits
+The Parietal Cortex Provides Visual Information to the 
+Motor System
+Highlights
+T
+he human brain has an amazing  ability to 
+direct action to objects in the visual world—a 
+baby reaching for an object, a tennis player hit­
+ting a ball, an artist looking at a model. This ability 
+requires that the visual system solve three problems: 
+making a spatially accurate analysis of the visual 
+world, choosing the object of interest from the welter 
+of stimuli in the visual world, and transferring infor­
+mation on the location and details of the object to the 
+motor system.
+The Brain Compensates for Eye Movements 
+to Create a Stable Representation of the 
+Visual World
+Although the visual system produces vivid represen­
+tations of our visual world, as described in preceding 
+chapters, a visual image is not like an instantaneous 
+photographic record but is dynamically constructed 

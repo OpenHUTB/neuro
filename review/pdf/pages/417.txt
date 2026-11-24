@@ -1,0 +1,77 @@
+372    Part III / Synaptic Transmission
+B
+200 µm
+4  GAD65–GFP
+5  GABA
+I
+I
+II–III
+II–III
+IV
+IV
+1  GAD65–GFP
+2  GAD65
+3  Overlay
+6  Overlay
+Cortical 
+layer
+A
+2  GAD
+1  GAT-1
+Figure 16–3  Techniques for visualizing chemical 
+messengers.
+A. A light-microscope section of the hippocampus of a rat. 
+1. In situ hybridization using a probe for the mRNA encod­
+ing GAT-1, a GABA transporter. The probe was end-labeled 
+with α-35S-dATP and visualized by clusters of silver grains 
+in the overlying autoradiographic photographic emulsion. 
+2. In situ hybridization of the mRNA for glutamic acid 
+decarboxylase (GAD), the specific biosynthetic enzyme 
+for GABA, was carried out with an oligonucleotide probe 
+linked to the enzyme alkaline phosphatase. The GAD 
+probe was visualized by accumulation of colored alkaline 
+phosphatase reaction product in the cytoplasm. Neurons 
+expressing both GAT-1 and GAD transcripts were labeled 
+by silver grains and the phosphatase reaction, respec­
+tively, and are indicated by circles enclosing cells bodies 
+that contain both labels. (Used with permission of Sarah 
+Augood.)
+B. Images of neocortex from a GAD65-GFP transgenic 
+mouse in which green fluorescent protein (GFP) is 
+expressed under the control of the GAD65 promotor. GFP 
+is co-localized with GAD65 (1–3) and GABA (4–6) (both 
+detected by indirect immunofluorescence) in neurons in 
+the different layers. Most of the GFP-positive neurons 
+are immunopositive for GAD65 and GABA (arrows show 
+selected examples). Scale bar = 100 μm. (Adapted, with 
+permission, from López-Bendito et al. 2004. Copyright © 
+2004 Oxford University Press.)
+Powerful histochemical techniques are available for 
+detecting both small-molecule transmitter substances 
+and neuroactive peptides in histological sections of 
+nervous tissue.
+Catecholamines and serotonin, when reacted with 
+formaldehyde vapor, form fluorescent derivatives. In an 
+early example of transmitter histochemistry, the Swedish 
+neuroanatomists Bengt Falck and Nils Hillarp found 
+that the reaction can be used to locate transmitters with 
+fluorescence microscopy under properly controlled 
+conditions.
+Because individual vesicles are too small to be 
+resolved by the light microscope, the exact position of 
+the vesicles containing the transmitter was inferred by 
+comparing the fluorescence under the light microscope 
+with the position of vesicles under the electron micro­
+scope. A number of fluorescent false transmitters, par­
+ticularly those that mimic catecholamines, are substrates 
+for plasma membrane and/or vesicular transporters, 
+enabling their use to label vesicles and assess their turn­
+over in living tissue. In addition, a variety of genetically 
+expressed neurotransmitter reporters based on green 
+fluorescent protein can be used to detect extracellular 
+levels of neurotransmitters.
+Histochemical analysis can be extended to the ultra­
+structure of neurons under special conditions. Fixation 
+of nervous tissue in the presence of potassium perman­
+ganate, chromate, or silver salts, or the dopamine analog 
+Box 16–2  Detection of Chemical Messengers and Their Processing Enzymes Within Neurons

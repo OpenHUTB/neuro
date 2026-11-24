@@ -1,0 +1,96 @@
+Chapter 36 / Posture    889
+Figure 36–4  Automatic postural 
+responses have stereotypical direc­
+tional characteristics. (Adapted from 
+Macpherson 1988.)
+A. The gluteus medius muscle in 
+the cat, a hip extensor and abductor, 
+responds to a range of directions of 
+motion in the horizontal plane. The elec­
+tromyographic (EMG) records shown 
+here are from a cat standing on a plat­
+form that was moved in the horizontal 
+plane in each of 16 evenly spaced 
+directions. The gluteus medius muscle 
+of the left hind limb was activated by 
+motion in several directions (pink) and 
+inhibited in the remaining directions 
+(gray). The dashed vertical lines indi­
+cate the onset of platform accelera­
+tion. In the center is a polar plot of the 
+amplitude of EMG activity versus the 
+direction of motion during the auto­
+matic postural response; it represents a 
+directional tuning curve for the muscle. 
+EMG amplitude was computed from 
+the area under the curve during the 
+first 80 ms of the response.
+B. Every muscle has a characteristic 
+directional tuning curve that differs 
+from that of other muscles, even if they 
+have similar actions. The middle biceps 
+femoris and cranial semimembranosus, 
+for example, are both extensors of 
+the hip.
+A  Directional tuning of postural responses for a single muscle
+B  Each muscle has unique directional tuning
+Right
+Anterior
+Left
+Posterior
+500 ms
+100 µV
+Cranial
+semimembranosus
+Extensors
+Iliopsoas
+Flexors
+Anterior
+sartorius
+Vastus
+lateralis
+Middle
+biceps
+femoris
+Anterior
+Left
+Posterior
+Gluteus medius
+Because postural responses are influenced by 
+recent experience, they adapt only gradually to new 
+biomechanical conditions. When forward sway is 
+induced by backward motion of a platform on which 
+a subject is standing, the posterior muscles of the 
+ankle, knee, and hip are activated in sequence beginning 
+90 ms after the platform starts moving. This postural 
+response, the ankle strategy, restores balance primarily 
+by rotating the body about the ankle joints. However, 
+when forward sway is induced by backward motion of 
+a narrow beam, it is impossible to use surface torque 
+alone to recover equilibrium and the anterior mus­
+cles of the hip and trunk are activated. This postural 
+response, the hip strategy, restores the body’s center of 
+mass by bending forward at the hip joints and counter-
+rotating at the ankles (Figure 36–6B).
+When a subject moves from standing on a wide 
+platform to a narrow beam, she or he persists in using 
+the ankle strategy in the first few trials. This strategy 
+does not work when standing on the beam, and the 
+subject falls. Over several trials, the subject will gradu­
+ally switch to using the hip strategy. Similarly, moving 
+from the beam back to the platform requires several 
+trials to adapt the postural response back to the ankle 
+strategy (Figure 36–6C).
+Although sensory stimulation changes immediately 
+after subjects move from the beam to the floor, the pos­
+tural response adjusts gradually as it is tuned for opti­
+mal behavior by trial and error. If postural responses 
+were simple reflexes, they would change immediately 
+upon a change in sensory drive. Trial-to-trial changes in 
+postural behavior generally occur at the subconscious 
+level (implicit learning) and involve updating of the 
+body schema and internal model of the world within 
+the right parietal cortex. This body schema is dynamic, 
+as it is constantly updated based on experience.
+Postural responses not only improve with practice, 
+but the improvements are retained, a sign of motor 

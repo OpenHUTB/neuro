@@ -1,0 +1,66 @@
+282    Part III / Synaptic Transmission
+Neuroligin
+GKAP
+Homer
+Shank
+AMPA 
+receptor
+NMDA 
+receptor
+Metabotropic
+glutamate 
+receptor
+PSD-95
+AMPA receptors
+NMDA receptors
+PSD-95
+A  Puriﬁed postsynaptic densities
+C  Molecular organization of synapse at dendritic spine
+B  Distribution of receptors
+TARP
+Figure 13–7  The postsynaptic cell membrane is organized 
+into a macromolecular complex at excitatory synapses.  Pro­
+teins containing PDZ domains help organize the distribution of 
+AMPA and NMDA glutamate receptors at the postsynaptic den­
+sity. (Reproduced, with permission, from Sheng and Hoogenrad 
+2007. Micrographs provided by Thomas S. Reese and Xiaobing 
+Chen; National Institutes of Health, USA.)
+A. Electron microscope images of biochemically purified 
+post-synaptic densities, showing organization of the protein 
+network. The membrane lipid bilayer is no longer present. Left: 
+View of postsynaptic density from what would normally be 
+the outside of the cell. This image consists of the extracellular 
+domains of various receptors and membrane proteins. Right: 
+View of a postsynaptic density from what would normally be 
+the cytoplasmic side of the membrane. White dots show 
+immunolabeled guanylate kinase anchoring protein, an impor­
+tant component of the postsynaptic density.
+B. The distribution of NMDA receptors, AMPA receptors, and 
+PSD-95, a prominent postsynaptic density protein, at a synapse.
+C. The network of receptors and their interacting proteins in 
+the postsynaptic density. PSD-95 contains three PDZ domains 
+at its amino terminus and two other protein-interacting motifs 
+at its carboxyl terminus, an SH3 domain and guanylate kinase 
+(GK) domain. Certain PDZ domains of PSD-95 bind to the car­
+boxyl terminus of the GluN2 subunit of the NMDA receptor. 
+PSD-95 does not directly interact with AMPA receptors but 
+binds to the carboxyl terminus of the TARP family of membrane 
+proteins, which interact with the AMPA receptors as auxiliary 
+subunits. PSD-95 also acts as a scaffold for various cytoplasmic 
+proteins by binding to GK-associated protein (GKAP), which 
+interacts with Shank, a large protein that associates into a 
+meshwork linking the various components of the postsynaptic 
+density. PSD-95 also interacts with the cytoplasmic region of 
+neuroligin. The metabotropic glutamate receptor is localized on 
+the periphery of the synapse where it interacts with the protein 
+Homer, which in turn binds to Shank.
+Although PSD-95 does not directly bind to AMPA 
+receptors, it does interact with the TARP subunits. The 
+proper localization of AMPA receptors in the postsyn­
+aptic membrane depends on the interaction between 
+the carboxy terminus of the TARP subunit and PSD-95. 
+AMPA receptors also bind to a distinct PDZ domain 
+protein called GRIP, and metabotropic glutamate 
+receptors interact with yet another PDZ domain pro­
+tein called Homer. In addition to interacting with 
+receptors, proteins with PDZ domains interact with 

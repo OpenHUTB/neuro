@@ -1,0 +1,129 @@
+1536    Part IX / Diseases of the Nervous System
+X
+6
+5
+4
+3
+2
+1
+Y
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+11
+10
+9
+8
+7
+12
+CHD8
+SCN2A
+NRXN1
+DYRK1A
+CHD2
+KDM5B
+ADNP
+POGZ
+TBR1
+DSCAM
+TRIP12
+SETD5
+ASH1L
+CUL3
+NCKAP1
+RANBP17
+KDM6B
+ILF2
+DNMT3A
+WDFY3
+SPAST
+KAT2B
+MYT1L
+SLC6A1
+ZNF559
+BCL11A
+FOXP1
+GABRB3
+MIB1
+P2RX5
+TRIO
+ETFB
+NINL
+INTS6
+USP45
+CAPN12
+DIP2A
+NAA15
+APH1A
+IRF2BPL
+NLGN3
+MBD5
+PTK7
+ERBB2IP
+NF1
+TSC2
+KMT2C
+ARID1B
+SYNGAP1
+ANK2
+SHANK3
+TNRC6B
+KATNAL2
+SUV420H1
+SHANK2
+GRIN2B
+PTEN
+TCF7L2
+WAC
+GIGYF1
+PHF2
+MFRP
+KMT2E
+CTTNBP2
+OR52M1
+AKAP9
+ACHE
+TSC1
+FMR1
+MECP2
+1q21.1
+2p16.3
+22q13.33
+3q29
+15q11.2-13
+16p11.2
+22q11.2
+7q11.23
+Figure 62–8  Multiple genes and copy number variations that 
+have been strongly associated with idiopathic risk for autism 
+spectrum disorders (ASDs).  The figure identifies 71 genes and 
+copy number variations (CNVs) associated with risk for ASDs 
+based predominantly on the recurrence of de novo mutations. 
+Abbreviations in blue shading denote genes with a false discov­
+ery rate (FDR) less than 0.01; abbreviations in yellow shading 
+denote an FDR between 0.01 and 0.05; and abbreviations with 
+no shading denote an FDR greater than 0.05 and less than 0.1. 
+Green bars identify CNVs with an FDR less than 0.05. Data from 
+Sanders et al. 2015. Statistical analysis was performed using the 
+methods described in Sanders et al. 2015. Five additional genes 
+with names underlined cause the syndromic forms of ASD 
+discussed in the chapter text. Gene identification in ASD is con­
+tinuing at a rapid pace.  Up-to-date lists of associated genes and 
+genomic regions can be found at https://gene.sfari.org.
+absolute increase in risk with age is small, this observa­
+tion nonetheless provides a conceptual framework for 
+understanding secular increases in ASD prevalence. It 
+also sets the stage for further studies of the impact of 
+environmental factors in increasing de novo mutations 
+and thereby potentially increasing the true incidence 
+of clinical ASD cases.
+The relationship of de novo large-effect mutations 
+to intellectual disability has been the subject of consid­
+erable discussion, with some contending that de novo 

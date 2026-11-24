@@ -1,0 +1,109 @@
+Chapter 21 / The Constructive Nature of Visual Processing    505
+Figure 21–7  Visual pathways in the cerebral cortex.
+A. Functional magnetic resonance imaging shows areas of 
+the human cerebral cortex involved in visual processing. The 
+top row shows areas on the gyri and sulci of a normal view 
+of a brain; the middle row shows “inflated” views of the 
+brain following a computational process that simulates inflat­
+ing the brain like a balloon so as to stretch out the “wrinkles” 
+of gyri and sulci into a smooth surface while minimizing local 
+distortions. Light and dark gray regions identify gyri and sulci, 
+respectively; the bottom row shows a two-dimensional repre­
+sentation of the occipital lobe (left) and a representation with 
+less distortion by making a cut along the calcarine fissure. 
+Different approaches are required for demarcating different 
+functional areas. Retinotopic areas, by definition, contain con­
+tinuous maps of visual space and are identified using stimuli 
+such as rotating spirals or expanding circles that sweep through 
+visual space. Maps in adjacent cortical areas run in opposite 
+directions on the cortical surface and meet along boundaries 
+of local mirror reversals. These mirror reversals can be used 
+to identify area boundaries and thus demarcate each area. 
+These retinotopic areas, including early visual areas V1, V2, 
+and V3, and areas V3A, V3B, V6, hV4, VO1, LO1, LO2, and V5/
+MT, share boundaries in pairs; these boundaries converge (at 
+the representation of the fovea) at the occipital pole. A differ­
+ent approach, identifying loci of attention, is used to map areas 
+IPS1 and IPS2. Yet further sets of approaches or responsive­
+ness to specific attributes or classes of objects (such as faces) 
+are used for less strictly retinotopic areas. Functional specificity 
+has been demonstrated for a number of visual areas: VO1 is 
+implicated in color processing, the lateral occipital complex 
+(LO2, pLOC) codes object shape, fusiform face area (FFA) 
+codes faces, the parahippocampal place area (PPA) responds 
+more strongly to places than to objects, the extrastriate body 
+area (EBA) responds more strongly to body parts than objects, 
+and V5/MT is involved in motion processing. Areas in the intra­
+parietal sulcus (IPS1 and IPS2) are involved in control of spatial 
+attention and saccadic eye movements. (Images courtesy of V. 
+Piech, reproduced with permission.)
+B. In the macaque monkey, V1 is located on the surface of 
+the occipital lobe and sends axons in two pathways. A dorsal 
+pathway courses through a number of areas in the parietal 
+lobe and into the frontal lobe and mediates attentional control 
+and visually guided movements. A ventral pathway projects 
+through V4 into areas of the inferior temporal cortex and medi­
+ates object recognition. In addition to feedforward pathways 
+extending from primary visual cortex into the temporal, pari­
+etal, and frontal lobes (blue arrows), reciprocal or feedback 
+pathways run in the opposite direction (red arrows). Feed­
+forward and feedback can operate directly, between cortical 
+areas, or indirectly, via the thalamus, in particular the pulvinar, 
+which acts as a relay between cortical areas. The subcortical 
+pathways involved include thalamic nuclei—the lateral genicu­
+late nucleus (LGN), pulvinar nucleus (PL), and mediodorsal 
+nucleus (MD)—and the superior colliculus (SC). (Abbreviations: 
+AIP, anterior intraparietal area; FEF, frontal eye field; IT, infe­
+rior temporal cortex; LIP, lateral intraparietal area; MIP, medial 
+intraparietal area; MT, middle temporal area; PF, prefrontal 
+cortex; PMd, dorsal premotor cortex; PMv, ventral premotor 
+cortex; TEO, posterior division of area IT; V1, primary visual 
+cortex, Brodmann’s area 17; V2, secondary visual area, 
+Brodmann’s area 18; V3, V4, third and fourth visual areas; VIP, 
+ventral intraparietal area.)
+such functional properties have revealed that the vis­
+ual areas are organized in two hierarchical pathways, 
+a ventral pathway involved in object recognition and 
+a dorsal pathway dedicated to the use of visual infor­
+mation for guiding movements. The ventral or object-
+recognition pathway extends from the primary visual 
+cortex to the temporal lobe; it is described in detail in 
+Chapter 24. The dorsal or movement-guidance path­
+way connects the primary visual cortex with the pari­
+etal lobe and then with the frontal lobes.
+The pathways are interconnected so that informa­
+tion is shared. For example, movement information 
+in the dorsal pathway can contribute to object rec­
+ognition through kinematic cues. Information about 
+movements in space derived from areas in the dorsal 
+pathway is therefore important for the perception of 
+object shape and is fed into the ventral pathway.
+All connections between cortical areas are 
+reciprocal—each area sends information back to the 
+areas from which it receives input. These feedback 
+connections provide information about cognitive func­
+tions, including spatial attention, stimulus expecta­
+tion, and emotional content, to earlier levels of visual 
+processing. The pulvinar in the thalamus serves as a 
+relay between cortical areas (see Figure 21–7B).
+The dorsal pathway courses through the parietal 
+cortex, a region that uses visual information to direct the 
+movement of the eyes and limbs, that is, for visuomotor 
+integration. The lateral intraparietal area, named for its 
+location in the intraparietal sulcus, is involved in repre­
+senting points in space that are the targets of eye move­
+ments or reaching. Patients with lesions of parietal areas 
+fail to attend to objects on one side of the body, a syndrome 
+called unilateral neglect (see Figure 59–1 in Chapter 59).
+The ventral pathway extends into the temporal 
+lobe. The inferior temporal cortex stores information 
+about the shapes and identities of objects; one portion 
+represents faces, for damage to that region results in 
+the inability to recognize faces (prosopagnosia).
+The dorsal and ventral pathways each comprise a 
+hierarchical series of areas that can be delineated by 
+several criteria. First, at many relays, the array of inputs 
+forms a map of the visual hemifield. The boundaries of 
+these maps can be used to demarcate the boundaries of 
+visual areas. This is particularly useful at early levels 
+of the pathway where the receptive fields of neurons 

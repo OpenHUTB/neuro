@@ -1,0 +1,121 @@
+392    Part IV / Perception
+receptor specificity. We see particular colors, for exam­
+ple, because we have receptors that are selectively sen­
+sitive to photons with specific ranges of wavelengths, 
+and we smell particular odors because we have recep­
+tors that bind specific odorant molecules.
+In all sensory systems, each receptor encodes the 
+type of energy applied to its receptive field, the local 
+stimulus magnitude, and how it changes with time. For 
+example, photoreceptors in the retina encode the hue, 
+brightness, and duration of light striking the retina from 
+a specific location in the visual field. Hair cell receptors 
+in the cochlea encode the tonal frequency, loudness, and 
+duration of sound-pressure waves hitting the ear. The 
+neural representation of an object, sound, or scene is 
+therefore composed of a mosaic of individual receptors 
+that collectively signal its size, contours, texture, tempo­
+ral frequency, color, and temperature.
+The arrangement of receptors in the sense organ 
+allows further specialization of function within each sen­
+sory system. Mammalian sensory receptors are classified 
+as mechanoreceptors, chemoreceptors, photoreceptors, 
+or thermoreceptors (Table 17–1). Mechanoreceptors and 
+Table 17–1  Classification of Sensory Receptors
+Sensory system
+Modality
+Stimulus
+Receptor class
+Receptor cells
+Visual
+Vision
+Light (photons)
+Photoreceptor
+Rods and cones
+Auditory
+Hearing
+Sound (pressure waves) Mechanoreceptor
+Hair cells in cochlea
+Vestibular
+Head motion
+Gravity, acceleration, 
+and head motion
+Mechanoreceptor
+Hair cells in vestibular labyrinths
+Somatosensory
+ 
+ 
+ 
+Cranial and dorsal root ganglion 
+cells with receptors in:
+ 
+Touch
+Skin deformation and 
+motion
+Mechanoreceptor
+Skin
+ 
+Proprioception
+Muscle length, muscle 
+force, and joint angle
+Mechanoreceptor
+Muscle spindles, Golgi tendon 
+organs, and joint capsules
+ 
+Pain
+Noxious stimuli (ther­
+mal, mechanical, and 
+chemical stimuli)
+Thermoreceptor, 
+mechanoreceptor, and 
+chemoreceptor
+All tissues except central nervous 
+system
+ 
+Itch
+Histamine, pruritogens Chemoreceptor
+Skin
+ 
+Visceral (not 
+pain)
+Wide range (thermal, 
+mechanical, and chemi­
+cal stimuli)
+Thermoreceptor, 
+mechanoreceptor, and 
+chemoreceptor
+Cardiovascular, gastrointestinal 
+tract, urinary bladder, and lungs
+Gustatory
+Taste
+Chemicals
+Chemoreceptor
+Taste buds, intraoral thermal, and 
+chemoreceptors
+Olfactory
+Smell
+Odorants
+Chemoreceptor
+Olfactory sensory neurons
+chemoreceptors are the most widespread and the most 
+varied in form and function.
+Four different kinds of mechanoreceptors that sense 
+skin deformation, motion, stretch, and vibration are 
+responsible for the sense of touch in the human hand 
+and elsewhere (Chapters 18 and 19). Muscles contain 
+three kinds of mechanoreceptors that signal muscle 
+length, velocity, and force, whereas other mechanore­
+ceptors in the joint capsule signal joint angle (Chapter 31). 
+Hearing is based on two kinds of mechanoreceptors, 
+inner and outer hair cells, that transduce motion of the 
+basilar membrane in the inner ear (Chapter 26). Other 
+hair cells in the vestibular labyrinth sense motion and 
+acceleration of the fluids of the inner ear to signal 
+head motion and orientation (Chapter 27). Visceral 
+mechanoreceptors detect the distension of internal 
+organs such as the bowel and bladder. Osmoreceptors 
+in the brain, which sense the state of hydration, are 
+activated when a cell swells. Certain mechanorecep­
+tors report extreme distortion that threatens to dam­
+age tissue; their signals reach pain centers in the brain 
+(Chapter 20).

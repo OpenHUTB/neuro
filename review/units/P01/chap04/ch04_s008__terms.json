@@ -1,0 +1,40 @@
+{"schema_version":"1.0","unit_id":"ch04_s008","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":672,"line_end":672,"original":"由不同的大脑区域调节","replacement":"由不同的大脑区域介导",
+   "category":"term","severity":"major","rationale":"英文为 mediated by different brain regions，本节标题（第669行）与第691行均把 mediate 译为“介导”，本章共 11 处用“介导”，仅此处译作“调节”，而“调节”在本章另有 modulate/regulate 之义，易造成机制混淆。","confidence":0.88,"basis":"第669行标题“由……结构所介导”、第691行“它所介导的功能”；本章第106、131、400、557行均作“介导”"},
+  {"id":"g002","line_start":676,"line_end":676,"original":"或更准确地说是海马体结构","replacement":"或更准确地说是海马区",
+   "category":"term","severity":"major","rationale":"括号内原文用同一译名自我解释（“海马体结构（或更准确地说是海马体结构）”），显系把 hippocampal formation 与其上位/并列概念 hippocampal region 译成同一词；按英文体例此处应为“海马区”，方与后文“包含多个皮层区域”相合。","confidence":0.78,"basis":"术语表 hippocampal formation → 海马体结构（preface 第3076行）；英文摘录第65行 The Hippocampal Formation；本章第737行“每个海马区域”"},
+  {"id":"g003","line_start":677,"line_end":677,"original":"双侧颞叶手术","replacement":"双侧颞叶切除术",
+   "category":"term","severity":"minor","rationale":"莫莱森病例的经典表述为双侧颞叶（内侧颞叶）切除术，lobectomy 应译“切除术”；“手术”过于宽泛，无法体现该术语所指的脑组织切除。","confidence":0.66,"basis":"inferred：H.M. 病例通称 bilateral temporal lobectomy；preface 第1697行 decerebration → 大脑切除术（-ectomy → 切除术）"},
+  {"id":"g004","line_start":677,"line_end":677,"original":"危及生命的癫痫症","replacement":"危及生命的癫痫",
+   "category":"term","severity":"minor","rationale":"epilepsy 的规范译名为“癫痫”，“癫痫症”为叠架式非规范变体；术语表统一用“癫痫”。","confidence":0.86,"basis":"preface 第119行 absence epilepsy → 失神性癫痫、第663行 frontal lobe epilepsy → 额叶癫痫"},
+  {"id":"g005","line_start":678,"line_end":678,"original":"海马体连同嗅觉皮层","replacement":"海马体结构连同嗅觉皮层",
+   "category":"term","severity":"minor","rationale":"同句所述“3 层皮层结构（原皮层）”即 hippocampal formation 与嗅觉皮层之合称，小节内其余 3 处均作“海马体结构”，此处单用“海马体”属同一指称的译名不统一。","confidence":0.62,"basis":"术语表 hippocampal formation → 海马体结构（preface 第3076行）；本篇第676、690、693、694行"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"外显记忆","en":"explicit memory","source":"glossary","line_start":673},
+  {"kind":"concept","zh":"恐惧记忆","en":"fear memory","source":"inferred","line_start":672},
+  {"kind":"concept","zh":"海马体结构","en":"hippocampal formation","source":"glossary","line_start":676},
+  {"kind":"concept","zh":"海马区","en":"hippocampal region","source":"inferred","line_start":676},
+  {"kind":"concept","zh":"内侧颞叶记忆系统","en":"medial temporal lobe memory system","source":"inferred","line_start":676},
+  {"kind":"concept","zh":"亨利·莫莱森","en":"Henry Molaison (H.M.)","source":"glossary","line_start":677},
+  {"kind":"concept","zh":"癫痫","en":"epilepsy","source":"glossary","line_start":677},
+  {"kind":"concept","zh":"新皮层","en":"neocortex","source":"inferred","line_start":678},
+  {"kind":"concept","zh":"原皮层","en":"allocortex","source":"inferred","line_start":678},
+  {"kind":"concept","zh":"嗅觉皮层","en":"olfactory cortex","source":"glossary","line_start":678},
+  {"kind":"concept","zh":"梨状皮层","en":"piriform cortex","source":"glossary","line_start":678},
+  {"kind":"concept","zh":"尼氏法","en":"Nissl method","source":"inferred","line_start":684},
+  {"kind":"concept","zh":"嗅球","en":"olfactory bulb","source":"inferred","line_start":691},
+  {"kind":"concept","zh":"空间表征","en":"spatial representation","source":"inferred","line_start":695},
+  {"kind":"style","zh":"专有名词用 \\textit 包裹","en":"proper nouns in italics","source":"inferred","line_start":677}
+ ],
+ "conflicts":[
+  {"en":"mediate","variants":["介导","调节"],"proposed_canonical":"介导","basis":"本章 11 处用“介导”（含本节标题），第672行独用“调节”；“调节”应留给 modulate/regulate"},
+  {"en":"hippocampal formation / hippocampal region","variants":["海马体结构","海马体结构（同词自我解释）"],"proposed_canonical":"海马体结构 / 海马区","basis":"术语表 hippocampal formation → 海马体结构；formation 与 region 为上下位不同概念，须分译"},
+  {"en":"hippocampus","variants":["海马体","海马体结构"],"proposed_canonical":"海马体结构（指 formation 时）","basis":"第678行单用“海马体”，其余 4 处作“海马体结构”；术语表统一为“海马体结构”"},
+  {"en":"allocortex","variants":["原皮层"],"proposed_canonical":"异生皮层","basis":"中文神经解剖学惯例：isocortex 同生皮层、allocortex 异生皮层，而“原皮层”多对应 archicortex（古皮层），易与三层结构概念混淆；全书仅此 1 处，未擅改，建议全书层面复核"},
+  {"en":"epilepsy","variants":["癫痫","癫痫症"],"proposed_canonical":"癫痫","basis":"术语表及全书均用“癫痫”，无“癫痫症”用例"},
+  {"en":"sensory","variants":["感觉","感官"],"proposed_canonical":"感觉","basis":"chap04_s002 已定 sensory information → 感觉信息；第692行仍作“感官知觉”，属全书性遗留，本小节不擅改"},
+  {"en":"proper-noun italics","variants":["\\textit{海马体结构}","海马体结构"],"proposed_canonical":"解剖结构名不加 \\textit","basis":"README 规定 \\textit 仅用于专有名词；图注第684行给“海马体结构”加斜体、正文未加，前后不一致"}
+ ],
+ "notes":"本小节英文原文摘录仅含章级标题（第61–62行 Memory is a Complex Behavior Mediated by Structures Distinct From Those That Carry Out Sensation or Movement），正文段落未收，故海马区、原皮层、颞叶切除术等按术语表与学科惯例判定并标 inferred。第676行“称为海马体结构（或更准确地说是海马体结构……）”为明显重复误译（patch g002）。第692行“感官知觉”与 README/前序小节“感觉”体例不符，因涉全书统一，仅列入 conflicts。图注第684–685行“染色人的海马体结构的冠状切片”缺“的”导致定语不通，属语法问题，留给语法 agent。"}

@@ -1,0 +1,344 @@
+{
+ "unit_id": "ch00_g085",
+ "entries": [
+  {
+   "en": "vesicular soluble N-ethylmaleimide–sensitive factor attachment protein receptors (v-SNAREs)",
+   "zh": "囊泡可溶性N-乙基马来酰亚胺敏感因子附着受体",
+   "abbrev": [
+    "v-SNAREs"
+   ],
+   "source_line": 7680
+  },
+  {
+   "en": "soluble N-ethylmaleimide-sensitive factor attachment receptors (SNAREs)",
+   "zh": "可溶性N-乙基马来酰亚胺敏感因子附着受体",
+   "abbrev": [
+    "SNAREs"
+   ],
+   "source_line": 6657
+  },
+  {
+   "en": "targetmembrane SNAREs (t-SNAREs)",
+   "zh": "靶膜可溶性N-乙基马来酰亚胺敏感因子附着受体",
+   "abbrev": [
+    "t-SNAREs"
+   ],
+   "source_line": 7058
+  },
+  {
+   "en": "vesicular ACh transporter (VAChT)",
+   "zh": "囊泡乙酰胆碱转运蛋白",
+   "abbrev": [
+    "VAChT"
+   ],
+   "source_line": 7665
+  },
+  {
+   "en": "vesicular glutamate transporter (V-GluT, VGlut)",
+   "zh": "囊泡谷氨酸转运蛋白",
+   "abbrev": [
+    "V-GluT, VGlut"
+   ],
+   "source_line": 7671
+  },
+  {
+   "en": "vesicular glutamate transporter 2 (VGLUT2)",
+   "zh": "囊泡谷氨酸转运蛋白2型",
+   "abbrev": [
+    "VGLUT2"
+   ],
+   "source_line": 7674
+  },
+  {
+   "en": "Vesicular GABA Transporter (VGAT)",
+   "zh": "囊泡-氨基丁酸转运体",
+   "abbrev": [
+    "VGAT"
+   ],
+   "source_line": 7668
+  },
+  {
+   "en": "vertical limb of the diagonal band (DBv)",
+   "zh": "斜角带垂直支",
+   "abbrev": [
+    "DBv"
+   ],
+   "source_line": 7659
+  },
+  {
+   "en": "vesicular monoamine transporter (VMAT2)",
+   "zh": "囊泡单胺转运蛋白",
+   "abbrev": [
+    "VMAT2"
+   ],
+   "source_line": 7677
+  },
+  {
+   "en": "GABA transporter (GAT)",
+   "zh": "-氨基丁酸转运蛋白",
+   "abbrev": [
+    "GAT"
+   ],
+   "source_line": 2589
+  },
+  {
+   "en": "Victoria Abraira",
+   "zh": "维多利亚阿布雷拉",
+   "abbrev": [],
+   "source_line": 7698
+  },
+  {
+   "en": "visual posterior sylvian area (VPS)",
+   "zh": "视后外侧裂",
+   "abbrev": [
+    "VPS"
+   ],
+   "source_line": 7728
+  },
+  {
+   "en": "vestibular caloric test",
+   "zh": "前庭冷热试验",
+   "abbrev": [],
+   "source_line": 7683
+  },
+  {
+   "en": "vestibulo-ocular reflexes (VOR)",
+   "zh": "前庭-眼动反射",
+   "abbrev": [
+    "VOR"
+   ],
+   "source_line": 7692
+  },
+  {
+   "en": "Viktor Gurfinkel",
+   "zh": "维克多古芬克尔",
+   "abbrev": [],
+   "source_line": 7704
+  },
+  {
+   "en": "visual receptive field (vRF)",
+   "zh": "视觉感受野",
+   "abbrev": [
+    "vRF"
+   ],
+   "source_line": 7731
+  },
+  {
+   "en": "visuomovement neuron",
+   "zh": "视觉运动神经元",
+   "abbrev": [],
+   "source_line": 7734
+  },
+  {
+   "en": "glutamate transporter (GLT)",
+   "zh": "谷氨酸转运体",
+   "abbrev": [
+    "GLT"
+   ],
+   "source_line": 2777
+  },
+  {
+   "en": "N-ethylmaleimide-sensitive fusion protein (NSF)",
+   "zh": "N-乙基顺丁烯二酰亚胺敏感性的融合蛋白",
+   "abbrev": [
+    "NSF"
+   ],
+   "source_line": 4880
+  },
+  {
+   "en": "vestibulospinal tracts (VST)",
+   "zh": "前庭脊髓束",
+   "abbrev": [
+    "VST"
+   ],
+   "source_line": 7689
+  },
+  {
+   "en": "Victor Horsley",
+   "zh": "维克多霍斯利",
+   "abbrev": [],
+   "source_line": 7695
+  },
+  {
+   "en": "visuotopic map",
+   "zh": "视觉拓扑映射",
+   "abbrev": [],
+   "source_line": 7737
+  },
+  {
+   "en": "choline transporter (CHT)",
+   "zh": "胆碱转运蛋白",
+   "abbrev": [
+    "CHT"
+   ],
+   "source_line": 1235
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "glycine transporter (GLYT2)",
+   "zh": "甘氨酸转运蛋白",
+   "abbrev": [
+    "GLYT2"
+   ],
+   "source_line": 2783
+  },
+  {
+   "en": "horizontal limb of the diagonal band (DBh)",
+   "zh": "斜角带水平支",
+   "abbrev": [
+    "DBh"
+   ],
+   "source_line": 3115
+  },
+  {
+   "en": "lateral vestibulospinal tracts (LVST)",
+   "zh": "外前庭脊髓束",
+   "abbrev": [
+    "LVST"
+   ],
+   "source_line": 3843
+  },
+  {
+   "en": "medial vestibulospinal tracts (MVST)",
+   "zh": "内前庭脊髓束",
+   "abbrev": [
+    "MVST"
+   ],
+   "source_line": 4265
+  },
+  {
+   "en": "viewpoint invariance",
+   "zh": "视角不变性",
+   "abbrev": [],
+   "source_line": 7701
+  },
+  {
+   "en": "Viktor Hamburger",
+   "zh": "维克多汉堡",
+   "abbrev": [],
+   "source_line": 7707
+  },
+  {
+   "en": "volitional movement",
+   "zh": "意向性运动",
+   "abbrev": [],
+   "source_line": 7740
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "dopamine transporter (DAT)",
+   "zh": "多巴胺转运蛋白",
+   "abbrev": [
+    "DAT"
+   ],
+   "source_line": 1854
+  },
+  {
+   "en": "gutamate/apartate tansporter (GLAST)",
+   "zh": "谷氨酸/天冬氨酸转运体",
+   "abbrev": [
+    "GLAST"
+   ],
+   "source_line": 2910
+  },
+  {
+   "en": "motor neuron pool",
+   "zh": "运动神经元池",
+   "abbrev": [],
+   "source_line": 4499
+  },
+  {
+   "en": "serotonin transporter",
+   "zh": "5-羟色胺转运蛋白",
+   "abbrev": [],
+   "source_line": 6495
+  },
+  {
+   "en": "survival motor neuron (SMN)",
+   "zh": "运动神经元生存",
+   "abbrev": [
+    "SMN"
+   ],
+   "source_line": 6977
+  },
+  {
+   "en": "version movement",
+   "zh": "同向运动",
+   "abbrev": [],
+   "source_line": 7656
+  },
+  {
+   "en": "vertical meridian",
+   "zh": "垂直经线",
+   "abbrev": [],
+   "source_line": 7662
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

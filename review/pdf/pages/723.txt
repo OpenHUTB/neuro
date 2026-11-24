@@ -1,0 +1,146 @@
+Auditory
+cortex
+f0
+0
+50
+100
+–4
+–2
+0
+2
+4
+6
+Baseline
+Frequency
+shifted
+Ampliﬁed
+0
+6
+12
+18
+24
+30
+36
+0
+–0.8
+0.8
+1.6
+2.4
+Firing rate (spikes/s)
+Firing rate (spikes s–1)
+Time relative to vocal onset (s)
+Time relative to vocal onset (s)
+3.2
+Vocal onset
+Speech onset
+Pitch
+shift
+Vocal onset
+B
+A
+Pitch
+shift
+Produced
+Heard
+1
+3
+4
+2
+Auditory
+cortex
+1
+2
+200
+100
+–100
+–200
+–300
+0
+0.4 0.6 0.8 1.0
+–0.4 –0.2
+0
+0.2
+Pitch change (cents)
+Time (s)
+0
+1
+2
+3
+4
+5
+−0.2
+0
+0.4
+0.2
+0
+Z
+0
+1
+2
+3
+4
+5
+Z
+0.5
+1
+Time (s)
+Time (s)
+0
+1
+2
+3
+4
+5
+Z
+0
+1
+2
+3
+4
+5
+Z
+Figure 28–15  Vocal feedback processing in auditory cortex.
+A. Examples of vocalization-induced suppression and sensitiv­
+ity to pitch perturbation in human cerebral cortex. 1. A subject’s 
+vocalizations (red arrow) went through a digital signal proces­
+sor that shifted pitch and delivered the distorted auditory feed­
+back (blue arrow) to the subject’s earphones. 2. Pitch track of 
+an example trial shows the pitch recorded by the microphone 
+(produced) and the pitch delivered to the earphones (heard). 
+Shaded region indicates the time interval when the signal 
+processor shifted the pitch by −200 cents (1 cent = 1/1200 
+octave). 3. The locations of electrodes that recorded from two 
+sites in the auditory cortex on the surface of the superior tem­
+poral gyrus. 4. The Z variable represents the power in the 50 to 
+150 Hz (high-γ) range of cortical activity, which has been shown 
+to correlate well with neuronal spiking activity. It was extracted 
+from the signals recorded at each electrode in the speaking 
+(red) and listening (blue) conditions. Vertical lines in the left 
+column of plots indicate vocalization onset, and shaded regions 
+in the right column of plots indicate the onset and offset of per­
+turbation. The response of a subject’s auditory cortex to his or 
+her own self-produced vocalization is generally smaller than the 
+response seen when the subject passively listens to playback 
+of the same vocalization (left column). The response of auditory 
+cortex to the perturbation during active phonation (speaking) 
+is enhanced (right column). (Adapted, with permission, from 
+Houde and Chang, 2015.)
+B. 1. Vocalization-induced suppression of neural activity in mar­
+moset monkey auditory cortex. Population-averaged firing rate 
+of all vocalization-suppressed responses are aligned by vocal 
+onset (a “Phee” call). The blue line is a moving average (100 ms 
+window) and shows that suppression begins prior to vocaliza­
+tion (indicated by arrow). The thick bar indicates the period 
+over which suppression is continuously significant (P <0.05). 
+(Adapted, with permission, from Eliades and Wang 2003.)
+2. Neurons subject to vocalization-induced suppression are 
+sensitive to vocal feedback perturbations. Top: Self-produced 
+vocalizations with or without feedback alterations were deliv­
+ered to the marmoset through a customized headphone. 
+Bottom: This auditory cortical neuron was suppressed during 
+normal vocalization (dark blue) but showed a large increase in 
+firing rate when the auditory feedback of the vocalization was 
+shifted in the frequency domain (light blue). Amplifying audi­
+tory feedback alone did not generate firing rate changes (black). 
+(Adapted, with permission, from Eliades and Wang 2008; 
+Crapse and Sommer 2008.)

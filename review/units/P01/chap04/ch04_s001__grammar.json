@@ -1,0 +1,12 @@
+{"schema_version":"1.0","unit_id":"ch04_s001","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":60,"line_end":60,"original":"来自身体不同部位传递信息的纤维之间保持着有序的关系","replacement":"传递来自身体不同部位信息的纤维之间保持着有序的关系","category":"搭配不当","severity":"major","rationale":"两个定语\"来自身体不同部位\"与\"传递信息的\"直接叠用，\"来自……传递信息的纤维\"读来成分纠缠，中心语与修饰语搭配不合汉语习惯；改为动词短语作定语\"传递来自身体不同部位信息的纤维\"后层次清晰。","confidence":0.75,"basis":"现代汉语定语层层递进的组合规则；英文原意为传递身体不同部位信息的纤维"},
+  {"id":"g002","line_start":60,"line_end":60,"original":"并在其每个突触中止的模式中","replacement":"并在其每个突触中终止的模式中","category":"错别字","severity":"major","rationale":"\"中止\"意为中途停止，与纤维在每个突触处\"终止/末梢终止\"的解剖学含义不符，应为\"终止\"。","confidence":0.85,"basis":"termination 的通行译法\"终止\"；突触终止（synaptic termination）"},
+  {"id":"g003","line_start":68,"line_end":68,"original":"基于关于来球轨迹和手臂位置的持续感官信息流","replacement":"基于来球轨迹和手臂位置的持续感觉信息流","category":"句式杂糅","severity":"minor","rationale":"\"基于\"与\"关于\"连用，两个介词结构套叠，句子读来滞涩；删去\"关于\"即可。同时\"感官信息\"与41行\"感觉信息\"不一致，sensory information 通行译作\"感觉信息\"。","confidence":0.7,"basis":"介词结构套叠的语病；style_rules 术语一致性；CHANGELOG 中 sensory 类词统一为\"感觉\""},
+  {"id":"g004","line_start":80,"line_end":80,"original":"并可能回忆起学习的动作以正确击球","replacement":"并可能回忆起学习过的动作以正确击球","category":"成分残缺","severity":"minor","rationale":"\"学习的动作\"缺少时态/经历标记，动作是\"学过的\"，补\"过\"后语义完整，与\"回忆起\"搭配自然。","confidence":0.65,"basis":"动宾\"回忆起……动作\"要求定语表明已习得；汉语经历体标记\"过\""},
+  {"id":"g005","line_start":90,"line_end":90,"original":"对运动任务的记忆，被称为程序性记忆或内隐记忆，需要对","replacement":"对运动任务的记忆被称为程序性记忆或内隐记忆，需要对","category":"标点误用","severity":"minor","rationale":"主语\"对运动任务的记忆\"与谓语\"被称为\"之间不应加逗号，此处逗号割裂主谓，属标点误用。","confidence":0.85,"basis":"GB/T 15834 标点符号用法：主谓之间一般不用逗号"},
+  {"id":"g006","line_start":91,"line_end":91,"original":"以及情绪响应。","replacement":"以及情绪反应。","category":"术语翻译错误","severity":"minor","rationale":"response 在生理/心理语境通行译作\"反应\"，\"响应\"多用于工程与信号领域；此处指情绪反应，宜改。","confidence":0.7,"basis":"情绪反应（emotional response）为通行译法"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"80 行\"基底神经节\"与90行\"基底核\"指同一结构（basal ganglia），属全书译名统一问题，留给术语 agent 裁定，此处不擅改。50 行括号\"（大脑皮层中最靠近大脑表面的区域）\"位置紧贴\"另一侧皮层\"，可理解为对\"皮层\"的补注，语义尚可通，故未改。"}

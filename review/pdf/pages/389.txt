@@ -1,0 +1,72 @@
+SNAP-25
+N
+C
+A
+B
+Synaptotagmin
+Synaptobrevin
+(VAMP)
+V-ATPase
+V-GluT
+Rab
+C
+N
+Vesicle
+membrane
+Synaptobrevin
+(VAMP)
+Synaptotagmin
+Munc13
+RIM
+RIM BP
+GTP
+Syntaxin
+SNARE 
+complex
+Ca2+ channel
+Neurotransmitter
+transporter
+Plasma
+membrane
+Rab3/27
+C
+N
+Munc18
+Cytoplasmic
+side
+Extracellular
+side
+Complexin
+C2A
+C2B
+Figure 15–11  Molecular components of exocytosis.
+A. Depiction of protein constituents of a glutamatergic synaptic 
+vesicle (and their approximate copy numbers). Proteins are 
+shown embedded in a synaptic vesicle, drawn to scale. 
+Components include the vesicular ATPase (V-ATPase; 1–2 per 
+vesicle), vesicular glutamate transporter (V-GluT; ~10 per 
+vesicle), synaptobrevin/VAMP (~70 per vesicle), synaptotagmin 
+(~15 per vesicle) and the small GTPases Rab3 and/or Rab27. 
+Estimates are obtained as an average over many vesicles. (Repro­
+duced from Takamori et al. 2006. Copyright © 2006 Elsevier.)
+B. The molecular machinery mediating Ca2+-triggered vesicle 
+fusion with the presynaptic cell membrane. This depiction of a 
+portion of a docked synaptic vesicle and the presynaptic active 
+zone illustrates the interactions of several key functional proteins 
+of the neurotransmitter release machinery. Right: The dotted 
+box shows the core fusion machine, which is comprised of the 
+SNARE proteins synaptobrevin/VAMP, syntaxin-1, and SNAP-25, 
+along with Munc18-1. The Ca2+ sensor synaptotagmin-1 functions 
+in coordination with complexin (shown bound to the SNARE 
+complex). Left: The active zone protein complex also contains 
+RIM, Munc13, and RIM-BP and a Ca2+ channel in the presynaptic 
+plasma membrane. RIM plays a central role in this complex, 
+coordinating multiple functions of the active zone by binding 
+to specific target proteins: (1) vesicular Rab proteins (Rab3 and 
+Rab27) to mediate vesicle docking; (2) Munc13 to activate vesi­
+cle priming; and (3) the Ca2+ channel, both directly and indirectly 
+via RIM-BP, to tether Ca2+ channels within 100 nm of docked 
+vesicles. The active zone protein complex puts into close proxim­
+ity key elements that enable vesicles to dock, prime, and fuse 
+rapidly in response to action potential–triggered Ca2+ entry near 
+the docked vesicle. (Reproduced from Südhof 2013.)

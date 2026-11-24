@@ -1,0 +1,83 @@
+172    Part II / Cell and Molecular Biology of Cells of the Nervous System
+Some ion channels can be blocked by certain free 
+ions or molecules in the cytoplasm or extracellular 
+fluid that bind either to the mouth of the aqueous pore 
+or somewhere within the pore. If the blocker is an ion 
+that binds to a site within the pore, it will be influenced 
+by the membrane electric field as it enters the chan­
+nel. For example, if a positively charged blocker enters 
+the channel from outside the membrane, then making 
+the cytoplasmic side of the membrane more negative 
+will drive the blocker into the channel by electrostatic 
+attraction, increasing the block. Although some block­
+ers are toxins or drugs that originate outside the body, 
+others are common ions normally present in the cell 
+or its environment. Physiological blockers of certain 
+classes of channels include Mg2+, Ca2+, Na+, and poly­
+amines such as spermine.
+The Opening and Closing of a Channel Involve 
+Conformational Changes
+In ion channels that mediate electrical signaling, the 
+channel protein has two or more conformational states 
+that are relatively stable. Each conformation repre­
+sents a different functional state. For example, each 
+ion channel has at least one open state and one or two 
+closed states. The transition of a channel between these 
+different states is called gating.
+The molecular mechanisms of gating are only 
+partially understood. In some cases, such as the voltage-
+gated Cl- channel described later in the chapter, a local 
+conformational change along the channel lumen gates 
+the channel (Figure 8–4A). In most cases, channel gat­
+ing involves widespread changes in the channel’s 
+conformation (Figure 8–4B). For example, concerted 
+movements, such as twisting, bending, or tilting, of the 
+subunits that line the channel pore mediate the open­
+ing and closing of some ion channels (see Figure 8–14 
+and Chapters 11 and 12). The molecular rearrange­
+ments that occur during the transition from closed to 
+open states appear to enhance ion conduction through 
+the channel not only by creating a wider lumen, but 
+also by positioning relatively more polar amino acid 
+constituents at the surface that lines the aqueous pore. 
+In other cases (eg, inactivation of K+ channels described 
+in Chapter 10), part of the channel protein acts as a par­
+ticle that can close the channel by blocking the pore 
+(Figure 8–4C).
+Three major transduction mechanisms have 
+evolved to control channel opening in neurons. Cer­
+tain channels are opened by the binding of chemi­
+cal ligands, known as agonists (Figure 8–5A). Some 
+ligands bind directly to the channel either at an 
+extracellular or intracellular site; transmitters bind 
+Figure 8–4  Three physical models for the opening and closing 
+of ion channels.
+A. A localized conformational change occurs in one region of 
+the channel.
+B. A generalized structural change occurs along the length of 
+the channel.
+C. A blocking particle swings into and out of the channel mouth.
+A  Conformational change in one region
+B  General structural change
+C  Blocking particle
+Open
+Extracellular 
+side
+Cytoplasmic 
+side
+Closed
+at extracellular sites, whereas certain cytoplasmic 
+constituents, such as Ca2+, cyclic nucleotides, and 
+GTP-binding proteins, bind at intracellular sites, as 
+do certain dynamically regulated mobile lipid com­
+ponents of the membrane (Chapter 14). Other ligands 
+activate intracellular second messenger signaling 
+cascades that can covalently modify channel gat­
+ing through protein phosphorylation (Figure 8–5B). 
+Many ion channels are regulated by changes in mem­
+brane potential (Figure 8–5C). Some voltage-gated 
+channels act as temperature sensors; changes in tem­
+perature shift their voltage gating to higher or lower 
+membrane potentials, giving rise to heat- or cold-
+sensitive channels. Finally, some channels are regu­
+lated by mechanical force (Figure 8–5D).

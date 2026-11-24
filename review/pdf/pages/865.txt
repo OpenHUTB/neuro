@@ -1,0 +1,89 @@
+820    Part V / Movement
+Figure 34–2  Parietal and frontal motor areas that support 
+voluntary control. For illustration purposes, the intraparietal 
+sulcus is opened in the bottom panel. The parietal areas are des­
+ignated in Constantin von Economo’s terminology by the letter P 
+(parietal), followed by letters instead of numbers to indicate the 
+cytoarchitectonically different areas. Areas PF and PFG roughly 
+correspond to Brodmann’s area 7b, and areas PG and OPT to 
+Brodmann’s area 7a. Areas inside the intraparietal sulcus include 
+the anterior, lateral, medial, and ventral intraparietal areas (AIP, 
+LIP, MIP, VIP, respectively), as well as the PE intraparietal area 
+(PEip) and visual area 6A (V6A). Arrows show the patterns of 
+the principal reciprocal connections between functionally related 
+parietal and frontal motor areas. (Abbreviations: CMAr, rostral 
+cingulate motor area; CMAv, ventral cingulate motor area; 
+CMd, dorsal cingulate motor area; F, frontal; M1, primary motor 
+cortex; OPT, occipito-parieto-temporal; P, parietal; PE, PF, and 
+PFG are parietal areas according to the nomenclature of von 
+Economo; PMd, dorsal premotor cortex; PMv, ventral premotor 
+cortex; Pre-PMd, predorsal premotor cortex; S-I, primary soma­
+tosensory cortex; SMA, supplemental motor area.)
+A  Human
+B  Macaque monkey
+Supplementary
+motor area 
+Primary
+motor
+cortex
+Cingulate
+motor areas
+CMAr
+CMAd
+CMAv
+Cingulate
+motor
+areas
+Premotor
+cortex
+Leg
+Arm
+Leg
+Face
+PMd
+(F2)
+PMv
+(F5)
+(F4)
+V6A
+AIP
+VIP
+PEip
+MIP
+LIP
+Areas on the cortical convexity
+Areas inside the parietal sulcus
+PE
+PEc
+PF
+Face
+PFG
+PG
+OPT
+PMd
+(F2)
+Leg
+Leg
+Arm
+Pre-PMd
+(F7)
+Pre-
+SMA
+SMA
+SMA
+M1
+(F1)
+M1
+S-I
+S-I
+PMv
+(F5)
+(F4)
+cortical motor areas were thought to influence vol­
+untary movements via their projections to M1, which 
+then formulated the descending motor command that 
+was transmitted to the spinal cord. This is not correct.
+Several cortical motor regions outside of M1 
+project to subcortical areas of the brain as well as to 
+the spinal cord in parallel with the descending pro­
+jections from M1. The key descending pathway for 

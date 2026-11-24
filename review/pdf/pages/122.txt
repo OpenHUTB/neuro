@@ -1,0 +1,63 @@
+Chapter 4 / The Neuroanatomical Bases by Which Neural Circuits Mediate Behavior    77
+Figure 4–3  The major anatomical features of the spinal 
+cord. The ventral horn (green) contains large motor neurons, 
+whereas the dorsal horn (orange) contains smaller neurons. 
+Fibers of the gracile fascicle carry somatosensory information 
+from the lower limbs, whereas fibers of the cuneate fascicle 
+carry somatosensory information from the upper body. Fiber 
+bundles of the lateral and ventral columns include both ascend­
+ing and descending fiber bundles.
+Cell Stain
+Fiber Stain
+Dorsal
+horn
+Ventral sulcus
+Ventral columns
+Lateral columns
+Cuneate fascicle
+Gracile fascicle 
+Ventral
+horn
+White
+matter
+Ascending axons 
+ 
+Information
+from body's
+surface
+Innervation
+of skeletal
+muscle
+Gray
+matter
+Dorsal roots
+Ventral roots
+Motor
+neurons
+Sensory
+neurons
+To brain 
+stem
+Ascending and 
+descending axons 
+ 
+circuits will be considered in more detail when we dis­
+cuss the spinal cord in Chapter 32.
+The white matter surrounding the gray matter 
+contains bundles of ascending and descending axons 
+that are divided into dorsal, lateral, and ventral col­
+umns. The dorsal columns, which lie between the two 
+dorsal horns of the gray matter, contain only ascend­
+ing axons that carry somatosensory information to the 
+brain stem (Figure 4–1). The lateral columns include 
+both ascending and descending axons from the brain 
+stem and neocortex that innervate spinal interneurons 
+and motor neurons (Figure 4–3). This demonstrates a 
+general principle about central nervous system con­
+nections. Processing tends to be hierarchical: Projec­
+tions from a lower to a higher processing region are 
+said to be feedforward, while descending projections 
+can modulate spinal reflexes and are considered to 
+be feedback. The motif in which region A projects 
+to region B and, in turn, also receives return projec­
+tions from B, is recapitulated throughout the nervous 

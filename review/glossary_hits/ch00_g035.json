@@ -1,0 +1,326 @@
+{
+ "unit_id": "ch00_g035",
+ "entries": [
+  {
+   "en": "hyperpolarization-activated cyclic nucleotide-gated channel (HCN)",
+   "zh": "超极化激活环核苷酸门控阳离子通道",
+   "abbrev": [
+    "HCN"
+   ],
+   "source_line": 3169
+  },
+  {
+   "en": "horizontal component of the ground reaction force (GRFh)",
+   "zh": "地面反作用力的水平分量",
+   "abbrev": [
+    "GRFh"
+   ],
+   "source_line": 3112
+  },
+  {
+   "en": "hydroperoxyeicosatetraenoic acid (HPETE)",
+   "zh": "羟过氧化二十碳四烯酸",
+   "abbrev": [
+    "HPETE"
+   ],
+   "source_line": 3163
+  },
+  {
+   "en": "horizontal limb of the diagonal band (DBh)",
+   "zh": "斜角带水平支",
+   "abbrev": [
+    "DBh"
+   ],
+   "source_line": 3115
+  },
+  {
+   "en": "Hypokalemic periodic paralysis (HypoPP)",
+   "zh": "低钾性周期性麻痹",
+   "abbrev": [
+    "HypoPP"
+   ],
+   "source_line": 3185
+  },
+  {
+   "en": "hypothalamic–pituitary–adrenal (HPA)",
+   "zh": "下丘脑-垂体-肾上腺",
+   "abbrev": [
+    "HPA"
+   ],
+   "source_line": 3191
+  },
+  {
+   "en": "cyclic nucleotide–gated channel",
+   "zh": "环核苷酸门控离子通道",
+   "abbrev": [],
+   "source_line": 1578
+  },
+  {
+   "en": "Howard Eichenbaum",
+   "zh": "霍华德艾肯鲍姆",
+   "abbrev": [],
+   "source_line": 3136
+  },
+  {
+   "en": "hypometric saccades",
+   "zh": "辨距不足的扫视",
+   "abbrev": [],
+   "source_line": 3188
+  },
+  {
+   "en": "Howard Curtis",
+   "zh": "霍华德柯蒂斯",
+   "abbrev": [],
+   "source_line": 3133
+  },
+  {
+   "en": "Hox genes",
+   "zh": "同源异型基因",
+   "abbrev": [],
+   "source_line": 3139
+  },
+  {
+   "en": "Hox protein (HOX protein)",
+   "zh": "同源异型蛋白",
+   "abbrev": [
+    "HOX protein"
+   ],
+   "source_line": 3142
+  },
+  {
+   "en": "hydranencephaly",
+   "zh": "积水性无脑畸形",
+   "abbrev": [],
+   "source_line": 3160
+  },
+  {
+   "en": "Hypoglossal nucleus (nXIIts)",
+   "zh": "舌下神经核",
+   "abbrev": [
+    "nXIIts"
+   ],
+   "source_line": 3182
+  },
+  {
+   "en": "Horace Barlow",
+   "zh": "霍勒斯巴洛",
+   "abbrev": [],
+   "source_line": 3106
+  },
+  {
+   "en": "hormonal action",
+   "zh": "荷尔蒙作用",
+   "abbrev": [],
+   "source_line": 3121
+  },
+  {
+   "en": "Horner syndrome",
+   "zh": "霍纳综合症",
+   "abbrev": [],
+   "source_line": 3124
+  },
+  {
+   "en": "Huda Zoghbi",
+   "zh": "胡达佐格比",
+   "abbrev": [],
+   "source_line": 3148
+  },
+  {
+   "en": "Huntington-like 2",
+   "zh": "类亨廷顿病2型",
+   "abbrev": [],
+   "source_line": 3157
+  },
+  {
+   "en": "hypocretin",
+   "zh": "下视丘分泌素",
+   "abbrev": [],
+   "source_line": 3172
+  },
+  {
+   "en": "% XII hypoglossal nerve",
+   "zh": "舌下神经",
+   "abbrev": [],
+   "source_line": 3176
+  },
+  {
+   "en": "hypoglossal nucleus",
+   "zh": "舌下神经核",
+   "abbrev": [],
+   "source_line": 3179
+  },
+  {
+   "en": "vertical limb of the diagonal band (DBv)",
+   "zh": "斜角带垂直支",
+   "abbrev": [
+    "DBv"
+   ],
+   "source_line": 7659
+  },
+  {
+   "en": "dorsomedial nucleus of the hypothalamus (DMH)",
+   "zh": "下丘脑背内侧核",
+   "abbrev": [
+    "DMH"
+   ],
+   "source_line": 1900
+  },
+  {
+   "en": "homeodomain protein",
+   "zh": "同源异型结构域蛋白",
+   "abbrev": [],
+   "source_line": 3091
+  },
+  {
+   "en": "horizontal canal",
+   "zh": "水平耳道",
+   "abbrev": [],
+   "source_line": 3109
+  },
+  {
+   "en": "how pathway",
+   "zh": "方法通路",
+   "abbrev": [],
+   "source_line": 3130
+  },
+  {
+   "en": "huntingtin",
+   "zh": "亨廷顿蛋白",
+   "abbrev": [],
+   "source_line": 3151
+  },
+  {
+   "en": "interstitial nucleus of the anterior hypothalamus (INAH)",
+   "zh": "下丘脑前间质核",
+   "abbrev": [
+    "INAH"
+   ],
+   "source_line": 3374
+  },
+  {
+   "en": "paraventricular nucleus of the hypothalamus (PVH)",
+   "zh": "下丘脑室旁核",
+   "abbrev": [
+    "PVH"
+   ],
+   "source_line": 5155
+  },
+  {
+   "en": "piezo type mechanosensitive ion channel component 1, Piezo1",
+   "zh": "压电型机械敏感离子通道组件1",
+   "abbrev": [],
+   "source_line": 5455
+  },
+  {
+   "en": "ventral lateral aspect of the ventromedial hypothalamic nucleus (vlVMH)",
+   "zh": "下丘脑腹内侧核的腹侧侧面",
+   "abbrev": [
+    "vlVMH"
+   ],
+   "source_line": 7573
+  },
+  {
+   "en": "ventrolateral component of the ventromedial hypothalamus (VMHvl)",
+   "zh": "下丘脑腹内侧的腹外侧部分",
+   "abbrev": [
+    "VMHvl"
+   ],
+   "source_line": 7619
+  },
+  {
+   "en": "% 肾上腺的皮质部，在垂体促肾上腺皮质激素（pituitary adrenocorticortropic hormone）的刺激下释放皮质醇 adrenal cortex",
+   "zh": "肾上腺皮质",
+   "abbrev": [],
+   "source_line": 216
+  },
+  {
+   "en": "aristaless related homeobox (ARX)",
+   "zh": "Aristaless相关同源异型盒基因",
+   "abbrev": [
+    "ARX"
+   ],
+   "source_line": 585
+  },
+  {
+   "en": "Dejerine-Roussy syndrome",
+   "zh": "丘脑综合征；德热里纳-鲁西综合症",
+   "abbrev": [],
+   "source_line": 1722
+  },
+  {
+   "en": "diagonal band",
+   "zh": "斜角带",
+   "abbrev": [],
+   "source_line": 1803
+  },
+  {
+   "en": "horizontal plane",
+   "zh": "水平面",
+   "abbrev": [],
+   "source_line": 3118
+  },
+  {
+   "en": "Huntington",
+   "zh": "亨廷顿病",
+   "abbrev": [],
+   "source_line": 3154
+  },
+  {
+   "en": "llarge conductance voltage-and calcium-activated K+ (BK channels)",
+   "zh": "大电导钙激活钾离子通道",
+   "abbrev": [
+    "BK channels"
+   ],
+   "source_line": 3768
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

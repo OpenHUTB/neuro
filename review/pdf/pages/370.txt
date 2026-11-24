@@ -1,0 +1,104 @@
+Chapter 15 / Transmitter Release    325
+Figure 15–1  Transmitter release is triggered by changes in 
+presynaptic membrane potential. (Adapted, with permission, 
+from Katz and Miledi 1967a.)
+A. Voltage recording electrodes are inserted in both the pre- 
+and postsynaptic fibers of the giant synapse in the stellate 
+ganglion of a squid. A current-passing electrode is also inserted 
+presynaptically to elicit a presynaptic action potential.
+B. Tetrodotoxin (TTX) is added to the solution bathing the cell 
+to block the voltage-gated Na+ channels that underlie the action 
+potential. The amplitudes of both the presynaptic action poten­
+tial and the excitatory postsynaptic potential (EPSP) gradually 
+decrease as more and more Na+ channels are blocked. After 
+7 minutes, the presynaptic action potential can still produce 
+a suprathreshold EPSP that triggers an action potential in the 
+postsynaptic cell. After about 14 to 15 minutes, the presynaptic 
+spike gradually becomes smaller and produces smaller postsyn­
+aptic depolarizations. When the presynaptic spike is reduced to 
+40 mV or less, it fails to produce an EPSP.  Thus, the size of the 
+presynaptic depolarization (here provided by the action 
+potential) controls the magnitude of transmitter release.
+C. The dependence of the amplitude of the EPSP on the ampli­
+tude of the presynaptic action potential is the basis for the input–
+output curve for transmitter release. This relation is obtained by 
+stimulating the presynaptic nerve during the onset of the block­
+ade by TTX of the presynaptic Na+ channels, when there is a 
+progressive reduction in the amplitude of the presynaptic action 
+potential and postsynaptic depolarization. The upper plot demon­
+strates that a 40-mV presynaptic action potential is required to 
+produce a postsynaptic potential. Beyond this threshold, there is 
+a steep increase in amplitude of the EPSP in response to small 
+increases in the amplitude of the presynaptic potential. The 
+relationship between the presynaptic spike and the EPSP is loga­
+rithmic, as shown in the lower plot. A 13.5-mV increase in the 
+presynaptic spike produces a 10-fold increase in the EPSP.
+the giant synapse of the squid, a synapse large enough 
+to permit insertion of electrodes into both pre- and 
+postsynaptic structures. Two electrodes are inserted 
+into the presynaptic terminal—one for stimulating and 
+one for recording—and one electrode is inserted into 
+the postsynaptic cell for recording the excitatory post­
+synaptic potential (EPSP), which provides an index of 
+transmitter release (Figure 15–1A).
+After the presynaptic neuron is stimulated and fires 
+an action potential, an EPSP large enough to trigger 
+an action potential is recorded in the postsynaptic cell. 
+Katz and Miledi then asked how the presynaptic action 
+potential triggers transmitter release. They found that as 
+voltage-gated Na+ channels are blocked by application 
+Presynaptic spike amplitude (mV)
+10
+20
+30
+40
+50
+60
+70
+0
+50
+60
+70
+2
+5
+10
+20
+Log EPSP
+EPSP (mV)
+5
+10
+15
+Voltage recording
+A  Experimental setup
+Current
+passing
+Voltage 
+recording
+Pre
+Post
+B  Potentials when Na+ channels are 
+progressively blocked by TTX
+C   Input–output curve of 
+postsynaptic response
+2 ms
+50 mV
++ 7 min
++ 14 min
+> 15 min
++ 15 min
+Post
+Pre
+of tetrodotoxin, successive action potentials become 
+progressively smaller. As the action potential is reduced 
+in size, the EPSP decreases accordingly (Figure 15–1B). 
+When the Na+ channel blockade becomes so profound 
+as to reduce the amplitude of the presynaptic spike 
+below 40 mV (positive to the resting potential), the EPSP 
+disappears altogether. Thus, the amount of transmit­
+ter release (as measured by the size of the postsynap­
+tic depolarization) is a steep function of the amount of 
+presynaptic depolarization (Figure 15–1C).
+Katz and Miledi next investigated how presynaptic 
+depolarization triggers transmitter release. The action 
+potential is produced by an influx of Na+ and an efflux 
+of K+ through voltage-gated channels. To determine 

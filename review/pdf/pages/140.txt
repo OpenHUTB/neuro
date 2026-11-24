@@ -1,0 +1,93 @@
+Chapter 4 / The Neuroanatomical Bases by Which Neural Circuits Mediate Behavior    95
+The Hippocampal Formation Is Made Up Mainly of 
+Unidirectional Connections
+Here we describe the fundamental circuitry of the hip­
+pocampal formation. The circuitry is described in more 
+detail in Chapter 54. The simplified version of the hip­
+pocampal circuit shown in Figure 4–19 emphasizes 
+its stepwise serial processing of multimodal sensory 
+information, with each hippocampal region contribut­
+ing to the formation of explicit memories. This serial 
+processing implies that damage to any one of the com­
+ponents of this system would lead to memory impair­
+ment. And, in fact, another famous patient, known by 
+the initials R.B., did suffer profound memory impair­
+ment due to loss of cells in the CA1 region after an 
+ischemic episode.
+As it turns out, while the hippocampal formation 
+is essential for the initial formation of memories of our 
+lives, these memories are ultimately stored elsewhere in 
+the brain. In patients such as HM, in whom the entorhi­
+nal cortex and much of the rest of the hippocampal sys­
+tem was removed, memories prior to the surgery were 
+largely intact. Thus, to achieve creation and long-term 
+storage of the memories of our lives, the hippocampus 
+and entorhinal cortex must communicate with circuits 
+Figure 4–19  Simplified diagram on internal connections 
+within the hippocampal formation. The circuit begins from 
+cells in layer II of the entorhinal cortex to the dentate gyrus, 
+which then projects to the CA3 region of the hippocampus. The 
+CA3 portion of the hippocampus projects to CA1, and CA1 then 
+projects to the subiculum. The hippocampal circuit is closed 
+when the subiculum projects to the deep layers of the entorhi­
+nal cortex. Not shown are the feedback pathways from entorhi­
+nal cortex to the same multimodal areas from which it receives 
+sensory information.
+Hippocampal formation
+CA1
+Entorhinal
+cortex
+Neocortex
+II
+III
+V / VI
+Dentate
+gyrus
+Subiculum
+CA3
+in the cerebral cortex. Where and precisely how that 
+happens remain a mystery.
+Highlights
+1.	 Individual neurons are not able to carry out 
+behavior. They must be incorporated into circuits 
+that comprise different types of neurons that are 
+interconnected by excitatory, inhibitory, and mod­
+ulatory connections.
+2.	 Sensory and motor information is processed in the 
+brain in a variety of discrete brain regions that are 
+active simultaneously.
+3.	 A functional pathway is formed by the serial con­
+nection of identifiable brain regions, and each brain 
+region’s circuits process more complex or specific 
+information than the preceding brain region.
+4.	 The sensations of touch and pain are mediated by 
+pathways that run between different circuits in the 
+spinal cord, brain stem, thalamus, and neocortex.
+5.	 All sensory and motor systems follow the pat­
+tern of hierarchical and reciprocal processing of 
+information, whereas the hippocampal memory 
+system is organized largely for serial processing 
+of very complex, polysensory information. A gen­
+eral principle is that circuits in the brain have an 
+organizational structure that is suited for the func­
+tions that they are carrying out.
+6.	 Contrary to an intuitive analysis of our personal 
+experience, perceptions are not precise copies of 
+the world around us. Sensation is an abstraction, 
+not a replication, of reality. The brain’s circuits con­
+struct an internal representation of external physi­
+cal events after first analyzing various features of 
+those events. When we hold an object in the hand, 
+the shape, movement, and texture of the object are 
+simultaneously analyzed in different brain regions 
+according to the brain’s own rules, and the results 
+are integrated in a conscious experience.
+7.	 How sensation is integrated in a conscious 
+experience—the binding problem—and how con­
+scious experience emerges from the brain’s analy­
+sis of incoming sensory information are two of the 
+most intriguing questions in cognitive neurosci­
+ence (Chapter 56). An even more complex issue is 
+how these conscious impressions are encoded into 
+memories that are stored for decades.
+David G. Amaral

@@ -1,0 +1,332 @@
+{
+ "unit_id": "ch00_g025",
+ "entries": [
+  {
+   "en": "excitatory postsynaptic currents (EPSCs)",
+   "zh": "兴奋性突触后电流",
+   "abbrev": [
+    "EPSCs"
+   ],
+   "source_line": 2231
+  },
+  {
+   "en": "Excitatory PostSynaptic Potential (EPSP)",
+   "zh": "兴奋性突触后电位",
+   "abbrev": [
+    "EPSP"
+   ],
+   "source_line": 2234
+  },
+  {
+   "en": "Extended Kalman Filter (EKF)",
+   "zh": "扩展卡尔曼滤波器",
+   "abbrev": [
+    "EKF"
+   ],
+   "source_line": 2252
+  },
+  {
+   "en": "extracellular signal-regulated kinase",
+   "zh": "细胞外信号调节激酶",
+   "abbrev": [],
+   "source_line": 2276
+  },
+  {
+   "en": "field excitatory postsynaptic potential (fEPSP)",
+   "zh": "兴奋性突触后电位场",
+   "abbrev": [
+    "fEPSP"
+   ],
+   "source_line": 2372
+  },
+  {
+   "en": "miniature Excitatory PostSynaptic Potential (mEPSP)",
+   "zh": "微兴奋性突触后电位",
+   "abbrev": [
+    "mEPSP"
+   ],
+   "source_line": 4424
+  },
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "extrapyramidal motor system",
+   "zh": "锥体外运动系统",
+   "abbrev": [],
+   "source_line": 2282
+  },
+  {
+   "en": "mitogen-activated/ERK kinase (MEK)",
+   "zh": "有丝分裂原活化/细胞外信号调节激酶",
+   "abbrev": [
+    "MEK"
+   ],
+   "source_line": 4439
+  },
+  {
+   "en": "Eugene Aserinsky",
+   "zh": "尤金阿瑟林斯基",
+   "abbrev": [],
+   "source_line": 2213
+  },
+  {
+   "en": "Excited-Excited neuron (EE neuron)",
+   "zh": "双耳兴奋神经元",
+   "abbrev": [
+    "EE neuron"
+   ],
+   "source_line": 2237
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  },
+  {
+   "en": "executive control processes",
+   "zh": "执行控制过程",
+   "abbrev": [],
+   "source_line": 2243
+  },
+  {
+   "en": "external globus pallidus (GPe)",
+   "zh": "外侧苍白球",
+   "abbrev": [
+    "GPe"
+   ],
+   "source_line": 2267
+  },
+  {
+   "en": "inhibitory postsynaptic potential (IPSP)",
+   "zh": "抑制性突触后电位",
+   "abbrev": [
+    "IPSP"
+   ],
+   "source_line": 3290
+  },
+  {
+   "en": "Kalman filter decoding movement velocity (V-KF)",
+   "zh": "解码运动速度卡尔曼滤波器",
+   "abbrev": [
+    "V-KF"
+   ],
+   "source_line": 3657
+  },
+  {
+   "en": "ethyl methanesulfonate (EMS)",
+   "zh": "甲磺酸乙酯",
+   "abbrev": [
+    "EMS"
+   ],
+   "source_line": 2207
+  },
+  {
+   "en": "excitation-contraction coupling",
+   "zh": "兴奋-收缩耦联",
+   "abbrev": [],
+   "source_line": 2225
+  },
+  {
+   "en": "extensor digitorum brevis (EDB)",
+   "zh": "指短伸肌",
+   "abbrev": [
+    "EDB"
+   ],
+   "source_line": 2264
+  },
+  {
+   "en": "recalibrated feedback intention-trained Kalman filter (RF)",
+   "zh": "重新校准反馈意图训练卡尔曼滤波器",
+   "abbrev": [
+    "RF"
+   ],
+   "source_line": 5982
+  },
+  {
+   "en": "Ernst equation",
+   "zh": "能斯特方程",
+   "abbrev": [],
+   "source_line": 2195
+  },
+  {
+   "en": "Ernst equation",
+   "zh": "能斯特韦伯",
+   "abbrev": [],
+   "source_line": 2198
+  },
+  {
+   "en": "Evan Eichler",
+   "zh": "埃文艾克勒",
+   "abbrev": [],
+   "source_line": 2222
+  },
+  {
+   "en": "extrafusal fiber",
+   "zh": "梭外肌纤维",
+   "abbrev": [],
+   "source_line": 2279
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "internal segment of the globus pallidus (GPi)",
+   "zh": "内侧苍白球",
+   "abbrev": [
+    "GPi"
+   ],
+   "source_line": 3384
+  },
+  {
+   "en": "potential postsynaptic",
+   "zh": "突触后电位",
+   "abbrev": [],
+   "source_line": 5656
+  },
+  {
+   "en": "pyramidal motor system",
+   "zh": "锥体运动系统",
+   "abbrev": [],
+   "source_line": 5895
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "commissural interneurons (CIN)",
+   "zh": "连合中间神经元",
+   "abbrev": [
+    "CIN"
+   ],
+   "source_line": 1338
+  },
+  {
+   "en": "Erwin Neher",
+   "zh": "厄温内尔",
+   "abbrev": [],
+   "source_line": 2201
+  },
+  {
+   "en": "estratetraenol (EST)",
+   "zh": "雌四烯醇",
+   "abbrev": [
+    "EST"
+   ],
+   "source_line": 2204
+  },
+  {
+   "en": "experience sampling",
+   "zh": "经验采样",
+   "abbrev": [],
+   "source_line": 2246
+  },
+  {
+   "en": "explicit memory",
+   "zh": "外显记忆",
+   "abbrev": [],
+   "source_line": 2249
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "internal globus pallidus (GPi, Gpi)",
+   "zh": "内侧苍白球核",
+   "abbrev": [
+    "GPi, Gpi"
+   ],
+   "source_line": 3377
+  },
+  {
+   "en": "motor neuron pool",
+   "zh": "运动神经元池",
+   "abbrev": [],
+   "source_line": 4499
+  },
+  {
+   "en": "motor system",
+   "zh": "运动系统",
+   "abbrev": [],
+   "source_line": 4508
+  },
+  {
+   "en": "Nernst Equation",
+   "zh": "能斯特方程",
+   "abbrev": [],
+   "source_line": 4656
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

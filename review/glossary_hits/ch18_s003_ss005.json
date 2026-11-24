@@ -1,0 +1,340 @@
+{
+ "unit_id": "ch18_s003_ss005",
+ "entries": [
+  {
+   "en": "transient receptor potential ankyrin (TRPA)",
+   "zh": "瞬时受体电位锚定蛋白",
+   "abbrev": [
+    "TRPA"
+   ],
+   "source_line": 7334
+  },
+  {
+   "en": "transient receptor potential vanilloid (TRPV)",
+   "zh": "瞬时受体电位香草醛受体",
+   "abbrev": [
+    "TRPV"
+   ],
+   "source_line": 7340
+  },
+  {
+   "en": "Free nerve endings",
+   "zh": "游离神经末梢",
+   "abbrev": [],
+   "source_line": 2501
+  },
+  {
+   "en": "transient receptor potential (TRP)",
+   "zh": "瞬时受体电位",
+   "abbrev": [
+    "TRP"
+   ],
+   "source_line": 7331
+  },
+  {
+   "en": "transient receptor potential melastatin (TRPM)",
+   "zh": "瞬时受体电位M型",
+   "abbrev": [
+    "TRPM"
+   ],
+   "source_line": 7337
+  },
+  {
+   "en": "bone morphogenetic protein receptors (BMPR)",
+   "zh": "骨形态发生蛋白受体",
+   "abbrev": [
+    "BMPR"
+   ],
+   "source_line": 854
+  },
+  {
+   "en": "high-threshold mechanoreceptor (HTMR)",
+   "zh": "高阈值机械感受器",
+   "abbrev": [
+    "HTMR"
+   ],
+   "source_line": 3064
+  },
+  {
+   "en": "high-threshold or high-voltage activated (HVA)",
+   "zh": "高阈值或高压激活",
+   "abbrev": [
+    "HVA"
+   ],
+   "source_line": 3067
+  },
+  {
+   "en": "% https://www.airitilibrary.com/Article/Detail/02575655-198501-1-1-28-46-a jimpy mouse",
+   "zh": "神经髓鞘形成不全鼠",
+   "abbrev": [],
+   "source_line": 3545
+  },
+  {
+   "en": "polymodal nociceptor",
+   "zh": "多觉型伤害性感受器",
+   "abbrev": [],
+   "source_line": 5588
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  },
+  {
+   "en": "A kinase attachment proteins",
+   "zh": "A型激酶锚定蛋白",
+   "abbrev": [],
+   "source_line": 82
+  },
+  {
+   "en": "ankyrin G (ankG)",
+   "zh": "锚定蛋白G",
+   "abbrev": [
+    "ankG"
+   ],
+   "source_line": 469
+  },
+  {
+   "en": "% 昼夜节律转录因子 BMAL1",
+   "zh": "脑和肌肉芳烃受体核转位蛋白1",
+   "abbrev": [],
+   "source_line": 839
+  },
+  {
+   "en": "Dab1",
+   "zh": "磷脂蛋白受体Dab1",
+   "abbrev": [],
+   "source_line": 1617
+  },
+  {
+   "en": "functional connectivity",
+   "zh": "功能连接 functional electrical stimulation (FES) && 功能性电刺激",
+   "abbrev": [],
+   "source_line": 2547
+  },
+  {
+   "en": "low-density lipoprotein receptor-related protein 4 (LRP4)",
+   "zh": "低密度脂蛋白受体相关蛋白",
+   "abbrev": [
+    "LRP4"
+   ],
+   "source_line": 4008
+  },
+  {
+   "en": "low-threshold mechanoreceptors (LTMR)",
+   "zh": "低阈值机械感受器",
+   "abbrev": [
+    "LTMR"
+   ],
+   "source_line": 4011
+  },
+  {
+   "en": "non-voltage-activated sodium leak nonselective (NALCN)",
+   "zh": "非电压激活钠泄漏非选择性",
+   "abbrev": [
+    "NALCN"
+   ],
+   "source_line": 4817
+  },
+  {
+   "en": "oligodendrocyte-myelin glycoprotein (OMgp)",
+   "zh": "髓鞘少突胶质细胞糖蛋白",
+   "abbrev": [
+    "OMgp"
+   ],
+   "source_line": 4965
+  },
+  {
+   "en": "rapidly adapting low-threshold mechanoreceptors (RALTMRs)",
+   "zh": "快适应低阈值机械感受器",
+   "abbrev": [
+    "RALTMRs"
+   ],
+   "source_line": 5952
+  },
+  {
+   "en": "Receptor potential",
+   "zh": "受体电位",
+   "abbrev": [],
+   "source_line": 5997
+  },
+  {
+   "en": "sequestosome 1",
+   "zh": "选择性自噬接头蛋白1",
+   "abbrev": [],
+   "source_line": 6427
+  },
+  {
+   "en": "% ‌Tetraspan membrane protein in hair-cell stereocilia‌，也被称为Lhfpl5（Lipoma HMGIC fusion partner-like 5 protein），是一种跨膜蛋白，主要表达在听觉系统的内耳毛细胞立体纤毛上。该蛋白在维持毛细胞的机械敏感性和听觉功能中起着重要作用‌ % 官方命名法 LHFPL5 基因 tetraspan membrane protein in hair-cell stereocilia (TMHS, LHFPL5)",
+   "zh": "毛细胞静纤毛中的四跨膜蛋白",
+   "abbrev": [
+    "TMHS, LHFPL5"
+   ],
+   "source_line": 7134
+  },
+  {
+   "en": "transcutaneous electrical nerve stimulation (TENS)",
+   "zh": "经皮神经电刺激",
+   "abbrev": [
+    "TENS"
+   ],
+   "source_line": 7316
+  },
+  {
+   "en": "-melanocyte-stimulating hormone (-MSH)",
+   "zh": "-黑素细胞刺激素",
+   "abbrev": [
+    "-MSH"
+   ],
+   "source_line": 70
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "apoptosis activating factor-1 (Apaf-1)",
+   "zh": "凋亡蛋白酶激活因子1",
+   "abbrev": [
+    "Apaf-1"
+   ],
+   "source_line": 554
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "bimodal neuron",
+   "zh": "双模态神经元",
+   "abbrev": [],
+   "source_line": 820
+  },
+  {
+   "en": "bone morphogenetic protein (BMP)",
+   "zh": "骨形态发生蛋白",
+   "abbrev": [
+    "BMP"
+   ],
+   "source_line": 851
+  },
+  {
+   "en": "% 主要集中在耳蜗前腹侧核靠腹侧部,主要接受来自耳蜗顶部的低频纤维投射 bushy cell",
+   "zh": "多毛细胞",
+   "abbrev": [],
+   "source_line": 936
+  },
+  {
+   "en": "casein-1 kinase epsilon or delta",
+   "zh": "酪蛋白-1激酶或",
+   "abbrev": [],
+   "source_line": 1018
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "channelrhodopsin-2",
+   "zh": "光敏感通道蛋白",
+   "abbrev": [],
+   "source_line": 1169
+  },
+  {
+   "en": "compound muscle action potential (CMAP)",
+   "zh": "复合肌肉动作电位",
+   "abbrev": [
+    "CMAP"
+   ],
+   "source_line": 1373
+  },
+  {
+   "en": "compound nerve action potential",
+   "zh": "复合神经动作电位",
+   "abbrev": [],
+   "source_line": 1376
+  },
+  {
+   "en": "Contactin",
+   "zh": "接触蛋白",
+   "abbrev": [],
+   "source_line": 1437
+  },
+  {
+   "en": "contactin-associated protein-like 2 (Caspr2)",
+   "zh": "接触蛋白相关蛋白2",
+   "abbrev": [
+    "Caspr2"
+   ],
+   "source_line": 1440
+  },
+  {
+   "en": "designer receptors exclusively activated by designer drugs (DREADDs)",
+   "zh": "设计药物激活的设计受体",
+   "abbrev": [
+    "DREADDs"
+   ],
+   "source_line": 1773
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

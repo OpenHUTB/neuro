@@ -1,0 +1,31 @@
+{"schema_version":"1.0","unit_id":"ch05_pre","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":21,"line_end":21,"original":"合成和遗传编码的电活性荧光指示剂","replacement":"合成和基因编码的电活动荧光指示剂","category":"术语统一","severity":"major","rationale":"同一句内 genetically encoded 一处作“遗传编码”、一处（括注 GEVI）作“基因编码”；且 electrical activity 被译成“电活性”（意为 electroactive），全书均作“电活动”。一并统一为“基因编码”“电活动”。","confidence":0.85,"basis":"全书统计：“基因编码”69 处 vs“遗传编码”1 处；“电活动”20+ 处 vs“电活性”仅本处；preface:2643 GEVI 作“基因编码的电压指示剂”"},
+  {"id":"g002","line_start":21,"line_end":21,"original":"神经递质浓度报告因子","replacement":"神经递质浓度报告蛋白","category":"术语统一","severity":"minor","rationale":"reporter 在本单元及图注中出现三种译法（报告因子/报告基因/报告蛋白），此处指蛋白类荧光报告分子，宜统一为“报告蛋白”。","confidence":0.65,"basis":"chap29:467、chap51:172、chap51:294 均作“荧光报告蛋白”；chap16:472、chap18:37 的“报告基因”指报告基因构件，语境不同"},
+  {"id":"g003","line_start":21,"line_end":21,"original":"谷氨酸感应荧光受体","replacement":"谷氨酸感应荧光报告蛋白","category":"术语翻译错误","severity":"major","rationale":"英文原文为 glutamate-sensing fluorescent reporter (GluSnFR)，reporter 是报告分子而非“受体”(receptor)，译作“受体”属概念错误；同一并列项内 reporter 亦应同形。需同步修订 preface 术语表条目。","confidence":0.72,"basis":"英文摘录 chap05_en_excerpt.txt:93 “glutamate-sensing fluorescent reporter [GluSnFR]”；chap0/preface.tex:2765 现作“谷氨酸感应荧光受体”"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"行为调节神经回路（计算基础）","en":"neural circuits that mediate behavior","source":"pdf","line_start":1},
+  {"kind":"concept","zh":"光学神经成像","en":"optical neuroimaging","source":"pdf","line_start":12},
+  {"kind":"concept","zh":"荧光传感器","en":"fluorescent sensors","source":"pdf","line_start":15},
+  {"kind":"concept","zh":"荧光指示剂","en":"fluorescence indicators","source":"pdf","line_start":18},
+  {"kind":"concept","zh":"基因编码钙指示剂","en":"genetically encoded calcium indicators","source":"pdf","line_start":19},
+  {"kind":"abbrev","zh":"基因编码的电压指示剂（GEVIs）","en":"genetically encoded voltage indicators","source":"glossary","line_start":21},
+  {"kind":"abbrev","zh":"谷氨酸感应荧光报告蛋白（GluSnFR）","en":"glutamate-sensing fluorescent reporter","source":"glossary","line_start":21},
+  {"kind":"concept","zh":"光遗传学","en":"optogenetics","source":"inferred","line_start":33},
+  {"kind":"concept","zh":"化学遗传学","en":"chemogenetics","source":"inferred","line_start":33},
+  {"kind":"concept","zh":"执行器","en":"actuator","source":"glossary","line_start":37},
+  {"kind":"concept","zh":"通道视紫红质","en":"channelrhodopsin","source":"inferred","line_start":37},
+  {"kind":"concept","zh":"嗜盐菌视紫红质","en":"halorhodopsin","source":"glossary","line_start":37},
+  {"kind":"concept","zh":"古细菌视紫红质","en":"archaerhodopsin","source":"glossary","line_start":37},
+  {"kind":"concept","zh":"高通量解剖方法","en":"high-throughput anatomical methods","source":"pdf","line_start":48},
+  {"kind":"style","zh":"文本框","en":"Box","source":"pdf","line_start":8}
+ ],
+ "conflicts":[
+  {"en":"genetically encoded","variants":["遗传编码","基因编码"],"proposed_canonical":"基因编码","basis":"全书“基因编码”69 处、“遗传编码”1 处（本行）；preface:2643 亦作“基因编码的电压指示剂”"},
+  {"en":"reporter (fluorescent reporter)","variants":["报告因子","报告蛋白","报告基因","受体"],"proposed_canonical":"报告蛋白","basis":"荧光 reporter 为蛋白类报告分子；图注统一用“荧光报告蛋白”；“报告基因”仅用于基因构件；GluSnFR 译“受体”系 reporter/receptor 混同，preface:2765 待同步修订"},
+  {"en":"electrical activity","variants":["电活动","电活性"],"proposed_canonical":"电活动","basis":"全书“电活动”20+ 处，“电活性”仅 chap05:21 一处，且“电活性”对应 electroactive，语义不同"},
+  {"en":"mediate (behavior)","variants":["介导","调节"],"proposed_canonical":"介导","basis":"全书“介导”272 处；章题英文为 The Computational Bases of Neural Circuits That Mediate Behavior，line 1 作“行为调节神经回路”把 mediate 偏移为 regulate；因涉及章题未列入 patch"},
+  {"en":"brain","variants":["脑","大脑"],"proposed_canonical":"脑（cerebrum 才作“大脑”）","basis":"preface:1142 将 cerebrum 定为“大脑”；本章 20+ 处将 brain 译作“大脑”（line 3、8、65 等），与术语表冲突，属全书层面，本单元不改"}
+ ],
+ "notes":"1) line 27 “文本框~\\ref{fig:5_2}”的标签实际为 box:5_2（line 30），前缀 fig 错误，属交叉引用问题，按约束未改 \\ref 参数。2) line 39“靶向定义的神经元群体”与 line 27“定义类型”同为 defined 的硬译，line 27 已由 grammar agent 处理，line 39 留给语法 agent，术语侧不重复出 patch。3) 若采纳 g003，须同步修订 chap0/preface.tex:2765 术语表条目，否则正文与对照表不一致。4) 本单元 box 使用 proposition 环境，属排版体例，不属术语范围。5) 未发现符号类不一致。"}

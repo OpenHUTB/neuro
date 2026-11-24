@@ -1,0 +1,73 @@
+1150    Part VII / Development and the Emergence of Behavior
+Figure 46–17  Neurotrophins and their recep­
+tors. Each of the three main neurotrophins 
+interacts with a different transmembrane 
+tyrosine kinase receptor (Trk). In addition, all 
+three neurotrophins can bind to the low-affinity 
+neurotrophin receptor p75. (Abbreviations: 
+BDNF, brain-derived neurotrophic factor; NGF, 
+nerve growth factor; NT-3, neurotrophin-3.) 
+A fourth neurotrophin, NT-4, is not shown. 
+(Adapted from Reichardt and Fariñas 1997.)
+Figure 46–18  Binding of nerve growth factor to the TrkA 
+receptor activates alternative intracellular signaling path­
+ways.  The binding of nerve growth factor (NGF) induces 
+dimerization of the TrkA receptor, which triggers its phospho­
+rylation at many different residues. Phosphorylation of TrkA 
+results in the recruitment of the adaptor proteins SHC, GRB2, 
+and SOS. The additional recruitment of FRS2 to this complex 
+(left) activates a Ras kinase signaling pathway that promotes 
+neuronal differentiation. In the absence of FRS2 (right), the 
+complex activates a phosphatidylinositol-3 kinase (PI3-K) path­
+way that promotes neuronal survival. (Abbreviations: Akt/PKB, 
+protein kinase B; MAPK, mitogen-activated protein kinase; 
+MEK, mitogen-activated/ERK kinase; P, phosphate.)
+TrkA
+TrkB
+TrkC
+p75
+NGF
+BDNF
+NT-3
+NGF BDNF NT-3
+TrkA
+SHC
+SHC
+SHC
+SHC
+SHC
+FRS2
+SOS
+SOS
+GRB2
+GRB2
+Ras
+Raf
+MEK
+MAPK
+Neuronal
+differentiation
+PI3-K
+PKB
+Akt
+Neuronal
+survival
+P
+P
+P
+P
+NGF
+In contrast to the specificity of Trk receptor interac­
+tions, all neurotrophins bind the receptor p75 (Figure 
+46–17). In some cases, p75 works along with Trk recep­
+tors, tuning the affinity and specificity of Trks for their 
+neurotrophin ligands and thereby contributing to neu­
+ronal survival. However, p75 leads a double life. It can 
+also bind unprocessed precursors of neurotrophins, 
+called proneurotrophins, and it can associate with 
+other membrane receptors called sortilins. Binding 
+of proneurotrophins to the p75/sortilin complex pro­
+motes neuronal death. Receptor p75 is a member of the 
+tumor necrosis factor (TNF) receptor family and pro­
+motes cell death by activating proteases of the caspase 
+family, which we discuss below.

@@ -1,0 +1,356 @@
+{
+ "unit_id": "ch20_s007_ss001",
+ "entries": [
+  {
+   "en": "Mas-related G protein-coupled receptor (Mrgpr)",
+   "zh": "Mas相关三磷酸鸟苷结合蛋白偶联受体",
+   "abbrev": [
+    "Mrgpr"
+   ],
+   "source_line": 4146
+  },
+  {
+   "en": "noradrenergic neurons (A1)",
+   "zh": "去甲肾上腺素能神经元",
+   "abbrev": [
+    "A1"
+   ],
+   "source_line": 4826
+  },
+  {
+   "en": "corticotropin-like intermediate-lobe peptide (CLIP)",
+   "zh": "促皮质激素样中间肽",
+   "abbrev": [
+    "CLIP"
+   ],
+   "source_line": 1495
+  },
+  {
+   "en": "corticotropin-releasing hormone (CRH)",
+   "zh": "促肾上腺皮质激素释放激素",
+   "abbrev": [
+    "CRH"
+   ],
+   "source_line": 1504
+  },
+  {
+   "en": "GTP-bindingprotein (G protein, GTP, Guanosine triphosphate)",
+   "zh": "三磷酸鸟苷结合蛋白",
+   "abbrev": [],
+   "source_line": 2874
+  },
+  {
+   "en": "% 当垂体前叶受到促肾上腺皮质激素释放激素的作用时释放的一种激素，可刺激肾上腺释放皮质醇 adrenocorticotropic hormone (ACTH)",
+   "zh": "促肾上腺皮质激素",
+   "abbrev": [
+    "ACTH"
+   ],
+   "source_line": 228
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "periaqueductal gray matter (PAG)",
+   "zh": "中脑导水管周围灰质",
+   "abbrev": [
+    "PAG"
+   ],
+   "source_line": 5317
+  },
+  {
+   "en": "-melanocyte-stimulating hormone (-MSH)",
+   "zh": "-黑素细胞刺激素",
+   "abbrev": [
+    "-MSH"
+   ],
+   "source_line": 70
+  },
+  {
+   "en": "Methionine-enkephalin (Met-enkephalin)",
+   "zh": "甲硫氨酸脑啡肽",
+   "abbrev": [
+    "Met-enkephalin"
+   ],
+   "source_line": 4349
+  },
+  {
+   "en": "noradrenergic (NA)",
+   "zh": "去甲肾上腺素能",
+   "abbrev": [
+    "NA"
+   ],
+   "source_line": 4823
+  },
+  {
+   "en": "norepinephrine transporter (NET)",
+   "zh": "去甲肾上腺素转运蛋白",
+   "abbrev": [
+    "NET"
+   ],
+   "source_line": 4832
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "G protein-coupled receptors",
+   "zh": "G-蛋白偶联受体",
+   "abbrev": [],
+   "source_line": 2580
+  },
+  {
+   "en": "hypothalamic–pituitary–adrenal (HPA)",
+   "zh": "下丘脑-垂体-肾上腺",
+   "abbrev": [
+    "HPA"
+   ],
+   "source_line": 3191
+  },
+  {
+   "en": "Leucine-enkephalin (Leu-enkephalin)",
+   "zh": "亮氨酸脑啡肽",
+   "abbrev": [
+    "Leu-enkephalin"
+   ],
+   "source_line": 3900
+  },
+  {
+   "en": "muscle-specific trk-related receptor with a kringle domain(MuSK)",
+   "zh": "跨膜受体蛋白酪氨酸激酶",
+   "abbrev": [
+    "MuSK"
+   ],
+   "source_line": 4550
+  },
+  {
+   "en": "noradrenaline",
+   "zh": "去甲肾上腺素",
+   "abbrev": [],
+   "source_line": 4820
+  },
+  {
+   "en": "norepinephrine (NE)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NE"
+   ],
+   "source_line": 4829
+  },
+  {
+   "en": "Normetanephrine (NM)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NM"
+   ],
+   "source_line": 4835
+  },
+  {
+   "en": "peripheral nervous system",
+   "zh": "周围神经系统",
+   "abbrev": [],
+   "source_line": 5338
+  },
+  {
+   "en": "Phosphatase and tensin homolog (PTEN)",
+   "zh": "蛋白酪氨酸磷酸酶基因",
+   "abbrev": [
+    "PTEN"
+   ],
+   "source_line": 5407
+  },
+  {
+   "en": "PTEN-induced putative kinase 1 (PINK1)",
+   "zh": "蛋白酪氨酸磷酸酶基因诱导假定激酶1",
+   "abbrev": [
+    "PINK1"
+   ],
+   "source_line": 5570
+  },
+  {
+   "en": "% 肾上腺的皮质部，在垂体促肾上腺皮质激素（pituitary adrenocorticortropic hormone）的刺激下释放皮质醇 adrenal cortex",
+   "zh": "肾上腺皮质",
+   "abbrev": [],
+   "source_line": 216
+  },
+  {
+   "en": "cAMP response element binding protein (CREB)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CREB"
+   ],
+   "source_line": 973
+  },
+  {
+   "en": "central neuron",
+   "zh": "中枢神经元",
+   "abbrev": [],
+   "source_line": 1089
+  },
+  {
+   "en": "Congenital adrenal hyperplasia (CAH)",
+   "zh": "先天性肾上腺皮质增生症",
+   "abbrev": [
+    "CAH"
+   ],
+   "source_line": 1407
+  },
+  {
+   "en": "CREB binding protein (CBP)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CBP"
+   ],
+   "source_line": 1517
+  },
+  {
+   "en": "cyclic amino acids tyrosine",
+   "zh": "环状氨基酸酪氨酸",
+   "abbrev": [],
+   "source_line": 1571
+  },
+  {
+   "en": "designer receptors exclusively activated by designer drugs (DREADDs)",
+   "zh": "设计药物激活的设计受体",
+   "abbrev": [
+    "DREADDs"
+   ],
+   "source_line": 1773
+  },
+  {
+   "en": "Ephrin type-B receptor 6 (EphB6)",
+   "zh": "酪氨酸蛋白激酶受体B6",
+   "abbrev": [
+    "EphB6"
+   ],
+   "source_line": 2156
+  },
+  {
+   "en": "glucocorticoid receptor (GR)",
+   "zh": "糖皮质激素受体",
+   "abbrev": [
+    "GR"
+   ],
+   "source_line": 2753
+  },
+  {
+   "en": "glutamatergic neurons",
+   "zh": "谷氨酸能神经元",
+   "abbrev": [],
+   "source_line": 2768
+  },
+  {
+   "en": "low-density lipoprotein receptor-related protein 4 (LRP4)",
+   "zh": "低密度脂蛋白受体相关蛋白",
+   "abbrev": [
+    "LRP4"
+   ],
+   "source_line": 4008
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "Orexinergic Neurons",
+   "zh": "促食欲素能神经元",
+   "abbrev": [],
+   "source_line": 5018
+  },
+  {
+   "en": "proopiomelanocortin (POMC)",
+   "zh": "前阿黑皮素",
+   "abbrev": [
+    "POMC"
+   ],
+   "source_line": 5763
+  },
+  {
+   "en": "pro-opiomelanocortin (POMC)",
+   "zh": "前阿黑皮素",
+   "abbrev": [
+    "POMC"
+   ],
+   "source_line": 5843
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

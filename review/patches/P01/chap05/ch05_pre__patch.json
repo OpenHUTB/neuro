@@ -1,0 +1,155 @@
+{
+ "unit_id": "ch05_pre",
+ "applied": [
+  {
+   "unit_id": "ch05_pre",
+   "line_start": 4,
+   "original": "要了解这些连接是如何调节行为",
+   "replacement": "要了解这些连接是如何调节行为的",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“了解”的宾语是主谓短语“这些连接是如何调节行为”，句末缺结构助词“的”，宾语不完整，读来悬空。",
+   "basis": "汉语语法：主谓短语作宾语需带“的”",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_pre",
+   "line_start": 8,
+   "original": "同时记录多个大脑区域数百个单个神经元的动作电位",
+   "replacement": "同时记录多个大脑区域中数百个单个神经元的动作电位",
+   "category": "成分残缺",
+   "severity": "major",
+   "rationale": "“多个大脑区域数百个单个神经元”两个定语直接叠加，缺方位词“中”，处所与数量关系不清。",
+   "basis": "汉语语法：处所定语后需方位词",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_pre",
+   "line_start": 14,
+   "original": "光学成像方法是用于大规模监测",
+   "replacement": "光学成像是用于大规模监测",
+   "category": "搭配不当",
+   "severity": "major",
+   "rationale": "主语“方法”与宾语中心语“技术领域”不搭配（“方法是一个领域”不通），改以“光学成像”作主语，全句主宾相配。",
+   "basis": "汉语语法：主宾搭配",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_pre",
+   "line_start": 15,
+   "original": "激发后发出光的大小",
+   "replacement": "激发后发出的光的大小",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“发出光的大小”缺结构助词“的”，“发出的光的大小”才能与后文“或波长的变化”并列作“通过”的宾语。",
+   "basis": "汉语语法：定语与中心语之间需“的”",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_pre",
+   "line_start": 19,
+   "original": "但具有基因编码钙指示剂的荧光成像能够",
+   "replacement": "但使用基因编码钙指示剂的荧光成像能够",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“具有……钙指示剂的荧光成像”动宾不搭：“具有”不能带“成像”作中心语，应为“使用……指示剂的荧光成像”。",
+   "basis": "汉语语法：动宾搭配",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_pre",
+   "line_start": 21,
+   "original": "细胞内信号分子的活性状态和基因表达为在多个空间和时间尺度上监测神经活动",
+   "replacement": "\t\\quad \\quad 除了钙成像外，合成和基因编码的电活动荧光指示剂（如\\textit{基因编码的电压指示剂}）、神经递质浓度报告蛋白（如\\textit{谷氨酸感应荧光报告蛋白}）、细胞内信号分子的活性状态和基因表达的指示剂为在多个空间和时间尺度上监测神经活动提供了快速扩展和通用的技术。\n",
+   "category": "成分残缺",
+   "severity": "major",
+   "rationale": "并列项前两项均为“指示剂/报告因子”这类工具，第三项却落到“活性状态和基因表达”，与谓语“提供了……技术”不搭配，缺中心语“的指示剂”。",
+   "basis": "汉语语法：并列成分须同类，主宾须搭配",
+   "confidence": 0.7,
+   "agent": "grammar",
+   "composed_from": [
+    "细胞内信号分子的活性状态和基因表达为在多个空间和时间尺度上监测神经活动",
+    "合成和遗传编码的电活性荧光指示剂",
+    "神经递质浓度报告因子",
+    "谷氨酸感应荧光受体"
+   ]
+  },
+  {
+   "unit_id": "ch05_pre",
+   "line_start": 32,
+   "original": "阐明其在生理和行为中作用的能力",
+   "replacement": "阐明其在生理和行为中的作用的能力",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“其在生理和行为中作用”缺结构助词“的”，“在……中的作用”才是完整偏正结构。",
+   "basis": "汉语语法：介词短语修饰中心语需“的”",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_pre",
+   "line_start": 33,
+   "original": "用于使用激活工程受体的光（光遗传学）或小分子（化学遗传学）远程控制神经元功能",
+   "replacement": "用于使用光（光遗传学）或小分子（化学遗传学）激活工程受体来远程控制神经元功能",
+   "category": "语序不当",
+   "severity": "major",
+   "rationale": "原句把“激活工程受体的”硬插在“光”之前，变成“激活工程受体的光”，修饰关系错乱；“激活工程受体”应是“使用光或小分子”的目的动作。",
+   "basis": "汉语语法：定语与状语错位",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_pre",
+   "line_start": 36,
+   "original": "和随后的光传递到由此产生的光敏神经元",
+   "replacement": "以及随后将光传递到由此产生的光敏神经元",
+   "category": "成分残缺",
+   "severity": "major",
+   "rationale": "“随后的光传递到……神经元”把动词性短语硬作名词与“表达”并列，句子无谓语支撑，须还原为“将光传递到……”。",
+   "basis": "汉语语法：并列成分须同结构",
+   "confidence": 0.65,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_pre",
+   "line_start": 42,
+   "original": "工具对神经元活动提供了",
+   "replacement": "工具为神经元活动提供了",
+   "category": "搭配不当",
+   "severity": "major",
+   "rationale": "“对……提供……控制”介词误用，“提供”的对象须用“为/给”引出。",
+   "basis": "汉语语法：介词与动词搭配",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_pre",
+   "line_start": 55,
+   "original": "减少大型数据集的维数",
+   "replacement": "降低大型数据集的维数",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“维数”与“减少”搭配不合习惯，通常说“降低维数/降维”。",
+   "basis": "汉语语法：动宾搭配",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch05_pre",
+   "line_start": 65,
+   "original": "并举例说明了",
+   "replacement": "并举例说明",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "前一分句用“将介绍”（未然），后一分句却用“举例说明了”（已然），时态杂糅；本章导言所述为本章将做之事，宜统一为“举例说明”。",
+   "basis": "汉语语法：时态一致",
+   "confidence": 0.7,
+   "agent": "grammar"
+  }
+ ]
+}

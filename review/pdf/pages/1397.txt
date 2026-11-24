@@ -1,0 +1,59 @@
+1352    Part VIII / Learning, Memory, Language and Cognition
+C  Morris water maze learning
+D  Probe trial test of memory
+Wild type
+Mutant
+300
+0
+100
+–30
+0
+30
+60
+fEPSP (percent of baseline)
+B  Long-term potentiation
+Wild type
+Mutant
+200
+60
+40
+0
+2
+4
+6
+Trial block
+Mutant
+Wild type
+8
+10
+12 
+Escape latency (s)
+20
+50
+25
+0
+Target
+quadrant
+Percent total search time
+Movement patterns
+Adj. right
+quadrant
+Chance
+Mutant
+Wild type
+Opposite
+Adj. left
+quadrant
+Wild type
+Mutant
+CA1
+NMDA 
+receptors
+No NMDA 
+receptors
+A  Action of Cre recombinase is restricted to CA1 region
+Wild type
+Mutant
+CA3
+CA1
+DG

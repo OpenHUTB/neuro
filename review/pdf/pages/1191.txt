@@ -1,0 +1,66 @@
+1146    Part VII / Development and the Emergence of Behavior
+Figure 46–13  The target of sympathetic neurons deter­
+mines neurotransmitter phenotype. Sympathetic neurons are 
+initially specified with a noradrenergic transmitter phenotype. 
+Most sympathetic neurons, including those that innervate car­
+diac muscle cells, retain this transmitter phenotype, and their 
+terminals are packed with the dense-core vesicles in which nor­
+epinephrine is stored. But the sympathetic neurons that inner­
+vate sweat gland targets are induced to switch to a cholinergic 
+transmitter phenotype; their terminals become filled with the 
+small clear vesicles in which acetylcholine (ACh) is stored. Sweat 
+gland cells direct the switch by secreting members of the inter­
+leukin cytokine family. Several members of this family, including 
+leukemia inhibitory factor and ciliary neurotrophic factor, are 
+potent inducers of cholinergic phenotype in sympathetic neurons 
+grown in cell culture. (Abbreviation: IL6, interleukin-6.) 
+(Micrographs reproduced, with permission, from S. Landis.)
+Signals From Synaptic Inputs and Targets Can 
+Influence the Transmitter Phenotypes of Neurons
+Because neurotransmitter phenotype is a core neu­
+ronal property, it was long thought that transmitter 
+properties were fixed at the earliest stage of neuronal 
+differentiation. This view was challenged by studies 
+showing that the migratory pathway of a neural crest 
+cell exposes the cell to environmental signals that have 
+a critical role in determining its transmitter phenotype.
+Most sympathetic neurons use norepinephrine as 
+their primary transmitter. However, those that inner­
+vate the exocrine sweat glands in the footpads use 
+acetylcholine, and even these neurons express norepi­
+nephrine when they first innervate the sweat glands 
+of the skin. Only after their axons have contacted the 
+sweat glands do they stop synthesizing norepineph­
+rine and start producing acetylcholine.
+When the sweat glands from the footpad of a new­
+born rat are transplanted into a region that is normally 
+innervated by noradrenergic sympathetic neurons, the 
+synaptic neurons acquire cholinergic transmitter proper­
+ties, indicating that cells of the sweat gland secrete factors 
+that induce cholinergic properties in sympathetic neurons.
+Several secreted factors trigger the switch from a 
+noradrenergic to cholinergic phenotype in sympathetic 
+neurons. The sweat gland secretes a cocktail of interleu­
+kin-6–like cytokines, notably cardiotrophin-1, leukemia 
+inhibitory factor, and ciliary neurotrophic factor. Sev­
+eral aspects of neuronal metabolism that are linked to 
+transmitter synthesis and release are controlled by these 
+factors. The neurons stop producing the large dense-
+core granules characteristic of noradrenergic neurons 
+and start making the small electron-translucent vesicles 
+typical of cholinergic neurons (Figure 46–13).
+Norepinephrine
+Gland 
+cells
+Noradrenergic
+(dense core)
+vesicles
+Cholinergic
+(clear) 
+vesicles
+Muscle 
+cell
+IL6-class
+cytokine
+ACh
+Norepinephrine

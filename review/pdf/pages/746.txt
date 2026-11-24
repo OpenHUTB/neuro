@@ -1,0 +1,103 @@
+Chapter 29 / Smell and Taste: The Chemical Senses    701
+T2Rs (Figure 29–14). However, different animal spe­
+cies contain different numbers of bitter receptors 
+(varying from just a handful in the chicken genome 
+to over 50 in the western clawed frog; humans have 
+28 T2R genes). These receptors recognize bitter com­
+pounds that have diverse chemical structures, with 
+each T2R tuned to detect a small number of bitter com­
+pounds (Figure 29–15C). The T2R receptors recognize 
+chemicals with high-affinity binding in the micro­
+molar range, allowing detection of minute quantities 
+of harmful compounds. A single taste cell expresses 
+many, probably most, types of T2R receptors (Figure 
+29–16B). This arrangement implies that information 
+about different bitter tastants is integrated in individ­
+ual taste cells. Because different bitter compounds are 
+detected by the same cells, all these compounds elicit 
+the same perceptual bitter taste quality. The degree 
+of bitterness might be caused by a compound’s effec­
+tiveness in activating bitter taste cells.
+Interestingly, genetic differences in the ability to 
+perceive specific bitter compounds have been identi­
+fied in both humans and mice. For example, humans 
+are either super-tasters, tasters, or taste-blind to the 
+bitter chemical 6-n-propylthiouracil. It was by map­
+ping variation in this trait to specific chromosomal 
+loci, and then by searching for novel G protein–coupled 
+receptor genes within that chromosomal interval, that 
+the T2R receptors were first identified. In the case of 
+6-n-propylthiouracil detection, the gene responsible 
+for the genetic difference has proven to be a particular 
+T2R gene. Thus, some bitter compounds may be recog­
+nized predominantly by only one of the approximately 
+30 T2R receptor types.
+Taste cells expressing T2R receptors are found in 
+both foliate and circumvallate papillae in mice (Figure 
+29–16C). A given taste cell expresses either T2R or T1R 
+receptors (ie, one taste cell–one receptor class), but a 
+single taste bud can contain taste cells of all types (eg, 
+sweet, umami, bitter). Such mixing of cells accords 
+with the observation that a single taste bud can be acti­
+vated by more than one class of tastant; for example, 
+sweet as well as bitter.
+Salty Taste Receptor
+Salt intake is critical to maintaining electrolyte bal­
+ance. Perhaps because electrolytes must be maintained 
+within a stringent range, the behavioral response to 
+salt is concentration dependent: Low salt concentra­
+tions are appetitive, whereas high salt concentrations 
+are aversive. How does the response to salt change 
+based on concentration? It turns out that multiple taste 
+cells detect salt. The essential salt taste receptor cell 
+uses the epithelial sodium channel ENaC (see Figure 
+29–14). These specialized salt taste receptors are dis­
+tinct from sweet, bitter, or umami receptors. At much 
+higher salt concentrations, some bitter and sour taste 
+cells also respond to salt, although the molecular 
+details of detection have not been determined. There­
+fore, appetitive concentrations of salt drive responses 
+via the ENaC salt taste receptor in the salt-sensing 
+cells, whereas high salt concentrations activate the bit­
+ter and sour cells and thus trigger behavioral aversion.
+Sour Taste Receptor
+Sour taste is associated with acidic or fermented 
+foods or drink. As with bitter compounds, animals 
+are innately averse to sour substances, suggesting that 
+the adaptive advantage of sour taste is avoidance of 
+spoiled foods. Sour, like the other 4 taste qualities, is 
+also detected by its own type of taste receptor cells 
+(Figure 29–14). The ion channel Otopetrin-1 (Otop1), a 
+proton-selective channel normally involved in the sen­
+sation of gravity in the vestibular system, is the sour-
+sensing ion channel in the taste system. As expected, a 
+knockout of Otop1 in mice eliminated acid responses 
+from sour taste receptor cells. Furthermore, mice engi­
+neered to express Otop1 in sweet taste receptor cells 
+now have sweet cells that also respond to sour stimuli, 
+demonstrating that this channel is sufficient to confer 
+acid sensing.
+Molecular-genetic studies have demonstrated that 
+the different taste modalities are detected by distinct 
+subsets of taste cells. As we have seen, a combina­
+tion of T1R1 and T1R3 is responsible for all umami 
+taste, and a combination of T1R2 and T1R3 is needed 
+for all sweet taste detection except for the detection 
+of high concentrations of sugars, which can be medi­
+ated by T1R3 alone. The T1R1 and T1R2 receptors are 
+expressed by separate subsets of taste cells, indicating 
+that the detection of sweet and umami tastants is seg­
+regated. Similarly, receptors and molecular markers 
+uniquely define bitter, low salt, and sour taste cells.
+A dramatic demonstration that each taste quality 
+is detected by a different category of taste cells comes 
+from studies of mice lacking a specific taste receptor 
+gene or cell type. These studies showed that the loss 
+of one taste modality did not affect the others. For 
+example, mice in which sweet cells have been geneti­
+cally ablated do not detect sugars but still detect amino 
+acids, bitter compounds, salts, and sour compounds. 
+Similarly, mice engineered to lack specific taste recep­
+tors cannot detect the corresponding tastants. For 
+instance, mice lacking selective bitter receptors are 
+not responsive to the corresponding bitter tastants, 

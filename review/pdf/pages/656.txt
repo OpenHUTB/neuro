@@ -1,0 +1,80 @@
+Chapter 26 / Auditory Processing by the Cochlea    611
+Figure 26–9  Forces acting on cochlear hair cells. Hair cells 
+in the cochlea are stimulated when the basilar membrane is 
+driven up and down by differences in the pressure between the 
+scala vestibuli and scala tympani. This motion is accompanied 
+by shearing movements between the tectorial membrane and 
+organ of Corti. These motions deflect the hair bundles of outer 
+hair cells, which are attached to the lower surface of the tecto­
+rial membrane. The hair bundles of inner hair cells, which are 
+not attached to the tectorial membrane, are deflected by the 
+movement of liquid in the space beneath that structure. In both 
+instances, the deflection initiates mechanoelectrical transduc­
+tion of the stimulus.
+A. When the basilar membrane is driven upward, shear 
+between the hair cells and the tectorial membrane deflects hair 
+bundles in the excitatory direction, toward their tall edge.
+B. At the midpoint of an oscillation, the hair bundles resume 
+their resting position.
+C. When the basilar membrane moves downward, the hair bun­
+dles are driven in the inhibitory direction.
+Tectorial membrane
+Inner
+hair cell
+Outer
+hair cells
+Basilar membrane
+A
+B
+C
+poorly through air; much lower frequencies are inef­
+ficiently produced and poorly captured by animals of 
+moderate size. Even in animals sensitive to relatively 
+low frequencies, such as frogs, the in vitro transduc­
+tion current in response to a step stimulus of moder­
+ate intensity rises with a time constant of only 80 μs 
+at room temperature. For mammals to be able to 
+respond to frequencies greater than 100 kHz, the hair 
+cells evidently display gating times that are an order 
+of magnitude smaller. Locating sound sources, one 
+of the most important functions of hearing, sets even 
+more stringent limits on the speed of transduction 
+(Chapter 28). A sound from a source directly to one 
+side of a person reaches the nearer ear somewhat 
+sooner than the farther, by at most 700 μs in humans. 
+An observer can locate sound sources on the basis of 
+much smaller delays, about 10 μs. For this to occur, 
+hair cells must be capable of transducing acoustic 
+waveforms with microsecond-level resolution.
+Deafness Genes Provide Components of the 
+Mechanotransduction Machinery
+Genetic studies of deafness in both humans and mouse 
+models have provided entry points into the molecular 
+composition of the mechanotransduction machinery of 
+the hair cell. In particular, the upper two-thirds of the 
+tip link consist of two parallel molecules of cadherin-23, 
+whereas the lower third comprises two parallel mol­
+ecules of protocadherin-15 (Figure 26–10). The two 
+components are joined at their tips in a Ca2+-sensitive 
+manner; lowering the extracellular Ca2+ concentration 
+below approximately 1 μM disrupts their association. 
+In humans, mutations in the genes coding for cadherin 
+23 (USH1D) and protocadherin 15 (USH1F) lead to the 
+most severe form of the Usher syndrome, an autosomal 
+recessive disorder that associates severe-to-profound 
+congenital deafness, constant vestibular dysfunction, 
+and retinitis pigmentosa with a prepubertal onset. The 
+study of other genes involved in this type of Usher 
+syndrome has revealed that the upper end of the tip 
+link is anchored to the actin core of a stereocilium by a 
+protein complex that includes the scaffolding proteins 
+sans (USH1G) and harmonin (USH1C), as well as the 
+molecular motor myosin 7a (USH1B).
+The small number of channels in a hair cell, along 
+with the lack of high-affinity ligands with which to 
+label them, explains why the biochemical identity of 
+the transduction channels has long remained uncertain. 
+However, recent genetic, biochemical, and biophysical 
+experiments indicate that four integral transmembrane 
+proteins are intimately related to the transduction 
+channel: transmembrane channel-like proteins 1 and 

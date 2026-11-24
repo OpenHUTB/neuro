@@ -1,0 +1,55 @@
+698    Part IV / Perception
+Figure 29–14  Sensory transduction in taste cells. Different 
+taste qualities involve different detection mechanisms in the api­
+cal microvilli of taste cells (see Figure 29–13B). Salty and sour 
+tastants directly activate ion channels, whereas tastants perceived 
+as bitter, sweet, or umami activate G protein–coupled receptors. 
+Bitter tastants are detected by T2R receptors, whereas sweet 
+tastants are detected by a combination of T1R2 and T1R3, and 
+umami tastants by a combination of T1R1 and T1R3.
+Each Taste Modality Is Detected by Distinct Sensory 
+Receptors and Cells
+The five taste qualities are detected by sensory recep­
+tors in the microvilli of different taste cells. There 
+are two general types of receptors: Bitter, sweet, and 
+umami tastants interact with G protein–coupled recep­
+tors, whereas salty and sour tastants interact directly 
+with specific ion channels (Figure 29–14). These inter­
+actions depolarize the taste cell, leading to the genera­
+tion of action potentials in the afferent gustatory fibers.
+Sweet Taste Receptor
+Compounds that humans perceive as sweet include 
+sugars, artificial sweeteners such as saccharin and 
+aspartame, a few proteins such as monellin and thau­
+matin, and several d-amino acids. All of these sweet-
+tasting compounds are detected by a heteromeric 
+receptor composed of two members of the T1R taste 
+receptor family, T1R2 and T1R3 (Figure 29–15). The 
+Umami (T1R1 + T1R3)
+Bitter (T2Rs)
+Sweet (T1R2 + T1R3)
+H+
+Sour (Otop1)  
+Na+
+Salty (ENaC)
+T1R receptors are a small family of three related G 
+protein–coupled receptors that participate in sweet 
+and umami detection.
+Receptors of the TIR family have a large N-terminal 
+extracellular domain (Figure 29–14) that serves as the 
+main ligand-binding domain, similar to the V2R recep­
+tor of vomeronasal neurons. This domain recognizes 
+many different sugars with low-affinity binding in the 
+millimolar range. This ensures that only high sugar 
+concentrations of nutritive value are detected. Chang­
+ing a single amino acid in this domain in mice can alter 
+an animal’s sensitivity to sweet compounds. Indeed, 
+T1R3 was initially discovered by examining genes at 
+the mouse saccharin preference (Sac) locus, a chro­
+mosomal region that governs sensitivity to saccharin, 
+sucrose, and other sweet compounds.
+In mice, taste cells with T1R2 receptors are found 
+mostly in palate, foliate, and circumvallate papillae; 
+almost invariably, those cells also possess T1R3 recep­
+tors (Figure 29–16A). Gene knockout experiments in 
+mice indicate that the T1R2/T1R3 complex mediates 

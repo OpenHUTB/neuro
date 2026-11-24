@@ -1,0 +1,100 @@
+Chapter 47 / The Growth and Guidance of Axons    1179
+of the spinal cord. In addition, activated Robo forms a 
+complex with DCC, rendering these Netrin receptors 
+incapable of responding to their ligand. The decreased 
+sensitivity of growth cones to the attractive proper-
+ties of the floor plate helps to account for the transient 
+influence of floor plate signals on axons.
+Finally, once axons have left the floor plate, they 
+turn rostrally toward their eventual synaptic targets 
+in the brain. A rostrocaudal gradient of Wnt proteins 
+expressed by floor plate cells appears to direct axon 
+growth rostrally at the ventral midline (Figure 47–18D). 
+Thus, different cues guide commissural axons during 
+distinct phases of their overall trajectory. This same 
+process is presumably played out for hundreds and 
+even thousands of classes of neurons to establish the 
+mature pattern of brain wiring.
+Highlights
+  1.  As neurons extend processes, one generally 
+becomes an axon and the others become den-
+drites. This process is called polarization. The 
+two types of processes differ in structure and 
+molecular architecture as well as function.
+  2.  Cell types differ markedly in the shape, size, 
+and branching patterns of their dendrites. 
+Type-specific dendritic features arise both from 
+intrinsic differences in transcriptional programs 
+among types and from extrinsic influences on the 
+developing dendrites.
+  3.  Interactions among dendrites are critical for 
+dendritic 
+patterning. 
+Repellent 
+interactions 
+among the dendrites of a single cell, a process 
+called self-avoidance, leads to even coverage of 
+an area, with minimal gaps or clumps. Repel-
+lent actions between dendrites of neighboring 
+cells, a process called tiling, minimizes over-
+lap of dendritic fields. In some cases, dendrites 
+avoid other dendrites from their own neuron 
+but interact with dendrites of nominally identi-
+cal neighboring cells. This process is called self-/
+non–self-discrimination.
+  4.  Growth cones at the tips of axons serve as both 
+sensory and motor elements to guide axons to 
+their destinations. Cytoskeletal elements of the 
+growth cone, including actin and myosin, propel 
+the growth.
+  5.  Receptors on the growth cone recognize and 
+bind ligands in the environment through which 
+the axon is extending, guiding the growth. These 
+interactions lead to generation of their second 
+messengers that mediate growth, turning and 
+stopping of the growth cone, and branching of 
+the axon.
+  6.  Some growth cones contain protein synthetic 
+machinery including messenger RNAs. In these 
+cases, receptors can promote local synthesis of 
+specific proteins that mediate growth or turning.
+  7.  Ligand–receptor pairs include several key fami-
+lies of molecules including cadherins, Slits and 
+their Robo receptors, semaphorins and their 
+plexin receptors, and ephrins and their Eph 
+kinase receptors.
+  8.  The growth of an axon to a distant target is bro-
+ken into discrete shorter steps. At each step, 
+molecules on the surface of or secreted by neigh-
+boring structures guide the axon. They can also 
+lead to alterations in the growth cone’s comple-
+ment of receptors, allowing it to respond to dif-
+ferent sets of cues at the subsequent stage.
+  9.  Roger Sperry proposed a chemospecificity 
+hypothesis to explain the specific growth of axons 
+from different parts of the retina to different parts 
+of the optic tectum (superior colliculus), forming 
+an orderly retinotopic map. The ephrins and their 
+receptors, the Eph kinases, are key molecules that 
+guide map formation. They are graded in expres-
+sion along the retina and tectum and act in large 
+part by repelling axons from incorrect positions 
+rather than attracting them to correct positions.
+10.  Both attractive and repellent molecules guide 
+axons across midline structures, a process called 
+decussation. Evolutionarily conserved signals 
+include Slits, netrins, and Wnts. Mutations in 
+genes that encode these ligands and receptors can 
+result in developmental neurological disorders.
+ Joshua R. Sanes 
+Selected Reading
+Bentley M, Banker G. 2016. The cellular mechanisms that 
+maintain neuronal polarity. Nat Rev Neurosci 17:611–622.
+Cang J, Feldheim DA. 2013. Developmental mechanisms of 
+topographic map formation and alignment. Annu Rev 
+Neurosci 36:51–77.
+Dong X, Shen K, Bülow HE. 2015. Intrinsic and extrinsic 
+mechanisms of dendritic morphogenesis. Annu Rev 
+Physiol 77:271–300.
+Herrera E, Erskine L, Morenilla-Palao C. 2017. Guidance of reti-
+nal axons in mammals. Semin Cell Dev Biol pii: S1084-9521.

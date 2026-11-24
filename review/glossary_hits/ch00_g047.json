@@ -1,0 +1,358 @@
+{
+ "unit_id": "ch00_g047",
+ "entries": [
+  {
+   "en": "medial division of the posteromedial bed nucleus of the stria terminalis (BNSTmpm)",
+   "zh": "终纹床核后侧的内侧分裂",
+   "abbrev": [
+    "BNSTmpm"
+   ],
+   "source_line": 4198
+  },
+  {
+   "en": "MECP2 duplication syndrome (MDS)",
+   "zh": "甲基-CpG结合蛋白重复综合症",
+   "abbrev": [
+    "MDS"
+   ],
+   "source_line": 4192
+  },
+  {
+   "en": "medial nucleus of the dorsolateral thalamus (DLM)",
+   "zh": "丘脑背外侧内侧核",
+   "abbrev": [
+    "DLM"
+   ],
+   "source_line": 4226
+  },
+  {
+   "en": "Medial Nucleus of the Trapezoid Body (MNTB)",
+   "zh": "斜方体内侧核",
+   "abbrev": [
+    "MNTB"
+   ],
+   "source_line": 4229
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  },
+  {
+   "en": "No mechanoreceptor potential C (NOMPC)",
+   "zh": "无机械感受器电位C",
+   "abbrev": [
+    "NOMPC"
+   ],
+   "source_line": 4189
+  },
+  {
+   "en": "medial frontal cortex (mF10)",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [
+    "mF10"
+   ],
+   "source_line": 4204
+  },
+  {
+   "en": "dorsomedial prefrontal cortex (DMPFC)",
+   "zh": "背内侧前额叶皮层",
+   "abbrev": [
+    "DMPFC"
+   ],
+   "source_line": 1897
+  },
+  {
+   "en": "medial ganglionic eminence",
+   "zh": "内侧神经节隆起",
+   "abbrev": [],
+   "source_line": 4207
+  },
+  {
+   "en": "medial geniculate nucleus (MGN)",
+   "zh": "内侧膝状体核",
+   "abbrev": [
+    "MGN"
+   ],
+   "source_line": 4210
+  },
+  {
+   "en": "medial prefrontal cortex",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [],
+   "source_line": 4232
+  },
+  {
+   "en": "medial reticular formation (MRF)",
+   "zh": "内侧网状结构",
+   "abbrev": [
+    "MRF"
+   ],
+   "source_line": 4241
+  },
+  {
+   "en": "medial superior temporal area (MST)",
+   "zh": "上颞内侧区",
+   "abbrev": [
+    "MST"
+   ],
+   "source_line": 4247
+  },
+  {
+   "en": "medial superior temporal (MST)",
+   "zh": "内侧颞叶上部",
+   "abbrev": [
+    "MST"
+   ],
+   "source_line": 4259
+  },
+  {
+   "en": "medial vestibulospinal tracts (MVST)",
+   "zh": "内前庭脊髓束",
+   "abbrev": [
+    "MVST"
+   ],
+   "source_line": 4265
+  },
+  {
+   "en": "% median preoptic nuclei median preoptic nucleus (MNPO, MnPO)",
+   "zh": "正中视前核",
+   "abbrev": [
+    "MNPO, MnPO"
+   ],
+   "source_line": 4269
+  },
+  {
+   "en": "medium spiny neuron",
+   "zh": "中型多棘神经元",
+   "abbrev": [],
+   "source_line": 4275
+  },
+  {
+   "en": "bed nucleus of the stria terminalis (BNST)",
+   "zh": "终纹床核",
+   "abbrev": [
+    "BNST"
+   ],
+   "source_line": 770
+  },
+  {
+   "en": "interstitial nucleus of the medial longitudinal fasciculus",
+   "zh": "内侧纵束间质核",
+   "abbrev": [],
+   "source_line": 3371
+  },
+  {
+   "en": "lateral geniculate nucleus (LGN)",
+   "zh": "外侧膝状体核",
+   "abbrev": [
+    "LGN"
+   ],
+   "source_line": 3789
+  },
+  {
+   "en": "Medial Geniculate Body (MGB)",
+   "zh": "内侧膝状体",
+   "abbrev": [
+    "MGB"
+   ],
+   "source_line": 4201
+  },
+  {
+   "en": "medial intraparietal area (MIP)",
+   "zh": "内顶叶内区",
+   "abbrev": [
+    "MIP"
+   ],
+   "source_line": 4217
+  },
+  {
+   "en": "Medial Superior Olive(MSO)",
+   "zh": "内侧上橄榄",
+   "abbrev": [
+    "MSO"
+   ],
+   "source_line": 4244
+  },
+  {
+   "en": "Ventral Nucleus of the Trapezoid Body(MNTB)",
+   "zh": "斜方体腹侧核",
+   "abbrev": [
+    "MNTB"
+   ],
+   "source_line": 7579
+  },
+  {
+   "en": "ventrolateral prefrontal cortex (VLPFC, F47)",
+   "zh": "腹外侧前额叶皮层",
+   "abbrev": [
+    "VLPFC, F47"
+   ],
+   "source_line": 7628
+  },
+  {
+   "en": "dorsomedial nucleus of the hypothalamus (DMH)",
+   "zh": "下丘脑背内侧核",
+   "abbrev": [
+    "DMH"
+   ],
+   "source_line": 1900
+  },
+  {
+   "en": "lateral vestibulospinal tracts (LVST)",
+   "zh": "外前庭脊髓束",
+   "abbrev": [
+    "LVST"
+   ],
+   "source_line": 3843
+  },
+  {
+   "en": "medial amygdala (MeA)",
+   "zh": "内侧杏仁核",
+   "abbrev": [
+    "MeA"
+   ],
+   "source_line": 4195
+  },
+  {
+   "en": "medial preoptic nucleus",
+   "zh": "视前内侧核",
+   "abbrev": [],
+   "source_line": 4235
+  },
+  {
+   "en": "medulla nuclei",
+   "zh": "延髓网状结构",
+   "abbrev": [],
+   "source_line": 4278
+  },
+  {
+   "en": "medullary reticular formation",
+   "zh": "延髓网状结构",
+   "abbrev": [],
+   "source_line": 4284
+  },
+  {
+   "en": "inferior posterior regions of prefrontal cortex (IPPFC)",
+   "zh": "后下部前额叶皮层",
+   "abbrev": [
+    "IPPFC"
+   ],
+   "source_line": 3269
+  },
+  {
+   "en": "Lateral Superior Olivary (LSO)",
+   "zh": "外侧上橄榄",
+   "abbrev": [
+    "LSO"
+   ],
+   "source_line": 3834
+  },
+  {
+   "en": "medial longitudinal fasciculus",
+   "zh": "内侧纵束",
+   "abbrev": [],
+   "source_line": 4223
+  },
+  {
+   "en": "methyl-CpG-binding protein-2 (MECP2)",
+   "zh": "甲基-CpG结合蛋白",
+   "abbrev": [
+    "MECP2"
+   ],
+   "source_line": 4352
+  },
+  {
+   "en": "paramedian pontine reticular formation (PPRF)",
+   "zh": "脑桥旁正中网状结构",
+   "abbrev": [
+    "PPRF"
+   ],
+   "source_line": 5134
+  },
+  {
+   "en": "pontomedullary reticular formation (PMRF)",
+   "zh": "桥髓网状结构",
+   "abbrev": [
+    "PMRF"
+   ],
+   "source_line": 5632
+  },
+  {
+   "en": "prefrontal cortex (F46)",
+   "zh": "前额叶皮层",
+   "abbrev": [
+    "F46"
+   ],
+   "source_line": 5670
+  },
+  {
+   "en": "reticular nucleus of the thalamus (RT)",
+   "zh": "丘脑网状核",
+   "abbrev": [
+    "RT"
+   ],
+   "source_line": 6076
+  },
+  {
+   "en": "ventral lateral aspect of the ventromedial hypothalamic nucleus (vlVMH)",
+   "zh": "下丘脑腹内侧核的腹侧侧面",
+   "abbrev": [
+    "vlVMH"
+   ],
+   "source_line": 7573
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

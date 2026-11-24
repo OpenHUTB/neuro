@@ -1,0 +1,101 @@
+Chapter 62 / Disorders Affecting Social Cognition: Autism Spectrum Disorder     1531
+likely to be quite small. First, it is important to recall 
+that the basis for the MMR hypothesis has been thor­
+oughly debunked, and consequently, the prior prob­
+ability that vaccines are major etiological factors is 
+extremely low. Second, even in very large research 
+cohorts, it has so far not been possible to detect a risk 
+signal. Third, although there is a subset of children 
+with ASD who show developmental regression in the 
+second year of life, there is often evidence on careful 
+examination of preexisting delay. In the final analy­
+sis, although the current level of understanding of 
+pathophysiological mechanisms makes it impossible 
+to definitively exclude any etiological contributor in a 
+single individual, what is incontrovertible is that the 
+risks to children of not receiving vaccinations are clear, 
+measurable, and far greater overall than the role vac­
+cines might play in ASD risk.
+Although the evidence for a predominantly 
+genetic contribution has been consistent, until recently, 
+the search for risk genes contributing to nonsyndromic 
+forms of ASD proved to be extremely challenging. Now, 
+as will be discussed below, technological advances and 
+changes in research culture have transformed the field. 
+Moreover, critically important initial insights into both 
+the genetics and neurobiology of ASD have emerged 
+from the investigation of well-characterized genetic 
+neurodevelopmental disorders, sometimes referred to 
+as Mendelian syndromes (those with a single causa­
+tive gene or genomic locus to the condition). These dis­
+orders typically manifest with intellectual disability, 
+often with evidence of social impairment. Several of 
+these syndromes, including fragile X, Rett, Williams, 
+and Prader-Willi/Angelman syndromes, have been 
+particularly important in beginning to elaborate the 
+biology of ASD.
+Rare Genetic Syndromes Have Provided 
+Initial Insights Into the Biology of Autism 
+Spectrum Disorders
+Fragile X Syndrome
+Fragile X syndrome is a common form of chromo­
+some X–linked intellectual disability. Patients display 
+a range of behavioral abnormalities including poor 
+eye contact, social anxiety, and repetitive behaviors. 
+In addition, approximately 30% of boys with fragile 
+X meet the all diagnostic criteria for ASD. Moreover, 
+in research with multiple cohorts, up to 1% of par­
+ticipants with apparently idiopathic ASD also carried 
+fragile X mutations. The overall prevalence is approxi­
+mately 1 in 4,000 boys and 1 in 8,000 girls.
+The fragile X mutation is quite remarkable. The 
+FMR1 gene on the X chromosome includes the nucleo­
+tide triplet CGG. In normal individuals, this triplet is 
+repeated in approximately 30 copies. In fragile X syn­
+drome patients, the number of repeats is more than 
+200, with approximately 800 repeats being most 
+common. This expansion of trinucleotide repeats has 
+since been observed in other genes leading to neuro­
+logical diseases, such as Huntington disease (Chapters 2 
+and 63). When the number of CGG repeats exceeds 
+200, the FMR1 gene regulatory region becomes heavily 
+methylated, and gene expression is shut off. Conse­
+quently, in these children, the fragile X mental retarda­
+tion protein (FMRP) is lacking.
+Lack of functional FMRP is considered responsi­
+ble for fragile X syndrome. FMRP is a selective RNA-
+binding protein that blocks translation of messenger 
+RNA until protein synthesis is required. It is found 
+with ribosomes at the base of dendritic spines, where 
+it regulates local dendritic protein synthesis that is 
+needed for synaptogenesis and certain forms of long-
+lasting synaptic changes associated with learning and 
+memory (Chapters 52 and 53). Interestingly, long-term 
+depression of excitatory synaptic transmission, a form 
+of long-lasting synaptic change that requires local pro­
+tein synthesis, is enhanced in a mouse model of frag­
+ile X syndrome in which the gene encoding FMRP has 
+been deleted. Loss of FMRP may enhance long-term 
+depression by allowing excess translation of the mes­
+senger RNAs important for synaptic plasticity.
+An exciting implication of these data is that antag­
+onists of the type 5 metabotropic glutamate recep­
+tor (mGluR5), the activation of which is required for 
+the enhanced protein synthesis underlying long-term 
+depression, may lessen the excess protein translation. 
+In fact, compounds with this activity have been found 
+to rescue the mutant phenotype in mouse and fruit fly 
+models. Thus far, clinical trials of mGluR5 antagonists 
+for individuals with fragile X with ASD have not shown 
+efficacy against the defined clinical end points. How­
+ever, it is still too early to tell whether these initial for­
+ays into rational drug design for neurodevelopmental 
+disorders may or may not be promising in the long run. 
+A range of challenges have confronted these pioneering 
+efforts, including measuring change in individuals with 
+ASD, identifying ideal clinical end points, and deter­
+mining the best age for evaluating interventions.
+Rett Syndrome
+Another single-gene disorder showing overlap with 
+ASD is Rett syndrome, a devastating disorder that 
+primarily affects girls. Affected females have normal 

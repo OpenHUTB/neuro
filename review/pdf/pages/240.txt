@@ -1,0 +1,103 @@
+Chapter 9 / Membrane Potential and the Passive Electrical Properties of the Neuron    195
+gradients interact to determine the cell’s resting mem­
+brane potential?
+To answer these questions, it is easiest to examine 
+first only the diffusion of K+ and Na+. Let us return to 
+the simple example of a cell having only K+ channels, 
+with concentration gradients for K+, Na+, Cl−, and A− as 
+shown in Table 9–1. Under these conditions, the rest­
+ing membrane potential Vr  is determined solely by the 
+K+ concentration gradient and is equal to EK (−75 mV) 
+(Figure 9–4A).
+Now consider what happens if a few resting 
+Na+ channels are added to the membrane, making it 
+slightly permeable to Na+. Two forces drive Na+ into 
+the cell: Na+ tends to flow into the cell down its chemi­
+cal concentration gradient, and it is driven into the cell 
+by the negative electrical potential difference across 
+the membrane (Figure 9–4B). The influx of Na+ depo­
+larizes the cell, but only slightly from the K+ equilib­
+rium potential (−75 mV). The new membrane potential 
+does not come close to the Na+ equilibrium potential of 
++55 mV because there are many more resting K+ chan­
+nels than Na+ channels in the membrane.
+As soon as the membrane potential begins to depo­
+larize from the value of the K+ equilibrium potential, K+ 
+flux is no longer in equilibrium across the membrane. 
+The reduction in the electrical force driving K+ into the 
+cell means that there is now a net flow of K+ out of 
+the cell, tending to counteract the Na+ influx. The more 
+the membrane potential is depolarized and driven 
+away from the K+ equilibrium potential, the greater is 
+the net electrochemical force driving K+ out of the cell 
+and consequently the greater the net K+ efflux. Even­
+tually the membrane potential reaches a new resting 
+level at which the increased outward movement of K+ 
+just balances the inward movement of Na+ (Figure 
+9–4C). This balance point (usually approximately −65 mV) 
+is far from the Na+ equilibrium potential (+55 mV) and 
+is only slightly more positive than the K+ equilibrium 
+potential (−75 mV).
+To understand how this balance point is deter­
+mined, bear in mind that the magnitude of the flux of 
+an ion across a cell membrane is the product of its 
+electrochemical driving force (the sum of the electrical 
+and chemical driving forces) and the conductance of 
+the membrane to the ion:
+ion flux = (electrical driving force 
++ chemical driving force) 
+× membrane conductance.
+In a resting nerve cell, relatively few Na+ channels 
+are open, so the membrane conductance of Na+ is quite 
+low. Thus, despite the large chemical and electrical 
+forces driving Na+ into the cell, the influx of Na+ is 
+small. In contrast, many K+ channels are open in the 
+membrane of a resting cell so that the membrane con­
+ductance of K+ is relatively large. Because of the high 
+conductance of K+ relative to Na+ in the cell at rest, the 
+small net outward force acting on K+ is enough to pro­
+duce a K+ efflux equal to the Na+ influx.
+The Electrochemical Gradients of Sodium, 
+Potassium, and Calcium Are Established by Active 
+Transport of the Ions
+As we have seen, the passive movement of K+ out of 
+the resting cell through open channels balances the 
+passive movement of Na+ into the cell. However, this 
+steady leakage of ions cannot be allowed to continue 
+unopposed for any appreciable length of time because 
+the Na+ and K+ gradients would eventually run down, 
+reducing the resting membrane potential.
+Dissipation of ionic gradients is prevented by the 
+sodium-potassium pump (Na+-K+ pump), which moves 
+Na+ and K+ against their electrochemical gradients: 
+It extrudes Na+ from the cell while taking in K+. The 
+pump therefore requires energy, and the energy comes 
+from hydrolysis of ATP. Thus, at the resting membrane 
+potential, the cell is not in equilibrium but rather in 
+a steady state: There is a continuous passive influx of 
+Na+ and efflux of K+ through resting channels that is 
+exactly counterbalanced by the Na+-K+ pump.
+As we saw in the previous chapter, pumps are sim­
+ilar to ion channels in that they catalyze the movement 
+of ions across cell membranes. However, they differ in 
+two important respects. First, whereas ion channels are 
+passive conduits that allow ions to move down their 
+electrochemical gradient, pumps require a source of 
+chemical energy to transport ions against their electro­
+chemical gradient. Second, ion transport is much faster 
+in channels: Ions typically flow through channels at a 
+rate of 107 to 108 per second, whereas pumps operate at 
+speeds more than 10,000 times slower.
+The Na+-K+ pump is a large membrane-spanning 
+protein with catalytic binding sites for Na+ and ATP 
+on its intracellular surface and for K+ on its extracellu­
+lar surface. With each cycle, the pump hydrolyzes one 
+molecule of ATP. (Because the Na+-K+ pump hydro­
+lyzes ATP, it is also referred to as the Na+-K+ ATPase.) It 
+uses this energy of hydrolysis to extrude three Na+ ions 
+from the cell and bring in two K+ ions. The unequal 
+flux of Na+ and K+ ions causes the pump to generate 
+a net outward ionic current. Thus, the pump is said 
+to be electrogenic. This pump-driven efflux of positive 
+charge tends to set the resting potential a few millivolts 
+more negative than would be achieved by the passive 

@@ -1,0 +1,188 @@
+Chapter 18 / Receptors of the Somatosensory System    415
+Table 18–2  Receptor Types Active in Somatic Sensory Processing
+Receptor type
+Fiber 
+group1
+Fiber 
+name
+Receptor
+Marker(s)
+Modality
+Cutaneous mechanoreceptors
+ 
+ 
+ 
+ 
+Touch
+  Meissner corpuscle 
+Aα,β
+RA1
+Piezo2
+cRet/Npy2r/
+NFH
+  Stroking, flutter
+  Merkel disk receptor
+Aα,β
+SA1
+Piezo2
+Troma1/
+Keratin8/Npy2r
+  Pressure, texture
+  Pacinian corpuscle2
+Aα,β
+RA2
+Piezo2
+cRet/Npy2r/
+NFH
+  Vibration
+  Ruffini ending
+Aα,β
+SA2
+Piezo2
+ 
+  Skin stretch
+  Hair (guard)
+Aα,β
+Aβ RA-LTMR
+Piezo2
+cRet/Npy2r/
+NFH
+  Stroking, hair movement
+  Hair (awl/auchene)
+Aδ
+Aδ-LTMR
+Piezo2
+TrkB
+  Light stroking, air puff
+  Field receptor
+  (circumferential endings)
+Aβ
+Aβ 
+Field-LTMR
+Piezo2
+NFH
+  Skin stretch
+  Hair (zigzag)
+C
+C-LTMR
+ 
+TH
+  Slow stroking, gentle 
+touch
+Thermal receptors
+ 
+ 
+ 
+ 
+Temperature
+  Cool receptors
+Aδ
+III
+TRPM8
+ 
+  Skin cooling (<25°C)
+  Warm receptors 
+C
+IV
+TRPV3
+ 
+  Skin warming (>35°C)
+  Heat nociceptors 
+Aδ
+III
+TRPV1/
+TRPV2
+ 
+  Hot temperature (>45°C)
+  Cold nociceptors 
+C
+IV
+TRPA1/
+TRPM8
+ 
+  Cold temperature (<5°C)
+Nociceptors
+ 
+ 
+ 
+ 
+Pain
+  Mechanical
+Aδ
+III
+ 
+CGRP
+  Sharp, pricking pain
+  Thermal-mechanical (heat)
+Aδ
+III
+TRPV2
+ 
+  Burning pain
+  Thermal-mechanical (cold)
+C
+IV
+TRPV1/
+TRPA1
+IB4
+  Freezing pain
+  Polymodal
+C
+IV
+TRPV1/
+TRPA1
+ 
+  Slow, burning pain
+Muscle and skeletal 
+mechanoreceptors
+ 
+ 
+ 
+ 
+Limb proprioception
+  Muscle spindle primary
+Aα
+Ia
+Piezo2
+PV/NFH
+  Muscle length and speed
+  Muscle spindle secondary
+Aβ
+II
+Piezo2
+PV/NFH
+  Muscle stretch
+  Golgi tendon organ
+Aα
+Ib
+Piezo2
+PV/NFH
+  Muscle contraction
+  Joint capsule receptors
+Aβ
+II
+ 
+ 
+  Joint angle
+  Stretch-sensitive free endings
+Aδ
+III
+ 
+ 
+  Excess stretch or force
+1See Table 18–1.
+2Pacinian corpuscles are also located in the mesentery, between layers of muscle, and on interosseous membranes.
+a mechanism termed force from filaments (Figure 18–5B). 
+In this arrangement, mechanical force applied to the 
+skin or muscle by direct pressure or lateral stretch of the 
+tissue distorts the extracellular matrix or intracellular 
+cytoskeletal proteins (actin, integrins, microtubules). 
+These tethering molecules interact with the receptor-
+channel proteins, change their conformation, and open 
+cation channels. The extracellular linkage to the chan­
+nel proteins is elastic and often represented as a spring-
+loaded gate. Direct channel gating in this model may be 
+produced by forces that stretch the extracellular linkage 
+protein. The channel closes when the force is removed. 
+This type of direct channel gating is used by hair cells of 
+the inner ear and by some touch receptors in the skin.

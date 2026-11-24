@@ -1,0 +1,100 @@
+922    Part V / Movement
+potentials. In the section on cerebellar learning, we 
+will see how this recurrent loop could allow the cer­
+ebellar cortex to control the inputs that cause adaptive 
+changes in the synapses on its Purkinje cells.
+The Cerebellum Is Hypothesized to Perform 
+Several General Computational Functions
+We know that the cerebellum is important for motor 
+control and some nonmotor functions. Even though we 
+do not yet know how the cerebellar circuit controls these 
+functions, we are able to identity aspects of the control 
+that seem to be particularly “cerebellar.” These include 
+reliable feedforward control, internal control of timing, 
+integration of sensory inputs with corollary discharge, 
+and state estimation through internal models.
+The Cerebellum Contributes to Feedforward 
+Sensorimotor Control
+Sensory feedback is by its nature delayed. Therefore, 
+when  a movement is initiated there is a period of time 
+before any useful sensory feedback is received about 
+the movement. We saw earlier that cerebellar damage 
+causes movement disorders that appear to result from 
+out-of-date sensory feedback. If so, it is reasonable 
+to assume that the cerebellum regulates and coordi­
+nates movement by preprogramming and coordinat­
+ing commands for muscular contraction prior to the 
+arrival of useful sensory feedback. The cerebellar 
+output anticipates the muscular contractions that will 
+be needed to bring a movement smoothly, accurately, 
+and quickly to the desired endpoint, and uses sen­
+sory feedback mainly to monitor and improve its own 
+performance.
+Like neurons in the motor cortex, cerebellar neu­
+rons are activated before movement. Still, lesion stud­
+ies and the symptoms in human motor disorders 
+imply that the cerebellum and motor cortex play very 
+different roles in movement. Lesions of the cerebellum 
+disrupt the accuracy and coordination of voluntary 
+movement, while lesions of the cerebral cortex largely 
+prevent movement.
+In addition, the pattern of cerebellar activity, not 
+simply the rate of activity, conveys information for 
+movement control. This is illustrated in mouse models 
+of cerebellar disease. Deletion of certain ion channels 
+produces excessive variability of Purkinje cell simple-
+spike firing patterns, which seems to lead to ataxia. This 
+suggests that the regularity of cerebellar activity must 
+be closely regulated to achieve normal movement.
+The Cerebellum Incorporates an Internal Model of 
+the Motor Apparatus
+To program the correct muscle contractions for a 
+smooth, accurate arm movement, the cerebellum needs 
+to have some information about the physical configu­
+ration of the arm. Thus, it needs to create and maintain 
+what are called “internal models” of the motor appara­
+tus (Chapter 30). Internal models allow the cerebellum 
+to perform a computation that helps the brain make 
+good estimates of the exact muscle forces needed to 
+move an arm in a desired manner.
+An accurate inverse dynamic model of the arm, 
+for example, can process sensory data about the cur­
+rent posture of the arm and automatically generate a 
+sequence of properly timed and scaled commands to 
+move the hand to a new desired position. An accurate 
+forward dynamic model does the opposite: It processes 
+a copy of a motor command and makes a predic­
+tion about the upcoming kinematics (ie, position and 
+speed) of the arm movement. Recordings of the output 
+of the cerebellum have provided evidence compatible 
+with the idea that the cerebellum contains both types 
+of models and that they are used to program both arm 
+and eye movements.
+One reason that the cerebellum may need these 
+types of models for motor control is because of the com­
+plexities associated with moving linked segments of the 
+body. Consider the mechanics of making a simple arm 
+movement. Because of the mechanics of the arm and the 
+momentum it develops when moving, movement of 
+the forearm alone causes inertial forces that passively 
+move the upper arm. If a subject wants to flex or extend 
+the elbow without simultaneously moving the shoul­
+der, then muscles acting at the shoulder must contract 
+to prevent its movement. These stabilizing contractions 
+of the shoulder joint occur almost perfectly in healthy 
+subjects but not in patients with cerebellar damage, who 
+experience difficulty controlling the inertial interactions 
+among multiple segments of a limb (Figure 37–1B). As a 
+result, patients exhibit greater inaccuracy of multi-joint 
+versus single-joint movements.
+In conclusion, the cerebellum uses internal models 
+to allow it to preprogram a sequence of muscle contrac­
+tions that will generate smooth, accurate movement. It 
+also anticipates the forces that result from the mechani­
+cal properties of a moving limb. We do not yet know 
+what these internal models look like in terms of the 
+activity of cerebellar neurons, the circuits that oper­
+ate as internal models, or how the cerebellar output is 
+transformed into muscle forces. However, given that the 
+properties of the limbs change throughout life, we can 
+be confident that the cerebellum’s learning capabilities 

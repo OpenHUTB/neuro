@@ -1,0 +1,98 @@
+82    Part I / Overall Perspective
+cross the midline to the other side of the brain, the right 
+side of the brain receives sensory information from the 
+left side of the body, and vice versa. The fibers of the 
+medial lemniscus end in a specific subdivision of 
+the thalamus called the ventral posterior lateral nucleus 
+(Figure 4–1). There the fibers maintain their somatotopic 
+organization such that those carrying information from 
+the lower body end laterally and those carrying infor­
+mation from the upper body end medially.
+The Thalamus Is an Essential Link Between 
+Sensory Receptors and the Cerebral Cortex
+The thalamus is an egg-shaped structure that consti­
+tutes the dorsal portion of the diencephalon. It con­
+tains a class of excitatory neurons called thalamic relay 
+cells that convey sensory input to the primary sensory 
+areas of the cerebral cortex. However, the thalamus is 
+not merely a relay. It acts as a gatekeeper for informa­
+tion to the cerebral cortex, preventing or enhancing 
+the passage of specific information depending on the 
+behavioral state of the organism.
+The cerebral cortex has feedback projections that 
+terminate, in part, in a special portion of the thalamus 
+called the thalamic reticular nucleus. This nucleus 
+forms a thin sheet around the thalamus and is made up 
+almost totally of inhibitory neurons that synapse onto 
+the relay cells. It does not project to the neocortex at 
+all. In addition to receiving feedback projections from 
+the neocortex, the reticular nucleus receives input from 
+axons leaving the thalamus en route to the neocortex, 
+enabling the thalamus to modulate the response of its 
+relay cells to incoming sensory information.
+The thalamus is a good example of a brain region 
+made up of several well-defined nuclei. As many as 
+50 thalamic nuclei have been identified (Figure 4–7). 
+Some nuclei receive information specific to a sensory 
+modality and project to a specific area of the neocor­
+tex. For example, cells in the ventral posterior lateral 
+nucleus (where the medial lemniscus terminates) pro­
+cess somatosensory information, and their axons pro­
+ject to the primary somatosensory cortex (Figures 
+4–1 and 4–7). Projections from the retinal ganglion cells 
+terminate in another portion of the thalamus called the 
+lateral geniculate nucleus (Figure 4–7). Neurons in 
+this nucleus project in turn to the visual cortex. Other 
+portions of the thalamus participate in motor func­
+tions, transmitting information from the cerebellum 
+and basal ganglia to the motor regions of the frontal 
+lobe. Axons from cells of the thalamus that project 
+to the neocortex travel in the corona radiata, a large 
+Figure 4–7  The major subdivisions of the thalamus. The 
+thalamus is the critical relay for the flow of sensory informa­
+tion from peripheral receptors to the neocortex. Somatosen­
+sory information is conveyed from dorsal root ganglia to the 
+ventral posterior lateral nucleus and from there to the primary 
+somatosensory cortex. Likewise, visual information from the 
+retina reaches the lateral geniculate nucleus, from which it is 
+conveyed to the primary visual cortex in the occipital lobe. Each 
+of the sensory systems, except olfaction, has a similar process­
+ing step within a distinct region of the thalamus.
+Anterior nuclei
+Reticular nucleus
+Ventrolateral nuclei:
+1. Lateral dorsal
+2. Lateral posterior
+Pulvinar
+3. Ventral anterior
+4. Ventral lateral
+6. Ventral posterior
+    lateral
+5. Ventral posterior
+    medial
+Lateral geniculate nucleus
+Posterior
+nuclei
+Medial nuclei
+Medial geniculate
+nucleus
+Internal medullary
+lamina
+Midline nuclei
+Intralaminar nuclei
+Visual cortex
+Visual
+cortex
+Somatosensory cortex
+Primary
+somatosensory
+cortex
+Retina
+Dorsal column
+nuclei
+Dorsal column
+nuclei
+Dorsal root
+ganglion
+Thalamus
+Retina

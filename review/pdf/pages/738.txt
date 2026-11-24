@@ -1,0 +1,58 @@
+Chapter 29 / Smell and Taste: The Chemical Senses    693
+Figure 29–10  Olfactory pathways from the 
+antenna to the brain in Drosophila.
+A. The axons of olfactory neurons with cell bod­
+ies and dendrites in the antenna and maxillary 
+palp project axons to the antennal lobe. Projec­
+tion neurons in the antennal lobe then project to 
+two regions of the fly brain, the mushroom body 
+and lateral protocerebrum. (Reproduced, with 
+permission, from Takaki Komiyama and Liqun Luo.)
+B. The neurons that express one type of olfac­
+tory receptor gene, detected by RNA in situ 
+hybridization, are scattered in the maxillary palp 
+(1) or antenna (2, 3).
+C. All neurons that express the olfactory recep­
+tor gene OR47 converge on a glomerulus in the 
+antennal lobe. (Reproduced, with permission, 
+from Vosshall et al. 1999; Vosshall, Wong, and 
+Axel 2000.)
+D. Each odorant elicits a physiological response 
+from a subset of glomeruli in the antennal lobe. 
+Two-photon calcium imaging was used to detect 
+odor-evoked signals. (Reproduced, with permis­
+sion, from Wang et al. 2003. Copyright © 2003 
+Elsevier.)
+Mushroom
+body 
+Lateral
+protocerebrum
+Maxillary 
+palp
+1  DOR 71 
+2  DOR 87 
+3  DOR 67 
+B2, B3 
+C,D 
+Arista
+Antenna
+A  Olfactory pathways
+B  Organization of receptor expression
+C 
+D 
+OR 47
+B1 
+Antennal 
+lobe
+Benzaldenhyde
+Isoamyl acetate
+receptor genes, suggesting a wide variation in receptor 
+number in insects.
+Despite molecular differences in receptors, the 
+anatomical organization of the fly’s olfactory system 
+is quite similar to that of vertebrates. Each olfactory 
+neuron expresses one or sometimes two functional 
+odorant receptor genes. The neurons expressing a 
+particular gene are loosely localized to a region of the 
+antenna but interspersed with neurons expressing other 
+genes (Figure 29–10B). This scattered distribution is 

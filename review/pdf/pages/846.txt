@@ -1,0 +1,75 @@
+Chapter 33 / Locomotion    801
+Mesencephalic
+locomotor region
+Slow walk
+Extension
+Flexion
+Left
+hind limb
+Right
+hind limb
+Stimulation
+intensity
+Fast walk
+Trot
+Gallop
+0.5 s
+MLR
+Medial
+reticular
+formation
+Rostral
+pons
+B
+A
+Caudal
+pons
+Medulla
+Spinal
+cord
+Thoracic
+Lumbar
+VLF
+Spinal
+locomotor
+system
+Ventrolateral
+funiculus
+Stimulate
+MLR
+Figure 33–10  The mesencephalic locomotor region initiates 
+locomotion.
+A. Electrical stimulation of the mesencephalic locomotor region 
+(MLR) in the cat initiates locomotion by activating neurons in 
+the medial reticular formation whose axons descend in the ven­
+trolateral funiculus (VLF) to the spinal locomotor system.
+B.  When the strength of electrical stimulation of the MLR in a 
+decerebrate cat walking on a treadmill is gradually increased, 
+the gait and rate of stepping change from slow walking to trot­
+ting and finally to galloping. As the cat progresses from trotting 
+to galloping, the hind limbs shift from alternating to in-phase 
+activity. (Adapted from Shik et al. 1966.)
+the postural activity that is needed for the animal to 
+locomote (see later discussion).
+Evidence for the existence of a serotonergic loco­
+motor pathway in mammals is restricted to experi­
+ments in rats that have shown the involvement of 
+serotonergic neurons in the caudal brain stem. The 
+mechanisms by which the final command signals from 
+the brain stem to the spinal cord activate the spinal 
+locomotor networks, maintain their activity, and allow 
+the expression of different gaits are unknown.
+The episodic nature of locomotion indicates that 
+the initiating signals may be complemented by stop 
+commands to allow for sudden locomotor arrest. 
+Such signals have been found in Xenopus tadpole, in 
+which head contact with obstacles activates GABAer­
+gic descending pathways that immediately terminate 
+swimming. Likewise, in decerebrate cats, tonic electri­
+cal stimulation of the medullary and caudal pontine 
+reticular formation leads to a general motor inhibition. 
+Studies in mice have identified a restricted contingent 
+of V2a neurons in the reticular formation that medi­
+ate an immediate arrest of ongoing locomotor activity. 
+Such “V2a stop neurons” send a behaviorally relevant 
+stop signal via descending projections to inhibitory 

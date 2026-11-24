@@ -1,0 +1,71 @@
+Chapter 17 / Sensory Coding    407
+Johansson RS, Vallbo AB. 1979. Detection of tactile stimuli. 
+thresholds of afferent units related to psychophysical 
+thresholds in the human hand. J Physiol 297:405–422.
+Johnson KO, Hsiao SS, Yoshioka T. 2002. Neural coding and 
+the basic law of psychophysics. Neuroscientist 8:111–121.
+Kant I. [1781/1787] 1961. Critique of Pure Reason. NK Smith 
+(transl.). London: Macmillan.
+Kirkland KL, Gerstein GL. 1999. A feedback model of atten­
+tion and context dependence in visual cortical networks. 
+J Comput Neurosci 7:255–267.
+LaMotte RH, Mountcastle VB. 1975. Capacities of humans 
+and monkeys to discriminate between vibratory stim­
+uli of different frequency and amplitude: a correlation 
+between neural events and psychophysical measure­
+ments. J Neurophysiol 38:539–559.
+Li HH, Rankin J, Rinzel J, Carrasco M, Heeger DJ. 2017. 
+Attention model of binocular rivalry. Proc Natl Acad Sci 
+U S A 114:E6192-E6201.
+Livingstone MS, Hubel DH. 1987. Psychophysical evidence 
+for separate channels for the perception of form, color, 
+movement, and depth. J Neurosci 7:3416–3468.
+Locke J. 1690. An Essay Concerning Human Understanding: In 
+Four Books, Book 2, Chapter 1. London.
+Mountcastle VB, Talbot WH, Kornhuber HH. 1966. The neu­
+ral transformation of mechanical stimuli delivered to the 
+monkey’s hand. In: AVS de Reuck, J Knight (eds). Ciba 
+Foundation Symposium: Touch, Heat and Pain, pp. 325–351. 
+London: Churchill.
+Ochoa J, Torebjörk E. 1983. Sensations evoked by intraneural 
+microstimulation of single mechanoreceptor units inner­
+vating the human hand. J Physiol 342:633–654.
+Raichle ME. 2011. The restless brain. Brain Connect 1:3–12.
+Roy A, Steinmetz PN, Hsiao SS, Johnson KO, Niebur E. 2007. 
+Synchrony: a neural correlate of somatosensory attention. 
+J Neurophysiol 98:1645–1661.
+Shepherd GM. 1994. Neurobiology, 3rd ed. New York: Oxford 
+Univ. Press.
+Smith SM, Beckmann CF, Andersson J, et al. 2013. Resting-
+state fMRI in the Human Connectome Project. Neuroim­
+age 80:144–168.
+Stevens CF. 2015. What the fly’s nose tells the fly’s brain. Proc 
+Natl Acad Sci U S A 112:9460–9465.
+Stevens CF. 2018. Conserved features of the primate face 
+code. Proc Natl Acad Sci U S A 115:584–588.
+Stringer C, Pachitariu M, Steinmetz N, Carandini M, 
+Harris KD. 2019. High-dimensional geometry of popula­
+tion responses in visual cortex. Nature 571:361–365.
+Swets JA. 1973. The relative operating characteristic in psy­
+chology: a technique for isolating effects of response bias 
+finds wide use in the study of perception and cognition. 
+Science 182:990–1000.
+Swets JA. 1986. Indices of discrimination or diagnostic 
+accuracy: their ROCs and implied models. Psychol Bull 
+99:100–117.
+Talbot WH, Darian-Smith I, Kornhuber HH, Mountcastle 
+VB. 1968. The sense of flutter-vibration: comparison of the 
+human capacity with response patterns of mechanore­
+ceptive afferents from the monkey hand. J Neurophysiol 
+31:301–334.
+Tanner WP, Swets JA. 1954. A decision-making theory of vis­
+ual detection. Psychol Rev 61:401–409.
+Thurstone LL. 1927. A law of comparative judgment. Psychol 
+Rev 34:273–286.
+Ungerleider LG, Mishkin M. 1982. Two cortical visual sys­
+tems. In: DG Ingle, MA Goodale, RJW Mansfield (eds). 
+Analysis of Visual Behavior, pp. 549–586. Cambridge, MA: 
+MIT Press.
+Yamins DLK, DiCarlo JJ. 2016. Using goal-driven deep learn­
+ing models to understand sensory cortex. Nat Neurosci 
+19:356–365.

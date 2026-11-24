@@ -1,0 +1,353 @@
+{
+ "unit_id": "ch63_s007_ss001",
+ "entries": [
+  {
+   "en": "mammalian target of rapamycin (mTOR)",
+   "zh": "哺乳动物雷帕霉素靶蛋白",
+   "abbrev": [
+    "mTOR"
+   ],
+   "source_line": 4086
+  },
+  {
+   "en": "mammalian target of rapamycin complex 1 (mTORC1)",
+   "zh": "哺乳动物雷帕霉素靶蛋白复合体1",
+   "abbrev": [
+    "mTORC1"
+   ],
+   "source_line": 4089
+  },
+  {
+   "en": "% 3型 spinocerebellar ataxias (SCAs)",
+   "zh": "脊髓小脑共济失调",
+   "abbrev": [
+    "SCAs"
+   ],
+   "source_line": 6722
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "a disintegrin and metalloproteinase (ADAM)",
+   "zh": "一种去整合蛋白和金属蛋白酶",
+   "abbrev": [
+    "ADAM"
+   ],
+   "source_line": 79
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "Ataxin-1 (ATXN1)",
+   "zh": "共济失调蛋白-1",
+   "abbrev": [
+    "ATXN1"
+   ],
+   "source_line": 624
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "likely gene disrupting (LGD)",
+   "zh": "可能的基因破坏",
+   "abbrev": [
+    "LGD"
+   ],
+   "source_line": 3930
+  },
+  {
+   "en": "% 神经突触前膜胞内蛋白13 mammalian uncoordinated-13 (Munc13)",
+   "zh": "哺乳动物非协调蛋白13",
+   "abbrev": [
+    "Munc13"
+   ],
+   "source_line": 4093
+  },
+  {
+   "en": "phosphate-activated glutaminase (PAG)",
+   "zh": "磷酸激活的谷氨酰胺酶",
+   "abbrev": [
+    "PAG"
+   ],
+   "source_line": 5410
+  },
+  {
+   "en": "ventral spinocerebellar tract (VSCT)",
+   "zh": "腹侧脊髓小脑束神经元",
+   "abbrev": [
+    "VSCT"
+   ],
+   "source_line": 7606
+  },
+  {
+   "en": "apoptosis activating factor-1 (Apaf-1)",
+   "zh": "凋亡蛋白酶激活因子1",
+   "abbrev": [
+    "Apaf-1"
+   ],
+   "source_line": 554
+  },
+  {
+   "en": "Calcium-calmodulin (CaM)-dependent protein kinase II (CaMKII)",
+   "zh": "钙/钙调蛋白依赖性蛋白激酶 2",
+   "abbrev": [
+    "CaM",
+    "CaMKII"
+   ],
+   "source_line": 955
+  },
+  {
+   "en": "casein-1 kinase epsilon or delta",
+   "zh": "酪蛋白-1激酶或",
+   "abbrev": [],
+   "source_line": 1018
+  },
+  {
+   "en": "Heat shock protein 27",
+   "zh": "热休克蛋白27",
+   "abbrev": [],
+   "source_line": 2988
+  },
+  {
+   "en": "huntingtin",
+   "zh": "亨廷顿蛋白",
+   "abbrev": [],
+   "source_line": 3151
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "PTEN-induced putative kinase 1 (PINK1)",
+   "zh": "蛋白酪氨酸磷酸酶基因诱导假定激酶1",
+   "abbrev": [
+    "PINK1"
+   ],
+   "source_line": 5570
+  },
+  {
+   "en": "Purkinje cell (PC)",
+   "zh": "浦肯野细胞",
+   "abbrev": [
+    "PC"
+   ],
+   "source_line": 5874
+  },
+  {
+   "en": "rab-interacting molecules (RIMs)",
+   "zh": "Rab相互作用分子",
+   "abbrev": [
+    "RIMs"
+   ],
+   "source_line": 5913
+  },
+  {
+   "en": "ubiquitin ligase",
+   "zh": "泛素连接酶",
+   "abbrev": [],
+   "source_line": 7482
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "arrestin",
+   "zh": "抑制蛋白",
+   "abbrev": [],
+   "source_line": 594
+  },
+  {
+   "en": "Capicua (CIC)",
+   "zh": "Capicua转录阻抑蛋白",
+   "abbrev": [
+    "CIC"
+   ],
+   "source_line": 994
+  },
+  {
+   "en": "carboxy terminus (COOH)",
+   "zh": "羧基末端",
+   "abbrev": [
+    "COOH"
+   ],
+   "source_line": 1000
+  },
+  {
+   "en": "cGMP-dependent protein kinase (PKG)",
+   "zh": "环磷酸腺苷依赖蛋白激酶",
+   "abbrev": [
+    "PKG"
+   ],
+   "source_line": 1151
+  },
+  {
+   "en": "chaperone",
+   "zh": "伴侣蛋白",
+   "abbrev": [],
+   "source_line": 1172
+  },
+  {
+   "en": "Chaperone proteins",
+   "zh": "伴侣蛋白",
+   "abbrev": [],
+   "source_line": 1175
+  },
+  {
+   "en": "chondriosome hexokinase (MthK)",
+   "zh": "线粒体已糖激酶",
+   "abbrev": [
+    "MthK"
+   ],
+   "source_line": 1238
+  },
+  {
+   "en": "cytoplasmic polyadenylation element binding protein (CPEB)",
+   "zh": "胞质聚腺苷酸化元件结合蛋白",
+   "abbrev": [
+    "CPEB"
+   ],
+   "source_line": 1602
+  },
+  {
+   "en": "c-Jun N-terminal kinase (JNK)",
+   "zh": "c-Jun氨基末端激酶",
+   "abbrev": [
+    "JNK"
+   ],
+   "source_line": 1614
+  },
+  {
+   "en": "dorsal spinocerebellar tract (DSCT)",
+   "zh": "脊髓小脑背侧束",
+   "abbrev": [
+    "DSCT"
+   ],
+   "source_line": 1888
+  },
+  {
+   "en": "Ephrin type-B receptor 6 (EphB6)",
+   "zh": "酪氨酸蛋白激酶受体B6",
+   "abbrev": [
+    "EphB6"
+   ],
+   "source_line": 2156
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  },
+  {
+   "en": "extracellular signal-regulated kinase",
+   "zh": "细胞外信号调节激酶",
+   "abbrev": [],
+   "source_line": 2276
+  },
+  {
+   "en": "frontotemporal dementia with Parkinson disease type 17 (FTPD17)",
+   "zh": "额颞叶痴呆伴帕金森病17型",
+   "abbrev": [
+    "FTPD17"
+   ],
+   "source_line": 2534
+  },
+  {
+   "en": "genotypephenotype",
+   "zh": "基因型-表现型",
+   "abbrev": [],
+   "source_line": 2658
+  },
+  {
+   "en": "glutamatergic neurons",
+   "zh": "谷氨酸能神经元",
+   "abbrev": [],
+   "source_line": 2768
+  },
+  {
+   "en": "glutamine (Gln)",
+   "zh": "谷氨酰胺",
+   "abbrev": [
+    "Gln"
+   ],
+   "source_line": 2771
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

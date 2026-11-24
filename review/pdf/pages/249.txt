@@ -1,0 +1,104 @@
+204    Part II / Cell and Molecular Biology of Cells of the Nervous System
+does not. A true resistor responds to a step change in 
+current with a similar step change in voltage, but the 
+neuron’s membrane potential rises and decays more 
+slowly than the step change in current because of its 
+capacitance (Figure 9–10).
+To understand how the capacitance slows down 
+the voltage response, recall that the voltage across a 
+capacitor is proportional to the charge stored on the 
+capacitor. To alter the voltage, charge Q must be added 
+to or removed from the capacitor C:
+ΔV = ΔQ/C.
+To change the charge across the capacitor (the 
+membrane lipid bilayer), there must be current across 
+the capacitor (Ic). Since current is the flow of charge per 
+unit time (Ic = ΔQ/Δt), the change in voltage across a 
+capacitor is a function of the magnitude and duration 
+of the current:
+ΔV = Ic · Δt/C.
+Thus, the magnitude of the change in voltage across 
+a capacitor in response to a current pulse depends on 
+the duration of the current, because time is required to 
+deposit and remove charge from the capacitor.
+If the membrane had only resistive properties, 
+a step pulse of outward current would change the 
+membrane potential instantaneously. Conversely, if 
+the membrane had only capacitive properties, the 
+membrane potential would change linearly with time 
+∆Vm
+a
+b
+63% ∆Vm
+τ
+Im
+Ii
+Ic
+Ic
+Ii
+Im
+Out
+In
+Time
+0
+Figure 9–10  The rate of change in the membrane potential 
+is slowed by the membrane capacitance. The upper plot 
+shows the response of the membrane potential (ΔVm) to a step 
+current pulse (Im). The shape of the actual voltage response 
+(red line) combines the properties of a purely resistive element 
+(dashed line a) and a purely capacitive element (dashed line 
+b). The time taken to reach 63% of the final voltage defines 
+the membrane time constant, τ. The lower plot shows the two 
+elements of the total membrane current (Im) during the current 
+pulse: the ionic current (Ii) across the resistive elements of the 
+membrane (ion channels) and the capacitive current (Ic).
+in response to the same step of current. Because the 
+membrane has both capacitive and resistive properties 
+in parallel, the actual change in membrane potential 
+combines features of the two pure responses. The ini­
+tial slope of the change reflects a purely capacitive ele­
+ment, whereas the final slope and amplitude reflect a 
+purely resistive element (Figure 9–10, upper plot).
+In the simple case of the spherical cell body of a 
+neuron, the time course of the potential change is 
+described by the following equation:
+ΔVm (t) = ImRm(1 − e–t/τ),
+where e is the base of the system of natural logarithms 
+with a value of approximately 2.72, and τ is the mem­
+brane time constant, given by the product of the mem­
+brane resistance and capacitance (RmCm). The time 
+constant can be measured experimentally as the time 
+it takes the membrane potential to rise to 1 − 1/e, or 
+approximately 63% of its steady-state value (Figure 9–10, 
+upper plot). Typical values of τ for neurons range from 
+20 to 50 ms. We shall return to the time constant in 
+Chapter 13 where we consider the temporal summa­
+tion of synaptic inputs in a cell.
+Membrane and Cytoplasmic Resistance Affect 
+the Efficiency of Signal Conduction
+So far, we have considered the effects of the passive 
+properties of neurons on signaling only within the cell 
+body. Distance is not a factor in the propagation of a 
+signal in the neuron’s soma because the cell body can 
+be approximated as a sphere whose membrane voltage 
+is uniform. However, a subthreshold voltage signal 
+traveling along extended structures (dendrites, axons, 
+and muscle fibers) decreases in amplitude with dis­
+tance from the site of initiation because some charge 
+leaks out of the resting membrane conductance as it 
+flows along the dendrite or axon. To show how this 
+attenuation occurs, we will consider how the geometry 
+of a neuron influences the distribution of current.
+If current is injected into a dendrite at one point, 
+how will the membrane potential change along its 
+length? For simplicity, consider how membrane poten­
+tial varies with distance after a constant-amplitude cur­
+rent pulse has been on for some time (t >> τ). Under 
+these conditions, the membrane capacitance is fully 
+charged, so membrane potential reaches a steady value. 
+The variation of the potential with distance depends 
+on the fraction of charge that leaks out of the dendrite 
+compared to the fraction that flows inside the dendrite 
+towards the soma. Since charge flows along the path of 
+least resistance, this depends on the relative values of 
+the membrane resistance in a unit length of dendrite rm 

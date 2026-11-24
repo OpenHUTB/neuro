@@ -1,0 +1,114 @@
+174    Part II / Cell and Molecular Biology of Cells of the Nervous System
+Many, but not all, voltage-gated channels enter a 
+refractory state after opening, a process termed inacti­
+vation. In the inactivated state, the channel is closed and 
+can no longer be opened by positive voltages. Rather, 
+the membrane potential must be returned to its initial 
+negative resting level before the channel can recover 
+from inactivation so that it can again open in response 
+to depolarization. Inactivation of voltage-gated Na+ 
+and K+ channels is thought to result from a conforma­
+tional change, controlled by a subunit or region of the 
+channel separate from that which controls activation. 
+In contrast, the inactivation of certain voltage-gated 
+Ca2+ channels is thought to require Ca2+ influx. An 
+increase in cytoplasmic Ca2+ concentration inactivates 
+the Ca2+ channel by binding to the regulatory molecule 
+calmodulin, which is permanently associated with the 
+Ca2+ channel protein (Figure 8–6).
+Some mechanically gated ion channels that medi­
+ate touch sensation inactivate in response to a pro­
+longed stimulus or to a train of brief stimuli. Although 
+the molecular mechanism of this inactivation is not 
+known, it is thought to be an intrinsic property of the 
+channel.
+Exogenous factors, such as drugs and toxins, can 
+also affect the gating control sites of an ion channel. 
+Most of these agents tend to inhibit channel opening, 
+but a few facilitate opening. Competitive antagonists 
+interfere with normal gating by binding to the same 
+site at which the endogenous agonist normally binds. 
+Antagonist binding, which does not open the channel, 
+Figure 8–6  Voltage-gated channels 
+are inactivated by two mechanisms.
+A. Many voltage-gated channels enter a 
+refractory (inactivated) state after briefly 
+opening in response to depolarization of 
+the membrane. They recover from the 
+refractory state and return to the resting 
+state only after the membrane potential 
+is restored to its resting value.
+B. Some voltage-dependent Ca2+ chan­
+nels become inactivated when the 
+internal Ca2+ level increases following 
+channel opening. The internal Ca2+ 
+binds to calmodulin (CaM), a specific 
+regulatory protein associated with the 
+channel.
+blocks access of agonist to the binding site, thereby 
+preventing channel opening. The antagonist binding 
+can be weak and reversible, as in the blockade of the 
+nicotinic ACh-gated channel in skeletal muscle by the 
+plant alkaloid curare, a South American arrow poison 
+(Chapters 11 and 12), or it can be strong and virtually 
+irreversible, as in the blockade of the same channel by 
+the snake venom α-bungarotoxin.
+Some exogenous substances modulate gating in a 
+noncompetitive manner, without directly interacting 
+with the transmitter-binding site. For example, bind­
+ing of the drug diazepam (Valium) to a regulatory site 
+on Cl− channels that are gated by γ-aminobutyric acid 
+(GABA), an inhibitory neurotransmitter, enhances the 
+frequency with which the channels open in response 
+to GABA binding (Figure 8–7B). This type of indirect, 
+allosteric modulatory effect is found in some voltage- 
+and mechanically gated channels as well.
+The Structure of Ion Channels Is Inferred 
+From Biophysical, Biochemical, and Molecular 
+Biological Studies
+What do ion channels look like? How does the chan­
+nel protein span the membrane? What happens to the 
+structure of the channel when it opens and closes? 
+Where along the length of the channel protein do 
+drugs and transmitters bind?
++ +
+– –
++ +
+Depolarization
+Prolonged
+depolarization
+Resting
+Open
+CaM
+Inactivated
+– –
+– –
++ +
++ +
+– –
+– –
++ +
++ +
+– –
+A  Change in membrane potential
+Extracellular
+side
+Cytoplasmic
+side
++ +
+– –
++ +
+Depolarization
+Ca2+ entry
+– –
+– –
++ +
+– –
++ +
+– –
++ +
+– –
++ +
+B  Calcium binding
+Ca2+
+Ca2+

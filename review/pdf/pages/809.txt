@@ -1,0 +1,98 @@
+764    Part V / Movement
+Muscle spindles are small encapsulated sensory recep­
+tors that have a spindle-like or fusiform shape and are 
+located within the fleshy part of a muscle. Their main 
+function is to signal changes in the length of the muscle 
+within which they reside. Changes in length of muscles 
+are closely associated with changes in the angles of the 
+joints that the muscles cross. Thus, muscle spindles are 
+used by the central nervous system to sense relative 
+positions of the body segments.
+Each spindle has three main components: (1) a 
+group of specialized intrafusal muscle fibers with non­
+contractile central regions; (2) sensory fibers that termi­
+nate on the central regions of the intrafusal fibers; and 
+(3) motor axons that terminate on the contractile polar 
+regions of the intrafusal fibers (Figure 32–2A,B).
+When the intrafusal fibers are stretched, often 
+referred to as “loading the spindle,” the sensory axon 
+endings are also stretched and increase their firing rate. 
+Because muscle spindles are arranged in parallel with 
+the extrafusal muscle fibers that make up the main body 
+of the muscle, the intrafusal fibers change in length 
+as the whole muscle changes. Thus, when a muscle is 
+stretched, activity in the sensory axons of muscle spin­
+dles increases. When a muscle shortens, the spindle is 
+unloaded and the activity decreases.
+The intrafusal muscle fibers are innervated by 
+gamma motor neurons, which have small-diameter mye­
+linated axons, whereas the extrafusal muscle fibers are 
+innervated by alpha motor neurons, with large-diameter 
+myelinated axons. Activation of gamma motor neurons 
+causes shortening of the polar regions of the intrafusal 
+fibers. This in turn stretches the central region from 
+both ends, leading to an increase in firing rate of the 
+sensory axons or to a greater likelihood that the axons 
+will fire in response to stretch of the muscle. Thus, the 
+gamma motor neurons adjust the sensitivity of the mus­
+cle spindles. Contraction of the intrafusal muscle fibers 
+does not contribute significantly to the force of muscle 
+contraction.
+The structure and functional behavior of muscle 
+spindles is considerably more complex than this simple 
+description depicts. As a muscle is stretched, the change 
+in length has two phases: a dynamic phase, the period 
+during which length is changing, and a static or steady-
+state phase, when the muscle has stabilized at a new 
+length. Structural specializations within each compo­
+nent of the muscle spindle enable the sensory axons to 
+signal aspects of each phase separately.
+The intrafusal muscle fibers include nuclear bag fib­
+ers and nuclear chain fibers. The bag fibers can be clas­
+sified as dynamic or static. A typical spindle has two or 
+three bag fibers and a variable number of chain fibers, 
+usually about five. Furthermore, the intrafusal fibers 
+receive two types of sensory endings. A single Ia (large 
+diameter) axon spirals around the central region of all 
+intrafusal muscle fibers and serves as the primary sensory 
+ending (Figure 32–2B). A variable number of type II 
+(medium diameter) axons spiral around the static bag 
+and chain fibers near their central regions and serve as 
+secondary sensory endings.
+The gamma motor neurons can also be divided into 
+two classes: Dynamic gamma motor neurons innervate 
+the dynamic bag fibers, whereas the static gamma motor 
+neurons innervate the static bag fibers and the chain fibers.
+This duality of structure is reflected in a duality of 
+function. The tonic discharge of both primary and sec­
+ondary sensory endings signals the steady-state length 
+of the muscle. The primary sensory endings are, in addi­
+tion, highly sensitive to the velocity of stretch, allow­
+ing them to provide information about the speed of 
+movements. Because they are highly sensitive to small 
+changes, the primary endings rapidly provide informa­
+tion about sudden unexpected changes in length, which 
+can be used to generate quick corrective reactions.
+Increases in the firing rate of dynamic gamma 
+motor neurons increase the dynamic sensitivity of pri­
+mary sensory endings but have no influence on sec­
+ondary sensory endings. Increases in the firing rate of 
+static gamma motor neurons increase the tonic level of 
+activity in both primary and secondary sensory endings, 
+decrease the dynamic sensitivity of primary endings 
+(Figure 32–2C), and can prevent the silencing of primary 
+endings when a muscle is released from stretch. Thus, 
+the central nervous system can independently adjust the 
+dynamic and static sensitivity of the different sensory 
+endings in muscle spindles.
+Box 32–1  Muscle Spindles
+ventral roots to electrical stimulation of dorsal roots. 
+When the Ia sensory axons innervating the muscle 
+spindles were selectively activated, the reflex latency 
+through the spinal cord was less than 1 ms. This dem­
+onstrated that the Ia fibers make direct connections on 
+the alpha motor neurons because the delay at a single 
+synapse is typically 0.5 ms to 0.9 ms (Figure 32–3B). In 
+humans, an analog of the monosynaptic stretch reflex, 
+the Hoffmann reflex, may be elicited by electrical stim­
+ulation of peripheral nerves (Box 32–3).

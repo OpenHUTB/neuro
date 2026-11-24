@@ -1,0 +1,77 @@
+638    Part IV / Perception
+Figure 27–9  (Left) Output projections from the vestibular 
+nuclei.  The vestibular nuclei project to a number of brain 
+regions below the cortical level. Two separate descending 
+pathways project through the lateral and medial vestibulospinal 
+tracts (LVST, MVST) to terminate in the spinal cord. The ves­
+tibular nuclei also project to the reticular formation and the lat­
+eral medullary nuclei in the brain stem. Ascending projections 
+to the supragenual nucleus, the dorsal tegmental nucleus, the 
+oculomotor nuclei (abducens, oculomotor, and trochlear), and 
+the neural integrator nuclei are very prominent (red line, excita­
+tory; gray line, inhibitory), as are projections to the cerebellum 
+(nuclei, nodulus, and uvula). Other prominent vestibular projec­
+tions terminate in the geniculate nuclei and the thalamus (ven­
+tral lateral, posterior, and intralaminar thalamic regions).
+decrease noise from the incoming afferent signal, giv­
+ing rise to a “push-pull” vestibular function. From an 
+engineering point of view, the “push-pull” set point 
+in the nuclei neurons constantly updates canal signals 
+from the opposing ear to act as a comparator junction 
+and can explain the relatively high spontaneous fir­
+ing rate of canal afferents at nearly 100 spikes/s. For 
+example, during a leftward head turn, left brain stem 
+nuclei neurons receive high firing rate signals from the 
+left horizontal canal and low firing rate signals from 
+the right horizontal canal. The comparison of activity 
+is interpreted as a left head turn (Figure 27–5). Simi­
+lar comparisons between signals also occur for inputs 
+from the anterior semicircular canal on one side and 
+the posterior semicircular canal on the opposite ear 
+side. Thus, for rotational motion in any head plane, the 
+comparator is able to determine the direction of move­
+ment with great specificity.
+Any disruption of the normal balance between left 
+and right ear canal inputs (eg, from trauma or disease in 
+the receptor organs or nerve) will be interpreted by the 
+brain as a head rotation, even though the head is sta­
+tionary. These effects often lead to illusions of spinning 
+or rotating that can be quite upsetting and may produce 
+nausea or vomiting. However, over time, the commissural 
+fibers provide for vestibular compensation, a process by 
+which the loss of unilateral vestibular receptor function 
+is partially restored centrally and behavioral responses 
+such as the vestibulo-ocular reflex mostly recover.
+Combined Semicircular Canal and Otolith Signals 
+Improve Inertial Sensing and Decrease Ambiguity 
+of Translation Versus Tilt
+In some instances, the vestibular input from a single 
+receptor may be ambiguous. For example, Einstein 
+(1908) showed that linear accelerations are equivalent 
+whether they arise from translational motion or tilts of 
+the head relative to gravity. The otolith receptors cannot 
+Vestibular
+nuclei
+Thalamus
+Dorsal
+tegmental
+nucleus
+Reticular
+formation
+Neural
+integrator
+Cerebellum
+LVST
+Geniculate
+nuclei
+Oculomotor
+nuclei
+Cervical
+spinal cord
+Lower
+spinal cord
+Supragenual
+nucleus
+Rostral and caudal
+lateral medulla nuclei
+MVST

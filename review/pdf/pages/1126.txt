@@ -1,0 +1,102 @@
+Chapter 44 / Sleep and Wakefulness    1081
+Figure 44–1  Electrophysiological pat­
+terns of wakefulness and sleep.
+A. A hypnogram or graph showing the 
+progression of sleep stages over a typical 
+night in a healthy young person. Periods 
+of rapid eye movement (REM) sleep alter­
+nate with non-REM sleep about every 90 
+minutes. An individual typically progresses 
+from the awake state into light non-REM 
+sleep (N1) then progressively deeper non-
+REM sleep (N2, N3), then back to lighter 
+non-REM sleep before the first period 
+of REM sleep occurs (light blue bars). 
+As the night progresses, the individual 
+spends less time in the deepest stage of 
+non-REM sleep, and the duration of REM 
+sleep periods increases.
+B. The records show the components of 
+the polysomnogram used to distinguish 
+sleep stages. The electro-oculogram (EOG) 
+records eye movements from electrodes 
+on either side of the eyes. The electroen­
+cephalogram (EEG) records cortical field 
+potentials from the scalp; the electromyo­
+gram (EMG) records muscle fiber firing 
+through the skin. During the awake state, 
+the EOG shows voluntary eye move­
+ments, the EEG shows fast low-amplitude 
+activity, and the EMG shows variable mus­
+cle tone. Stage N1 sleep is characterized 
+by a slight slowing of EEG frequencies 
+and slow roving eye movements, with less 
+EMG activity; stage N2 is characterized by 
+bursts of 12- to 14-Hz activity called sleep 
+spindles and high-voltage slow waves 
+called K-complexes; stage N3 is domi­
+nated by high-voltage slow waves. During 
+REM sleep, the EEG is similar to that of 
+the awake state. Rapid eye movements 
+can be seen on the EOG, but the EMG is 
+so silent that contamination by tiny elec­
+trocardiogram signals can sometimes be 
+seen (as in the illustrated case).
+A  Hypnogram
+B  Components of the polysomnogram
+REM
+REM
+REM
+REM
+REM
+N1
+Awake
+REM
+N2
+N3
+N1
+Awake
+REM
+N2
+N3
+1
+0
+2
+3
+4
+5
+6
+7
+8
+Time (hours)
+Eye movement
+Spindle
+K complex
+Eye movement
+(EOG) 
+Muscle ﬁber activity
+(EMG)
+Brain activity
+(EEG)
+Slow wave
+During wakefulness, the EEG is characterized by 
+mainly high-frequency, low-voltage activity, indica­
+tive of the unique activity of individual cortical neu­
+rons; the EOG shows frequent eye movements; and the 
+EMG shows moderate and variable muscle tone. Dur­
+ing quiet wakefulness, with eyes closed, rhythmic EEG 
+waves in the alpha range (8–13 Hz) are common, par­
+ticularly over the occipital region. For most of the sleep 
+period, the EEG shows slower activity, but periodically 
+during the night, there are shifts into a sleep state with 
+a faster, lower-voltage EEG, loss of muscle tone, and 
+rapid eye movements called rapid eye movement 
+(REM) sleep. The entire period of slow EEG activity, 
+from light drowsiness to deep sleep, is referred to as 
+non-REM sleep and is divided into three stages, N1 to 
+N3 (Figure 44–1).
+Sleep Consists of Alternating Periods of REM 
+Sleep and Non-REM Sleep
+As an individual becomes drowsy and transitions into 
+light non-REM sleep (stage N1), the EEG slows and 
+shows waves in the theta range (4−7 Hz) (Figure 44–1B). 

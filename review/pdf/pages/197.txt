@@ -1,0 +1,59 @@
+152    Part II / Cell and Molecular Biology of Cells of the Nervous System
+Oligodendrocyte
+A  Myelination in the central nervous system
+C  Development of myelin sheath in the peripheral nervous system
+4
+B  Myelination in the peripheral nervous system
+1
+2
+3
+Outer
+mesaxon
+Axon
+Inner
+mesaxon
+Sc Cyt
+Ax
+IM
+Ml
+OM
+1 µm
+SM
+Figure 7–15  Glial cells produce the myelin that insulates 
+the axons of central and peripheral neurons.
+A. Axons in the central nervous system are wrapped in several 
+layers of myelin produced by oligodendrocytes. Each oligoden­
+drocyte can myelinate many axons. (Adapted from Raine 1984.)
+B. This electron micrograph of a transverse section through an 
+axon (Ax) in the sciatic nerve of a mouse shows the origin of 
+a sheet of myelin (MI) at a structure called the inner mesaxon 
+(IM). The myelin arises from the surface membrane (SM) of 
+a Schwann cell, which is continuous with the outer mesaxon 
+(OM). In this image, the Schwann cell cytoplasm (Sc Cyt) 
+still surrounds the axon; eventually it is squeezed out and the 
+myelin layers become compact, as shown in part C. (Repro­
+duced, with permission, from Dyck et al. 1984.)
+C. A peripheral nerve fiber is myelinated by a Schwann cell 
+in several stages. In stage 1, the Schwann cell surrounds the 
+axon. In stage 2, the outer aspects of the plasma membrane 
+have become tightly apposed in one area. This membrane 
+fusion reflects early myelin membrane formation. In stage 3, 
+several layers of myelin have formed because of continued 
+rotation of the Schwann cell cytoplasm around the axon. In 
+stage 4, a mature myelin sheath has formed; much of the 
+Schwann cell cytoplasm has been squeezed out of the inner­
+most loop. (Adapted, with permission, from Williams et al. 1989.)
+(up to 100 m/s in humans) because the signal jumps 
+from one node to the next, a mechanism called salta­
+tory conduction (Chapter 9). Nodes are easily excited 
+because the density of Na+ channels, which gener­
+ate the action potential, is approximately 50 times 
+greater in the axon membrane at the nodes than in 
+myelin-sheathed regions of membrane. Cell adhesion 
+molecules around nodes keep the myelin boundaries 
+stable.
+In the human femoral nerve, the primary sensory 
+axon is approximately 0.5 m long and the internodal 
+distance is 1 to 1.5 mm; thus, approximately 300 to 
+500 nodes of Ranvier occur along a primary afferent 
+fiber between the thigh muscle and the cell body in the 

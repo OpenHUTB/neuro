@@ -1,0 +1,105 @@
+Chapter 34 / Voluntary Movement: Motor Cortices    825
+typically respond to tactile input from a limited part of 
+the contralateral body or to movements of one or a few 
+adjacent joints in specific directions.
+In contrast, many PE and MIP neurons discharge 
+during passive and active movements of multiple 
+joints. Some cells also respond during combined 
+movements of multiple body parts, including bilateral 
+movements of both arms. Many PE and MIP neurons 
+also have large tactile receptive fields whose responses 
+are modulated by context during limb movement or 
+posture. For instance, a neuron with a tactile receptive 
+field that covers the entire glabrous (palmar) surface of 
+the hand may only respond to physical contact with an 
+object when the hand is close to the body and not when 
+it touches the object with the arm fully extended.
+These findings indicate that while area 1 and 2 neu­
+rons encode the positions and movements of specific 
+body parts, superior parietal neurons integrate infor­
+mation on the positions of individual joints as well as 
+the positions of limb segments with respect to the body. 
+This integration creates a neural “body schema” that 
+provides information on where the arm is located with 
+respect to the body and how different arm segments 
+are positioned and moving with respect to one another. 
+This body schema is critical for selecting how to attain 
+behavioral goals and for ongoing control of movement.
+For instance, a key requirement for efficient reach­
+ing is knowledge of where the arm is before and dur­
+ing the reach. Monkeys with experimental lesions in 
+Brodmann’s area 2 and the adjacent superior parietal 
+lobule (area 5 or PE) show deficits in reaching to and 
+manipulating objects under proprioceptive and tactile 
+guidance without vision. Human patients with simi­
+lar lesions show the same deficit, without the spatial 
+neglect that is a common consequence of more lateral 
+lesions in the inferior parietal lobe.
+Spatial Goals Are Represented in Several Areas of 
+Posterior Parietal Cortex
+Functional areas within the IPS are strongly implicated 
+in the processing of spatial, especially visual, informa­
+tion relevant to action. Each of these areas has unique 
+ways of representing objects and spatial goals rela­
+tive to the body and contributes to controlling motor 
+actions of different parts of the body. For instance, 
+many neurons in the lateral intraparietal area (LIP) 
+receive visual input from extrastriate cortical areas. 
+Their receptive fields are fixed in retinal coordinates 
+and shift to new spatial locations whenever the mon­
+key changes its direction of gaze. Neural responses 
+also often increase when the animal attends to a stim­
+ulus within the receptive field even without looking 
+at it, and they often discharge prior to a saccade that 
+is directed toward a visual stimulus in their receptive 
+field (Figure 34–5A; and see Chapter 35).
+Several parietal regions are preferentially impli­
+cated in the control of arm and hand movements. 
+For instance, the most medial regions of the superior 
+parietal cortex, areas V6A and PEc, receive input from 
+extrastriate visual areas V2 and V3. Many V6A and PEc 
+neurons have visual receptive fields in retinal coordi­
+nates, but their activity is also frequently modulated 
+by the direction of gaze, the current arm posture, and 
+the direction of reaching movements.
+The ventral intraparietal area (VIP) in the fundus 
+of the IPS receives inputs from two components of the 
+dorsal visual stream, the medial temporal cortex and 
+medial superior temporal cortex, which are involved in 
+the analysis of optic flow and visual motion. Many VIP 
+neurons respond to visual stimuli and somatosensory 
+stimuli with receptive fields on the face or head and, 
+in some cases, on the arm or trunk. Neural activity is 
+in head-centered coordinates, as somatosensory and 
+visual information remains in register even if the eyes 
+move to fixate different spatial locations (Figure 34–5B). 
+Some VIP neurons respond to both visual and tactile 
+stimuli moving in the same direction, whereas oth­
+ers are strongly activated by visual stimuli that move 
+toward their tactile receptive field but only if the path 
+of motion will eventually intersect the tactile receptive 
+field. These neurons may allow the monkeys to link 
+the location and motion of objects in their immediate 
+peripersonal space with different parts of their body.
+Another area of parietal cortex related to reaching 
+is the parietal reach region (PRR). The PRR likely cor­
+responds to the medial intraparietal cortex (MIP) and 
+adjacent arm-control parts of the superior and inferior 
+parietal cortex. The activity of many PRR neurons var­
+ies with the location of reach targets relative to the hand. 
+However, this signal is not fixed to the current location 
+of the hand or target but rather on the current direction 
+of gaze (Figure 34–5C). Each time the monkey looks in 
+a different direction, the reach-related activity of PRR 
+neurons changes, even if the location of the target and 
+hand and the required reach trajectory do not change. 
+In contrast, the reach-related activity of many neurons 
+in areas PE and PEip is less related to gaze and more 
+strongly related to the current hand position and arm 
+posture. PE and PEip neurons thus provide a more sta­
+ble signal about the location of the reach target relative 
+to the current position of the hand compared to PRR.
+Finally, neurons in the anterior intraparietal area 
+(AIP) are primarily implicated in object grasping and 
+manipulation by movements of the hand. Many AIP 
+neurons are preferentially active while reaching for 

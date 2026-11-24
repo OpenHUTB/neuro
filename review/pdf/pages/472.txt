@@ -1,0 +1,103 @@
+Chapter 18 / Receptors of the Somatosensory System    427
+unmyelinated and on the expression of specific sub­
+classes of voltage-dependent NaV and KV channels 
+in each nerve fiber. Steven Waxman and colleagues 
+reported that large-diameter Aα and Aβ fibers that 
+innervate proprioceptors and low-threshold mechano­
+receptors (LTMRs) express primarily NaV1.1 and NaV1.6 
+isoforms; these fibers generally fire action potentials at 
+high rates, in part because they also express KV1.1 and 
+KV1.2 channels that enable rapid repolarization of 
+axons. Small-diameter peripheral nerves that mediate 
+pain and itch sensations express NaV1.7, NaV1.8, and 
+NaV1.9 channels. The latter two NaV subtypes have 
+kinetic and voltage sensitivities that promote repeti­
+tive firing, thereby enhancing painful sensations: NaV 
+1.8 channels inactivate incompletely during action 
+potentials and recover rapidly following them; NaV 
+1.9 channels activate at relatively negative potentials 
+and undergo negligible inactivation, resulting in per­
+sistent inward currents that can amplify subthreshold 
+stimuli.
+Sensory Ganglia Provide a Snapshot of Population 
+Responses to Somatic Stimuli
+We conclude this survey of DRG neurons by exam­
+ining the distribution of sensory responses within 
+an individual mammalian somatosensory ganglion. 
+Typically, peripheral nerve fibers have been studied 
+one at a time, usually with optimal stimuli for par­
+ticular receptor classes. However, even weak voices 
+contribute to the neural chorale, and those have 
+been largely ignored with classic single-cell record­
+ing techniques.
+New in vivo functional imaging techniques provide 
+useful tools for labeling, visualizing, and measuring 
+ensemble responses to various types of somatosen­
+sory stimuli. For example, the Ca2+ currents evoked 
+by sensory stimuli provide an alternative to electro­
+physiological recordings of spike trains in individual 
+neurons. In the experiment illustrated in Figure 18–12, 
+the genetically encoded Ca2+ sensor GCaMP6f was 
+expressed in cells of the mouse trigeminal ganglia that 
+also expressed the polymodal TRPV1 receptor, allow­
+ing researchers to visualize and quantify the activity of 
+populations of neurons activated by a variety of soma­
+tosensory stimuli. Using a battery of tactile, noxious, 
+and thermal stimuli first developed by William Willis 
+to analyze somatosensory responses of neurons in the 
+spinal cord, Nima Ghitani, Alexander Chesler, and col­
+leagues recorded responses of 213 trigeminal neurons 
+simultaneously. Their findings were quite remarkable. 
+As shown in the heat map of Figure 18–12B1, neuronal 
+responses are diverse, varying considerably in the 
+intensity and duration of firing patterns to identical 
+stimuli. Such ensemble recording techniques indicate 
+that even at the receptor level there are no canonical 
+responses to somatic stimuli, but rather common pat­
+terns of responses.
+Furthermore, individual somatosensory neurons 
+appear to be polysensory, responding to more than one 
+modality, such as touch and pain. This study shows 
+that individual trigeminal neurons distinguish nox­
+ious heat from mechanical pain (hair pull) and may 
+respond, albeit weakly, to gentle touch or moderate 
+thermal stimuli (Figure 18–12A). The most prevalent 
+type of trigeminal ganglion neurons (49%) distin­
+guish light touch (stroking the cheek) from thermal 
+stimuli (Figure 18–12B). The next most common types 
+are mechanical nociceptors (18%) or thermoreceptors 
+(16%). Less common are polymodal types that respond 
+to thermal and nociceptive stimuli (total 9%).
+These new imaging techniques will enable neuro­
+scientists to quantify sensory interactions in popula­
+tions of somatosensory afferents, define combinatorial 
+codes used by members of the active population, and 
+thereby identify specific neural populations engaged 
+in somatic sensation. Recording neurons simultane­
+ously rather than one at a time is essential for decoding 
+population activity and defining the circuits underly­
+ing diverse sensory modalities.
+Lastly, we note that neurons in the dorsal root, 
+trigeminal, and vagal ganglia do not appear to be spa­
+tially clustered or segregated functionally by modal­
+ity such as mechanosensation or thermal or chemical 
+events (Figure 18–12A). The principal organizational 
+feature of these sensory ganglia is one of body topog­
+raphy: which particular area of skin or which muscle 
+or visceral structure is innervated by particular sensory 
+neurons. Such geographical specificity extends centrally 
+to higher structures in the brain that analyze the sensory 
+information and that organize specific behaviors.
+Somatosensory Information Enters the Central 
+Nervous System Via Spinal or Cranial Nerves
+As the peripheral nerve fibers exit the dorsal root 
+ganglia and approach the spinal cord, the large- and 
+small-diameter fibers separate into medial and lateral 
+divisions, to form the spinal nerves that project to dis­
+tinct locations in the spinal cord and brain stem. The 
+medial division includes large myelinated Aα and 
+Aβ fibers, which transmit proprioceptive and tactile 
+information from the innervated body region. The lat­
+eral division of a spinal nerve includes small, thinly 
+myelinated Aδ fibers and unmyelinated C fibers, 
+which transmit noxious, thermal, pruritic, and visceral 

@@ -1,0 +1,17 @@
+{
+ "unit_id": "ch04_s008_ss001",
+ "applied": [
+  {
+   "unit_id": "ch04_s008_ss001",
+   "line_start": 702,
+   "original": "逐渐处理更复杂的刺激",
+   "replacement": "逐级处理更复杂的刺激",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "本句主语是“分层”的感觉系统，说的是沿层级上行时刺激复杂度递增（processing progressively more complex stimuli at higher levels），属空间/层级上的递进；“逐渐”在汉语中主要表示随时间推移的渐变，与“在更高层次上”这一层级状语不搭配。改为“逐级”既保留递进义，又与“分层”“更高层次”同一语义场。",
+   "basis": "状语与中心语的语义类别搭配；“逐渐”（时间渐变）与层级递进的语境冲突，同句“分层”“更高层次”可作平行印证。",
+   "confidence": 0.6,
+   "agent": "grammar"
+  }
+ ]
+}

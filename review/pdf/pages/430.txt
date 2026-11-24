@@ -1,0 +1,65 @@
+17
+Sensory Coding
+it, informed by our past experience and preparing 
+us for probable futures. Sensation provides immedi­
+ate answers to three ongoing and essential questions: 
+Is something there? What is it? and What’s changed? To 
+answer these questions, all sensory systems perform 
+two fundamental functions: detection and discrimina­
+tion. Because our world and our needed responses to 
+it change with time, sensory systems can both preferen­
+tially respond and adapt to changing stimuli in the short 
+term, and also learn to modify our responses to stimuli 
+as our needs and circumstances change.
+Since ancient times, humans have been fascinated 
+by the nature of sensory experience. Aristotle defined 
+five senses—vision, hearing, touch, taste, and smell—
+each linked to specific sense organs in the body: eyes, 
+ears, skin, tongue, and nose. Pain was not considered 
+to be a specific sensory modality but rather an afflic­
+tion of the soul. Intuition, often referred to colloquially 
+as a “sixth sense,” was not yet understood to depend 
+upon the experience of the classic sensory systems. 
+Today, neurobiologists recognize intuition as infer­
+ences derived from previous experience and thus the 
+result of cognitive as well as sensory processes.
+In this chapter, we consider the organizational 
+principles and coding mechanisms that are universal 
+to all sensory systems. Sensory information is defined as 
+neural activity originating from stimulation of receptor 
+cells in specific parts of the body. Our senses include 
+the classic five senses plus a variety of modalities not 
+recognized by the ancients but essential to bodily func­
+tion: the somatic sensations of pain, itch, temperature, 
+and proprioception (posture and movement of our 
+own body); visceral sensations (both conscious and 
+Psychophysics Relates Sensations to the Physical Properties 
+of Stimuli
+Psychophysics Quantifies the Perception of Stimulus 
+Properties
+Stimuli Are Represented in the Nervous System by the Firing 
+Patterns of Neurons
+Sensory Receptors Respond to Specific Classes of 
+Stimulus Energy
+Multiple Subclasses of Sensory Receptors Are Found in 
+Each Sense Organ
+Receptor Population Codes Transmit Sensory 
+Information to the Brain
+Sequences of Action Potentials Signal the Temporal 
+Dynamics of Stimuli
+The Receptive Fields of Sensory Neurons Provide Spatial 
+Information About Stimulus Location
+Central Nervous System Circuits Refine Sensory Information
+The Receptor Surface Is Represented Topographically in 
+the Early Stages of Each Sensory System
+Sensory Information Is Processed in Parallel Pathways in 
+the Cerebral Cortex
+Feedback Pathways From the Brain Regulate Sensory 
+Coding Mechanisms
+Top-Down Learning Mechanisms Influence Sensory 
+Processing
+Highlights
+O
+ur senses enlighten and empower us. Through
+ sensation, we form an immediate and rel­
+evant picture of the world and our place in 

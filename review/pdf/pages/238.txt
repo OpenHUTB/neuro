@@ -1,0 +1,102 @@
+Chapter 9 / Membrane Potential and the Passive Electrical Properties of the Neuron    193
+types of ion channels generates the action potential, as 
+well as the receptor and synaptic potentials.
+No single ion species is distributed equally on the 
+two sides of a nerve cell membrane. Of the four most 
+abundant ions found on either side of the cell mem­
+brane, Na+ and Cl− are concentrated outside the cell and 
+K+ and A− (organic anions, primarily amino acids and 
+proteins) inside. Table 9–1 shows the distribution of 
+these ions inside and outside of one particularly well-
+studied nerve cell process, the giant axon of the squid, 
+whose extracellular fluid has a salt concentration simi­
+lar to that of seawater. Although the absolute values of 
+the ionic concentrations for vertebrate nerve cells are 
+two- to three-fold lower than those for the squid giant 
+axon, the concentration gradients (the ratio of the exter­
+nal to internal ion concentration) are similar.
+The unequal distribution of ions raises several 
+important questions. How do ionic gradients contrib­
+ute to the resting membrane potential? What prevents 
+the ionic gradients from dissipating by diffusion of 
+ions across the membrane through the resting chan­
+nels? These questions are interrelated, and we shall 
+answer them by considering two examples of mem­
+brane permeability: the resting membranes of glial 
+cells, which are permeable to only one species of ion, 
+and the resting membranes of nerve cells, which are 
+permeable to three. For the purposes of this discussion, 
+we shall only consider the resting channels that are not 
+gated by voltage and thus are always open.
+Open Channels in Glial Cells Are Permeable to 
+Potassium Only
+The permeability of a cell membrane to a particular ion 
+species is determined by the relative proportions of the 
+various types of ion channels that are open. The sim­
+plest case is that of the glial cell, which has a resting 
+potential of approximately −75 mV. Like most cells, a 
+glial cell has high concentrations of K+ and A− on the 
+Table 9–1  Distribution of the Major Ions Across a Neuronal Membrane at Rest: The Giant Axon of the Squid
+Species of ion
+Concentration in 
+cytoplasm (mM)
+Concentration in 
+extracellular fluid (mM)
+Equilibrium 
+potential1 (mV)
+K+
+      400
+            20
+      −75
+Na+
+        50
+          440
+      +55
+Cl−
+        52
+          560
+      −60
+A− (organic anions)
+      385
+          None
+      None
+1The membrane potential at which there is no net flux of the ion species across the cell membrane.
+inside and high concentrations of Na+ and Cl− on the 
+outside. However, most resting channels in the mem­
+brane are permeable only to K+.
+Because K+ ions are present at a high concentration 
+inside the cell, they tend to diffuse across the mem­
+brane from the inside to the outside of the cell down 
+their chemical concentration gradient. As a result, the 
+outside of the membrane accumulates a net positive 
+charge (caused by the slight excess of K+) and the inside 
+a net negative charge (because of the deficit of K+ and 
+the resulting slight excess of anions). Because opposite 
+charges attract each other, the excess positive charges 
+on the outside and the excess negative charges on the 
+inside collect locally on either surface of the membrane 
+(Figure 9–1).
+The flux of K+ out of the cell is self-limiting. The 
+efflux of K+ gives rise to an electrical potential difference—
+positive outside, negative inside. The greater the flow 
+of K+, the more charge is separated and the greater 
+is the potential difference. Because K+ is positive, the 
+negative potential inside the cell tends to oppose the 
+further efflux of K+. Thus, K+ ions are subject to two 
+forces driving them across the membrane: (1) a chemi­
+cal driving force, a function of the concentration gradi­
+ent across the membrane, and (2) an electrical driving 
+force, a function of the electrical potential difference 
+across the membrane.
+Once K+ diffusion has proceeded to a certain point, 
+the electrical driving force on K+ exactly balances the 
+chemical driving force. That is, the outward movement 
+of K+ (driven by its concentration gradient) is equal to 
+the inward movement of K+ (driven by the electrical 
+potential difference across the membrane). This poten­
+tial is called the K+ equilibrium potential, EK (Figure 9–3). 
+In a cell permeable only to K+ ions, EK determines the 
+resting membrane potential, which in most glial cells is 
+approximately −75 mV.
+The equilibrium potential for any ion X can be cal­
+culated from an equation derived in 1888 from basic 

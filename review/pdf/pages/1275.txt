@@ -1,0 +1,82 @@
+1230    Part VII / Development and the Emergence of Behavior
+Figure 49–18  The timing of critical periods varies 
+with brain function. (Reproduced, with permission, 
+from Hensch 2005. Copyright © 2005 Springer Nature.)
+A. In cats, the critical periods for development of ori­
+entation or direction selectivity in visual neurons occur 
+earlier than those for establishment of ocular domi­
+nance and slow-wave sleep oscillation.
+B. In humans, the timing of periods for development 
+of sensory processing, language, and cognitive func­
+tions varies.
+Plasticity
+Plasticity
+Eye
+opening
+Development
+Orientation 
+or direction 
+selectivity
+Ocular
+dominance
+Slow-wave
+sleep oscillations
+A  Critical periods for visual function in cats
+B  Critical periods for sensory and cognitive skills in humans
+Birth
+1 year
+15 years
+Age
+Sensory pathways
+(vision, hearing)
+Language
+Other cognitive 
+function
+most of its resources to useful inputs. Conversely, 
+when two fingers were sutured together so they 
+received coincident input, a swath of cortex on both 
+sides of the border between the two digit areas eventu­
+ally became responsive to both areas (Figure 49–19C). 
+This result suggests that, as in the visual system, bor­
+ders may result from competition and can be blurred 
+when competition declines. What was most surprising 
+was that these effects occurred in adulthood, long after 
+all known critical periods had closed.
+In the years since Merzenich’s studies, evidence 
+has accumulated that critical periods can be reopened 
+in many systems. We illustrate this principle by return­
+ing to two areas in which critical periods have been 
+well mapped, the optic tectum in the owl and the vis­
+ual cortex in the mouse.
+Visual and Auditory Maps Can Be Aligned in Adults
+In initial studies of the matching of auditory and 
+visual maps in owls, realignment following displace­
+ment of the visual field with prism goggles was largely 
+restricted to an early sensitive period (Figures 49–16 
+and 49–17). However, three strategies dramatically 
+enhance binaural tuning plasticity in adult owls.
+First, when adult owls that had worn goggles as 
+adolescents are refitted with the goggles, the auditory 
+map again shifts to align with the new visual map 
+(Figure 49–20A). In contrast, in adult owls that had not 
+worn the goggles as adolescents, the use of goggles has 
+little effect on the organization of the auditory map. 
+Thus, the events of map rearrangement during the nor­
+mal critical period must leave a neural trace that per­
+mits rearrangement later in life. In fact, in the owls that 
+wore prisms in early life, axons to auditory nuclei that 
+were normally pruned were maintained, providing a 
+structural basis for the reorganization in adulthood.
+A second method for inducing late plasticity is to 
+displace the retinal image in small steps by having the 
+owl wear a series of prism spectacles of progressively 
+increasing strength. Under these conditions, adjust­
+ment of the auditory map is typically three- to fourfold 
+greater than the response to a single large displace­
+ment of the retinal image (Figure 49–20B).
+The third technique is to allow owls to hunt live 
+prey. In earlier experiments, animals were housed and 
+fed under standard laboratory conditions. However, 
+when adult prism-wearing owls are allowed to cap­
+ture live mice under low light conditions for 10 weeks, 
+they exhibit far greater plasticity of binaural tuning 

@@ -1,0 +1,81 @@
+1424    Part IX / Diseases of the Nervous System
+Figure 57–2  Electrical recording from skeletal muscle 
+reveals different profiles in neuropathies and primary 
+muscle diseases.
+A. Typical activity in a normal muscle. The muscle fibers 
+innervated by a single motor neuron are usually not adjacent 
+to one another. When a motor unit potential is recorded by a 
+needle electrode inserted into the muscle, the highly effective 
+transmission at the neuromuscular junction ensures that each 
+muscle fiber innervated by the same neuron will generate an 
+action potential and contract in response to an action potential 
+in the motor neuron. In the normal, resting muscle, there is no 
+electrical activity recorded from muscle in the electromyogram 
+(EMG). Slight activation of the muscle by a voluntary move­
+ment reveals characteristic extracellular electrical responses 
+in muscle (motor unit potentials (MUPs)). Maximal muscle 
+contraction produces a characteristic complex burst of electrical 
+activity from muscle (the interference pattern).
+B. When motor neurons are diseased, the number of motor 
+units under voluntary control is reduced. The muscle fibers 
+supplied by the degenerating motor neuron (cell A) become 
+denervated and atrophic. However, the surviving neuron 
+(cell B) sprouts axonal branches that reinnervate some of the 
+denervated muscle fibers. Axons of the surviving motor neuron 
+fire spontaneously even at rest, giving rise to fasciculations, 
+another characteristic of motor neuron disease. Single dener­
+vated fibers also fire spontaneously, producing fibrillations (top 
+trace). With loss of nerve input from motor neuron A and reinner­
+vation of the denervated fibers by motor neuron B, activation of 
+motor neuron B produces an enlarged MUP (giant motor unit). In 
+this setting, there is simplification of the interference pattern.
+C. When muscle is diseased (myopathy), the number of muscle 
+fibers in each motor unit is reduced. Some muscle fibers inner­
+vated by the two motor neurons shrink and become nonfunc­
+tional. In the electromyogram, the motor unit potentials do not 
+decrease in number but are smaller and of longer duration than 
+normal and are polyphasic. Affected single muscle fibers some­
+times contract spontaneously, producing fibrillation. When mus­
+cle is mildly activated, the MUPs show reduced amplitudes. 
+After maximal muscle contraction, the interference pattern also 
+shows a reduction in amplitude.
+A
+B
+A
+B
+A  Normal muscle
+B  Denervated muscle
+C  Myopathy
+Rest
+Giant unit
+Small polyphasic units
+Fibrillation
+Fibrillation
+Reduced interference pattern
+Full interference pattern
+Slight
+contraction
+Maximal
+contraction
+1 mV
+1 mV
+5 mV
+500 µV
+500 µV
+100 µV
+A
+B
+Needle 
+electrode
+Motor
+neurons
+by the loss of other axons. Accordingly, surviving 
+motor units contain more than the normal number of 
+muscle fibers.
+In myopathic diseases, there is no activity in the 
+muscle at rest and no change in the number of motor 
+units firing during a contraction. But because there are 
+fewer surviving muscle fibers in each motor unit, the 
+motor unit potentials are of longer duration and more 
+complex, with alternating +/- polarity (polyphasic), 
+and are smaller in amplitude (Figure 57–2C).

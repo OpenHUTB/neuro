@@ -1,0 +1,78 @@
+Chapter 16 / Neurotransmitters    373
+Figure 16–4  Electron-opaque gold particles linked to 
+antibody are used to locate antigens in tissue at the 
+ultrastructural level. The electron micrograph shows a 
+section through the cell body of an Aplysia bag cell. Bag 
+cells control reproductive behavior by releasing a group of 
+neuropeptides cleaved from the egg-laying hormone (ELH) 
+precursor. The cells contain several kinds of dense-core 
+vesicles. The cell shown here was treated with two anti­
+bodies against different amino acid sequences contained 
+in different regions of the ELH precursor. One antibody 
+was raised in rabbits and the other in rats. These antibod­
+ies were detected with anti-rabbit or anti-rat immunoglobu­
+lins (secondary antibodies) raised in goats. Each secondary 
+antibody was coupled to colloidal gold particles of a dis­
+tinct size. Vesicles identified by antigen 1 (labeled with the 
+smaller gold particles) are smaller than vesicles identified 
+by antigen 2 (labeled with the larger gold particles), indicat­
+ing that the specific fragments cleaved from the precursor 
+are localized in different vesicles. (Reproduced, with per­
+mission, from Fisher et al. 1988.)
+Antigen 1
+Antigen 2
+240 nm
+Vesicle containing:
+5-hydroxdopamine, which forms an electron-dense 
+product, intensifies the electron density of vesicles 
+containing biogenic amines and thus reveals the large 
+number of dense-core vesicles that are characteristic of 
+aminergic neurons.
+It is also possible to identify neurons that express 
+the gene for a particular transmitter enzyme or peptide 
+precursor. Many methods for detecting specific mRNAs 
+depend on nucleic acid hybridization. One such method 
+is in situ hybridization.
+Two single strands of a nucleic acid polymer will pair 
+if their sequence of bases is complementary. With in situ 
+hybridization, the strand of noncoding DNA (the negative 
+or antisense strand or its corresponding RNA) is applied 
+to tissue sections under conditions suitable for hybridizing 
+with endogenous (sense) mRNA. If the probes are radiola­
+beled, autoradiography reveals the locations of neurons 
+that contain the complex formed by the labeled comple­
+mentary nucleic acid strand and the mRNA.
+Hybrid oligonucleotides synthesized with nucle­
+otides containing base analogs tagged chemically, 
+fluorescently, or with antibodies can be detected his­
+tochemically. Multiple labels can be used at the same 
+time (Figure 16–3A). RNAscope, a more recent mRNA 
+hybridization method, allows for simultaneous detec­
+tion of different mRNAs with lower background and 
+single-molecule sensitivity. Another approach to detect­
+ing the synthetic proteins involves viral or transgenic 
+expression of proteins fused to variants of green fluores­
+cent protein (Figure 16–3B).
+Transmitter substances can also be detected using 
+immunohistochemical techniques. Amino acid trans­
+mitters, biogenic amines, and neuropeptides have a pri­
+mary amino group that becomes covalently fixed within 
+the neurons; this group becomes cross-linked to proteins 
+by aldehydes, the usual fixatives used in microscopy for 
+immunohistochemical techniques.
+Specific antibodies against the transmitter sub­
+stances are necessary. Antibodies specific to seroto­
+nin, histamine, and many neuroactive peptides can be 
+detected by a second antibody (in a technique called 
+indirect immunofluorescence). As an example, if the first 
+antibody is rabbit-derived, the second antibody can be 
+goat antibody raised against rabbit immunoglobulin.
+These commercially available secondary antibod­
+ies are tagged with fluorescent dyes and used under the 
+fluorescence microscope to locate antigens in regions of 
+individual neurons—cell bodies, axons, and presynaptic 
+release sites (Figure 16–3).
+Immunohistochemical techniques are also used 
+with electron microscopy to locate chemical transmit­
+ters in the ultrastructure of neurons. Such techniques 
+(continued)

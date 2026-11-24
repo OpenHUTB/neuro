@@ -1,0 +1,24 @@
+660    Part IV / Perception
+Bushy cell
+in cochlear 
+nucleus
+Cochlear 
+nerve
+ITD
+Coincidence 
+detectors
+Delay line from right
+Time
+Right ear
+Left ear
+A  Phase-locked ﬁring in bushy cells
+Right nerve
+Left nerve
+B  Mapping of ITD onto array of neuronal 
+ 
+coincidence neurons
+ITD>0
+ITD=0
+ITD<0
+C  Bilateral medial superior olivary nuclei
+Delay line from left

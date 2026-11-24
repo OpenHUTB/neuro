@@ -1,0 +1,88 @@
+1242    Part VII / Development and the Emergence of Behavior
+Figure 50–5  A transplanted peripheral nerve provides 
+a favorable environment for the regeneration of central 
+axons. Left: After sectioning of the spinal cord, ascending and 
+descending axons fail to cross the lesion site. Right: Insertion 
+of a peripheral nerve graft that bypasses the lesion site pro­
+motes regeneration of both ascending and descending axons. 
+(Adapted from David and Aguayo 1981.)
+In contrast, regeneration after injury is poor in 
+the central nervous system (Figure 50–4). The proxi­
+mal stumps of damaged axons can form short sprouts, 
+but these soon stall and form swollen endings called 
+“retraction bulbs”, which fail to progress. Long-distance 
+regeneration is rare. The failure of central regenera­
+tion is what led to the long-standing belief that inju­
+ries to the brain and spinal cord are largely irreversible 
+and that therapy must be restricted to rehabilitative 
+measures.
+For some time, neurobiologists have been seeking 
+the reasons why regenerative capacity in the central 
+and peripheral nervous systems differs so dramati­
+cally. The goal of this work has been to identify the 
+crucial barriers to regeneration so that they can be 
+overcome. These studies have begun to bear fruit, and 
+there is now cautious optimism that the injured human 
+brain and spinal cord have a regenerative capacity that 
+can eventually be exploited.
+Before discussing these new developments, it is 
+helpful to consider the problem of neural regenera­
+tion in a broader biological context. Is it the ability of 
+peripheral axons to regenerate that is unusual, or the 
+inability of central axons to do so? It is in fact the latter. 
+Obviously, central axons grow well during develop­
+ment. More surprisingly, axons in immature mammals 
+can also regenerate following transection in the brain 
+or spinal cord. Moreover, regeneration is robust in the 
+adult central nervous systems of lower vertebrates 
+such as fish and frogs, as exemplified by the studies of 
+Roger Sperry on restoration of vision following dam­
+age to the optic nerve (Chapter 47).
+So why have mature mammals lost this seemingly 
+important capacity for repair? The answer may lie in 
+what the mammalian brain can do peerlessly, which 
+is to remodel its basic wiring diagram in accordance 
+with experience during critical periods in early post­
+natal life, so that each individual’s brain is optimized 
+to deal with the changes and challenges of internal 
+and external worlds (Chapter 49). Once remodeling 
+has occurred, it must be stabilized. Although it is 
+obviously useful to reassign cortical space to one eye 
+if the other is blinded in childhood, we would not 
+want our cortical connections similarly rearranged in 
+response to a brief period of unusual illumination or 
+darkness. Maintaining constancy in the face of small 
+perturbations in connectivity may therefore have the 
+unavoidable consequence of limiting the ability of cen­
+tral connections to regenerate in response to injury. In 
+this view, our limited regenerative capacity is a Faus­
+tian bargain in which we have sacrificed recuperative 
+power to ensure the maintenance of precisely wired 
+circuits that underlie our superior intellectual capacity.
+Therapeutic Interventions May Promote 
+Regeneration of Injured Central Neurons
+In seeking reasons for the poor regeneration of central 
+axons, one critical question is whether it reflects an ina­
+bility of neurons themselves to grow or an inability of 
+the environment to support axonal growth. This issue 
+was addressed by Albert Aguayo and his colleagues 
+in the early 1980s. They inserted segments of a central 
+nerve trunk into a peripheral nerve, and segments of a 
+peripheral nerve into the brain or spinal cord, to find 
+out how axons would respond when confronted with 
+a novel environment.
+As expected, axons in the grafts, which were sep­
+arated from their somata, promptly degenerated, leav­
+ing “distal stumps” containing glia, support cells, and 
+extracellular matrix. What was striking was the behavior 
+of axons near the translocated segments. Spinal axons 
+that regenerated poorly following spinal cord injury 
+grew several centimeters into the peripheral graft 
+(Figure 50–5). Similarly, retinal axons, which regener­
+ated poorly following damage to the optic nerve, grew 
+long distances into a peripheral graft placed in their path. 
+Peripheral
+nerve graft
+Central
+nervous
+system

@@ -1,0 +1,99 @@
+704    Part IV / Perception
+  2.  Individual odorant receptors can detect multiple 
+odorants, and different odorants activate differ­
+ent combinations of receptors. This combinato­
+rial strategy explains how we can discriminate a 
+multitude of odorants and how nearly identical 
+odorants can have different scents.
+  3.  Each olfactory sensory neuron in the nose 
+expresses a single type of receptor. Thousands of 
+neurons with the same receptor are dispersed in 
+the olfactory epithelium and intermingled with 
+neurons expressing other receptors.
+  4.  In the olfactory bulb, the axons of the sensory 
+neurons expressing the same receptor converge 
+in a few receptor-specific glomeruli, generating 
+a map of odorant receptor inputs that is similar 
+among individuals.
+  5.  The axons of olfactory bulb projection neurons 
+project broadly to multiple areas of the olfactory 
+cortex, generating a highly distributed organiza­
+tion of cortical neurons responsive to individual 
+odorants. The olfactory cortex transmits informa­
+tion to many other brain areas.
+  6.  In mice, pheromones can be detected in the nose 
+or in the vomeronasal organ, a structure absent in 
+humans. Signals from the nose and vomeronasal 
+organ travel through different neural pathways 
+in the brain.
+  7.  The olfactory system of the fruit fly Drosophila 
+melanogaster resembles that of mammals in many 
+aspects. It uses a large number of diverse olfac­
+tory receptors, with one or a few olfactory recep­
+tors expressed by each olfactory sensory neuron. 
+Moreover, neurons with the same receptor syn­
+apse in a few specific glomeruli in the antennal 
+lobe of the brain. From there, olfactory signals are 
+transmitted to two major brain areas involved in 
+innate versus learned odor responses. The ease 
+of using genetic approaches in fruit flies has ena­
+bled rapid study of mechanisms underlying odor 
+coding and behavior.
+  8.  The gustatory system detects five basic tastes: 
+sweet, sour, bitter, salty, and umami (amino 
+acids). Tastants that activate these taste qualities 
+are detected by taste receptor cells located pri­
+marily in taste buds on the tongue and palate epi­
+thelium. The detection of the five different taste 
+modalities is mediated by different taste receptor 
+cells, each dedicated to one modality.
+  9.  Sweet tastants are detected by a single type of 
+receptor, which is composed of two subunits, 
+T1R2 and T1R3. Umami receptors are related 
+but comprise a combination of T1R1 and T1R3 
+subunits.
+10.  Bitter taste receptors constitute a family of 
+approximately 30 related but diverse receptors 
+that vary in ligand specificity. Individual taste 
+receptor cells express many or all bitter receptors.
+11.  In contrast to sweet, umami, and bitter receptors, 
+which are all G protein–coupled receptors, salty 
+and sour tastes are detected by ion channels: 
+ENaC for salt taste and Otopetrin-1 for sour taste.
+12.  Taste signals travel from taste buds through cra­
+nial nerves from gustatory sensory neurons in 
+the geniculate, petrosal, and nodose ganglia via 
+labeled lines (sweet taste receptor cells to sweet 
+neurons, bitter taste cells to bitter neurons, etc.). 
+They then travel to the gustatory area of the 
+nucleus of the solitary tract and parabrachial 
+nucleus, and from there to the taste area of the 
+thalamus and then the gustatory cortex. The 
+gustatory cortex, in turn, projects to many brain 
+areas, including those involved in motor control, 
+feeding, hedonic value, learning, and memory.
+13.  The gustatory cortex contains hot spots for sweet 
+and bitter taste, which, when directly stimulated, 
+can elicit behavioral responses similar to those 
+obtained with tastants applied to the tongue.
+14.  The fruit fly Drosophila also has a specialized gus­
+tatory system that evaluates potential nutrients 
+and toxins in food. Different classes of taste cells 
+sense sugars, bitter compounds, pheromones, or 
+water. Activation of these different peripheral 
+sensors drives different innate behaviors, such as 
+food acceptance or rejection.
+ Linda Buck 
+ Kristin Scott 
+ Charles Zuker 
+Selected Reading
+Bargmann CI. 2006. Comparative chemosensation from 
+receptors to ecology. Nature 444:295–301.
+Giessel AJ, Datta SR. 2014. Olfactory maps, circuits and com­
+putations. Curr Opin Neurobiol 24:120–132.
+Stowers L, Kuo TH. 2015. Mammalian pheromones: emerg­
+ing properties and mechanisms of detection. Curr Opin 
+Neurobiol 34:103–109.
+Touhara K, Vosshall LB. 2009. Sensing odorants and phero­
+mones with chemosensory receptors. Annu Rev Physiol 
+71:307–332.

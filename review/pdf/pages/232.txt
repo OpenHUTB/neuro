@@ -1,0 +1,104 @@
+Chapter 8 / Ion Channels    187
+similar functional features have evolved in these two 
+classes of membrane proteins that promote both a 
+high degree of ion selectivity and efficient throughput. 
+These features have been conserved with surprising 
+fidelity from prokaryotes through humans.
+More detailed structural studies will be needed to 
+understand how some CLC proteins function as Cl--H+ 
+exchangers whereas others act as conventional chan­
+nels. Most exchangers and pumps, such as the Na+-K+ 
+pump (Chapter 9), are thought to have two gates, one 
+external and one internal, which are never open simul­
+taneously. Instead, ion movements and gate movements 
+are presumed to be part of a tightly coupled reaction 
+cycle (Figure 8–16). CLC exchangers apparently have 
+two gates that control Cl− flux, coupled to the proto­
+nation-deprotonation cycle of a flexible glutamate resi­
+due in the selectivity filter that shuttles protons across 
+the membrane. The resultant conformational changes 
+enable transport of Cl- against its concentration gradi­
+ent, driven by the flux of H+ ions down their electro­
+chemical gradient. CLC channels are apparently built 
+on a very similar structure as the transporters, but with 
+modified gates and small structural changes in the ion 
+transport pathway that allow much more rapid move­
+ment of Cl- down its electrochemical gradient.
+Highlights
+  1.  Ions cross cell membranes through two main 
+classes of integral membrane proteins—ion chan­
+nels and ion pumps or transporters.
+  2.  Ion channels act as catalysts for the passive flux 
+of ions across the membrane. Channels have a 
+central water-filled pore that substitutes for the 
+polar environment on either side of the mem­
+brane. It allows the electrically charged ions to 
+rapidly cross the nonpolar environment of the 
+cell membrane, driven by the ion’s electrochemi­
+cal gradient.
+  3.  Most ion channels are selectively permeable 
+to certain ions. The portion of the channel pore 
+called the selectivity filter determines which ions 
+can penetrate based on the ion’s charge, size, and 
+physicochemical interactions with the amino 
+acids that line the wall of the pore.
+  4.  Ion channels have gates that open and close in 
+response to different signals. In the open state, 
+channels generate ionic currents that produce 
+rapid voltage signals that carry information in 
+the nervous system and in other excitable cells.
+  5.  Most ion channels have three states: open, closed, 
+and inactivated or desensitized. Transitioning 
+between these states is termed gating. Depend­
+ing on the type of channel, gating is controlled 
+by various factors, including membrane voltage, 
+ligand binding, mechanical force, phosphoryla­
+tion state, and temperature.
+  6.  The most common ion channels in nerve and 
+muscle cells belong to three major gene super­
+families, the members of which are related by 
+gene sequence homology and, in most cases, by 
+functional properties.
+  7.  Most ion channels are composed of multiple 
+subunits. Combinatorial permutations of these 
+subunits can generate a diverse array of chan­
+nels with different functional properties. Post­
+transcriptional modifications generate additional 
+diversity.
+  8.  The various types of ion channels are differen­
+tially expressed in different types of neurons and 
+different regions of neurons, contributing to the 
+functional complexity and computational power 
+of the nervous system. The expression patterns of 
+some ion channels and transporters change dur­
+ing development and in response to changes in 
+neuronal activity patterns.
+  9.  The rich variety of ion channels in different types 
+of neurons has stimulated intensive efforts to 
+develop drugs that can activate or block specific 
+channel types in nerve and muscle cells. Such 
+drugs would, in principle, maximize therapeutic 
+effectiveness with minimal side effects.
+10.  Structure-function and X-ray crystallographic 
+studies of voltage-gated ion channels have 
+provided key insights into the molecular and 
+atomic-level details of K+ channel conduction, 
+selectivity, and gating. Recent technical advances 
+in single-particle cryo-electron microscopy have 
+led to rapid progress in studies of a wide range 
+of  ion channels.
+11.  Active transport, which is mediated by integral 
+membrane proteins called transporters or pumps, 
+enables ions to move across the membrane against 
+their electrochemical gradient. The driving force 
+that generates active ion fluxes comes either from 
+chemical energy (the hydrolysis of ATP) or from 
+the favorable electrochemical potential difference 
+for a cotransported ion.
+12.  Most ion transporters and pumps do not pro­
+vide a continuous pathway for ions. Rather, they 
+undergo conformational changes for the differ­
+ent phases of the transport cycle, thereby provid­
+ing alternating access of the molecule’s central 
+lumen to the two sides of the membrane. Because 
+these conformational changes are relatively slow, 

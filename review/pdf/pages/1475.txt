@@ -1,0 +1,105 @@
+1430    Part IX / Diseases of the Nervous System
+infusions of gamma globulin and plasmapheresis (a 
+procedure in which blood is removed from a patient, 
+cells are separated from the antibody-carrying plasma, 
+and the cells alone are returned to the patient).
+The chronic neuropathies vary from mild to inca­
+pacitating or even fatal conditions. There are many 
+varieties, including genetic diseases (acute intermittent 
+porphyria, Charcot-Marie-Tooth disease), metabolic 
+disorders (diabetes, vitamin B12 deficiency), toxicities 
+(lead), nutritional disorders (alcoholism, thiamine 
+deficiency), carcinomas (especially carcinoma of the 
+lung), and immunological disorders (plasma cell dis­
+eases, amyloidosis). Some chronic disorders, such as 
+neuropathy due to vitamin B12 deficiency in pernicious 
+anemia, are amenable to therapy.
+In addition to being acute or chronic, neuropathies 
+may be categorized as demyelinating (in which the 
+myelin sheath breaks down) or axonal (in which the 
+axon is affected). In demyelinating neuropathies, as 
+might be expected from the role of the myelin sheath in 
+saltatory conduction, conduction velocity is slowed. In 
+axonal neuropathies, the myelin sheath is not affected 
+and conduction velocity is normal.
+Axonal and demyelinating neuropathies may lead 
+to positive or negative symptoms and signs. The nega­
+tive signs consist of weakness or paralysis, loss of ten­
+don reflexes, and impaired sensation resulting from 
+loss of motor and sensory nerves. The positive symp­
+toms of peripheral neuropathies consist of paresthesias 
+that arise from abnormal impulse activity in sensory 
+fibers and either spontaneous activity of injured nerve 
+fibers or electrical interaction (cross-talk) between 
+abnormal axons, a process called ephaptic transmission 
+to distinguish it from normal synaptic transmission. 
+It is not known why damaged nerves become hyper­
+excitable. Even lightly tapping the site of injury can 
+evoke a burst of painful sensations in the region over 
+which the nerve is distributed.
+Negative symptoms, which have been studied 
+more thoroughly than positive symptoms, can be 
+attributed to three basic mechanisms: conduction 
+block, slowed conduction, and impaired ability to 
+conduct impulses at higher frequencies. Conduction 
+block was first recognized in 1876 when the German 
+neurologist Wilhelm Erb observed that stimulation of 
+an injured peripheral nerve below the site of injury 
+evoked a muscle response, whereas stimulation above 
+the site of injury produced no response. He deduced 
+that the lesion blocked conduction of impulses of 
+central origin, even when the segment of the nerve 
+distal to the lesion was still functional. Later studies 
+confirmed this conclusion by showing that selective 
+application of diphtheria and other toxins produces 
+conduction block by causing demyelination only at the 
+site of application (Figure 57–5).
+Why does demyelination produce nerve block, 
+and how does it lead to slowing of conduction velocity? 
+Conduction velocity is much more rapid in myeli­
+nated fibers than in unmyelinated axons for two rea­
+sons (Chapter 9). First, there is a direct relationship 
+between conduction velocity and axon diameter, and 
+myelinated axons tend to be larger in diameter. Second, 
+membrane capacitance in the myelinated regions of 
+the axon is lower than at the unmyelinated nodes of 
+Ranvier, greatly speeding up the rate of depolarization 
+and thus conduction. With demyelination, the spatial 
+distribution of ion channels along the denuded axon 
+is not optimal for supporting action potential propaga­
+tion and may even cause a failure of conduction. When 
+myelin is disrupted by disease, the action potentials in 
+different axons of a nerve begin to conduct at slightly 
+different velocities. As a result, the nerve loses its nor­
+mal synchrony of conduction in response to a single 
+stimulus. (Figure 57–2 shows how conduction veloci­
+ties are measured in peripheral nerves.)
+This slowing and loss of synchrony are thought to 
+account for some of the early clinical signs of demy­
+elinating neuropathy. For example, functions that nor­
+mally depend on the arrival of synchronous bursts of 
+neural activity, such as tendon reflexes and vibratory 
+sensation, are lost soon after the onset of a chronic 
+neuropathy. As demyelination becomes more severe, 
+conduction becomes blocked. This block may be inter­
+mittent, occurring only at high frequencies of neural 
+firing, or complete (Figure 57–3).
+The Molecular Basis of Some Inherited Peripheral 
+Neuropathies Has Been Defined
+Myelin proteins are affected in a group of demyelinat­
+ing hereditary peripheral neuropathies collectively 
+termed Charcot-Marie-Tooth (CMT) disease. CMT is 
+characterized by muscle weakness and wasting, loss of 
+reflexes, and loss of sensation in the distal parts of the 
+limbs. These symptoms appear in childhood or adoles­
+cence and are slowly progressive.
+One form (type 1) has the features of a demyelinat­
+ing neuropathy (Figure 57–5). Conduction in peripheral 
+nerves is slow, with histological evidence of demyelina­
+tion followed by remyelination. Sometimes, the remy­
+elination leads to gross hypertrophy of the nerves. Type 1 
+disorders are inexorably progressive, without remis­
+sions or exacerbations. Another form (type 2) has nor­
+mal nerve conduction velocity and is considered an 
+axonal neuropathy without demyelination. Both types 
+1 and 2 are inherited as autosomal dominant diseases.

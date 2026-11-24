@@ -1,0 +1,95 @@
+1338    Part VIII / Learning, Memory, Language and Cognition
+Hegde AN, Inokuchi K, Pei W, et al. 1997. Ubiquitin C-terminal 
+hydrolase is an immediate-early gene essential for long-
+term facilitation in Aplysia. Cell 89:115–126.
+Herry C, Johansen JP. 2014. Encoding of fear learning and 
+memory in distributed neuronal circuits. Nat Neurosci 
+17:1644–1654.
+Huang YY, Kandel ER. 1998. Postsynaptic induction and 
+PKA-dependent expression of LTP in the lateral amyg­
+dala. Neuron 21:169–178.
+Huang YY, Martin KC, Kandel ER. 2000. Both protein kinase 
+A and mitogen-activated protein kinase are required in the 
+amygdala for the macromolecular synthesis-dependent late 
+phase of long-term potentiation. J Neurosci 20:6317–6325.
+Janak PH, Tye KM. 2015. From circuits to behaviour in the 
+amygdala. Nature 517:284–292.
+Jenkins WM, Merzenich MM, Ochs MT, Allard T, Guic-Robles 
+E. 1990. Functional reorganization of primary somatosen­
+sory cortex in adult owl monkeys after behaviorally con­
+trolled tactile stimulation. J Neurophysiol 63:82–104.
+Johansen JP, Diaz-Mataix L, Hamanaka H, et al. 2014. Heb­
+bian and neuromodulatory mechanisms interact to trigger 
+associative memory formation. Proc Natl Acad Sci U S A 
+111:E5584–E5592.
+Kandel ER. 2001. The molecular biology of memory stor­
+age: a dialogue between genes and synapses. Science 
+294:1030–1038.
+Kandel ER. 2006. In Search of Memory: The Emergence of a New 
+Science of Mind. New York: Norton.
+Karni A, Meyer G, Rey-Hipolito C, et al. 1998. The acquisi­
+tion of skilled motor performance: fast and slow experi­
+ence-driven changes in primary motor cortex. Proc Natl 
+Acad Sci U S A 95:861–868.
+Keleman K, Krüttner S, Alenius M, Dickson BJ. 2007. Func­
+tion of the Drosophila CPEB protein Orb2 in long-term 
+courtship memory. Nat Neurosci 10:1587–1593.
+Klein M, Kandel ER. 1980. Mechanism of calcium current 
+modulation underlying presynaptic facilitation and 
+behavioral sensitization in Aplysia. Proc Natl Acad Sci 
+U S A 77:6912–6916.
+Krabbe S, Gründemann J, Lüthi A. 2018. Amygdala inhibi­
+tory circuits regulate associative fear conditioning. Biol 
+Psychiatry 83:800–809.
+Mahan AL, Ressler KJ. 2011. Fear conditioning, synaptic 
+plasticity and the amygdala: implications for posttrau­
+matic stress disorder. Trends Neurosci 35:24–35.
+Maren S. 2017. Synapse-specific encoding of fear memory in 
+the amygdala. Neuron 95:988–990.
+Maren S. 1999. Long-term potentiation in the amygdala: a 
+mechanism for emotional learning and memory. Trends 
+Neurosci 22:561–567.
+Martin KC, Casadio A, Zhu H, et al. 1997. Synapse-specific, long-
+term facilitation of Aplysia sensory to motor synapses: a 
+function for local protein synthesis in memory storage. 
+Cell 91:927–938.
+Nabavi S, Fox R, Proulx CD, Lin JY, Tsien RY, Malinow R. 
+2014. Engineering a memory with LTD and LTP. Nature 
+511:348–352.
+Pape HC, Pare D. 2010. Plastic synaptic networks of the 
+amygdala for the acquisition, expression, and extinction 
+of conditioned fear. Physiol Rev 90:419–463.
+Pavlov IP. 1927. Conditioned Reflexes: An Investigation of the 
+Physiological Activity of the Cerebral Cortex. GV Anrep 
+(transl). Oxford: Oxford Univ. Press.
+Pinsker H, Kupferman I, Castelucci V, Kandel ER. 1970. 
+Habituation and dishabituation of the gill-withdrawal 
+reflex in Aplysia. Science 167:1740–1742.
+Rajasethupathy P, Antonov I, Sheridan R, et al. 2012. A role 
+for neuronal piRNAs in the epigenetic control of memory-
+related synaptic plasticity. Cell 149:693–707.
+Rogan MT, Leon KS, Perez DL, Kandel ER. 2005. Distinct 
+neural signatures for safety and danger in the amygdala 
+and striatum of the mouse. Neuron 46:309–320.
+Sears RM, Fink AE, Wigestrand MB, Farb CR, de Lecea L, 
+LeDoux JE. 2013. Orexin/hypocretin system modulates 
+amygdala-dependent treat learning trough the locus coer­
+uleus. Proc Natl Acad Sci U S A 110:20260–20265.
+Sears RM, Schiff HC, LeDoux JE. 2014. Molecular mecha­
+nisms of threat learning in the lateral nucleus of the amyg­
+dala. Prog Mol Biol Transl Sci 122:263–304.
+Si K, Giustetto M, Etkin A, et al. 2003. A neuronal isoform 
+of CPEB regulates local protein synthesis and stabilizes 
+synapse-specific long-term facilitation in Aplysia. Cell 
+115:893–904.
+Si K, Lindquist S, Kandel ER. 2003. A neuronal isoform of the 
+Aplysia CPEB has prion-like properties. Cell 115:879–891.
+Spencer AW, Thompson RF, Nielson DR Jr. 1966. Response 
+decrement of the flexion reflex in the acute spinal cat and 
+transient restoration by strong stimuli. J Neurophysiol 
+29:240–252.
+Squire LR, Kandel ER. 2008. Memory: From Mind to Molecules, 
+2nd ed. Greenwood Village: Roberts.
+Yin JCP, Wallach JS, Del Vecchio M, et al. 1994. Induction of 
+a dominant negative CREB transgene specifically blocks 
+long-term memory in Drosophila. Cell 79:49–58.

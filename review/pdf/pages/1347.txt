@@ -1,0 +1,86 @@
+1302    Part VIII / Learning, Memory, and Cognition
+Figure 52–8  Neural circuits supporting 
+memory-based goal-directed navigation.  
+(Reproduced, with permission, from Brown 
+et al. 2016.)
+A. Human participants navigate to goals in a 
+virtual reality environment while being scanned 
+with functional magnetic resonance imaging. 
+They first explore the space and learn where 
+goals are located and then are tested on their 
+ability to navigate to specific goals.
+B. Navigational planning elicits goal-related activ­
+ity in a core network including the hippocampus, 
+medial temporal lobe, parahippocampal cortex 
+(PHC), and orbitofrontal cortex (OFC).
+Figure 52–9  The hippocampus supports relational pro­
+cessing underlying episodic memory. A conceptual illus­
+tration of a memory space designating three key types of 
+relational processing: events, episodes, and networks. The 
+schematic illustrates processing of two distinct episodes 
+(Episode A and Episode B), which have both distinct and over­
+lapping elements. For example, the episodes might be two 
+distinct visits to an Italian restaurant on separate evenings 
+with the same friend. The evenings are experienced as dis­
+tinct (different days, different weather, different moods), yet 
+they share some overlap (the company of the same friend at 
+the same restaurant). Events (1) are defined as items (objects, 
+behaviors) that are associated with the context in which they 
+occurred (denoted here as events 1 to 6 in each episode, such 
+as the specific table you sat at, the food you ordered, etc.). 
+Episodes (2) are defined in this view as the temporal organiza­
+tion of these events. While most of the items in each episode 
+are unique, some of them overlap (here, items 3 and 4; in the 
+example, your friend and the restaurant). Relational networks 
+(3) are formed via associations between events and episodes 
+by way of the overlapping events, supporting the capacity for 
+links between indirectly related events. (Reproduced, with 
+permission, from Eichenbaum and Cohen 2014. Copyright © 
+2014 Elsevier Inc.)
+Overhead view of goals
+A
+Navigation toward goals
+Goal
+Navigator view
+B
+OFC
+PHC
+Hippocampus
+Medial OFC
+Start
+items within spatial and temporal contexts, thus 
+composing a “memory space” that can distinguish 
+distinct episodes, or sequences of events, even when 
+the same (or similar) events occur in different episodes 
+(Figure 52–9). As discussed later in this chapter, the 
+view that the hippocampus encodes relations offers 
+insights into the mechanism by which memories are 
+built and explains why, in some cases, the hippocam­
+pus may contribute to memory processes that are not 
+consciously accessible but do encode relations.
+Episode A
+Events:
+items in
+context
+1
+Episodes:
+temporal
+organization
+2
+Networks:
+integration and
+inference
+3
+Episode B
+1
+1
+2
+2
+3
+4
+3
+5
+6
+4
+5
+6

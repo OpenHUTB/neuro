@@ -1,0 +1,91 @@
+668    Part IV / Perception
+were puzzled by how difficult it was to drive neurons 
+in the auditory cortex of awake cats. Now we know it 
+was because they were probably recording from highly 
+selective neurons and using nonpreferred stimuli. The 
+availability of digital technology since then has made 
+it possible to create and test a large battery of acoustic 
+stimuli in search of the preferred stimulus of a highly 
+selective neuron in auditory cortex. The overall picture 
+elucidated by experimenters is that when a sound is 
+heard, the auditory cortex first responds with tran­
+sient discharges (encoding the onset of a sound) across 
+a relatively large population of neurons. As the time 
+passes, the activation becomes restricted to a smaller 
+population of neurons that are preferentially driven by 
+the sound (Figure 28–9C), which results in a selective 
+representation of the sound within the neuronal popu­
+lation and over time. Because each neuron has its own 
+preferred stimulus that differs from preferred stimuli 
+of other neurons, neurons in the auditory cortex col­
+lectively cover the entire acoustic space with their sus­
+tained firing regions. Therefore, any particular sound 
+can evoke sustained firing throughout its duration in a 
+particular population of neurons in the auditory cortex. 
+In other words, the region of auditory cortex activated 
+by acoustic stimulation in whole-brain imaging (eg, 
+functional magnetic resonance imaging [fMRI], posi­
+tron emission tomography [PET]) comprises neurons 
+that are preferentially driven by the acoustic stimulus.
+The Auditory Cortex Maps Numerous 
+Aspects of Sound
+The auditory cortex includes multiple distinct func­
+tional areas on the dorsal surface of the temporal lobe. 
+The most prominent projection is from the ventral divi­
+sion of the medial geniculate nucleus to the primary 
+auditory cortex (A1, or Brodmann’s area 41). As in the 
+subcortical structures, the neurons in this cytoarchitec­
+tonically distinct region are arranged tonotopically. In 
+monkeys, neurons tuned to low frequencies are found 
+at the rostral end of A1, while those responsive to high 
+frequencies are in the caudal region (Figure 28–10). 
+Thus, like the visual and somatosensory cortices, A1 
+contains a map reflecting the sensory periphery.
+Because the cochlea encodes discrete frequen­
+cies at different points along the basilar membrane, 
+however, a one-dimensional frequency map from the 
+periphery is spread across the two-dimensional sur­
+face of the cortex, with a smooth frequency gradient 
+in one direction and isofrequency contours along the 
+other direction. In many species, subregions of the 
+auditory cortex that represent biologically significant 
+frequencies are larger than others because of extensive 
+1
+5
+15
+20
+Higher-order 
+auditory 
+cortex 
+Primary
+auditory 
+cortex 
+Characteristic
+frequency 
+(kHz) 
+Figure 28–10  The auditory cortex of primates has multiple 
+primary and secondary areas.  The expanded figure of the 
+primary auditory cortex shows its tonotopic organization. 
+The primary areas are surrounded by higher-order areas (see 
+Figure 28–11).
+inputs, similar to the large area in the primary visual 
+cortex devoted to inputs from the fovea.
+In addition to frequency, other features of auditory 
+stimuli are mapped in the primary auditory cortex, 
+although the overall organization is less clear and pre­
+cise than for vision. Auditory neurons in A1 are excited 
+either by input from both ears (EE neurons), with the 
+contralateral input usually stronger than the ipsilateral 
+contribution, or by a unilateral input (EI). The EI neu­
+rons are inhibited by stimulation of the opposite ear.
+Certain neurons in A1 also seem to be organ­
+ized according to bandwidth, that is, according to 
+their responsiveness to a narrow or broad range of 
+frequencies. Neurons near the center of the isofre­
+quency contours are tuned more narrowly to band­
+width or frequency than those located away from the 
+center. Distinct subregions of A1 form clusters of cells 
+with narrow or broadband tuning within individual 
+isofrequency contours. Within intracortical circuits, 
+neurons receive input primarily from neurons with 
+similar bandwidths and characteristic frequencies. 

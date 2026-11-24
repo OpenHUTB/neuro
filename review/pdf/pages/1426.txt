@@ -1,0 +1,105 @@
+Chapter 55 / Language    1381
+and the premotor cortex are important because they 
+may allow the sensory-to-motor mapping essential for 
+the development of early imitation of the sounds and 
+words of the language.
+Jens Brauer and colleagues replicated these find­
+ings on the development of ventral and dorsal path­
+ways in newborns, revealing the maturational primacy 
+of the ventral connection linking temporal areas to the 
+inferior frontal gyrus. Brauer also verified that the dor­
+sal pathway connects the temporal and premotor cor­
+tex at birth and showed that the dorsal pathway to the 
+inferior frontal gyrus develops later. Brauer used the 
+same protocol with children 7 years of age and adults. 
+In 7-year-olds, the dorsal pathway fully connects audi­
+tory areas and the inferior frontal gyrus, but in adults, 
+it has more extensive and far-reaching connections.
+EEG and MEG functional brain imaging studies on 
+young infants as early as 2 months of age show that 
+the inferior frontal and temporal cortices, implicated 
+in both the classical and contemporary models of lan­
+guage processing, are activated bilaterally by speech—
+syllables, words, and sentences. This finding supports 
+the hypothesis that left hemisphere specialization 
+increases over time, with syllables showing dominant 
+left hemisphere specialization at the end of the first 
+year, words by the age of 2, and sentences in middle 
+childhood.
+EEG and MEG studies of young infants in which 
+infants listen passively to native and nonnative sylla­
+bles have produced results consistent with the behavio­
+ral transitions described earlier in this chapter. Several 
+infant laboratories have shown that brain activity in 
+response to speech, measured early in development, 
+provides sensitive markers that predict language skills 
+several years later. These studies hold promise for the 
+eventual identification of brain measures in infants that 
+indicate risk for developmental disabilities involving 
+language, such as autism spectrum disorder, dyslexia, 
+and specific language impairment. Early identification 
+would allow earlier and more effective interventions 
+for these impairments, improving outcomes for these 
+children and their families.
+Studies using functional MEG brain imaging of 
+infants show that at 7 months of age, native and non­
+native speech syllables activate not only superior 
+temporal regions of the infant brain but also inferior 
+frontal regions and the cerebellum, forging an associa­
+tion between speech patterns they hear and the motor 
+plans they use to babble and imitate. By 12 months of 
+age, language experience alters the patterns of activa­
+tion in both sensory and motor brain regions.
+Auditory activation becomes stronger for native 
+sounds, indicating that brain areas have begun to 
+become specialized for native language phonology. 
+In contrast, motor activation in both Broca’s area and 
+the cerebellum is increased in response to nonnative 
+sounds, because by 12 months infants have sufficient 
+sensorimotor knowledge to imitate native sounds and 
+some words and have linked stored auditory patterns 
+(words like “cup” and “ball”) to the motor plans neces­
+sary to produce them. But they cannot make the senso­
+rimotor associations for foreign-language sounds and 
+words because the necessary motor plans cannot be 
+generated. Therefore, we see longer and more diffuse 
+activation as infants struggle to create the motor plans 
+for a sound or word they have never experienced. 
+The importance of motor learning in language devel­
+opment is also shown by longitudinal whole-brain 
+voxel-based morphometry studies of 7-month-old 
+infants showing that gray matter concentrations in the 
+cerebellum correlate with the number of words those 
+infants can produce at 1 year of age.
+Over the next 5 years, there is likely to be an explo­
+sive increase in brain studies focused on development 
+of the language network. In a number of laborato­
+ries, these brain measures will be linked to behavio­
+ral measures, enabling the creation of models that 
+delineate how language experience alters the infant 
+brain to increase its specialization for the language 
+or languages to which the child is exposed. The find­
+ing that the classic brain regions known to be part of 
+the language network in adults—in particular, the left 
+and right temporal cortices and the left inferior frontal 
+cortex—are already activated by speech at birth recalls 
+Chomsky’s view of innate language capabilities.
+The Left Hemisphere Is Dominant for Language
+Current views of language processing agree that while 
+the neural circuitry necessary for transforming speech 
+sounds to meaning may be present in both hemi­
+spheres, the left hemisphere is more highly specialized 
+for language processing. This left hemisphere domi­
+nance develops with maturation and learning.
+Evidence from a variety of sources suggests that 
+left hemisphere specialization for language develops 
+rapidly in infancy. Word learning represents a case in 
+point. Deborah Mills and her colleagues used event-
+related potentials to track development of the neural 
+signals generated in response to words that children 
+knew. Her studies showed that both age and lan­
+guage proficiency produce changes in the strength 
+of the neural responses to known words, as well as 
+a change in hemisphere dominance between 13 and 
+20 months of age. At the earliest age studied, known 
+words activate a broad and bilaterally distributed 

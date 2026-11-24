@@ -1,0 +1,102 @@
+Chapter 59 / Disorders of Conscious and Unconscious Mental Processes     1485
+provides independent confirmation of the content 
+of the experience reported by the subject. The content of 
+consciousness can, in certain limited cases, be inferred 
+from patterns of neural activity.
+Malingering and Hysteria Can Lead to Unreliable 
+Subjective Reports
+What if a subject reports seeing “blue” even though 
+what they experienced was red? How could this arise, 
+and what is the status of the subjective report in such 
+cases?
+Consider a patient who has become amnesic as a 
+result of extensive damage to the medial temporal cor­
+tex. Shown a photograph of someone whom he sees 
+every day on the ward, the patient denies ever hav­
+ing seen this person, even while physiological meas­
+urements (electroencephalogram or skin conductance) 
+show a response to this photo (but not to photos of peo­
+ple he has not seen before). We conclude that conscious 
+memory processes have been damaged while uncon­
+scious processes remain intact. This patient’s subjec­
+tive report is an accurate account of what he knows 
+consciously, but it excludes those things he “knows” 
+that have not entered consciousness.
+Another patient, found wandering on the street, 
+shows no evidence of brain damage but reports he can­
+not remember anything about himself or his history. 
+When shown photographs of people from his past, he 
+denies any knowledge of them, but at the same time, 
+he shows physiological responses to the photos. In 
+this case, because of the lack of detectable brain dam­
+age (and other features of the memory loss), we begin 
+to wonder about the truthfulness of his statements. 
+Perhaps the physiological responses indicate that he 
+does consciously recognize people. Subsequently, the 
+patient is identified by the police, and we discover 
+that he is wanted for a serious crime committed in the 
+neighboring county. Our doubts about the reliability 
+of his reports increase. Finally, our suspicions are con­
+firmed when he foolishly tells a fellow patient, “It’s so 
+easy to fool those clinical psychologists.”
+In this case, we have direct evidence that the 
+patient was deliberately misleading others about him­
+self. To deceive others, we must be conscious not only 
+of our own mental state but also that of others. Is there 
+some way we can test for deceit? One approach is to 
+use a memory test of the kind discussed earlier. The 
+patient studies a list of words. He is then shown a new 
+list consisting of the words he has just studied and new 
+words, and he must decide whether each word is old 
+or new. A genuine amnesic would not recognize any 
+of the words; he would have to guess, but through 
+unconscious priming effects, he would perform better 
+than chance. The malingering patient can recognize 
+the old words but will have a strong tendency to 
+deny that he has seen them before. Unless he is very 
+sophisticated, he may perform worse than chance. It 
+seems we should be able to distinguish between the 
+genuine amnesic and the malingerer.
+A third kind of patient also simulates amnesia (or 
+some other disorder) but does so unconsciously and 
+thus is not a malingerer. Such a case would be called 
+hysterical or psychogenic amnesia. Like the malin­
+gerer, his performance on the recognition test is worse 
+than chance. Nonetheless, he is not aware of his simu­
+lation. The same mechanism occurs in normal people 
+who have been hypnotized and then told that they 
+will have no memory for what has just happened. This 
+phenomenon is sometimes referred to as a dissociated 
+state: That part of the mind that records experiences 
+and makes verbal reports has become dissociated from 
+the part that is creating the simulation. Hysterical sim­
+ulations can also create sensory loss, such as hysteri­
+cal blindness, and motor disorders, such as hysterical 
+paralysis or hysterical dystonia.
+We are still a long way from understanding the 
+cognitive processes or underlying physiology of these 
+disorders. A key problem is how to distinguish hys­
+teria from malingering. From the standpoint of con­
+scious experience, the two disorders are quite different: 
+The malingerer is aware that he is simulating, whereas 
+the hysterical patient is not. Yet the patients’ subjec­
+tive reports and overt behavior in the two cases are 
+very similar. Is there no measure that can distinguish 
+between these different disorders? Perhaps the only 
+way to demonstrate the critical distinction between 
+these different states of consciousness is through 
+neuroimaging studies.
+Highlights
+1.	 The study of mental disorders forces us to con­
+front the conceptual gap between the mental and 
+the physical. It is no longer possible to maintain 
+that mental disorders have mental causes, whereas 
+physical disorders have physical causes.
+2.	 Cognitive neuroscience has had a major impact on 
+our attempts to bridge this gap because its descrip­
+tive language, the language of information process­
+ing, can be applied simultaneously to psychological 
+and neural processes. Information theory and the 
+development of the computer hint at how science 
+can address the question of how subjective experi­
+ence can emerge from activity in a physical brain.

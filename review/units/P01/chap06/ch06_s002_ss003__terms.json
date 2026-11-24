@@ -1,0 +1,28 @@
+{"schema_version":"1.0","unit_id":"ch06_s002_ss003","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":428,"line_end":428,"original":"功能磁共振成像","replacement":"功能性核磁共振成像","category":"term","severity":"major","rationale":"同一概念 fMRI 在本小节其余各处（408 标题、411、418、433、434、439）及术语表均作“功能性核磁共振成像”，本行“功能磁共振成像”为孤立异译，属术语不统一。","confidence":0.9,"basis":"glossary: functional magnetic resonance imaging (fMRI) = 功能性核磁共振成像；本章主体逾百处以“功能性核磁共振成像”，异译集中于文本框与本行"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"功能性核磁共振成像","en":"functional magnetic resonance imaging (fMRI)","source":"glossary","line_start":408},
+  {"kind":"concept","zh":"多元模式分析","en":"multivariate pattern analysis (MVPA)","source":"glossary","line_start":412},
+  {"kind":"concept","zh":"血氧水平依赖活动","en":"blood oxygen level dependent (BOLD) activity","source":"glossary","line_start":411},
+  {"kind":"concept","zh":"感兴趣区域","en":"region of interest (ROI)","source":"glossary","line_start":411},
+  {"kind":"symbol","zh":"β值模式","en":"beta value pattern","source":"inferred","line_start":418},
+  {"kind":"concept","zh":"基于相似性的多元模式分析","en":"similarity-based multivariate pattern analysis","source":"inferred","line_start":416},
+  {"kind":"concept","zh":"成对相似性矩阵","en":"pairwise similarity matrix","source":"inferred","line_start":420},
+  {"kind":"concept","zh":"表征相似性分析","en":"representational similarity analysis (RSA)","source":"glossary","line_start":430},
+  {"kind":"concept","zh":"二阶相关性","en":"second-order correlation","source":"inferred","line_start":430},
+  {"kind":"concept","zh":"基于分类器的多元模式分析","en":"classifier-based multivariate pattern analysis","source":"inferred","line_start":433},
+  {"kind":"abbrev","zh":"支持向量机","en":"support vector machine (SVM)","source":"inferred","line_start":437},
+  {"kind":"concept","zh":"正则化逻辑回归","en":"regularized logistic regression","source":"inferred","line_start":437},
+  {"kind":"concept","zh":"留出子集与独立子集","en":"held-out and independent subset","source":"inferred","line_start":439},
+  {"kind":"concept","zh":"分类准确度","en":"classification accuracy","source":"inferred","line_start":441},
+  {"kind":"style","zh":"阿拉伯数字（“2 种”“2 个来源”）","en":"Arabic numerals for counts","source":"inferred","line_start":413}
+ ],
+ "conflicts":[
+  {"en":"functional magnetic resonance imaging (fMRI)","variants":["功能性核磁共振成像","功能磁共振成像"],"proposed_canonical":"功能性核磁共振成像","basis":"术语表登记名；本小节 6 处用全称，仅行 428 缺“性核”二字；文本框段落（269–272）已由 ch06_s002 统一"},
+  {"en":"multivariate pattern analysis (MVPA)","variants":["多元模式分析","多变量模式分析"],"proposed_canonical":"多元模式分析","basis":"术语表登记名；本小节 6 处一律“多元”，行 301 的“多变量”已由 ch06_s002 的 g007 修正"},
+  {"en":"represent (information)","variants":["表示","代表"],"proposed_canonical":"表示","basis":"同一小节内行 416 作“表示”、行 410/423/425 作“代表”，指同一 represent；全书“表示”用法远多于“代表”（488 对 328），且“表征”已固定用于复合术语“表征相似性分析”，故单用动词统一为“表示”。行 423 “解释为表示该区域代表形状”一句兼有语法问题，整句改写留给语法 agent，本单元不强行替换"}
+ ],
+ "notes":"未改动任何 .tex。已核对为一致或可接受、故不提 patch 的项目：多元模式分析/感兴趣区域/血氧水平依赖/分类准确度/试验（trial，全书不作“试次”）/运行（run，本章 7 处均同）/训练与测试（符合 CHANGELOG 培训→训练）；held-out 译“保留”与“保留集/留出集”两种通行译法均可，不属误译，未改；行 430 “计算神经和行为相似性矩阵”疑漏“模型”二字，属漏译/语法，交语法 agent；行 423 中 \\textit{感兴趣区域} 误加斜体，但去除会改变命令集合，未改。"
+}

@@ -1,0 +1,117 @@
+\subsection{功能性核磁共振成像取决于磁共振物理学}
+
+% In general, MRI exploits the magnetic properties of hydrogen atoms, the dominant source of protons in the body, specifically the way each atom’s proton interacts with a strong magnetic field. 
+一般来说，核磁共振成像利用氢原子的磁性，特别是每个原子的质子与强磁场相互作用的方式。氢原子是人体内质子的主要来源。
+% A key property of protons is that they intrinsically rotate around an axis. 
+质子的一个关键特性是它们本质上围绕一个轴旋转。
+% This spin gives protons angular momentum and a magnetic dipole along the axis, their own north and south poles. 
+这种自旋给质子提供了角动量和沿它们自己南北极轴的\textit{磁偶极子}。
+% Under normal circumstances, the directions of these dipoles are random for different protons.
+在正常情况下，这些偶极子的方向对于不同的质子是随机的。
+% When placed in a strong external magnetic field, however, a subset of the protons (how many is proportional to the field strength) align with the direction of this field, which extends from foot to head when lying in an MRI bore.
+然而，当置于强外部磁场中时，质子的子集（数量与场强成正比）与磁场方向对齐，当位于核磁共振成像孔中时，质子从脚延伸到头部。
+
+
+% In the case of a 3T magnet and hydrogen atoms, this speed is in the radiofrequency (RF) range.
+
+% An important step toward measuring a signal from protons is to push them out of alignment with this main field. 
+测量质子信号的一个重要步骤是将它们推离这个主磁场。
+% To understand why, it is helpful to think about a familiar object, the gyroscope. 
+要理解其中的原因，不妨想想一个熟悉的物体，即陀螺仪。
+% If a still gyroscope is tipped out of vertical balance, it will just fall over. 
+如果一个静止的陀螺仪失去垂直平衡，它就会翻倒。
+% However, if you spin the gyroscope before tipping it, inertial forces will prevent it from falling over. 
+但是，如果在倾斜陀螺仪之前先旋转它，惯性力会防止它翻倒。
+% The axis around which the gyroscope is spinning will itself begin to rotate around the vertical axis. 
+围绕自身轴旋转的陀螺仪将开始围绕垂直轴旋转。
+% This precession occurs because gravity exerts a vertical torque on the tilted gyroscope, pulling its center of mass down so that it pivots around its bottom point and traces out a circle in the transverse plane (looking from above).
+发生这种进动是因为重力对倾斜的陀螺仪施加垂直扭矩，将其质心拉下，使其围绕其底部点旋转并在横向平面（从上方看）中划出一个圆圈。 
+% Something similar happens to a proton that is tilted with respect to the strong magnetic field: The field applies a torque and the orientation of the rotational axis precesses around the field direction. 
+相对于强磁场倾斜的质子也会发生类似的情况：磁场施加扭矩，旋转轴的方向围绕磁场方向进动。
+% The speed of precession, or the resonant frequency, is determined by the Larmor equation, according to the field strength and a gyromagnetic ratio specific to each type of atom. 
+进动速度或共振频率由\textit{拉莫尔方程}根据场强和每种原子特有的旋磁比确定。 
+对于 3 \textit{特斯拉}磁体和氢原子，该速度处于\textit{射频}范围内。
+
+
+
+% But how do protons get tipped out of alignment in the first place to enable precession?
+但是，质子是如何从一开始就偏离直线以实现进动的呢？ 
+% The answer depends upon the same principle of torque. 
+答案取决于同样的扭矩原理。 
+% A second, weaker magnetic field is applied in a perpendicular direction (eg, front to back of the head), introducing another torque that pulls protons away from alignment with the strong field. 
+第二个较弱的磁场在垂直方向（例如，从头部的前部到后部）施加，引入另一种扭矩，将质子拉离与强磁场对齐的方向。
+% This misalignment causes precession about the direction of the strong field by allowing the strong field to act as a torque. 
+这种未对准通过允许强场充当扭矩而导致围绕强场的方向的进动。
+% Complicating matters, this precession makes protons a moving target for the weaker magnetic field that is needed to cause misalignment in the first place. 
+更复杂的是，这种进动使质子成为弱磁场的移动目标，而弱磁场首先需要引起不对准。
+% This is solved by generating the second field using a transmit coil in the MRI machine, through which alternating current is passed to deliver an RF pulse at the resonant frequency of the protons. 
+这个问题的解决方法是利用核磁共振成像仪中的发射线圈产生第二个磁场，交流电通过线圈产生与质子共振频率相同的射频脉冲。
+% This induces a perpendicular magnetic field that rotates in lockstep with the precession. 
+这会产生一个垂直磁场，该磁场会随着进动同步旋转。
+% This RF pulse is sustained as long as needed to generate a specified change in the spin orientation of protons away from the strong field direction (eg, 90°). 
+该射频脉冲的持续时间与产生质子自旋方向远离强场方向（例如 90°）的指定变化所需的时间一样长。
+% This change is known as the flip angle and is often chosen to maximize signal according to the Ernst equation.
+这种变化被称为翻转角，通常根据\textit{能斯特方程}选择它来最大化信号。
+
+
+% Once the desired flip angle has been achieved, the RF pulse is stopped in order to measure the composition of tissue. 
+一旦达到所需的翻转角，射频脉冲就会停止以便测量组织的成分。
+% At this point, protons are precessing around the strong magnetic field and tilted heavily into the transverse plane. 
+此时，质子在强磁场周围进动并严重倾斜到横向平面中。
+% This is akin to a bar magnet spinning on a table, where the north and south poles take turns passing any given location. 
+这类似于在桌子上旋转的条形磁铁，北极和南极轮流经过任何给定位置。
+% If a coil is placed nearby, the spinning magnet induces a current in the wire that reverses as the poles alternate. 
+如果在附近放置一个线圈，旋转的磁铁会在电线中感应出电流，该电流会随着磁极交替而反转。
+% This is what the receiver head coil in an MRI machine measures: alternating current induced by protons precessing synchronously (note: this is the same principle as described earlier for how the transmit coil works, just reversed). 
+这就是核磁共振成像仪中的接收头线圈所测量的：由同步进动的质子感应的交流电（注意：这与前面描述的发射线圈的工作原理相同，只是相反）。
+% The amount of current indicates the concentration of precessing protons.
+电流量表示进动质子的浓度。
+
+
+% Critically, the frequency of these measured signals reflects the speed of precession, which in turn depends on the strength of the magnetic field experienced by the tissue. 
+至关重要的是，这些测量信号的频率反映了进动的速度，而进动的速度又取决于组织所经历的磁场强度。
+% This can be used to generate three-dimensional images by imposing different gradients on the magnetic field (think of a staircase from higher to lower strength) that cause the Larmor frequency to vary systematically over space in the brain. 
+这可用于通过在磁场上施加不同的梯度（想象从较高强度到较低强度的阶梯）来生成三维图像，从而导致\textit{拉莫尔频率}在大脑空间内系统地变化。
+% During fMRI, one gradient is applied in a specific direction to select a slice of brain tissue. 
+在功能性核磁共振成像期间，在特定方向上应用一个梯度以选择脑组织切片。
+% The RF pulse can be tailored to the resonant frequency for the exact field strength at this gradient step, such that only protons in this slice are excited. 
+可以针对此梯度步骤中的精确场强将射频脉冲调整为共振频率，以便仅激发该切片中的质子。
+% The same logic is used with additional gradients in orthogonal directions to impose a two-dimensional matrix on the selected slice, with each unit volume in the matrix or voxel having a unique frequency and phase. 
+相同的逻辑与正交方向上的附加梯度一起使用，以在所选切片上施加二维矩阵，矩阵或体素中的每个单位体积具有唯一的频率和相位。
+% The head coil receives a composite signal with a mixture of these frequencies, but the signal can be decomposed to identify protons at every voxel in the slice.
+头部线圈接收混合了这些频率的复合信号，但信号可以被分解以识别切片中每个体素处的质子。
+
+
+进动质子还有另一个有助于核磁共振成像的重要特性：
+在射频脉冲之后，头部线圈中感应的交流电开始衰减。
+衰减有不同的来源。
+一个来源是进动质子向周围组织释放热力学能量（热量），就像陀螺仪最终会因摩擦而失去能量并翻倒。
+当这种情况发生时，质子的自旋方向逐渐放松回到强磁场的方向，导致它们在横向平面内的进动减少，从而产生更少的信号。
+这称为纵向弛豫并以时间常数 T1 发生。
+第二种类型的衰变发生在质子仍在横向平面内进动时。
+单个质子被其他原子的可变邻域包围，这些原子带有自己的弱磁场。
+这会微妙地改变质子所经历的场强，导致其拉莫尔频率发生不可预测的变化。
+而在\textit{射频}脉冲质子同步进动之后，这些局部相互作用会导致一些质子进动得更快或更慢。
+由于它们越来越不同步，感应电流交替的可靠性降低，信号丢失。
+这被称为横向弛豫并以时间常数 T2 发生。 
+质子的失相也可能是强磁场本身的不均匀性造成的，包括被放置在磁场中的组织扭曲的方式。
+来自局部相互作用和场失真的信号衰减具有时间常数 T2 *（发音为“T2-星”）。
+
+
+这些不同的衰变源很重要，因为 T1 和 T2 时间常数因组织类型而异。 
+因此，\textit{核磁共振成像}可以利用信号衰减来识别灰质、白质、脂肪和/或脑脊液。 
+根据\textit{核磁共振成像}机器上设置的\textit{射频}脉冲、梯度和其他参数（统称为脉冲序列）的配置和时间，从不同体素接收的信号可以突出具有不同 T1 值的组织之间的对比度（T1 加权图像 ) 和/或不同的 T2 值（T2 加权图像）。 
+例如，在 T1 加权图像中，白质比灰质更亮，而 T2 加权图像则相反。
+
+
+测量脑功能的标准脉冲序列是\textit{平面回波成像}序列。 
+\textit{平面回波成像}对\textit{功能性核磁共振成像}有 2 个理想的特性：
+它非常快，允许在不到 100 毫秒的时间内从一个\textit{射频}脉冲获取整个切片，并且它对 T2 * 敏感，我们稍后将看到，这就是\textit{核磁共振成像}测量神经活动的方式。
+在设计\textit{功能性核磁共振成像}研究时，需要选择\textit{平面回波成像}序列的几个参数，包括在脑体积中获取多少切片（通常为 30-90）；
+每个体积多少时间（重复时间，通常为 1-2 秒）；
+使用何种体素分辨率（每个维度通常为 2-3 毫米）； 
+以及是否使用并行采集（例如，一次采集切片的多个部分和/或多个切片）。
+这些选择是相互依存的，需要在速度、精度和信噪比之间进行权衡。
+
+
+

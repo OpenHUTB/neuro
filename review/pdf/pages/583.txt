@@ -1,0 +1,82 @@
+538    Part IV / Perception
+Figure 22–16  A test for some forms of color blindness. The 
+numerals embedded in this color pattern can be distinguished 
+by people with trichromatic vision but not by dichromats who 
+are weak in red–green discrimination. If you don’t see any num­
+bers please have your vision tested. (Reproduced, with permis­
+sion, from Ishihara 1993.)
+important in highway traffic as on the savannas of our 
+ancestors.
+Color Vision Begins in Cone-Selective Circuits
+Throughout recorded history, philosophers and sci­
+entists have been fascinated by color perception. This 
+interest was originally driven by the relevance of color 
+to art, later by its relation to the physical properties of 
+light, and finally by commercial interests in television 
+and photography. The 19th century witnessed a profu­
+sion of theories to explain color perception, of which 
+two have survived modern scrutiny. They are based on 
+careful psychophysics that placed strong constraints 
+on the underlying neural mechanisms.
+Early experiments demonstrated that any given 
+natural light could be color-matched by mixing 
+together appropriate amounts of three primary lights. 
+This led to the trichromatic theory of color perception 
+based on absorption of light by three mechanisms, 
+each with a different sensitivity spectrum. These corre­
+spond to the three cone types (see Figure 22–6), whose 
+measured absorption spectra fully explain the color-
+matching results both in normal individuals and those 
+with genetic anomalies in the pigment genes.
+The so-called opponent-process theory was pro­
+posed to explain our perception of different hues. Accord­
+ing to this theory, color vision involves three processes 
+that respond in opposite ways to light of different colors: 
+(y–b) would be stimulated by yellow and inhibited by 
+blue light; (r–g) stimulated by red and inhibited by green; 
+and (w–bk) stimulated by white and inhibited by black. 
+We recognize some of these 19th century postulates in the 
+postreceptor circuitry of the retina.
+In the central 10° of the human retina, a single 
+midget bipolar cell that receives input from a single 
+cone excites each P-type ganglion cell. An L-ON gan­
+glion cell, for example, has a receptive field center con­
+sisting of a single L cone and an antagonistic surround 
+involving a mixture of L and M cones. When this neu­
+ron’s receptive field is stimulated with a large uniform 
+spot of light that extends over both the center and the 
+surround, this neuron is depolarized by red light and 
+hyperpolarized by green light. Similar antagonism 
+holds for the three other P-cells: L-OFF, M-ON, and 
+M-OFF. These P-cells send their signals to the parvo­
+cellular layers of the lateral geniculate nucleus.
+A dedicated type of S-ON bipolar cell collects the 
+signals of S-cones selectively and transmits them to 
+ganglion cells of the small bistratified type. Because 
+this ganglion cell also receives excitation from L-OFF 
+and M-OFF bipolar cells, it is depolarized by blue light 
+and hyperpolarized by yellow light. Another type of 
+ganglion cell shows the opposite signature: S-OFF and 
+(L + M)-ON. These signals are transmitted to the koni­
+ocellular layers of the lateral geniculate nucleus.
+The M-cells are excited by diffuse bipolar cells, 
+which in turn collect inputs from many cones regard­
+less of pigment type. These ganglion cells therefore 
+have large receptive fields with broad spectral sensi­
+tivity. Their axons project to the magnocellular layers 
+of the lateral geniculate nucleus.
+In this way, chromatic signals are combined and 
+encoded by the retina for transmission to the thalamus 
+and cortex. In circuits of the primary visual cortex, these 
+signals are recombined in different ways, leading to a 
+great variety of receptive field layouts. Only about 10% 
+of cortical neurons are preferentially driven by color con­
+trast rather than luminance contrast. This likely reflects 
+the fact that color vision—despite its great aesthetic 
+appeal—makes only a small contribution to our overall 
+fitness. As an illustration of this, recall that colorblind 
+individuals, who in a sense have lost half of their color 
+space, can grow up without ever noticing that defect.
+Congenital Color Blindness Takes Several Forms
+Few people are truly colorblind in the sense of being 
+wholly unable to distinguish a change in color from a 

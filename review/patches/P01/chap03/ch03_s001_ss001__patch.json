@@ -1,0 +1,205 @@
+{
+ "unit_id": "ch03_s001_ss001",
+ "applied": [
+  {
+   "unit_id": "ch03_s001_ss001",
+   "line_start": 73,
+   "original": "在轴突起源附近的专门触发区域启动，称为\\textit{起始段}，",
+   "replacement": "在轴突起源附近一个称为\\textit{起始段}的专门触发区域启动，",
+   "category": "指代不明",
+   "severity": "minor",
+   "rationale": "原句主语是“电信号或动作电位”，却接“称为起始段”，被命名的其实是区域，暗换主语导致指代错误；改为定语“一个称为……的专门触发区域”后主语与谓语一致。",
+   "basis": "汉语“称为”的主语须为被命名对象；本段后文“动作电位从该区域”亦证被命名者是区域",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s001_ss001",
+   "line_start": 89,
+   "original": "高度固定的",
+   "replacement": "高度定型的",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "stereotyped 指动作电位波形“定型、刻板”，译作“固定”易被读成位置或数值固定；本书他处（如第15章“高度定型的”）即用“定型”。",
+   "basis": "chap15 第438行“高度定型的”同一英文表述；style 未列统一译名，仅作局部修正",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s001_ss001",
+   "line_start": 114,
+   "original": "大脑是一个连续、网状的薄细过程构成的复杂体系",
+   "replacement": "即使在解剖学家\\textit{雅各布$\\cdot$施莱登}和\\textit{西奥多$\\cdot$施旺}于 1830 年代初期提出细胞理论（细胞是所有生命物质的结构单元的观点成为生物学的中心教条）之后，大多数解剖学家仍然没有接受细胞理论适用于大脑，他们认为大脑是一个由连续、网状的细突起构成的复杂体系。\n",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“是……构成的”句式缺介词“由”，补出后句子成分完整。",
+   "basis": "现代汉语“是+由……构成+的”固定搭配",
+   "confidence": 0.8,
+   "agent": "grammar",
+   "composed_from": [
+    "大脑是一个连续、网状的薄细过程构成的复杂体系",
+    "连续、网状的薄细过程构成的复杂体系"
+   ]
+  },
+  {
+   "unit_id": "ch03_s001_ss001",
+   "line_start": 160,
+   "original": "形成一个从细胞主体出发的单一过程",
+   "replacement": "形成一个从细胞体出发的单一过程",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "“细胞主体”非规范译名，指 cell body，本小节统一作“细胞体”。",
+   "basis": "本小节第67、69、71行均作“细胞体”",
+   "confidence": 0.85,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s001_ss001",
+   "line_start": 175,
+   "original": "有一个椭圆形的体细胞",
+   "replacement": "有一个椭圆形的细胞体",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "“体细胞”在汉语生物学中指 somatic cell，与 cell body（细胞体）混淆；本节其余各处均作“细胞体”。",
+   "basis": "本小节 67/69/179 行；inferred（cell body→细胞体）",
+   "confidence": 0.93,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch03_s001_ss001",
+   "line_start": 178,
+   "original": "特殊化结构",
+   "replacement": "特化结构",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“特殊化”为动词性表述，修饰“结构”不合汉语习惯；同图注第157行已用“功能特化的突起”。",
+   "basis": "chap03 第157行“功能特化的突起”",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s001_ss001",
+   "line_start": 185,
+   "original": "与其它神经元",
+   "replacement": "与其他神经元",
+   "category": "错别字",
+   "severity": "minor",
+   "rationale": "“其它”用于指人时不合现行规范，全书绝大多数处作“其他”。",
+   "basis": "chap03 仅此1处“其它”，chap04 第443行同一句中已并用“其他/其它”，全书以“其他”为主",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s001_ss001",
+   "line_start": 192,
+   "original": "\\textit{感觉神经元}感觉神经元负责",
+   "replacement": "\\textit{感觉神经元}负责将身体周边感受器的信息传递到神经系统中，以便进行感知和运动协调。\n",
+   "category": "错别字",
+   "severity": "major",
+   "rationale": "“感觉神经元”连续重复，属衍文，删除重复成分后主谓完整。",
+   "basis": "同句“负责将身体周边传感器的信息……”紧接其后，重复成分显然为误植",
+   "confidence": 0.95,
+   "agent": "grammar",
+   "composed_from": [
+    "\\textit{感觉神经元}感觉神经元负责",
+    "将身体周边传感器的信息"
+   ]
+  },
+  {
+   "unit_id": "ch03_s001_ss001",
+   "line_start": 194,
+   "original": "从外围到达中枢神经系统",
+   "replacement": "从外周到达中枢神经系统",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "peripheral 在本小节第162行及全书解剖学语境中多作“外周”，“外围”易与几何意义的“外围”混淆。",
+   "basis": "同小节第162行“延伸到外周皮肤”；chap01 第386行“从外周传递到大脑皮层”",
+   "confidence": 0.65,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s001_ss001",
+   "line_start": 200,
+   "original": "运动神经元（或运动神经元）",
+   "replacement": "运动神经元（或传出神经元）",
+   "category": "错别字",
+   "severity": "minor",
+   "rationale": "括号内与括号外完全重复，必为译名并合所致；本段与上段正以“传出/传入”对举，改作“传出神经元”可恢复括号的补充说明功能。",
+   "basis": "第198行“\\textit{传出}一词……”，第199行“（传出信息）”；英文 motoneuron/efferent neuron 同义",
+   "confidence": 0.62,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s001_ss001",
+   "line_start": 217,
+   "original": "由于\\textit{信使核糖核酸}序列分析的进步使得",
+   "replacement": "\\textit{信使核糖核酸}序列分析的进步使得",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "“由于……使得……”把因果句与“使”字句硬拼，删去“由于”即通；本句已有“使得……成为可能”表原因。",
+   "basis": "“由于……使得……”为典型杂糅句式，二者留一即可",
+   "confidence": 0.9,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s001_ss001",
+   "line_start": 54,
+   "original": "并产生 2 种类型的细胞过程：轴突和树突。",
+   "replacement": "并产生 2 种类型的细胞突起：轴突和树突。",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "英文原义为 cell processes（细胞伸出的突起），神经解剖学固定译为“突起”；“细胞过程”是 process 的误译，且与下文“突起”“单一过程”混用。",
+   "basis": "pdf: Figure 3–1 'gives rise to two types of cell processes: axons and dendrites'",
+   "confidence": 0.95,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch03_s001_ss001",
+   "line_start": 59,
+   "original": "在轴突的初始部分启动",
+   "replacement": "在轴突的起始段启动",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同一结构在 73 行已定为“起始段”（initial segment），此处“初始部分”为异名，应统一。",
+   "basis": "pdf: 'initiated at the initial segment of the axon'；本小节 73 行",
+   "confidence": 0.88,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch03_s001_ss001",
+   "line_start": 136,
+   "original": "提出的第二个原则",
+   "replacement": "提出的第二个原理",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同段 126、130、137 行均作“原理”（principle），此处“原则”为同义异名，应统一为“原理”。",
+   "basis": "本小节 126/130/137 行；glossary: principle of dynamic polarization→动态极化原理",
+   "confidence": 0.92,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch03_s001_ss001",
+   "line_start": 140,
+   "original": "特别是细胞体产生突起过程的数量",
+   "replacement": "特别是细胞体发出突起的数量",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "“突起过程”为 processes 的叠译，且“产生突起”搭配不当，统一为“发出突起”。",
+   "basis": "inferred（processes→突起）+ 本小节 g001",
+   "confidence": 0.8,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch03_s001_ss001",
+   "line_start": 153,
+   "original": "根据源自细胞体的过程的数量",
+   "replacement": "根据源自细胞体的突起的数量",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "图注中 process 指细胞突起，“过程”为误译，与正文“突起”不一致。",
+   "basis": "inferred（processes→突起）+ 本小节 g001",
+   "confidence": 0.93,
+   "agent": "terms"
+  }
+ ]
+}

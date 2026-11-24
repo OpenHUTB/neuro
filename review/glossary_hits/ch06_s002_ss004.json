@@ -1,0 +1,348 @@
+{
+ "unit_id": "ch06_s002_ss004",
+ "entries": [
+  {
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "zh": "功能性核磁共振成像",
+   "abbrev": [
+    "fMRI"
+   ],
+   "source_line": 2550
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  },
+  {
+   "en": "dorsomedial prefrontal cortex (DMPFC)",
+   "zh": "背内侧前额叶皮层",
+   "abbrev": [
+    "DMPFC"
+   ],
+   "source_line": 1897
+  },
+  {
+   "en": "medial frontal cortex (mF10)",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [
+    "mF10"
+   ],
+   "source_line": 4204
+  },
+  {
+   "en": "medial prefrontal cortex",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [],
+   "source_line": 4232
+  },
+  {
+   "en": "ventrolateral prefrontal cortex (VLPFC, F47)",
+   "zh": "腹外侧前额叶皮层",
+   "abbrev": [
+    "VLPFC, F47"
+   ],
+   "source_line": 7628
+  },
+  {
+   "en": "Boold Oxygen-Level Dependent (BOLD)",
+   "zh": "血氧水平依赖",
+   "abbrev": [
+    "BOLD"
+   ],
+   "source_line": 860
+  },
+  {
+   "en": "functional connectivity",
+   "zh": "功能连接 functional electrical stimulation (FES) && 功能性电刺激",
+   "abbrev": [],
+   "source_line": 2547
+  },
+  {
+   "en": "multivariate pattern analysis (MVPA)",
+   "zh": "多元模式分析",
+   "abbrev": [
+    "MVPA"
+   ],
+   "source_line": 4538
+  },
+  {
+   "en": "inferior posterior regions of prefrontal cortex (IPPFC)",
+   "zh": "后下部前额叶皮层",
+   "abbrev": [
+    "IPPFC"
+   ],
+   "source_line": 3269
+  },
+  {
+   "en": "prefrontal cortex (F46)",
+   "zh": "前额叶皮层",
+   "abbrev": [
+    "F46"
+   ],
+   "source_line": 5670
+  },
+  {
+   "en": "quantitative magnetic resonance imaging (qMRI)",
+   "zh": "定量磁共振成像",
+   "abbrev": [
+    "qMRI"
+   ],
+   "source_line": 5910
+  },
+  {
+   "en": "regions of interest (ROI)",
+   "zh": "感兴趣区域",
+   "abbrev": [
+    "ROI"
+   ],
+   "source_line": 6027
+  },
+  {
+   "en": "parietal rostroventral cortex (PR)",
+   "zh": "顶叶头腹侧皮层",
+   "abbrev": [
+    "PR"
+   ],
+   "source_line": 5180
+  },
+  {
+   "en": "parietal ventral cortex (PV)",
+   "zh": "顶叶腹侧皮层",
+   "abbrev": [
+    "PV"
+   ],
+   "source_line": 5183
+  },
+  {
+   "en": "posterior parietal cortex (PP)",
+   "zh": "后顶叶皮层",
+   "abbrev": [
+    "PP"
+   ],
+   "source_line": 5525
+  },
+  {
+   "en": "Posterior Parietal Cortex (PPC)",
+   "zh": "后顶叶皮层",
+   "abbrev": [
+    "PPC"
+   ],
+   "source_line": 5617
+  },
+  {
+   "en": "ventrolateral component of the ventromedial hypothalamus (VMHvl)",
+   "zh": "下丘脑腹内侧的腹外侧部分",
+   "abbrev": [
+    "VMHvl"
+   ],
+   "source_line": 7619
+  },
+  {
+   "en": "computed tomographic (CT)",
+   "zh": "计算机断层扫描",
+   "abbrev": [
+    "CT"
+   ],
+   "source_line": 1379
+  },
+  {
+   "en": "conditioned stimulus (CS)",
+   "zh": "条件刺激",
+   "abbrev": [
+    "CS"
+   ],
+   "source_line": 1385
+  },
+  {
+   "en": "dorsal premotor cortex (PMd)",
+   "zh": "背侧前运动皮层",
+   "abbrev": [
+    "PMd"
+   ],
+   "source_line": 1879
+  },
+  {
+   "en": "executive control processes",
+   "zh": "执行控制过程",
+   "abbrev": [],
+   "source_line": 2243
+  },
+  {
+   "en": "frontoinsular cortex (FI)",
+   "zh": "前岛叶皮层",
+   "abbrev": [
+    "FI"
+   ],
+   "source_line": 2525
+  },
+  {
+   "en": "gap-junction channel",
+   "zh": "间隙连接通道",
+   "abbrev": [],
+   "source_line": 2610
+  },
+  {
+   "en": "genome-wide association studies (GWAS)",
+   "zh": "全基因组关联研究",
+   "abbrev": [
+    "GWAS"
+   ],
+   "source_line": 2655
+  },
+  {
+   "en": "Heritability",
+   "zh": "遗传可能性",
+   "abbrev": [],
+   "source_line": 3035
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "infralimbic cortex",
+   "zh": "下边缘皮层",
+   "abbrev": [],
+   "source_line": 3284
+  },
+  {
+   "en": "intracortical microstimulation (ICMS)",
+   "zh": "皮层内微刺激",
+   "abbrev": [
+    "ICMS"
+   ],
+   "source_line": 3390
+  },
+  {
+   "en": "lateral intraparietal area (LIP)",
+   "zh": "侧顶叶",
+   "abbrev": [
+    "LIP"
+   ],
+   "source_line": 3801
+  },
+  {
+   "en": "lateral intraparietal area, ventral portion (LIPv)",
+   "zh": "侧顶叶腹侧部",
+   "abbrev": [
+    "LIPv"
+   ],
+   "source_line": 3804
+  },
+  {
+   "en": "lateral parietal",
+   "zh": "顶叶外侧",
+   "abbrev": [],
+   "source_line": 3822
+  },
+  {
+   "en": "medial nucleus of the dorsolateral thalamus (DLM)",
+   "zh": "丘脑背外侧内侧核",
+   "abbrev": [
+    "DLM"
+   ],
+   "source_line": 4226
+  },
+  {
+   "en": "operant conditioning",
+   "zh": "操作性条件反射",
+   "abbrev": [],
+   "source_line": 4984
+  },
+  {
+   "en": "peristimulus time histogram",
+   "zh": "刺激时间直方图",
+   "abbrev": [],
+   "source_line": 5341
+  },
+  {
+   "en": "progressive supranuclear palsy",
+   "zh": "进行性核上性麻痹",
+   "abbrev": [],
+   "source_line": 5558
+  },
+  {
+   "en": "prelimbic cortex",
+   "zh": "前边缘皮层",
+   "abbrev": [],
+   "source_line": 5679
+  },
+  {
+   "en": "reaction time",
+   "zh": "响应时间",
+   "abbrev": [],
+   "source_line": 5976
+  },
+  {
+   "en": "receiver operating characteristic (ROC)",
+   "zh": "受试者工作特征",
+   "abbrev": [
+    "ROC"
+   ],
+   "source_line": 5985
+  },
+  {
+   "en": "regional cerebral metabolic rate for glucose (rCMRglc)",
+   "zh": "区域大脑葡萄糖代谢率",
+   "abbrev": [
+    "rCMRglc"
+   ],
+   "source_line": 6024
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

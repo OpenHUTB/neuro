@@ -1,0 +1,200 @@
+{
+ "unit_id": "ch29_s004",
+ "entries": [
+  {
+   "en": "epicritic system",
+   "zh": "精细觉系统",
+   "abbrev": [],
+   "source_line": 2162
+  },
+  {
+   "en": "protopathic system",
+   "zh": "粗感觉系统",
+   "abbrev": [],
+   "source_line": 5814
+  },
+  {
+   "en": "accessory optic system",
+   "zh": "辅助光学系统",
+   "abbrev": [],
+   "source_line": 136
+  },
+  {
+   "en": "anterolateral system",
+   "zh": "前外侧系统",
+   "abbrev": [],
+   "source_line": 524
+  },
+  {
+   "en": "anticipatory control",
+   "zh": "超前控制",
+   "abbrev": [],
+   "source_line": 533
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "autonomous control",
+   "zh": "自动控制",
+   "abbrev": [],
+   "source_line": 654
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "dynamical systems",
+   "zh": "动力系统",
+   "abbrev": [],
+   "source_line": 1954
+  },
+  {
+   "en": "executive control processes",
+   "zh": "执行控制过程",
+   "abbrev": [],
+   "source_line": 2243
+  },
+  {
+   "en": "extrapyramidal motor system",
+   "zh": "锥体外运动系统",
+   "abbrev": [],
+   "source_line": 2282
+  },
+  {
+   "en": "feedback control",
+   "zh": "反馈控制",
+   "abbrev": [],
+   "source_line": 2345
+  },
+  {
+   "en": "fusimotor system",
+   "zh": "肌梭运动系统",
+   "abbrev": [],
+   "source_line": 2559
+  },
+  {
+   "en": "Gustatory afferent nerve",
+   "zh": "味觉传入神经",
+   "abbrev": [],
+   "source_line": 2898
+  },
+  {
+   "en": "gustatory receptor",
+   "zh": "味觉受体",
+   "abbrev": [],
+   "source_line": 2901
+  },
+  {
+   "en": "midsagittal section",
+   "zh": "正中矢状断面",
+   "abbrev": [],
+   "source_line": 4388
+  },
+  {
+   "en": "motor system",
+   "zh": "运动系统",
+   "abbrev": [],
+   "source_line": 4508
+  },
+  {
+   "en": "peripheral nervous system",
+   "zh": "周围神经系统",
+   "abbrev": [],
+   "source_line": 5338
+  },
+  {
+   "en": "pyramidal motor system",
+   "zh": "锥体运动系统",
+   "abbrev": [],
+   "source_line": 5895
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  },
+  {
+   "en": "somatic motor system",
+   "zh": "躯体运动系统",
+   "abbrev": [],
+   "source_line": 6663
+  },
+  {
+   "en": "system A transporter (SAT)",
+   "zh": "系统A转运蛋白",
+   "abbrev": [
+    "SAT"
+   ],
+   "source_line": 6767
+  },
+  {
+   "en": "sympathetic nervous system (SNS)",
+   "zh": "交感神经系统",
+   "abbrev": [
+    "SNS"
+   ],
+   "source_line": 6996
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

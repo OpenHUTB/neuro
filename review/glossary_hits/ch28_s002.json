@@ -1,0 +1,349 @@
+{
+ "unit_id": "ch28_s002",
+ "entries": [
+  {
+   "en": "ventral lateral aspect of the ventromedial hypothalamic nucleus (vlVMH)",
+   "zh": "下丘脑腹内侧核的腹侧侧面",
+   "abbrev": [
+    "vlVMH"
+   ],
+   "source_line": 7573
+  },
+  {
+   "en": "lateral geniculate nucleus (LGN)",
+   "zh": "外侧膝状体核",
+   "abbrev": [
+    "LGN"
+   ],
+   "source_line": 3789
+  },
+  {
+   "en": "medial geniculate nucleus (MGN)",
+   "zh": "内侧膝状体核",
+   "abbrev": [
+    "MGN"
+   ],
+   "source_line": 4210
+  },
+  {
+   "en": "ventrolateral component of the ventromedial hypothalamus (VMHvl)",
+   "zh": "下丘脑腹内侧的腹外侧部分",
+   "abbrev": [
+    "VMHvl"
+   ],
+   "source_line": 7619
+  },
+  {
+   "en": "dorsomedial nucleus of the hypothalamus (DMH)",
+   "zh": "下丘脑背内侧核",
+   "abbrev": [
+    "DMH"
+   ],
+   "source_line": 1900
+  },
+  {
+   "en": "lateral hypothalamus (LH)",
+   "zh": "外侧下丘脑",
+   "abbrev": [
+    "LH"
+   ],
+   "source_line": 3795
+  },
+  {
+   "en": "lateral hypothalamus (LH)",
+   "zh": "外侧下丘脑",
+   "abbrev": [
+    "LH"
+   ],
+   "source_line": 3810
+  },
+  {
+   "en": "lateral magnocellular nucleus of the anterior neostriatum (LMAN)",
+   "zh": "新纹状体前部大细胞核外侧部",
+   "abbrev": [
+    "LMAN"
+   ],
+   "source_line": 3813
+  },
+  {
+   "en": "Lateral Superior Olivary (LSO)",
+   "zh": "外侧上橄榄",
+   "abbrev": [
+    "LSO"
+   ],
+   "source_line": 3834
+  },
+  {
+   "en": "Medial Geniculate Body (MGB)",
+   "zh": "内侧膝状体",
+   "abbrev": [
+    "MGB"
+   ],
+   "source_line": 4201
+  },
+  {
+   "en": "medial nucleus of the dorsolateral thalamus (DLM)",
+   "zh": "丘脑背外侧内侧核",
+   "abbrev": [
+    "DLM"
+   ],
+   "source_line": 4226
+  },
+  {
+   "en": "Medial Nucleus of the Trapezoid Body (MNTB)",
+   "zh": "斜方体内侧核",
+   "abbrev": [
+    "MNTB"
+   ],
+   "source_line": 4229
+  },
+  {
+   "en": "Medial Superior Olive(MSO)",
+   "zh": "内侧上橄榄",
+   "abbrev": [
+    "MSO"
+   ],
+   "source_line": 4244
+  },
+  {
+   "en": "Projection interneuron",
+   "zh": "投射中间神经元",
+   "abbrev": [],
+   "source_line": 5757
+  },
+  {
+   "en": "retrotrapezoid neuron",
+   "zh": "斜方体后神经元",
+   "abbrev": [],
+   "source_line": 6097
+  },
+  {
+   "en": "Rostral auditory cortex (R)",
+   "zh": "嘴侧听觉皮层",
+   "abbrev": [
+    "R"
+   ],
+   "source_line": 6275
+  },
+  {
+   "en": "Ventral Nucleus of the Trapezoid Body(MNTB)",
+   "zh": "斜方体腹侧核",
+   "abbrev": [
+    "MNTB"
+   ],
+   "source_line": 7579
+  },
+  {
+   "en": "ventromedial hypothalamus (VMH)",
+   "zh": "腹内侧下丘脑",
+   "abbrev": [
+    "VMH"
+   ],
+   "source_line": 7641
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "central neuron",
+   "zh": "中枢神经元",
+   "abbrev": [],
+   "source_line": 1089
+  },
+  {
+   "en": "central visual pathway",
+   "zh": "中枢视觉通路",
+   "abbrev": [],
+   "source_line": 1098
+  },
+  {
+   "en": "commissural interneurons (CIN)",
+   "zh": "连合中间神经元",
+   "abbrev": [
+    "CIN"
+   ],
+   "source_line": 1338
+  },
+  {
+   "en": "dorsomedial thalamus (dmTHAL)",
+   "zh": "背内侧丘脑",
+   "abbrev": [
+    "dmTHAL"
+   ],
+   "source_line": 1906
+  },
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "% A genetically identified type of mouse retinal ganglion cell called JAMB (J-RGC)3 JamB retinal ganglion cell (J-RGC)",
+   "zh": "JamB 视网膜神经节细胞",
+   "abbrev": [
+    "J-RGC",
+    "J-RGC"
+   ],
+   "source_line": 3493
+  },
+  {
+   "en": "lateral hypothalamic area (LHA)",
+   "zh": "下丘脑外侧区",
+   "abbrev": [
+    "LHA"
+   ],
+   "source_line": 3792
+  },
+  {
+   "en": "long-range projection neuron",
+   "zh": "长程投射神经元",
+   "abbrev": [],
+   "source_line": 3981
+  },
+  {
+   "en": "magnocellular ganglion cell",
+   "zh": "大神经节细胞",
+   "abbrev": [],
+   "source_line": 4059
+  },
+  {
+   "en": "medial ganglionic eminence",
+   "zh": "内侧神经节隆起",
+   "abbrev": [],
+   "source_line": 4207
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "primary auditory cortex (A1)",
+   "zh": "初级听觉皮层",
+   "abbrev": [
+    "A1"
+   ],
+   "source_line": 5837
+  },
+  {
+   "en": "Retinal ganglion cells (RGC)",
+   "zh": "视网膜神经节细胞",
+   "abbrev": [
+    "RGC"
+   ],
+   "source_line": 6082
+  },
+  {
+   "en": "retrosplenial complex (RSC)",
+   "zh": "压后皮层复合体",
+   "abbrev": [
+    "RSC"
+   ],
+   "source_line": 6091
+  },
+  {
+   "en": "Rostrotemporal auditory cortex (R)",
+   "zh": "前颞听觉皮层",
+   "abbrev": [
+    "R"
+   ],
+   "source_line": 6281
+  },
+  {
+   "en": "% 位于上橄榄核群的内侧，分散于斜方体纤维内，中继蜗神经核发出的次级听觉纤维。 trapezoid nuclei",
+   "zh": "斜方体核",
+   "abbrev": [],
+   "source_line": 7385
+  },
+  {
+   "en": "ventral spinocerebellar tract (VSCT)",
+   "zh": "腹侧脊髓小脑束神经元",
+   "abbrev": [
+    "VSCT"
+   ],
+   "source_line": 7606
+  },
+  {
+   "en": "ventrolateral preoptic neuron",
+   "zh": "腹外侧视前神经元",
+   "abbrev": [],
+   "source_line": 7631
+  },
+  {
+   "en": "% 腹侧视丘 Ventrolateral thalamus",
+   "zh": "丘脑腹外侧核",
+   "abbrev": [],
+   "source_line": 7638
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

@@ -1,0 +1,93 @@
+Chapter 34 / Voluntary Movement: Motor Cortices    829
+cortex, including PMd and PMv, have traditionally 
+been implicated in actions initiated and guided by 
+external sensory inputs. In contrast, medial premotor 
+areas, including SMA, pre-SMA, and CMA, have been 
+implicated in the control of self-initiated movements 
+as well as the suppression of actions. However, the dis­
+tinction between their respective contributions is not 
+absolute.
+Medial Premotor Cortex Is Involved in the 
+Contextual Control of Voluntary Actions
+Clinton Woolsey’s pioneering electrical stimulation 
+studies showed that, in addition to the motor map in 
+M1, the medial wall of the frontal cortex contains an 
+array of neurons that also regulate body movements. 
+This medial motor map, now called the supplemen­
+tary motor area (SMA), includes the entire contralat­
+eral body but is coarser than the detailed map in 
+M1, as described later. Strong stimulus currents are 
+required to evoke movements, which are often com­
+plex actions such as postural adjustments or stepping 
+and climbing and can involve both sides of the body. 
+Today, there is agreement that this region contains 
+two areas that have distinct cytoarchitectonic charac­
+teristics, axonal connections, and functional proper­
+ties: a more caudal SMA proper and a more rostral 
+presupplementary motor area (pre-SMA), which 
+we will collectively call the supplementary motor 
+cortex (SMC).
+The SMC has been implicated in many aspects of 
+voluntary behavior, although its contribution remains 
+controversial. Several lines of evidence support a role 
+in self-initiated behavior. In humans, electrical stimula­
+tion of SMC below the threshold for movement initia­
+tion can evoke an introspective sense of an urge to move 
+that does not arise during M1 stimulation. Lesions of 
+SMC produce problems initiating desired movements 
+or suppressing undesirable movements (Box 34–2). 
+Moreover, recordings of slow cortical potentials at the 
+surface of the skull during the execution of self-paced 
+movements show that the initial potential arises in the 
+frontal cortex as much as 0.8 to 1.0 second before the 
+onset of movement. This signal, named the readiness 
+Lesions of the supplementary motor area (SMA) and 
+presupplementary motor area (pre-SMA) and the pre­
+frontal areas connected with them produce deficits in 
+the initiation and suppression of movements. Initiation 
+deficits manifest themselves as loss of self-initiated arm 
+movements, even though the patient can move when 
+adequately prompted. This deficit can involve move­
+ment of parts of the body (akinesia) contralateral to the 
+region and speech (mutism).
+Deficits in movement suppression, in contrast, 
+include the inability to suppress behaviors that are 
+socially inappropriate. These include compulsive grasping 
+of an object when the hand touches it (forced grasping), 
+irrepressible reaching and searching movements aimed 
+at an object that has been presented visually (groping 
+movements), and impulsive arm and hand movements to 
+grab nearby objects and even people without conscious 
+awareness of the intention to do so (alien-hand or anar­
+chic-hand syndrome).
+Another striking syndrome is utilization behavior, 
+in which a patient compulsively grabs and uses objects 
+without consideration of need or the social context. 
+Examples are picking up and putting on multiple pairs 
+of glasses or reaching for and eating food when the 
+patient is not hungry or when the food is clearly part of 
+someone else’s meal.
+These deficits in the initiation and suppression 
+of actions may represent opposite facets of the same 
+functional role for SMA and especially pre-SMA in the 
+conditional or context-dependent control of voluntary 
+behavior.
+Lesions affecting premotor cortex also lead to 
+impairments in the selection of motor actions. For exam­
+ple, when a normal monkey sees a tasty food treat behind 
+a small transparent barrier, it readily reaches around the 
+barrier to grasp it. However, after a large premotor cortex 
+lesion, the monkey may persistently try to reach directly 
+toward the treat and so repeatedly strikes the barrier with 
+its hand, rather than making a detour around the barrier.
+More focal lesions or inactivation of the ventral pre­
+motor cortex perturbs the ability to use visual informa­
+tion about an object to shape the hand appropriately for 
+the object’s size, shape, and orientation before grasping it. 
+Focal lesions of the dorsal premotor cortex affect the abil­
+ity to learn and recall arbitrary sensorimotor mappings 
+or conditional stimulus–response associations, whereas 
+supplementary motor cortex lesions impede the ability to 
+learn and recall temporal sequences of movement.
+Box 34–2  Lesions of Premotor Cortex Lead to Impairments in the Selection, Initiation, and 
+Suppression of Voluntary Behavior

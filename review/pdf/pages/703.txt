@@ -1,0 +1,63 @@
+658    Part IV / Perception
+A B
+Intrinsic properties
+Octopus
+Bushy
+Stellate
+Fusiform
+0.4 nA
+–0.4 nA
+ms
+0
+20
+40
+60
+ms
+10
+0
+5
+15
+20
+80
+100
+EPSPs
+5 mV
+10 mV
+200µm
+Anteroventral
+cochlear nucleus
+Dorsal
+cochlear nucleus
+(layered)
+Posteroventral
+cochlear nucleus
+(unlayered)
+To intermediate
+acoustic stria
+Cochlear
+nerve 
+Bushy
+cell
+Stellate
+cell
+Granule cell
+layer 
+C
+Anteroventral
+cochlear nucleus
+Posteroventral
+cochlear nucleus
+A
+Rostral
+Dorsal
+Cochlear
+nerve
+To trapezoid
+body 
+B
+Octopus
+cell
+To dorsal 
+acoustic stria
+Fusiform
+cell

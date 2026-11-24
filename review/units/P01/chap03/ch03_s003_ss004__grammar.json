@@ -1,0 +1,14 @@
+{"schema_version":"1.0","unit_id":"ch03_s003_ss004","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":559,"line_end":559,"original":"\\textit{肽物质}","replacement":"\\textit{P物质}",
+   "category":"术语翻译错误","severity":"major","rationale":"此处列举肽类递质的实例，对应英文 substance P，中文通行译名为“P物质”；“肽物质”既非规范译名，也使“肽……例如肽物质”形成同语反复。","confidence":0.72,"basis":"神经科学通行译名（substance P→P物质）；上下文“也可以是肽，例如……”的举例关系"},
+  {"id":"g002","line_start":562,"line_end":562,"original":"亚细胞器官","replacement":"细胞器",
+   "category":"术语翻译错误","severity":"minor","rationale":"subcellular organelle 的规范中文表述为“细胞器”，“亚细胞器官”属生硬直译，且与“器官”一词的生物学含义冲突。","confidence":0.7,"basis":"细胞生物学通行术语（organelle→细胞器）"},
+  {"id":"g003","line_start":562,"line_end":562,"original":"这些囊泡在轴突末梢的特殊释放位点，称为活性区。","replacement":"这些囊泡聚集在轴突末梢称为活性区的特殊释放位点。",
+   "category":"成分残缺","severity":"major","rationale":"原句“这些囊泡在……释放位点”缺少谓语，句子不成立；“称为活性区”前也缺结构助词衔接，读来像另起一陈述。补出谓语“聚集”并把“称为活性区”改为定语，语义（囊泡聚集于活性区）才完整。","confidence":0.68,"basis":"原文语义：囊泡聚集于轴突末梢称为活性区的特化释放位点；汉语句法需要谓语"},
+  {"id":"g004","line_start":563,"line_end":563,"original":"囊泡会移动至并与神经元的细胞膜融合","replacement":"囊泡会移动至神经元的细胞膜并与之融合",
+   "category":"语序不当","severity":"minor","rationale":"“移动至并与……融合”把介词“与”的宾语强行后置共用，读来拗口且易误读为“移动至（某处）并与（某物）融合”；改为“移动至……并与之融合”后两个动作各自带宾语，语序顺畅。","confidence":0.6,"basis":"汉语并列谓语各自的宾语应就近配置；“与”作介词需紧跟其宾语"},
+  {"id":"g005","line_start":571,"line_end":571,"original":"突触电位具有兴奋性或抑制性效应取决于突触后细胞中受体的类型","replacement":"突触电位是兴奋性的还是抑制性的，取决于突触后细胞中受体的类型",
+   "category":"成分残缺","severity":"major","rationale":"原句以“具有……效应取决于……”直接拼接，缺少“是……还是……”的选择句式标记，主语与谓语界限不清，属“是否”类从句成分残缺；改为选择问形式并用逗号断开，语义（兴奋性抑或抑制性取决于受体类型）才明确。","confidence":0.65,"basis":"英文原意 Whether a synaptic potential is excitatory or inhibitory depends on the receptor type；“是……还是……”为汉语选择从句的必需框架"}
+ ],
+ "inventory":[],"conflicts":[],"notes":"仅审阅 556–575 行。line 568“根据释放的递质量来分级输出信号”语序略拗口但语义可通，未提改动以免过度修订。"}

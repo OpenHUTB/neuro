@@ -1,0 +1,109 @@
+964    Part V / Movement
+Figure 39–7  A communication brain–machine interface can 
+control a computer cursor using a discrete decoder based 
+on neural activity during the preparation epoch.
+A. After a monkey touched a central target (large yellow 
+square) and fixated a central point (red +), a peripheral target 
+(small yellow square) appeared and the monkey prepared 
+to reach to it. Spike counts were taken during the preparation 
+epoch and fed into a discrete decoder. The duration of the 
+period in which spike counts are taken (ie, width of light blue 
+shading) affects decoding performance and information 
+transfer rate (ITR) (see panel B). Based on the spike counts 
+(blue square), the discrete decoder guessed the target the 
+monkey was preparing to reach to.
+B. Decoding accuracy (black) and information transfer rate (ITR, 
+bits/s; red) are shown for different trial lengths and numbers of 
+targets. Trial length was equal to the duration of the period in which 
+spike counts were taken (varied during the experiment) plus 190 
+ms (fixed during the experiment). The latter provided time for visual 
+information of the peripheral target to reach the premotor cortex 
+(150 ms), plus the time to decode the target location from neural 
+activity and render the decoded target location on the screen 
+(40 ms). (Adapted, with permission, from Santhanam et al. 2006.)
+these differences aside, we focus below on how BMIs 
+function and perform. We also highlight recent pilot 
+clinical trials with people with paralysis.
+Subjects Can Type Messages Using 
+Communication BMIs
+To investigate how quickly and accurately a commu­
+nication BMI employing a discrete decoder and prepa­
+ration activity can operate, monkeys were trained to 
+fixate and touch central targets and prepare to reach to 
+a peripheral target that could appear at one of several 
+different locations on a computer screen. Spikes were 
+recorded using electrodes implanted in the premotor 
+cortex. The number of spikes occurring during a par­
+ticular time window during the preparation epoch was 
+used to predict where the monkey was preparing to 
+reach (Figure 39–7A). If the decoded target matched 
+the peripheral target, a liquid reward was provided to 
+indicate a successful trial.
+By varying the duration of the period in which 
+spike counts are taken and the number of possible tar­
+gets, it was possible to assess the speed and accuracy 
+2 targets
+30
+40
+50
+60
+70
+80
+90
+100
+Decoding accuracy (% correct)
+Neurons
+200 300 400 500
+4 targets
+200 300 400 500
+8 targets
+200 300 400 500
+Trial length (ms)
+16 targets
+200 300 400 500
+0
+1
+2
+3
+4
+5
+6
+7
+ITR (bps)
+Target
+onset
+Time
+Discrete decoder
+A  Experimental setup
+B Single-trial decoding accuracy decreases and
+ITR increases as more target locations are used
+Down
+Right
+Up
+Left
+Neuron 1 (spikes/s)
+Neuron 2
+(spikes/s)
+of target selections (Figure 39–7B). Decoding accuracy 
+tended to increase with the period in which spike 
+counts are taken because spiking noise is more easily 
+averaged out in longer periods.
+An important metric for efficient communication 
+is information transfer rate (ITR), which measures 
+how much information can be conveyed per unit time. 
+A basic unit of information is a bit, which is specified 
+by a binary value (0 or 1). For example, with three 
+bits of information, one can specify which of 23 = 8 
+possible targets or keys to press. Thus, the metric for 
+ITR is bits per second (bps). ITR increases with the 
+period in which spike counts are taken, then declines. 
+The reason is that ITR takes into account both how accu­
+rately and how quickly each target is selected. Beyond 
+some point of diminishing returns of a longer period, 
+accuracy fails to increase rapidly enough to overcome 
+the slowdown in target-selection rate accompanying a 
+longer period.
+Overall performance (ITR) increases with the num­
+ber of possible targets, despite a decrease in decoding 
+accuracy, because each correct target selection conveys 
+more information. Fast and accurate communication 

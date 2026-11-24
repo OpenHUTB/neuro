@@ -1,0 +1,102 @@
+Chapter 40 / The Brain Stem    987
+Adult Cranial Nerve Nuclei Have a 
+Columnar Organization
+Overall, the brain stem nuclei on each side are organ­
+ized in six rostrocaudal columns, three of sensory 
+nuclei and three of motor nuclei (Figure 40–6). These 
+are considered later, in dorsolateral to ventromedial 
+sequence. Although the columns are discontinuous 
+along the rostrocaudal axis of the brain stem, nuclei 
+with similar functions (sensory or motor, somatic or 
+visceral) have similar dorsolateral-ventromedial posi­
+tions at each level of the brain stem.
+Within each motor nucleus, motor neurons for an 
+individual muscle are also arranged in a cigar-shaped 
+longitudinal column. Thus, each motor nucleus in 
+cross section forms a mosaic map of the territory that is 
+innervated. For example, in a cross section through the 
+facial nucleus, the clusters of neurons that innervate 
+the different facial muscles form a topographic map of 
+the face.
+General Somatic Sensory Column
+The general somatic sensory column occupies the most 
+lateral region of the alar plate and includes the trigemi­
+nal sensory nuclei (N. V). The spinal trigeminal nucleus 
+is a continuation of the dorsal-most laminae of the spi­
+nal dorsal horn (Figure 40–5A) and is sometimes called 
+the medullary dorsal horn. Along its outer surface lies 
+the spinal trigeminal tract, a direct continuation of 
+Lissauer’s tract of the spinal cord (Chapter 20), thus 
+allowing some cervical sensory fibers to reach the 
+trigeminal nuclei and some trigeminal sensory axons 
+to reach the dorsal horn in upper cervical segments. 
+This arrangement allows dorsal horn sensory neu­
+rons to have a range of inputs that are much broader 
+than that of individual spinal or trigeminal segments 
+and ensures the integration of trigeminal and upper 
+cervical sensory maps.
+The spinal trigeminal nucleus receives sensory 
+axons from the trigeminal ganglion (N. V) and from 
+all cranial nerve sensory ganglia concerned with pain 
+and temperature in the head, including geniculate gan­
+glion (N. VII) neurons that relay information from the 
+external auditory meatus, petrosal ganglion (N. IX) 
+cells that convey information from the posterior part of 
+the palate and tonsillar fossa, and nodose ganglion 
+(N. X) axons that relay information from the posterior 
+wall of the pharynx. The spinal trigeminal nucleus 
+thus represents the entire oral cavity as well as the sur­
+face of the face.
+The somatotopic organization of the afferent fibers in 
+the spinal trigeminal nucleus is inverted: The forehead 
+so that the dorsal sensory structures (derived from the 
+alar plate) are displaced laterally, whereas the ventral 
+motor structures (derived from the basal plate) remain 
+more medial. The nuclei of the brain stem are divided 
+into general nuclei, which serve functions similar to 
+those of the spinal cord laminae, and special nuclei, 
+which serve functions unique to the head, such as 
+hearing, balance, taste, and control of the musculature 
+related to the jaw, face, oropharynx, and larynx.
+Embryonic Cranial Nerve Nuclei Have a 
+Segmental Organization
+Although the columns of sensory and motor nuclei in 
+the adult hindbrain are organized rostrocaudally, the 
+arrangement of neurons at each level derives from 
+a strikingly segmental pattern in the early embryo. 
+Before neurons appear, the future hindbrain region of 
+the neural plate becomes subdivided into a series of 
+eight segments of approximately equal size, known as 
+rhombomeres (Figure 40–5A).
+Each rhombomere develops a similar set of dif­
+ferentiated neurons, as if the developing hindbrain is 
+made up of series of modules. Pairs of rhombomeres 
+are associated with specific sets of muscles derived 
+from the embryonic branchial arches (eg, rhom­
+bomeres 2 and 3 with the muscles of mastication and 
+4 and 5 with the muscles of facial expression) (Figure 
+40–5A). The even-numbered rhombomeres differenti­
+ate ahead of the odd-numbered ones. Rhombomeres 2, 
+4, and 6 form the branchial motor nuclei of the trigemi­
+nal, facial, and glossopharyngeal nerves, respectively. 
+Later, rhombomeres 3, 5, and 7 contribute motor neu­
+rons to these nuclei, again respectively; in each case, 
+the axons of individual motor neurons from odd-
+numbered rhombomeres extend rostrally as they join 
+those of their even-numbered neighbors.
+At this developmental stage, each of these nuclei 
+is composed of homologous neurons derived from 
+two adjacent segments. This early transverse seg­
+mental organization changes later in development, as 
+rhombomere boundaries disappear and the dorsolat­
+eral migration of the cell bodies aligns the cells into 
+rostrocaudal columns. Ultimately, some somatic and 
+parasympathetic motor neurons migrate into the ven­
+trolateral tegmentum; for example, the migration of 
+the facial motor neurons of rhombomere 4 around the 
+abducens nucleus generates the internal genu of the 
+facial nerve (Figure 40–5A). Furthermore, neural crest 
+cells from each rhombomere migrate into the corre­
+sponding branchial arches where they provide sensory 
+and autonomic ganglion cells, as well as positional 
+cues for the development of the arch muscles.

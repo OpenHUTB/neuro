@@ -1,0 +1,122 @@
+192    Part II / Cell and Molecular Biology of Cells of the Nervous System
+Reliable techniques for recording the electrical potential 
+across cell membranes were developed in the late 1940s. 
+These techniques allow accurate recordings of both the rest­
+ing membrane potential and action potentials (Figure 9–2).
+Glass micropipettes filled with a concentrated salt 
+solution serve as electrodes and are placed on either 
+side of the cell membrane. Wires inserted into the back 
+ends of the pipettes are connected via an amplifier to 
+an oscilloscope, which displays the amplitude of the 
+membrane potential in volts. Because the diameter of 
+such a microelectrode tip is minute (<1 μm), it can be 
+inserted into a cell with relatively little damage to the 
+cell membrane (Figure 9–2A).
+As a result, the inside of the membrane becomes 
+more positive while the outside of the membrane 
+becomes more negative. This decrease in the separation 
+of charge is called depolarization.
+Box 9–1  Recording the Membrane Potential
+Voltage ampliﬁer
+and oscilloscope
+Extracellular
+electrode
+Extracellular
+electrode
+Insert
+microelectrode
+Nerve cell
+Nerve cell
+Voltage ampliﬁer
+and oscilloscope
+A
+Figure 9–2A  Recording setup.
+When both electrodes are outside the cell, no electri­
+cal potential difference is recorded. But as soon as one 
+microelectrode is inserted into the cell, the oscilloscope 
+shows a steady voltage, the resting membrane potential. 
+In most nerve cells at rest, the membrane potential is 
+approximately −65 mV (Figure 9–2B).
+Insert electrode
++60
++30
+0
+–30
+–60
+–90
+Resting potential
+Time
+Vm (mV)
+B
+Figure 9–2B  Oscilloscope display.
+The membrane potential can be experimentally 
+changed using a current generator connected to a sec­
+ond pair of electrodes—one intracellular and one 
+extracellular. When the intracellular electrode is made 
+positive with respect to the extracellular one, a pulse of 
+positive current from the current generator causes posi­
+tive charge to flow into the neuron from the intracellular 
+electrode. This current returns to the extracellular elec­
+trode by flowing outward across the membrane.
+Outward
+Inward
+50 ms
+Current
+generator
+Voltage
+ampliﬁer
+Action
+potential
+Vm (mV)
+Time
+–
++
+Electrotonic 
+potentials 
+Membrane
+current
++60
++30
+0
+–30
+–60
+–90
+Figure 9–2C  Depolarization.
+Small depolarizing current pulses evoke purely 
+electrotonic (passive) potentials in the cell—the size of 
+the change in potential is proportional to the size of the 
+current pulses. However, a sufficiently large depolar­
+izing current triggers the opening of voltage-gated ion 
+channels. The opening of these channels leads to the 
+action potential, which differs from electrotonic poten­
+tials in the way in which it is generated as well as in 
+magnitude and duration (Figure 9–2C).
+Reversing the direction of current—making the 
+intracellular electrode negative with respect to the extra­
+cellular electrode—makes the membrane potential more 
+negative. This increase in charge separation is called 
+hyperpolarization.
+Outward
+Inward
+50 ms
+Vm (mV)
+Time
+Current
+generator
+Voltage
+ampliﬁer
+–
++
+Membrane
+current
++30
+0
+–30
+–60
+–90
+Figure 9–2D  Hyperpolarization.
+Hyperpolarization does not trigger an active 
+response in the cell. The responses of the cell to hyper­
+polarization are usually purely electrotonic. As the size 
+of the current pulse increases, the hyperpolarization 
+increases proportionately (Figure 9–2D).

@@ -1,0 +1,346 @@
+{
+ "unit_id": "ch55_s004_ss002",
+ "entries": [
+  {
+   "en": "Broca’s aphasia",
+   "zh": "布洛卡失语症",
+   "abbrev": [],
+   "source_line": 896
+  },
+  {
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "zh": "功能性核磁共振成像",
+   "abbrev": [
+    "fMRI"
+   ],
+   "source_line": 2550
+  },
+  {
+   "en": "Wernicke's aphasia",
+   "zh": "韦尼克失语症",
+   "abbrev": [],
+   "source_line": 7808
+  },
+  {
+   "en": "quantitative magnetic resonance imaging (qMRI)",
+   "zh": "定量磁共振成像",
+   "abbrev": [
+    "qMRI"
+   ],
+   "source_line": 5910
+  },
+  {
+   "en": "Rostral auditory cortex (R)",
+   "zh": "嘴侧听觉皮层",
+   "abbrev": [
+    "R"
+   ],
+   "source_line": 6275
+  },
+  {
+   "en": "transcortical aphasias",
+   "zh": "经皮层失语症",
+   "abbrev": [],
+   "source_line": 7298
+  },
+  {
+   "en": "transcortical motor aphasia",
+   "zh": "经皮层运动型失语症",
+   "abbrev": [],
+   "source_line": 7301
+  },
+  {
+   "en": "amnesic patients (AMN)",
+   "zh": "失忆症患者",
+   "abbrev": [
+    "AMN"
+   ],
+   "source_line": 376
+  },
+  {
+   "en": "Carl Wernicke",
+   "zh": "卡尔韦尼克",
+   "abbrev": [],
+   "source_line": 1009
+  },
+  {
+   "en": "conduction aphasia",
+   "zh": "传导性失语症",
+   "abbrev": [],
+   "source_line": 1388
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  },
+  {
+   "en": "dorsomedial prefrontal cortex (DMPFC)",
+   "zh": "背内侧前额叶皮层",
+   "abbrev": [
+    "DMPFC"
+   ],
+   "source_line": 1897
+  },
+  {
+   "en": "frontoinsular cortex (FI)",
+   "zh": "前岛叶皮层",
+   "abbrev": [
+    "FI"
+   ],
+   "source_line": 2525
+  },
+  {
+   "en": "global aphasia",
+   "zh": "全面性失语症",
+   "abbrev": [],
+   "source_line": 2732
+  },
+  {
+   "en": "inferior posterior regions of prefrontal cortex (IPPFC)",
+   "zh": "后下部前额叶皮层",
+   "abbrev": [
+    "IPPFC"
+   ],
+   "source_line": 3269
+  },
+  {
+   "en": "medial frontal cortex (mF10)",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [
+    "mF10"
+   ],
+   "source_line": 4204
+  },
+  {
+   "en": "medial prefrontal cortex",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [],
+   "source_line": 4232
+  },
+  {
+   "en": "parietal rostroventral cortex (PR)",
+   "zh": "顶叶头腹侧皮层",
+   "abbrev": [
+    "PR"
+   ],
+   "source_line": 5180
+  },
+  {
+   "en": "parietal ventral cortex (PV)",
+   "zh": "顶叶腹侧皮层",
+   "abbrev": [
+    "PV"
+   ],
+   "source_line": 5183
+  },
+  {
+   "en": "Paul Pierre Broca",
+   "zh": "皮埃尔保尔布洛卡",
+   "abbrev": [],
+   "source_line": 5259
+  },
+  {
+   "en": "Pierre Broca",
+   "zh": "皮埃尔布洛卡",
+   "abbrev": [],
+   "source_line": 5446
+  },
+  {
+   "en": "posterior parietal cortex (PP)",
+   "zh": "后顶叶皮层",
+   "abbrev": [
+    "PP"
+   ],
+   "source_line": 5525
+  },
+  {
+   "en": "Posterior Parietal Cortex (PPC)",
+   "zh": "后顶叶皮层",
+   "abbrev": [
+    "PPC"
+   ],
+   "source_line": 5617
+  },
+  {
+   "en": "posterior superior temporal gyri",
+   "zh": "上颞回后部",
+   "abbrev": [],
+   "source_line": 5641
+  },
+  {
+   "en": "prefrontal cortex (F46)",
+   "zh": "前额叶皮层",
+   "abbrev": [
+    "F46"
+   ],
+   "source_line": 5670
+  },
+  {
+   "en": "primary auditory cortex (A1)",
+   "zh": "初级听觉皮层",
+   "abbrev": [
+    "A1"
+   ],
+   "source_line": 5837
+  },
+  {
+   "en": "regional cerebral metabolic rate for glucose (rCMRglc)",
+   "zh": "区域大脑葡萄糖代谢率",
+   "abbrev": [
+    "rCMRglc"
+   ],
+   "source_line": 6024
+  },
+  {
+   "en": "retrosplenial complex (RSC)",
+   "zh": "压后皮层复合体",
+   "abbrev": [
+    "RSC"
+   ],
+   "source_line": 6091
+  },
+  {
+   "en": "Rostrotemporal auditory cortex (R)",
+   "zh": "前颞听觉皮层",
+   "abbrev": [
+    "R"
+   ],
+   "source_line": 6281
+  },
+  {
+   "en": "ventral premotor cortex (PMv)",
+   "zh": "腹侧前运动皮层",
+   "abbrev": [
+    "PMv"
+   ],
+   "source_line": 7603
+  },
+  {
+   "en": "ventrolateral prefrontal cortex (VLPFC, F47)",
+   "zh": "腹外侧前额叶皮层",
+   "abbrev": [
+    "VLPFC, F47"
+   ],
+   "source_line": 7628
+  },
+  {
+   "en": "Wernicke-Geschwind model",
+   "zh": "韦尼克格施温德模型",
+   "abbrev": [],
+   "source_line": 7805
+  },
+  {
+   "en": "adeno-associated virus (AAV)",
+   "zh": "腺相关病毒",
+   "abbrev": [
+    "AAV"
+   ],
+   "source_line": 206
+  },
+  {
+   "en": "% 刺鼠相关肽、促食欲相关肽 agoutirelated peptide (AgRP)",
+   "zh": "促食欲相关肽",
+   "abbrev": [
+    "AgRP"
+   ],
+   "source_line": 273
+  },
+  {
+   "en": "Amyloid neuropathy",
+   "zh": "淀粉样神经病变",
+   "abbrev": [],
+   "source_line": 387
+  },
+  {
+   "en": "anterior cingulate cortex (ACC)",
+   "zh": "前扣带皮层",
+   "abbrev": [
+    "ACC"
+   ],
+   "source_line": 482
+  },
+  {
+   "en": "arcuate nucleus (ARC)",
+   "zh": "弓状核",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 570
+  },
+  {
+   "en": "aristaless related homeobox (ARX)",
+   "zh": "Aristaless相关同源异型盒基因",
+   "abbrev": [
+    "ARX"
+   ],
+   "source_line": 585
+  },
+  {
+   "en": "Attention deficit hyperactivity disorder (ADHD)",
+   "zh": "注意缺陷多动障碍",
+   "abbrev": [
+    "ADHD"
+   ],
+   "source_line": 630
+  },
+  {
+   "en": "Barrel cortex",
+   "zh": "桶状皮层",
+   "abbrev": [],
+   "source_line": 707
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

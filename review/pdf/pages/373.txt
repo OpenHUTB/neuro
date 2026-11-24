@@ -1,0 +1,71 @@
+328    Part III / Synaptic Transmission
+Figure 15–4  Calcium flowing into the presynaptic nerve ter­
+minal during synaptic transmission at the neuromuscular 
+junction is concentrated at the active zone. Calcium chan­
+nels in presynaptic terminals at the end-plate are concentrated 
+opposite clusters of nicotinic acetylcholine (ACh) receptors on 
+the postsynaptic muscle membrane. Two drawings show the 
+frog neuromuscular junction.
+A. The enlarged view shows the microanatomy of the neuro­
+muscular junction with the presynaptic terminal peeled back. 
+A fluorescent image shows the presynaptic Ca2+ channels 
+(labeled with a Texas red-coupled marine snail toxin that binds 
+to Ca2+ channels) and postsynaptic ACh receptors (labeled with 
+fluorescently tagged α-bungarotoxin, which binds selectively 
+to ACh receptors). The two images are normally superimposed 
+but have been separated for clarity. The patterns of labeling 
+with both probes are in almost precise register, indicating that 
+the active zone of the presynaptic neuron is in almost perfect 
+alignment with the postsynaptic membrane containing the high 
+concentration of ACh receptors. (Reproduced, with permission, 
+from Robitaille, Adler, and Charlton 1990.)
+B. Calcium influx in presynaptic terminals is localized at active 
+zones. Calcium can be visualized using Ca2+-sensitive fluores­
+cent dyes. 1. A presynaptic terminal at a neuromuscular junc­
+tion filled with the dye fura-2 under resting conditions is shown 
+in the black and white image. The fluorescence intensity of the 
+dye changes as it binds Ca2+. In the color image, color-coded 
+fluorescence intensity changes show local hotspots of intracel­
+lular Ca2+ in response to a single presynaptic action potential. 
+Red indicates regions with a large increase in Ca2+; blue indi­
+cates regions with little increase in Ca2+. Regular peaks in Ca2+ 
+concentration are seen along the terminal, corresponding to the 
+localization of Ca2+ channels at the active zones. 
+2. The color image shows a high-magnification view of the 
+peak increase in terminal Ca2+ levels. The corresponding black 
+and white image shows fluorescence labeling of nicotinic ACh 
+receptors in the postsynaptic membrane, illustrating the close 
+spatial correspondence between areas of presynaptic Ca2+ 
+influx and areas of postsynaptic receptors. Scale bar = 
+2 μm. (Reproduced, with permission, from Wachman et al. 
+2004. Copyright © 2004 Society for Neuroscience.)
+Nerve
+terminals
+Muscle ﬁbers
+Myelinated
+axon
+A
+12
+0
+Junctional 
+fold
+Active
+zones
+Postsynaptic
+ACh receptors
+Presynaptic
+Ca2+ channels
+1
+2
+Presynaptic
+Ca2+ channels
+Presynaptic
+Ca2+ 
+Presynaptic
+terminal
+Presynaptic
+Ca2+ 
+Postsynaptic
+ACh receptors
+[Ca2+] 
+B

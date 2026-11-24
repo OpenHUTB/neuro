@@ -1,0 +1,312 @@
+{
+ "unit_id": "ch57_s004",
+ "entries": [
+  {
+   "en": "motor unit potentials (MUP)",
+   "zh": "运动单位电位波",
+   "abbrev": [
+    "MUP"
+   ],
+   "source_line": 4514
+  },
+  {
+   "en": "Congenital myopathy",
+   "zh": "先天性肌病",
+   "abbrev": [],
+   "source_line": 1391
+  },
+  {
+   "en": "distal myofibrillar myopathy",
+   "zh": "远端肌纤维性肌病",
+   "abbrev": [],
+   "source_line": 1827
+  },
+  {
+   "en": "compound muscle action potential (CMAP)",
+   "zh": "复合肌肉动作电位",
+   "abbrev": [
+    "CMAP"
+   ],
+   "source_line": 1373
+  },
+  {
+   "en": "Congenital muscular dystrophy",
+   "zh": "先天性肌营养不良",
+   "abbrev": [],
+   "source_line": 1410
+  },
+  {
+   "en": "fast motor unit",
+   "zh": "快运动单位",
+   "abbrev": [],
+   "source_line": 2332
+  },
+  {
+   "en": "Fukuyama congenital muscular dystrophy",
+   "zh": "福山型先天性肌营养不良",
+   "abbrev": [],
+   "source_line": 2540
+  },
+  {
+   "en": "motor unit",
+   "zh": "运动单位",
+   "abbrev": [],
+   "source_line": 4511
+  },
+  {
+   "en": "slow motor unit",
+   "zh": "慢运动单位",
+   "abbrev": [],
+   "source_line": 6614
+  },
+  {
+   "en": "compound action potentials",
+   "zh": "复合动作电位",
+   "abbrev": [],
+   "source_line": 1370
+  },
+  {
+   "en": "compound nerve action potential",
+   "zh": "复合神经动作电位",
+   "abbrev": [],
+   "source_line": 1376
+  },
+  {
+   "en": "Congenital adrenal hyperplasia (CAH)",
+   "zh": "先天性肾上腺皮质增生症",
+   "abbrev": [
+    "CAH"
+   ],
+   "source_line": 1407
+  },
+  {
+   "en": "congenital sensory neuropathy",
+   "zh": "先天性感觉性神经病变",
+   "abbrev": [],
+   "source_line": 1416
+  },
+  {
+   "en": "Desmin storage myopathy",
+   "zh": "肌间线蛋白储存性肌病",
+   "abbrev": [],
+   "source_line": 1779
+  },
+  {
+   "en": "extrafusal fiber",
+   "zh": "梭外肌纤维",
+   "abbrev": [],
+   "source_line": 2279
+  },
+  {
+   "en": "functional connectivity",
+   "zh": "功能连接 functional electrical stimulation (FES) && 功能性电刺激",
+   "abbrev": [],
+   "source_line": 2547
+  },
+  {
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "zh": "功能性核磁共振成像",
+   "abbrev": [
+    "fMRI"
+   ],
+   "source_line": 2550
+  },
+  {
+   "en": "Heritability",
+   "zh": "遗传可能性",
+   "abbrev": [],
+   "source_line": 3035
+  },
+  {
+   "en": "intrafusal fiber",
+   "zh": "梭内肌纤维",
+   "abbrev": [],
+   "source_line": 3421
+  },
+  {
+   "en": "Kalman filter decoding movement velocity (V-KF)",
+   "zh": "解码运动速度卡尔曼滤波器",
+   "abbrev": [
+    "V-KF"
+   ],
+   "source_line": 3657
+  },
+  {
+   "en": "muscle fiber",
+   "zh": "肌纤维",
+   "abbrev": [],
+   "source_line": 4541
+  },
+  {
+   "en": "myotubular myopathy",
+   "zh": "肌管性肌病",
+   "abbrev": [],
+   "source_line": 4604
+  },
+  {
+   "en": "peronial myoatrophy (Charcot-Marie-Tooth, CMT)",
+   "zh": "遗传性神经性肌萎缩",
+   "abbrev": [],
+   "source_line": 5347
+  },
+  {
+   "en": "proximal myotonic dystrophy",
+   "zh": "近端肌强直性肌病",
+   "abbrev": [],
+   "source_line": 5817
+  },
+  {
+   "en": "skeletal muscle",
+   "zh": "骨骼肌",
+   "abbrev": [],
+   "source_line": 6599
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "abduction",
+   "zh": "外转（角膜向外的眼球运动）",
+   "abbrev": [],
+   "source_line": 110
+  },
+  {
+   "en": "action potential (AP)",
+   "zh": "动作电位",
+   "abbrev": [
+    "AP"
+   ],
+   "source_line": 163
+  },
+  {
+   "en": "affordance",
+   "zh": "功能可供性",
+   "abbrev": [],
+   "source_line": 249
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "% 正常痛感觉的缺失 analgesia",
+   "zh": "镇痛、痛觉缺失",
+   "abbrev": [],
+   "source_line": 410
+  },
+  {
+   "en": "anesthesia dolorosa",
+   "zh": "痛性感觉缺失",
+   "abbrev": [],
+   "source_line": 441
+  },
+  {
+   "en": "autosomal dominant nocturnal frontal lobe epilepsy (ADNFLE)",
+   "zh": "常染色体显性遗传夜间额叶癫痫",
+   "abbrev": [
+    "ADNFLE"
+   ],
+   "source_line": 663
+  },
+  {
+   "en": "Bethlem myopathy",
+   "zh": "贝斯勒姆肌病",
+   "abbrev": [],
+   "source_line": 814
+  },
+  {
+   "en": "Bithorax complex",
+   "zh": "双胸复合体",
+   "abbrev": [],
+   "source_line": 826
+  },
+  {
+   "en": "% 昼夜节律转录因子 BMAL1",
+   "zh": "脑和肌肉芳烃受体核转位蛋白1",
+   "abbrev": [],
+   "source_line": 839
+  },
+  {
+   "en": "Brody myopathy",
+   "zh": "布罗迪肌病",
+   "abbrev": [],
+   "source_line": 902
+  },
+  {
+   "en": "cingulate motor areas (CMA, CMAr)",
+   "zh": "扣带运动区",
+   "abbrev": [
+    "CMA, CMAr"
+   ],
+   "source_line": 1277
+  },
+  {
+   "en": "Climbing fiber (CF)",
+   "zh": "攀缘纤维",
+   "abbrev": [
+    "CF"
+   ],
+   "source_line": 1292
+  },
+  {
+   "en": "Commissural fibers",
+   "zh": "连合纤维",
+   "abbrev": [],
+   "source_line": 1335
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

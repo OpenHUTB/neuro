@@ -1,0 +1,101 @@
+Chapter 53 / Cellular Mechanisms of Implicit Memory Storage and the Biological Basis of Individuality    1319
+Figure 53–4  (Opposite) Short-term sensitization of the 
+gill-withdrawal reflex in Aplysia.
+A. Sensitization of the gill-withdrawal reflex is produced by 
+applying a noxious stimulus to another part of the body, such 
+as the tail. A shock to the tail activates tail sensory neurons 
+that excite facilitating (modulatory) interneurons, which form 
+synapses on the cell body and terminals of the mechanorecep­
+tor sensory neurons that innervate the siphon. Through these 
+axo-axonic synapses, the modulatory interneurons enhance 
+transmitter release from the siphon sensory neurons onto their 
+postsynaptic gill motor neurons (presynaptic facilitation), thus 
+enhancing gill withdrawal. Presynaptic facilitation results, in 
+part, from a prolongation of the sensory neuron action potential 
+(AP; bottom traces). (Abbreviation: EPSP, excitatory postsyn­
+aptic potential.) (Adapted, with permission, from Pinsker et al. 
+1970; Klein and Kandel 1980.)
+B. Presynaptic facilitation in the sensory neuron is thought to 
+occur by means of two biochemical pathways. The diagram 
+shows details of the synaptic complex in the dashed box in 
+part A.
+Pathway 1: A facilitating interneuron releases serotonin 
+(5-HT), which binds to metabotropic receptors in the sensory 
+neuron terminal. This action engages a G protein (Gs), which 
+in turn increases the activity of adenylyl cyclase. The adenylyl 
+cyclase converts adenosine triphosphate to cyclic adenosine 
+monophosphate (cAMP), which binds to the regulatory subunit 
+of protein kinase A (PKA), thus activating its catalytic subunit. 
+The catalytic subunit phosphorylates certain K+ channels, 
+thereby closing the channels and decreasing the outward K+ 
+current. This prolongs the action potential, thus increasing the 
+influx of Ca2+ through voltage-gated Ca2+ channels and thereby 
+augmenting transmitter release.
+Pathway 2: Serotonin binds to a second class of metabo­
+tropic receptor that activates the Gq/11 class of G protein that 
+enhances the activity of phospholipase C (PLC). The PLC activ­
+ity leads to production of diacylglycerol, which activates protein 
+kinase C (PKC). The PKC phosphorylates presynaptic proteins, 
+resulting in the mobilization of vesicles containing glutamate 
+from a reserve pool to a releasable pool at the active zone, thus 
+increasing the efficiency of transmitter release.
+sensitization, with the added feature that the adenylyl 
+cyclase serves as a coincidence detector in the presynap­
+tic sensory neuron, recognizing the temporal order of 
+the physiological responses to the tail shock (uncon­
+ditioned stimulus) and the siphon tap (conditioned 
+stimulus).
+In addition to the presynaptic component of 
+activity-dependent facilitation, a postsynaptic compo­
+nent is triggered by Ca2+ influx into the motor neuron 
+when it is highly excited by the siphon sensory neu­
+rons. The properties of this postsynaptic mechanism 
+are similar to those of long-term potentiation of syn­
+aptic transmission in the mammalian brain (discussed 
+later in this chapter and in Chapters 13 and 54).
+Long-Term Storage of Implicit Memory 
+Involves Synaptic Changes Mediated by the 
+cAMP-PKA-CREB Pathway
+Cyclic AMP Signaling Has a Role in 
+Long-Term Sensitization
+In all forms of learning, practice makes perfect. 
+Repeated experience converts short-term memory 
+into a long-term form. In Aplysia, the form of long-
+term memory that has been most intensively studied 
+is long-term sensitization. Like the short-term form, 
+long-term sensitization of the gill-withdrawal reflex 
+involves changes in the strength of connections at 
+several synapses. But in addition, it also recruits the 
+growth of new synaptic connections.
+Five spaced training sessions (or repeated applica­
+tions of serotonin) over approximately 1 hour produce 
+long-term sensitization and long-term synaptic facili­
+tation lasting 1 or more days. Spaced training over 
+several days produces sensitization that persists for 1 
+or more weeks. Long-term sensitization, like the short-
+term form, requires protein phosphorylation that is 
+dependent on increased levels of cAMP (Figure 53–6).
+The conversion of short-term memory into long-
+term memory, called consolidation, requires synthesis 
+of messenger RNAs and proteins in the neurons in the 
+circuit. Thus, activation of specific gene expression is 
+required for long-term memory. The transition from 
+short-term to long-term memory depends on the pro­
+longed rise in cAMP that follows repeated applications 
+of serotonin. The increase in cAMP leads to prolonged 
+activation of PKA, allowing the catalytic subunit of 
+the kinase to translocate into the nucleus of the sen­
+sory neurons. It also leads indirectly to activation of 
+a second protein kinase, the mitogen-activated protein 
+kinase (MAPK), a kinase commonly associated with 
+cellular growth (Chapter 14). Within the nucleus, the 
+catalytic subunit of PKA phosphorylates and thereby 
+activates the transcription factor CREB-1 (cAMP 
+response element binding protein 1), which binds a 
+promoter element called CRE (cAMP recognition ele­
+ment) (Figures 53–6 and 53–7).
+To turn on gene transcription, phosphorylated 
+CREB-1 recruits a transcriptional coactivator, CREB-
+binding protein (CBP), to the promoter region. CBP 
+has two important properties that facilitate transcrip­
+tional activation: It recruits RNA polymerase II to the 

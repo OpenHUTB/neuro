@@ -1,0 +1,36 @@
+{"schema_version":"1.0","unit_id":"ch00_g001","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":27,"line_end":27,"original":"11-顺式视黄醇","replacement":"11-顺式视黄醛","category":"术语翻译错误","severity":"major","rationale":"retinal（视黄醛，retinaldehyde）是视黄醇（retinol）的氧化产物，此处 11-cis retinal 为视紫红质发色团，应译「视黄醛」，原译「视黄醇」为另一物质。","confidence":0.95,"basis":"术语学：retinal=视黄醛 / retinol=视黄醇；本条目英文原文即 11-cis retinal"},
+  {"id":"g002","line_start":30,"line_end":30,"original":"焦磷酸甲基酯","replacement":"1-甲基-4-苯基-1,2,3,6-四氢吡啶","category":"术语翻译错误","severity":"critical","rationale":"MPTP 为 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine 的缩写，中文应为结构名的音译式直译；「焦磷酸甲基酯」与该化合物毫无关系，属明显误译。","confidence":0.95,"basis":"英文原文左侧已给出全称；MPTP 为标准神经毒剂名"},
+  {"id":"g003","line_start":36,"line_end":36,"original":"2-花生酰基甘油","replacement":"2-花生四烯酰甘油","category":"术语翻译错误","severity":"major","rationale":"arachidonyl 对应「花生四烯酰（基）」，原译漏「四烯」二字，易与花生酸混淆。","confidence":0.8,"basis":"英文 2-arachidonylglycerol；花生四烯酸=aarchidonic acid"},
+  {"id":"g004","line_start":39,"line_end":39,"original":"二亚甲基双氧安非他明，摇头丸","replacement":"3,4-亚甲二氧基甲基苯丙胺，摇头丸","category":"术语翻译错误","severity":"major","rationale":"MDMA 的规范中文名为 3,4-亚甲二氧基甲基苯丙胺；「二亚甲基双氧安非他明」既与 methylenedioxy（亚甲二氧基）不符，也丢失 methylamphetamine 母体，属误译。","confidence":0.8,"basis":"MDMA=3,4-methylenedioxy-N-methylamphetamine 的标准中文命名"},
+  {"id":"g005","line_start":48,"line_end":48,"original":"{5-羟色氨}","replacement":"{5-羟色胺}","category":"术语翻译错误","severity":"major","rationale":"5-hydroxytryptamine（5-HT，血清素）规范译名为「5-羟色胺」；「氨」为「胺」的错字，且胺类是 amine，与氨（ammonia）不同。","confidence":0.95,"basis":"5-HT=5-羟色胺；胺/氨化学命名区分"},
+  {"id":"g006","line_start":60,"line_end":60,"original":"第7号染色体\\\\1区1带","replacement":"第7号染色体长臂\\\\1区1带","category":"术语翻译错误","severity":"minor","rationale":"7q11.23 中 q 表示长臂，原译缺「长臂」，与细胞遗传学带命名（ISCN）不符，改成「第7号染色体长臂1区1带2亚带3次亚带」才完整。","confidence":0.75,"basis":"ISCN 细胞遗传学带命名：p=短臂，q=长臂"},
+  {"id":"g007","line_start":63,"line_end":63,"original":"8-羟基-二丙醇氨基-四氢萘","replacement":"8-羟基-2-(二正丙氨基)四氢萘","category":"术语翻译错误","severity":"major","rationale":"8-OH-DPAT 为 8-hydroxy-2-(di-n-propylamino)tetralin，dipropylamino 应译「二丙氨基」而非「二丙醇氨基」，并补足 2 位定位。","confidence":0.7,"basis":"8-OH-DPAT 标准化学名与常用中文译名"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"11-顺式视黄醛","en":"11-cis retinal","source":"glossary","line_start":27},
+  {"kind":"concept","zh":"1-甲基-4-苯基-1,2,3,6-四氢吡啶","en":"1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine (MPTP)","source":"glossary","line_start":30},
+  {"kind":"abbrev","zh":"2-花生四烯酰甘油","en":"2-arachidonoylglycerol (2-AG)","source":"glossary","line_start":36},
+  {"kind":"abbrev","zh":"3,4-亚甲二氧基甲基苯丙胺（摇头丸）","en":"3,4-methylenedioxy-N-methylamphetamine (MDMA, ecstasy)","source":"glossary","line_start":39},
+  {"kind":"abbrev","zh":"5-羟基吲哚乙酸","en":"5-hydroxyindoleacetic acid (5-HIAA)","source":"glossary","line_start":45},
+  {"kind":"abbrev","zh":"5-羟色胺","en":"5-hydroxytryptamine (5-HT)","source":"glossary","line_start":48},
+  {"kind":"abbrev","zh":"5α-二氢睾酮","en":"5α-dihydrotestosterone (DHT)","source":"glossary","line_start":51},
+  {"kind":"abbrev","zh":"6-氰基-7-硝基喹喔啉-2,3-二酮","en":"6-cyano-7-nitroquinoxaline-2,3-dione (CNQX)","source":"glossary","line_start":54},
+  {"kind":"concept","zh":"第7号染色体长臂1区1带2亚带3次亚带","en":"7q11.23 (cytogenetic band)","source":"glossary","line_start":60},
+  {"kind":"abbrev","zh":"8-羟基-2-(二正丙氨基)四氢萘","en":"8-hydroxy-dipropylaminotetralin (8-OH-DPAT)","source":"glossary","line_start":63},
+  {"kind":"abbrev","zh":"α-氨基-3-羟基-5-甲基-4-异恶唑丙酸","en":"α-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA)","source":"glossary","line_start":67},
+  {"kind":"abbrev","zh":"γ-氨基丁酸","en":"γ-aminobutyric acid (GABA)","source":"glossary","line_start":73},
+  {"kind":"abbrev","zh":"一种去整合素和金属蛋白酶","en":"a disintegrin and metalloproteinase (ADAM)","source":"glossary","line_start":79},
+  {"kind":"style","zh":"表头「英文（缩略词）&& 中文」及英文用维基、中文用百度百科链接的体例","en":"header and link convention","source":"glossary","line_start":24}
+ ],
+ "conflicts":[
+  {"en":"retinal (11-cis retinal)","variants":["11-顺式视黄醇","11-顺式视黄醛"],"proposed_canonical":"11-顺式视黄醛","basis":"retinal=视黄醛，retinol=视黄醇，二者不可混用"},
+  {"en":"MPTP","variants":["焦磷酸甲基酯","1-甲基-4-苯基-1,2,3,6-四氢吡啶"],"proposed_canonical":"1-甲基-4-苯基-1,2,3,6-四氢吡啶","basis":"缩写对应左侧英文全称"},
+  {"en":"5-hydroxytryptamine (5-HT)","variants":["5-羟色氨","5-羟色胺"],"proposed_canonical":"5-羟色胺","basis":"胺类化合物统一用「胺」"},
+  {"en":"2-arachidonoylglycerol (2-AG)","variants":["2-花生酰基甘油","2-花生四烯酰甘油"],"proposed_canonical":"2-花生四烯酰甘油","basis":"arachidonyl=花生四烯酰"},
+  {"en":"MDMA","variants":["二亚甲基双氧安非他明","3,4-亚甲二氧基甲基苯丙胺"],"proposed_canonical":"3,4-亚甲二氧基甲基苯丙胺","basis":"规范化学命名并保留母体 methylamphetamine"},
+  {"en":"7q11.23","variants":["第7号染色体1区1带2亚带3次亚带","第7号染色体长臂1区1带2亚带3次亚带"],"proposed_canonical":"第7号染色体长臂1区1带2亚带3次亚带","basis":"q=长臂，ISCN 命名"},
+  {"en":"8-OH-DPAT","variants":["8-羟基-二丙醇氨基-四氢萘","8-羟基-2-(二正丙氨基)四氢萘"],"proposed_canonical":"8-羟基-2-(二正丙氨基)四氢萘","basis":"dipropylamino=二丙氨基"}
+ ],
+ "notes":"本单元为中英对照表，仅审右列中文；未改动任何 LaTeX 命令与 \\href 链接。MPTP 条目误译最严重，建议优先处理。个别缩写（GABAB、ABC1）英文侧命名不规范，但超出本 agent 只改中文的范围，仅记录。"}

@@ -1,0 +1,62 @@
+476    Part IV / Perception
+Figure 20–4  Signals from nociceptors in the viscera can be 
+felt as “referred pain” elsewhere in the body.
+A. Myocardial infarction and angina can be experienced as deep 
+referred pain in the chest and left arm. The source of the pain 
+cannot be readily predicted from the site of referred pain.
+B. Convergence of visceral and somatic afferent fibers may 
+account for referred pain. Nociceptive afferent fibers from 
+the viscera and fibers from specific areas of the skin 
+converge on the same projection neurons in the dorsal horn. 
+The brain has no way of knowing the actual site of the 
+noxious stimulus and mistakenly associates a signal from 
+a visceral organ with an area of skin. (Adapted, with permission, 
+from Fields 1987.)
+Skin in
+which pain
+is perceived
+B
+A
+Intestine:
+site of injury
+Anterolateral
+column axon
+nerves. Its interaction with neurokinin receptors on 
+dorsal horn neurons elicits slow excitatory postsynap­
+tic potentials that prolong the depolarization elicited 
+by glutamate. Although the physiological actions of 
+glutamate and neuropeptides on dorsal horn neurons 
+are different, these transmitters act coordinately to reg­
+ulate the firing properties of dorsal horn neurons.
+Details of the interaction of neuropeptides with 
+their receptors on dorsal horn neurons have suggested 
+strategies for chronic pain regulation. Infusion of sub­
+stance P coupled to a neurotoxin into the dorsal horn 
+of experimental animals results in selective destruction 
+of neurons that express neurokinin receptors. Animals 
+treated in this way fail to develop the central sensitization 
+that is normally associated with peripheral injury. This 
+method of neuronal ablation is more selective than 
+traditional surgical interventions such as partial spi­
+nal cord transection (anterolateral cordotomy) and is 
+being considered as a treatment for patients suffering 
+from otherwise intractable chronic pain.
+Hyperalgesia Has Both Peripheral and 
+Central Origins
+Up to this point, we have considered the conveyance of 
+noxious signals in the normal physiological state. But 
+the normal process of sensory signaling can be dra­
+matically altered when peripheral tissue is damaged, 
+resulting in an increase in pain sensitivity or hyper­
+algesia. This condition can be elicited by sensitizing 
+peripheral nociceptors through repetitive exposure to 
+noxious stimuli (Figure 20–7).
+The sensitization is triggered by a complex mix of 
+chemicals released from damaged cells that accumulate 
+at the site of tissue injury. This cocktail contains pep­
+tides and proteins such as bradykinin, substance P, and 
+nerve growth factor, as well as molecules such as ATP, 
+histamine, serotonin, prostaglandins, leukotrienes, 
+and acetylcholine. Many of these chemical mediators 
+are released from distinct cell types, but together they 
+act to decrease the threshold of nociceptor activation.

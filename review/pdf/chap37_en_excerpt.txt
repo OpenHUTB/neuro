@@ -1,0 +1,167 @@
+37
+The Cerebellum
+The Cerebellum Is Necessary for Motor Learning in 
+Several Different Movement Systems
+Learning Occurs at Several Sites in the Cerebellum
+Highlights
+T
+he cerebellum constitutes only 10%  of the 
+total volume of the brain but contains more than 
+one-half of its neurons. The cerebellar cortex 
+comprises a series of highly regular, repeating units, 
+each of which contains the same basic microcircuit. 
+Different regions of the cerebellum receive projections 
+from distinct brain and spinal structures and then pro­
+ject back to the brain. The similarity of the architecture 
+and physiology in all regions of the cerebellum implies 
+that different regions of the cerebellum perform simi­
+lar computational operations on different inputs.
+The symptoms of cerebellar damage in humans 
+and experimental animals provide compelling evi­
+dence that the cerebellum participates in the control of 
+movement. The symptoms, in addition to being diag­
+nostic for clinicians, thus help define the possible roles 
+of the cerebellum in controlling behavior.
+Several fundamental principles define our under­
+standing of the physiological function of the cerebel­
+lum. First, the cerebellum acts in advance of sensory 
+feedback arising from movement, thus providing feed­
+forward control of muscular contractions. Second, to 
+achieve such control, the cerebellum relies on internal 
+models of the body to process and compare sensory 
+inputs with copies of motor commands. Third, the cer­
+ebellum plays a special role in motor and perceptual 
+timing. Fourth, the cerebellum is critical for adapting 
+Damage of the Cerebellum Causes Distinctive Symptoms 
+and Signs
+Damage Results in Characteristic Abnormalities of 
+Movement and Posture
+Damage Affects Specific Sensory and Cognitive Abilities
+The Cerebellum Indirectly Controls Movement Through 
+Other Brain Structures
+The Cerebellum Is a Large Subcortical Brain Structure
+The Cerebellum Connects With the Cerebral Cortex 
+Through Recurrent Loops
+Different Movements Are Controlled by Functional 
+Longitudinal Zones
+The Cerebellar Cortex Comprises Repeating Functional 
+Units Having the Same Basic Microcircuit
+The Cerebellar Cortex Is Organized Into Three 
+Functionally Specialized Layers
+The Climbing-Fiber and Mossy-Fiber Afferent Systems 
+Encode and Process Information Differently
+The Cerebellar Microcircuit Architecture Suggests a 
+Canonical Computation
+The Cerebellum Is Hypothesized to Perform Several 
+General Computational Functions
+The Cerebellum Contributes to Feedforward 
+Sensorimotor Control
+The Cerebellum  incorporates an Internal Model of the 
+Motor Apparatus
+The Cerebellum Integrates Sensory Inputs and 
+Corollary Discharge
+The Cerebellum Contributes to Timing Control
+The Cerebellum Participates in Motor Skill Learning
+Climbing-Fiber Activity Changes the Synaptic 
+Efficacy of Parallel Fibers
+
+Chapter 37 / The Cerebellum    909
+and learning motor skills. Finally, the primate cerebel­
+lum has extensive connectivity to nonmotor areas of 
+the cerebral cortex, suggesting it performs similar 
+functions in the performance and learning of motor 
+and nonmotor behaviors.
+Damage of the Cerebellum Causes Distinctive 
+Symptoms and Signs
+Damage Results in Characteristic Abnormalities of 
+Movement and Posture
+Disorders that involve the cerebellum typically disrupt 
+normal movement patterns, demonstrating the cer­
+ebellum’s critical role in movement. Patients describe 
+a loss of the automatic, unconscious nature of most 
+movements. In the early 20th century, Gordon Holmes 
+recorded the self-report of a man with a lesion of his 
+right cerebellar hemisphere: “movements of my left 
+arm are done subconsciously, but I have to think out 
+each movement of the right arm. I come to a dead stop 
+in turning and have to think before I start again.”
+This has been interpreted as an interruption in the 
+automatic level of processing by cerebellar inputs and 
+outputs. With a malfunctioning cerebellum, it seems that 
+the cerebral cortex needs to play a more active role in 
+programming the details of motor actions. Importantly, 
+individuals with cerebellar damage do not experience 
+the paralysis that can be associated with cerebral cortical 
+damage. Instead, they show characteristic abnormalities 
+in voluntary movement, walking, and posture that have 
+provided important clues about cerebellar function.
+The most prominent symptom of cerebellar dis­
+orders is ataxia, or lack of coordination of movement. 
+Ataxia is a generic term used to describe the collec­
+tive motor features associated with cerebellar damage. 
+People with cerebellar disorders make movements 
+that qualitatively appear jerky, irregular, and highly 
+variable. Limb ataxia during reaching is characterized 
+by curved hand paths that are dysmetric in that they 
+over- or undershoot the intended target and oscil­
+late (Figure 37–1A). Patients often break a movement 
+down into components, presumably in an effort to sim­
+plify control of multi-joint movements (decomposition 
+of movement). Yet this may not be effective. For exam­
+ple, patients often have difficulty holding the shoul­
+der steady while moving the elbow, a deficit thought 
+to be due to poor predictions of how the movement 
+at the elbow mechanically affects the shoulder (Figure 
+37–1B). If prediction fails, then patients are forced to 
+try to steady the shoulder using time-delayed feed­
+back, which is less effective.
+At the end of reaching movements, there can be 
+marked oscillation as the hand approaches the target. 
+This action (or intention) tremor is the result of a series 
+of erroneous, overshooting attempts to correct the 
+movement. It largely disappears when the eyes are 
+shut, suggesting that it is driven by time-delayed vis­
+ual feedback of the movement. Finally, patients show 
+abnormalities in the rate and regularity of repeated 
+movements, a sign referred to as dysdiadochokinesia 
+(Greek, impaired alternating movement) that can be 
+readily demonstrated when a patient attempts to per­
+form rapid alternating movements (Figure 37–1C).
+People with cerebellar damage also exhibit gait ataxia 
+and poor balance. When walking, they take steps that are 
+irregularly timed and placed. They have difficulty shift­
+ing their weight from one foot to the other, which can 
+lead to falling. The trunk oscillates when they are unsup­
+ported in sitting, standing, and during walking, particu­
+larly as they start, stop, or turn. A wide stepping pattern 
+with feet spread apart is common and is thought to be a 
+compensatory measure to improve stability.
+Other signs that are commonly observed with 
+cerebellar dysfunction can also occur with damage to 
+other brain regions. People with cerebellar damage 
+often have slurred speech with irregular timing (dys­
+arthria); repetitive to-and-fro movements of the eyes 
+with a slow and fast phase (nystagmus); and reduced 
+resistance to passive limb displacements (hypotonia), 
+which is thought to be related to so-called “pendu­
+lar reflexes” often observed in cerebellar patients. In 
+patients with cerebellar disease, the leg may oscillate 
+like a pendulum many times after a knee jerk produced 
+by a tap on the patellar tendon with a reflex hammer, 
+instead of coming to rest immediately.
+Damage Affects Specific Sensory and 
+Cognitive Abilities
+It is now known that cerebellar damage affects pro­
+prioceptive abilities (the sense of limb position and 
+movement), but only during active movement. Pro­
+prioceptive acuity—the sense of the position and 
+movement of the limbs—is normally more precise for 
+active movements than for passive movements. Cer­
+ebellar patients show normal proprioceptive acuity 
+when they have to judge which of two passive move­
+ments is larger. However, their proprioceptive acuity 
+is worse than that of healthy individuals when they 
+move a limb actively. One interpretation of these find­
+ings is that the cerebellum normally helps to predict 
+how active movements will unfold, which would be 
+important fo

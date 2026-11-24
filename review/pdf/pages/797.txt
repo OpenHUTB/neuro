@@ -1,0 +1,81 @@
+752    Part V / Movement
+Figure 31–12  Five common 
+arrangements of tendon and 
+muscle. The fundamental distinc­
+tion between these arrangements 
+is whether or not the muscle fas­
+cicles are aligned with the line of 
+pull of the muscles. The fascicles 
+in muscles A and B are parallel to 
+the line of pull (longitudinal axis 
+of the muscle), whereas the fas­
+cicles in muscles C, D, and E are 
+rotated away from the line of pull. 
+The magnitude of this rotation is 
+expressed as the pennation angle. 
+(Reproduced, with permission, from 
+Alexander and Ker 1990.)
+of the myofibril and thus the length of the muscle fiber. 
+Because one sarcomere can shorten by a certain length 
+with a given maximal velocity, both the range of motion 
+and the maximal shortening velocity of a muscle fiber 
+are proportional to the number of sarcomeres in series. 
+The force that a myofibril can exert is equal to the aver­
+age sarcomere force and is not influenced by the num­
+ber of sarcomeres in series. Rather, the force capacity of 
+a fiber depends on the number of sarcomeres in paral­
+lel and hence on the diameter or cross-sectional area 
+of the fiber. At the level of the muscle, the functional 
+attributes of the fibers are modified by the orientation 
+of the fascicles (bundles of muscle fibers) to the line of 
+pull of the muscle and the length of the fiber relative 
+to the muscle length. In most muscles, the fascicles are 
+not parallel to the line of pull but fan out in feather-like 
+(pennate) arrangements (Figure 31–12).
+The relative orientation, or pennation angle of the 
+fascicles, ranges from close to 0° (biceps brachii, sarto­
+rius) to approximately 30° (soleus). Because more fib­
+ers can fit into a given volume as the pennation angle 
+increases, muscles with large pennation angles typi­
+cally have more fascicles in parallel and hence large 
+cross-sectional areas when measured perpendicular 
+to the long axis of individual muscle fibers. Given the 
+linear relation between cross-sectional area (quantity 
+Tendon
+Muscle fascicle
+A
+B
+C
+D
+E
+Bone
+More force per volume
+Greater range of 
+motion and shortening 
+velocity
+of contractile proteins in parallel) and maximal force 
+(∼22.5 N • cm–2), these muscles are capable of a greater 
+maximal force. However, the fibers in pennate muscles 
+are generally short and have a lesser maximal shorten­
+ing velocity than those in nonpennate muscles.
+The functional consequences of this anatomical 
+arrangement can be seen by comparing the contractile 
+properties of two muscles with different numbers of 
+fibers and fiber lengths. If the two muscles have iden­
+tical fiber lengths but one has twice as many fibers, 
+the range of motion of the two muscles will be similar 
+because it is a function of fiber length, but the maxi­
+mal force capacity will vary in proportion to the num­
+ber of muscle fibers. If the two muscles have identical 
+numbers of fibers but the fibers in one muscle are twice 
+as long, the muscle with the longer fibers will have a 
+greater range of motion and a greater maximal short­
+ening velocity, even though the two muscles have a 
+similar force capacity. Because of this effect, the muscle 
+with longer fibers is able to exert more force and pro­
+duce more power (the product of force and velocity) 
+at a given absolute shortening velocity (Figure 31–13).
+Muscle fiber lengths and cross-sectional areas 
+vary substantially throughout the human body, which 
+suggests that the contractile properties of individual 
+muscles also differ markedly (Table 31–2). In the leg, 

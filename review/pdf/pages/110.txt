@@ -1,0 +1,105 @@
+Chapter 3 / Nerve Cells, Neural Circuitry, and Behavior    65
+The unequal distribution of positively charged 
+ions on either side of the cell membrane is maintained 
+by two main mechanisms. Intracellular Na+ and K+ 
+concentrations are largely controlled by a membrane 
+protein that actively pumps Na+ out of the cell and K+ 
+back into it. This Na+-K+ pump, about which we shall 
+learn more in Chapter 9, keeps the Na+ concentration 
+in the cell low (about one-tenth the concentration out­
+side the cell) and the K+ concentration high (about 20 
+times the concentration outside). The extracellular con­
+centrations of Na+ and K+ are maintained by the kid­
+neys and the astroglial cells, also known as astrocytes.
+The otherwise impermeable cell membrane con­
+tains proteins that form pores called ion channels. The 
+channels that are active when the cell is at rest are 
+highly permeable to K+ but considerably less perme­
+able to Na+. The K+ ions tend to leak out of these open 
+channels, down the ion’s concentration gradient. As K+ 
+ions exit the cell, they leave behind a cloud of unneu­
+tralized negative charge on the inner surface of the 
+membrane, so that the net charge inside the membrane 
+is more negative than that outside. With this state of 
+affairs, the membrane potential is typically maintained 
+at around –65 mV relative to outside of the neuron, and 
+the neuron is said to be at rest.
+The resting state is perturbed when the cell begins 
+to take up Na+ (or Ca2+), which are at a higher concen­
+tration outside the cell. The inward movement of these 
+positively charged ions (inward current) partially neu­
+tralizes the negative voltage inside the cell. We will say 
+more about these events below. What happens next, 
+however, holds the key to understanding what it is 
+about neurons that makes signaling suitable for con­
+veying information.
+A cell, such as nerve and muscle, is said to be excit­
+able when its membrane potential can be quickly and 
+significantly altered. In many neurons, a 10-mV change 
+in membrane potential (from –65 to –55 mV) makes 
+the membrane much more permeable to Na+ than to 
+K+. The resultant influx of Na+ further neutralizes the 
+negative charge inside the cell, leading to even more 
+permeability to Na+. The result is a brief and explosive 
+change in membrane potential to +40 mV, the action 
+potential. This potential is actively conducted down 
+the cell’s axon to the axon’s terminal, where it initiates 
+an elaborate chemical interaction with postsynaptic 
+neurons or muscle cells. Since the action potential is 
+actively propagated, its amplitude does not dimin­
+ish by the time it reaches the axon terminal. An action 
+potential typically lasts approximately 1 ms, after 
+which the membrane returns to its resting state, with 
+its normal separation of charges and higher permeabil­
+ity to K+ than to Na+.
+The mechanisms underlying the resting potential 
+and action potential are discussed in detail in Chapters 9 
+and 10. In addition to the long-distance signals rep­
+resented by the action potential, nerve cells also pro­
+duce local signals—receptor potentials and synaptic 
+potentials—that are not actively propagated and that 
+typically decay within just a few millimeters (see next 
+section).
+Changes in membrane potential that generate 
+long-range and local signals can be either a decrease 
+or an increase from the resting potential. That is, the 
+resting membrane potential is the baseline from which 
+all signaling occurs. A reduction in membrane poten­
+tial, called depolarization, enhances a cell’s ability to 
+generate an action potential and is thus excitatory. In 
+contrast, an increase in membrane potential, called 
+hyperpolarization, makes a cell less likely to generate an 
+action potential and is therefore inhibitory.
+The Input Component Produces Graded 
+Local Signals
+In most neurons at rest, no current flows from one part 
+of the cell to another, so the resting potential is the same 
+throughout. In sensory neurons, current flow is typi­
+cally initiated by a physical stimulus, which activates 
+specialized receptor proteins at the neuron’s recep­
+tive surface. In our example of the knee-jerk reflex, 
+stretching of the muscle activates specific ion channels 
+that open in response to stretch of the sensory neuron 
+membrane, as we shall learn in Chapter 18. The open­
+ing of these channels when the cell is stretched permits 
+the rapid influx of Na+ ions into the sensory cell. This 
+ionic current changes the membrane potential, produc­
+ing a local signal called the receptor potential.
+The amplitude and duration of a receptor poten­
+tial depend on the intensity of the muscle stretch: The 
+larger or longer-lasting the stretch, the larger or longer-
+lasting is the resulting receptor potential (Figure 3–9A). 
+That is, receptor potentials are graded, unlike the all-
+or-none action potential. Most receptor potentials are 
+depolarizing (excitatory); hyperpolarizing (inhibitory) 
+receptor potentials are found in the retina.
+The receptor potential is the first representation of 
+stretch to be coded in the nervous system. However, 
+because this depolarization spreads passively from the 
+stretch receptor, it does not travel far. The distance is 
+longer if the diameter of the axon is bigger, shorter if 
+the diameter is smaller. Also, the distance is shorter if 
+current can pass easily through the membrane, and 
+longer if the membrane is insulated by myelin. The 
+receptor potential from the stretch receptor therefore 
+travels only 1 to 2 mm. In fact, just 1 mm away, the 

@@ -1,0 +1,73 @@
+Chapter 30 / Principles of Sensorimotor Control    733
+While visual impairment certainly has limiting effects 
+on sensorimotor control, blind people are able to walk 
+normally and reach and grasp known objects with ease. 
+This is in stark contrast to the rare loss of proprioceptive 
+and tactile sense.
+Some sensory neuropathies selectively damage the 
+large-diameter sensory fibers in peripheral nerves and 
+dorsal roots that carry most proprioceptive informa­
+tion. Impairments in motor control resulting from loss of 
+proprioception have fascinated neurologists and physi­
+ologists for well over a century. Studies of patients with 
+sensory neuropathies provide invaluable insight into the 
+interactions between sensation and movement planning.
+As expected, such patients lose joint position sense, 
+vibration sense, and fine tactile discrimination (as well 
+as tendon reflexes), but both pain and temperature 
+senses are fully preserved. Patients with peripheral neu­
+ropathies are unable to maintain a steady posture, for 
+example, while holding a cup or standing, with the eyes 
+closed. Movements also become clumsy, uncoordinated, 
+and inaccurate.
+Some recovery of function may occur over many 
+months as the patient learns to use vision as a substitute 
+for proprioception, but this compensation still leaves 
+patients completely incapacitated in the dark. Some of 
+this difficulty reflects an inability to detect errors that 
+develop during unseen movements, as occurs if the 
+weight of an object differs from expectation.
+Peripheral neuropathies are particularly incapaci­
+tating when patients try to make movements with rapid 
+direction reversals. Analyses of the joint torques during 
+these movements show that subjects with intact pro­
+prioception anticipate intersegmental torques, whereas 
+those without proprioception fail to do so (Figure 30–14).
+However, the same patients easily adapt to dras­
+tic kinematic changes, such as tracing a drawing while 
+viewing their hand in a mirror. In fact, they perform 
+better than normal subjects, perhaps because they have 
+learned to guide their movements visually and, because 
+they lack proprioception, do not experience any conflict 
+between vision and proprioception.
+Even in normal subjects, the relative importance of 
+tactile input in manipulation tasks can be easily demon­
+strated. It is relatively easy to light a match with one’s 
+eyes closed. However, if the tips of the digits are made 
+numb with local anesthetic, then even under full vision 
+the task is remarkably hard because the match tends to 
+slip from the fingers.
+Box 30–3  Proprioception and Tactile Sense Are Critical for Sensorimotor Control
+5 cm
+125°
+0°
+60°
+20°
+Control
+Subject with proprioceptive loss
+Elbow
+Shoulder
+Extend
+Flex
+Figure 30–14  Patients lacking proprioception cannot 
+make an accurate movement that requires a rapid 
+reversal in path.  (Left) The subject tries to trace a template 
+(gray line) while her hand is hidden from view. The joint 
+angles for the elbow and shoulder of a normal subject show 
+good alignment (Right top), leading to an accurate reversal 
+(Left top). In contrast, the timing of the joint reversal is poor 
+in subjects who lack proprioceptive input (Right bottom), lead­
+ing to large errors in the path (Left bottom). These patients 
+cannot anticipate and correct for the intersegmental dynam­
+ics that occur around the path reversal. (Adapted, with per­
+mission, from Sainburg et al. 1995.)

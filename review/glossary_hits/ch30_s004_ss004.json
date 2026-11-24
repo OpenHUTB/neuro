@@ -1,0 +1,334 @@
+{
+ "unit_id": "ch30_s004_ss004",
+ "entries": [
+  {
+   "en": "sensory prediction error",
+   "zh": "感觉运动误差",
+   "abbrev": [],
+   "source_line": 6483
+  },
+  {
+   "en": "congenital sensory neuropathy",
+   "zh": "先天性感觉性神经病变",
+   "abbrev": [],
+   "source_line": 1416
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  },
+  {
+   "en": "anticipatory control",
+   "zh": "超前控制",
+   "abbrev": [],
+   "source_line": 533
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "compound muscle action potential (CMAP)",
+   "zh": "复合肌肉动作电位",
+   "abbrev": [
+    "CMAP"
+   ],
+   "source_line": 1373
+  },
+  {
+   "en": "compound nerve action potential",
+   "zh": "复合神经动作电位",
+   "abbrev": [],
+   "source_line": 1376
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "% 手动跟踪，是一种通过人工操作来追踪目标对象位置或状态的方法。 % 应用场景：这种方法常用于视频监控、动画制作、科学研究等领域，需要观察者或操作者根据视觉信息手动调整跟踪目标的位置或参数。 manual tracking",
+   "zh": "手动跟踪",
+   "abbrev": [],
+   "source_line": 4107
+  },
+  {
+   "en": "N-ethylmaleimide-sensitive fusion protein (NSF)",
+   "zh": "N-乙基顺丁烯二酰亚胺敏感性的融合蛋白",
+   "abbrev": [
+    "NSF"
+   ],
+   "source_line": 4880
+  },
+  {
+   "en": "peripheral nervous system",
+   "zh": "周围神经系统",
+   "abbrev": [],
+   "source_line": 5338
+  },
+  {
+   "en": "principal sensory trigeminal nucleus",
+   "zh": "三叉神经感觉主核",
+   "abbrev": [],
+   "source_line": 5736
+  },
+  {
+   "en": "protopathic system",
+   "zh": "粗感觉系统",
+   "abbrev": [],
+   "source_line": 5814
+  },
+  {
+   "en": "receptor for advanced glycation end products (RAGE)",
+   "zh": "晚期糖基化终产物受体",
+   "abbrev": [
+    "RAGE"
+   ],
+   "source_line": 5994
+  },
+  {
+   "en": "reward prediction error (RPE)",
+   "zh": "奖励预测误差",
+   "abbrev": [
+    "RPE"
+   ],
+   "source_line": 6106
+  },
+  {
+   "en": "sensorimotor transformation",
+   "zh": "感觉-运动转换",
+   "abbrev": [],
+   "source_line": 6477
+  },
+  {
+   "en": "soluble N-ethylmaleimide-sensitive factor attachment receptors (SNAREs)",
+   "zh": "可溶性N-乙基马来酰亚胺敏感因子附着受体",
+   "abbrev": [
+    "SNAREs"
+   ],
+   "source_line": 6657
+  },
+  {
+   "en": "sympathetic nervous system (SNS)",
+   "zh": "交感神经系统",
+   "abbrev": [
+    "SNS"
+   ],
+   "source_line": 6996
+  },
+  {
+   "en": "targetmembrane SNAREs (t-SNAREs)",
+   "zh": "靶膜可溶性N-乙基马来酰亚胺敏感因子附着受体",
+   "abbrev": [
+    "t-SNAREs"
+   ],
+   "source_line": 7058
+  },
+  {
+   "en": "vesicular soluble N-ethylmaleimide–sensitive factor attachment protein receptors (v-SNAREs)",
+   "zh": "囊泡可溶性N-乙基马来酰亚胺敏感因子附着受体",
+   "abbrev": [
+    "v-SNAREs"
+   ],
+   "source_line": 7680
+  },
+  {
+   "en": "visuomovement neuron",
+   "zh": "视觉运动神经元",
+   "abbrev": [],
+   "source_line": 7734
+  },
+  {
+   "en": "a disintegrin and metalloproteinase (ADAM)",
+   "zh": "一种去整合蛋白和金属蛋白酶",
+   "abbrev": [
+    "ADAM"
+   ],
+   "source_line": 79
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "abduction",
+   "zh": "外转（角膜向外的眼球运动）",
+   "abbrev": [],
+   "source_line": 110
+  },
+  {
+   "en": "action potential (AP)",
+   "zh": "动作电位",
+   "abbrev": [
+    "AP"
+   ],
+   "source_line": 163
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "Amyloid neuropathy",
+   "zh": "淀粉样神经病变",
+   "abbrev": [],
+   "source_line": 387
+  },
+  {
+   "en": "autonomous control",
+   "zh": "自动控制",
+   "abbrev": [],
+   "source_line": 654
+  },
+  {
+   "en": "% 昼夜节律转录因子 BMAL1",
+   "zh": "脑和肌肉芳烃受体核转位蛋白1",
+   "abbrev": [],
+   "source_line": 839
+  },
+  {
+   "en": "body angle relative to the foot (BF)",
+   "zh": "身体相对于脚的角度",
+   "abbrev": [
+    "BF"
+   ],
+   "source_line": 845
+  },
+  {
+   "en": "body tilt with respect to earth vertical or body-in-space (BS)",
+   "zh": "身体相对于地球垂直倾斜或身体在空间中倾斜",
+   "abbrev": [
+    "BS"
+   ],
+   "source_line": 848
+  },
+  {
+   "en": "bone morphogenetic protein receptors (BMPR)",
+   "zh": "骨形态发生蛋白受体",
+   "abbrev": [
+    "BMPR"
+   ],
+   "source_line": 854
+  },
+  {
+   "en": "central pattern generators (CPGs)",
+   "zh": "中枢模式发生器",
+   "abbrev": [
+    "CPGs"
+   ],
+   "source_line": 1095
+  },
+  {
+   "en": "Cocaine- and amphetamineregulated transcript (CART)",
+   "zh": "可卡因和苯丙胺调节转录物",
+   "abbrev": [
+    "CART"
+   ],
+   "source_line": 1320
+  },
+  {
+   "en": "compensatory response",
+   "zh": "补偿响应",
+   "abbrev": [],
+   "source_line": 1349
+  },
+  {
+   "en": "compound action potentials",
+   "zh": "复合动作电位",
+   "abbrev": [],
+   "source_line": 1370
+  },
+  {
+   "en": "conditioned stimulus (CS)",
+   "zh": "条件刺激",
+   "abbrev": [
+    "CS"
+   ],
+   "source_line": 1385
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

@@ -1,0 +1,193 @@
+38
+The Basal Ganglia
+Throughout Vertebrate Evolution, the Basal Ganglia Have 
+Been Highly Conserved
+Action Selection Is a Recurring Theme in 
+Basal Ganglia Research
+All Vertebrates Face the Challenge of Choosing One 
+Behavior From Several Competing Options
+Selection Is Required for Motivational, Affective, 
+Cognitive, and Sensorimotor Processing
+The Neural Architecture of the Basal Ganglia Is 
+Configured to Make Selections
+Intrinsic Mechanisms in the Basal Ganglia 
+Promote Selection
+Selection Function of The Basal Ganglia 
+Questioned
+Reinforcement Learning Is an Inherent Property of a 
+Selection Architecture
+Intrinsic Reinforcement Is Mediated by Phasic Dopamine 
+Signaling Within the Basal Ganglia Nuclei
+Extrinsic Reinforcement Could Bias Selection by 
+Operating in Afferent Structures
+Behavioral Selection in the Basal Ganglia Is Under 
+Goal-Directed and Habitual Control
+Diseases of the Basal Ganglia May Involve Disorders of 
+Selection
+A Selection Mechanism Is Likely to Be Vulnerable to 
+Several Potential Malfunctions
+Parkinson Disease Can Be Viewed in Part as a Failure to 
+Select Sensorimotor Options
+Huntington Disease May Reflect a Functional Imbalance 
+Between the Direct and Indirect Pathways
+Schizophrenia May Be Associated With a General Failure 
+to Suppress Nonselected Options
+The Basal Ganglia Network Consists of Three Principal Input 
+Nuclei, Two Main Output Nuclei, and One Intrinsic Nucleus
+The Striatum, Subthalamic Nucleus, and Substantia 
+Nigra Pars Compacta/Ventral Tegmental Area Are the 
+Three Principal Input Nuclei of the Basal Ganglia
+The Substantia Nigra Pars Reticulata and the Internal 
+Globus Pallidus Are the Two Principal Output Nuclei of 
+the Basal Ganglia
+The External Globus Pallidus Is Mostly an Intrinsic 
+Structure of the Basal Ganglia
+The Internal Circuitry of the Basal Ganglia Regulates How 
+the Components Interact
+The Traditional Model of the Basal Ganglia Emphasizes 
+Direct and Indirect Pathways
+Detailed Anatomical Analyses Reveal a More 
+Complex Organization
+Basal Ganglia Connections With External Structures Are 
+Characterized by Reentrant Loops
+Inputs Define Functional Territories in the 
+Basal Ganglia
+Output Neurons Project to the External Structures That 
+Provide Input
+Reentrant Loops Are a Cardinal Principle of Basal 
+Ganglia Circuitry
+Physiological Signals Provide Further Clues to Function in 
+the Basal Ganglia
+The Striatum and Subthalamic Nucleus Receive Signals 
+Mainly from the Cerebral Cortex, Thalamus, 
+and Ventral Midbrain
+Ventral Midbrain Dopamine Neurons Receive Input 
+From External Structures and Other Basal Ganglia Nuclei
+Disinhibition Is the Final Expression of 
+Basal Ganglia Output
+
+Chapter 38 / The Basal Ganglia    933
+Figure 38–1  The basal ganglia and surrounding structures.   
+The nuclei of the basal ganglia are identified on the right in this 
+coronal section of a human brain. (Adapted from Nieuwenhuys, 
+Voogd, and van Huijzen 1981.)
+Attention Deficit Hyperactivity Disorder and Tourette 
+Syndrome May Also Be Characterized by Intrusions of 
+Nonselected Options
+Obsessive-Compulsive Disorder Reflects the Presence of 
+Pathologically Dominant Options
+Addictions Are Associated With Disorders of 
+Reinforcement Mechanisms and Habitual Goals
+Highlights
+T
+he traditional view that the basal  ganglia 
+play a role in movement arises primarily because 
+diseases of the basal ganglia, such as Parkinson 
+and Huntington disease, are associated with prominent 
+disturbances of movement, and from the belief that 
+basal ganglia neurons send their output exclusively to 
+the motor cortex by way of the thalamus. However, we 
+now know that the basal ganglia also project to wide 
+areas of the brain stem and via the thalamus to non­
+motor areas of the cerebral cortex and limbic system, 
+thereby providing a mechanism whereby they contrib­
+ute to a wide variety of cognitive, motivational, and 
+affective operations. This understanding also explains 
+Thalamus
+Internal
+capsule
+Caudate nucleus
+Putamen
+Basal
+ganglia
+Subthalamic
+nucleus
+Substantia nigra
+Globus pallidus:
+  External segment
+  Internal segment
+Caudate nucleus
+Putamen
+why diseases of the basal ganglia are frequently associ­
+ated with complex cognitive, motivational, and affec­
+tive dysfunction in addition to the better-known motor 
+disturbances.
+This chapter provides a perspective on the funda­
+mental contributions of the basal ganglia (Figure 38–1) 
+to overall brain function. Recent advances in the fields 
+of artificial neural networks and robotics emphasize that 
+behavioral function is an emergent property of signal 
+processing in physically connected networks (Chapter 5). 
+Thus, how components of networks are connected and 
+how their input signals are transformed into output sig­
+nals impose important constraints on final behavioral 
+outputs. We first describe the principal anatomical and 
+physiological features of the basal ganglia network and 
+consider the constraints these might impose on their 
+function. We consider the extent to which the basal gan­
+glia have been conserved during vertebrate brain evo­
+lution and, based on these insights, review evidence 
+suggesting that the basal ganglia’s normal functions are 
+to select between incompatible behaviors and to medi­
+ate reinforcement learning. We conclude by examining 
+important insights into how the system can malfunction 
+in some of the major diseases involving the basal ganglia.
+
+934    Part V / Movement
+Figure 38–2  The principal input, intrinsic, and 
+output connections of the mammalian basal 
+ganglia.  The main input nuclei are the striatum 
+(STR), subthalamic nucleus (STN), and substantia 
+nigra pars compacta (not shown). They receive 
+input directly from the thalamus, cerebral cortex, 
+and limbic structures (amygdala and hippocampus). 
+The main output nuclei are the substantia nigra 
+pars reticulata (SNr) and internal globus pallidus/
+entopeduncular nucleus (not shown). The external 
+globus pallidus (GP) is classified as an intrinsic 
+nucleus as most of its connections are with other 
+basal ganglia nuclei. Structures are shown on a 
+sagittal schematic of the rodent brain. Red and 
+dark gray arrows denote excitatory and inhibitory 
+connections, respectively.
+The Basal Ganglia Network Consists of Three 
+Principal Input Nuclei, Two Main Output 
+Nuclei, and One Intrinsic Nucleus
+The striatum (a collective term for the caudate nucleus 
+and putamen; see Figure 38–1), subthalamic nucleus, 
+and substantia nigra pars compacta/ventral tegmental 
+area are the three major input nuclei of the basal ganglia, 
+receiving signals directly and indirectly from structures 
+distributed throughout the neuraxis (Figure 38–2).
+The Striatum, Subthalamic Nucleus, and Substantia 
+Nigra Pars Compacta/Ventral Tegmental Area Are the 
+Three Principal Input Nuclei of the Basal Ganglia
+The striatum is the largest nucleus of the basal gan­
+glia. It receives direct input from most regions of the 
+cerebral cortex and limbic structures, including the 
+amygdala and hippocampus. Important input from 
+sensorimotor and motivational regions of the brain 
+stem is relayed indirectly via the thalamus. In rodents, 
+the number of contacts received in the striatum from 
+the cerebral cortex and thalamus are approximately 
+equivalent. Finally, important modulatory input to the 
+striatum comes from the substantia nigra pars com­
+pacta (dopamine), midbrain raphe (serotonin), and 
+pedunculopontine nucleus (acetylcholine).
+The striatum is subdivided functionally on the basis 
+of the organization of input connections, principally the 
+topographically organized afferents from the cerebral 
+cortex. Limbic, associative, and sensorimotor terri­
+tories are generally recognized along a ventromedial-
+dorsolateral continuum. This diversity of input shows 
+that the basal ganglia receive signals from brain regions 
+involved in different motivational, emotional, cognitive, 
+and sensorimotor processes, implying that whatever 
+Cortex
+Tectum
+Thalamus
+Hippocampus
+STR
+GP
+STN
+SNr

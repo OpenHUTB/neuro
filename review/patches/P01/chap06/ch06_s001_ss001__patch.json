@@ -1,0 +1,321 @@
+{
+ "unit_id": "ch06_s001_ss001",
+ "applied": [
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 103,
+   "original": "这种自旋给质子提供了角动量和沿它们自己南北极轴的\\textit{磁偶极子}。",
+   "replacement": "这种自旋赋予质子角动量，并沿该轴形成\\textit{磁偶极子}，即质子自身的南北极。",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“提供……磁偶极子”动宾搭配生硬；原译把同位语“their own north and south poles”误作“南北极轴”的定语，改为说明磁偶极子即质子的南北极，语义与英文一致。",
+   "basis": "原文英文对照（chap06.tex:102）+ 汉语搭配习惯",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 107,
+   "original": "当位于核磁共振成像孔中时，质子从脚延伸到头部。",
+   "replacement": "然而，当置于强外部磁场中时，一部分质子（数量与场强成正比）与磁场方向对齐，当人躺在核磁共振成像孔中时，该磁场从脚延伸到头部。\n",
+   "category": "指代不明",
+   "severity": "major",
+   "rationale": "英文定语从句 which extends from foot to head 修饰的是 this field（磁场），原译误作“质子从脚延伸到头部”，主语指代错误，且“质子从脚延伸到头部”不成立。",
+   "basis": "原文英文对照（chap06.tex:106）",
+   "confidence": 0.88,
+   "agent": "grammar",
+   "composed_from": [
+    "当位于核磁共振成像孔中时，质子从脚延伸到头部。",
+    "质子的子集"
+   ]
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 121,
+   "original": "围绕自身轴旋转的陀螺仪将开始围绕垂直轴旋转。",
+   "replacement": "陀螺仪自转所围绕的轴本身将开始围绕垂直轴旋转。",
+   "category": "指代不明",
+   "severity": "major",
+   "rationale": "英文主语为 The axis around which the gyroscope is spinning（自转轴本身），原译把主语换成“陀螺仪”，与下一句“这种进动”的指代对象不符，属误读主语。",
+   "basis": "原文英文对照（chap06.tex:120）",
+   "confidence": 0.85,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 127,
+   "original": "进动速度或共振频率由\\textit{拉莫尔方程}根据场强和每种原子特有的旋磁比确定。",
+   "replacement": "进动速度或共振频率由\\textit{拉莫尔方程}决定，其结果取决于场强和每种原子特有的旋磁比。",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "“由……根据……确定”把“由……决定”和“根据……确定”两种句式硬拼在一起，改后句子结构单一清晰。",
+   "basis": "style_rules.md 第 5 类（句式杂糅）+ 原文英文对照（chap06.tex:126）",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 137,
+   "original": "施加，引入另一种扭矩",
+   "replacement": "第二个较弱的磁场在垂直方向（例如，从头部的前部到后部）被施加，引入另一种力矩，将质子拉离与强磁场对齐的方向。\n",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“磁场……施加”缺少被动标记，读成磁场主动施加却无宾语；补“被”后主谓完整。",
+   "basis": "汉语被动表达习惯 + 原文英文对照（chap06.tex:136，is applied）",
+   "confidence": 0.65,
+   "agent": "grammar",
+   "composed_from": [
+    "施加，引入另一种扭矩",
+    "扭矩"
+   ]
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 139,
+   "original": "这种未对准通过允许强场充当扭矩而导致围绕强场的方向的进动。",
+   "replacement": "这种未对准使强场得以充当力矩，从而导致质子围绕强场方向进动。\n",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "“通过允许强场充当扭矩”是英语 by allowing... 的生硬直译，且“围绕强场的方向的进动”连用两个“的”，定语堆叠；改写后状语与中心语次序合乎汉语。",
+   "basis": "原文英文对照（chap06.tex:138）+ 汉语语序习惯",
+   "confidence": 0.8,
+   "agent": "grammar",
+   "composed_from": [
+    "这种未对准通过允许强场充当扭矩而导致围绕强场的方向的进动。",
+    "扭矩"
+   ]
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 141,
+   "original": "而弱磁场首先需要引起不对准。",
+   "replacement": "而最初正是这个弱磁场造成了这种未对准。",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "原句状语“首先”位置与“需要引起”搭配导致语义颠倒（弱磁场是被需要的，而非需要引起什么）；调整后与英文 that is needed to cause misalignment in the first place 一致。",
+   "basis": "原文英文对照（chap06.tex:140）",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 147,
+   "original": "该射频脉冲的持续时间与产生质子自旋方向远离强场方向（例如 90°）的指定变化所需的时间一样长。",
+   "replacement": "该射频脉冲持续的时间足以产生质子自旋方向偏离强场方向的指定变化（例如 90°）。",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "“持续时间与……所需的时间一样长”句式冗赘且套叠两个“时间”，改后单句表达“持续到产生指定变化为止”的原意。",
+   "basis": "原文英文对照（chap06.tex:146，is sustained as long as needed）",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 155,
+   "original": "并严重倾斜到横向平面中",
+   "replacement": "并大幅倾斜到横向平面中",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“严重”通常修饰消极后果，不能修饰几何意义上的“倾斜”；tilted heavily 应为“大幅倾斜”。",
+   "basis": "汉语搭配习惯 + 原文英文对照（chap06.tex:154）",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 161,
+   "original": "只是相反）",
+   "replacement": "只是方向相反）",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“只是相反”缺少被修饰的中心语，语义不完整；补“方向”后表意明确。",
+   "basis": "原文英文对照（chap06.tex:160，just reversed）",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 171,
+   "original": "在特定方向上应用一个梯度以选择脑组织切片",
+   "replacement": "在特定方向上施加一个梯度以选择脑组织切片",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“梯度”与本小节其他处（第 169 行“施加不同的梯度”）一致，应用“施加”而非“应用”，避免与“应用方法”混淆。",
+   "basis": "同节用词一致性（chap06.tex:169）",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 173,
+   "original": "可以针对此梯度步骤中的精确场强将射频脉冲调整为共振频率",
+   "replacement": "可以针对该梯度台阶处的精确场强，将射频脉冲调谐到共振频率",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "gradient step 指梯度阶梯的某一台阶，“梯度步骤”易误解为操作步骤；“脉冲调谐到频率”也比“调整为频率”更符合专业表述。",
+   "basis": "原文英文对照（chap06.tex:172，at this gradient step、tailored to the resonant frequency）",
+   "confidence": 0.68,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 175,
+   "original": "矩阵或体素中的每个单位体积具有唯一的频率和相位",
+   "replacement": "矩阵中的每个单位体积（即体素）具有唯一的频率和相位",
+   "category": "指代不明",
+   "severity": "minor",
+   "rationale": "英文 each unit volume in the matrix or voxel 中 or voxel 是对 unit volume 的同位解释，原译并列成“矩阵或体素中的每个单位体积”，使“体素中的单位体积”自相矛盾。",
+   "basis": "原文英文对照（chap06.tex:174）",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 184,
+   "original": "质子的自旋方向逐渐放松回到强磁场的方向",
+   "replacement": "质子的自旋方向逐渐弛豫回到强磁场的方向",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "relax 在磁共振语境是“弛豫”，本小节后文亦用“纵向弛豫/横向弛豫”，此处“放松”为口语化误译且与后文术语不一致。",
+   "basis": "同节后文术语（chap06.tex:185、191）+ 磁共振通行译法",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 188,
+   "original": "这会微妙地改变质子所经历的场强",
+   "replacement": "这会略微改变质子所经历的场强",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "subtly 在此指程度轻微而非“微妙”，“微妙地改变……场强”搭配不合汉语习惯。",
+   "basis": "汉语搭配习惯 + 上下文（局部磁场微小扰动）",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 189,
+   "original": "而在\\textit{射频}脉冲质子同步进动之后",
+   "replacement": "而在\\textit{射频}脉冲使质子同步进动之后",
+   "category": "成分残缺",
+   "severity": "major",
+   "rationale": "“在……脉冲质子同步进动之后”缺少谓语动词，两个名词性成分直接并列，句子不成立；补“使”后成为完整的兼语句。",
+   "basis": "汉语句法（介词框架内需完整小句）",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 190,
+   "original": "感应电流交替的可靠性降低，信号丢失。",
+   "replacement": "感应交流电的可靠性降低，信号随之丢失。",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“电流交替”作定语指“交替变化的感应电流”，表述含混；本小节统一称“交流电”，且“信号丢失”补“随之”以显因果。",
+   "basis": "同节术语（chap06.tex:159、161 交流电）",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 192,
+   "original": "包括被放置在磁场中的组织扭曲的方式。",
+   "replacement": "包括置于磁场中的组织扭曲磁场的方式。",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“组织扭曲的方式”缺少宾语，扭曲的对象（磁场）被省略，语义不完整；英文为 the way tissue placed in the field distorts it。",
+   "basis": "原文英文（据上下文与句式推定）+ 汉语句法",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 198,
+   "original": "（T1 加权图像 )",
+   "replacement": "根据\\textit{核磁共振成像}机器上设置的\\textit{射频}脉冲、梯度和其他参数（统称为脉冲序列）的配置和时间，从不同体素接收的信号可以突出具有不同 T1 值的组织之间的对比度（T1 加权图像） 和/或具有不同 T2 值的组织（T2 加权图像）。 \n",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "括号前用全角“（”、后接半角“ )”且含多余空格，中西文标点混用，应统一为全角括号。",
+   "basis": "style_rules.md 第 7 类（中英文标点混用）",
+   "confidence": 0.92,
+   "agent": "grammar",
+   "composed_from": [
+    "和/或不同的 T2 值（T2 加权图像）",
+    "（T1 加权图像 )"
+   ]
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 204,
+   "original": "并且它对 T2 * 敏感，我们稍后将看到，这就是\\textit{核磁共振成像}测量神经活动的方式。",
+   "replacement": "并且它对 T2* 敏感；我们稍后会看到，这正是\\textit{核磁共振成像}测量神经活动的方式。",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "“我们稍后将看到”插在两个分句之间，割裂“它对 T2* 敏感……这就是……”的主干，改为独立分句并以分号断开，逻辑层次清楚；同时 T2* 按符号惯例不加空格。",
+   "basis": "原文英文对照（chap06.tex:204 对应句）+ 汉语插入语位置",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 186,
+   "original": "第二种类型的衰变",
+   "replacement": "第二种类型的衰减",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "signal decay 在本段多处译作“衰减”（182、190、193、198 行），此处及 196 行却用“衰变”；“衰变”在中文默认指放射性衰变，易误解。",
+   "basis": "本小节 182/190/193/198 行“衰减”；原文 decay",
+   "confidence": 0.8,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 196,
+   "original": "衰变源",
+   "replacement": "衰减源",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "与 182/190/193/198 行“衰减”统一；decay source 指信号衰减的来源，而非放射性衰变。",
+   "basis": "本小节 182/190/193/198 行“衰减”；原文 decay",
+   "confidence": 0.8,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 123,
+   "original": "扭矩",
+   "replacement": "力矩",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "torque 在物理学中通行译名为“力矩”；“扭矩”多用于机械工程（轴系扭转），用于陀螺仪/质子的转动效应不规范，且本节 5 处均需统一。",
+   "basis": "英文摘录行 151/156 torque；物理学通行译名“力矩”",
+   "confidence": 0.72,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 125,
+   "original": "扭矩",
+   "replacement": "力矩",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同 g007，torque 统一为“力矩”。",
+   "basis": "英文摘录行 156 The field applies a torque",
+   "confidence": 0.72,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch06_s001_ss001",
+   "line_start": 135,
+   "original": "扭矩",
+   "replacement": "力矩",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同 g007，torque 统一为“力矩”。",
+   "basis": "英文摘录行 151/156 torque",
+   "confidence": 0.72,
+   "agent": "terms"
+  }
+ ]
+}

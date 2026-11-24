@@ -1,0 +1,102 @@
+414    Part IV / Perception
+pain fibers when whole nerves are stimulated electri­
+cally. Stimulation of motor neurons innervating the 
+intrafusal fibers of muscle spindles (see Figure 18–9) 
+evokes an intermediate wavelet called the Aγ wave, 
+but this is usually difficult to discern because the 
+conduction velocities of these motor neurons overlap 
+those of Aβ and Aδ sensory axons. These differences in 
+fiber diameter and conduction velocity of peripheral 
+nerves allow signals of touch and proprioception to 
+reach the spinal cord and higher brain centers earlier 
+than noxious or thermal signals.
+The clinician takes advantage of the known dis­
+tribution of the conduction velocities of the vari­
+ous afferent fibers to diagnose diseases that result in 
+sensory-fiber degeneration or motor neuron loss. In 
+certain conditions, the loss of peripheral nerve axons 
+is selective; in the neuropathy characteristic of dia­
+betes, for example, the large-diameter sensory fibers 
+degenerate. Such a selective loss is reflected in a reduc­
+tion in the appropriate peak of the compound action 
+potential, a slowing of nerve conduction, and a corre­
+sponding diminution of sensory capacity. Similarly, in 
+multiple sclerosis, degeneration of the myelin sheath 
+of large-diameter afferent fibers in the central nervous 
+system results in slowing and, if severe enough, failure 
+of nerve conduction.
+A Variety of Specialized Receptors Are 
+Employed by the Somatosensory System
+The functional specialization of individual DRG neu­
+rons is determined by the molecular mechanisms of 
+sensory transduction that occur at the distal nerve 
+terminals in the body. When a somatic receptor is 
+activated by an appropriate stimulus, its sensory ter­
+minal is typically depolarized. The amplitude and 
+time course of the depolarization reflect the strength 
+of the stimulus and its duration (see Figure 3–9A). 
+Stimuli of sufficient strength produce action potentials 
+that are transmitted along the peripheral branch of the 
+DRG neuron’s axon and into the central branch that 
+terminates in the spinal cord or brain stem.
+The sensory neurons that mediate touch and pro­
+prioception terminate in a nonneural capsule (Figure 
+18–1) or form morphologically distinctive endings 
+surrounding hair follicles (Figure 18–2H) or intrafusal 
+muscle fibers (see Figure 18–9A). They sense mechani­
+cal stimuli that indent or stretch their receptive surface. 
+In contrast, the peripheral axons of neurons that detect 
+noxious, thermal, or chemical events have unsheathed 
+endings with multiple branches that terminate in the 
+epidermis or in the viscera.
+Several different morphologically specialized 
+receptors underlie the various somatosensory submo­
+dalities. For example, the median nerve that innervates 
+the skin of the hand and some of the muscles control­
+ling the hand contains tens of thousands of nerve fibers 
+that can be classified into 30 functional types. Of these, 
+22 types are afferent fibers (sensory axons conducting 
+impulses toward the spinal cord), and eight types are 
+efferent fibers (motor axons conducting impulses away 
+from the spinal cord to skeletal muscle, blood vessels, 
+and sweat glands). The afferent fibers convey signals 
+from eight kinds of cutaneous mechanoreceptors that 
+are sensitive to different kinds of skin deformation; 
+five kinds of proprioceptors that signal information 
+about muscle force, muscle length, and joint angle; 
+four kinds of thermoreceptors that report the tempera­
+tures of objects touching the skin; and four kinds of 
+nociceptors that signal potentially injurious stimuli. 
+The major receptor groups within each submodality 
+are listed in Table 18–2.
+Mechanoreceptors Mediate Touch and 
+Proprioception
+A mechanoreceptor senses physical deformation of the 
+tissue surrounding it. Mechanical distension—such 
+as pressure on the skin, stretch of muscles, suction 
+applied directly to cell membranes, or osmotic swell­
+ing of tissue—is transduced into electrical energy by 
+the physical action of the stimulus on mechanorecep­
+tor ion channels in the membrane. Mechanical stimu­
+lation deforms the receptor protein, thus opening 
+stretch-sensitive ion channels and increasing nonspe­
+cific cation conductances that depolarize the receptor 
+neuron (see Figure 3–9A). Removal of the stimulus 
+relieves mechanical stress on the receptor and allows 
+stretch-sensitive channels to close.
+Various mechanisms for activation of mechanore­
+ceptor ion channels have been proposed. Some mech­
+anoreceptors appear to respond to forces conveyed 
+through tension or deformation of the lipids of the 
+plasma membrane, a mechanism called force from lipids 
+(Figure 18–5A). Here, deformation of membrane lipids 
+changes the cell surface curvature, exposing hydropho­
+bic residues in the receptor protein to the membrane 
+phospholipids, thereby opening the channel pore to 
+cation flow. This may be the mechanism for detection 
+of cellular swelling, which plays an important role in 
+osmoregulation, or changes in shear stress on the walls 
+of blood vessels due to altered fluid flow.
+Another postulated mechanism for activation of 
+mechanoreceptors involves linking the channel protein 
+to the surrounding tissue through structural proteins, 

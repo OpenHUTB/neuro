@@ -1,0 +1,69 @@
+606    Part IV / Perception
+Figure 26–5  (Left) Structure of a vertebrate hair cell.
+A. The epithelial character of the hair cell is evident in this 
+drawing of the sensory epithelium from a frog’s internal ear. 
+The cylindrical hair cell is joined to adjacent supporting cells 
+by a junctional complex around its apex. The hair bundle, a 
+mechanically sensitive organelle, extends from the cell’s apical 
+surface. The bundle comprises some 60 stereocilia arranged 
+in stepped rows of varying length. At the bundle’s tall edge 
+stands the single kinocilium, an axonemal structure with a 
+bulbous swelling at its tip; in the mammalian cochlea, this 
+organelle degenerates around the time of birth. Deflection of 
+the hair bundle’s top to the right depolarizes the hair cell; move­
+ment in the opposite direction elicits hyperpolarization. The hair 
+cell is surrounded by supporting cells, whose apical surfaces 
+bear a stubble of microvilli. Afferent and efferent synapses con­
+tact the basolateral surface of the plasma membrane.
+B. This scanning electron micrograph of a hair cell’s apical sur­
+face reveals the hair bundle protruding approximately 8 μm into 
+the endolymph. (Image reproduced, with permission, from A.J. 
+Hudspeth.)
+Microvilli
+Cuticular
+plate
+Kinocilium
+Basal body
+Tight junction
+Belt
+desmosome
+Supporting
+cell
+Basal lamina
+Stereocilia
+Nucleus
+A
+Efferent
+nerve ending
+Afferent
+nerve ending
+B
+During its early development, every hair bundle 
+includes at its tall edge a single true cilium, the 
+kinocilium (Figure 26–5). Like other cilia, this structure 
+possesses at its core an axoneme, or array of nine paired 
+microtubules, and often an additional central pair of 
+microtubules. The kinocilium is not essential for mecha­
+noelectrical transduction, for in mammalian cochlear hair 
+cells, it degenerates around the time of birth.
+Hair Cells Transform Mechanical Energy Into 
+Neural Signals
+Deflection of the Hair Bundle Initiates 
+Mechanoelectrical Transduction
+Just as in vestibular organs (Chapter 27), mechani­
+cal deflection of the hair bundle is the stimulus that 
+excites hair cells of the cochlea. Stimuli elicit an elec­
+trical response, the receptor potential, by opening or 
+closing—a process termed “gating”—mechanically 
+sensitive ion channels. The hair cell’s response depends 
+on the direction and magnitude of the stimulus.
+In an unstimulated cell, 10% to 50% of the chan­
+nels involved in stimulus transduction are open. As a 
+result, the cell’s resting potential, which lies within a 
+range of approximately –70 to –30 mV, is determined in 
+part by the influx of cations through these channels. A 
+stimulus that displaces the bundle toward its tall edge 
+opens additional channels, thereby depolarizing the 
+cell (Figure 26–7). In contrast, a stimulus that displaces 
+the bundle toward its short edge shuts transduction 
+channels that are open at rest, thus hyperpolarizing 

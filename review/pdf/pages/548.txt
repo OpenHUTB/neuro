@@ -1,0 +1,103 @@
+Chapter 21 / The Constructive Nature of Visual Processing    503
+Dorsal
+pathway
+A  Visual processing
+Parietal
+cortex
+Inferotemporal 
+cortex
+Lateral 
+geniculate
+nucleus
+Pulvinar
+Thalamic nuclei:
+SC
+Ventral
+pathway
+Primary 
+visual 
+cortex
+Pretectum
+B  Pupillary reﬂex and accommodation
+Accommodation
+Pupillary 
+reﬂex
+Ciliary 
+ganglion
+ C  Eye movement (horizontal)
+PPRF
+Caudate 
+nucleus
+Posterior 
+parietal 
+cortex 
+Primary 
+visual 
+cortex
+Substantia 
+nigra
+LGN
+FEF
+Abducens
+nerve
+SC
+Abducens 
+nucleus 
+Accessory 
+oculomotor 
+nucleus
+Figure 21–6  Pathways for visual processing, pupillary reflex 
+and accommodation, and control of eye position.
+A. Visual processing. The eye sends information first to tha­
+lamic nuclei, including the lateral geniculate nucleus and pulvi­
+nar, and from there to cortical areas. Cortical projections go 
+forward from the primary visual cortex to areas in the parietal 
+lobe (the dorsal pathway, which is concerned with visually 
+guided movement) and areas in the temporal lobe (the ventral 
+pathway, which is concerned with object recognition). The pulvi­
+nar also serves as a relay between cortical areas to supplement 
+their direct connections. (Abbreviation: SC, superior colliculus).
+B. Pupillary reflex and accommodation. Light signals are relayed 
+through the midbrain pretectum, to preganglionic parasympa­
+thetic neurons in the accessory oculomotor (Edinger-Westphal) 
+nucleus, and out through the parasympathetic outflow of the 
+oculomotor nerve to the ciliary ganglion. Postganglionic neu­
+rons innervate the smooth muscle of the pupillary sphincter, as 
+well as the muscles controlling the lens.
+C. Eye movement. Information from the retina is sent to the 
+superior colliculus (SC) directly along the optic nerve and indi­
+rectly through the geniculostriate pathway to cortical areas 
+(primary visual cortex, posterior parietal cortex, and frontal eye 
+fields) that project back to the superior colliculus. The colliculus 
+projects to the pons (PPRF), which then sends control signals 
+to oculomotor nuclei, including the abducens nucleus, which 
+controls lateral movement of the eyes. (Abbreviations: FEF, 
+frontal eye field; LGN, lateral geniculate nucleus; PPRF, para­
+median pontine reticular formation.)
+anatomical criteria. The criteria included the size, 
+shape, and packing density of neurons in the cortical 
+layers and the thickness and density of myelin. The 
+functionally distinct cortical areas we have considered 
+heretofore correspond only loosely to Brodmann’s 
+classification. The primary visual cortex (V1) is identi­
+cal to Brodmann’s area 17. In the extrastriate cortex, 
+the secondary visual area (V2) corresponds to area 18. 
+Beyond that, however, area 19 contains several func­
+tionally distinct areas that generally cannot be defined 
+by anatomical criteria.
+The number of functionally discrete areas of 
+visual cortex varies between species. Macaque 
+monkeys have more than 30 areas. Although not 
+all visual areas in humans have yet been identified, 
+the number is likely to be at least as great as in the 
+macaque. If one includes oculomotor areas and pre­
+frontal areas contributing to visual memory, almost 
+half of the cerebral cortex is involved with vision. 
+Functional magnetic resonance imaging (fMRI) has 
+made it possible to establish homologies between 
+the visual areas of the macaque and human brains 
+(Figure 21–7). Based on pathway tracing studies in 
+monkeys, we now appreciate that these areas are 
+organized in functional streams (Figure 21–7B).
+The visual areas of cortex can be differentiated by 
+the functional properties of their neurons. Studies of 

@@ -1,0 +1,336 @@
+{
+ "unit_id": "ch06_pre",
+ "entries": [
+  {
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "zh": "功能性核磁共振成像",
+   "abbrev": [
+    "fMRI"
+   ],
+   "source_line": 2550
+  },
+  {
+   "en": "positron emission tomography (PET)",
+   "zh": "正电子发射断层成像",
+   "abbrev": [
+    "PET"
+   ],
+   "source_line": 5603
+  },
+  {
+   "en": "single-photon emission computed tomography (SPECT)",
+   "zh": "单光子发射计算机断层扫描",
+   "abbrev": [
+    "SPECT"
+   ],
+   "source_line": 6578
+  },
+  {
+   "en": "compound nerve action potential",
+   "zh": "复合神经动作电位",
+   "abbrev": [],
+   "source_line": 1376
+  },
+  {
+   "en": "Diagnostic and Statistical Manual of Mental Disorders",
+   "zh": "《精神疾病诊断和统计手册》",
+   "abbrev": [],
+   "source_line": 1797
+  },
+  {
+   "en": "Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5)",
+   "zh": "《精神疾病诊断和统计手册（第五版）》",
+   "abbrev": [
+    "DSM-5"
+   ],
+   "source_line": 1800
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "likely gene disrupting (LGD)",
+   "zh": "可能的基因破坏",
+   "abbrev": [
+    "LGD"
+   ],
+   "source_line": 3930
+  },
+  {
+   "en": "quantitative magnetic resonance imaging (qMRI)",
+   "zh": "定量磁共振成像",
+   "abbrev": [
+    "qMRI"
+   ],
+   "source_line": 5910
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "schizophrenia",
+   "zh": "精神分裂症",
+   "abbrev": [],
+   "source_line": 6448
+  },
+  {
+   "en": "action potential (AP)",
+   "zh": "动作电位",
+   "abbrev": [
+    "AP"
+   ],
+   "source_line": 163
+  },
+  {
+   "en": "% 研究心境（mood）和情绪（emotion）神经基础的科学 affective neuroscience",
+   "zh": "情感神经科学",
+   "abbrev": [],
+   "source_line": 243
+  },
+  {
+   "en": "autism spectrum disorder (ASD)",
+   "zh": "孤独症谱系障碍",
+   "abbrev": [
+    "ASD"
+   ],
+   "source_line": 639
+  },
+  {
+   "en": "compound action potentials",
+   "zh": "复合动作电位",
+   "abbrev": [],
+   "source_line": 1370
+  },
+  {
+   "en": "compound muscle action potential (CMAP)",
+   "zh": "复合肌肉动作电位",
+   "abbrev": [
+    "CMAP"
+   ],
+   "source_line": 1373
+  },
+  {
+   "en": "computed tomographic (CT)",
+   "zh": "计算机断层扫描",
+   "abbrev": [
+    "CT"
+   ],
+   "source_line": 1379
+  },
+  {
+   "en": "Fluorescent false neurotransmitter (FFN)",
+   "zh": "荧光假神经递质",
+   "abbrev": [
+    "FFN"
+   ],
+   "source_line": 2412
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "% high-function autism highfunctioning autism",
+   "zh": "高功能孤独症",
+   "abbrev": [],
+   "source_line": 3061
+  },
+  {
+   "en": "induced pluripotent stem (iPS)",
+   "zh": "诱导的多能性干细胞",
+   "abbrev": [
+    "iPS"
+   ],
+   "source_line": 3239
+  },
+  {
+   "en": "mitogen-activated/ERK kinase (MEK)",
+   "zh": "有丝分裂原活化/细胞外信号调节激酶",
+   "abbrev": [
+    "MEK"
+   ],
+   "source_line": 4439
+  },
+  {
+   "en": "motor unit potentials (MUP)",
+   "zh": "运动单位电位波",
+   "abbrev": [
+    "MUP"
+   ],
+   "source_line": 4514
+  },
+  {
+   "en": "neurotransmitter sodium symporter (NSS)",
+   "zh": "神经递质钠转运体",
+   "abbrev": [
+    "NSS"
+   ],
+   "source_line": 4692
+  },
+  {
+   "en": "rab-interacting molecules (RIMs)",
+   "zh": "Rab相互作用分子",
+   "abbrev": [
+    "RIMs"
+   ],
+   "source_line": 5913
+  },
+  {
+   "en": "the biology of the mind",
+   "zh": "心理生物学",
+   "abbrev": [],
+   "source_line": 7143
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "anaclitic depression",
+   "zh": "依附性抑郁症",
+   "abbrev": [],
+   "source_line": 403
+  },
+  {
+   "en": "autistic savant",
+   "zh": "孤独症学者",
+   "abbrev": [],
+   "source_line": 642
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "Dynactin subunit 1",
+   "zh": "动力肌动蛋白亚单位1",
+   "abbrev": [],
+   "source_line": 1951
+  },
+  {
+   "en": "dysdiadochokinesia",
+   "zh": "轮替运动障碍",
+   "abbrev": [],
+   "source_line": 1966
+  },
+  {
+   "en": "electroencephalogram (EEG)",
+   "zh": "脑电图",
+   "abbrev": [
+    "EEG"
+   ],
+   "source_line": 2054
+  },
+  {
+   "en": "electroneurogram",
+   "zh": "神经电图",
+   "abbrev": [],
+   "source_line": 2063
+  },
+  {
+   "en": "extracellular signal-regulated kinase",
+   "zh": "细胞外信号调节激酶",
+   "abbrev": [],
+   "source_line": 2276
+  },
+  {
+   "en": "fast motor unit",
+   "zh": "快运动单位",
+   "abbrev": [],
+   "source_line": 2332
+  },
+  {
+   "en": "forward dynamic",
+   "zh": "前向动力学",
+   "abbrev": [],
+   "source_line": 2461
+  },
+  {
+   "en": "functional connectivity",
+   "zh": "功能连接 functional electrical stimulation (FES) && 功能性电刺激",
+   "abbrev": [],
+   "source_line": 2547
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

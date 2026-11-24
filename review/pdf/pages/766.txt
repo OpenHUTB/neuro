@@ -1,0 +1,94 @@
+Chapter 30 / Principles of Sensorimotor Control    721
+precision when both are used at the same time. Experi­
+ments have shown that this process is often close to 
+optimal. Precision can also be improved by combining 
+prior knowledge with sensory inputs using the math­
+ematics of Bayesian inference (Box 30–2).
+Third, the motor command can also provide valu­
+able information. If both the current state of the body 
+and the descending motor command are known, the 
+next state of the body can be estimated. This estimate 
+can be derived from an internal model that represents 
+the causal relation between actions and their con­
+sequences. This is called a forward model because it 
+estimates future sensory inputs based on motor out­
+puts (Box 30–1). Thus, a forward model can be used to 
+anticipate how the motor system’s state will change as 
+the result of a motor command. A copy of a descend­
+ing motor command is passed into a forward model 
+that acts as a neural simulator of the musculoskeletal 
+system moving in the environment. This copy of the 
+motor command is known as an efference copy (or cor­
+ollary discharge). Forward and inverse models can be 
+better understood if we place the two in series. If the 
+structure and parameter values of each model are cor­
+rect, the output of the forward model (the predicted 
+behavior) will be the same as the input to the inverse 
+model (the desired behavior) (Figure 30–3).
+Using the motor command to estimate the state 
+of the body is advantageous as, unlike sensory infor­
+mation that is delayed, the motor command is avail­
+able before it acts on the musculoskeletal system and 
+therefore can be used to anticipate changes in the state. 
+However, this estimate will tend to drift over time if 
+the forward model is not perfectly accurate, and there­
+fore, sensory feedback is used to correct the state esti­
+mate, albeit with a delay.
+It may seem surprising that the motor command is 
+used in state estimation. In fact, the first demonstration 
+of a forward model used a motor system that relies on 
+only the motor command to estimate state, that is, the 
+position of the eye within the orbit. The concept of 
+motor prediction was first considered by Helmholtz 
+when trying to understand how we localize visual 
+objects. To calculate the location of an object relative to 
+the head, the central nervous system must know both 
+the retinal location of the object and the gaze direction 
+of the eye. Helmholtz’s ingenious suggestion was that 
+the brain, rather than sensing the gaze direction, pre­
+dicted it based on a copy of the motor command to the 
+eye muscles.
+Helmholtz used a simple experiment on himself to 
+demonstrate this. If you move your own eye without 
+using the eye muscles (cover one eye and gently press 
+with your finger on your open eye through the eyelid), 
+the retinal locations of visual objects change. Because 
+the motor command to the eye muscles is required to 
+update the estimate of the eye’s state, the predicted eye 
+position is not updated. However, because the retinal 
+image has changed, this leads to the false percept that 
+the world must have moved. A more dramatic exam­
+ple is that if the eye muscles are temporarily para­
+lyzed with curare, then trying to move the eyes leads 
+to a percept that the world is moving. This is because 
+Bayesian inference is a mathematical framework for 
+making estimates about the world based on uncertain 
+information. The fundamental idea is that probabilities 
+(between 0 and 1) can be used to represent the degree of 
+belief in different alternatives, such as the belief that the 
+chance of your rolling a six with fair dice is 1 in 6.
+The beauty of Bayesian inference is that by using 
+the rules of probability we can specify how beliefs 
+should be formed and updated based on our experience 
+and new information from sensory input. For example, 
+when playing tennis, we want to estimate where the ball 
+will land. Because vision does not provide perfect infor­
+mation about the ball’s position and velocity in flight, 
+there is uncertainty as to the landing location. However, 
+if we know the level of noise in our sensory system, then 
+the current sensory input can be used to compute the 
+likelihood (ie, probability) of the particular sensory input 
+for different potential landing locations.
+We can learn additional information from repeated 
+experience of the game: The position where the ball 
+lands is not equally probable over the court. For exam­
+ple, bounce locations are likely to be concentrated near 
+the boundary lines where it is most difficult to return the 
+ball. This distribution is termed the prior.
+The Bayes rule defines how to combine the prior 
+and likelihood to make an optimal estimate of the bounce 
+location. While the Bayesian approach was originally 
+developed in statistics, it now provides a unifying frame­
+work to understand how the brain deals with uncertainty 
+in the perceptual, motor, and cognitive domains.
+Box 30–2  Bayesian Inference

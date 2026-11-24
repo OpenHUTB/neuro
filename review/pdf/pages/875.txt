@@ -1,0 +1,76 @@
+830    Part V / Movement
+Figure 34–7  Some neurons in the supplementary motor 
+complex of monkeys encode a specific sequence of motor 
+acts.  (Adapted, with permission, from Tanji 2001. Copyright © 
+2001 by Annual Reviews.)
+A. A neuron discharges selectively during the waiting period 
+before the first movement of the memorized sequence push-
+turn-pull (left). When the sequence is push-pull-turn (right), the 
+cell remains relatively silent, even though the first movement in 
+both sequences is the same (push). Triangles at the top of each 
+raster plot indicate the start of the push movement.
+B. Records of a neuron whose activity increases selectively 
+during the interval between completion of one motor act, a 
+pull, and the initiation of another act, a push. The cell is not 
+active when a push is the first movement in the sequence or 
+when pull is followed by turn.
+A
+Push
+Turn
+Pull
+Push
+Turn
+Pull
+Pull
+Push
+Turn
+Pull
+Push
+Turn
+B
+1 s
+1 s
+potential, has its peak in the cortex centered in SMC. 
+Because it occurs well before movement, the readiness 
+potential has been widely interpreted as evidence that 
+neural activity in this region is involved in forming the 
+intention to move, not just in executing movement.
+Neurons in both SMA and pre-SMA discharge 
+before and during voluntary movements. Unlike M1 
+neurons, the activity of most SMA neurons is less 
+tightly coupled to particular actions of a body part 
+and appears instead to be associated with more com­
+plex, coordinated motor acts of the hand, arm, head, 
+or trunk. Compared to SMA neurons, pre-SMA neu­
+rons often begin to discharge much earlier in advance 
+of movement onset and are less tightly coupled to the 
+execution of movements.
+The SMC has been implicated in the so-called 
+executive control of behavior, such as operations 
+required to switch between different actions, plans, 
+and strategies. For example, in monkeys, some SMC 
+neurons discharge strongly when a subject is presented 
+with a cue instructing it to change movement targets 
+or to suppress a previously intended movement. The 
+SMC may therefore contain a system that can override 
+motor plans when they are no longer appropriate.
+The SMC has also been implicated in the organi­
+zation and execution of movement sequences. Some 
+SMC neurons discharge before the start of a particu­
+lar sequence of three movements but not before a dif­
+ferent sequence of the same three movements (Figure 
+34–7). Other neurons discharge only when a particular 
+movement occurs in a specific position in a sequence 
+or when a particular pair of consecutive movements 
+occurs regardless of their position in the sequence. 
+In contrast, some other SMC neurons discharge only 
+when the monkey makes the movement that occurs 
+in a particular ordinal position of a sequence (eg, only 
+the third) irrespective of its nature or how many move­
+ments remain to be executed in the sequence.
+These seemingly disparate functions may reflect a 
+more general role of the SMC in contextual control of vol­
+untary behavior. Contextual control involves selecting 
+and executing those actions deemed appropriate on the 
+basis of different combinations of internal and external 
+cues as well as withholding inappropriate actions in 

@@ -1,0 +1,64 @@
+1076    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+Figure 43–6  Dopamine- and glutamate-activated intracel­
+lular signaling pathways implicated in drug addiction.  
+NMDA-type glutamate receptors permit Ca2+ entry, which 
+binds calmodulin. The Ca2+/calmodulin complex activates two 
+types of Ca2+/calmodulin-dependent protein kinases, CaMKII 
+in the cytoplasm and CaMKIV in the cell nucleus. Certain 
+dopamine receptors activate a stimulatory G protein that in 
+turn activates adenylyl cyclase to produce cyclic adenosine 
+monophosphate (cAMP). The cAMP-dependent protein kinase 
+A (PKA) catalytic subunit can enter the nucleus. Once acti­
+vated in the nucleus, both PKA and CaMKIV phosphorylate 
+and thus activate cAMP response element binding protein 
+(CREB). CREB recruits CREB-binding protein (CBP) and many 
+other chromatin regulatory proteins and thereby activates the 
+RNA polymerase II–dependent transcription of many genes, 
+giving rise to proteins that can alter cellular function. Arc and 
+Homer are localized in synaptic regions; mitogen-activated 
+protein (MAP) kinases are protein kinases that control numer­
+ous cellular processes; Fos and ∆FosB are transcription fac­
+tors; and dynorphin is a type of endogenous opioid peptide. 
+These proteins are thought to contribute both to homeostatic 
+responses to excessive dopamine stimulation and to the mor­
+phological and functional changes in synapses associated with 
+memory formation. (Abbreviations: ATP, adenosine triphos­
+phate; NMDA, N-methyl-d-aspartate; POL 2, RNA polymerase 
+2; TBP, TATA binding protein.)
+P
+P
+POL2
+TBP
+CBP
+cAMP
+ATP
+CREB-1
+CRE
+Ca2+
+Ca2+/
+calmodulin
+Enhancement
+of active synaptic
+connections 
+Multiple
+substrates
+Homeostatic
+adaptations
+Adenylyl
+cyclase 
+TATA
+G
+PKA
+CaMKIV
+D1 dopamine
+receptor
+Nucleus
+Glutamate
+Dopamine
+Dynorphin, Arc, Homer,
+MAP kinases, c-Fos,
+∆FosB, + many others
+CaMKII
+NMDA-glutamate
+receptor
+CaMKIV

@@ -1,0 +1,112 @@
+Chapter 49 / Experience and the Refinement of Synaptic Connections     1229
+Visual-ﬁeld azimuth
+Site of
+plasticity
+0° 20°40°
+ITD in 
+frequency-
+speciﬁc 
+channels
+Auditory 
+space map
+Multimodal 
+space map
+0 µs
+50 µs
+100 µs
+20°40°60°
+20°40°60°
+60°
+50 µs
+100 µs
+150 µs
+0 µs
+0 µs
+50 µs
+100 µs
+Inferior colliculus
+Optic 
+tectum
+Central 
+nucleus
+External 
+nucleus
+A  Normal
+B  Animal wearing 
+ 
+prism goggles
+C  After auditory 
+ 
+remapping
+20° 
+prisms
+Superimposed 
+visual and 
+auditory maps
+Misaligned 
+visual and 
+auditory maps
+Realigned 
+visual and 
+auditory 
+maps
+Figure 49–17  The effect of prism experience on information 
+flow in the midbrain auditory localization pathway in the 
+barn owl. (Adapted from Knudsen 2002.)
+A. The auditory pathway in a normal owl. The interaural time 
+difference (ITD) is measured and mapped in frequency-specific 
+channels in the brain stem. This information ascends to the infe­
+rior colliculus, where a neural map of auditory space is created. 
+The map is conveyed to the optic tectum where it merges with 
+a map of visual space.
+B. After an owl is fitted with prism goggles, the visual and audi­
+tory space maps in the optic tectum become misaligned.
+C. After reorganization of auditory maps, the visual and auditory 
+maps are once again in alignment.
+and monkeys. As an example, the neural connections 
+in layer IVC of the visual cortex of the monkey are not 
+affected by monocular deprivation by the time the 
+animal is 2 months old. In contrast, connections in the 
+upper and lower layers continue to be influenced by 
+sensory experience (or lack of it) for almost the entire 
+first year after birth. Critical periods for other features 
+of the visual system, such as orientation tuning, occur 
+at different developmental stages (Figure 49–18A).
+The timing of critical periods also varies between 
+brain regions (Figure 49–18B). The adverse conse­
+quences of sensory deprivation for the primary sen­
+sory regions of the brain are generally fully realized 
+early in postnatal development. In contrast, social 
+experience can affect the intracortical connections 
+over a much longer period. These differences may 
+explain why certain types of learning are optimal 
+at particular stages of development. For example, 
+certain cognitive capacities—language, music, and 
+mathematics—usually must be acquired well before 
+puberty if they are to develop at all. In addition, 
+insults to the brain at specific early stages of postnatal 
+life may selectively affect the development of certain 
+perceptual abilities and behavior.
+Critical Periods Can Be Reopened 
+in Adulthood
+By definition, critical periods are limited in time. Nev­
+ertheless, they are less sharply defined than originally 
+thought. Extending or reopening critical periods in 
+adulthood could increase brain plasticity and make it 
+possible to facilitate recovery from strokes and other 
+insults that impair discrete regions of the nervous 
+system.
+Some of the first evidence for plasticity in the adult 
+cortex came from studies by Merzenich and colleagues 
+on the representation of the fingers of monkeys in 
+the somatosensory cortex. Recordings of neuronal 
+receptive fields in normal adult animals showed that 
+each digit is mapped in an orderly way on the corti­
+cal surface, with abrupt discontinuities between areas 
+responding to different digits (Figure 49–19A). Ampu­
+tation of a digit left the cortical representation of that 
+digit initially unresponsive, but after several months, 
+areas serving the neighboring digits filled in the gap 
+(Figure 49–19B). Much as happens in the visual cortex 
+following monocular deprivation, the somatosensory 
+map was readjusted so that the cortex could devote 

@@ -1,0 +1,105 @@
+Chapter 28 / Auditory Processing by the Central Nervous System    673
+primary sensory areas of the cortex. The slowing of 
+the phase-locking limit along the ascending auditory 
+pathway and accompanying transition from a tem­
+poral code to a rate code are necessary for auditory 
+information to be integrated in the cerebral cortex 
+with information from other sensory modalities that 
+are intrinsically slower.
+Primates Have Specialized Cortical Neurons That 
+Encode Pitch and Harmonics
+Pitch perception is crucial for perceiving speech and 
+music and for recognizing auditory objects in a com­
+plex acoustic environment. Pitch is the percept that 
+allows harmonically structured periodic sounds to be 
+perceived and ordered on a musical scale. Pitch carries 
+crucial linguistic information in tonal languages such 
+as Chinese and prosodic information in European 
+languages. We use pitch to identify a particular voice 
+from a noisy background in a cocktail party. When lis­
+tening to an orchestra, we hear the melody of the solo­
+ist over the background of accompanying instruments.
+An important phenomenon for understanding 
+pitch is the perception of “missing fundamental,” also 
+referred to as the residue pitch. When the harmonics 
+of a fundamental frequency are played together, the 
+pitch is perceived as the fundamental frequency even 
+if the fundamental frequency is missing. For example, 
+the harmonics of the fundamental frequency of 200 Hz 
+are at 400, 600, 800 Hz, and so on. Playing the frequen­
+cies 400, 600, and 800 Hz together will generate a pitch 
+perception of 200 Hz, even though a distinct frequency 
+component of 200 Hz is not physically present in the 
+sound. We encounter this phenomenon routinely when 
+we listen to music over speakers that are too small to 
+generate sounds at low frequencies.
+Many combinations of frequencies can give rise to 
+a common fundamental frequency or pitch, making it 
+a particularly valuable auditory cue. This is especially 
+useful when pitch conveys behaviorally important 
+information, as in the case of human speech or ani­
+mal vocalizations. Sounds propagated through the 
+environment can become spectrally degraded, losing 
+high or low frequencies. While such spectral filtering 
+distorts spectral information, the perception of the 
+missing fundamental is robust despite the loss of some 
+harmonic components.
+The ability to perceive pitch is not unique to 
+humans; birds, cats, and monkeys can also pick out 
+pitch. Monkeys are capable of spectral pitch discrimi­
+nation, melody recognition, and octave generalization, 
+each of which requires the perception of pitch. Mar­
+moset monkeys (Callithrix jacchus), a highly vocal New 
+World primate species whose hearing range is similar 
+to that of humans, exhibit human-like pitch percep­
+tion. Marmosets are able to discriminate a missing 
+fundamental in harmonic sounds with a precision 
+as small as one semitone for the periodicity above 
+440 Hz.
+Given that both humans and some animals 
+experience a pitch that generalizes across a vari­
+ety of sounds with the same periodicity (including 
+harmonic sounds with a missing fundamental), it is 
+reasonable to expect that some neurons extract pitch 
+from complex sounds. Xiaoqin Wang and his col­
+leagues discovered a decade ago that a small region 
+in the auditory cortex of marmoset monkeys contains 
+“pitch-selective neurons.” These neurons are tuned to 
+pure tones with a best frequency and respond to har­
+monic complexes with a fundamental frequency near 
+its best frequency even when the harmonics lay out­
+side the neuron’s excitatory-frequency response area 
+(Figure 28–13A).
+A pitch-selective neuron responds to pitch-evoking 
+sounds (eg, harmonic sounds, click trains) when the 
+pitch is near the neuron’s preferred best frequency. 
+Pitch-selective neurons increase their firing rates as 
+the behavioral salience of pitch increases and prefer 
+sounds with periodicity over aperiodic sounds. It is 
+important to note that the pitch-selective neurons in 
+marmoset monkeys, which extract and code for pitch 
+embedded in harmonic sounds (a highly nonlinear 
+computation), are distinctly different from neurons in 
+subcortical areas or A1 that merely “reflect” informa­
+tion on pitch in their firing patterns.
+The region containing the pitch-selective neurons 
+in marmoset monkeys is confined to the low-frequency 
+border of A1, the rostral auditory cortex (area R), and 
+lateral belt areas (Figure 28–13B). Human imaging 
+studies have identified a restricted region at the lateral 
+end of Heschl’s gyrus anterolateral to A1 that extracts 
+pitch of harmonic complex sounds and is sensitive to 
+changes in pitch salience. The location of this region 
+mirrors the location of the pitch center in marmoset 
+monkeys (Figure 28–13B).
+The core regions of auditory cortex in marmosets 
+also contain a class of harmonic template neurons 
+that respond weakly or not at all to pure tones or two-
+tone combinations but respond strongly to particular 
+combinations of multiple harmonics. The harmonic 
+template neurons show stronger responses to har­
+monic sounds than inharmonic sounds and selectiv­
+ity for particular harmonic structures. In contrast to 
+the pitch-selective neurons that are localized within 
+a small cortical region lateral to the low-frequency 
+border between A1 and R and have best frequencies 

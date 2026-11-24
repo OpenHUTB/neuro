@@ -1,0 +1,158 @@
+21
+The Constructive Nature of Visual Processing
+complex visual environments is an extraordinary com­
+putational achievement that artificial vision systems 
+have yet to duplicate. Vision is used not only for object 
+recognition but also for guiding our movements, and 
+these separate functions are mediated by at least two 
+parallel and interacting pathways.
+The existence of parallel pathways in the visual 
+system raises one of the central questions of cognition, 
+the binding problem: How are different types of infor­
+mation carried by discrete pathways brought together 
+into a coherent visual image?
+Visual Perception Is a Constructive Process
+Vision is often incorrectly compared to the operation of 
+a camera. A camera simply reproduces point-by-point 
+the light intensities in one plane of the visual field. 
+The visual system, in contrast, does something funda­
+mentally different. It interprets the scene and parses it 
+into distinct components, separating foreground from 
+background. The visual system is less accurate than a 
+camera at certain tasks, such as quantifying the abso­
+lute level of brightness or identifying spectral color. 
+However, it excels at tasks such as recognizing a charg­
+ing animal (or a speeding car) whether in bright sun­
+light or at dusk, in an open field or partly occluded by 
+trees (or other cars). And it does so rapidly to let the 
+viewer respond and, if necessary, escape.
+A potentially unifying insight reconciling the vis­
+ual system’s remarkable ability to grasp the bigger pic­
+ture with its inaccuracy regarding details of the input 
+is that vision is a biological process that has evolved 
+in step with our ecological needs. This insight helps 
+Visual Perception Is a Constructive Process
+Visual Processing Is Mediated by the Geniculostriate 
+Pathway
+Form, Color, Motion, and Depth Are Processed in Discrete 
+Areas of the Cerebral Cortex
+The Receptive Fields of Neurons at Successive Relays in the 
+Visual Pathway Provide Clues to How the Brain Analyzes 
+Visual Form
+The Visual Cortex Is Organized Into Columns of 
+Specialized Neurons
+Intrinsic Cortical Circuits Transform Neural Information
+Visual Information Is Represented by a Variety of Neural 
+Codes
+Highlights
+We are so familiar with seeing, that it takes a leap of imagi­
+nation to realize that there are problems to be solved. But 
+consider it. We are given tiny distorted upside-down images 
+in the eyes and we see separate solid objects in surround­
+ing space. From the patterns of stimulation on the retina we 
+perceive the world of objects and this is nothing short of a 
+miracle.
+—Richard L. Gregory, Eye and Brain, 1966
+M
+ost of our impressions  of the world and 
+our memories of it are based on sight. Yet the 
+mechanisms that underlie vision are not at all 
+obvious. How do we perceive form and movement? 
+How do we distinguish colors? Identifying objects in 
+
+Chapter 21 / The Constructive Nature of Visual Processing    497
+explain why the visual system is so efficient at extract­
+ing useful information such as the identities of objects 
+independent of lighting conditions, while giving less 
+importance to aspects like the exact nature of the ambi­
+ent light. Moreover, vision does so using previously 
+learned rules about the structure of the world. Some 
+of these rules appeared to have become wired into our 
+neural circuits over the course of evolution. Others are 
+more plastic and help the brain guess at the scene pre­
+sented to the eyes based on the individual’s past expe­
+rience. This complex, purposeful processing happens 
+at all levels of the visual system. It starts even at the 
+retina, which is specialized to pick out object bounda­
+ries rather than creating a point-by-point representa­
+tion of uniform surfaces.
+This constructive nature of visual perception has 
+only recently been fully appreciated. Earlier thinking 
+about sensory perception was greatly influenced by 
+the British empiricist philosophers, notably John Locke, 
+David Hume, and George Berkeley, who thought of per­
+ception as an atomistic process in which simple sensory 
+elements, such as color, shape, and brightness, were 
+assembled in an additive way, component by compo­
+nent. The modern view that perception is an active and 
+creative process that involves more than just the infor­
+mation provided to the retina has its roots in the phi­
+losophy of Immanuel Kant and was developed in detail 
+in the early 20th century by the German psychologists 
+Max Wertheimer, Kurt Koffka, and Wolfgang Köhler, 
+who founded the school of Gestalt psychology.
+The German term Gestalt means configuration or 
+form. The central idea of the Gestalt psychologists is 
+that what we see about a stimulus—the perceptual 
+interpretation we make of any visual object—depends 
+not just on the properties of the stimulus but also on 
+its context, on other features in the visual field. The 
+Gestalt psychologists argued that the visual system 
+processes sensory information about the shape, color, 
+distance, and movement of objects according to com­
+putational rules inherent in the system. The brain has a 
+way of looking at the world, a set of expectations that 
+derives in part from experience and in part from built-
+in neural wiring.
+Max Wertheimer wrote: “There are entities where 
+the behavior of the whole cannot be derived from its 
+individual elements nor from the way these elements 
+fit together; rather the opposite is true: the proper­
+ties of any of the parts are determined by the intrinsic 
+structural laws of the whole.” In the early part of the 
+20th century, the Gestalt psychologists worked out the 
+laws of perception that determine how we group ele­
+ments in the visual scene, including similarity, proxim­
+ity, and good continuation.
+We see a uniform six-by-six array of dots as either 
+rows or columns because of the visual system’s ten­
+dency to impose a pattern. If the dots in each row are 
+similar, we are more likely to see a pattern of alternat­
+ing rows (Figure 21–1A). If the dots in each column 
+are closer together than those in the rows, we are more 
+disposed to see a pattern of columns (Figure 21–1B). 
+The principle of good continuation is an important 
+basis for linking line elements into unified shapes 
+(Figure 21–1C). It is also seen in the phenomenon of 
+contour saliency, whereby smooth contours tend to 
+pop out from complex backgrounds (Figure 21–1D). 
+The Gestalt features that we are disposed to pick out 
+are also ones that characterize objects in natural scenes. 
+Statistical studies of natural scenes show that object 
+boundaries are likely to contain visual elements that 
+lie in close proximity, are continuous across intersec­
+tions, or form smooth contours. It is tempting to specu­
+late that the formal features of objects in natural scenes 
+created evolutionary pressure on our visual systems to 
+develop neural circuits that have made us sensitive to 
+those features.
+Separating the figure and background in a visual 
+scene is an important step in object recognition. At dif­
+ferent moments, the same elements in the visual field 
+can be organized into a recognizable figure or serve as 
+part of the background for other figures (Figure 21–2). 
+This process of segmentation relies not only on certain 
+geometric principles, but also on cognitive influences 
+such as attention and expectation. Thus, a priming 
+stimulus or an internal representation of object shape 
+can facilitate the association of visual elements into a 
+unified percept (Figure 21–3). This internal representa­
+tion can take many different forms reflecting the wide 
+range of time scales and mechanisms of neural encod­
+ing. It could consist of transient reverberating spiking 
+activity selective to a shape or a decision, lasting a frac­
+tion of a second, or the selective modulation of synap­
+tic weights during a particular context of a task or an 
+expected shape, or circuit changes that could comprise 
+a long-term memory.
+The brain analyzes a visual scene at three levels:

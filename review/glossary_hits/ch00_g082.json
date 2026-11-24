@@ -1,0 +1,340 @@
+{
+ "unit_id": "ch00_g082",
+ "entries": [
+  {
+   "en": "TWIK—Related K+ Channel 1 (TREK-1)",
+   "zh": "弱内向整流相关的钾离子通道 1",
+   "abbrev": [
+    "TREK-1"
+   ],
+   "source_line": 7458
+  },
+  {
+   "en": "type 5 metabotropic glutamate receptor (mGluR5)",
+   "zh": "代谢5型谷氨酸受体",
+   "abbrev": [
+    "mGluR5"
+   ],
+   "source_line": 7467
+  },
+  {
+   "en": "metabotropic glutamate receptor (mGluR)",
+   "zh": "代谢型谷氨酸受体",
+   "abbrev": [
+    "mGluR"
+   ],
+   "source_line": 4343
+  },
+  {
+   "en": "triplet repeat diseases",
+   "zh": "三核苷酸重复疾病",
+   "abbrev": [],
+   "source_line": 7397
+  },
+  {
+   "en": "Receptor tyrosine kinase",
+   "zh": "受体酪氨酸激酶",
+   "abbrev": [],
+   "source_line": 6000
+  },
+  {
+   "en": "trigeminal motor nucleus",
+   "zh": "三叉神经运动核",
+   "abbrev": [],
+   "source_line": 7388
+  },
+  {
+   "en": "tuberous sclerosis complex (TSC)",
+   "zh": "结节性硬化症",
+   "abbrev": [
+    "TSC"
+   ],
+   "source_line": 7436
+  },
+  {
+   "en": "tumor necrosis factor (TNF)",
+   "zh": "肿瘤坏死因子",
+   "abbrev": [
+    "TNF"
+   ],
+   "source_line": 7445
+  },
+  {
+   "en": "% 三突触回路 % 始于内嗅区皮质，轴突走向齿状回的颗粒细胞（称穿通回路），与其树突形成第一个突触联系； % 颗粒细胞的轴突形成苔状纤维，与海马CA3区锥体细胞的树突形成第二个突触联系； % CA3区锥体细胞发出的侧支与CAl区的锥体细胞形成第三个突触联系；CAl区锥体细胞的轴突再至内嗅区联系。 trisynaptic pathway",
+   "zh": "三突触通路",
+   "abbrev": [],
+   "source_line": 7407
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "muscle-specific trk-related receptor with a kringle domain(MuSK)",
+   "zh": "跨膜受体蛋白酪氨酸激酶",
+   "abbrev": [
+    "MuSK"
+   ],
+   "source_line": 4550
+  },
+  {
+   "en": "tyrosine kinase (Trk)",
+   "zh": "酪氨酸激酶",
+   "abbrev": [
+    "Trk"
+   ],
+   "source_line": 7400
+  },
+  {
+   "en": "tuberomammillary nucleus (TMN)",
+   "zh": "结节乳头核",
+   "abbrev": [
+    "TMN"
+   ],
+   "source_line": 7433
+  },
+  {
+   "en": "Two-pore-domain potassium channel (K2P)",
+   "zh": "双孔~K+通道",
+   "abbrev": [
+    "K2P"
+   ],
+   "source_line": 7464
+  },
+  {
+   "en": "cyclic nucleotide–gated channel",
+   "zh": "环核苷酸门控离子通道",
+   "abbrev": [],
+   "source_line": 1578
+  },
+  {
+   "en": "Ephrin type-B receptor 6 (EphB6)",
+   "zh": "酪氨酸蛋白激酶受体B6",
+   "abbrev": [
+    "EphB6"
+   ],
+   "source_line": 2156
+  },
+  {
+   "en": "guanylate kinase associated protein (GK-associated protein)",
+   "zh": "鸟苷酸激酶相关蛋白",
+   "abbrev": [],
+   "source_line": 2886
+  },
+  {
+   "en": "hyperpolarization-activated cyclic nucleotide-gated channel (HCN)",
+   "zh": "超极化激活环核苷酸门控阳离子通道",
+   "abbrev": [
+    "HCN"
+   ],
+   "source_line": 3169
+  },
+  {
+   "en": "Medial Nucleus of the Trapezoid Body (MNTB)",
+   "zh": "斜方体内侧核",
+   "abbrev": [
+    "MNTB"
+   ],
+   "source_line": 4229
+  },
+  {
+   "en": "trochlear nucleus",
+   "zh": "滑车神经核",
+   "abbrev": [],
+   "source_line": 7410
+  },
+  {
+   "en": "true-positive rate (TPR)",
+   "zh": "真阳性率",
+   "abbrev": [
+    "TPR"
+   ],
+   "source_line": 7427
+  },
+  {
+   "en": "tyrosine kinases (trk)",
+   "zh": "酪氨酸激酶",
+   "abbrev": [
+    "trk"
+   ],
+   "source_line": 7473
+  },
+  {
+   "en": "G protein–gated inward-rectifier K+ (GIRK)",
+   "zh": "G蛋白门控的内向整流钾",
+   "abbrev": [
+    "GIRK"
+   ],
+   "source_line": 2583
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "piezo type mechanosensitive ion channel component 1, Piezo1",
+   "zh": "压电型机械敏感离子通道组件1",
+   "abbrev": [],
+   "source_line": 5455
+  },
+  {
+   "en": "PTEN-induced putative kinase 1 (PINK1)",
+   "zh": "蛋白酪氨酸磷酸酶基因诱导假定激酶1",
+   "abbrev": [
+    "PINK1"
+   ],
+   "source_line": 5570
+  },
+  {
+   "en": "principal sensory trigeminal nucleus",
+   "zh": "三叉神经感觉主核",
+   "abbrev": [],
+   "source_line": 5736
+  },
+  {
+   "en": "Spinal trigeminal nucleus (STN)",
+   "zh": "三叉神经脊髓核",
+   "abbrev": [
+    "STN"
+   ],
+   "source_line": 6709
+  },
+  {
+   "en": "% 位于上橄榄核群的内侧，分散于斜方体纤维内，中继蜗神经核发出的次级听觉纤维。 trapezoid nuclei",
+   "zh": "斜方体核",
+   "abbrev": [],
+   "source_line": 7385
+  },
+  {
+   "en": "trigeminal nerve",
+   "zh": "三叉神经",
+   "abbrev": [],
+   "source_line": 7391
+  },
+  {
+   "en": "trochlear nerve (trochlear)",
+   "zh": "滑车神经",
+   "abbrev": [
+    "trochlear"
+   ],
+   "source_line": 7413
+  },
+  {
+   "en": "Tufted cell",
+   "zh": "簇状细胞",
+   "abbrev": [],
+   "source_line": 7442
+  },
+  {
+   "en": "% 耳蜗调谐曲线又叫频率-阈值曲线，是指刺激声频率与阈值间的函数关系曲线。 tuning curve",
+   "zh": "调谐曲线",
+   "abbrev": [],
+   "source_line": 7449
+  },
+  {
+   "en": "Turk-Browne",
+   "zh": "图尔克布朗",
+   "abbrev": [],
+   "source_line": 7452
+  },
+  {
+   "en": "turret region",
+   "zh": "炮塔区域",
+   "abbrev": [],
+   "source_line": 7455
+  },
+  {
+   "en": "Ventral Nucleus of the Trapezoid Body(MNTB)",
+   "zh": "斜方体腹侧核",
+   "abbrev": [
+    "MNTB"
+   ],
+   "source_line": 7579
+  },
+  {
+   "en": "% 结膜细胞？ % https://mp.weixin.qq.com/s?__biz=MzI2ODcxMzIzMg==&mid=2247493433&idx=1&sn=474b194be6c318343874056a203c05e0&chksm=eae9cb46dd9e4250fb6d2ae524a50bdc28d9601352a5f16e21d03ae5a1996d6da4b3af9f1412&scene=27 conjunctive cell",
+   "zh": "联合细胞",
+   "abbrev": [],
+   "source_line": 1425
+  },
+  {
+   "en": "fibroblast growth factor (FGF)",
+   "zh": "成纤维细胞生长因子",
+   "abbrev": [
+    "FGF"
+   ],
+   "source_line": 2363
+  },
+  {
+   "en": "granule cell",
+   "zh": "颗粒细胞",
+   "abbrev": [],
+   "source_line": 2828
+  },
+  {
+   "en": "guanylate kinase (GK)",
+   "zh": "鸟苷酸激酶",
+   "abbrev": [
+    "GK"
+   ],
+   "source_line": 2883
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

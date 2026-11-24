@@ -1,0 +1,66 @@
+48
+Formation and Elimination of Synapses
+the generation and differentiation of neurons and glia, 
+and the growth and guidance of axons. One additional 
+step must occur before the brain becomes functional: 
+the formation of synapses. Only when synapses are 
+formed and functional can the brain go about the busi­
+ness of processing information.
+Three key processes drive synapse formation. 
+First, axons make choices among many potential post­
+synaptic partners. By forming synaptic connections 
+only on particular target cells, neurons assemble func­
+tional circuits that can process information. In many 
+cases, synapses are even formed at specific sites on the 
+postsynaptic cell; some types of axons form synapses 
+on dendrites, others on cell bodies, and yet others on 
+axons or nerve terminals. Although cellular and sub­
+cellular specificity are evident throughout the brain, 
+the general features of synapse formation can be illus­
+trated with a few well-studied examples.
+Second, after cell–cell contacts have formed, the 
+portion of the axon that contacts the target cell dif­
+ferentiates into a presynaptic nerve terminal, and the 
+domain of the target cell contacted by the axon dif­
+ferentiates into a specialized postsynaptic apparatus. 
+Precise coordination of pre- and postsynaptic differ­
+entiation depends on interactions between the axon 
+and its target cell. Much of what we know about these 
+interactions comes from studies of the neuromuscu­
+lar junction, the synapse between motor neurons and 
+skeletal muscle fibers. The simplicity of this synapse 
+made it a favorable system to probe the structural and 
+electrophysiological principles of chemical synapses 
+(Chapter 12), and this simplicity has also helped in 
+the analysis of developing synapses. We will use the 
+neuromuscular synapse to illustrate key features of 
+Neurons Recognize Specific Synaptic Targets
+Recognition Molecules Promote Selective Synapse 
+Formation in the Visual System
+Sensory Receptors Promote Targeting of Olfactory Neurons
+Different Synaptic Inputs Are Directed to Discrete 
+Domains of the Postsynaptic Cell
+Neural Activity Sharpens Synaptic Specificity
+Principles of Synaptic Differentiation Are Revealed at the 
+Neuromuscular Junction
+Differentiation of Motor Nerve Terminals Is Organized 
+by Muscle Fibers
+Differentiation of the Postsynaptic Muscle Membrane Is 
+Organized by the Motor Nerve
+The Nerve Regulates Transcription of Acetylcholine 
+Receptor Genes
+The Neuromuscular Junction Matures in a Series of Steps
+Central Synapses and Neuromuscular Junctions 
+Develop in Similar Ways
+Neurotransmitter Receptors Become Localized 
+at Central Synapses
+Synaptic Organizing Molecules Pattern Central 
+Nerve Terminals
+Some Synapses Are Eliminated After Birth
+Glial Cells Regulate Both Formation and 
+Elimination of Synapses
+Highlights
+S
+o far, we have examined three stages  in the 
+development of the mammalian nervous system: 
+the formation and patterning of the neural tube, 

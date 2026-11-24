@@ -1,0 +1,99 @@
+Chapter 27 / The Vestibular System    649
+  3.  Receptor cells are polarized to detect the direc­
+tion of motion. Three semicircular canals in each 
+inner ear detect rotational motion and work in 
+bilateral synergistic pairs through convergent 
+commissural pathways in the vestibular nuclei. 
+Two otolith organs in each ear detect linear trans­
+lations and tilts relative to gravity.
+  4.  Vestibular nuclei neurons receive converging 
+multisensory and motor signals from visual, pro­
+prioceptive, cerebellar, and cortical sources. The 
+multisensory integration allows for discrimina­
+tion between active and passive body motion, as 
+well as appropriate motor responses for reactive 
+or volitional behavior.
+  5.  Projections from the vestibular nuclei to the oculo­
+motor system allow eye muscles to compensate for 
+head movement through the vestibulo-ocular reflex 
+to hold the image of the external world motionless 
+on the retina. Cortical projections to the vestibular 
+and oculomotor nuclei allow volitional eye move­
+ments to be separated from reflex eye movements 
+but work through a final common pathway. Motor 
+learning through vestibulocerebellar networks 
+provides compensatory changes in eye movement 
+responses to changing visual conditions through 
+the use of spectacles, disease, or aging.
+  6.  Projections from the vestibular nuclei to motor 
+areas and the spinal cord facilitate postural sta­
+bility. Gaze stability coordinates eye and neck 
+movements through the medial vestibulospinal 
+pathway. Postural control is exerted through the 
+lateral vestibulospinal pathway.
+  7.  Projections from the vestibular nuclei to the ros­
+tral and caudal medulla nuclei are involved in 
+regulation of blood pressure, heart rate, respira­
+tion, bone remodeling, and homeostasis.
+  8.  Projections from the vestibular nuclei to thala­
+mus and cortex ensure spatial orientation and 
+influence spatial perception more generally.
+  9.  Vestibular signals processed in the hippocampal 
+regions are crucial for spatial location and navi­
+gation functions.
+10.  Vestibular signals are combined with visual sig­
+nals in several cortical regions through Bayesian 
+cue integration to provide motion perception.
+11.  Disease or trauma to the vestibular system can 
+produce nausea, vertigo, dizziness, balance dis­
+orders, visual instability, and spatial confusion.
+12.  We are only beginning to appreciate the role of 
+the vestibular system in cognition. However, it 
+is clear that vestibular signals contribute to our 
+perception of self, conception of body presence, 
+and memory.
+13.  New approaches in computation and theory 
+promise to provide the lapidary keys needed to 
+unlock our understanding of how vestibular sig­
+nals contribute to the essence of brain function.
+ J. David Dickman 
+ Dora Angelaki 
+Selected Reading
+Baloh RW, Honrubia V. 1990. Clinical Neurology of the Vestibular 
+System, 2nd ed. Philadelphia: FA Davis.
+Beitz AJ, Anderson JH. 2000. Neurochemistry of the Vestibular 
+System. Boca Raton, FL: CRC Press.
+Goldberg JM, Wilson VJ, Cullen KE, et al. 2012. The Vestibular 
+System: A Sixth Sense. New York: Oxford Univ. Press.
+Leigh RJ, Zee DS. 2015. The Neurology of Eye Movements, 
+5th ed. New York: Oxford Univ. Press.
+References
+Angelaki DE, Cullen KE. 2008. Vestibular system: the 
+many facets of a multimodal sense. Ann Rev Neurosci 
+31:125–150.
+Angelaki DE, Shaikh AG, Green AM, Dickman JD. 2004. 
+Neurons compute internal models of the physical laws of 
+motion. Nature 430:560–564.
+Brandt T, Dieterich M. 1999. The vestibular cortex. Its 
+locations, functions, and disorders. Ann N Y Acad Sci 
+871:293–312.
+Clark BJ, Taube JS. 2012. Vestibular and attractor network 
+basis of the head direction cell signal in subcortical cir­
+cuits. Front Neural Circuits 6:1–12.
+Crèmer PD, Halmagyi GM, Aw ST, et al. 1998. Semicircular 
+canal plane head impulses detect absent function of indi­
+vidual semicircular canals. Brain 121:699–716.
+Cullen KE, Roy JE. 2004. Signal processing in the vestibular 
+system during active versus passive head movements. 
+J Neurophys 91:1919–1933.
+Curthoys IS, Halmagyi GM. 1992. Behavioral and neural cor­
+relates of vestibular compensation. Behav Clin Neurol 
+1:345–372.
+Dickman JD, Angelaki DE. 2002. Vestibular convergence 
+patterns in vestibular nuclei neurons of alert primates. 
+J Neurophys 88:3518–3533.
+Dieterich M, Brandt T. 1995. Vestibulo-ocular reflex. Curr 
+Opin Neurol 8:83–88.
+Distler C, Mustari MJ, Hoffmann KP. 2002. Cortical projec­
+tions to the nucleus of the optic tract and dorsal termi­
+nal nucleus and to the dorsolateral pontine nucleus in 

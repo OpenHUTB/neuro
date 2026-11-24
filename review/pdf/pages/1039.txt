@@ -1,0 +1,103 @@
+994    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+palate, constriction of pharyngeal muscles (to expel the 
+offending stimulus), and closure of the airway. Loss of 
+the gag reflex on one side of the throat indicates injury 
+to the medulla or to cranial nerve X on that side (cra­
+nial nerve IX has such a small territory of sensory and 
+motor innervations in the pharynx that transection of 
+this nerve does not cause a noticeable deficit).
+Pattern Generators Coordinate More Complex 
+Stereotypic Behaviors
+As Darwin proposed, pools of pattern generator neu­
+rons in the reticular formation adjacent to the facial 
+nucleus control facial emotional expression through 
+stereotypic patterns of contraction of facial muscles 
+simultaneously on the two sides of the face. Pattern 
+generator neurons on each side of the brain stem pro­
+ject to the facial motor neurons on both sides of the 
+brain, so that spontaneous facial expressions are virtu­
+ally always symmetric. Even patients who have had 
+major strokes in the cerebral hemispheres and cannot 
+voluntarily move the contralateral orofacial muscles 
+still tend to smile symmetrically when they hear a joke 
+and can raise their eyebrows symmetrically, both of 
+which are initiated by facial pattern generators.
+Similarly, orofacial movements involved in eat­
+ing are produced by pattern generator neurons in the 
+reticular formation near the cranial motor nuclei that 
+mediate the behaviors. Licking movements are organ­
+ized in the reticular formation near the hypoglos­
+sal nucleus, chewing movements near the trigeminal 
+motor nucleus, sucking movements near the facial and 
+ambiguus nuclei, and swallowing near the nucleus 
+ambiguus. Not surprisingly, neurons in these reticu­
+lar areas are closely interconnected with each other 
+and receive inputs from the part of the nucleus of 
+the solitary tract concerned with taste and from the 
+part of the spinal trigeminal nucleus concerned with 
+tongue and oral sensation, as well as from neurons in 
+the adjacent reticular formation that respond to more 
+complex combinations of taste, texture, and tempera­
+ture of food. As a result, even a decerebrate rat is able 
+to make appropriate choices of which foods to swal­
+low and which to reject.
+Vomiting is another example of a coordinated 
+response mediated by pattern generator neurons. 
+Toxic substances in the blood stream can be detected 
+by nerve cells in the area postrema, a small region 
+adjacent to the nucleus of the solitary tract along the 
+floor of the fourth ventricle. Unlike most of the brain, 
+which is protected by a blood–brain barrier, the area 
+postrema contains fenestrated capillaries that allow its 
+neurons to sample the contents of the blood stream. 
+These neurons, when they detect a toxin, activate a 
+pool of neurons in the ventrolateral medulla that con­
+trol a pattern of responses that clears the digestive tract 
+of any poisonous substances. These responses include 
+reversal of peristalsis in the stomach and esophagus, 
+increased abdominal muscle contraction, and activa­
+tion of the same motor patterns used in the gag reflex 
+to clear the oropharynx of unwanted material.
+A variety of responses organized by the brain stem 
+require coordination of cranial motor patterns with 
+autonomic and sometimes endocrine responses. A 
+good example is the baroreceptor reflex, which ensures 
+an adequate blood flow to the brain (Chapter 41). 
+The nucleus of the solitary tract receives information 
+about stretch of the aortic arch through the vagus (X) 
+nerve and stretch of the carotid sinus through the glos­
+sopharyngeal (IX) nerve. This information is relayed 
+to neurons in the ventrolateral medulla that produce a 
+coordinated response that protects the brain against a 
+fall in blood pressure.
+Reduced stretch of the aortic arch and carotid 
+sinus reduces drive to the parasympathetic pregangli­
+onic cardiac-vagal neurons in the nucleus ambiguus, 
+resulting in reduced vagal tone and increased heart 
+rate. Simultaneously, increased firing of neurons in 
+the rostral ventrolateral medulla drives sympathetic 
+preganglionic vasoconstrictor and cardioaccelerator 
+neurons. This combination of increased cardiac output 
+and increased vascular resistance elevates blood pres­
+sure. Meanwhile, other neurons in the ventrolateral 
+medulla increase the firing of hypothalamic neurons 
+that secrete vasopressin from their terminals in the 
+posterior pituitary gland. Vasopressin also has a direct 
+vasoconstrictor effect, and it maintains blood volume 
+by reducing water excretion through the kidney.
+Control of Breathing Provides an Example of 
+How Pattern Generators Are Integrated Into More 
+Complex Behaviors
+One of the most important functions of the brain stem 
+is control of breathing. The brain stem automatically 
+generates breathing movements beginning in utero at 
+11 to 13 weeks of gestation in humans, and continues 
+nonstop from birth until death. This behavior does not 
+require any conscious effort, and in fact, it is rare for us 
+to even think about the need to breathe. The primary 
+purpose of breathing is to ventilate the lungs to con­
+trol blood levels of oxygen, carbon dioxide, and hydro­
+gen ions (pH). (These are often measured together 
+clinically and referred to as “blood gases.”) Breathing 
+movements involve contraction of the diaphragm, acti­
+vated by the phrenic nerve. The diaphragm is assisted 

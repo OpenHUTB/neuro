@@ -1,0 +1,120 @@
+Chapter 16 / Neurotransmitters    369
+Figure 16–2  Hormone and neuropeptide precursors are 
+processed differentially: The opioid family of neuropep­
+tides. The opioid neuropeptides are derived from larger 
+precursor molecules that require multiple rounds of protease-
+mediated cleavage. These precursors are processed differ­
+entially to yield their specific peptide products. Transport of 
+these precursors through the membrane of the endoplasmic 
+reticulum is initiated by a hydrophobic signal sequence. 
+Internal cleavages often occur at basic residues within the 
+polypeptide. Moreover, these precursors have key cysteine 
+residues and sugar moieties that play roles in their processing 
+and function. Generally, the first iteration of processing begins 
+with the newly synthesized polyprotein precursor (known as 
+the pre-propeptide form). Cleavage of an amino-terminal sig­
+nal sequence generates a smaller molecule, the propeptide. 
+Three major opioid peptide precursor proteins are encoded 
+by three genes: proopiomelanocortin (POMC), proenkephalin 
+(PENK), and prodynorphin (PDYN) (not shown). Differential 
+processing of the three resultant pre-propeptides gives rise 
+to the major opioid peptides—endorphins, enkephalins, and 
+dynorphins.
+A. The POMC precursor is processed differently in different 
+lobes of the pituitary gland, resulting in α-melanocyte-stimulating 
+hormone (`-MSH) and f-MSH, corticotropin-like intermediate 
+lobe peptide (CLIP), and β-lipotropin (a-LPH). β-LPH is cleaved 
+to yield f-LPH and β-endorphin (a-END), which themselves yield 
+β-melanocyte-stimulating hormone (a-MSH) and α-endorphin 
+(`-END), respectively. The endoproteolytic cleavages within 
+adrenocorticotropic hormone (ACTH) and β-LPH take place in the 
+intermediate lobe but not the anterior lobe.
+B. Similar principles are evident in the processing of the 
+enkephalin precursor, which gives rise to six Met-enkephalin 
+peptides and one Leu-enkephalin peptide.
+C. The dynorphin precursor is cleaved into at least three 
+peptides that are related to Leu-enkephalin since the amino-
+terminal sequences of all three peptides contain the sequence 
+of Leu-enkephalin.
+B  Pre-proenkephalin A
+Dynorphin A Dynorphin B
+C  Pre-prodynorphin
+γ-MSH
+γ-LPH
+β-END
+α-MSH
+CLIP
+γ-MSH
+γ-MSH
+γ-LPH
+β-END
+α-MSH
+CLIP
+γ-LPH
+β-END
+α-MSH
+CLIP
+γ-LPH
+β-END
+β-MSH
+α-END
+α-MSH
+CLIP
+A  Pre-proopiomelanocortin
+Proopiomelanocortin (POMC)
+β-lipoprotein (β-LPH)
+Pre-propeptide
+Pre-propeptide
+Pre-propeptide
+Active peptides
+Proenkephalin A
+Propeptide
+Active peptides
+Propeptide
+Active peptides
+Active peptides
+Active peptides
+γ-lipotropin
+β-endorphin
+α-endorphin
+Leu-enkephalin
+Met-enkephalin
+Met-enkephalin
+Neoendorphin
+Met-enkephalin
+Signal peptide
+Signal peptide
+Signal peptide
+β-melanocyte stimulating 
+hormone
+α-melanocyte 
+stimulating 
+hormone
+γ-melanocyte 
+stimulating 
+hormone
+ACTH
+M M
+M
+M
+M
+M
+L
+M M
+M
+M
+M
+M
+L
+M M
+M
+M
+M
+M
+L
+N
+DynA
+DynB
+N
+DynA
+DynB

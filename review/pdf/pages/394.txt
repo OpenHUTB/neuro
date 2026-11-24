@@ -1,0 +1,107 @@
+Chapter 15 / Transmitter Release    349
+Figure 15–13  (Opposite) Synaptotagmin mediates Ca2+-
+dependent transmitter release by forming a protein com­
+plex that favors vesicle fusion.
+A. Fast Ca2+-triggered transmitter release is absent in mutant 
+mice lacking synaptotagmin-1. Recordings show excitatory 
+postsynaptic currents evoked in vitro by stimulation of cul­
+tured hippocampal neurons from wild-type mice and from 
+mutant mice in which synaptotagmin-1 has been deleted by 
+homologous recombination (1). Neurons from wild-type mice 
+show large, fast excitatory postsynaptic currents evoked by 
+presynaptic action potentials, reflecting the fact that synaptic 
+transmission is dominated by the rapid synchronous release 
+of transmitter from a large number of synaptic vesicles. In 
+the bottom trace (2), where the synaptic current is shown at 
+a highly expanded scale, one can see that a small, prolonged 
+phase of asynchronous release of transmitter follows the fast 
+phase of synchronous release. During this slow phase, there 
+is a prolonged increase in frequency of individual quantal 
+responses. In neurons from a mutant mouse, a presynaptic 
+action potential triggers only the slow asynchronous phase 
+of release; the rapid synchronous phase has been abolished. 
+(Reproduced, with permission, from Geppert et al., 1994).
+B. The X-ray crystal structure synaptotagmin. B1. A ribbon dia­
+gram shows that the C2A domain binds three Ca2+ ions and the 
+C2B domain two Ca2+ ions. The blue arrows show β-strands. 
+There are two short α-helixes (orange) at the C-terminus of the 
+C2B domain. The structures of the other regions of synaptotag­
+min have not yet been determined and are drawn here for illustra­
+tive purposes. The membrane and structures are drawn to scale. 
+(Adapted, with permission, from Fernandez et al., 2001). B2. The 
+X-ray crystal structure of synaptotagmin (light blue) bound to 
+the SNARE complex (synaptobrevin, syntaxin and SNAP-25) and 
+complexin. The transmembrane domain of synaptotagmin is not 
+shown. (Adapted, with permission, from Zhou et al, 2017.)
+C. Zippering of the synaptotagmin-complexin-SNARE complex 
+mediates vesicle fusion. Top, in the absence of Ca2+, the α-helixes 
+of the SNARE complex and complexin, with the bound synap­
+totagmin, are only partially zippered. Middle, binding of Ca2+ to the 
+C2A and C2B domains of synaptotagmin allows them to interact 
+with the plasma membrane, applying force to bring the vesicle 
+and plasma membranes closer together. Bottom, synaptotagmin-
+mediated proximity and the final zippering of the complexin-
+SNARE-synaptotagmin complex triggers membrane fusion. 
+(Adapted, with permission, from Zhou et al., 2017.)
+exocytosis at the active zone. Other types of exocytosis, 
+such as that which occurs in the adrenal medulla, do not 
+require a specialized domain of the plasma membrane. 
+The active zone is thought to coordinate and regulate the 
+docking and priming of synaptic vesicles to enable 
+the speed and tight regulation of release. This is accom­
+plished through a conserved set of proteins that form 
+one large macromolecular structure at active zones.
+An exquisitely detailed view of the active zone at 
+the frog neuromuscular junction was obtained by Jack 
+MacMahan using a powerful ultrastructural technique 
+called electron microscopic tomography. This tech­
+nique has shown how synaptic vesicles are tethered to 
+the membrane by a series of distinctive structural enti­
+ties, termed ribs and beams, that attach to defined sites 
+on the vesicles and to particles (pegs) in the presynaptic 
+membrane that may correspond to voltage-gated Ca2+ 
+channels (Figure 15–14).
+A key goal in understanding how the various 
+synaptic vesicle and active zone proteins are coordi­
+nated during exocytosis is to match up the various 
+proteins that have been identified with elements of 
+this electron microscopic structure. Several cytoplas­
+mic proteins have been identified that are thought 
+to be components of a structural matrix at the active 
+zone. These include three large cytoplasmic multid­
+omain proteins, Munc13 (not related to the Munc18 
+protein discussed earlier), RIM, and RIM-binding 
+proteins (RIM-BPs), which form a tight complex with 
+each other and may comprise part of the ribs and 
+beams. The binding of synaptic vesicles to RIM and 
+Munc13 is essential for priming the vesicles for exo­
+cytosis. Phosphorylation of RIM by cAMP-dependent 
+protein kinase is implicated in the enhancement of 
+transmitter release associated with certain forms of 
+long-term synaptic plasticity that may contribute to 
+learning and memory. As we will see later, regula­
+tion of Munc13 by second messengers is involved in 
+shorter-term forms of synaptic plasticity.
+RIM binds the synaptic vesicle proteins Rab3 and 
+Rab27, members of the family of low-molecular-weight 
+guanosine triphosphatases (GTPases). Rab3 and Rab27 
+proteins transiently associate with synaptic vesicles as 
+a GTP-bound Rab3 complex (Figure 15–11B). The bind­
+ing of RIM to Rab3 or Rab27 is thought to tether synap­
+tic vesicles to the active zone during the vesicle cycle 
+prior to SNARE-complex assembly. Moreover, RIM 
+and RIM-BP together mediate the recruitment of Ca2+ 
+channels to the active zone, allowing tight coupling of 
+Ca2+ influx to vesicle release. This general machinery is 
+conserved through evolution and is present in inverte­
+brates, although with modifications.
+At the Drosophila neuromuscular junction, Sigrist 
+and colleagues identified another protein, Bruchpilot, 
+as a major component of the electron-dense active zone 
+“T-bar” structure; Bruchpilot is associated with the fly 
+homolog of RIM-binding protein, which also serves 
+to recruit Ca2+ channels to active zones in Drosophila. 
+As coordinators of both presynaptic Ca2+ channels and 
+synaptic vesicles, these proteins act as essential regula­
+tors of presynaptic release in the fly. In Caenorhabditis 
+elegans, RIM plays a central role for the same processes.

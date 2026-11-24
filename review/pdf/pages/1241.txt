@@ -1,0 +1,105 @@
+1196    Part VII / Development and the Emergence of Behavior
+adaptor proteins Dok-7, Crk, and CrkL; and strength­
+ening of an interaction between a cytoplasmic protein 
+rapsyn and the ACh receptors. Rapsyn may be the final 
+element in the sequence: It binds directly to the ACh 
+receptors and can induce their aggregation in vitro. 
+In mice lacking rapsyn, muscles form normally and 
+ACh receptors accumulate in normal numbers but fail 
+to aggregate at the synaptic sites on the membrane. 
+Accordingly, muscles of mutant mice lacking Dok7 or 
+rapsyn resemble those lacking MuSK or LRP4: They 
+synthesize ACh receptors but do not have ACh recep­
+tor clusters.
+Thus, an extracellular protein (agrin), transmem­
+brane proteins (MuSK and LRP4), adaptor proteins 
+(Dok-7, Crk, and CrkL), and a cytoskeletal protein 
+(rapsyn) form a chain that links commands from the 
+motor axon to ACh receptor clustering in the muscle 
+membrane.
+Nevertheless, postsynaptic differentiation can 
+occur in the absence of agrin signaling. This capacity 
+was apparent in early studies on cultured muscle (see 
+Figure 48–9) and is also seen in vivo: ACh receptor clus­
+ters form initially but then disperse in agrin mutants 
+(Figure 48–12C). Clustering also occurs in muscles that 
+lack innervation entirely. Thus, the signaling pathway 
+that initiates postsynaptic differentiation can be acti­
+vated without agrin, but agrin is required to maintain 
+clustering of ACh receptors.
+The role of agrin is perhaps best understood in 
+terms of the requirement that pre- and postsynap­
+tic specializations be perfectly aligned. ACh recep­
+tor aggregates persist in uninnervated muscles but 
+disappear in agrin mutant muscles, suggesting that 
+axons sculpt the postsynaptic membrane through 
+the combined action of agrin and a dispersal factor. 
+One major dispersal factor is ACh itself; clustering 
+persists in mutants that lack both agrin and ACh 
+(Figure 48–12C). Thus, agrin may render ACh recep­
+tors immune to the declustering effects of ACh. 
+Through a combination of positive and negative fac­
+tors, the motor neuron ensures that the patches of 
+postsynaptic membrane contacted by axon branches 
+are rich in ACh receptors.
+The Nerve Regulates Transcription of 
+Acetylcholine Receptor Genes
+Along with redistribution of ACh receptors in the 
+plane of the membrane, the motor nerve orchestrates 
+the transcriptional program responsible for expres­
+sion of ACh receptor genes in muscle. To understand 
+this aspect of transcriptional control, it is important to 
+appreciate the geometry of the muscle.
+Individual muscle fibers are often more than a 
+centimeter long and contain hundreds of nuclei along 
+their length. Most nuclei are far from the synapse, but 
+a few are clustered beneath the synaptic membrane, so 
+that their transcribed and translated products do not 
+have far to go to reach the synapse. In newly formed 
+myotubes, most nuclei express genes encoding ACh 
+receptor subunits. In adult muscles, however, only 
+synaptic nuclei express ACh receptor genes; nonsyn­
+aptic nuclei do not. Two processes contribute to this 
+transformation.
+First, as synapses begin to form, expression of the 
+ACh receptor subunit genes is increased in synaptic 
+nuclei (Figure 48–13). Signals acting through MuSK 
+are needed for this specialization. Second, around 
+the time of birth, ACh receptor gene expression shuts 
+down in nonsynaptic nuclei. This change reflects a 
+repressive effect of the nerve, as originally shown by 
+studies of denervated muscle. When muscle fibers are 
+denervated, as happens when the motor nerve is dam­
+aged, the density of ACh receptors in the postsynaptic 
+membrane increases markedly, a phenomenon termed 
+denervation supersensitivity.
+This repressive effect of the nerve is mediated by 
+electrical activation of the muscle. Under normal con­
+ditions, the nerve keeps the muscle electrically active, 
+and fewer ACh receptors are synthesized in active 
+muscle than in inactive muscle. Indeed, direct stimu­
+lation of denervated muscle through implanted elec­
+trodes decreases ACh receptor expression, preventing 
+or reversing the effect of denervation (Figure 48–13B). 
+Conversely, when nerve activity is blocked by applica­
+tion of a local anesthetic, the number of ACh receptors 
+throughout the muscle fiber increases, even though the 
+synapse is intact.
+In essence, then, the nerve uses ACh to repress 
+expression of ACh receptor genes extrasynaptically. 
+Current that passes through the channel of the receptor 
+leads to an action potential that propagates along the 
+entire muscle fiber. This depolarization opens voltage-
+dependent Ca2+ channels, leading to an influx of Ca2+, 
+which activates a signal transduction cascade that 
+reaches nonsynaptic nuclei and regulates transcription 
+of ACh receptor genes. Thus, the same voltage changes 
+that produce muscle contraction over a period of mil­
+liseconds also regulate transcription of ACh receptor 
+genes over a period of days.
+The increase in transcription of ACh receptor 
+genes in nuclei beneath the synapse, along with the 
+decrease in nuclei distant from synapses, leads to local­
+ization of ACh receptor mRNA and thus preferential 
+synthesis and insertion of ACh receptors near synap­
+tic sites. This local synthesis is reminiscent of that seen 

@@ -1,0 +1,72 @@
+Chapter 8 / Ion Channels    175
+Figure 8–7  Exogenous ligands, such as 
+drugs, can bias an ion channel toward 
+an open or closed state.
+A. In channels that are normally opened 
+by the binding of an endogenous ligand 
+(1), a drug or toxin may block the binding 
+of the agonist by means of a reversible 
+(2) or irreversible (3) reaction.
+B. Some exogenous agents can bias a 
+channel toward the open state by binding 
+to a regulatory site, distinct from the 
+ligand-binding site that normally opens 
+the channel.
+Figure 8–8  Ion channels are integral membrane proteins 
+composed of several subunits.
+A. Ion channels can be constructed as hetero-oligomers from 
+distinct subunits (left), as homo-oligomers from a single type of 
+subunit (middle), or from a single polypeptide chain organized 
+into repeating motifs, where each motif functions as the equiv­
+alent of one subunit (right).
+B. In addition to one or more α-subunits that form a central pore, 
+some channels contain auxiliary subunits (b or γ) that modulate 
+pore gating, channel expression, and membrane localization.
+Extracellular 
+side
+Endogenous
+agonist
+Reversible
+antagonist
+Irreversible
+antagonist
+A
+B
+Reversible reaction
+Irreversible reaction
+Cytoplasmic 
+side
+Exogenous
+regulator
+Endogenous
+ligand
+1
+2
+3
+Biophysical, biochemical, and molecular biological 
+studies have provided a basic understanding of chan­
+nel structure and function. More recent studies using 
+X-ray crystallography and cryo-electron microscopy 
+have provided information about the structure of an 
+increasing number of channels at the atomic level. All 
+ion channels are large integral-membrane proteins 
+with a core transmembrane domain that contains a 
+central aqueous pore spanning the entire width of the 
+membrane. The channel protein often contains carbo­
+hydrate groups attached to its external surface. The 
+γ
+A
+B
+β
+α
+pore-forming region of many channels is made up of 
+two or more subunits, which may be identical or differ­
+ent. In addition, some channels have auxiliary subunits 
+that may have a variety of effects, including facilitat­
+ing cell surface expression of the channel, targeting the 
+channel to its appropriate location on the cell surface, 
+and modifying gating properties of the channel. These 
+subunits may be attached to the cytoplasmic end or 
+embedded in the membrane (Figure 8–8).
+The genes for all the major classes of ion chan­
+nels have been cloned and sequenced. The amino acid 

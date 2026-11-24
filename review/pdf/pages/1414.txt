@@ -1,0 +1,108 @@
+Chapter 54 / The Hippocampus and the Neural Basis of Explicit Memory Storage     1369
+Bliss TVP, Lømo T. 1973. Long-lasting potentiation of synap­
+tic transmission in the dentate gyrus of the anesthetized 
+rabbit following stimulation of the perforant path. J Physiol 
+(Lond) 232:331–356.
+Dudek SM, Bear MF. 1992. Homosynaptic long-term depres­
+sion in area CA1 of hippocampus and effects of N-methyl-
+d-aspartate receptor blockade. Proc Natl Acad Sci U S A 
+89:4363–4367.
+Fyhn M, Hafting T, Treves A, Moser M-B, Moser EI. 2007. Hip­
+pocampal remapping and grid realignment in entorhinal 
+cortex. Nature 446:190–194.
+Hebb DO. 1949. The Organization of Behavior: A Neuropsycho­
+logical Theory. New York: Wiley.
+Hitti FL, Siegelbaum SA. 2014. The hippocampal CA2 region 
+is essential for social memory. Nature 508:88–92.
+Høydal ØA, Skytøen ER, Andersson SO, Moser MB, Moser 
+EI. 2019. Object-vector coding in the medial entorhinal 
+cortex. Nature 568:400–404.
+Huang Y-Y, Kandel ER. 1994. Recruitment of long-lasting and 
+protein kinase A-dependent long-term potentiation in the 
+CA1 region of hippocampus requires repeated tetaniza­
+tion. Learn Mem 1:74–82.
+Kandel ER. 2001. The molecular biology of memory storage: 
+a dialog between genes and synapses (Nobel Lecture). 
+Biosci Rep 21:565–611.
+Kjelstrup KB, Solstad T, Brun VH, et al. 2008. Finite scale 
+of spatial representation in the hippocampus. Science 
+321:140–143.
+Kropff E, Carmichael JE, Moser M-B, Moser EI. 2015. Speed 
+cells in the medial entorhinal cortex. Nature 523:419–424.
+Lisman J, Yasuda R, Raghavachari S. 2012. Mechanisms of 
+CaMKII action in long-term potentiation. Nat Rev Neurosci 
+13:169–182.
+Liu X, Ramirez S, Pang PT, et al. 2012. Optogenetic stimu­
+lation of a hippocampal engram activates fear memory 
+recall. Nature 484:381–385.
+Mayford M, Bach ME, Huang Y-Y, Wang L, Hawkins RD, Kandel 
+ER. 1996. Control of memory formation through regulated 
+expression of a CaMKII transgene. Science 274:1678–1683.
+McHugh TJ, Blum KI, Tsien JZ, Tonegawa S, Wilson MA. 
+1996. Impaired hippocampal representation of space in 
+CA1-specific NMDAR1 knockout mice. Cell 87:1339–1349.
+McHugh TJ, Jones MW, Quinn JJ, et al. 2007. Dentate gyrus 
+NMDA receptors mediate rapid pattern separation in the 
+hippocampal network. Science 317:94–99.
+Montgomery JM, Pavlidis P, Madison DV. 2001. Pair recordings 
+reveal all-silent synaptic connections and the postsynaptic 
+expression of long-term potentiation. Neuron 29:691–701.
+Morgan SL, Teyler TJ. 2001. Electrical stimuli patterned after 
+the theta-rhythm induce multiple forms of LTP. J Neuro­
+physiol 86:1289–1296.
+Muller RU, Kubie JL, Ranck JB Jr. 1987. Spatial firing patterns 
+of hippocampal complex-spike cells in a fixed environ­
+ment. J Neurosci 7:1935–1950.
+Nakashiba T, Young JZ, McHugh TJ, Buhl DL, Tonegawa 
+S. 2008. Transgenic inhibition of synaptic transmission 
+reveals role of CA3 output in hippocampal learning. 
+Science 319:1260–1264.
+Nakazawa K, Quirk MC, Chitwood RA, et al. 2002. Require­
+ment for hippocampal CA3 NMDA receptors in associa­
+tive memory recall. Science 297:211–218.
+Nicholls RE, Alarcon JM, Malleret G, et al. 2008. Transgenic 
+mice lacking NMDAR-dependent LTD exhibit deficits in 
+behavioral flexibility. Neuron 58:104–117.
+O’Keefe J, Dostrovsky J. 1971. The hippocampus as a spa­
+tial map: preliminary evidence from unit activity in the 
+freely-moving rat. Brain Res 34:171–175.
+O’Keefe J, Nadel L. 1978. The Hippocampus as a Cognitive Map. 
+Oxford: Clarendon Press.
+Ramirez S, Liu X, Lin PA, et al. 2013. Creating a false memory 
+in the hippocampus. Science 341:387–391.
+Rotenberg A, Mayford M, Hawkins RD, Kandel ER, Muller 
+RU. 1996. Mice expressing activated CaMKII lack low fre­
+quency LTP and do not form stable place cells in the CA1 
+region of the hippocampus. Cell 87:1351–1361.
+Rumpel S, LeDoux J, Zador A, Malinow R. 2005. Postsynap­
+tic receptor trafficking underlying a form of associative 
+learning. Science 308:83–88.
+Sacktor TC. 2011. How does PKMζ maintain long-term mem­
+ory? Nat Rev Neurosci 12:9–15.
+Sargolini F, Fyhn M, Hafting T, et al. 2006. Conjunctive repre­
+sentation of position, direction, and velocity in entorhinal 
+cortex. Science 312:758–762.
+Silva AJ, Stevens CF, Tonegawa S, Wang Y. 1992. Deficient 
+hippocampal long-term potentiation in α-calcium-
+calmodulin kinase II mutant mice. Science 257:201–206.
+Solstad T, Boccara CN, Kropff E, Moser M-B, Moser EI. 2008. 
+Representation of geometric borders in the entorhinal cor­
+tex. Science 322:1865–1868.
+Stensola H, Stensola T, Solstad T, Frøland K, Moser M-B, 
+Moser EI. 2012. The entorhinal grid map is discretized. 
+Nature 492:72–78.
+Tang YP, Shimizu E, Dube GR, et al. 1999. Genetic enhance­
+ment of learning and memory in mice. Nature 401:63–69.
+Taube JS, Muller RU, Ranck JB Jr. 1990. Head-direction 
+cells recorded from the postsubiculum in freely moving 
+rats. I. Description and quantitative analysis. J Neurosci 
+10:420–435.
+Tsien JZ, Huerta PT, Tonegawa S. 1996. The essential role of 
+hippocampal CA1 NMDA receptor-dependent synaptic 
+plasticity in spatial memory. Cell 87:1327–1338.
+Whitlock JR, Heynen AJ, Shuler MG, Bear MF. 2006. Learning 
+induces long-term potentiation in the hippocampus. 
+Science 313:1093–1097.
+Zalutsky RA, Nicoll RA. 1990. Comparison of two forms of 
+long-term potentiation in single hippocampal neurons. 
+Science 248:1619–1624.

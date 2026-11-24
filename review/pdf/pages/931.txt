@@ -1,0 +1,102 @@
+886    Part V / Movement
+Antigravity support, or “postural tone,” is pro­
+vided by the tonic activation of muscles that generate 
+force against the ground to keep the trunk and limbs 
+extended and the center of mass at the appropriate 
+height. In humans, much of the support against grav­
+ity is provided by passive bone-on-bone forces in joints 
+such as the knees, which can be fully extended during 
+stance, and in stretched ligaments such as those at the 
+front of the hips. Nevertheless, antigravity support in 
+humans also requires active tonic muscle contraction, 
+for example, in ankle, trunk, and neck extensors. Pos­
+tural tone, however, should not be considered a static 
+state of muscle activation, as can be seen in pathologies 
+such as decerebrate rigidity or the rigidity of parkin­
+sonism. Normal postural tone is constantly changing, 
+as a “wave” or “reed in the wind,” to accommodate 
+changes in postural alignment, voluntary movements, 
+and task requirements.
+Postural tone is not sufficient, however, for main­
+taining balance. Both bipeds and quadrupeds are 
+inherently unstable, and their bodies sway during 
+quiet stance. Actively contracted muscles exhibit a 
+spring-like stiffness that helps to resist body sway, but 
+muscle stiffness alone is insufficient for maintaining 
+balance. Even stiffening of the limbs through muscle co-
+contraction is not sufficient for balance control. Instead, 
+complex patterns of muscle activation produce direc­
+tion-specific forces to control the body’s center of mass. 
+Body sway caused by even subtle movements, such as 
+the motion of the chest during breathing, is actively 
+counteracted by alterations in postural tone.
+Postural Orientation Anticipates Disturbances 
+to Balance
+Postural orientation is the manner in which body parts 
+are aligned with respect to each other and to the envi­
+ronment. Animals arrange their bodies to accomplish 
+specific tasks efficiently. Although this postural orien­
+tation interacts with balance control, the two systems 
+can act independently. For example, soccer goalies 
+may orient their body to intercept a ball by sacrificing 
+the goal of maintaining balance. In contrast, a patient 
+with Parkinson disease or thoracic kyphosis may use 
+an inefficient, flexed postural alignment to maintain 
+effective control of balance while standing.
+The energy needed to maintain body position over 
+a period of time can influence postural orientation. In 
+humans, for example, the upright orientation of the 
+trunk with respect to gravity minimizes the forces 
+and thus the energy required to hold the body’s center 
+of mass over the base of support. Task requirements 
+also affect postural orientation. For some tasks, it is 
+important to stabilize the arrangement of the body in 
+space, whereas for others, it is necessary to stabilize 
+one body part with respect to another. When walking 
+while carrying a full glass, for example, it is important 
+to stabilize the hand against gravity to prevent spill­
+age. In contrast, when walking while reading a cell 
+phone, the hand must be stabilized with respect to the 
+head and eyes to maintain visual acuity.
+Subjects may adopt a particular postural orienta­
+tion to optimize the accuracy of sensory signals regard­
+ing body motion. For example, when standing and 
+walking inside a ship, in which the surface and visual 
+references may be unstable, information about earth 
+vertical is derived primarily from vestibular inputs. A 
+person often aligns his head with respect to gravita­
+tional vertical when balancing on an unstable surface 
+because the perception of vertical is most accurate 
+when the head is upright and stable.
+Anticipatory alterations of habitual body orienta­
+tion can minimize the effect of a possible disturbance. 
+For example, people often lean in the direction of an 
+anticipated external force, or they flex their knees, 
+widen their stance, and extend their arms when antici­
+pating that stability will be compromised.
+Postural Responses and Anticipatory 
+Postural Adjustments Use Stereotyped 
+Strategies and Synergies
+When a sudden disturbance causes the body to sway, 
+various postural motor strategies are used to main­
+tain the center of mass within the base of support. In 
+one strategy, the base of support remains fixed rela­
+tive to the support surface: While the feet remain in 
+place, the body rotates about the ankles back to the 
+upright position (Figure 36–2A). In other strategies, 
+the base of support is moved or enlarged, for exam­
+ple, by taking a step or by grabbing a support with 
+the hand (Figure 36–2B).
+Older views of motor control focused on trunk 
+and proximal limb muscles as the main postural effec­
+tors. Recent behavioral studies show that any group 
+of muscles from the neck and trunk, legs and arms, or 
+feet and hands can act as postural muscles depending 
+on the body parts in contact with the environment and 
+the biomechanical requirements of equilibrium.
+When studying the posture control system, sci­
+entists disrupt balance in a controlled manner to 
+determine the subject’s automatic postural response. 
+This response is described by the ground reaction 
+force vector, the motion of the center of pressure, and 
+movements of parts of the body. The electrical activity 

@@ -1,0 +1,103 @@
+Chapter 27 / The Vestibular System    643
+tilt of the retinal image. This ocular counter-rolling 
+reflex—the ability to use a gravity-sensing mechanism 
+to maintain gaze relative to the horizon—is of para­
+mount importance for lateral-eyed, afoveate species 
+that typically lack a well-developed saccadic system. 
+But such functional utility for these tilt responses has 
+lost its advantage in the primate oculomotor system, 
+where static ocular counter-rolling and counter-pitching 
+in humans have a gain of less than 0.1.
+Vestibulo-Ocular Reflexes Are Supplemented by 
+Optokinetic Responses
+The VORs compensate for head movement imperfectly. 
+They are best at sensing the onset or abrupt change of 
+motion; they compensate poorly for sustained motion 
+at constant speed during translation or constant angu­
+lar velocity during rotation. In addition, they are insen­
+sitive to very slow rotations or low-amplitude linear 
+accelerations.
+Thus, vestibular responses during prolonged 
+motion in the light are supplemented by visual stabili­
+zation reflexes that maintain nystagmus when vestib­
+ular input ceases: optokinetic nystagmus, a full-field 
+stabilization system, and ocular following, a foveal sta­
+bilization system. Although the two classes of reflexes 
+are distinct, their pathways overlap.
+The Cerebellum Adjusts the 
+Vestibulo-Ocular Reflex
+As we have seen, the VOR keeps the gaze constant 
+when the head moves. There are times, however, when 
+the reflex is inappropriate. For example, when you 
+turn your head while walking, you want your gaze to 
+follow. The rotational VOR, however, would prevent 
+your eyes from turning with your head. To prevent this 
+sort of biologically inappropriate response, the VOR is 
+under the control of the cerebellum and cortex, which 
+suppress the reflex during volitional head movements.
+In addition, the VOR must be continuously cali­
+brated to maintain its accuracy in the face of changes 
+within the motor system (fatigue, injury to vestibular 
+organs or pathways, eye-muscle weakness, or aging) 
+and differing visual requirements (wearing correc­
+tive lenses). Indeed, the VOR is a highly modifiable 
+reflex. The brain continuously monitors its perfor­
+mance by evaluating the clarity of vision during head 
+movements. When head turns are consistently asso­
+ciated with image motion across the retina, the VOR 
+undergoes gain changes in the direction appropriate 
+to improve the compensatory ability of the reflex. For 
+example, when viewing the world through spectacles 
+that magnify or miniaturize the visual scene, the rota­
+tional VOR gain (in darkness) increases or decreases 
+accordingly. The reflex behavior can adapt over sev­
+eral minutes, hours, and days. This is accomplished 
+by sensory feedback that modifies the motor output. 
+If the reflex is not working properly, the image moves 
+across the retina. The motor command to the eye mus­
+cles must be adjusted until the gaze is again stable, 
+rotational retinal image motion is zero, and there is 
+no error.
+Anyone who wears eyeglasses depends on this 
+plasticity of the VOR. Because lenses for nearsighted­
+ness shrink the visual image, a smaller eye rotation is 
+needed to compensate for a given head rotation, and 
+the gain of the VOR must be reduced. Conversely, 
+glasses for farsightedness magnify the image, so the 
+VOR gain must increase during their use. More com­
+plicated is the instance of bifocal or progressive specta­
+cles, in which the reflex must use different gains for the 
+different magnifications. In the laboratory, the reflex 
+can be conditioned by altering the visual consequences 
+of head motion. For example, if a subject is rotated for 
+a period of time while wearing magnifying glasses, the 
+reflex gain gradually increases (Figure 27–13A).
+This process requires changes in synaptic trans­
+mission in both the cerebellum and the brain stem. If 
+the flocculus and paraflocculus of the cerebellum are 
+lesioned, the gain of the VOR can no longer be modu­
+lated. Mossy fibers carry vestibular, visual, and motor 
+signals from the pontine and vestibular nuclei to the 
+cerebellar cortex; the granule cells, with their parallel 
+fiber axons, relay these signals to the Purkinje cells 
+(Figure 27–13B). The synaptic efficacy of parallel fiber 
+input to a Purkinje cell could be modified by the concur­
+rent action of climbing fiber input. Indeed, the climbing 
+fiber input to the cerebellum carries a retinal error sig­
+nal, thought to serve as a “teaching” signal enabling the 
+cerebellum to correct the error in the VOR. This adap­
+tation requires long-term plasticity of multiple mecha­
+nisms through multiple sites (Chapter 37).
+In addition to the Purkinje cell, plasticity is also 
+found in the vestibular nuclei, in a particular class of 
+neurons known as flocculus target neurons, which 
+receive GABAergic inhibitory input from Purkinje 
+cells in the flocculus as well as direct inputs from ves­
+tibular sensory fibers. During adaptation of the VOR, 
+these neurons change their sensitivity to the vestibular 
+inputs in the appropriate way, and after adaptation, 
+they can maintain those changes without further input 
+from the cerebellum. The importance of the cerebellum 
+in calibrating eye movements is also evident in patients 
+with cerebellar disease, who are often characterized by 
+a VOR response of abnormal amplitude or direction.

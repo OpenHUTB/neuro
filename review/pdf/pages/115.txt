@@ -1,0 +1,104 @@
+70    Part I / Overall Perspective
+not others. Certain diseases strike only motor neu­
+rons (amyotrophic lateral sclerosis and poliomyeli­
+tis), whereas others affect primarily sensory neurons 
+(leprosy and tabes dorsalis, a late stage of syphilis). 
+Parkinson disease, a disorder of voluntary movement, 
+damages a small population of neurons that use dopa­
+mine as a neurotransmitter. Some diseases are selective 
+even within the neuron, affecting only the receptive 
+elements, the cell body, or the axon. In Chapter 57, 
+we describe how research into myasthenia gravis, a 
+disease caused by a faulty transmitter receptor in the 
+muscle membrane, has provided important insights 
+into synaptic transmission. Indeed, because the nerv­
+ous system has so many cell types and variations at the 
+molecular level, it is susceptible to more diseases (psy­
+chiatric as well as neurological) than any other organ 
+system of the body.
+Despite the morphological differences among nerve 
+cells, the molecular mechanisms of electrical signaling 
+are surprisingly similar. This simplicity is fortunate, for 
+understanding the molecular mechanisms of signaling 
+in one kind of nerve cell aids the understanding of these 
+mechanisms in many other nerve cells.
+The Reflex Circuit Is a Starting Point for 
+Understanding the Neural Architecture of 
+Behavior
+The stretch reflex illustrates how interactions between 
+just a few types of nerve cells can constitute a func­
+tional circuit that produces a simple behavior, even 
+though the number of neurons involved is large (the 
+stretch reflex circuit has perhaps a few hundred sen­
+sory neurons and a hundred motor neurons). Some 
+invertebrate animals are capable of behavior as sophis­
+ticated as reflexes using far fewer neurons. Moreover, 
+in some instances, just one critical command neuron 
+can trigger a complex behavior such as the withdrawal 
+of a body part from a noxious stimulus.
+For more complex behaviors, especially in higher 
+vertebrates, many neurons are required, but the basic 
+neural structure of the simple reflex is often preserved. 
+First, there is often an identifiable group of neurons 
+whose firing rate changes in response to a particu­
+lar type of environmental stimulus, such as a tone of 
+a certain frequency, or the juxtaposition of light and 
+dark at a particular angle. Just as the firing rate of the 
+stretch receptor neurons encodes the degree of muscle 
+tension, the firing rates of cortical neurons in sensory 
+areas of the cortex encode the intensity of a sensory 
+feature (eg, the degree of contrast of the contour). As 
+we shall see in later chapters, it is possible to change 
+the features of a percept just by changing the firing rate 
+of small groups of neurons.
+Second, there is often an identifiable group of 
+neurons whose firing rate changes before an animal 
+performs a motor act. Just as the spike rate of motor 
+neurons controls the magnitude of the contraction of 
+the quadriceps muscle—hence the knee jerk—so does 
+the firing rate of neurons in the motor cortex affect the 
+latency and type of movement that will be performed. 
+Exactly what aspect of the movement is encoded by 
+such neurons remains an area of active inquiry, but it is 
+well established that groups of neurons affect the ensu­
+ing action in a graded fashion by adjusting their firing 
+rate. In other association areas of the cerebral cortex, 
+the graded firing rates of neurons encode quantities 
+that are essential for thought processes, such as the 
+amount of evidence bearing on a choice (Chapter 56).
+Although sophisticated mental operations are 
+far more complicated than a simple stretch reflex, it 
+may nevertheless prove useful to consider the extent 
+to which cognitive functions are supported by neural 
+mechanisms that are organized in any way that resem­
+bles a simple reflex. What types of elaborations might 
+be required to mediate a sophisticated behavior and 
+thought? Unlike a simple reflex, with a sophisticated 
+behavior, activation of sensory neurons would not give 
+rise to an immediate reflexive action. There is more 
+contingency to the process. Although simple reflexes 
+are modulated by context, mental functions are more 
+deeply shaped by a complex repertoire of contingen­
+cies, allowing for many possible effects of any one 
+stimulus and many possible precipitants of any one 
+action. In light of these contingencies, we are forced 
+to conceive of a flexible routing between the brain’s 
+data acquisition systems—not just the sensory systems 
+but also the memory systems—and effector systems. 
+As we shall see in later chapters, this is the role of the 
+higher association areas of the cerebral cortex, acting in 
+concert with several subcortical brain structures.
+Perhaps a more salient difference between a com­
+plex mental function and a reflex is the timing of 
+action. Once activated, a reflex circuit leads to action 
+almost immediately after the sensory stimulus. Any 
+delay depends mainly on the conduction velocity of 
+the action potentials in the afferent and efferent limbs 
+of the reflex (eg, the ankle jerk is slower than the knee 
+jerk because the spinal cord is further from the stretch 
+receptors of the calf muscles than it is from the thigh 
+extensors). For more complex behaviors, action need 
+not occur more or less instantaneously with the arrival 
+of sensory information. It might be delayed to await 
+additional information or be expressed only when spe­
+cific circumstances occur.

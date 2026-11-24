@@ -1,0 +1,105 @@
+Chapter 7 / The Cells of the Nervous System    159
+nearby neuronal activity by triggering the release of 
+nutrients and regulating blood flow. An increase in 
+Ca2+ in astrocytes leads to the secretion of signals that 
+enhance synaptic function and even behavior. Thus 
+astrocyte–neuron signaling contributes to normal neu­
+ral circuit functioning.
+Astrocytes also are important for the development 
+of synapses. Their appearance at synapses in the post­
+natal brain coincides with periods of synaptogenesis 
+and synapse maturation. Astrocytes prepare the sur­
+face of the neuron for synapse formation and stabi­
+lize newly formed synapses. For example, astrocytes 
+secrete several synaptogenic factors, including throm­
+bospondins, hevin, and glycipans, that promote the 
+formation of new synapses. Astrocytes can also help 
+remodel and eliminate excess synapses during devel­
+opment by phagocytosis (Chapter 48). In the adult CNS, 
+astrocytes continue to phagocytose synapses, and as 
+this phagocytosis is dependent on neuronal activity, it 
+is possible that this remodeling of synapses contributes 
+to learning and memory. In pathological states, such as 
+chromatolysis produced by axonal damage, astrocytes 
+and presynaptic terminals temporarily retract from the 
+damaged postsynaptic cell bodies. Astrocytes release 
+neurotrophic and gliotrophic factors that promote the 
+development and survival of neurons and oligoden­
+drocytes. They also protect other cells from the effects 
+of oxidative stress. For example, the glutathione perox­
+idase in astrocytes detoxifies toxic oxygen free radicals 
+released during hypoxia, inflammation, and neuronal 
+degeneration.
+Finally, astrocytes ensheathe small arterioles and 
+capillaries throughout the brain, forming contacts 
+between the ends of astrocyte processes and the basal 
+lamina around endothelial cells. The CNS is seques­
+tered from the general circulation so that macromol­
+ecules in the blood do not passively enter the brain 
+and spinal cord (the blood–brain barrier). The barrier is 
+largely the result of tight junctions between endothe­
+lial cells and cerebral capillaries, a feature not shared 
+by capillaries in other parts of the body. Nevertheless, 
+endothelial cells have a number of transport properties 
+that allow some molecules to pass through them into 
+the nervous system. Because of the intimate contacts 
+of astrocytes and blood vessels, the transported mol­
+ecules, such as glucose, can be taken up by astrocyte 
+end-feet.
+Following brain injury and disease, astrocytes 
+undergo a dramatic transformation called reactive astro­
+cytosis, which involves changes in gene expression, 
+morphology, and signaling. The functions of reactive 
+astrocytes are complex and poorly understood, as they 
+both hinder and support CNS recovery. Recent studies 
+have found evidence for at least two kinds of reactive 
+astrocytes; one type helps to promote repair and recov­
+ery, whereas another is harmful, actively contributing 
+to the death of neurons after acute CNS injury; how­
+ever there are likely other subtypes. These neurotoxic 
+reactive astrocytes are prominent in patients with Alz­
+heimer disease and other neurodegenerative diseases 
+and thus are an attractive target for new therapies. An 
+interesting question is why the brain ever generates a 
+neurotoxic reactive astrocyte. Quite possibly, removal 
+of injured or sick neurons allows synapses to reorgan­
+ize to help preserve neural circuit function. In addi­
+tion, removal of virally infected neurons could help 
+limit the spread of viral infections.
+Microglia Have Diverse Functions 
+in Health and Disease
+Microglia compose about 10% of glia in the CNS and 
+exist in multiple morphological states in the healthy 
+and damaged brain. Despite being described by Rio 
+Hortega over 100 years ago, the functions of micro­
+glia are poorly understood compared to other cell 
+types. Unlike neurons, astrocytes, and oligodendro­
+cytes, microglia do not belong to the neuroectodermal 
+lineage. Long thought to derive from the bone mar­
+row, recent fate mapping studies reveal that microglia 
+are in fact derived from myeloid progenitors in the 
+yolk sac.
+Microglia colonize brain very early in embryonic 
+development and reside in all regions of the brain 
+throughout life (Figure 7–20). During development, 
+microglia help sculpt developing neural circuits by 
+engulfing pre- and postsynaptic structures (Figure 
+7–21), and emerging evidence suggests microglia may 
+modulate other aspects of brain development and 
+brain homeostasis. Recent in vivo imaging studies 
+have revealed dynamic interactions between micro­
+glia and neurons. In the healthy adult cerebral cortex, 
+microglia processes continuously survey their sur­
+rounding extracellular environment and contact neu­
+rons and synapses, but the functional significance of 
+this activity remains unknown.
+Following injury and disease, microglia undergo a 
+dramatic increase in the motility of their processes and 
+changes in morphology and gene expression and can 
+be rapidly recruited to sites of damage where they can 
+have beneficial roles. For example, they serve to bring 
+lymphocytes, neutrophils, and monocytes into the 
+CNS and expand the lymphocyte population, impor­
+tant immunological activities in infection, stroke, and 
+immunologic demyelinating disease. They also protect 
+the brain by phagocytosing debris as well as unwanted 

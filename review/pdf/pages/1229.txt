@@ -1,0 +1,75 @@
+1184    Part VII / Development and the Emergence of Behavior
+Retina
+Inner 
+plexiform 
+layer
+DscamL
+Sdk1
+Sdk2
+Dscam
+Dscam
+DscamL
+Sdk1
+Sdk2
+Retinal ganglion cell
+Optic nerve
+Optic 
+tectum
+Spike
+rate
+Spike
+rate
+On layer
+Off layer
+A
+B
+Light
+Retinal 
+input
+layers
+Figure 48–2  Retinal ganglion neurons form layer-specific 
+synapses. (Reproduced, with permission, from Sanes and 
+Yamagata 2009.)
+A. The dendrites of retinal ganglion neurons receive input from 
+the processes of retinal interneurons (amacrine and bipolar 
+cells) in the inner plexiform layer, which is subdivided into at 
+least 10 sublaminae. Specific subsets of interneurons and 
+ganglion cells often arborize and synapse in just one layer. 
+These lamina-specific connections determine which aspects of 
+visual stimuli (their onset or offset) activate each type of retinal 
+ganglion cell. The responses of OFF and ON retinal ganglion 
+cells are shown on the right.
+B. Immunoglobulin superfamily adhesion molecules 
+(Sdk1, Sdk2, Dscam, and DscamL) are expressed by 
+different subsets of amacrine and retinal ganglion neurons in 
+the developing chick embryo. Amacrine neurons that express 
+one of these four proteins form synapses with retinal gan­
+glion cells that express the same protein. Manipulating Sdk 
+or Dscam expression alters these patterns of lamina-specific 
+arborization.
+to one or a few plexiform sublayers (Figure 48–2B). 
+Many of these proteins promote homophilic interac­
+tions; that is, they bind to the same protein on other 
+cell surfaces. The roles of several recognition mol­
+ecules have now been assessed in chick and mouse 
+retina, either by removing them during development 
+or by implanting them into neurons that do not nor­
+mally express them. Results of these so-called “loss-of-
+function” and “gain-of-function” experiments hint at 
+the existence of a complex code of recognition mol­
+ecules that promotes specific connectivity within a 
+target region. In mice, for example, two cadherins 
+direct bipolar interneurons to appropriate sublayers, 
+while Sidekick 2, a member of the immunoglobulin 
+superfamily, is required for interneurons to choose 
+among ganglion cells with dendrites in one particular 
+sublayer.
+Sensory Receptors Promote Targeting of 
+Olfactory Neurons
+A different type of specificity is evident in the olfac­
+tory system. Each olfactory sensory neuron in the nasal 
+epithelium expresses just one of approximately 1,000 
+types of odorant receptors. Neurons expressing one 
+receptor are randomly distributed across a large sector 
+of the epithelium, yet all of their axons converge on the 
+dendrites of just a few target neurons in the olfactory 

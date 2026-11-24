@@ -1,0 +1,328 @@
+{
+ "unit_id": "ch55_s001",
+ "entries": [
+  {
+   "en": "Speech Interpretation \\& Recognition Interface (Siri)",
+   "zh": "语音识别接口",
+   "abbrev": [
+    "Siri"
+   ],
+   "source_line": 6688
+  },
+  {
+   "en": "formant frequencies",
+   "zh": "共振峰频率",
+   "abbrev": [],
+   "source_line": 2446
+  },
+  {
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "zh": "功能性核磁共振成像",
+   "abbrev": [
+    "fMRI"
+   ],
+   "source_line": 2550
+  },
+  {
+   "en": "Phonetic unit",
+   "zh": "语音单位",
+   "abbrev": [],
+   "source_line": 5404
+  },
+  {
+   "en": "central pattern generators (CPGs)",
+   "zh": "中枢模式发生器",
+   "abbrev": [
+    "CPGs"
+   ],
+   "source_line": 1095
+  },
+  {
+   "en": "computed tomographic (CT)",
+   "zh": "计算机断层扫描",
+   "abbrev": [
+    "CT"
+   ],
+   "source_line": 1379
+  },
+  {
+   "en": "epicritic system",
+   "zh": "精细觉系统",
+   "abbrev": [],
+   "source_line": 2162
+  },
+  {
+   "en": "functional connectivity",
+   "zh": "功能连接 functional electrical stimulation (FES) && 功能性电刺激",
+   "abbrev": [],
+   "source_line": 2547
+  },
+  {
+   "en": "genome-wide association studies (GWAS)",
+   "zh": "全基因组关联研究",
+   "abbrev": [
+    "GWAS"
+   ],
+   "source_line": 2655
+  },
+  {
+   "en": "Heritability",
+   "zh": "遗传可能性",
+   "abbrev": [],
+   "source_line": 3035
+  },
+  {
+   "en": "left CPG (lF)",
+   "zh": "左中枢模式发生器",
+   "abbrev": [
+    "lF"
+   ],
+   "source_line": 3876
+  },
+  {
+   "en": "multivariate pattern analysis (MVPA)",
+   "zh": "多元模式分析",
+   "abbrev": [
+    "MVPA"
+   ],
+   "source_line": 4538
+  },
+  {
+   "en": "percentage of maximum score possible (POMP)",
+   "zh": "可能的最大分数百分比",
+   "abbrev": [
+    "POMP"
+   ],
+   "source_line": 5305
+  },
+  {
+   "en": "protopathic system",
+   "zh": "粗感觉系统",
+   "abbrev": [],
+   "source_line": 5814
+  },
+  {
+   "en": "reaction time",
+   "zh": "响应时间",
+   "abbrev": [],
+   "source_line": 5976
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  },
+  {
+   "en": "right CPG (rF)",
+   "zh": "右中枢模式发生器",
+   "abbrev": [
+    "rF"
+   ],
+   "source_line": 6160
+  },
+  {
+   "en": "single-photon emission computed tomography (SPECT)",
+   "zh": "单光子发射计算机断层扫描",
+   "abbrev": [
+    "SPECT"
+   ],
+   "source_line": 6578
+  },
+  {
+   "en": "% 术语表 % 安装英文字母的顺序进行排列（但不区分大小写） % 空格、数字在英文字符之前，特殊符号在英文符号之后 % 参考： https://zhuanlan.zhihu.com/p/273186198 %chap:preface %tablehtbp % 2tabular@#1@#2tabular %换行指令 % % 名词列表 tab:0_1 1.0 %设置表格内行间距 %4.5mm longtablelll % 参考：https://blog.csdn.net/weixin_43849277/article/details/115249293 % 设置标题的字体 % 字体设为small（对应五号字体，还有其他选择） % bf表示加粗显示 % stretch=1.25表示1.25倍行距 % justification=raggedright设置左对齐，默认情况应该就是左对齐，不齐可能是设置了首部缩进。 font=large,bf,stretch=1.25 % https://blog.csdn.net/maths_girl/article/details/107030167 *专用名词中英对照表 tab:0_1 英文（缩略词）",
+   "zh": "中文",
+   "abbrev": [],
+   "source_line": 24
+  },
+  {
+   "en": "abduction",
+   "zh": "外转（角膜向外的眼球运动）",
+   "abbrev": [],
+   "source_line": 110
+  },
+  {
+   "en": "accessory optic system",
+   "zh": "辅助光学系统",
+   "abbrev": [],
+   "source_line": 136
+  },
+  {
+   "en": "active sensing",
+   "zh": "主动感知",
+   "abbrev": [],
+   "source_line": 166
+  },
+  {
+   "en": "active transport",
+   "zh": "主动运输",
+   "abbrev": [],
+   "source_line": 169
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "affordance",
+   "zh": "功能可供性",
+   "abbrev": [],
+   "source_line": 249
+  },
+  {
+   "en": "% 最早由法国神经学家皮埃尔·弗劳伦斯（Pierre Flourens）提出，认为运动和感觉功能并不是简单地定位于特定的脑区，相反，这些功能也分布于脑的其余部分。对脑部造成的创伤或损毁似乎同等地影响着所有的高级功能。 % https://book.douban.com/people/savigny1779/annotation/3171969/ aggregate field theory",
+   "zh": "整合场理论",
+   "abbrev": [],
+   "source_line": 258
+  },
+  {
+   "en": "% 从营养性前体物质合成生物有机分子，也称为anabolic metabolism anabolism",
+   "zh": "合成代谢",
+   "abbrev": [],
+   "source_line": 400
+  },
+  {
+   "en": "angle of the foot in space",
+   "zh": "脚在空间中的角度",
+   "abbrev": [],
+   "source_line": 456
+  },
+  {
+   "en": "anterolateral system",
+   "zh": "前外侧系统",
+   "abbrev": [],
+   "source_line": 524
+  },
+  {
+   "en": "aortic arch",
+   "zh": "主动脉弓",
+   "abbrev": [],
+   "source_line": 542
+  },
+  {
+   "en": "area postrema",
+   "zh": "延髓最后区",
+   "abbrev": [],
+   "source_line": 579
+  },
+  {
+   "en": "associative learning",
+   "zh": "联想学习",
+   "abbrev": [],
+   "source_line": 621
+  },
+  {
+   "en": "attractant response",
+   "zh": "引诱响应",
+   "abbrev": [],
+   "source_line": 633
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "Best Frequency (BF)",
+   "zh": "最佳频率",
+   "abbrev": [
+    "BF"
+   ],
+   "source_line": 811
+  },
+  {
+   "en": "biochemical cascade",
+   "zh": "生化级联响应",
+   "abbrev": [],
+   "source_line": 823
+  },
+  {
+   "en": "bone morphogenetic protein (BMP)",
+   "zh": "骨形态发生蛋白",
+   "abbrev": [
+    "BMP"
+   ],
+   "source_line": 851
+  },
+  {
+   "en": "bone morphogenetic protein receptors (BMPR)",
+   "zh": "骨形态发生蛋白受体",
+   "abbrev": [
+    "BMPR"
+   ],
+   "source_line": 854
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "cerebral peduncle (CP)",
+   "zh": "大脑脚",
+   "abbrev": [
+    "CP"
+   ],
+   "source_line": 1135
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

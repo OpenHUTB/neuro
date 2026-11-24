@@ -1,0 +1,93 @@
+Chapter 59 / Disorders of Conscious and Unconscious Mental Processes     1477
+Figure 59–3  Neural activity associated with ambiguous 
+visual information. An ambiguous stimulus was created by 
+simultaneously presenting a face to one eye and a house to 
+the other eye. Brain activity was measured while subjects 
+observed these images. Subjects were instructed to press a 
+button whenever a spontaneous switch in perception occurred 
+(because of binocular rivalry). When the face is perceived (left), 
+activity increases in the fusiform face area (FFA); when the 
+house is perceived (right), activity increases in the parahip­
+pocampal place area (PPA). (Abbreviation: MRI, magnetic reso­
+nance imaging.) (Reproduced, with permission, from Tong et al. 
+1998. Copyright © 1998 by Cell Press.)
+FFA
+PPA
+FFA
+PPA
+House
+Time from reported perceptual switch (s)
+Face
+% MRI signal
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+0
+4
+8
+12
+–8
+–4
+0
+4
+8
+12
+–8
+–4
+House
+Face
+Stimulus
+Percept
+PPA
+FFA
+hallucinations are associated with activity in the audi­
+tory cortex.
+These observations suggest that conscious experi­
+ence may result from activity in certain cortical regions. 
+This idea is difficult to test experimentally, but in the 
+1950s, the neurosurgeon Wilder Penfield found that 
+electrical stimulation of the cortex in patients undergo­
+ing neurosurgery can generate a conscious experience. 
+More recently, it has been found that transcranial mag­
+netic stimulation of the cortex in the region of V5/MT 
+can lead to seeing moving light flashes.
+The second important conclusion drawn from stud­
+ies that seek to correlate neural activity and specific 
+percepts is that activity in a specialized area is neces­
+sary but not sufficient to yield conscious experience. For 
+example, in the change blindness paradigm, subjects are 
+often unaware of large changes in the picture they are 
+viewing. If the change involves a face, activity is elicited 
+in the fusiform gyrus whether or not the subject is aware 
+of the change. But when the sensory change is also per­
+ceived consciously, there is, in addition, activity in the 
+parietal and frontal cortices (Figure 59–5).
+These observations are relevant to our understand­
+ing of unilateral neglect. Since objects on the left side 
+still elicit neural activity in the visual cortex, it may 
+be that the damage in the right parietal cortex simply 
+prevents the formation of conscious representations of 
+objects on the left side of space. Nevertheless, this sen­
+sory activity can support an unconscious inference in 
+patients that they would not want to live in the house 
+that is burning on the left side.
+Stimuli that do not enter awareness can also elicit 
+overt responses. A face with a fearful expression elic­
+its a fear response in the autonomic nervous system, 
+measured as an increase in skin conductance (galvanic 
+response) because of sweating. This response occurs 
+even if the face is immediately followed by another 
+visual stimulus, such that the face is not consciously 
+perceived. There may be an advantage to having a 
+rapid but low-resolution system for recognizing dan­
+gerous things. We jump first; only later, on the basis of 
+a slow, high-resolution system, are we able to identity 
+the object that made us jump (Chapter 48). Damage in 
+one or the other of these two recognition systems can 
+explain certain otherwise puzzling neurological and 
+psychiatric disorders.
+Prosopagnosia is a perceptual disorder in which 
+faces are no longer recognizable. The patient knows 

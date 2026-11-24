@@ -1,0 +1,57 @@
+1364    Part VIII / Learning, Memory, Language and Cognition
+A  Head direction cell
+B  Border cells
+C  Speed cells
+Maximum ﬁring rate [Hz]: 
+Maximum speed [cm/s]:
+0
+5
+90
+52
+0
+2
+65
+30
+0
+5
+11
+54
+90°
+0°
+Normalized ﬁring rate
+and speed
+Moderate
+ﬁring 
+Powerful
+ﬁring 
+Rate (Hz) 
+180°
+Head 
+direction
+(degrees) 
+Figure 54–14  The medial entorhinal cortex contains several 
+functional cell types tuned to distinct representations of an 
+animal’s navigation.
+A. On the left is the trajectory of a rat exploring a 100-cm-wide 
+square enclosure (red dots indicate firing locations). A color-
+coded firing rate map is also shown (color scale as in previous 
+figures). Note that the cell’s firing is scattered across the enclo­
+sure. The plot on the right shows the same cell’s firing rate as 
+a function of head direction, in polar coordinates. The cell fires 
+selectively when the rat faces south, anywhere in the box. 
+(Adapted, with permission, from Sargolini et al. 2006.)
+B. Firing rate maps for a representative border cell in enclosures 
+with different geometric shapes (red = high rate; blue = low rate). 
+Top row: The firing field map follows the walls when the enclo­
+sure is stretched from a square (left and middle maps) to a 
+rectangle (right map). Bottom row: The firing field of the same 
+border cell in another environment. Introduction of a discrete 
+wall (white pixels, right map) inside the square enclosure 
+causes a new border field to appear to the right of the wall. 
+(Reproduced, with permission, from Solstad et al. 2008.)
+C. Speed cells. Traces show normalized firing rate (colored traces) 
+and speed (gray) for seven representative entorhinal speed cells 
+during 2 minutes of free foraging. Maximum values of firing rate 
+and speed are indicated (left and right, respectively). Note high 
+correspondence between speed and firing rate in these cells. 
+(Reproduced, with permission, from Kropff et al. 2015.)

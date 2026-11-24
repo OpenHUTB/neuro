@@ -1,0 +1,101 @@
+652    Part IV / Perception
+sensory afferent neurons but is instead computed by 
+the auditory system from representations of the physi­
+cal cues.
+Sounds Convey Multiple Types of Information 
+to Hearing Animals
+Hearing helps to alert animals to the presence of 
+unseen dangers or opportunities and, in many species, 
+also serves as a means for communication. Information 
+about where sounds arise and what they mean must 
+be extracted from the representations of the physical 
+characteristics of sound at each of the ears. To under­
+stand how animals process sound, it is useful first to 
+consider which cues are available.
+Most vertebrates take advantage of having two 
+ears for localizing sounds in the horizontal plane. 
+Sound sources at different positions in that plane affect 
+the two ears differentially: Sound arrives earlier and 
+is more intense at the ear nearer the source (Figure 
+28–1A). Interaural time and intensity differences carry 
+information about where sounds arise.
+The size of the head determines how interaural 
+time delays are related to the location of sound sources; 
+the neuronal circuitry determines the precision with 
+which time delays are resolved. Because air pressure 
+waves travel at roughly 340 m/s in air, the maximal 
+interaural delay in humans is approximately 600 μs; in 
+small birds, the greatest delay is only 35 μs. Humans 
+can resolve the location of a sound source directly 
+ahead to within approximately 1 degree, correspond­
+ing to an interaural time difference of 10 μs. Interau­
+ral time differences are particularly well conveyed by 
+neurons that encode relatively low frequencies. These 
+neurons can fire at the same position in every cycle of 
+the sound and in this way encode the interaural time 
+difference as an interaural phase difference. Sounds of 
+high frequencies produce sound shadows or intensity 
+differences between the two ears. For many mammals 
+with small heads, high-frequency sounds provide the 
+primary cue for localizing sound in the horizontal 
+plane.
+Mammals can localize sounds in the vertical plane 
+and with a single ear using spectral filtering. High-
+frequency sounds, with wavelengths that are close to 
+or smaller than the dimensions of the head, shoulders, 
+and external ears, interact with those parts of the body 
+to produce constructive and destructive interference, 
+introducing broad spectral peaks and deep, narrow 
+spectral notches whose frequency changes with the 
+location of the sound (Figure 28–1B). High-frequency 
+sounds from different origins are filtered differently 
+because in mammals the shape of the external ear differs 
+back-to-front as well as top-to-bottom. Animals learn to 
+use these spectral cues to locate sound sources. If the 
+shape of the ear is experimentally altered, even adult 
+humans can learn to make use of a new pattern of spec­
+tral cues. If animals lose hearing in one ear, they lose 
+interaural timing and intensity cues and must depend 
+completely on spectral cues for localizing sounds.
+How do we make sense of the complex and chang­
+ing sounds that we hear? Most natural sounds contain 
+energy over a wide range of frequencies and change 
+rapidly with time. The information used to recognize 
+sounds varies among animal species, and depends on 
+listening conditions and experience. Human speech, 
+for example, can be understood in the midst of noise, 
+over electronic devices that distort sounds, and even 
+through cochlear implants. One reason for its robust­
+ness is that speech contains redundant cues: The vocal 
+apparatus produces sounds in which multiple param­
+eters covary. At the same time, this makes the task of 
+understanding how animals recognize patterns a com­
+plicated one. It is not clear which cues are used by ani­
+mals under various conditions.
+Music is a source of pleasure to human beings. 
+Musical instruments and human voices produce 
+sounds that have energy at the fundamental frequency 
+that corresponds to its perceived pitch, as well as at 
+multiples of that frequency, giving sounds a quality 
+that allows us, for example, to distinguish a flute from 
+a violin when their pitch is the same. Musical pitches 
+are largely in the low-frequency range in which audi­
+tory nerve fibers fire in phase with sounds. In music, 
+sounds are combined simultaneously to produce 
+chords and successively to produce melodies. Eupho­
+nious, pleasant chords elicit regular, periodic firing in 
+cochlear nerve fibers. In dissonant sounds, there is less 
+regularity both in the sound itself and in the firing of 
+auditory nerve fibers; the component frequencies are 
+so close that they interfere with one another instead of 
+periodically reinforcing one another.
+The Neural Representation of Sound in Central 
+Pathways Begins in the Cochlear Nuclei
+The neural pathways that process acoustic informa­
+tion extend from the ear to the brain stem, through the 
+midbrain and thalamus, to the cerebral cortex (Figure 
+28–2). Acoustic information is conveyed from cells in 
+the cochlear ganglion (see Figure 26–17) to the cochlear 
+nuclei in the brain stem. There information is received 
+by several different types of neurons, most of which 
+are arranged tonotopically.

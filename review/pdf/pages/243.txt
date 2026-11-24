@@ -1,0 +1,112 @@
+198    Part II / Cell and Molecular Biology of Cells of the Nervous System
+of migraine associated with an aura and muscle weak­
+ness. Certain mutations in the neuron-specific ATP1A3 
+isoform lead to rapid-onset dystonia parkinsonism, a 
+movement disorder that first occurs in late adolescence 
+or early adulthood. A different set of mutations lead to 
+a distinct neurological disorder, alternating hemiple­
+gia of childhood, a paralysis that affects one side of the 
+body and develops in children under the age of 2.
+Most neurons have relatively few Ca2+ pumps in 
+the plasma membrane. Instead, Ca2+ is transported 
+out of the cell primarily by the Na+-Ca2+ exchanger 
+(Figure 9–5B). This membrane protein is not an ATPase 
+but a different type of molecule called a cotransporter. 
+Cotransporters move one type of ion against its elec­
+trochemical gradient by using the energy stored in the 
+electrochemical gradient of a second ion. (The CLC 
+Cl--H+ cotransporter discussed in Chapter 8 is a type 
+of exchanger.) In the case of the Na+-Ca2+ exchanger, 
+the electrochemical gradient of Na+ drives the efflux 
+of Ca2+. The exchanger transports three or four Na+ 
+ions into the cell (down the electrochemical gradient 
+for Na+) for each Ca2+ ion it removes (against the elec­
+trochemical gradient of Ca2+). Because Na+ and Ca2+ 
+are transported in opposite directions, the exchanger 
+is termed an antiporter. Ultimately, it is the hydrolysis 
+of ATP by the Na+-K+ pump that provides the energy 
+(stored in the Na+ gradient) to maintain the function of 
+the Na+-Ca2+ exchanger. For this reason, ion flux driven 
+by cotransporters is often referred to as secondary active 
+transport, to distinguish it from the primary active 
+transport driven directly by ATPases.
+Chloride Ions Are Also Actively Transported
+So far, for simplicity, we have ignored the contribution 
+of chloride (Cl−) to the resting potential. However, in 
+most nerve cells, the Cl− gradient across the cell mem­
+brane is controlled by one or more active transport 
+mechanisms so that ECl differs from Vr. As a result, the 
+presence of open Cl− channels will bias the mem­
+brane potential toward its Nernst potential. Chloride 
+transporters typically use the energy stored in the gra­
+dients of other ions—they are cotransporters.
+Cell membranes contain a number of different 
+types of Cl− cotransporters (Figure 9–5B). Some trans­
+porters increase intracellular Cl− to levels greater 
+than those that would be passively reached if the Cl− 
+Nernst potential was equal to the resting potential. In 
+such cells, ECl is positive to Vr so that the opening of 
+Cl− channels depolarizes the membrane. An example 
+of this type of transporter is the Na+-K+-Cl− cotrans­
+porter. This protein transports two Cl− ions into the cell 
+together with one Na+ and one K+ ion. As a result, the 
+transporter is electroneutral. The Na+-K+-Cl− cotrans­
+porter differs from the Na+-Ca2+ exchanger in that the 
+former transports all three ions in the same direction—
+it is a symporter.
+In most neurons, the Cl− gradient is determined by 
+cotransporters that move Cl− out of the cell. This action 
+lowers the intracellular concentration of Cl− so that ECl 
+is typically more negative than the resting potential. 
+As a result, the opening of Cl− channels leads to an 
+influx of Cl− that hyperpolarizes the membrane. The 
+K+-Cl− cotransporter is an example of such a transport 
+mechanism; it moves one K+ ion out of the cell for each 
+Cl− ion it exports.
+Interestingly, in early neuronal development, 
+cells tend to express primarily the Na+-K+-Cl− cotrans­
+porter. As a result, at this stage the neurotransmitter 
+γ-aminobutyric acid (GABA), which activates ligand-
+gated Cl− channels, typically has an excitatory (depo­
+larizing) effect. As neurons develop, they begin to 
+express the K+-Cl- cotransporter, such that in most 
+mature neurons GABA typically hyperpolarizes the 
+membrane and thus acts as an inhibitory neurotrans­
+mitter. In some pathological conditions in adults, such 
+as certain types of epilepsy or chronic pain syndromes, 
+the expression pattern of the Cl− cotransporters may 
+revert to that of the immature nervous system. This 
+will lead to aberrant depolarizing responses to GABA 
+that can produce abnormally high levels of excitation.
+The Balance of Ion Fluxes in the Resting 
+Membrane Is Abolished During the 
+Action Potential
+In the nerve cell at rest, the steady Na+ influx is balanced 
+by a steady K+ efflux, so that the membrane potential 
+is constant. This balance changes when the membrane 
+is depolarized toward the threshold for an action 
+potential. As the membrane potential approaches this 
+threshold, voltage-gated Na+ channels open rapidly. 
+The resultant increase in membrane conductance to 
+Na+ causes the Na+ influx to exceed the K+ efflux once 
+threshold is exceeded, creating a net influx of positive 
+charge that causes further depolarization. The increase 
+in depolarization causes still more voltage-gated Na+ 
+channels to open, resulting in a greater influx of Na+, 
+which accelerates the depolarization even further.
+This regenerative, positive feedback cycle develops 
+explosively, driving the membrane potential rapidly 
+toward the Na+ equilibrium potential of +55 mV:
+E
+RT
+F ln [Na]
+[Na]
+58 mV
+log [440]
+[50] = +55 mV.
+Na
+o
+i
+=
+=
+×

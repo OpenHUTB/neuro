@@ -1,0 +1,336 @@
+{
+ "unit_id": "ch02_s003",
+ "entries": [
+  {
+   "en": "autosomal dominant nocturnal frontal lobe epilepsy (ADNFLE)",
+   "zh": "常染色体显性遗传夜间额叶癫痫",
+   "abbrev": [
+    "ADNFLE"
+   ],
+   "source_line": 663
+  },
+  {
+   "en": "canonical splice site mutation",
+   "zh": "经典剪切位点突变",
+   "abbrev": [],
+   "source_line": 988
+  },
+  {
+   "en": "PIWI-interacting RNA (piRNA)",
+   "zh": "与Piwi蛋白相作用的核糖核酸",
+   "abbrev": [
+    "piRNA"
+   ],
+   "source_line": 5476
+  },
+  {
+   "en": "sporadic AD",
+   "zh": "散发性阿尔茨海默病",
+   "abbrev": [],
+   "source_line": 6728
+  },
+  {
+   "en": "likely gene disrupting (LGD)",
+   "zh": "可能的基因破坏",
+   "abbrev": [
+    "LGD"
+   ],
+   "source_line": 3930
+  },
+  {
+   "en": "Alzheimer disease (AD)",
+   "zh": "阿尔茨海默病",
+   "abbrev": [
+    "AD"
+   ],
+   "source_line": 338
+  },
+  {
+   "en": "complementary DNA (cDNA)",
+   "zh": "互补脱氧核糖核酸",
+   "abbrev": [
+    "cDNA"
+   ],
+   "source_line": 1358
+  },
+  {
+   "en": "DeoxyriboNucleic Acid (DNA)",
+   "zh": "脱氧核糖核酸",
+   "abbrev": [
+    "DNA"
+   ],
+   "source_line": 1758
+  },
+  {
+   "en": "indel",
+   "zh": "插入缺失突变",
+   "abbrev": [],
+   "source_line": 3245
+  },
+  {
+   "en": "Alois Alzheimer",
+   "zh": "阿尔茨海默",
+   "abbrev": [],
+   "source_line": 328
+  },
+  {
+   "en": "apolipoprotein E (ApoE, APOE)",
+   "zh": "载脂蛋白E",
+   "abbrev": [
+    "ApoE, APOE"
+   ],
+   "source_line": 551
+  },
+  {
+   "en": "autosomal dominant (AD)",
+   "zh": "常染色体显性",
+   "abbrev": [
+    "AD"
+   ],
+   "source_line": 660
+  },
+  {
+   "en": "autosomal recessive (AR)",
+   "zh": "常染色体隐性",
+   "abbrev": [
+    "AR"
+   ],
+   "source_line": 666
+  },
+  {
+   "en": "Complete androgen insensitivity syndrome (CAIS)",
+   "zh": "完全型雄激素不敏感综合症",
+   "abbrev": [
+    "CAIS"
+   ],
+   "source_line": 1361
+  },
+  {
+   "en": "copy number variation (CNV)",
+   "zh": "拷贝数变异",
+   "abbrev": [
+    "CNV"
+   ],
+   "source_line": 1452
+  },
+  {
+   "en": "genotypephenotype",
+   "zh": "基因型-表现型",
+   "abbrev": [],
+   "source_line": 2658
+  },
+  {
+   "en": "induced pluripotent stem (iPS)",
+   "zh": "诱导的多能性干细胞",
+   "abbrev": [
+    "iPS"
+   ],
+   "source_line": 3239
+  },
+  {
+   "en": "long noncoding RNA (lncRNA)",
+   "zh": "长链非编码核糖核酸",
+   "abbrev": [
+    "lncRNA"
+   ],
+   "source_line": 3978
+  },
+  {
+   "en": "MECP2 duplication syndrome (MDS)",
+   "zh": "甲基-CpG结合蛋白重复综合症",
+   "abbrev": [
+    "MDS"
+   ],
+   "source_line": 4192
+  },
+  {
+   "en": "Non-coding RNA (ncRNA)",
+   "zh": "非编码核糖核酸",
+   "abbrev": [
+    "ncRNA"
+   ],
+   "source_line": 4814
+  },
+  {
+   "en": "N-ethylmaleimide-sensitive fusion protein (NSF)",
+   "zh": "N-乙基顺丁烯二酰亚胺敏感性的融合蛋白",
+   "abbrev": [
+    "NSF"
+   ],
+   "source_line": 4880
+  },
+  {
+   "en": "Premature stop codon",
+   "zh": "提前终止密码子",
+   "abbrev": [],
+   "source_line": 5682
+  },
+  {
+   "en": "Ribonucleic Acid interference (RNAi)",
+   "zh": "核糖核酸干扰",
+   "abbrev": [
+    "RNAi"
+   ],
+   "source_line": 6127
+  },
+  {
+   "en": "RNA-binding protein",
+   "zh": "核糖核酸结合蛋白",
+   "abbrev": [],
+   "source_line": 6196
+  },
+  {
+   "en": "sickle cell anemia",
+   "zh": "镰状细胞贫血",
+   "abbrev": [],
+   "source_line": 6544
+  },
+  {
+   "en": "single nucleotide polymorphism",
+   "zh": "单核苷酸多态性",
+   "abbrev": [],
+   "source_line": 6575
+  },
+  {
+   "en": "small noncoding RNA",
+   "zh": "小非编码核糖核酸",
+   "abbrev": [],
+   "source_line": 6629
+  },
+  {
+   "en": "% ？ Staufen",
+   "zh": "双链核糖核酸结合蛋白",
+   "abbrev": [],
+   "source_line": 6764
+  },
+  {
+   "en": "triplet repeat diseases",
+   "zh": "三核苷酸重复疾病",
+   "abbrev": [],
+   "source_line": 7397
+  },
+  {
+   "en": "alleles",
+   "zh": "等位基因",
+   "abbrev": [],
+   "source_line": 316
+  },
+  {
+   "en": "autism spectrum disorder (ASD)",
+   "zh": "孤独症谱系障碍",
+   "abbrev": [
+    "ASD"
+   ],
+   "source_line": 639
+  },
+  {
+   "en": "de novo mutation",
+   "zh": "新生突变",
+   "abbrev": [],
+   "source_line": 1688
+  },
+  {
+   "en": "frameshift mutation",
+   "zh": "框移突变",
+   "abbrev": [],
+   "source_line": 2483
+  },
+  {
+   "en": "generalized epilepsy with febrile seizures plus (GEFS+ syndrome)",
+   "zh": "全面性癫痫伴热性惊厥附加综合症",
+   "abbrev": [
+    "GEFS+ syndrome"
+   ],
+   "source_line": 2637
+  },
+  {
+   "en": "genetic markers of calcium transients (GCaMPs)",
+   "zh": "钙瞬变的遗传标记",
+   "abbrev": [
+    "GCaMPs"
+   ],
+   "source_line": 2640
+  },
+  {
+   "en": "genome-wide association studies (GWAS)",
+   "zh": "全基因组关联研究",
+   "abbrev": [
+    "GWAS"
+   ],
+   "source_line": 2655
+  },
+  {
+   "en": "Heritability",
+   "zh": "遗传可能性",
+   "abbrev": [],
+   "source_line": 3035
+  },
+  {
+   "en": "% high-function autism highfunctioning autism",
+   "zh": "高功能孤独症",
+   "abbrev": [],
+   "source_line": 3061
+  },
+  {
+   "en": "hnRNP (heterogeneous nuclear ribonucleoprotein)",
+   "zh": "异构核糖核蛋白颗粒",
+   "abbrev": [],
+   "source_line": 3082
+  },
+  {
+   "en": "huntingtin",
+   "zh": "亨廷顿蛋白",
+   "abbrev": [],
+   "source_line": 3151
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

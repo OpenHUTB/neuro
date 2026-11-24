@@ -1,0 +1,325 @@
+{
+ "unit_id": "ch00_g051",
+ "entries": [
+  {
+   "en": "Nairan Ramirez-Esparza",
+   "zh": "奈兰拉米雷斯-埃斯帕扎",
+   "abbrev": [],
+   "source_line": 4614
+  },
+  {
+   "en": "Müllerian inhibiting substance (MIS)",
+   "zh": "副中肾管抑制物",
+   "abbrev": [
+    "MIS"
+   ],
+   "source_line": 4556
+  },
+  {
+   "en": "myelin basic protein (MBP)",
+   "zh": "髓磷脂碱性蛋白",
+   "abbrev": [
+    "MBP"
+   ],
+   "source_line": 4571
+  },
+  {
+   "en": "myelin-associated glycoprotein (MAG)",
+   "zh": "髓磷脂相关糖蛋白",
+   "abbrev": [
+    "MAG"
+   ],
+   "source_line": 4580
+  },
+  {
+   "en": "Naja Ferjan Ramirez",
+   "zh": "纳亚费金拉米雷斯",
+   "abbrev": [],
+   "source_line": 4617
+  },
+  {
+   "en": "myelin protein zero (MPZ, P_0)",
+   "zh": "髓磷脂零蛋白",
+   "abbrev": [
+    "MPZ, P_0"
+   ],
+   "source_line": 4577
+  },
+  {
+   "en": "myosin heavy chain (MHC)",
+   "zh": "肌球蛋白重链",
+   "abbrev": [
+    "MHC"
+   ],
+   "source_line": 4595
+  },
+  {
+   "en": "Myotonic dystrophy",
+   "zh": "强直性肌营养不良",
+   "abbrev": [],
+   "source_line": 4598
+  },
+  {
+   "en": "Nathaniel Kleitman",
+   "zh": "纳撒尼尔克莱特曼",
+   "abbrev": [],
+   "source_line": 4626
+  },
+  {
+   "en": "Myotonin kinase",
+   "zh": "肌強直蛋白激酶",
+   "abbrev": [],
+   "source_line": 4601
+  },
+  {
+   "en": "Congenital muscular dystrophy",
+   "zh": "先天性肌营养不良",
+   "abbrev": [],
+   "source_line": 1410
+  },
+  {
+   "en": "Fukuyama congenital muscular dystrophy",
+   "zh": "福山型先天性肌营养不良",
+   "abbrev": [],
+   "source_line": 2540
+  },
+  {
+   "en": "Müller glia",
+   "zh": "米勒胶质细胞",
+   "abbrev": [],
+   "source_line": 4559
+  },
+  {
+   "en": "Necker cube",
+   "zh": "内克尔立方体",
+   "abbrev": [],
+   "source_line": 4638
+  },
+  {
+   "en": "Nemaline rod myopathy",
+   "zh": "杆状体肌病",
+   "abbrev": [],
+   "source_line": 4641
+  },
+  {
+   "en": "Calcium-calmodulin (CaM)-dependent protein kinase II (CaMKII)",
+   "zh": "钙/钙调蛋白依赖性蛋白激酶 2",
+   "abbrev": [
+    "CaM",
+    "CaMKII"
+   ],
+   "source_line": 955
+  },
+  {
+   "en": "myasthenia gravis (MG)",
+   "zh": "重症肌无力",
+   "abbrev": [
+    "MG"
+   ],
+   "source_line": 4568
+  },
+  {
+   "en": "mylohyoid muscle",
+   "zh": "下颌舌骨肌",
+   "abbrev": [],
+   "source_line": 4586
+  },
+  {
+   "en": "myotubular myopathy",
+   "zh": "肌管性肌病",
+   "abbrev": [],
+   "source_line": 4604
+  },
+  {
+   "en": "Nancy Kanwisher",
+   "zh": "南希坎韦施",
+   "abbrev": [],
+   "source_line": 4620
+  },
+  {
+   "en": "oligodendrocyte-myelin glycoprotein (OMgp)",
+   "zh": "髓鞘少突胶质细胞糖蛋白",
+   "abbrev": [
+    "OMgp"
+   ],
+   "source_line": 4965
+  },
+  {
+   "en": "proximal myotonic dystrophy",
+   "zh": "近端肌强直性肌病",
+   "abbrev": [],
+   "source_line": 5817
+  },
+  {
+   "en": "Becker muscular dystrophy",
+   "zh": "贝克肌营养不良",
+   "abbrev": [],
+   "source_line": 767
+  },
+  {
+   "en": "cGMP-dependent protein kinase (PKG)",
+   "zh": "环磷酸腺苷依赖蛋白激酶",
+   "abbrev": [
+    "PKG"
+   ],
+   "source_line": 1151
+  },
+  {
+   "en": "DMD",
+   "zh": "进行性肌营养不良症",
+   "abbrev": [],
+   "source_line": 1833
+  },
+  {
+   "en": "dystroglycan",
+   "zh": "肌营养不良蛋白聚糖",
+   "abbrev": [],
+   "source_line": 1981
+  },
+  {
+   "en": "Emery-Dreifuss muscular dystrophy",
+   "zh": "埃默里-德赖弗斯肌营养不良",
+   "abbrev": [],
+   "source_line": 2103
+  },
+  {
+   "en": "glial-fibrillary acidic protein (GFAP)",
+   "zh": "胶质纤维酸性蛋白",
+   "abbrev": [
+    "GFAP"
+   ],
+   "source_line": 2729
+  },
+  {
+   "en": "guanylate kinase associated protein (GK-associated protein)",
+   "zh": "鸟苷酸激酶相关蛋白",
+   "abbrev": [],
+   "source_line": 2886
+  },
+  {
+   "en": "limb-girdle muscular dystrophy (LGMD)",
+   "zh": "肢带型肌营养不良",
+   "abbrev": [
+    "LGMD"
+   ],
+   "source_line": 3936
+  },
+  {
+   "en": "mitogen-activated protein kinase (MAP kinase, MAPK)",
+   "zh": "有丝分裂原活化蛋白激酶",
+   "abbrev": [
+    "MAP kinase, MAPK"
+   ],
+   "source_line": 4436
+  },
+  {
+   "en": "mustached bat",
+   "zh": "胡须蝙蝠",
+   "abbrev": [],
+   "source_line": 4565
+  },
+  {
+   "en": "myelinated axon",
+   "zh": "有髓轴突",
+   "abbrev": [],
+   "source_line": 4574
+  },
+  {
+   "en": "Neal Cohen",
+   "zh": "尼尔科恩",
+   "abbrev": [],
+   "source_line": 4632
+  },
+  {
+   "en": "Nebulin",
+   "zh": "伴肌动蛋白",
+   "abbrev": [],
+   "source_line": 4635
+  },
+  {
+   "en": "nebulin",
+   "zh": "伴肌动蛋白",
+   "abbrev": [],
+   "source_line": 4644
+  },
+  {
+   "en": "Oculopharyngeal dystrophy",
+   "zh": "眼咽型肌营养不良",
+   "abbrev": [],
+   "source_line": 4917
+  },
+  {
+   "en": "protein kinase A (PKA)",
+   "zh": "蛋白激酶A",
+   "abbrev": [
+    "PKA"
+   ],
+   "source_line": 5784
+  },
+  {
+   "en": "protein kinase B (PKA, Akt)",
+   "zh": "蛋白激酶B",
+   "abbrev": [
+    "PKA, Akt"
+   ],
+   "source_line": 5787
+  },
+  {
+   "en": "protein kinase C (PKC)",
+   "zh": "蛋白激酶C",
+   "abbrev": [
+    "PKC"
+   ],
+   "source_line": 5790
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

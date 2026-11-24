@@ -1,0 +1,330 @@
+{
+ "unit_id": "ch57_s001",
+ "entries": [
+  {
+   "en": "DMD",
+   "zh": "进行性肌营养不良症",
+   "abbrev": [],
+   "source_line": 1833
+  },
+  {
+   "en": "compound muscle action potential (CMAP)",
+   "zh": "复合肌肉动作电位",
+   "abbrev": [
+    "CMAP"
+   ],
+   "source_line": 1373
+  },
+  {
+   "en": "motor unit potentials (MUP)",
+   "zh": "运动单位电位波",
+   "abbrev": [
+    "MUP"
+   ],
+   "source_line": 4514
+  },
+  {
+   "en": "Myotonic dystrophy",
+   "zh": "强直性肌营养不良",
+   "abbrev": [],
+   "source_line": 4598
+  },
+  {
+   "en": "peronial myoatrophy (Charcot-Marie-Tooth, CMT)",
+   "zh": "遗传性神经性肌萎缩",
+   "abbrev": [],
+   "source_line": 5347
+  },
+  {
+   "en": "Preganglionic autonomic motor neurons (PGC)",
+   "zh": "节前自主运动神经元",
+   "abbrev": [
+    "PGC"
+   ],
+   "source_line": 5676
+  },
+  {
+   "en": "compound nerve action potential",
+   "zh": "复合神经动作电位",
+   "abbrev": [],
+   "source_line": 1376
+  },
+  {
+   "en": "Congenital muscular dystrophy",
+   "zh": "先天性肌营养不良",
+   "abbrev": [],
+   "source_line": 1410
+  },
+  {
+   "en": "congenital sensory neuropathy",
+   "zh": "先天性感觉性神经病变",
+   "abbrev": [],
+   "source_line": 1416
+  },
+  {
+   "en": "distal myofibrillar myopathy",
+   "zh": "远端肌纤维性肌病",
+   "abbrev": [],
+   "source_line": 1827
+  },
+  {
+   "en": "dystroglycan",
+   "zh": "肌营养不良蛋白聚糖",
+   "abbrev": [],
+   "source_line": 1981
+  },
+  {
+   "en": "Fukuyama congenital muscular dystrophy",
+   "zh": "福山型先天性肌营养不良",
+   "abbrev": [],
+   "source_line": 2540
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "left flexor motor neurons (lFmn)",
+   "zh": "左屈肌运动神经元",
+   "abbrev": [
+    "lFmn"
+   ],
+   "source_line": 3879
+  },
+  {
+   "en": "proximal myotonic dystrophy",
+   "zh": "近端肌强直性肌病",
+   "abbrev": [],
+   "source_line": 5817
+  },
+  {
+   "en": "right flexor motor neurons (rFmn)",
+   "zh": "右屈肌运动神经元",
+   "abbrev": [
+    "rFmn"
+   ],
+   "source_line": 6166
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "Babinski sign",
+   "zh": "巴彬斯基症",
+   "abbrev": [],
+   "source_line": 688
+  },
+  {
+   "en": "Becker muscular dystrophy",
+   "zh": "贝克肌营养不良",
+   "abbrev": [],
+   "source_line": 767
+  },
+  {
+   "en": "brain derived neurotrophic factor (BDNF)",
+   "zh": "脑源性神经营养因子",
+   "abbrev": [
+    "BDNF"
+   ],
+   "source_line": 878
+  },
+  {
+   "en": "compound action potentials",
+   "zh": "复合动作电位",
+   "abbrev": [],
+   "source_line": 1370
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "creatine phosphokinase (CPK)",
+   "zh": "肌酸磷酸激酶",
+   "abbrev": [
+    "CPK"
+   ],
+   "source_line": 1526
+  },
+  {
+   "en": "dorsal premotor cortex (PMd)",
+   "zh": "背侧前运动皮层",
+   "abbrev": [
+    "PMd"
+   ],
+   "source_line": 1879
+  },
+  {
+   "en": "Duchenne",
+   "zh": "杜氏营养不良症",
+   "abbrev": [],
+   "source_line": 1975
+  },
+  {
+   "en": "Emery-Dreifuss muscular dystrophy",
+   "zh": "埃默里-德赖弗斯肌营养不良",
+   "abbrev": [],
+   "source_line": 2103
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "limb-girdle muscular dystrophy (LGMD)",
+   "zh": "肢带型肌营养不良",
+   "abbrev": [
+    "LGMD"
+   ],
+   "source_line": 3936
+  },
+  {
+   "en": "maximal voluntary contraction (MVC)",
+   "zh": "最大自主收缩",
+   "abbrev": [
+    "MVC"
+   ],
+   "source_line": 4168
+  },
+  {
+   "en": "motor neurons (MN)",
+   "zh": "运动神经元",
+   "abbrev": [
+    "MN"
+   ],
+   "source_line": 4496
+  },
+  {
+   "en": "motor neuron pool",
+   "zh": "运动神经元池",
+   "abbrev": [],
+   "source_line": 4499
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "Oculopharyngeal dystrophy",
+   "zh": "眼咽型肌营养不良",
+   "abbrev": [],
+   "source_line": 4917
+  },
+  {
+   "en": "phosphate-activated glutaminase (PAG)",
+   "zh": "磷酸激活的谷氨酰胺酶",
+   "abbrev": [
+    "PAG"
+   ],
+   "source_line": 5410
+  },
+  {
+   "en": "premotor cortex",
+   "zh": "前运动皮层",
+   "abbrev": [],
+   "source_line": 5537
+  },
+  {
+   "en": "potassium-aggravated myotonia",
+   "zh": "钾加重性肌强直",
+   "abbrev": [],
+   "source_line": 5653
+  },
+  {
+   "en": "predorsal premotor cortex (pre-PMd)",
+   "zh": "背前前运动皮层",
+   "abbrev": [
+    "pre-PMd"
+   ],
+   "source_line": 5667
+  },
+  {
+   "en": "survival motor neuron (SMN)",
+   "zh": "运动神经元生存",
+   "abbrev": [
+    "SMN"
+   ],
+   "source_line": 6977
+  },
+  {
+   "en": "ventral premotor cortex (PMv)",
+   "zh": "腹侧前运动皮层",
+   "abbrev": [
+    "PMv"
+   ],
+   "source_line": 7603
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

@@ -1,0 +1,24 @@
+{"schema_version":"1.0","unit_id":"ch06_s003","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":492,"line_end":492,"original":"人类核磁共振成像研究","replacement":"人类功能性核磁共振成像研究","category":"term","severity":"major","rationale":"本句对应英文标题“fMRI Studies in Humans Have Inspired Neurophysiological Studies in Animals”，讨论的是 fMRI；此处脱漏“功能性”只剩“核磁共振成像（MRI）”，把 fMRI 与 MRI 混为一谈，与本节行 488、500 的全称不一致。","confidence":0.82,"basis":"glossary: functional magnetic resonance imaging (fMRI) = 功能性核磁共振成像；同节行 500“人类功能性核磁共振成像的发现”；chap06_en_excerpt 第 50 行标题"},
+  {"id":"g002","line_start":487,"line_end":487,"original":"大脑和大脑理论","replacement":"大脑和心智理论","category":"term","severity":"minor","rationale":"“大脑和大脑理论”重复“大脑”且不成义，疑为原文 theories of brain and mind 中 mind 被误并作“大脑”；mind 全书通行译“心智”（96 处），此处应作“大脑和心智理论”。","confidence":0.5,"basis":"inferred（原文未见；mind=心智 见全书 96 处用法及 preface 中英对照表）"},
+  {"id":"g003","line_start":486,"line_end":486,"original":"基本神经生物学构建模块","replacement":"基本神经生物学构成单元","category":"term","severity":"minor","rationale":"building blocks 的汉语固定说法是“基本单元/构成单元”；“构建模块”为生硬直译，且“模块”在全书专指 module（102 处），此处易生混淆。","confidence":0.55,"basis":"inferred（chap42 作“基本构件”、chap07/chap39/chap57 作“基本单元”；“模块”全书仅表 module）"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"功能性核磁共振成像","en":"functional magnetic resonance imaging (fMRI)","source":"glossary","line_start":484},
+  {"kind":"concept","zh":"面部感知","en":"face perception","source":"inferred","line_start":492},
+  {"kind":"concept","zh":"记忆","en":"memory","source":"inferred","line_start":493},
+  {"kind":"concept","zh":"决策","en":"decision making","source":"glossary","line_start":494},
+  {"kind":"concept","zh":"认知心理学","en":"cognitive psychology","source":"inferred","line_start":487},
+  {"kind":"concept","zh":"计算模型","en":"computational model","source":"inferred","line_start":487},
+  {"kind":"concept","zh":"系统神经科学","en":"systems neuroscience","source":"inferred","line_start":493},
+  {"kind":"concept","zh":"神经生物学测量","en":"neurobiological measurement","source":"inferred","line_start":487},
+  {"kind":"style","zh":"术语首次出现用 \\textit 包裹","en":"italicized introduced terms","source":"inferred","line_start":492},
+  {"kind":"style","zh":"阿拉伯数字（3 个例子）","en":"Arabic numerals per style rule","source":"inferred","line_start":491}
+ ],
+ "conflicts":[
+  {"en":"functional magnetic resonance imaging (fMRI)","variants":["功能性核磁共振成像","功能磁共振成像","核磁共振成像"],"proposed_canonical":"功能性核磁共振成像","basis":"术语表登记名；全章 101 处对该异译 11 处；本节标题与行 486、488 均用全称；“核磁共振成像”仅对应 MRI，不可代指 fMRI"},
+  {"en":"face perception","variants":["面部感知","面孔感知"],"proposed_canonical":"面部感知","basis":"本章 2 处均作“面部感知”，与 CHANGELOG 已定“面部识别块”一致；chap62 有 1 处“面孔感知”为跨章异译（glossary 中 FFA/prosopagnosia 用“面孔”，属另一处待全局统一的问题）"},
+  {"en":"building blocks","variants":["构建模块","基本构件","基本单元"],"proposed_canonical":"基本构成单元","basis":"“模块”全书专表 module（102 处），不宜再承担 building blocks；通行译法为“基本单元/构成单元”"}
+ ],
+ "notes":"未改动任何 .tex。行 491“3 个例子”用阿拉伯数字、行 492–494 术语用 \\textit 强调，均合本身体例（本章对血氧水平依赖、多元模式分析等一律如此处理），故不提 patch。行 492“启发了动物研究”较英文标题“Neurophysiological Studies in Animals”信息有减损，但属概括性表述，未按术语问题处理。行 484 标题“基本的见解”对应 fundamental insights，可作“基础性洞见”，属措辞层面，未提。全程未使用 fMRI 缩写，符合“尽量用中文全称”的体例。"}

@@ -1,0 +1,334 @@
+{
+ "unit_id": "ch59_s004",
+ "entries": [
+  {
+   "en": "Harold Wilson",
+   "zh": "哈罗德威尔逊",
+   "abbrev": [],
+   "source_line": 2976
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "episodic memory",
+   "zh": "情景记忆",
+   "abbrev": [],
+   "source_line": 2177
+  },
+  {
+   "en": "likely gene disrupting (LGD)",
+   "zh": "可能的基因破坏",
+   "abbrev": [
+    "LGD"
+   ],
+   "source_line": 3930
+  },
+  {
+   "en": "receiver operating characteristic (ROC)",
+   "zh": "受试者工作特征",
+   "abbrev": [
+    "ROC"
+   ],
+   "source_line": 5985
+  },
+  {
+   "en": "unilateral neglect",
+   "zh": "单侧忽视",
+   "abbrev": [],
+   "source_line": 7504
+  },
+  {
+   "en": "% 术语表 % 安装英文字母的顺序进行排列（但不区分大小写） % 空格、数字在英文字符之前，特殊符号在英文符号之后 % 参考： https://zhuanlan.zhihu.com/p/273186198 %chap:preface %tablehtbp % 2tabular@#1@#2tabular %换行指令 % % 名词列表 tab:0_1 1.0 %设置表格内行间距 %4.5mm longtablelll % 参考：https://blog.csdn.net/weixin_43849277/article/details/115249293 % 设置标题的字体 % 字体设为small（对应五号字体，还有其他选择） % bf表示加粗显示 % stretch=1.25表示1.25倍行距 % justification=raggedright设置左对齐，默认情况应该就是左对齐，不齐可能是设置了首部缩进。 font=large,bf,stretch=1.25 % https://blog.csdn.net/maths_girl/article/details/107030167 *专用名词中英对照表 tab:0_1 英文（缩略词）",
+   "zh": "中文",
+   "abbrev": [],
+   "source_line": 24
+  },
+  {
+   "en": "% 不能识别物体，但简单的感觉技巧可表现正常；通常由大脑后顶叶区的损伤所引起 agnosia",
+   "zh": "失认症",
+   "abbrev": [],
+   "source_line": 262
+  },
+  {
+   "en": "% 严重的记忆或学习能力丧失 amnesia",
+   "zh": "遗忘症",
+   "abbrev": [],
+   "source_line": 370
+  },
+  {
+   "en": "amnesic patients (AMN)",
+   "zh": "失忆症患者",
+   "abbrev": [
+    "AMN"
+   ],
+   "source_line": 376
+  },
+  {
+   "en": "Apperceptive agnosia",
+   "zh": "统觉性失认症",
+   "abbrev": [],
+   "source_line": 548
+  },
+  {
+   "en": "central pattern generators (CPGs)",
+   "zh": "中枢模式发生器",
+   "abbrev": [
+    "CPGs"
+   ],
+   "source_line": 1095
+  },
+  {
+   "en": "dysdiadochokinesia",
+   "zh": "轮替运动障碍",
+   "abbrev": [],
+   "source_line": 1966
+  },
+  {
+   "en": "engram",
+   "zh": "记忆的痕迹",
+   "abbrev": [],
+   "source_line": 2138
+  },
+  {
+   "en": "executive control processes",
+   "zh": "执行控制过程",
+   "abbrev": [],
+   "source_line": 2243
+  },
+  {
+   "en": "form agnosia",
+   "zh": "形状失认症",
+   "abbrev": [],
+   "source_line": 2443
+  },
+  {
+   "en": "Generalized anxiety disorder (GAD)",
+   "zh": "广泛性焦虑障碍",
+   "abbrev": [
+    "GAD"
+   ],
+   "source_line": 2634
+  },
+  {
+   "en": "hippocampal formation",
+   "zh": "海马体结构",
+   "abbrev": [],
+   "source_line": 3076
+  },
+  {
+   "en": "inner subventricular zone (ISVZ)",
+   "zh": "室下内侧区",
+   "abbrev": [
+    "ISVZ"
+   ],
+   "source_line": 3302
+  },
+  {
+   "en": "Kalman filter decoding movement velocity (V-KF)",
+   "zh": "解码运动速度卡尔曼滤波器",
+   "abbrev": [
+    "V-KF"
+   ],
+   "source_line": 3657
+  },
+  {
+   "en": "left CPG (lF)",
+   "zh": "左中枢模式发生器",
+   "abbrev": [
+    "lF"
+   ],
+   "source_line": 3876
+  },
+  {
+   "en": "medial intraparietal area (MIP)",
+   "zh": "内顶叶内区",
+   "abbrev": [
+    "MIP"
+   ],
+   "source_line": 4217
+  },
+  {
+   "en": "medial superior temporal area (MST)",
+   "zh": "上颞内侧区",
+   "abbrev": [
+    "MST"
+   ],
+   "source_line": 4247
+  },
+  {
+   "en": "medial superior temporal (MST)",
+   "zh": "内侧颞叶上部",
+   "abbrev": [
+    "MST"
+   ],
+   "source_line": 4259
+  },
+  {
+   "en": "medial temporal (MT)",
+   "zh": "内侧颞叶",
+   "abbrev": [
+    "MT"
+   ],
+   "source_line": 4262
+  },
+  {
+   "en": "mild cognitive impairment (MCI)",
+   "zh": "轻度认知损伤",
+   "abbrev": [
+    "MCI"
+   ],
+   "source_line": 4415
+  },
+  {
+   "en": "motor unit potentials (MUP)",
+   "zh": "运动单位电位波",
+   "abbrev": [
+    "MUP"
+   ],
+   "source_line": 4514
+  },
+  {
+   "en": "movement-related neuron",
+   "zh": "运动相关神经元",
+   "abbrev": [],
+   "source_line": 4520
+  },
+  {
+   "en": "non-voltage-activated sodium leak nonselective (NALCN)",
+   "zh": "非电压激活钠泄漏非选择性",
+   "abbrev": [
+    "NALCN"
+   ],
+   "source_line": 4817
+  },
+  {
+   "en": "% 从简单提示中回忆详细事件的能力,被称为“模式完成” pattern completion",
+   "zh": "模式完成",
+   "abbrev": [],
+   "source_line": 5226
+  },
+  {
+   "en": "percentage of maximum score possible (POMP)",
+   "zh": "可能的最大分数百分比",
+   "abbrev": [
+    "POMP"
+   ],
+   "source_line": 5305
+  },
+  {
+   "en": "PIWI-interacting RNA (piRNA)",
+   "zh": "与Piwi蛋白相作用的核糖核酸",
+   "abbrev": [
+    "piRNA"
+   ],
+   "source_line": 5476
+  },
+  {
+   "en": "prosopagnosia",
+   "zh": "面孔失认症",
+   "abbrev": [],
+   "source_line": 5781
+  },
+  {
+   "en": "regional cerebral metabolic rate for glucose (rCMRglc)",
+   "zh": "区域大脑葡萄糖代谢率",
+   "abbrev": [
+    "rCMRglc"
+   ],
+   "source_line": 6024
+  },
+  {
+   "en": "right CPG (rF)",
+   "zh": "右中枢模式发生器",
+   "abbrev": [
+    "rF"
+   ],
+   "source_line": 6160
+  },
+  {
+   "en": "Sarah Wilson",
+   "zh": "莎拉威尔逊",
+   "abbrev": [],
+   "source_line": 6348
+  },
+  {
+   "en": "selective serotonin reuptake inhibitors (SSRI)",
+   "zh": "选择性5-羟色胺再吸收抑制剂",
+   "abbrev": [
+    "SSRI"
+   ],
+   "source_line": 6404
+  },
+  {
+   "en": "sequestosome 1",
+   "zh": "选择性自噬接头蛋白1",
+   "abbrev": [],
+   "source_line": 6427
+  },
+  {
+   "en": "% 深度睡眠的最深阶段，脑电图呈现慢波 stage N3",
+   "zh": "非快速眼动阶段 3",
+   "abbrev": [],
+   "source_line": 6735
+  },
+  {
+   "en": "subject",
+   "zh": "受试者 Submodality && 亚模态",
+   "abbrev": [],
+   "source_line": 6864
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

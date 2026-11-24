@@ -1,0 +1,110 @@
+266    Part III / Synaptic Transmission
+Figure 12–11  The ACh receptor subunits are homologous 
+membrane-spanning proteins.
+A. Each subunit contains a large extracellular N-terminus, four 
+membrane-spanning α-helixes (M1–M4), and a short extracel­
+lular C-terminus. The N-terminus contains the ACh-binding site, 
+and the membrane helixes form the pore.
+B. The five subunits are arranged such that they form a central 
+aqueous channel, with the M2 segment of each subunit form­
+ing the lining of the pore. The γ-subunit lies between the two 
+α-subunits. (Dimensions are not to scale.)
+C. Negatively charged amino acids on each subunit form three 
+rings of negative charge around the pore. As an ion traverses 
+the channel, it encounters these rings of charge. The rings 
+at the external and internal surfaces of the cell membrane 
+(1, 3) may serve as prefilters that help repel anions and form 
+divalent cation blocking sites. The central ring near the cyto­
+plasmic side of the membrane bilayer (2) may contribute more 
+importantly to establishing the specific cation selectivity of 
+the selectivity filter, which is the narrowest region of the pore.
+D. A high-resolution X-ray crystal structure model of a 
+human neuronal nicotinic ACh receptor-channel. Right: 
+A top-down view of the open channel, which is composed 
+of two a4-subunits and three b2-subunits arranged around 
+the central pore. These subunits are closely related 
+variants of the α- and β-subunits of the muscle receptor. 
+Two molecules of nicotine (atoms shown as red spheres) 
+are bound to the receptor. A permeating cation is shown as 
+a pink sphere.Center: A side view of the receptor showing 
+the location of the phospholipid bilayer of the membrane 
+and bound nicotine. Left: A side view of a single α4-subunit 
+in the plane of the membrane. The amino-terminus of the 
+subunit consists of a large extracellular domain. Loop C 
+helps form the ligand-binding site. The β1-β2 and cys-loops 
+at the interface between the extracellular domain and the 
+M1–M4 membrane-spanning α-helixes transmit a confor­
+mational change from the ligand-binding site to the pore 
+to open the channel. (Reproduced, with permission, from 
+Morales-Perez et al. 2016. Copyright © 2016 Springer 
+Nature.)
+A  A single subunit in the
+ 
+ACh receptor-channel
+D
+NH2
+COOH
+Extracellular 
+side
+Cytoplasmic 
+side
+Extracellular 
+side
+Cytoplasmic 
+side
+δ
+α
+α γ
+β
+M1
+M2
+M4 M3
+M3
+M1
+M4
+M2
+C  Functional model of 
+ 
+ACh receptor-channel
+Extracellular
+side
+Funnel shaped
+entrance region
+Exit region
+Ion selective pore
+Nicotine
+Cytoplasmic
+side
+δ
+α
+β
+–
+–
+–
+–
+–
+–
+–
+–
+1
+2
+3
+B  Arrangement of subunits
+    surrounding the channel
+    pore
+β2
+β2
+β1-β2 loop
+M1
+M4
+M2
+M2-M3 loop
+Loop C 
+Cys-loop
+M3
+C
+β2
+α4
+α4
+N
+α4

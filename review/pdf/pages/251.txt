@@ -1,0 +1,220 @@
+206    Part II / Cell and Molecular Biology of Cells of the Nervous System
+neuron are added together at the trigger zone of the 
+axon (Chapter 13). Second, electrotonic conduction is a 
+factor in the propagation of the action potential. Once 
+the membrane at any point along an axon has been 
+depolarized beyond threshold, an action potential is 
+generated in that region. This local depolarization 
+spreads passively down the axon, causing successive 
+adjacent regions of the membrane to reach the thresh­
+old for generating an action potential (Figure 9–12). 
+Thus, the depolarization spreads along the length of the 
+axon by local current driven by the difference in poten­
+tial between the active and resting regions of the axon 
+membrane. In axons with longer length constants, local 
+current spreads a greater distance down the axon, and 
+therefore, the action potential propagates more rapidly.
+Large Axons Are More Easily Excited 
+Than Small Axons
+The influence of axonal geometry on action poten­
+tial conduction plays an important role in a common 
+neurological exam. In the examination of a patient for 
+A
+2
+3
+1
+2
+3
+1
+Direction of 
+propagation
+Distance
++50 mV
+–60 mV
+0 mV
++50 mV
+–60 mV
+0 mV
+Vm
+B
+Vm
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+–
++
+–
+–
++
+–
++
+–
++
+–
++
+–
++
+–
++
+–
++
++
+–
++
+–
++
+– –
++
+–
++
+–
++
+–
++
+–
+–
++
+–
++
+–
++
+–
++
+–
++
+–
++
+–
++
++
+–
++
+–
++
+–
++
+–
++
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+–
+–
+–
++
++
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+Figure 9–12  Electrotonic conduction contrib­
+utes to propagation of the action potential.
+A. An action potential propagating from right to 
+left causes a difference in membrane potential 
+between two adjacent regions of the axon. The 
+difference creates a local-circuit current that 
+causes the depolarization to spread passively. 
+Current spreads from the more positive active 
+region (2) to the less positive resting region 
+ahead of the action potential (1), as well as to 
+the less positive area behind the action potential 
+(3). However, because there is also an increase 
+in membrane K+ conductance in the wake of the 
+action potential (Chapter 10), the buildup of posi­
+tive charge along the inner side of the membrane 
+in area 3 is more than balanced by the local 
+efflux of K+, allowing this region of membrane to 
+repolarize.
+B. A short time later, the action potential has 
+traveled down the axon and the process is 
+repeated.
+diseases of peripheral nerves, the nerve often is stim­
+ulated by passing current between a pair of external 
+cutaneous electrodes placed over the nerve, and the 
+population of resulting action potentials (the compound 
+action potential) is recorded farther along the nerve 
+by a second pair of cutaneous voltage-recording elec­
+trodes. In this situation, the total number of axons that 
+generate action potentials varies with the amplitude of 
+the current pulse (Chapter 57).
+To drive a cell to threshold, a stimulating current 
+from the positive electrode must pass through the cell 
+membrane into the axon. There it travels along the 
+axoplasmic core, eventually exiting the axon into the 
+extracellular fluid through the membrane to reach 
+the second (negative) electrode. However, most of 
+the stimulating current does not even enter the axon, 
+moving instead through neighboring axons or through 
+the low-resistance pathway of the extracellular fluid. 
+Thus, the axons into which current enters most easily 
+are the ones most excitable.
+In general, axons with the largest diameter have 
+the lowest threshold for such excitation. The greater the 

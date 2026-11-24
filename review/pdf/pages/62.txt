@@ -1,0 +1,107 @@
+Chapter 1 / The Brain and Behavior    17
+Motor cortex
+(Precentral gyrus)
+Somatic sensory
+cortex (Postcentral
+gyrus)
+Occipital
+lobe
+Temporal lobe
+Frontal lobe
+Central sulcus
+Lateral sulcus
+Broca’s
+area
+Vocalization region
+of motor area
+Arcuate
+fasciculus
+Auditory cortex
+Wernicke’s
+area
+Visual
+cortex
+Visual word
+form area
+Angular gyrus
+Parietal lobe
+“The Symptom-Complex of Aphasia: A Psychologi­
+cal Study on an Anatomical Basis.” In it he described 
+another type of aphasia, a failure of comprehension rather 
+than speech: a receptive as opposed to an expressive mal­
+function. Whereas Broca’s patients could understand 
+language but not speak, Wernicke’s patient could form 
+words but could not understand language and produced 
+senseless, yet grammatical, sentences. Moreover, the 
+locus of this new type of aphasia was different from 
+that described by Broca. The lesion occurred in the 
+posterior part of the cerebral cortex where the tempo­
+ral lobe meets the parietal lobe (Figure 1–6).
+Figure 1–6  Language processing engages several regions 
+of the left cerebral hemisphere.
+Broca’s area controls the production of speech. It lies near the 
+region of the motor area that controls the mouth and tongue 
+movements that form words. Wernicke’s area processes audi­
+tory input for language and is important for understanding 
+speech. It lies near the primary auditory cortex and the angular 
+gyrus. The French neurologist Jules Dejerine proposed in the 
+1890s that a polymodal sensory area in the angular gyrus inte­
+grates information from vision and audition to represent 
+words, but more recent studies implicate a more ventral occipi­
+totemporal cortical area for processing of visual words. 
+Wernicke’s area communicates with Broca’s area by a bidirec­
+tional pathway, part of which is made up of the arcuate fascicu­
+lus. (Adapted, with permission, from Geschwind 1979.)
+On the basis of this discovery, and the work of 
+Broca, Fritsch, and Hitzig, Wernicke formulated a 
+neural model of language that attempted to reconcile 
+and extend the predominant theories of brain function 
+at that time. Phrenologists and cellular connectionists 
+argued that the cerebral cortex was a mosaic of func­
+tionally specific areas, whereas the holistic aggregate-field 
+school claimed that every mental function involved 
+the entire cerebral cortex. Wernicke proposed that only 
+the most basic mental functions, those concerned with 
+simple perceptual and motor activities, are mediated 
+entirely by neurons in discrete local areas of the cortex. 
+More complex cognitive functions, he argued, result 
+from interconnections between several functional 
+sites. By integrating the principle of localized function 
+within a connectionist framework, Wernicke empha­
+sized the idea that different components of a single 
+behavior are likely to be processed in several regions 
+of the brain. He was thus the first to advance the idea 
+of distributed processing, now a central tenet of neural 
+science.
+Wernicke postulated that language involves sepa­
+rate motor and sensory programs, each governed by 
+distinct regions of cortex. He proposed that the motor 
+program that governs the mouth movements for 
+speech is located in Broca’s area, suitably situated in 
+front of the region of the motor area that controls the 
+mouth, tongue, palate, and vocal cords (Figure 1–6). 
+He next assigned the sensory program that governs 
+word perception to the temporal lobe area that he had 
+discovered, now called Wernicke’s area. This region is 
+surrounded by the auditory cortex and by areas now 
+known collectively as association cortex, integrating 
+auditory, visual, and somatic sensations. According to 
+Wernicke’s model, the communication between these 
+two language centers was mediated via a large bundle 
+of axons known as the arcuate fasciculus.
+Thus Wernicke formulated the first coherent neu­
+ral model for language that is still useful today, with 
+important modifications and elaborations described in 
+Chapter 55. According to this model, the neural pro­
+cessing of spoken or written words begins in separate 
+sensory areas of the cortex specialized for auditory or 
+visual information. This information is then conveyed, 
+via intermediate association areas that extract features 
+suitable for recognition of spoken or written words, 
+to Wernicke’s area, where it is recognized as language 
+and associated with meaning.
+The power of Wernicke’s model was not only its 
+completeness but also its predictive utility. This model 
+correctly predicted a third type of aphasia, one that 
+results from disconnection. In this type, the recep­
+tive and expressive zones for speech are intact but 

@@ -1,0 +1,107 @@
+Chapter 34 / Voluntary Movement: Motor Cortices    827
+Figure 34–5  (Opposite) Neurons in the parietal cortex of 
+the monkey are selective for the location of objects in the 
+visual field relative to particular parts of the body. Each his­
+togram represents the firing rate of a representative neuron as 
+a function of time following presentation of a stimulus. In each 
+diagram, the line emanating from the eyes indicates where the 
+monkey is looking.
+A. Neurons in the lateral intraparietal area have retina-centered 
+receptive fields. The strength of the visual response depends 
+on whether the monkey is paying attention to the stimulus (S). 
+The neuron fires when a light is flashed inside its receptive field 
+(dotted circle) (1). The response is more robust if the monkey 
+is instructed to attend to the location of the stimulus (2). The 
+neuron does not fire if the stimulus is presented outside the 
+receptive field, regardless of where attention is directed (3, 4).
+B. In the ventral intraparietal area, some neurons have head-
+centered receptive fields. This is determined by keeping the 
+head in a fixed position while the monkey is instructed to shift 
+its gaze to various locations. This neuron fires when a light 
+appears to the right of the midline of the head (1, 2). It does 
+not fire when the light appears at another location relative to 
+the head, such as the midline or to the left. (3, 4). The critical 
+contrast is between situations 1 and 4. The retinal location of 
+the light is the same in both (slightly to the right of the fixation 
+point), yet the neuron fires in 1, when the stimulus is to the 
+right of the head, but not in 4, when the stimulus is to the left 
+of the head.
+C. In the medial intraparietal area, neurons are selective for 
+the retina-centered direction of the reach (R) and fire when 
+the monkey is preparing to reach for a visual target. This neu­
+ron fires when the monkey reaches for a target to the right of 
+where he is looking (2, 3). It does not fire when he reaches for 
+a target at which he is looking (1) or when he moves only his 
+eyes to the target at the right (4). The physical direction of the 
+reach is not a factor in the neuron’s firing: It is the same in 1 
+and 3, and yet, the neuron fires only in 3.
+D. In the anterior intraparietal area, neurons are selective for 
+objects of particular shapes and fire when the monkey is look­
+ing at or preparing to grasp (G) an object. This neuron fires 
+when the monkey is viewing a ring (3) or making a memory-
+guided reach to it in the dark (2). It fires especially strongly 
+when the monkey is grasping the ring under visual guidance 
+(1). It does not fire during viewing or grasping of other 
+objects (4).
+and grasping objects of particular shapes, sizes, and 
+spatial orientations, and often even while viewing 
+those objects before grasping them (Figure 34–5D). 
+There is a broad range of neural response properties, 
+from neurons that respond almost exclusively to visual 
+input about the objects but not to the grasping actions 
+to neurons that discharge only during the hand move­
+ments themselves even in the dark. This suggests that 
+the AIP contains neural circuits that begin to transform 
+visual information about the physical properties of an 
+object that are relevant to how it could be handled—
+what James Gibson has called the object’s affordances—
+into appropriate hand actions (Chapter 56).
+A fascinating discovery about the parietal cortex 
+is that the receptive fields of neurons can be altered by 
+individual experience, such as tool use. Monkeys were 
+trained to retrieve food pellets that were out of normal 
+reach of the arm and hand by using a rake-shaped tool. 
+Many VIP neurons normally respond to visual objects 
+when they are either located near the current position of 
+the hand or anywhere within reach with the arm. After 
+training, their visual receptive fields transiently expand to 
+incorporate the tool when the monkey grasps it, as if the 
+distal end of the tool had become a functional extension 
+of the monkey’s own hand and arm (Figure 34–6).
+Internally Generated Feedback May Influence 
+Parietal Cortex Activity
+The delays involved in the transmission of visual and 
+somatic feedback about arm movements from the 
+periphery to cortical circuits can lead to oscillations 
+or even instabilities in real-time sensorimotor control. 
+One theoretical solution to this problem is to use a for­
+ward internal model to make predictive estimates of 
+body motion based on internal efference copies of out­
+going motor commands as well as from slower periph­
+eral feedback signals (Chapter 30).
+Several lines of evidence suggest that parietal cor­
+tex circuits, along with the cerebellum (Chapter 37), 
+may implement a similar solution. Many reach-related 
+neurons in PE, MIP, and PRR are active not only in 
+response to passive sensory inputs but also before the 
+onset of movement and during the instructed-delay 
+period of delayed-reaching tasks. These responses sug­
+gest that these neurons process centrally generated sig­
+nals about motor intentions prior to movement onset. 
+This premovement activity is often interpreted as evi­
+dence that the parietal cortex generates feedforward 
+signals that contribute to the early planning of move­
+ments. However, an alternate interpretation is that the 
+premovement activity is driven by an efference copy of 
+the motor command for the intended movement that 
+is transmitted into the parietal cortex via its reciprocal 
+connections with precentral motor areas. This combi­
+nation of peripheral sensory inputs and central effer­
+ence copies could permit some parietal reach-related 
+circuits to compute a continuously updated estimate 
+of the current state of the arm and its position relative 
+to the behavioral goal. This estimate could be used 
+to make rapid corrections for errors in ongoing arm 
+movements.
+Whether the parietal circuits are primarily involved 
+in the formation of a subject’s motor intentions or in 

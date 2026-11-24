@@ -1,0 +1,80 @@
+1322    Part VIII / Learning, Memory, Language and Cognition
+Figure 53–7  Regulation of histone acetylation by 
+serotonin, CREB-1, and CBP.
+A. Under basal conditions, the activator CREB-1 (here 
+in complex with CREB-2) occupies the binding site for 
+cAMP recognition element (CRE) within the promoter 
+region of its target genes. In the example shown here, 
+CREB-1 binds to the CRE within the C/EBP promoter. In 
+the basal state, CREB-1 binding is not able to activate 
+transcription because the TATA box, the core promoter 
+region responsible for recruiting RNA polymerase II 
+(Pol II) during transcription initiation, is inaccessible 
+because the DNA is tightly bound to histone proteins in 
+the nucleosome.
+B. Serotonin (5-HT) activates protein kinase A (PKA), 
+which phosphorylates CREB-1 and indirectly enhances 
+CREB-2 phosphorylation by MAPK, causing CREB-2 
+to dissociate from the promoter. This allows CREB-1 
+to form a complex at the promoter with CREB binding 
+protein (CBP). Activated CBP acetylates specific lysine 
+residues of the histones, causing them to bind less 
+tightly to DNA. Along with other changes in chromatin 
+structure, acetylation facilitates the repositioning of the 
+nucleosome that previously blocked access of the Pol II 
+complex to the TATA box. This repositioning allows 
+Pol II to be recruited to initiate transcription of the 
+C/EBP gene. (Abbreviation: TBP, TATA binding protein.)
+Initiation of transcription by Pol II
+mRNA elongation
+Pol II
+mRNA
+CBP
+CRE
+P
+P
+Transcription 
+blocked
+Transcription 
+permissible
+DNA
+A  Basal state
+C/EBP Coding
+C/EBP Enhancer
+B  5-HT produces modiﬁcations in chromatin structure,
+CREB-1 phosphorylation and exclusion of CREB-2
+Recruitment of CBP and histone acetylation
+Ac
+Ac
+Ac
+5-HT
+PKA
+P
+P
+P
+P
+CRE
+C/EBP
+TATA
+C/EBP
+TATA
+CRE
+C/EBP
+TATA
+CREB-2
+CREB-1
+Nucleosome
+CBP
+TATA
+TBP
+C/EBP
+CBP
+CRE
+P
+P
+TBP
+C/EBP
+Pol II
+TATA
+CRE
+P

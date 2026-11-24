@@ -1,0 +1,72 @@
+Chapter 29 / Smell and Taste: The Chemical Senses    687
+Figure 29–5  Organization of sensory inputs in the olfac­
+tory epithelium. The olfactory epithelium has different spatial 
+zones that express different sets of odorant receptor genes. 
+Each sensory neuron expresses only one receptor gene and 
+thus one type of receptor. Neurons with the same receptor are 
+confined to one zone but randomly scattered within that zone, 
+such that neurons with different receptors are interspersed. The 
+micrographs show the distribution of neurons labeled by four 
+different receptor probes in sections through the mouse nose. 
+An olfactory marker protein (OMP) probe labels all neurons 
+expressing odorant receptors. (Adapted, with permission, from 
+Ressler, Sullivan, and Buck 1993; Sullivan et al. 1996.)
+Figure 29–6  Olfactory bulb interneurons. In addition to 
+excitatory mitral and tufted relay neurons, the olfactory bulb 
+contains inhibitory interneurons. Within each glomerulus, the 
+dendrites of GABAergic periglomerular cells receive excita­
+tory input from olfactory sensory neurons and have reciprocal 
+synapses with the primary dendrites of mitral and tufted relay 
+neurons, suggesting a possible role in signal modification. The 
+dendrites of GABAergic granule cells deeper in the bulb have 
+reciprocal excitatory-inhibitory synapses with the secondary 
+dendrites of the relay neurons and are thought to provide nega­
+tive feedback to relay neurons that shapes the odor response. 
+(Adapted from Shepherd and Greer 1998.)
+Olfactory 
+bulb
+Olfactory
+epithelium
+K20
+K21
+L45
+A16
+OMP
+(all 
+odorant
+receptors)
+Olfactory epithelium
+Odorant
+receptor
+expressed
+zones, information provided by the odorant receptor 
+family is highly distributed in the epithelium.
+Because each odorant is detected by an ensemble 
+of neurons widely dispersed across the epithelial sheet, 
+receptors in one part of the epithelium will be able to 
+detect a particular odorant even when those in another 
+part are impaired by respiratory infection.
+Sensory Inputs in the Olfactory Bulb Are Arranged 
+by Receptor Type
+The axons of olfactory sensory neurons project to the 
+ipsilateral olfactory bulb, whose rostral end lies just 
+above the olfactory epithelium. The axons of olfactory 
+sensory neurons terminate on the dendrites of olfactory 
+bulb neurons within bundles of neuropil called glomer­
+uli that are arrayed over the bulb’s surface (Figure 29–1). 
+In each glomerulus, the sensory axons make synaptic 
+connections with three types of neurons: mitral and 
+tufted projection (relay) neurons, which project axons to 
+the olfactory cortex, and periglomerular interneurons, 
+which encircle the glomerulus (Figure 29–6).
+Granule
+cell
+Mitral
+cell
+Glomerulus
+Peri-
+glomerular
+cell
+Olfactory
+sensory
+neuron

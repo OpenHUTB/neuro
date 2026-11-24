@@ -1,0 +1,245 @@
+9
+Membrane Potential and the Passive Electrical 
+Properties of the Neuron
+I
+nformation is carried within neurons and from 
+neurons to their target cells by electrical and chemi­
+cal signals. Transient electrical signals are particu­
+larly important for carrying time-sensitive information 
+rapidly and over long distances. These transient elec­
+trical signals—receptor potentials, synaptic potentials, 
+and action potentials—are all produced by temporary 
+changes in the electric current into and out of the cell, 
+changes that drive the electrical potential across the 
+cell membrane away from its resting value. This cur­
+rent represents the flow of negative and positive ions 
+through ion channels in the cell membrane.
+Two types of ion channels—resting and gated—
+have distinctive roles in neuronal signaling. Resting 
+channels are primarily important in maintaining the 
+resting membrane potential, the electrical potential 
+across the membrane in the absence of signaling. Some 
+types of resting channels are constitutively open and 
+are not gated by changes in membrane voltage; other 
+types are gated by changes in voltage but are also open 
+at the negative resting potential of neurons. Most voltage-
+gated channels, in contrast, are closed when the mem­
+brane is at rest and require membrane depolarization 
+to open.
+In this and the next several chapters, we consider 
+how transient electrical signals are generated in the 
+neuron. We begin by discussing how particular ion 
+channels establish and maintain the membrane poten­
+tial when the membrane is at rest and briefly describe 
+the mechanism by which the resting potential can be 
+perturbed, giving rise to transient electrical signals 
+The Resting Membrane Potential Results From the 
+Separation of Charge Across the Cell Membrane
+The Resting Membrane Potential Is Determined by Nongated 
+and Gated Ion Channels
+Open Channels in Glial Cells Are Permeable to 
+Potassium Only
+Open Channels in Resting Nerve Cells Are Permeable to 
+Three Ion Species
+The Electrochemical Gradients of Sodium, Potassium, 
+and Calcium Are Established by Active Transport of the 
+Ions
+Chloride Ions Are Also Actively Transported
+The Balance of Ion Fluxes in the Resting Membrane Is 
+Abolished During the Action Potential
+The Contributions of Different Ions to the Resting Membrane 
+Potential Can Be Quantified by the Goldman Equation
+The Functional Properties of the Neuron Can Be Represented 
+as an Electrical Equivalent Circuit
+The Passive Electrical Properties of the Neuron Affect 
+Electrical Signaling
+Membrane Capacitance Slows the Time Course of 
+Electrical Signals
+Membrane and Cytoplasmic Resistance Affect the 
+Efficiency of Signal Conduction
+Large Axons Are More Easily Excited Than Small Axons
+Passive Membrane Properties and Axon Diameter Affect 
+the Velocity of Action Potential Propagation
+Highlights
+
+Chapter 9 / Membrane Potential and the Passive Electrical Properties of the Neuron    191
+such as the action potential. We then consider how the 
+passive electrical properties of neurons—their resistive 
+and capacitive characteristics—contribute to the inte­
+gration and local propagation of synaptic and receptor 
+potentials within the neuron. In Chapter 10 we exam­
+ine the detailed mechanisms by which voltage-gated 
+Na+, K+, and Ca2+ channels generate the action poten­
+tial, the electrical signal conveyed along the axon. Syn­
+aptic potentials are considered in Chapters 11 to 14, 
+and receptor potentials are discussed in Part IV in con­
+nection with the actions of sensory receptors.
+The Resting Membrane Potential Results 
+From the Separation of Charge Across 
+the Cell Membrane
+The neuron’s cell membrane has thin clouds of positive 
+and negative ions spread over its inner and outer sur­
+faces. At rest, the extracellular surface of the membrane 
+has an excess of positive charge and the cytoplasmic 
+surface an excess of negative charge (Figure 9–1). This 
+Figure 9–1  The cell membrane potential results from the 
+separation of net positive and net negative charges on 
+either side of the membrane. The excess of positive ions 
+outside the membrane and negative ions inside the membrane 
+represents a small fraction of the total number of ions inside 
+and outside the cell at rest.
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+Equal +,–
+Extracellular
+side
+Cytoplasmic
+side
+Equal +,–
+Equal +,–
+separation of charge is maintained because the lipid 
+bilayer of the membrane is a barrier to the diffusion 
+of ions (Chapter 8). The charge separation gives rise 
+to the membrane potential (Vm), a difference of electrical 
+potential, or voltage, across the membrane defined as
+Vm = Vin − Vout ,
+where Vin is the potential on the inside of the cell and 
+Vout the potential on the outside.
+The membrane potential of a cell at rest, the resting 
+membrane potential (Vr), is equal to Vin since by conven­
+tion the potential outside the cell is defined as zero. Its 
+usual range is −60 mV to −70 mV. All electrical signal­
+ing involves brief changes away from the resting mem­
+brane potential caused by electric currents across the 
+cell membrane.
+The electric current is carried by ions, both posi­
+tive (cations) and negative (anions). The direction of 
+current is conventionally defined as the direction of net 
+movement of positive charge. Thus, in an ionic solution, 
+cations move in the direction of the electric current and 
+anions move in the opposite direction. In the nerve cell 
+at rest, there is no net charge movement across the 
+membrane. When there is a net flow of cations or ani­
+ons into or out of the cell, the charge separation across 
+the resting membrane is disturbed, altering the electri­
+cal potential of the membrane. A reduction or reversal 
+of charge separation, leading to a less negative mem­
+brane potential, is called depolarization. An increase in 
+charge separation, leading to a more negative mem­
+brane potential, is called hyperpolarization.
+Changes in membrane potential that do not lead to 
+the opening of gated ion channels are passive responses 
+of the membrane and are called electrotonic potentials. 
+Hyperpolarizing responses are almost always passive, 
+as are small depolarizations. However, when depolari­
+zation approaches a critical level, or threshold, the cell 
+responds actively with the opening of voltage-gated 
+ion channels, which produces an all-or-none action 
+potential (Box 9–1).
+The Resting Membrane Potential Is 
+Determined by Nongated and 
+Gated Ion Channels
+The resting membrane potential is the result of the 
+passive flux of individual ion species through several 
+classes of resting channels. Understanding how this 
+passive ionic flux gives rise to the resting potential 
+enables us to understand how the gating of different 
+
+192    Part II / Cell and Molecular Biology of Cells of the Nervous System
+Reliable techniques for recording the electrical potential 
+across cell membranes were developed in the late 1940s. 
+These techniques allow accurate recordings of both the rest­
+ing membrane potential and action potentials (Figure 9–2).
+Glass micropipettes filled with a concentrated salt 
+solution serve as electrodes and are placed on either 
+side of the cell membrane. Wires inserted into the back 
+ends of the pipettes are connected via an amplifier to 
+an oscilloscope, which displays the amplitude of the 
+membrane potential in volts. Because the diameter of 
+such a microelectrode tip is minute (<1 μm), it can be 
+inserted into a cell with relatively little damage to the 
+cell membrane (Figure 9–2A).
+As a result, the inside of the membrane becomes 
+more positive while the outside of the membrane 
+becomes more negative. This decrease in the separation 
+of charge is called depolarization.
+Box 9–1  Recording the Membrane Potential
+Voltage ampliﬁer
+and oscilloscope
+Extracellular
+electrode
+Extracellular
+electrode
+Insert
+microelectrode
+Nerve cell
+Nerve cell
+Voltage a

@@ -1,0 +1,92 @@
+Chapter 13 / Synaptic Integration in the Central Nervous System     275
+Figure 13–1  The combination of excitatory and inhibitory 
+synaptic connections mediating the stretch reflex of the 
+quadriceps muscle is typical of circuits in the central nerv­
+ous system.
+A. A sensory neuron activated by a stretch receptor (muscle 
+spindle) at the extensor (quadriceps) muscle makes an excita­
+tory connection with an extensor motor neuron in the spinal 
+cord that innervates this same muscle group. It also makes 
+an excitatory connection with an interneuron, which in turn 
+makes an inhibitory connection with a flexor motor neuron that 
+innervates the antagonist (biceps femoris) muscle group. Con­
+versely, an afferent fiber from the biceps (not shown) excites an 
+interneuron that makes an inhibitory synapse on the extensor 
+motor neuron.
+B. This idealized experimental setup shows the approaches 
+to studying the inhibition and excitation of motor neurons in 
+the pathway illustrated in part A. Upper panel: Two alterna­
+tives for eliciting excitatory postsynaptic potentials (EPSPs) in 
+the extensor motor neuron. A single presynaptic axon can be 
+stimulated by inserting a current-passing electrode into the 
+sensory neuron cell body. An action potential in the sensory 
+neuron stimulated in this way triggers a small EPSP in the 
+extensor motor neuron (black trace). Alternatively, the whole 
+afferent nerve from the quadriceps can be stimulated electri­
+cally with an extracellular electrode. The excitation of many 
+afferent neurons through the extracellular electrode generates 
+a synaptic potential (dashed trace) large enough to initiate an 
+action potential (red trace). Lower panel: The setup for eliciting 
+and measuring inhibitory potentials in the flexor motor neuron. 
+Intracellular stimulation of a single inhibitory interneuron receiv­
+ing input from the quadriceps pathway produces a small inhibi­
+tory (hyperpolarizing) postsynaptic potential (IPSP) in the flexor 
+motor neuron (black trace). Extracellular stimulation recruits 
+numerous inhibitory neurons and generates a larger IPSP (red 
+trace). (Action potentials in the sensory neuron and interneuron 
+appear smaller because they were recorded at lower amplifica­
+tion than those in the motor neuron.)
+Quadriceps
+(extensor)
+Biceps
+(ﬂexor)
+Inhibitory
+interneuron
+Spinal
+cord
+Extensor 
+motor
+neuron
+Current passing
+Recording
+Recording
+Extracellular
+stimulating
+electrodes
+Ia sensory ﬁbers 
+from muscle 
+spindles of 
+quadriceps
+Sensory neuron
+Extensor
+motor neuron
+Sensory
+neuron
+Muscle
+spindle
+A  Stretch reﬂex circuit for knee jerk
+B  Experimental setup for recording from cells in the circuit
+IPSP
+Motor neuron
+Interneuron
+Motor neuron
+Sensory neuron
+EPSP
+Current passing
+Recording
+EPSP
+EPSP
+IPSP
+Ia sensory ﬁbers
+from muscle
+spindles of
+quadriceps
+Inhibitory
+interneurons
+Flexor
+motor
+neuron
+Recording
+Flexor
+motor
+neuron

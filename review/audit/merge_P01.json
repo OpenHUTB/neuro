@@ -1,0 +1,13 @@
+{
+ "timestamp": "2026-11-24T20:31:17",
+ "part": "P01",
+ "dry_run": false,
+ "batch": "p01final",
+ "stats": {
+  "patches_proposed": 1255,
+  "units_applied": 86,
+  "patches_applied": 738,
+  "conflicts": 39
+ },
+ "inventory_items": 1276
+}

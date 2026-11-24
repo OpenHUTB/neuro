@@ -1,0 +1,97 @@
+1296    Part VIII / Learning, Memory, and Cognition
+Figure 52–4  Amnesic subjects differ in their ability to recall 
+words under two conditions. Subjects were presented with 
+common words and then asked to recall the words. Amnesic 
+patients did not do well on this test during free recall. However, 
+when subjects were given the first three letters of a word 
+that had been presented and instructed to form the first word 
+that came to mind (word completion), the amnesic subjects 
+performed as well as normal subjects. The baseline guessing 
+rate in the word completion condition for words not previously 
+presented was 9%. (Adapted from Squire 1987.)
+Number of errors in each attempt
+10
+20
+30
+1
+10
+10
+1
+Attempts each day
+10
+1
+0
+1st day
+2nd day
+3rd day
+ABSENT
+INCOME
+FILLY
+DISCUSS
+CHEESE
+ELEMENT
+ABS
+INC
+FIL
+DIS
+CHE
+ELE
+Free recall
+0
+20
+40
+60
+80
+Mean correct  (percent)
+Control
+Amnesic
+After priming
+Figure 52–3  The amnesic patient H.M. could learn skilled 
+movements. He was taught to trace between two outlines of 
+a star while viewing his hand in a mirror. The graph plots the 
+number of times, during each attempt, that he strayed outside 
+the outlines as he drew the star. As with healthy subjects, H.M. 
+improved considerably with repeated attempts despite the fact 
+that he had no recollection of performing the task. 
+(Reproduced, with permission, from Blakemore 1977.)
+lobe are often referred to as explicit (or declarative) 
+memory. Explicit memory can be further classified 
+into episodic memory (the memory of personal expe­
+riences or autobiographical memory) and semantic 
+memory (memory for facts). Episodic memory refers 
+to our ability to remember rich details of moments in 
+time, including information about what happened, 
+when, and where. For example, episodic memory is 
+used to recall that we saw the first flowers of spring 
+yesterday or that we heard Beethoven’s “Moonlight 
+Sonata” several months ago. Semantic memory is used 
+to recall the meanings of words or concepts, among 
+other facts.
+Cognitive psychologists found a similar distinc­
+tion between different forms of memory in healthy 
+subjects by using tasks that differ in how memories are 
+expressed. One type is a nonconscious form of mem­
+ory that is evident in the performance of a task. This 
+form of memory is often referred to as implicit mem­
+ory (also referred to as nondeclarative or procedural 
+memory). Implicit memory is typically manifested in 
+an automatic manner, with little conscious processing 
+on the part of the subject. Different forms give rise to 
+priming, skill learning, habit memory, and condition­
+ing (Figure 52–5). Explicit memory is considered to 
+be highly flexible; multiple pieces of information can 
+be associated under different circumstances. Implicit 
+memory, however, is tightly connected to the original 
+conditions under which the learning occurred.
+The terms “explicit memory” and “implicit mem­
+ory” are used to describe two broad forms of memory 
+that differ in their hallmark behavioral characteris­
+tics and in their neural underpinnings. These forms 
+of memory can be acquired in parallel. For example, 
+one might form an explicit memory of how good a 
+bakery smelled upon entering it yesterday, while at 
+the same time, one might develop an automatic con­
+ditioned response of increased salivation upon view­
+ing a picture of the bakery. Moreover, we now believe 
+that these forms of memory, while distinct, normally 
+interact to support behavior, although the precise 

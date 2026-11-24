@@ -1,0 +1,93 @@
+Chapter 34 / Voluntary Movement: Motor Cortices    847
+Figure 34–19  Activity in many primary motor cortex neu­
+rons correlates with the level and direction of force exerted 
+in an isometric action.
+A. The activity of many primary motor cortex neurons increases 
+with the amplitude of static torque generated across a single 
+joint. The plot shows the tonic firing rates of several different 
+corticomotoneuronal cells at different levels of static torque 
+exerted in the direction of wrist extension. Other motor cortex 
+neurons show increasing activity with torque exerted in the 
+direction of wrist flexion, and so would show response func­
+tions with the opposite slope (not shown). (Reproduced, with 
+permission, from Fetz and Cheney 1980.)
+B. When a monkey uses its whole arm to push on an immov­
+able handle in its hand, the activity of some primary motor 
+cortex neurons varies with the direction of isometric forces. 
+Each of the eight raster plots shows the activity of the same 
+primary motor cortex neuron during five repeated force ramps 
+in one direction. Each row shows the pattern of spikes during 
+a single trial of the task. The position of each raster of activity 
+corresponds to the direction in which the monkey is generating 
+isometric forces on the handle. The onset of the force ramp is 
+indicated by the vertical line labeled M. The thick ticks on the 
+left of that line in each row indicate when the target appeared 
+on a computer monitor, telling the monkey the direction in 
+which it should push on the handle. The central polar plot illus­
+trates the directional tuning function of the neuron as a function 
+of the direction of isometric forces. (Reproduced, with permis­
+sion, from Sergio and Kalaska 2003.)
+14
+M
+M
+M
+M
+M
+M
+500
+1500 ms
+12
+10
+8
+6
+Static torque (×105 dyne-cm)
+4
+2
+Tonic ﬁring frequency (ips)
+0
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+A  Neuronal activity increases with 
+ 
+the amplitude of static torque
+B  Neuronal activity varies with the direction of isometric force
+M
+M
+systematically with force direction, and the directional 
+tuning curves for isometric force resemble those for 
+activity during reaching movements (Figure 34–19B).
+The complex and nonlinear properties of multi-
+segmented limbs present a major control problem for 
+the motor system. For instance, one can make reaching 
+movements with similar hand trajectories but differ­
+ent arm geometries that require changes in the causal 
+joint-centered torques and muscle activity. In one 
+experiment, when monkeys made horizontal reaching 
+movements along the same planar spatial hand trajec­
+tories while holding the arm in different spatial orien­
+tations (ie, elbow raised versus lowered), the activity of 
+proximal-arm muscles and many M1 neurons showed 
+corresponding changes in the strength and directional 
+tuning of their reach-related activity. This indicates that 
+the M1 neurons generate signals that take into account 
+the changes in intrinsic limb biomechanics during the 
+reaching movements.
+Similarly, arm movements toward or away from 
+the body require much larger angular motion at the 
+shoulder and elbow joints compared to movements to 
+the right or left. In contrast, muscular torques tend to be 
+larger for movements to the right and left. Both of these 
+factors influence the amount of muscle activity required 
+to move the limb, which can be quantified by a single 
+term, joint muscular power (joint angular velocity mul­
+tiplied by net muscular torque about that joint). With the 
+limb in the horizontal plane, joint power is greatest for 
+movements away from the body and slightly to the left, 

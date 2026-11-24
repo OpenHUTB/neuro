@@ -1,0 +1,99 @@
+1382    Part VIII / Learning, Memory, and Cognition
+pattern across the brain. As infants approach 20 months 
+and vocabulary grows, the activation pattern shifts 
+to become left hemisphere dominant in the tem­
+poral and parietal regions. In late talkers, this shift 
+is delayed to nearly 30 months. In 24-month-old 
+children with autism, the degree to which this left 
+hemisphere dominance is evident predicts children’s 
+linguistic, cognitive, and adaptive abilities at age 6.
+Several studies show that immersion in a second 
+language in adulthood produces growth in the supe­
+rior longitudinal fasciculus, a white matter fiber tract 
+that is important for language. Neuroscientist Ping 
+Mamiya, collaborating with geneticist Evan Eichler, 
+demonstrated, using DTI, that white matter integrity 
+of the superior longitudinal fasciculus in the right 
+hemisphere increased in Chinese college students in 
+proportion to the number of days they spent in an 
+English immersion class and decreased after immer­
+sion ended. Moreover, analysis of polymorphisms in the 
+catechol-O-methyltransferase (COMT) gene showed 
+an effect on this relationship—students with two of the 
+variants demonstrated these changes, while students 
+with the third variant showed no change in white 
+matter properties with language experience.
+There is great interest in brain studies investigat­
+ing the selectivity of the brain mechanisms underlying 
+language. Studies in the visual system by neuroscien­
+tist Nancy Kanwisher led to the suggestion that cer­
+tain visual areas (the fusiform face area) are highly 
+selective for particular stimuli, such as faces. Similar 
+claims have been advanced for brain areas underlying 
+speech analysis. For example, Kanwisher’s group has 
+proposed that Broca’s area contains many subregions, 
+each highly selective for particular levels of language. 
+Additional studies on selectivity, particularly during 
+development, will be the focus of future studies.
+Helen Neville and Laura-Anne Pettito have shown 
+that the left hemisphere is activated not only by audi­
+tory stimuli but also by visual stimuli that have linguis­
+tic significance. Deaf individuals process sign language 
+in left hemisphere speech-processing regions. Such 
+studies show that the language network processes lin­
+guistic information regardless of modality.
+Prosody Engages Both Right and Left Hemispheres 
+Depending on the Information Conveyed
+Prosodic cues in language can be linguistic, conveying 
+semantic meaning as tones do in Mandarin Chinese or 
+Thai, as well as paralinguistic, expressing our attitudes 
+and emotions. The pitch of the voice carries both kinds 
+of information, and the brain’s processing of each kind 
+of information differs.
+Emotional changes in pitch engage the right 
+hemisphere, primarily the right frontal and tempo­
+ral regions. Emotional information helps convey a 
+speaker’s mood and intentions, and this helps inter­
+pret sentence meaning. Patients with right hemisphere 
+lesions often produce speech with inappropriate stress, 
+timing, and intonation, and their speech sounds emo­
+tionally flat; they also frequently fail to interpret the 
+emotional cues in others’ speech.
+Semantic changes in pitch involve a different 
+pattern of brain activity, as demonstrated by neu­
+roimaging studies. Jackson Grandour used a novel 
+experimental design using Chinese syllables that 
+carried either their native Chinese tone or the non­
+native Thai tone. fMRI results for both Chinese and 
+Thai speakers show higher activation in the left pla­
+num temporale for syllables carrying the native tone 
+as opposed to nonnative tone (Figure 55–5). The right 
+hemisphere did not show this double dissociation, 
+supporting the view that language processing occurs 
+in the left hemisphere even for auditory signals typi­
+cally processed on the right.
+Studies of the Aphasias Have Provided 
+Insights into Language Processing
+According to recent estimates, there are more than 
+795,000 strokes per year in the United States. Aphasia 
+occurs in 21% to 38% of acute strokes and increases 
+the probability of mortality and morbidity. In the 
+past decade, the number of individuals with aphasia 
+grew by more than 100,000 per year. Broca’s apha­
+sia, Wernicke’s aphasia, and conduction aphasia 
+compose the three classical models of clinical apha­
+sia syndromes. Hickok and Poeppel describe each of 
+these subtypes in the context of the dual-stream model. 
+Accordingly, Broca’s aphasia and conduction aphasia 
+are due to sensorimotor integration problems related 
+to damage to the dorsal stream of language process­
+ing, whereas Wernicke’s aphasia, word deafness, and 
+transcortical sensory aphasia are produced by damage 
+to the ventral stream.
+Broca’s Aphasia Results From a Large 
+Lesion in the Left Frontal Lobe
+Broca’s aphasia is a disorder of speech production, 
+including impairments in grammatical processing, 
+caused by lesions of the dorsal stream. When we 
+speak, we rely on auditory patterns stored in the brain. 
+Naming a cup when presented with coffee requires a 

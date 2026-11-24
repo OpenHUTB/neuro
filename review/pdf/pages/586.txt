@@ -1,0 +1,77 @@
+Chapter 22 / Low-Level Visual Processing: The Retina    541
+Figure 22–18  A brightness illusion.
+A. The two tiles marked with small dots appear to have differ­
+ent color but actually reflect the same light intensity. (To see 
+this, fold the page so they touch.) The trace underneath plots 
+a profile of light intensity at the level of the arrowheads. Your 
+visual system interprets this retinal image as a regular tile pat­
+tern under spatially varying illumination with a diffuse shadow 
+in the right half. Under that interpretation, the right tile must 
+have a lighter color than the left, which is what you perceive. 
+This process is automatic and requires no conscious analysis.
+B. Retinal processing contributes to the perception of “light­
+ness” by discounting the shadow’s smooth gradients of 
+illumination and accentuating the sharp edges between 
+checkerboard fields. The receptive field for a visual neuron with 
+an excitatory center and inhibitory surround is shown at the 
+top. As shown in a hundredfold magnification at the bottom, 
+the surround is weak but extends over a much larger area than 
+the center.
+C. The result when a population of visual neurons with 
+receptive fields as in B processes the image in A. This opera­
+tion—the convolution of the image in A with the profile in 
+B—subtracts from each point in the visual field the average 
+intensity in a large surrounding region. The neural representa­
+tion of the object has largely lost the effects of shading, and 
+the two tiles in question do indeed have different brightness 
+values in this representation.
+x100
+A
+B
+C
+be proportional to the background intensity, a rela­
+tionship known as Weber’s law of adaptation, which we 
+encountered in considering somatic receptor sensitiv­
+ity (Chapter 17). The visual system follows Weber’s law 
+approximately: Over the entire range of vision, sensi­
+tivity decreases somewhat less steeply with increasing 
+background intensity (Figure 22–19B).
+Multiple Gain Controls Occur Within the Retina
+The enormous change in gain required for light adap­
+tation arises at multiple sites within the retina. In star­
+light, a single rod cell is stimulated by a photon only 
+every few seconds, a rate insufficient to alter the cell’s 
+adaptation status. However, a retinal ganglion cell 
+combines signals from many rods, thus receiving a 
+steady stream of photon signals that can elicit a light-
+dependent gain change in the cell.
+At somewhat higher light intensities, a rod bipo­
+lar cell begins to adapt, changing its responsiveness 
+depending on the average light level. Next, we reach 
+a light intensity at which the gain of individual rod 
+cells gradually decreases. Beyond that, the rods satu­
+rate: All their cGMP-dependent channels are closed, 
+and the membrane potential no longer responds to the 
+light stimulus. By this time, around dawn, the much 
+less sensitive cone cells are being stimulated effectively 
+and gradually take over from the rods. As the ambient 
+light increases further, toward noon, light adaptation 
+results principally from gain changes within the cones.
+The cellular mechanisms of light adaptation are 
+best understood in the photoreceptors. The calcium-
+dependent feedback pathways discussed earlier have 
+a prominent role. Recall that when a light flash closes 
+the cGMP-gated channels, the resulting decrease 
+in intracellular Ca2+ accelerates several biochemi­
+cal reactions that terminate the response to the flash 
+(see Figure 22–7B). When illumination is continuous, 
+however, the Ca2+ concentration remains low, and 
+all these reactions are therefore in a steady state that 
+both lowers the gain and accelerates the time course 
+of the receptor’s response to light (Figure 22–19C). As 
+a result, the light-adapted photoreceptor can respond 
+to rapid changes in intensity much more quickly. This 
+has important consequences for human visual percep­
+tion; the contrast sensitivity to high-frequency flicker 
+increases with intensity, an effect observed in primate 
+retinal ganglion cells as well (see Figure 22–14).

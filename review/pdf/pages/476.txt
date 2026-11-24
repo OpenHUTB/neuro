@@ -1,0 +1,72 @@
+Chapter 18 / Receptors of the Somatosensory System    431
+Neurons in laminae III to V are the main targets 
+of LTMRs, particularly the large myelinated sensory 
+(Aβ) fibers from cutaneous mechanoreceptors (Figure 
+18–14). Spinal cord circuits of the dorsal horn have 
+been characterized anatomically and functionally by 
+Victoria Abraira and David Ginty. These local spi­
+nal networks enable sensory integration of multiple 
+modalities within a local zone of the body, enabling 
+motoneuron pools to react rapidly to local sensory 
+feedback. Large-diameter fibers mediating touch (Aβ) 
+or proprioception (Aα) also send ascending branches 
+to the medulla through the dorsal columns or dorso­
+lateral funiculi.
+Additionally, neurons of the cerebral cortex project 
+to the dorsal horn, permitting direct cortical regulation 
+of local sensorimotor circuits and thus coordinating 
+purposeful behaviors. These higher-order, top-down 
+pathways are supplemented by intraspinal circuits 
+Aδ ﬁber
+C ﬁber
+I
+II
+III
+IV
+V
+VI
+To brain stem
+and thalamus
+To thalamus
+Aβ ﬁber
+(mechanoreceptor)
+Figure 18–14  Touch and pain fiber projections to the spi­
+nal cord dorsal horn. The spinal gray matter in the dorsal 
+horn and intermediate zone of the spinal cord is divided into 
+six layers of cells (laminae I–VI), each with functionally distinct 
+populations of neurons. Neurons in the marginal zone (lamina I) 
+and in lamina II receive nociceptive or thermal inputs from 
+receptors innervated by Aδ or C fibers. The zone for inputs 
+from low-threshold mechanoreceptors (LTMR) is located 
+below lamina II and spans laminae III to V, with the smallest 
+fibers (C-LTMRs) located dorsally, and the largest fibers 
+(Aβ LTMRs) terminating ventrally. LTMRs innervating a 
+particular patch of skin are aligned to form a narrow cell col­
+umn in the spinal dorsal horn, terminating on spinal interneu­
+rons or on projection neurons that send their axons to the 
+brain stem. The medial-lateral arrangement of spinal nerves 
+in the dorsal horn provides a somatotopic representation of 
+adjacent skin areas in the body. The spinal nerve projections 
+of Aβ LTMRs extend to multiple spinal segments along the 
+rostrocaudal axis, whereas those of Aδ or C fibers are more 
+localized to the immediate entry segment (not shown). 
+Aβ LTMRs also send branches to the dorsal column nuclei in 
+the brain stem (Chapters 19 and 20).
+between dermatomes that enable coordinated move­
+ments of different fingers or distal and proximal joints.
+Neurons in lamina V typically respond to more 
+than one modality—low-threshold mechanical stimuli, 
+visceral stimuli, or noxious stimuli—and are therefore 
+named wide-dynamic-range neurons.
+Many of the dorsal horn circuits also transmit 
+somatosensory information directly to higher struc­
+tures in the brain stem, such as the dorsal column, 
+parabrachial, and raphe nuclei, and to the cerebellum 
+or various thalamic nuclei.
+Afferent C fibers from the viscera have wide­
+spread projections in the spinal cord that terminate 
+ipsilaterally in laminae I, II, V, and X; some also cross 
+the midline and terminate in lamina V and X of the 
+contralateral gray matter. The extensive spinal distri­
+bution of visceral C fibers appears to be responsible 
+for the poor localization of visceral pain sensations. 

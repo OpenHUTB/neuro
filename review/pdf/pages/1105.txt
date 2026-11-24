@@ -1,0 +1,103 @@
+1060    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+Functional Imaging Has Identified Neural 
+Correlates of Feelings
+Conscious experiences of an emotion are generally 
+referred to as feelings. Evidence for the neural corre­
+lates of feelings comes primarily from functional imag­
+ing studies of humans and from neuropsychological 
+testing of patients with specific brain lesions. A main 
+challenge for these studies is in dissociating the con­
+scious experience of the emotion from other aspects 
+of the emotion, such as the elicitation of physiological 
+responses, since these tend to occur contemporane­
+ously. Another challenge is how to connect such stud­
+ies with studies of emotion in animals, where we have 
+no agreed-upon dependent measures to assay what 
+they consciously experience.
+One early functional imaging study used positron 
+emission tomography to test the idea that feelings are 
+correlated with activity in those cortical and subcortical 
+somatosensory regions that specifically receive inputs 
+related to the internal environment—the viscera, endo­
+crine glands, and musculoskeletal system. Healthy 
+subjects were asked to recall personal episodes and to 
+attempt to reexperience as closely as possible the emo­
+tions that accompanied those events. Activity changed 
+in many regions known to represent and regulate body 
+states, such as the insular cortex, secondary somatosen­
+sory cortex (S-II), cingulate cortex, hypothalamus, and 
+upper brain stem. These results support the idea that at 
+least a part of the neural substrate for feelings involves 
+brain regions that regulate and represent bodily states, 
+a finding that bears some resemblance to the hypoth­
+esis of William James mentioned earlier, that feelings 
+are based on an awareness of bodily reactions.
+The importance of both cortical and subcortical 
+structures in processing feelings is also borne out by 
+more recent fMRI studies. One such study examined 
+the feeling of fear induced by anticipation of electri­
+cal shock (Figure 42–8). In this study, subjects lay in 
+the scanner while they saw a game on a video screen 
+in which a virtual predator (a red dot) gets closer to 
+the subject. Once the predator caught them, they could 
+receive a painful electric shock to the hand. The anxi­
+ety produced when the predator was some distance 
+away was associated with activation of the medial pre­
+frontal cortex; as the predator closed in, the periaque­
+ductal gray became activated, and this was correlated 
+with reports by the subjects of a feeling of dread. This 
+finding supports a role for the medial prefrontal cortex 
+in planning and anticipation related to a distant threat 
+and a role for the periaqueductal gray in mounting 
+the defensive responses required for coping with an 
+immediate threat.
+Another brain region of interest in relation to feel­
+ings is the subgenual sector of the anterior cingulate 
+cortex (Brodmann’s area 25), which has been found in 
+neuroimaging studies to be activated when subjects are 
+experiencing sadness. This region is of special interest 
+because it is also differentially activated in patients 
+with bipolar depression, and it appears thinned in 
+structural MRI scans of patients with chronic depres­
+sion. Direct electrical stimulation of this brain region 
+(deep brain stimulation) can dramatically improve the 
+mood of some patients with severe depression.
+Emotion Is Related to Homeostasis
+While it seems clear that no brain region is special­
+ized for any specific emotion, it is even doubtful that 
+there are any brain regions specialized for emotions 
+in general. It may be that all brain regions involved 
+in emotions also carry out other functions. In fact, 
+those nonemotional functions may give us clues about 
+how emotions evolved and, indeed, may be the basic 
+building blocks through which emotion states are 
+assembled.
+For example, sectors of the human insular cortex 
+that are activated during recall of feelings are also 
+activated during the conscious sensation of pain and 
+temperature. The insular cortex receives homeostatic 
+information (about temperature and pain, changes in 
+blood pH, carbon dioxide, and oxygen) through path­
+ways that originate in peripheral nerve fibers. These 
+afferent fibers include, for example, the C and Aδ fibers 
+that form synapses with neurons in lamina I of the pos­
+terior horn of the spinal cord or the pars caudalis of the 
+trigeminal nerve nucleus in the brain stem. The path­
+ways from lamina I and the trigeminal nucleus project 
+to brain stem nuclei (nucleus of the solitary tract and 
+parabrachial nucleus) and from there to the thalamus 
+and on to the insular cortex. The identification of this 
+functional system is further support for the idea that 
+signals in the afferent somatosensory pathways play a 
+role in the processing of feelings.
+Moreover, in patients with pure autonomic fail­
+ure, a disease in which visceral afferent information 
+is severely compromised, functional imaging studies 
+reveal a blunting of emotional processes and attenu­
+ation of activity in the somatosensory areas that con­
+tribute to feelings. Like other feelings, social feelings 
+engage the insular cortices and the primary and sec­
+ondary somatosensory cortices (S-I and S-II), as has 
+been found in functional neuroimaging experiments 
+evaluating empathy for pain and, separately, admira­
+tion and compassion.

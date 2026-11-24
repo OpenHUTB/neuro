@@ -1,0 +1,87 @@
+Chapter 21 / The Constructive Nature of Visual Processing    509
+Figure 21–10  Receptive field size, eccentricity, retinotopic 
+organization, and magnification factor. The color code refers 
+to position in visual space or on the retina.
+A. The distance of a receptive field from the fovea is referred to 
+as the eccentricity of the receptive field.
+B. Receptive field size varies with distance from the fovea. The 
+smallest fields lie in the center of gaze, the fovea, where the 
+visual resolution is highest; fields become progressively larger 
+with distance from the fovea.
+C. The amount of cortical area dedicated to inputs from within 
+each degree of visual space, known as the magnification factor, 
+also varies with eccentricity. The central part of the visual field 
+commands the largest area of cortex. For example, in area V1, 
+more area is dedicated to the central 10° of visual space than to 
+all the rest. The map of V1 shows the cortical sheet unfolded.
+10
+C  Cortical magniﬁcation varies with eccentricity
+V1
+20
+30
+20
+30
+40
+50
+60
+B  Receptive ﬁeld size varies systematically with eccentricity
+Eccentricity (°)
+Receptive ﬁeld diameter (°)
+1
+2
+A  Map of retinal eccentricity
+10
+10 20 30 40 50 60
+Both types of columns were first mapped by record­
+ing the responses of neurons at closely spaced electrode 
+penetrations in the cortex. The ocular-dominance col­
+umns were also identified by making lesions or tracer 
+injections in individual layers of the LGN. More recently, 
+a technique known as optical imaging has enabled 
+researchers to visualize a surface representation of the 
+orientation and ocular dominance columns in living ani­
+mals. Developed for studies of cortical organization by 
+Amiram Grinvald, this technique visualizes changes in 
+surface reflectance associated with the metabolic require­
+ments of active groups of neurons, known as intrinsic-
+signal optical imaging, or changes in fluorescence of 
+voltage-sensitive dyes. Intrinsic-signal imaging depends 
+on activity-associated changes in local blood flow and 
+alterations in the oxidative state of hemoglobin and other 
+intrinsic chromophores. These techniques are also now 
+being complemented with imaging at cellular resolution 
+using genetically encoded markers of neural activity.
+An experimenter can visualize the distribution of 
+cells with left or right ocular dominance, for example, 
+by subtracting the image obtained while stimulating 
+one eye from that acquired while stimulating the other. 
+When viewed in a plane tangential to the cortical sur­
+face, the ocular dominance columns appear as alternat­
+ing left- and right-eye stripes, each approximately 
+750 μm in width (Figure 21–11B).
+The cycles of orientation columns form various struc­
+tures, from parallel stripes to pinwheels. Sharp jumps in 
+orientation preference occur at the pinwheel centers and 
+“fractures” in the orientation map (Figure 21–11C).
+Embedded within the orientation and ocular-
+dominance columns are clusters of neurons that have 
+poor orientation selectivity but strong color prefer­
+ences. These units of specialization, located within 
+the superficial layers, were revealed by a histochemi­
+cal label for the enzyme cytochrome oxidase, which 
+is distributed in a regular patchy pattern of blobs and 
+interblobs. In the primary visual cortex, these blobs are 
+a few hundred micrometers in diameter and 750 μm 
+apart (Figure 21–11D). The blobs correspond to clus­
+ters of color-selective neurons. Because they are rich in 
+cells with color selectivity and poor in cells with orien­
+tation selectivity, the blobs are specialized to provide 
+information about surfaces rather than edges.
+In area V2, thick and thin dark stripes separated by 
+pale stripes are evident with cytochrome oxidase labe­
+ling (Figure 21–11D). The thick stripes contain neurons 
+selective for direction of movement and for binocular 
+disparity as well as cells that are responsive to illusory 
+contours and global disparity cues. The thin stripes 
+hold cells specialized for color. The pale stripes contain 
+orientation-selective neurons.

@@ -1,0 +1,128 @@
+Chapter 58 / Seizures and Epilepsy    1453
+Figure 58–3  Surface electroencephalogram (EEG) 
+recordings do not unambiguously indicate the polar­
+ity of synaptic events.  The polarity of the surface EEG 
+depends on the location of the synaptic activity within the 
+cortex. A thalamocortical excitatory signal in layer V causes 
+an upward voltage deflection at the surface EEG electrode 
+because the electrode is nearer the current source. In 
+contrast, an excitatory signal from the contralateral hemi­
+sphere in layer II causes a downward deflection because 
+the electrode is nearer the sink.
+intracellular electrode (Vm) is also larger than the voltage 
+at an extracellular electrode positioned near the current 
+sink (Ve).
+At the site of generation of an EPSP, the extracel­
+lular electrode detects the voltage change due to charge 
+flowing away from the electrode into the cytoplasm as 
+a negative voltage deflection. However, an extracel­
+lular electrode near the current source records a signal 
+of opposite polarity (compare electrodes 1 and 3 in 
+Figure 58–2). The situation is reversed if the site of the 
+EPSP generation is on the basal segment of the apical 
+dendrites.
+In the cerebral cortex, excitatory axons from 
+the contralateral hemisphere terminate primarily on 
+dendrites in layers II and III, whereas thalamocortical 
+axons terminate in layer IV (Figure 58–2). As a result, 
+the activity measured by a surface EEG electrode will 
+have opposite polarities for these two inputs even 
+though the electrical event (membrane depolarization) 
+is the same.
+Similarly, the origin or polarity of cortical synap­
+tic events cannot be unambiguously determined from 
+surface EEG recordings alone. EPSPs in superficial 
+layers and inhibitory postsynaptic potentials (IPSPs) 
+in deeper layers both appear as upward (negative) 
+potentials, whereas EPSPs in deeper layers and IPSPs 
+in superficial layers have downward (positive) poten­
+tials (Figure 58–3).
+I
+Cortical
+surface
+Activity in cortex layer 5
+Activity in cortex layer 2
+II, III
+IV
+V
+VI
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
++
++
++
++
++
++
+Axons from
+thalamus
+Axons from
+contralateral
+cortex via
+corpus callosum
++
++
++
++
++
++
++
++
++
++
++
++
++
+–
++
+–

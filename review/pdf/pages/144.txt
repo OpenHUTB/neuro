@@ -1,0 +1,95 @@
+Chapter 5 / The Computational Bases of Neural Circuits That Mediate Behavior     99
+Information Can Be Decoded From Neural Activity
+Sensory neurons encode information by firing action 
+potentials in response to sensory features. Other brain 
+areas, such as those that lead to decisions or generate 
+motor actions, must correctly interpret the meaning 
+of action potential sequences that they receive from 
+sensory areas in order to respond appropriately. The 
+process by which information is extracted from neural 
+activity is called decoding.
+The decoding of neural signals can be done experi­
+mentally and in clinical contexts by neuroscientists. 
+Such decoding can infer what an animal or a human 
+is seeing or hearing from recordings of visual or audi­
+tory neurons, for example. In practice, only certain fea­
+tures of the stimulus are likely to be inferred, but the 
+results can nevertheless be impressive. A large number 
+of decoding procedures have been developed, ranging 
+from simple weighted sums of neuronal firing rates to 
+sophisticated statistical methods.
+Decoding methods are central to the development 
+of neuroprosthetics for people with various nervous 
+system impairments that result in extensive paralysis 
+(Chapter 39). To accomplish this, neurons are recorded 
+in the parietal or motor cortices through implanted elec­
+trodes, and online decoding procedures are used to inter­
+pret the movement intentions that are represented by the 
+recorded neural activity. The inferred intentions are then 
+used to control a computer cursor or drive a robotic limb.
+Decoding recorded neural activity also gives us 
+a remarkable view of what is going on in a neural 
+circuit, which in turn provides insight into memory 
+Box 5–2  Optogenetic and Chemogenetic Manipulation of Neuronal Activity
+Functional analysis of neural circuits relies on the ability 
+to accurately manipulate identified circuit elements to 
+elucidate their roles in physiology and behavior. Geneti­
+cally encoded neural perturbation tools have been 
+developed for remotely controlling neuron function 
+using light (optogenetics) or small molecules (chemoge­
+netics) that activate engineered receptors.
+Genetically encoded foreign proteins can be 
+expressed in molecularly, genetically, or spatially speci­
+fied subsets of neurons using viruses or transgenic ani­
+mals for subsequent selective perturbations of these 
+cell populations. Optogenetic approaches involve the 
+expression of light-sensitive proteins and subsequent 
+light delivery to the resulting photosensitized neurons. 
+Depending on the type of optogenetic actuator, light acti­
+vation will then enhance neural activity (eg, light-gated 
+ion channels like channelrhodopsin) or suppress it (eg, 
+light-gated ion pumps like halorhodopsin and archaer­
+hodopsin) by depolarizing or hyperpolarizing the cell’s 
+membrane, respectively.
+Alternatively, selected neuronal populations can 
+be remotely activated or silenced using chemogenetic 
+actuators, which are genetically engineered receptors 
+that are targeted to defined neuronal populations using 
+genetic methods; they can be activated via small-
+molecule synthetic ligands that selectively interact with 
+these receptors upon delivery (eg, DREADDs [designer 
+receptors exclusively activated by designer drugs]).
+These optogenetic and chemogenetic tools offer 
+precise spatiotemporal control over neuronal activity 
+to probe the causal relationship between neuronal cell 
+types, circuit physiology, and behavior.
+storage and retrieval, planning and decision making, 
+and other cognitive functions. The following section 
+illustrates these insights using a particularly interest­
+ing neural representation, the encoding of spatial loca­
+tion in the rodent hippocampus.
+Hippocampal Spatial Cognitive Maps Can Be 
+Decoded to Infer Location
+One of the most complex cognitive challenges an ani­
+mal faces is identifying and remembering its location in 
+an environment relative to the location of other salient 
+objects. For example, seed-caching birds can remem­
+ber the location of hundreds of different places where 
+they have stored food over a period of several months. 
+The neural circuitry involved in formation of explicit 
+memory—the memory of people, places, things, and 
+events—was briefly introduced in the previous chap­
+ter. This form of memory requires the hippocampus, 
+entorhinal cortex, and related structures in the tempo­
+ral lobe. In 1971, John O’Keefe discovered physiologi­
+cal evidence of a neural representation of the spatial 
+environment in the hippocampus. In 2014, he was 
+awarded the Nobel Prize in Physiology or Medicine, 
+together with May-Britt Moser and Edvard Moser, for 
+their discoveries concerning the neuronal representa­
+tion of space.
+O’Keefe discovered that individual cells in the 
+rat hippocampus, termed place cells, fire only when 
+the animal traverses a particular area of the environ­
+ment, termed the cell’s place field (Figure 5–1). Sub­
+sequent research uncovered place cell–like activity in 

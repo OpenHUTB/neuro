@@ -1,0 +1,60 @@
+1362    Part VIII / Learning, Memory, Language and Cognition
+To mouse tracker
+TV
+Camera
+To spike discriminator
+Cue card
+min
+max
+A  Experimental setup
+B  Hippocampal place-cell ﬁring pattern
+C  Entorhinal grid-cell ﬁring pattern
+Figure 54–12  The firing patterns of cells in the hippocam­
+pus and medial entorhinal cortex signal the animal’s 
+location in its surroundings.
+A. Electrodes implanted in the hippocampus of a mouse are 
+attached to a recording cable, which is connected to an amplifier 
+attached to a computer-based spike-discrimination program. The 
+mouse is placed in an enclosure with an overhead TV camera 
+that transmits to a device that detects the position of the mouse. 
+The enclosure also contains a visual cue to orient the animal. 
+Spikes in individual hippocampal pyramidal neurons (“place 
+cells”) are detected by a spike discrimination program. The firing 
+rate of each cell is then plotted as a function of the animal’s 
+location in the cylinder. This information is visualized as a two-
+dimensional activity map for the cell, from which the cell’s firing 
+fields can be determined (shown in part B). (Adapted, with 
+permission, from Muller, Kubie, and Ranck 1987. Copyright © 
+1987 Society for Neuroscience.)
+B. Location-specific firing of a hippocampal place cell. A rat 
+is running in a cylindrical enclosure similar to the one shown 
+in part A. Left: The animal’s path in the enclosure is shown in 
+gray; firing locations of individual spikes are shown for a single 
+place cell as red dots. Right: The firing rate of the same cell is 
+color-coded (blue = low rate, red = high rate). In larger environ­
+ments, place cells usually have more than one firing field but 
+the fields have no apparent spatial relationship.
+C. Spatial pattern of firing of an entorhinal grid cell in a rat 
+during 30 minutes of foraging in a square enclosure 220 cm 
+wide. The pattern shows typical periodic grid firing fields. 
+Left: The trajectory of the rat is shown in gray; individual spike 
+locations are shown as red dots. Right: Color-coded firing 
+rate map for the grid cell to the left. Color coding as for 
+the place cell in part B. (Adapted, with permission, from 
+Stensola et al. 2012.)
+cell increases whenever the animal approaches a local 
+border of the environment, such as an edge or a wall. 
+Border cells may help align the phase and orientation 
+of grid cell firing to the local geometry of the environ­
+ment. A similar role may be played by recently dis­
+covered object-vector cells—cells in medial entorhinal 
+cortex that encode the animal’s distance and direction 
+relative to salient landmarks. A final entorhinal cell 
+type is the speed cell. Speed cells fire proportionally to 
+the running speed of the animal, irrespective of the ani­
+mal’s location or direction (Figure 54–14C). Together 
+with head direction cells, speed cells can provide grid 
+cells with information about the animal’s instantane­
+ous velocity, allowing the ensemble of active grid cells 
+to be updated dynamically in accordance with a mov­
+ing animal’s changing location.

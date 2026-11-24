@@ -1,0 +1,164 @@
+16
+Neurotransmitters
+A Chemical Messenger Must Meet Four 
+Criteria to Be Considered a Neurotransmitter
+Before considering the biochemical processes involved 
+in synaptic transmission, it is important to make clear 
+what is meant by a chemical transmitter. The concept is 
+empirical and has changed over the years with increased 
+understanding of synaptic transmission and a corre­
+sponding expansion of signaling agents. The concept that 
+a released chemical could act as a transmitter was intro­
+duced by the British physician George Oliver and his 
+colleague Edward Albert Schaefer, who in 1894 reported 
+that injection of an adrenal gland extract increases blood 
+pressure (Sir Henry Dale claimed that Oliver discovered 
+this by injecting the extract into his own son). The constit­
+uent responsible was independently identified by three 
+laboratories in 1897, and competing claims for priority 
+provide one reason that this transmitter has 38 different 
+names in the Merck Index, including adrenaline (as it was 
+obtained from the adrenal gland) and epinephrine.
+Experiments reported in 1904 by Thomas Elliott, 
+a student in the lab of the physiologist John Langley, 
+are generally credited as the first report of chemical 
+neurotransmission. Elliott concluded that “adrenaline 
+might then be the chemical stimulant liberated on each 
+occasion when the impulse arrives at the periphery.” 
+Not incidentally, Elliott also proposed as early as 1914 
+that nerves could accumulate transmitter by an uptake 
+system, suggesting that adrenal gland signaling might 
+“depend on what could be picked up from the circulat­
+ing blood and stored in its nerve endings,” although 
+uptake mechanisms were not demonstrated until more 
+than 40 years later.
+A Chemical Messenger Must Meet Four Criteria to Be 
+Considered a Neurotransmitter
+Only a Few Small-Molecule Substances Act as Transmitters
+Acetylcholine
+Biogenic Amine Transmitters
+Amino Acid Transmitters
+ATP and Adenosine
+Small-Molecule Transmitters Are Actively Taken Up Into 
+Vesicles
+Many Neuroactive Peptides Serve as Transmitters
+Peptides and Small-Molecule Transmitters Differ in Several 
+Ways
+Peptides and Small-Molecule Transmitters Can Be 
+Co-released
+Removal of Transmitter From the Synaptic Cleft Terminates 
+Synaptic Transmission
+Highlights
+C
+hemical synaptic transmission can be 
+divided into four steps: (1) synthesis and stor­
+age of a transmitter substance, (2) release of 
+the transmitter, (3) interaction of the transmitter with 
+receptors at the postsynaptic membrane, and (4) 
+removal of the transmitter from the synapse. In the 
+previous chapters, we considered steps 2 and 3. We 
+now turn to the initial and final steps of chemical syn­
+aptic transmission: the synthesis and storage of trans­
+mitter molecules and their removal from the synaptic 
+cleft after synaptic action.
+
+Chapter 16 / Neurotransmitters    359
+In 1913, Arthur Ewins, working with Henry Dale, 
+discovered acetylcholine (ACh) as a component of the 
+ergot fungus. In 1921, Otto Loewi demonstrated that 
+stimulation of the vagus nerve terminals in frog hearts 
+released “vagustoff,” which was later shown to be ACh. 
+Dale and Loewi later shared the Nobel Prize in 1946. 
+The terms cholinergic and adrenergic were introduced 
+to indicate that a neuron makes and releases ACh or 
+norepinephrine (or epinephrine), respectively, the two 
+substances first recognized as neurotransmitters. The 
+term catecholaminergic, encompassing dopamine and 
+the adrenergic transmitters, was derived from one of 
+many natural sources, the catechu tree of India. Since 
+that time, many other substances have been identified 
+as transmitters.
+The first secretory vesicles shown to accumulate 
+and release neurotransmitters were the chromaffin 
+vesicles of the adrenal gland, named in 1902 by Alfred 
+Kohn due to their colorimetric reaction with chro­
+mate. William Cramer later showed that these orga­
+nelles accumulate epinephrine. More recently, Mark 
+Wightman provided direct evidence that these vesicles 
+released epinephrine using carbon fiber electrodes as 
+an electrochemical detector to measure catecholamine 
+molecules released following fusion of chromaffin ves­
+icles with the plasma membrane.
+As a first approximation, a neurotransmitter can 
+be defined as a substance that is released by a neuron 
+that affects a specific target in a specific manner. A tar­
+get can be either another neuron or an effector organ, 
+such as muscle or gland. As with many other opera­
+tional concepts in biology, the concept of a transmitter 
+is not precise. Although the actions of hormones and 
+neurotransmitters are quite similar, neurotransmitters 
+usually act on targets that are close to the site of trans­
+mitter release, whereas hormones are released into the 
+bloodstream to act on distant targets.
+Neurotransmitters typically act on a target other 
+than the releasing neuron itself, whereas substances 
+termed autacoids act on the cell from which they are 
+released. Nevertheless, at many synapses, transmit­
+ters activate not only postsynaptic receptors but also 
+autoreceptors at the presynaptic release site. Autore­
+ceptors usually modulate synaptic transmission that is 
+in progress, for example, by limiting further release of 
+transmitter or inhibiting subsequent transmitter syn­
+thesis. Receptors can also exist on presynaptic release 
+sites that receive synaptic input from another neuron. 
+These receptors function as heteroreceptors that regu­
+late presynaptic excitability and transmitter release 
+(Chapters 13 and 15).
+Following release, the interaction of neurotrans­
+mitters with receptors is typically transient, lasting for 
+periods ranging from less than a millisecond to several 
+seconds. Nevertheless, neurotransmitter actions can 
+result in long-term changes within target cells lasting 
+hours or days, often by activating gene transcription. 
+Moreover, nonneural cells, including astrocytes and 
+microglia, can also synthesize, store, and release neu­
+rotransmitters, as well as express receptors that modu­
+late their own function.
+A limited number of substances of low molecular 
+weight are generally accepted as classical neurotrans­
+mitters, and these exclude many neuropeptides, as well 
+as other substances that are not released by exocytosis. 
+Even so, it is often difficult to demonstrate that a spe­
+cific neurotransmitter operates at a particular synapse, 
+particularly given the diffusion and rapid reuptake or 
+degradation of transmitters at the synaptic cleft.
+A classical neurotransmitter is considered to meet 
+four criteria:
+1.	 It is synthesized in the presynaptic neuron.
+2.	 It is accumulated within vesicles present in pre­
+synaptic release sites and is released via exocyto­
+sis in amounts sufficient to exert a defined action 
+on the postsynaptic neuron or effector organ.
+3.	 When administered exogenously in reasonable 
+concentrations, it mimics the action of the endog­
+enous transmitter (for example, it activates the 
+same ion channels or second-messenger pathway 
+in the postsynaptic cell).
+4.	 A specific mechanism usually exists for remov­
+ing the substance from the extracellular environ­
+ment. This may be the synaptic cleft in the case of 
+“wired” or “private” neurotransmission (in which 
+the action of the substance is limited to a single 
+synapse) or the extrasynaptic space in the case of 
+“volume” or “social” neurotransmission (in which 
+the substance diffuses to multiple synapses).
+The nervous system makes use of two main classes 
+of chemical substances that fit these criteria for signal­
+ing: small-molecule transmitters and neuropeptides. 
+Neuropeptides are short polymers of amino acids pro­
+cessed in the Golgi apparatus, where they are packaged 
+in large dense-core vesicles (approximately 70–250 nm 
+in diameter). Small-molecule transmitters are pack­
+aged in small vesicles (~40 nm in diameter) that are 
+usually electron-lucent. Vesicles are closely associated 
+with specific Ca2+ channels at active zones and re

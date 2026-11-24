@@ -1,0 +1,36 @@
+Lamellipodia 
+formation
+Neurite formation
+One neurite becomes an axon
+Other neurites become dendrites
+Lamellipodium
+Axon
+Immature 
+neurites
+Dendrites
+A  Developmental stages of a neuron grown in culture
+B  SAD kinases are required for neuronal polarization 
+Stage 1
+Stage 3
+Stage 4
+Stage 2
+Control
+SAD kinase mutant
+Axon marker, Tau
+Dendrite marker, Map2
+Figure 47–1  The differentiation of axons and dendrites 
+marks the emergence of neuronal polarity.
+A. Four stages in the polarization of a hippocampal neuron 
+grown in tissue culture. (Adapted, with permission, from Kaech 
+and Banker 2006. Copyright © 2007 Springer Nature.)
+B. Hippocampal neurons grown in culture possess multiple 
+short, thick dendrites that are enriched in the microtubule-
+associated protein MAP2. They also possess a single long axon 
+that is marked by a dephosphorylated form of the microtubule-
+associated protein tau (left). A cultured neuron isolated from 
+a mutant mouse lacks expression of a Par family gene (SAD 
+kinase). The neuron generates neurites that express both tau 
+and MAP2, markers of axons and dendrites, respectively. The 
+length and diameter of these neurites are intermediate in size 
+between those of axons and dendrites (right). (Reproduced, 
+with permission, from Kishi et al. 2005.)

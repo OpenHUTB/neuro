@@ -1,0 +1,83 @@
+Chapter 19 / Touch    439
+Figure 19–2  Tactile innervation of the glabrous skin in 
+humans. A cross section of the glabrous skin shows the 
+principal receptors for touch in the human hand. All of 
+these receptors are innervated by large-diameter Aβ 
+myelinated fibers. The Meissner corpuscles and Merkel 
+cells lie in the superficial layers of the skin at the base of the 
+epidermis, 0.5 to 1.0 mm below the skin surface. The 
+Meissner corpuscles are located in the dermal papillae that 
+border the edges of each papillary ridge. The Merkel cells 
+form dense bands below the intermediate ridge surrounding 
+the sweat gland ducts along the center of the papillary 
+ridges. The RA1 and SA1 fibers that innervate 
+these receptors branch at their terminals so that each 
+fiber innervates several nearby receptor organs. The 
+Pacinian and Ruffini corpuscles lie within the dermis 
+(2–3 mm thick) and in deeper tissues. The RA2 and SA2 
+fibers that innervate these receptors each innervate only one 
+receptor organ. (Abbreviations: RA1, rapidly adapting type 1; 
+RA2, rapidly adapting type 2; SA1, slowly adapting type 1; 
+SA2, slowly adapting type 2.)
+Sweat
+gland
+Merkel disk
+receptor
+(SA1)
+Meissner
+corpuscle
+(RA1)
+Dermis
+Rufﬁni
+ending
+(SA2)
+Peripheral
+nerve bundle
+Epidermis
+Bare 
+nerve
+ending
+Pacinian
+corpuscle (RA2)
+“hot spot” where sensitivity to touch is greatest; this 
+point is located directly above the receptor (Figure 19–5).
+Receptive fields on the fingertips are the smallest 
+on the body, averaging 11 mm2 for SA1 fibers and 
+25 mm2 for RA1 fibers. The small fields complement 
+the high density of receptors in the fingertips. Recep­
+tive fields become progressively larger on the proximal 
+phalanges and the palm, consistent with the lower den­
+sity of mechanoreceptors in these regions. Importantly, 
+the receptive fields of type 1 fibers are significantly 
+smaller than most objects that contact the hand, and 
+therefore signal the spatial properties of only a limited 
+portion of an object. As in the visual system, the spatial 
+features of objects are distributed across a population 
+of stimulated receptors whose responses are integrated 
+in the brain to form a unified percept.
+Each RA2 axon terminates without branching in a 
+single Pacinian corpuscle, and each Pacinian corpus­
+cle receives but a single RA2 axon. Pacinian corpus­
+cles are large onion-like structures in which successive 
+layers of connective tissue are separated by fluid-filled 
+spaces (see Figure 19–8A1). These layers surround the 
+unmyelinated RA2 ending and its myelinated axon up 
+to one or more nodes of Ranvier. The capsule amplifies 
+high-frequency vibration, a role that is important for 
+tool use. Estimates of the number of Pacinian corpus­
+cles in the human hand range from 2,400 in the young 
+to 300 in the elderly.
+The SA2 fibers innervate Ruffini endings concen­
+trated at the finger and wrist joints, the skin surround­
+ing the fingernails, and along the skin folds in the palm. 
+The Ruffini endings are elongated fusiform structures 
+that enclose collagen fibrils extending from the subcuta­
+neous tissue to folds in the skin at the joints, in the palm, 
+or at the fingernail borders. The SA2 nerve endings are 
+intertwined between the collagen fibers in the capsule, 
+as in Golgi tendon organs (Box 32–4), and are excited by 
+stimuli that stretch the skin along its long axis.
+Two-Point Discrimination Tests Measure 
+Tactile Acuity
+The ability of humans to resolve spatial details of tex­
+tured surfaces depends on which region of the body is 

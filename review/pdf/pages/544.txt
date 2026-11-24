@@ -1,0 +1,81 @@
+Chapter 21 / The Constructive Nature of Visual Processing    499
+Figure 21–3  Expectation and perceptual 
+task play a critical role in what is seen. It 
+is difficult to separate the dark and white 
+patches in this figure into foreground and 
+background without additional information. 
+This figure immediately becomes recogniz­
+able after viewing the priming image on 
+page 501. In this example, higher-order 
+representations of shape guide lower-order 
+processes of surface segmentation. 
+(Reproduced, with permission, from 
+Porter 1954. Copyright 1954 by the Board of 
+Trustees of the University of Illinois. Used 
+with permission of the University of Illinois 
+Press.)
+shapes and their associated meanings. Vision also has 
+an important role in guiding body movement, particu­
+larly hand movement (Chapter 25).
+In vision, as in other cognitive operations, vari­
+ous features—motion, depth, form, and color—occur 
+together in a unified percept. This unity is achieved 
+not by one hierarchical neural system but by multiple 
+areas in the brain that are fed by parallel but interact­
+ing neural pathways. Because distributed processing 
+is one of the main organizational principles in the neu­
+robiology of vision, one must have a grasp of the ana­
+tomical pathways of the visual system to understand 
+fully the physiological description of visual processing 
+in later chapters.
+In this chapter, we lay the foundation for under­
+standing the neural circuitry and organizational princi­
+ples of the visual pathways. These principles apply quite 
+broadly and are relevant not only for the multiple areas of 
+the brain concerned with vision but also for other types of 
+sensory information processing by the brain.
+Visual Processing Is Mediated by the 
+Geniculostriate Pathway
+The brain’s analysis of visual scenes begins in the two 
+retinas, which transform visual input using a strategy 
+of parallel processing (Chapter 22). This important 
+neural computation strategy is utilized at all stages of 
+the visual pathway as well as in other sensory areas. 
+The pixel-like bits of visual input falling on individual 
+photoreceptors—rods and cones—are analyzed by 
+retinal circuits to extract some 20 local features, such 
+as the local contrasts of dark versus light, red versus 
+green, and blue versus yellow. These features are com­
+puted by different populations of specialized neural 
+circuits forming independent processing modules that 
+separately cover the visual field. Thus, each point in 
+the visual field is processed in multiple channels that 
+extract distinct aspects of the visual input simultane­
+ously and in parallel. These parallel streams are then 
+sent out along the axons of the retinal ganglion cells, 
+the projection neurons of the retina, which form the 
+optic nerves.
+From the eye, the optic nerve extends to a midline 
+crossing point, the optic chiasm. Beyond the chiasm, 
+the fibers from each temporal hemiretina proceed to 
+the ipsilateral hemisphere along the ipsilateral optic 
+tract; fibers from the nasal hemiretinas cross to the 
+contralateral hemisphere along the contralateral optic 
+tract (Figure 21–5). Because the temporal hemiretina of 
+one eye sees the same half of the visual field (hemi­
+field) as the nasal hemiretina of the other, the partial 
+decussation of fibers at the chiasm ensures that all 
+the information about each hemifield is processed in 
+the visual cortex of the contralateral hemisphere. The 
+layout of the pathway also forms the basis for useful 
+diagnostic information. As a consequence of the par­
+ticular anatomy of this visual pathway, lesions at differ­
+ent points along the pathway lead to visual deficits with 
+different geometric shapes (Figure 21–5) that can be dis­
+tinguished reliably through clinical examination. The 
+deficit could be entirely monocular; if present in both 
+eyes, it could affect noncorresponding or correspond­
+ing parts of the visual field in the two eyes; it could be 
+restricted to either the upper or the lower visual field or 
+may extend into both, etc. Thus, the shape of the deficit 
+could give valuable clues about type and location of the 

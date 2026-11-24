@@ -1,0 +1,350 @@
+{
+ "unit_id": "ch00_g037",
+ "entries": [
+  {
+   "en": "interstitial nucleus of the medial longitudinal fasciculus",
+   "zh": "内侧纵束间质核",
+   "abbrev": [],
+   "source_line": 3371
+  },
+  {
+   "en": "interstitial nucleus of the anterior hypothalamus (INAH)",
+   "zh": "下丘脑前间质核",
+   "abbrev": [
+    "INAH"
+   ],
+   "source_line": 3374
+  },
+  {
+   "en": "inhibitory postsynaptic potential (IPSP)",
+   "zh": "抑制性突触后电位",
+   "abbrev": [
+    "IPSP"
+   ],
+   "source_line": 3290
+  },
+  {
+   "en": "insulin-like growth factor-1 (IGF-1)",
+   "zh": "胰岛素样生长因子1",
+   "abbrev": [
+    "IGF-1"
+   ],
+   "source_line": 3324
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "inner subventricular zone (ISVZ)",
+   "zh": "室下内侧区",
+   "abbrev": [
+    "ISVZ"
+   ],
+   "source_line": 3302
+  },
+  {
+   "en": "insulin-degrading enzyme (IDE)",
+   "zh": "胰岛素降解酶",
+   "abbrev": [
+    "IDE"
+   ],
+   "source_line": 3321
+  },
+  {
+   "en": "% 病变主要损害脑干的内侧纵束，故又称内侧纵束综合征 internuclear ophthalmoplegia",
+   "zh": "核间性眼肌麻痹",
+   "abbrev": [],
+   "source_line": 3356
+  },
+  {
+   "en": "Excitatory PostSynaptic Potential (EPSP)",
+   "zh": "兴奋性突触后电位",
+   "abbrev": [
+    "EPSP"
+   ],
+   "source_line": 2234
+  },
+  {
+   "en": "field excitatory postsynaptic potential (fEPSP)",
+   "zh": "兴奋性突触后电位场",
+   "abbrev": [
+    "fEPSP"
+   ],
+   "source_line": 2372
+  },
+  {
+   "en": "inner fiber layer (IFL)",
+   "zh": "内纤维层",
+   "abbrev": [
+    "IFL"
+   ],
+   "source_line": 3296
+  },
+  {
+   "en": "% 意思和“神经支配数”相同 innervation ratio",
+   "zh": "神经支配比例",
+   "abbrev": [],
+   "source_line": 3309
+  },
+  {
+   "en": "miniature Excitatory PostSynaptic Potential (mEPSP)",
+   "zh": "微兴奋性突触后电位",
+   "abbrev": [
+    "mEPSP"
+   ],
+   "source_line": 4424
+  },
+  {
+   "en": "dorsomedial nucleus of the hypothalamus (DMH)",
+   "zh": "下丘脑背内侧核",
+   "abbrev": [
+    "DMH"
+   ],
+   "source_line": 1900
+  },
+  {
+   "en": "fibroblast growth factor (FGF)",
+   "zh": "成纤维细胞生长因子",
+   "abbrev": [
+    "FGF"
+   ],
+   "source_line": 2363
+  },
+  {
+   "en": "innervation number",
+   "zh": "神经支配数",
+   "abbrev": [],
+   "source_line": 3305
+  },
+  {
+   "en": "inositol 1,4,5-trisphosphate (IP_3)",
+   "zh": "肌醇1,4,5-三磷酸",
+   "abbrev": [
+    "IP_3"
+   ],
+   "source_line": 3312
+  },
+  {
+   "en": "integrator circuits",
+   "zh": "整合器回路",
+   "abbrev": [],
+   "source_line": 3327
+  },
+  {
+   "en": "interleukin-1 (IL-1)",
+   "zh": "白细胞介素-1",
+   "abbrev": [
+    "IL-1"
+   ],
+   "source_line": 3336
+  },
+  {
+   "en": "interstimulus interval (ISI)",
+   "zh": "刺激间距",
+   "abbrev": [
+    "ISI"
+   ],
+   "source_line": 3365
+  },
+  {
+   "en": "internal segment of the globus pallidus (GPi)",
+   "zh": "内侧苍白球",
+   "abbrev": [
+    "GPi"
+   ],
+   "source_line": 3384
+  },
+  {
+   "en": "medial longitudinal fasciculus",
+   "zh": "内侧纵束",
+   "abbrev": [],
+   "source_line": 4223
+  },
+  {
+   "en": "potential postsynaptic",
+   "zh": "突触后电位",
+   "abbrev": [],
+   "source_line": 5656
+  },
+  {
+   "en": "ventrolateral component of the ventromedial hypothalamus (VMHvl)",
+   "zh": "下丘脑腹内侧的腹外侧部分",
+   "abbrev": [
+    "VMHvl"
+   ],
+   "source_line": 7619
+  },
+  {
+   "en": "epidermal growth factor (EGF)",
+   "zh": "表皮细胞生长因子",
+   "abbrev": [
+    "EGF"
+   ],
+   "source_line": 2168
+  },
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "excitatory postsynaptic currents (EPSCs)",
+   "zh": "兴奋性突触后电流",
+   "abbrev": [
+    "EPSCs"
+   ],
+   "source_line": 2231
+  },
+  {
+   "en": "inner plexiform layer",
+   "zh": "内网层",
+   "abbrev": [],
+   "source_line": 3299
+  },
+  {
+   "en": "interlimb coordination",
+   "zh": "肢间协调",
+   "abbrev": [],
+   "source_line": 3339
+  },
+  {
+   "en": "Internal auditory canal",
+   "zh": "内耳道",
+   "abbrev": [],
+   "source_line": 3345
+  },
+  {
+   "en": "Interstitial fluid (ISF)",
+   "zh": "间质液",
+   "abbrev": [
+    "ISF"
+   ],
+   "source_line": 3368
+  },
+  {
+   "en": "lateral magnocellular nucleus of the anterior neostriatum (LMAN)",
+   "zh": "新纹状体前部大细胞核外侧部",
+   "abbrev": [
+    "LMAN"
+   ],
+   "source_line": 3813
+  },
+  {
+   "en": "medial division of the posteromedial bed nucleus of the stria terminalis (BNSTmpm)",
+   "zh": "终纹床核后侧的内侧分裂",
+   "abbrev": [
+    "BNSTmpm"
+   ],
+   "source_line": 4198
+  },
+  {
+   "en": "medial nucleus of the dorsolateral thalamus (DLM)",
+   "zh": "丘脑背外侧内侧核",
+   "abbrev": [
+    "DLM"
+   ],
+   "source_line": 4226
+  },
+  {
+   "en": "nerve growth factor (NGF)",
+   "zh": "神经生长因子",
+   "abbrev": [
+    "NGF"
+   ],
+   "source_line": 4659
+  },
+  {
+   "en": "paraventricular nucleus of the hypothalamus (PVH)",
+   "zh": "下丘脑室旁核",
+   "abbrev": [
+    "PVH"
+   ],
+   "source_line": 5155
+  },
+  {
+   "en": "Projection interneuron",
+   "zh": "投射中间神经元",
+   "abbrev": [],
+   "source_line": 5757
+  },
+  {
+   "en": "ventral lateral aspect of the ventromedial hypothalamic nucleus (vlVMH)",
+   "zh": "下丘脑腹内侧核的腹侧侧面",
+   "abbrev": [
+    "vlVMH"
+   ],
+   "source_line": 7573
+  },
+  {
+   "en": "commissural interneurons (CIN)",
+   "zh": "连合中间神经元",
+   "abbrev": [
+    "CIN"
+   ],
+   "source_line": 1338
+  },
+  {
+   "en": "growth associated protein 43 (GAP-43)",
+   "zh": "神经生长相关蛋白-43",
+   "abbrev": [
+    "GAP-43"
+   ],
+   "source_line": 2858
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

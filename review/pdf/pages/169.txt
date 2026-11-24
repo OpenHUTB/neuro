@@ -1,0 +1,49 @@
+124    Part I / Overall Perspective
+A  Regions involved in episodic memory
+B  Multiple functions of the hippocampus
+Hippocampus
+Overlap
+0%
+100%
+Hippocampus
+Precuneus
+Medial
+prefrontal
+cortex
+Inferior
+frontal
+gyrus
+Angular
+gyrus
+Attention
+Perception
+Place
+Events
+Associations
+Reward
+Learning
+Memory
+Figure 6–3  Challenges of mapping mind and brain. Any 
+interpretation of data from fMRI must consider the complex­
+ity of the relationship between cognitive functions and brain 
+regions. This complexity is illustrated here with a meta-analysis 
+from a database containing more than 14,000 published fMRI 
+studies. (Data retrieved in 2019 from http://neurosynth.org, 
+displayed on brain from Edlow et al. 2019; figure updated and 
+adapted from Shohamy and Turk-Browne 2013 by Tristan Yates.)
+A. This map shows that multiple brain regions are engaged by 
+episodic memory—that is, encoding and retrieval of specific 
+events from one’s past. Colored voxels indicate a high probabil­
+ity of the term “episodic” in studies that reported activation in 
+these voxels (reverse inference). This example illustrates how a 
+single cognitive function can be associated with multiple brain 
+regions (one-to-many mapping).
+B. These maps show that multiple cognitive functions engage 
+the hippocampus (circled in white in each hemisphere). Colored 
+voxels in each inset brain indicate a high probability that these 
+voxels were activated in studies that examined the corre­
+sponding term (forward inference). The overlap map shows 
+the percentage of these terms that activated each voxel. This 
+example illustrates how a single brain region can be associated 
+with multiple cognitive functions and behaviors (many-to-one 
+mapping).

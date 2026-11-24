@@ -1,0 +1,348 @@
+{
+ "unit_id": "ch27_s002",
+ "entries": [
+  {
+   "en": "ventrolateral component of the ventromedial hypothalamus (VMHvl)",
+   "zh": "下丘脑腹内侧的腹外侧部分",
+   "abbrev": [
+    "VMHvl"
+   ],
+   "source_line": 7619
+  },
+  {
+   "en": "dorsal premotor cortex (PMd)",
+   "zh": "背侧前运动皮层",
+   "abbrev": [
+    "PMd"
+   ],
+   "source_line": 1879
+  },
+  {
+   "en": "lateral magnocellular nucleus of the anterior neostriatum (LMAN)",
+   "zh": "新纹状体前部大细胞核外侧部",
+   "abbrev": [
+    "LMAN"
+   ],
+   "source_line": 3813
+  },
+  {
+   "en": "ventral spinocerebellar tract (VSCT)",
+   "zh": "腹侧脊髓小脑束神经元",
+   "abbrev": [
+    "VSCT"
+   ],
+   "source_line": 7606
+  },
+  {
+   "en": "descending vestibular nucleus",
+   "zh": "前庭神经下核",
+   "abbrev": [],
+   "source_line": 1770
+  },
+  {
+   "en": "lateral vestibulospinal tracts (LVST)",
+   "zh": "外前庭脊髓束",
+   "abbrev": [
+    "LVST"
+   ],
+   "source_line": 3843
+  },
+  {
+   "en": "medial vestibulospinal tracts (MVST)",
+   "zh": "内前庭脊髓束",
+   "abbrev": [
+    "MVST"
+   ],
+   "source_line": 4265
+  },
+  {
+   "en": "ventral premotor cortex (PMv)",
+   "zh": "腹侧前运动皮层",
+   "abbrev": [
+    "PMv"
+   ],
+   "source_line": 7603
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "depression, infraduction",
+   "zh": "下转（角膜向下的眼球运动）",
+   "abbrev": [],
+   "source_line": 1764
+  },
+  {
+   "en": "dorsal spinocerebellar tract (DSCT)",
+   "zh": "脊髓小脑背侧束",
+   "abbrev": [
+    "DSCT"
+   ],
+   "source_line": 1888
+  },
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "glutamate excitotoxicity",
+   "zh": "谷氨酸兴奋性中毒",
+   "abbrev": [],
+   "source_line": 2759
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "glutamatergic neurons",
+   "zh": "谷氨酸能神经元",
+   "abbrev": [],
+   "source_line": 2768
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "lateral geniculate nucleus (LGN)",
+   "zh": "外侧膝状体核",
+   "abbrev": [
+    "LGN"
+   ],
+   "source_line": 3789
+  },
+  {
+   "en": "Laterodorsal tegmental nucleus",
+   "zh": "背外侧被盖核",
+   "abbrev": [],
+   "source_line": 3849
+  },
+  {
+   "en": "laterodorsal tegmental nucleus (LDT)",
+   "zh": "背外侧被盖核",
+   "abbrev": [
+    "LDT"
+   ],
+   "source_line": 3852
+  },
+  {
+   "en": "medial division of the posteromedial bed nucleus of the stria terminalis (BNSTmpm)",
+   "zh": "终纹床核后侧的内侧分裂",
+   "abbrev": [
+    "BNSTmpm"
+   ],
+   "source_line": 4198
+  },
+  {
+   "en": "Medial Geniculate Body (MGB)",
+   "zh": "内侧膝状体",
+   "abbrev": [
+    "MGB"
+   ],
+   "source_line": 4201
+  },
+  {
+   "en": "medial geniculate nucleus (MGN)",
+   "zh": "内侧膝状体核",
+   "abbrev": [
+    "MGN"
+   ],
+   "source_line": 4210
+  },
+  {
+   "en": "medial reticular formation (MRF)",
+   "zh": "内侧网状结构",
+   "abbrev": [
+    "MRF"
+   ],
+   "source_line": 4241
+  },
+  {
+   "en": "medulla nuclei",
+   "zh": "延髓网状结构",
+   "abbrev": [],
+   "source_line": 4278
+  },
+  {
+   "en": "medullary reticular formation",
+   "zh": "延髓网状结构",
+   "abbrev": [],
+   "source_line": 4284
+  },
+  {
+   "en": "mesencephalic reticular formation",
+   "zh": "中脑网状结构",
+   "abbrev": [],
+   "source_line": 4325
+  },
+  {
+   "en": "oculomotor vermis (OMV)",
+   "zh": "动眼神经小脑蚓体",
+   "abbrev": [
+    "OMV"
+   ],
+   "source_line": 4914
+  },
+  {
+   "en": "paramedian pontine reticular formation (PPRF)",
+   "zh": "脑桥旁正中网状结构",
+   "abbrev": [
+    "PPRF"
+   ],
+   "source_line": 5134
+  },
+  {
+   "en": "premotor cortex",
+   "zh": "前运动皮层",
+   "abbrev": [],
+   "source_line": 5537
+  },
+  {
+   "en": "predorsal premotor cortex (pre-PMd)",
+   "zh": "背前前运动皮层",
+   "abbrev": [
+    "pre-PMd"
+   ],
+   "source_line": 5667
+  },
+  {
+   "en": "primary somatosensory cortex (S-I, S1)",
+   "zh": "初级躯体感觉皮层",
+   "abbrev": [
+    "S-I, S1"
+   ],
+   "source_line": 5717
+  },
+  {
+   "en": "reticular nucleus of the thalamus (RT)",
+   "zh": "丘脑网状核",
+   "abbrev": [
+    "RT"
+   ],
+   "source_line": 6076
+  },
+  {
+   "en": "secondary somatosensory cortex (S-II, S2)",
+   "zh": "次级躯体感觉皮层",
+   "abbrev": [
+    "S-II, S2"
+   ],
+   "source_line": 6398
+  },
+  {
+   "en": "Spinal proprioceptor",
+   "zh": "脊髓本体感受器",
+   "abbrev": [],
+   "source_line": 6706
+  },
+  {
+   "en": "supplementary motor cortex (SMC)",
+   "zh": "辅助运动皮层",
+   "abbrev": [
+    "SMC"
+   ],
+   "source_line": 6968
+  },
+  {
+   "en": "Suppressor of cytokine signaling 3 (SOCS3)",
+   "zh": "细胞因子信号通路抑制因子3",
+   "abbrev": [
+    "SOCS3"
+   ],
+   "source_line": 6971
+  },
+  {
+   "en": "trochlear nucleus",
+   "zh": "滑车神经核",
+   "abbrev": [],
+   "source_line": 7410
+  },
+  {
+   "en": "ventral lateral aspect of the ventromedial hypothalamic nucleus (vlVMH)",
+   "zh": "下丘脑腹内侧核的腹侧侧面",
+   "abbrev": [
+    "vlVMH"
+   ],
+   "source_line": 7573
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

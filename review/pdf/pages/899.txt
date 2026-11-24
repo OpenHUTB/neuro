@@ -1,0 +1,105 @@
+854    Part V / Movement
+Figure 34–24  Learning a motor skill changes the organization 
+of the M1 motor map. (Reproduced, with permission, from Nudo 
+et al. 1996. Copyright © 1996 Society for Neuroscience.)
+A. Motor maps for the hand in a monkey before and after 
+training on retrieval of treats from a small well. Before train­
+ing, areas of the motor map that generate index finger 
+and wrist movements occupy less than half of a monkey’s 
+motor map. After training, the area from which the trained 
+movements can be evoked by intracortical microstimulation 
+expands substantially. The area of the map from which one 
+could elicit individuated movements such as finger extension 
+and flexion has expanded considerably, while the areas con­
+trolling wrist abduction, which this monkey used less in the 
+new skill, became less prominent. (Abbreviations: M, medial; 
+R, rostral.)
+B. The areas of the motor output map parallel the level of 
+performance (number of successful pellet retrievals) during 
+acquisition of the motor skill and extinction (due to lack of 
+practice). Two areas were tested: a “dual response” area (left 
+plot), from which any combination of finger and wrist motions 
+could be evoked, and an area from which the specific combina­
+tion of finger flexion and wrist extension could be evoked (right 
+plot). Both areas increased as the monkey’s skill improved with 
+practice and decreased as the monkey’s skill was extinguished 
+through lack of practice. These data are from a different mon­
+key than the one in part A but trained for same task.
+Motor experience can also modify the motor map. 
+In monkeys trained to use precise movements of the 
+thumb, index finger, and wrist to extract treats from 
+a small well, the area of the motor map in which 
+intracortical microstimulation (ICMS) could evoke 
+R
+M
+A
+B  
+0
+0
+5
+10
+15
+20
+0
+10
+20
+30             
+Number of retrievals
+Number of retrievals
+Dual response area (%)
+Finger ﬂex + wrist ext area (%)
+Baseline
+Training I
+Training II
+Extinction
+Reacquisition
+Baseline
+Training I
+Training II
+Extinction
+Reacquisition
+Number of retrievals
+Dual response area
+Pre-training
+Post-training
+Number of retrievals
+Finger ﬂex + wrist ext area
+Finger extension
+Finger ﬂexion
+Wrist abduction
+Other distal ﬂexion      
+% total
+30
+20
+10
+0
+Finger
+ext
+Finger 
+ﬂex
+Wrist 
+abd
+Pre
+Pre
+Pre
+Post
+Post
+Post
+1200
+1000
+800
+600
+400
+200
+0
+1200
+1000
+800
+600
+400
+200
+movements at these joints was larger than before train­
+ing (Figure 34–24). If a monkey did not practice the task 
+for a lengthy period, its skill level decreased, as did 
+the cortical area from which the trained movements 
+could be elicited by ICMS. Similar modifications of the 

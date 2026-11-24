@@ -1,0 +1,97 @@
+Chapter 13 / Synaptic Integration in the Central Nervous System     285
+Figure 13–9  The contributions of the AMPA and NMDA 
+receptor-channels to the excitatory postsynaptic 
+current.  These voltage-clamp current records are from a cell in 
+the rat hippocampus. Similar receptor-channels are present in 
+motor neurons and throughout the brain. (Adapted, with 
+permission, from Hestrin et al. 1990.)
+A. The drug APV selectively binds to and blocks the NMDA 
+receptor. Shown here is the excitatory postsynaptic current 
+(EPSC) before and during application of 50 μM APV at three 
+different membrane potentials. The difference between the 
+traces (blue region) represents the contribution of the NMDA 
+receptor-channel to the EPSC. The current that remains in the 
+presence of APV is the contribution of the AMPA receptor-
+channels. At −80 mV, there is no current through the NMDA 
+receptor-channels because of pronounced Mg2+ block (see 
+Figure 13–8). At −40 mV, a small late inward current through 
+NMDA receptor-channels is evident. At +20 mV, the late 
+component is more prominent and has reversed to become 
+an outward current. The time 25 ms after the peak of the syn­
+aptic current (dashed line) is used for the calculations of late 
+current in part B.
+B. The postsynaptic currents through the NMDA and AMPA 
+receptor-channels differ in their dependence on the membrane 
+potential. The current through the AMPA receptor-channels 
+contributes to the early phase of the synaptic current (filled 
+triangles). The early phase is measured at the peak of the 
+synaptic current and plotted here as a function of membrane 
+potential. The current through the NMDA receptor-channels 
+contributes to the late phase of the synaptic current (filled 
+circles). The late phase is measured 25 ms after the peak 
+of the synaptic current, a time at which the AMPA receptor 
+component has decayed almost to zero (see part A). Note that 
+the AMPA receptor-channels behave as simple resistors; cur­
+rent and voltage have a linear relationship. In contrast, current 
+through the NMDA receptor-channels is nonlinear and increases 
+as the membrane is depolarized from −80 to −40 mV, owing 
+to progressive relief of the Mg2+ block. The reversal potential of 
+both receptor-channel types is at 0 mV. The components of the 
+synaptic current in the presence of 50 μm APV are indicated by 
+the unfilled circles and triangles. Note how APV blocks the 
+late (NMDA receptor) component of the EPSC but not the early 
+(AMPA receptor) component.
+A  Early and late components of synaptic current
+B  Current-voltage relationship of the synaptic current
+Membrane
+potential
++20 mV
+–40 mV
+–80 mV
+100 pA
+50 ms
+Peak current
+Late current
+With APV
+With APV
+Without APV
+Without APV
+Without APV
+–150
+Late current 
+with APV
+Peak (early) 
+current
+with APV
+Peak (early) 
+current 
+without APV
+Late current 
+without APV
+–100
+–50
++50 mV
++100 pA
+–100
+–200
+–300
+Glutamate toxicity may contribute to cell damage 
+after stroke, to the cell death that occurs with episodes 
+of rapidly repeated seizures experienced by patients 
+who have status epilepticus, and to degenerative dis­
+eases such as Huntington disease. Agents that selec­
+tively block the NMDA receptor may protect against 
+the toxic effects of glutamate and have been tested 
+clinically. The hallucinations that accompany NMDA 
+receptor blockade have so far limited the usefulness of 
+such compounds. A further complication of attempts 
+to control excitotoxicity by blocking NMDA receptor 
+function is that physiological levels of NMDA receptor 
+activation may actually protect neurons from damage 
+and cell death.
+Not all of the physiological and pathophysiological 
+effects mediated by the NMDA receptor may result from 
+Ca2+ influx. There is increasing evidence that binding of 
+glutamate to the NMDA receptor may cause a conforma­
+tional change in the receptor that activates downstream 
+intracellular signaling pathways independently of ion 

@@ -1,0 +1,82 @@
+Figure 6–1  How fMRI measures neural activity.
+A. Outside of the MRI environment, protons in hydrogen atoms 
+in the brain spin around axes that point in random directions (1). 
+When a brain enters the strong magnetic field of the MRI bore, 
+a subset of these axes aligns with this field, which is known 
+as longitudinal magnetization (2). These protons can be meas­
+ured by transmitting a radiofrequency (RF) pulse that induces 
+a weaker magnetic field perpendicular to the strong field. This 
+misaligns the protons with the strong field, which now acts 
+as a torque, causing the proton spin axes to precess in an 
+arc on the transverse plane. The frequency of the RF pulse is 
+chosen to resonate with the precession rate of the protons, 
+which in turn depends on the strength of the magnetic field (3). 
+When the RF pulse is stopped, the protons initially continue 
+to precess synchronously, inducing alternating current at the 
+same frequency in receiver coils surrounding the head. These 
+signals can be used to generate an image by applying magnetic 
+gradients that adjust the field strength in orthogonal directions 
+across the brain. This results in different resonant frequen­
+cies at different points in the brain, allowing the source of the 
+received signals to be identified. The transverse magnetization 
+dissipates over time, and signal is lost. This relaxation occurs 
+as the protons give off thermodynamic energy and their axes 
+return to the longitudinal direction (T1), and as the protons 
+become desynchronized in the transverse plane from local 
+interactions with other atoms and molecules (T2), and because 
+of inhomogeneities in the magnetic field (T2
+*) (4).
+B. Magnetic resonance can be used to estimate neuronal 
+activity in functional MRI because of the magnetic properties 
+of blood. When a brain region is in a baseline state, there is a 
+higher proportion of deoxygenated to oxygenated blood than 
+when the region is active. Deoxygenated blood interacts with 
+the magnetic field, causing local inhomogeneities that distort 
+the rate of precession and disrupt the synchrony of protons 
+in the transverse plane, leading to more rapid T2
+* decay and 
+lower BOLD signal (1). Neuronal activity leads to metabolic 
+demand (2), which in turn results in the delivery of excess 
+oxygenated blood (3). Oxygenated blood does not interact with 
+the magnetic field, and so the increased amount in active brain 
+regions reduces field inhomogeneities. In turn, this reduces the 
+dephasing of protons precessing in the transverse plane, lead­
+ing to slower T2
+* decay and higher BOLD signal (4).
+1  Baseline
+2  Neuronal activity
+3  Oversupply of oxygenated
+    blood lowers proportion
+    of deoxygenated blood
+4  Less dephasing of transverse magnetization
+    leads to increased T2* signal or blood
+    oxygenation level–dependent contrast (BOLD)
+Blood
+ﬂow
+Deoxygenated blood
+Oxygenated blood
+T2*
+T2* 
+with dephasing
+from local ﬁeld
+inhomogeneities
+T2 
+Time constant
+of transverse
+relaxation
+T1
+Time constant
+of longitudinal
+relaxation
+1
+2
+3
+A  Magnetic resonance 
+B  Functional magnetic resonance imaging
+Strong
+magnetic ﬁeld
+Natural state
+RF pulse at
+frequency of
+precession
+4

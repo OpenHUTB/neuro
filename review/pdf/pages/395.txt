@@ -1,0 +1,73 @@
+350    Part III / Synaptic Transmission
+Modulation of Transmitter Release Underlies 
+Synaptic Plasticity
+The effectiveness of chemical synapses can be modu­
+lated dramatically and rapidly—by several-fold in a 
+matter of seconds—and this change can be maintained 
+for seconds, to hours, or even days or longer, a prop­
+erty called synaptic plasticity.
+Synaptic strength can be modified presynaptically, 
+by altering the release of neurotransmitter, postsynap­
+tically, by modulating the response to transmitter (as 
+discussed in Chapter 13), or both. Long-term changes 
+in presynaptic and postsynaptic mechanisms are cru­
+cial for the refinement of synaptic connections during 
+development (Chapter 49) and for storing informa­
+tion during learning and memory (Chapters 53 and 
+54). Here, we focus on how synaptic strength can be 
+changed through modulation of the amount of trans­
+mitter released. In principle, changes in transmitter 
+release can be mediated by two different mechanisms: 
+changes in Ca2+ influx or changes in the amount of 
+transmitter released in response to a given Ca2+ con­
+centration. As we will see later, both types of mecha­
+nisms contribute to different forms of plasticity.
+Synaptic strength is often altered by the pattern 
+of activity of the presynaptic neuron. Trains of action 
+potentials produce successively larger postsynaptic 
+currents at some synapses and successively smaller 
+currents in others (Figure 15–15A). A decrease in the 
+size of the postsynaptic response to repeated stimula­
+tion is referred to as synaptic depression (Figure 15–15A, 
+upper); the opposite, enhancement of transmission 
+with repeated stimulation, is called synaptic facilitation 
+or potentiation (Figure 15–15A, lower, 15–15E). Various 
+synapses exhibit these disparate forms of short-term 
+synaptic plasticity—sometimes overlapping and some­
+times with one predominating—resulting in charac­
+teristic patterns of short-term dynamics in individual 
+synapse types (Figure 15–15A).
+Whether a synapse facilitates or depresses often is 
+determined by the probability of release in response 
+to the first action potential of a train. Synapses with 
+an initial high probability of release normally undergo 
+depression because the high rate of release transiently 
+depletes docked vesicles at the active zone. Synapses 
+with an initial low probability of release undergo syn­
+aptic facilitation, in part because the buildup in intra­
+cellular Ca2+ during the train increases the probability 
+of release (see later). The importance of release prob­
+ability in controlling the sign of plasticity can be seen 
+by the effect of genetic mutations. Synapses formed by 
+hippocampal neurons in cell culture have an initially 
+high release probability and so normally depress in 
+Figure 15–14  Synaptic vesicles at the active zone. The 
+images are obtained from electron microscopic tomogra­
+phy. (Reproduced, with permission, from Harlow et al. 2001. 
+Copyright © 2001 Springer Nature.)
+A. Vesicles are tethered to filamentous proteins of the active 
+zone. Three distinct filamentous structures are resolved: pegs, 
+ribs, and beams. Ribs protruding from the vesicles are attached 
+to long horizontal beams, which are anchored to the membrane 
+by vertical pegs.
+B. Ribs and beams superimposed on a freeze fracture view of 
+intramembranous particles at the active zone show how the 
+ribs are aligned with the particles, some of which are presumed 
+to be voltage-gated Ca2+ channels. Scale bar = 100 nm.
+C. A model for the structure of the active zone shows the rela­
+tion between synaptic vesicles, pegs, ribs, and beams.
+Beams Ribs
+Pegs
+A
+B
+C

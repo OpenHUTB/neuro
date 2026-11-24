@@ -1,0 +1,78 @@
+Chapter 29 / Smell and Taste: The Chemical Senses    685
+Figure 29–3  Odorant receptors.
+A. Odorant receptors have the seven transmembrane domains 
+characteristic of G protein–coupled receptors. They are related 
+to one another but vary in amino acid sequence (positions of 
+highest variability are shown here as black balls). (Reproduced, 
+with permission, from Buck and Axel 1991.)
+B. Binding of an odorant causes the odorant receptor to 
+interact with Gαolf, the α-subunit of a heterotrimeric G 
+protein. This causes the release of a guanosine triphosphate 
+(GTP)-coupled Gαolf, which stimulates adenylyl cyclase III, 
+leading to an increase in cyclic adenosine monophosphate 
+(cAMP). The elevated cAMP in turn induces the opening of 
+cyclic nucleotide–gated cation channels, causing cation 
+influx and a change in membrane potential in the ciliary 
+membrane.
+βγ
+Gαolf
+A
+NH2
+COOH
+B
+Odorants
+Odorant
+Odorant
+receptor
+Adenylyl
+cyclase III
+Cyclic nucleotide–
+gated channel
+Extracellular
+side
+Cytoplasmic
+side
+G protein P
+P
+Ca2+
+Na+
+cAMP
+P
+P
+P
+mice and another in the urine of some predators. It is 
+possible that this small receptor family has a function 
+distinct from that of the odorant receptor family, per­
+haps one associated with the detection of animal cues. 
+Another family of 12 receptors, called MS4Rs, is also 
+found in mice, where it may be involved in the detec­
+tion of pheromones and certain food odors.
+The binding of an odorant to its receptor induces a 
+cascade of intracellular signaling events that depolar­
+ize the olfactory sensory neuron (Figure 29–3B). The 
+depolarization spreads passively to the cell body and 
+then the axon, where action potentials are generated 
+that are actively conducted to the olfactory bulb.
+Humans and other animals rapidly accommodate 
+to odors, as seen for example in the weakening of 
+detection of an unpleasant odor that is continuously 
+present. The ability to sense an odorant rapidly recov­
+ers when the odorant is temporarily removed. The 
+adaptation to odorants is caused in part by modulation 
+of a cyclic nucleotide–gated ion channel in olfactory 
+cilia, but the mechanism by which sensitivity is speed­
+ily restored is not yet understood.
+Different Combinations of Receptors Encode 
+Different Odorants
+To be distinguished perceptually, different odorants 
+must cause different signals to be transmitted from the 
+nose to the brain. This is accomplished in two ways. 
+First, each olfactory sensory neuron expresses only 
+one odorant receptor gene and therefore one type of 
+receptor. Second, each receptor recognizes multiple 
+odorants, and conversely, each odorant is detected 
+by multiple different receptors (Figure 29–4). Impor­
+tantly, however, each odorant is detected, and thereby 
+encoded, by a unique combination of receptors and 
+thus causes a distinctive pattern of signals to be trans­
+mitted to the brain.

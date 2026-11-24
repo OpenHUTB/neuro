@@ -1,0 +1,105 @@
+Chapter 51 / Sexual Differentiation of the Nervous System    1267
+Perinatal injections of testosterone or DHT can 
+rescue a significant number of the dying neurons and 
+muscle fibers in the female rat. Conversely, treatment 
+of male pups with an androgen receptor antagonist 
+increases the number of dying neurons and muscle 
+fibers. So at a deeper level, we see that the dimorphism 
+results from male-specific preservation of motor neu­
+rons and muscle fibers that would die in the absence 
+of hormone.
+Where does testosterone act to establish this struc­
+tural dimorphism? Is it primarily a survival factor for 
+the motor neurons, with muscle fibers dying secondar­
+ily because they lose their innervation? Or does testos­
+terone act on muscles, which then provide a trophic 
+factor to support the survival of SNB motor neurons? 
+This issue has been examined in rats carrying a muta­
+tion of the androgen receptor (tfm allele) that reduces 
+binding of ligand to 10% of normal. The receptor 
+resides on the X chromosome, so all males that carry 
+a mutant gene on their one and only X chromosome 
+are feminized and sterile. For female heterozygotes, 
+the situation is more complicated. As described earlier, 
+one of the X chromosomes is randomly inactivated in 
+each XX female.
+Female heterozygotes are therefore mosaics: 
+Some cells express a functional androgen receptor 
+allele, others the mutated allele. Each muscle fiber has 
+many nuclei, so most bulbocavernosus muscle fibers 
+in the heterozygous female express functional andro­
+gen receptors. Motor neurons have a single nucleus, 
+however, so each neuron is either normal or receptor-
+deficient. If androgen receptors were required in the 
+neuron, one would expect only receptor-expressing 
+SNB motor neurons to survive, whereas if receptors 
+were required only in muscles, one would expect sur­
+viving motor neurons to be a mixture of wild type and 
+mutant.
+In fact, the latter situation occurs, indicating that 
+survival of SNB motor neurons does not depend on a 
+neuron-autonomous function of the androgen recep­
+tor. Rather, these neurons receive a trophic cue from 
+the androgen-dependent bulbocavernosus and the 
+levator ani muscles (Figure 51–7A). These cues may 
+include the ciliary neurotrophic factor (CNTF) or a 
+related molecule, because mutant male mice lacking 
+a CNTF receptor exhibit a decreased number of SNB 
+motor neurons, typical of females.
+Male and female SNB motor neurons also differ in 
+size. Androgens determine the differences in number 
+and size of these neurons in different ways. Studies of 
+tfm mutants showed that androgens exert an organiza­
+tional effect during early postnatal life through a direct 
+effect on muscle. Low levels of androgens during this 
+critical period lead to an irreversible reduction in the 
+number of SNB motor neurons. Later, androgens act 
+directly on SNB motor neurons to increase the extent 
+of their dendritic arbors. A loss of circulating testos­
+terone, such as that occurring after castration, leads 
+to a dramatic pruning of dendritic arbors; injection of 
+supplemental testosterone to a castrated male rat can 
+restore this dendritic branching pattern (Figure 51–7B). 
+This effect persists in adulthood and is reversible, so 
+it can be viewed as an activational influence. Thus, 
+androgens can exert diverse effects, even on a single 
+neuronal type.
+Song Production in Birds Is Controlled by Sexually 
+Dimorphic Circuits in the Forebrain
+Several species of songbirds learn species-specific 
+vocalizations that are used for courtship rituals and 
+territorial marking (Chapter 55). A set of intercon­
+nected brain nuclei controls the learning and produc­
+tion of birdsong (Figure 51–8A). In some songbird 
+species, both sexes sing and the structure of the song 
+circuit is similar in males and females. In other species, 
+such as zebra finches and canaries, males alone sing. 
+In these species, several song-related nuclei are signifi­
+cantly larger in the male than in the female.
+The development of sexual dimorphism in song 
+circuitry has been studied in detail in the zebra finch. 
+The robust nucleus of the archistriatum (RA) in the 
+adult male zebra finch contains five times as many 
+neurons as the same nucleus in females. In addition, 
+the afferent projections to RA exhibit a striking sexual 
+dimorphism—only in males does the RA receive input 
+from high vocal centers (HVCs) (Figure 51–8B). These 
+sex differences in cell number and connectivity of RA 
+are not evident until after hatching, when in females 
+a large number of RA neurons die and in males the 
+axons of HVC neurons enter the RA nucleus.
+These sexually dimorphic anatomical features are 
+regulated by steroid hormones. When females are sup­
+plied with estrogen (or an aromatizable androgen such 
+as testosterone) after hatching, the number of neurons 
+in the RA and the termination pattern in the nucleus 
+are similar to that of the male. However, early hor­
+mone administration to young females is not sufficient 
+to masculinize the song nuclei to a size comparable to 
+that of adult males, nor is it sufficient to induce sing­
+ing in females. To achieve these functions, female birds 
+that receive testosterone or estradiol after hatching 
+must also receive testosterone or dihydrotestosterone 
+(but not estrogen) as adults. Thus, steroids play both 
+organizational and activational roles in this system 
+as well.

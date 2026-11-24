@@ -1,0 +1,102 @@
+Chapter 41 / The Hypothalamus: Autonomic, Hormonal, and Behavioral Control of Survival     1041
+Furthermore, stimulation of a subset of vlVMH neu­
+rons that express estrogen receptor evokes either sex­
+ual behavior (mounting) or aggression, depending on 
+the number of neurons activated and their degree of 
+activation: Lower levels of activation induce mount­
+ing, whereas higher levels induce aggression. Con­
+sistent with these results, genetic ablation of related 
+progesterone receptor–expressing vlVMH neurons 
+causes loss of both sexual behavior and aggression in 
+males and loss of sexual behavior in females. Thus, it is 
+clear that sex neurons in the vlVMH-expressing steroid 
+receptors play a critical role in driving sexual behavior 
+in males and females and aggression in males.
+Parental Behavior Is Controlled by the Preoptic 
+Hypothalamic Area
+Nurturing parental behavior is key to the survival of 
+one’s offspring. Male rodents demonstrate strikingly 
+different patterns of behavior. Males can be nurturing 
+or hostile to offspring, even to the point of infanticide, 
+depending on whether they view the offspring as their 
+own or those of another male. Female mice, on the 
+other hand, are generally nurturing.
+Social interaction between mouse pups and appro­
+priately receptive adult female and male mice, but 
+not hostile adult male mice, induces activity in sub­
+sets of galanin-expressing neurons in the POA. These 
+offspring-activated neurons are largely distinct from 
+POA neurons activated by mating. Genetic ablation of 
+galanin-expressing POA neurons prevents nurturing 
+parental behavior, even to the point of inducing unchar­
+acteristic aggression in females toward their offspring. 
+On the other hand, stimulation of these galanin-positive 
+neurons in males, which are normally extremely hostile 
+to unrelated pups, decreases aggression and induces 
+nurturing pup grooming. Thus, neurons in the POA, in 
+addition to controlling sexual behavior itself, also play a 
+role in ensuring survival of the fruit of sexual behavior.
+Highlights
+  1.  The hypothalamus and the autonomic and 
+neuroendocrine motor systems coordinate and 
+control body homeostasis by inducing adaptive 
+behaviors; by controlling glands, smooth muscle, 
+cardiac muscle, and adipocytes; and by releasing 
+hormones from the pituitary gland.
+  2.  Homeostatic control of body temperature, fluid 
+and electrolyte balance, and blood pressure 
+allows organisms to function under harsh envi­
+ronmental conditions.
+  3.  Feedback loops that sense temperature, osmo­
+larity, blood pressure, and body fat are essential 
+for homeostatic control. The combined action of 
+multiple feedback-informed sensory-afferent/
+efferent-effector control loops results in emergent 
+settling points.
+  4.  Modality-specific hypothalamic neurons link 
+specific interoceptive sensory feedback with out­
+puts that control adaptive behaviors and physi­
+ologic responses. In addition to feedback, these 
+modality-specific neurons also receive feedfor­
+ward information regarding future anticipated 
+homeostatic challenges.
+  5.  The autonomic motor system contains neurons 
+located in sympathetic, parasympathetic, and 
+enteric ganglia located near the spinal column 
+or embedded within peripheral targets. Func­
+tional subsets of autonomic neurons selectively 
+innervate effector tissues comprised of smooth 
+muscle, cardiac muscle, glandular epithelia, and 
+adipocytes.
+  6.  Sympathetic neurons are activated in response to 
+exercise and stress. Parasympathetic and sympa­
+thetic neurons generally have antagonistic func­
+tions, but often act in concert. The enteric system 
+coordinates peristaltic contractions of the gastro­
+intestinal tract with mucosal function and local 
+blood flow.
+  7.  Preganglionic neurons that control the sympa­
+thetic and parasympathetic outflows are located 
+in the spinal cord and brain stem.
+  8.  Acetylcholine, norepinephrine, and neuropep­
+tide cotransmitters act as synaptic signaling mol­
+ecules in the autonomic motor system. Excitatory 
+fast synaptic transmission in autonomic ganglia 
+is mediated by acetylcholine acting on nicotinic 
+receptors. G protein–coupled receptors in ganglia 
+mediate additional pre- and postsynaptic excita­
+tory and inhibitory effects. G protein–coupled 
+receptors mediate transmitter actions at auto­
+nomic neuroeffector junctions.
+  9.  The neuroendocrine system links the hypo­
+thalamus, via the pituitary gland, to various 
+physiologic responses in the body. The posterior 
+pituitary contains hypothalamic axon terminals 
+that release two neurohormones into the blood: 
+Vasopressin stimulates water reabsorption by 
+the kidney, while oxytocin controls uterine con­
+traction and milk release. The anterior pituitary 
+contains endocrine cells that secrete hormones 
+in response to factors released by hypothalamic 
+neurons. These anterior pituitary hormones con­
+trol the thyroid gland, glucocorticoid secretion 

@@ -1,0 +1,98 @@
+834    Part V / Movement
+Figure 34–10  The time-varying neural activity in the dorsal 
+premotor cortex of monkeys during different stages of the 
+planning and execution of a movement can be viewed as 
+transitions between different activation states. (Adapted, 
+with permission, from Churchland MM et al. 2010. Stimulus 
+onset quenches neural variability: a widespread cortical phe­
+nomenon. Nat Neurosci 13:369-378. Copyright © Springer 
+Nature.)
+A. A schematic illustration of how the simultaneous activity of 
+neurons can be viewed as a trajectory through a multi-neuron 
+activity “state space.” The time-varying activity level of three 
+simultaneously recorded neurons is represented along three 
+axes, which defines a three-neuron state space. A specific plan 
+(reach left or reach right) requires different combinations of pre­
+paratory firing rates for the three neurons (gray zones). Prior to 
+the formation of the intention to move left or right, the baseline 
+activity of the three neurons occupies a region in state space that 
+is associated with holding the arm in its current position (open 
+circles, for two different trials). When an instruction appears to 
+make a reach to the right, the combined activity of the three 
+neurons changes in a coordinated fashion, creating time-varying 
+“neural trajectories” (gray arrows) that converge on the region of 
+state space that is associated with generating a rightward move­
+ment (filled circles within the “right reach” gray zone).
+B. Projection of the simultaneous activity of a large popula­
+tion of dorsal premotor cortex (PMd) neurons onto a two-
+dimensional state space shortly before (pre-target) and after 
+(post-target) the appearance of a reach target cue in a task in 
+which the reach movement must be delayed until a subsequent 
+go cue is presented. Gray lines show the temporal evolution 
+of the neural trajectories during the earliest part of movement 
+preparation from 200 ms before target cue until the speci­
+fied pre- or post-target time (black dots) in 15 different trials 
+to the same target location. Neural activity initially meanders 
+randomly within the region of state space associated with the 
+starting posture of the arm (left). It then begins to converge 
+onto a smaller region of the state space shortly after the reach 
+target instruction appears (center) and begins to evolve along 
+the neural trajectory associated with entering the preparatory 
+state for the reach (right).
+C. A more complete illustration of the neural trajectories 
+recorded during 18 different repeated trials to the same tar­
+get in this delayed reaching task from the initial pre-target 
+postural state to the onset of movement. Blue dots indi­
+cate activity while holding the arm in the starting posture 
+100 ms before appearance of the target instruction onset. 
+Once the target instruction appears, the neural trajectories 
+evolve toward a region of state space associated with the 
+preparatory activity state during the delay period (green 
+zone), where it dwells until a go cue appears that allows 
+the monkey to initiate the withheld movement (green dots). 
+While in this reach-preparatory part of the state space during 
+the delay period, the arm stays at the start position because 
+PMd activity in that part of state space is not capable of 
+activating muscles (ie, it is “output-null”). When the go cue 
+appears, the neural trajectories unfold toward a different 
+region of state space associated with the initiation of the 
+intended reach movement (gray zone and black dots). The 
+neural activity can only cause the muscle activity for the 
+intended movement when it enters this “output-potent” 
+zone of state space. The trial-to-trial variability of the neural 
+trajectories can account for intertrial variability in move­
+ment kinematics and reaction times. One outlier trial (red) 
+had a long reaction time and followed a more complex and 
+time-consuming neural trajectory from the green to the gray 
+zone. The output-null preparatory (green) and output-potent 
+movement-initiation (gray) zones for reaches to different target 
+locations occupy different regions of the total population state 
+space distinct from those associated with this reach target.
+D. Data are for the same target location as in part C but were 
+recorded on a different day. The neural trajectory structure 
+is fundamentally similar for the same movements between 
+recording sessions. Differences in the overall pattern of activ­
+ity can be explained by interday differences in the activity of 
+individual neurons and differences in the composition of the 
+recorded neural population between sessions.
+A
+B
+C
+D
+Neuron 3
+Neuron 2
+Neuron 1
+Trial 1
+Trial 2
+100 ms pre-target
+Pre-target
+Go cue
+Movement
+onset
+100 ms post-target
+200 ms post-target
+Right
+reach
+Left
+reach
+ﬁring rate

@@ -1,0 +1,105 @@
+356    Part III / Synaptic Transmission
+expression of presynaptic Ca2+ channels and 
+synaptotagmins. At some synapses, vesicles and 
+Ca2+ channels appear aligned by an intricate 
+structural network.
+14.  Transmitter release can be modulated intrinsically 
+or extrinsically as an aspect of synaptic plastic­
+ity. Synaptic strength can be strongly influenced 
+intrinsically by the pattern of firing in phenom­
+ena known as “depression” and “facilitation.” In 
+addition, extrinsic neuromodulators can alter the 
+dynamics of release by regulation of Ca2+ channels 
+or events downstream of Ca2+ entry.
+ Steven A. Siegelbaum
+  Thomas C. Südhof
+  Richard W. Tsien 
+Selected Reading
+Katz B. 1969. The Release of Neural Transmitter Substances. 
+Springfield, IL: Thomas.
+Lonart G. 2002. RIM1: an edge for presynaptic plasticity. 
+Trends Neurosci 25:329–332.
+Meinrenken CJ, Borst JG, Sakmann B. 2003. Local routes 
+revisited: the space and time dependence of the Ca2+ sig­
+nal for phasic transmitter release at the rat calyx of Held. 
+J Physiol 547:665–689.
+Reid CA, Bekkers JM, Clements JD. 2003. Presynaptic Ca2+ 
+channels: a functional patchwork. Trends Neurosci 
+26:683–687.
+Stevens CF. 2003. Neurotransmitter release at central syn­
+apses. Neuron 40:381–388.
+Südhof TC. 2014. The molecular machinery of neurotrans­
+mitter release (Nobel lecture). Angew Chem Int Ed Engl 
+53:12696–12717.
+References
+Acuna C, Liu X, Südhof TC. 2016. How to make an active 
+zone: unexpected universal functional redundance 
+between RIMs and RIM-BPs. Neuron 91:792–807.
+Akert K, Moor H, Pfenninger K. 1971. Synaptic fine structure. 
+Adv Cytopharmacol 1:273–290.
+Bacaj T, Wu D, Yang X, et al. 2013. Synaptotagmin-1 and -7 
+trigger synchronous and asynchronous phases of neuro­
+transmitter release. Neuron 80:947–959.
+Baker PF, Hodgkin AL, Ridgway EB. 1971. Depolarization and 
+calcium entry in squid giant axons. J Physiol 218:709–755.
+Bollmann JH, Sakmann B, Gerard J, Borst G. 2000. Calcium 
+sensitivity of glutamate release in a calyx-type terminal. 
+Science 289:953–957.
+Borst JG, Sakmann B. 1996. Calcium influx and transmitter 
+release in a fast CNS synapse. Nature 383:431–434.
+Boyd IA, Martin AR. 1956. The end-plate potential in mam­
+malian muscle. J Physiol 132:74–91.
+Chung S, Li X, Nelson SB. 2002. Short-term depression at 
+thalamocortical synapses contributes to rapid adaptation 
+of cortical sensory responses in vivo. Neuron 34:437–446.
+Couteaux R, Pecot-Dechavassine M. 1970. Vésicules synap­
+tiques et poches au niveau des “zones actives” de la jonc­
+tion neuromusculaire. C R Acad Sci Hebd Seances Acad 
+Sci D 271:2346–2349.
+Del Castillo J, Katz B. 1954. The effect of magnesium on the 
+activity of motor nerve endings. J Physiol 124:553–559.
+Dittman JS, Kreitzer AC, Regehr WG. 2000. Interplay 
+between facilitation, depression and residual calcium at 
+three presynaptic terminals. J Neurosci 20:1374–1385.
+Enoki R, Hu YL, Hamilton D, Fine A. 2009. Expression of 
+long-term plasticity at individual synapses in hippocam­
+pus is graded, bidirectional, and mainly presynaptic: opti­
+cal quantal analysis. Neuron 62:242–253.
+Fatt P, Katz B. 1952. Spontaneous subthreshold activity at 
+motor nerve endings. J Physiol 117:109–128.
+Fawcett DW. 1981. The Cell, 2nd ed. Philadelphia: Saunders.
+Fernandez I, Araç D, Ubach J, et al. 2001. Three-dimensional 
+structure of the synaptotagmin 1 C2B-domain: synap­
+totagmin 1 as a phospholipid binding machine. Neuron 
+32:1057–1069.
+Fernandez JM, Neher E, Gomperts BD. 1984. Capacitance 
+measurements reveal stepwise fusion events in degranu­
+lating mast cells. Nature 312:453–455.
+Fernandez-Chacon R, Konigstorfer A, Gerber SH, et al. 2001. 
+Synaptotagmin I functions as a calcium regulator of 
+release probability. Nature 410:41–49.
+Geiger JR, Jonas P. 2000. Dynamic control of presynaptic 
+Ca(2+) inflow by fast-inactivating K(+) channels in hip­
+pocampal mossy fiber boutons. Neuron 28:927–939.
+Geppert M, Goda Y, Hammer RE, et al. 1994. Synaptotagmin 
+I: a major Ca2+ sensor for transmitter release at a central 
+synapse. Cell 79:717–727.
+Harlow LH, Ress D, Stoschek A, Marshall RM, McMahan UJ. 
+2001. The architecture of active zone material at the frog’s 
+neuromuscular junction. Nature 409:479–484.
+Heuser JE, Reese TS. 1981. Structural changes in transmit­
+ter release at the frog neuromuscular junction. J Cell Biol 
+88:564–580.
+Hille B. 2001. Ionic Channels of Excitable Membranes, 3rd ed. 
+Sunderland, MA: Sinauer.
+Kaeser PS, Deng L, Wang Y, et al. 2011. RIM proteins tether 
+Ca2+ channels to presynaptic active zones via a direct 
+PDZ-domain interaction. Cell 144:282–295.
+Kandel ER. 1981. Calcium and the control of synaptic strength 
+by learning. Nature 293:697–700.
+Katz B, Miledi R. 1967a. The study of synaptic transmission 
+in the absence of nerve impulses. J Physiol 192:407–436.
+Katz B, Miledi R. 1967b. The timing of calcium action during 
+neuromuscular transmission. J Physiol 189:535–544.
+Klein M, Shapiro E, Kandel ER. 1980. Synaptic plasticity and 
+the modulation of the Ca2+ current. J Exp Biol 89:117–157.

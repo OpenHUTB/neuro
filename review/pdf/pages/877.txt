@@ -1,0 +1,102 @@
+832    Part V / Movement
+Figure 34–8  Activity of reach-related cortical neurons in 
+monkeys during a target selection task reflects potential 
+movements to different targets as well as the chosen 
+direction of reach.
+A. The three-dimensional colored surface depicts the mean 
+level of activity of a population of dorsal premotor cortex 
+(PMd) neurons with respect to baseline in a task in which a 
+monkey must choose one of two color-coded reach targets 
+in each trial. Cells are sorted along one axis (labeled “cells”) 
+based on their preferred movement direction (neurons 
+located at the red and blue circles prefer movements at 
+45° and 215°, respectively). Diagrams beside the neural 
+response profile display the stimuli presented to the mon­
+key at different times during the trial. Red and blue cues 
+provide information about potential actions; green cues 
+guide the monkeys through different stages of each trial but 
+provide no information about what reach to make. Shortly 
+after the start of each trial, two potential reach targets (blue 
+and red spatial cues) appear in opposite locations relative to 
+the starting position of the arm (green circle) for 500 ms and 
+then disappear. After a memorized delay period, the color 
+of the starting circle changes to either red or blue (color 
+cue), indicating to the monkey which is the correct target, 
+in this case at 45°. After a further delay period, the go signal 
+(green circles at all eight possible target locations) instructs 
+the monkey to begin reaching to its chosen target. During 
+the period of target uncertainty between the appearance of 
+the two spatial cues and the central color cue, PMd neurons 
+that prefer the two potential reach movements (red and 
+blue circles) are simultaneously activated, whereas neurons 
+that prefer other movements are inactive or suppressed, so 
+that the entire PMd population encodes the two potential 
+reach actions. As soon as the color cue appears to identify 
+the correct target, the PMd neural activity changes rapidly 
+to signal the reach movement chosen by the monkey. Had 
+the color cue designated the target at 215°, the neurons 
+preferring that target (blue circle) would increase their activ­
+ity, and the neurons preferring the target at 45° (red circle) 
+would decrease their activity (not shown). (Reproduced, 
+with permission, from Cisek and Kalaska 2010. Copyright © 
+2010 by Annual Reviews.)
+B. In a second study of neural activity in the parietal reach 
+region (PRR), the format of data is the same as in part A. In 
+this study, the monkey is presented with a single spatial cue 
+that instructs it to prepare to reach either to the cue’s loca­
+tion (PD) or in the opposite direction (OD). After a random 
+memorized delay period, a color cue specifies whether the 
+reach should be to the remembered location of the spatial 
+cue (green; PD) or in the OD (blue). PRR neural activity is 
+sorted according to the preferred movement direction of 
+each neuron, as in part A. Population activity initially speci­
+fies the spatial cue location but then reflects both potential 
+movement directions during the remainder of the memo­
+rized delay period. Shortly after the color cue appears, the 
+activity quickly shifts to reflect the chosen reach direction, 
+either the PD or OD. (Reproduced, with permission, from 
+Klaes et al. 2011. Copyright © 2011 Elsevier Inc.)
+PMd
+PRR
+B
+A
+A
+B
+500 ms
+100 ms
+Spatial
+cues
+Color
+cue
+Go
+signal
+Go
+Activity
+Cells
+Cue
+position
+Activity
+Time
+Move
+Time
+Time
+Move
+Time
+OD
+PD
+OD
+PD
+OD
+PD
+0
+–10
++10
+Activity
+1.0
+3.5
+Memory
+period
+Memory
+period
+Spatial
+cue

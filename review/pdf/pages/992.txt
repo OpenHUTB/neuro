@@ -1,0 +1,81 @@
+Chapter 38 / The Basal Ganglia    947
+Finally, efficient habits, where known stimuli or 
+circumstances trigger a particular response, are very 
+helpful in everyday life such as tying one’s shoelaces 
+or locking the front door. However, we also encounter 
+circumstances that cause us to reevaluate our actions. 
+Shifting between goal-directed actions and habits 
+allows us to act flexibly in the environment, and inabil­
+ity to do so may underlie distorted behaviors observed 
+in addiction and other behavioral and neurological 
+disorders of the basal ganglia. It is to this topic that we 
+now turn.
+Diseases of the Basal Ganglia May Involve 
+Disorders of Selection
+The focus of this chapter has been how the functional 
+architecture of the basal ganglia and their evolution­
+ary history have determined their role in overall brain 
+function. One of the motivations for this exercise that 
+we all have is an intrinsic scientific interest in trying to 
+understand something we currently do not. However, 
+there is another important reason to better understand 
+how the basal ganglia operate. In humans, basal ganglia 
+dysfunction is associated with numerous debilitating 
+conditions including Parkinson disease, Huntington 
+disease, Tourette syndrome, schizophrenia, attention 
+deficit disorder, obsessive-compulsive disorder, and 
+many addictions. Numerous studies have attempted 
+to shed light on how basal ganglia dysfunction leads 
+to the symptoms that characterize these disorders. This 
+effort can only be helped if we have a better under­
+standing of what a complicated system like the basal 
+ganglia is trying to do when it is operating normally.
+A Selection Mechanism Is Likely to Be Vulnerable 
+to Several Potential Malfunctions
+Thus far, we have considered the theoretical and 
+empirical evidence supporting the idea that the looped 
+circuitry of the basal ganglia acts as a generic selection 
+mechanism within which reinforcement learning oper­
+ates to maximize reward and minimize punishment. 
+If action selection and reinforcement learning are the 
+normal functions of the basal ganglia, it should be pos­
+sible to interpret many of the human basal ganglia–
+related disorders in terms of selection or reinforcement 
+malfunctions.
+Normal selection requires that the selected option 
+is disinhibited at the level of basal ganglia output, 
+while inhibition of nonselected or losing options is 
+maintained or increased (Figure 38–9A). An obvious 
+failure in such a system would be if none of the options 
+were able to achieve sufficient disinhibition to reach a 
+Figure 38–9  Potential disorders of behavior selection.
+A. Normal selection within the basal ganglia is characterized 
+by a reduction in inhibition of selected channels below a pro­
+posed selection threshold (central channel) while maintaining 
+or increasing inhibition of nonselected channels (left and right 
+channels). Consequently, the disinhibited target structure is 
+able to initiate the action it controls, while the nonselected tar­
+gets are maintained under inhibitory control.
+B. Insufficient reduction in tonic inhibition of all channels means 
+no target structure would be sufficiently disinhibited. This cir­
+cumstance could explain the akinesia in Parkinson disease.
+C. A failure to adequately disinhibit the selected channel or sup­
+press disinhibitory activity in competing channels would cause 
+current selections to be vulnerable to interruption. This disorder 
+could account for the inability to maintain a train of thought and 
+easy distraction by nonattended events in schizophrenia and 
+attention deficit hyperactivity disorder.
+D. One channel may become pathologically dominant either 
+through abnormal disinhibition of the selected channel or 
+excessive tonic inhibition of competing channels. This would 
+make the relevant option easy to select and highly resistant to 
+interruption. Hard selections may explain obsessive-compulsive 
+disorder and addictive behaviors.
+A  Normal selection
+Inhibitory output activity
+B  Selection failure
+C  Soft selection
+D  Hard selection
+Output of competing channels
+Selection
+threshold

@@ -1,0 +1,81 @@
+{
+ "unit_id": "ch03_s003",
+ "applied": [
+  {
+   "unit_id": "ch03_s003",
+   "line_start": 357,
+   "original": "尽管细胞大小和形状、传递生物化学物质或行为功能各不相同",
+   "replacement": "尽管细胞的大小和形状、传递的生物化学物质或行为功能各不相同",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "并列的三项不对称：“细胞大小和形状”与“行为功能”是名词性成分，而“传递生物化学物质”是动宾短语，不能与其余两项并列；补出“的”使其同为名词性成分，并列关系一致。",
+   "basis": "style_rules 第 3 条（搭配不当）、第 4 条（语序/并列不当）",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s003",
+   "line_start": 358,
+   "original": "以及产生输出信号到下一个神经元或肌肉或腺体细胞的突触组件",
+   "replacement": "如图~\\ref{fig:3_8}~所示，一个用于产生分级输入信号的输入组件，一个产生触发信号的总和或整合组件，一个产生全有或全无传导信号的长程传导组件，以及向下一个神经元、肌肉或腺体细胞产生输出信号的突触组件。\n",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“产生输出信号到……”动宾与介词结构错位，汉语不说“产生信号到某处”，应为“向……产生/输出信号”；同时“或肌肉或腺体”连用两个“或”不合体例，并列项用顿号连接。",
+   "basis": "style_rules 第 3 条、第 7 条（标点误用）",
+   "confidence": 0.75,
+   "agent": "grammar",
+   "composed_from": [
+    "以及产生输出信号到下一个神经元或肌肉或腺体细胞的突触组件",
+    "产生分级输入信号的接收组件"
+   ]
+  },
+  {
+   "unit_id": "ch03_s003",
+   "line_start": 380,
+   "original": "（它更大）",
+   "replacement": "（肌肉细胞更大）",
+   "category": "指代不明",
+   "severity": "minor",
+   "rationale": "“它”紧邻“约为 –90 毫伏”，字面易读作“电位更大”，而原意是肌肉细胞体积更大；补出指代对象消除歧义。",
+   "basis": "style_rules 第 6 条（指代不明）",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s003",
+   "line_start": 388,
+   "original": "由肾脏和星形胶质细胞（也称为星形胶质细胞）维持",
+   "replacement": "由肾脏和星形胶质细胞维持",
+   "category": "错别字",
+   "severity": "major",
+   "rationale": "括注内容与被注词完全相同（“星形胶质细胞（也称为星形胶质细胞）”），属重复冗字，语义为零；删去括注后句子成立。",
+   "basis": "style_rules 第 1 条（多字）、第 2 条（冗余）",
+   "confidence": 0.85,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s003",
+   "line_start": 395,
+   "original": "据说神经元处于静止状态",
+   "replacement": "此时称神经元处于静息状态",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "“is said to be at rest”在此为“称之为处于静息状态”，译作“据说”（传闻义）语义错误；且本小节 398、410 行均用“静息状态”，此处“静止状态”与之不一致。",
+   "basis": "style_rules 一.8；398/410 行“静息状态”上下文一致",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s003",
+   "line_start": 417,
+   "original": "既可以是从静息电位的下降，也可以是上升",
+   "replacement": "既可以是静息电位的下降，也可以是静息电位的上升",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“是上升”缺少限定中心语，与前半“从静息电位的下降”结构不对应（且“从……的下降”介词冗余）；补出“静息电位的”使两项并列对称。",
+   "basis": "style_rules 第 3 条、第 4 条",
+   "confidence": 0.72,
+   "agent": "grammar"
+  }
+ ]
+}

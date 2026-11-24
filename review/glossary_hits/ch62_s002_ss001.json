@@ -1,0 +1,350 @@
+{
+ "unit_id": "ch62_s002_ss001",
+ "entries": [
+  {
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "zh": "功能性核磁共振成像",
+   "abbrev": [
+    "fMRI"
+   ],
+   "source_line": 2550
+  },
+  {
+   "en": "positron emission tomography (PET)",
+   "zh": "正电子发射断层成像",
+   "abbrev": [
+    "PET"
+   ],
+   "source_line": 5603
+  },
+  {
+   "en": "autism spectrum disorder (ASD)",
+   "zh": "孤独症谱系障碍",
+   "abbrev": [
+    "ASD"
+   ],
+   "source_line": 639
+  },
+  {
+   "en": "dorsomedial prefrontal cortex (DMPFC)",
+   "zh": "背内侧前额叶皮层",
+   "abbrev": [
+    "DMPFC"
+   ],
+   "source_line": 1897
+  },
+  {
+   "en": "medial frontal cortex (mF10)",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [
+    "mF10"
+   ],
+   "source_line": 4204
+  },
+  {
+   "en": "medial prefrontal cortex",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [],
+   "source_line": 4232
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  },
+  {
+   "en": "Sally-Anne test",
+   "zh": "萨莉-安妮测试",
+   "abbrev": [],
+   "source_line": 6333
+  },
+  {
+   "en": "single-photon emission computed tomography (SPECT)",
+   "zh": "单光子发射计算机断层扫描",
+   "abbrev": [
+    "SPECT"
+   ],
+   "source_line": 6578
+  },
+  {
+   "en": "ventrolateral prefrontal cortex (VLPFC, F47)",
+   "zh": "腹外侧前额叶皮层",
+   "abbrev": [
+    "VLPFC, F47"
+   ],
+   "source_line": 7628
+  },
+  {
+   "en": "anterior cingulate cortex (ACC)",
+   "zh": "前扣带皮层",
+   "abbrev": [
+    "ACC"
+   ],
+   "source_line": 482
+  },
+  {
+   "en": "dorsal anterior cingulate cortex (dACC)",
+   "zh": "背前扣带皮层",
+   "abbrev": [
+    "dACC"
+   ],
+   "source_line": 1863
+  },
+  {
+   "en": "Down syndrome",
+   "zh": "唐氏综合症",
+   "abbrev": [],
+   "source_line": 1926
+  },
+  {
+   "en": "inferior posterior regions of prefrontal cortex (IPPFC)",
+   "zh": "后下部前额叶皮层",
+   "abbrev": [
+    "IPPFC"
+   ],
+   "source_line": 3269
+  },
+  {
+   "en": "prefrontal cortex (F46)",
+   "zh": "前额叶皮层",
+   "abbrev": [
+    "F46"
+   ],
+   "source_line": 5670
+  },
+  {
+   "en": "quantitative magnetic resonance imaging (qMRI)",
+   "zh": "定量磁共振成像",
+   "abbrev": [
+    "qMRI"
+   ],
+   "source_line": 5910
+  },
+  {
+   "en": "Attention deficit hyperactivity disorder (ADHD)",
+   "zh": "注意缺陷多动障碍",
+   "abbrev": [
+    "ADHD"
+   ],
+   "source_line": 630
+  },
+  {
+   "en": "central autonomic network",
+   "zh": "中枢自主神经网络",
+   "abbrev": [],
+   "source_line": 1071
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "computed tomographic (CT)",
+   "zh": "计算机断层扫描",
+   "abbrev": [
+    "CT"
+   ],
+   "source_line": 1379
+  },
+  {
+   "en": "congenital sensory neuropathy",
+   "zh": "先天性感觉性神经病变",
+   "abbrev": [],
+   "source_line": 1416
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "dorsal premotor cortex (PMd)",
+   "zh": "背侧前运动皮层",
+   "abbrev": [
+    "PMd"
+   ],
+   "source_line": 1879
+  },
+  {
+   "en": "dorsomedial striatum (DMS)",
+   "zh": "背内侧纹状体",
+   "abbrev": [
+    "DMS"
+   ],
+   "source_line": 1903
+  },
+  {
+   "en": "functional connectivity",
+   "zh": "功能连接 functional electrical stimulation (FES) && 功能性电刺激",
+   "abbrev": [],
+   "source_line": 2547
+  },
+  {
+   "en": "fusiform face area (FFA)",
+   "zh": "梭状回面孔区",
+   "abbrev": [
+    "FFA"
+   ],
+   "source_line": 2553
+  },
+  {
+   "en": "% high-function autism highfunctioning autism",
+   "zh": "高功能孤独症",
+   "abbrev": [],
+   "source_line": 3061
+  },
+  {
+   "en": "inferotemporal cortex",
+   "zh": "下颞皮层",
+   "abbrev": [],
+   "source_line": 3278
+  },
+  {
+   "en": "MECP2 duplication syndrome (MDS)",
+   "zh": "甲基-CpG结合蛋白重复综合症",
+   "abbrev": [
+    "MDS"
+   ],
+   "source_line": 4192
+  },
+  {
+   "en": "medial amygdala (MeA)",
+   "zh": "内侧杏仁核",
+   "abbrev": [
+    "MeA"
+   ],
+   "source_line": 4195
+  },
+  {
+   "en": "middle cingulate cortex (MCC)",
+   "zh": "中扣带皮层",
+   "abbrev": [
+    "MCC"
+   ],
+   "source_line": 4403
+  },
+  {
+   "en": "mid-subcallosal cingulate (Mid-SCC)",
+   "zh": "中下胼胝体扣带皮层",
+   "abbrev": [
+    "Mid-SCC"
+   ],
+   "source_line": 4412
+  },
+  {
+   "en": "mind bindness",
+   "zh": "心智失明",
+   "abbrev": [],
+   "source_line": 4421
+  },
+  {
+   "en": "orbital frontal cortex (OFC, OF11)",
+   "zh": "眶额皮层",
+   "abbrev": [
+    "OFC, OF11"
+   ],
+   "source_line": 5012
+  },
+  {
+   "en": "receiver operating characteristic (ROC)",
+   "zh": "受试者工作特征",
+   "abbrev": [
+    "ROC"
+   ],
+   "source_line": 5985
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  },
+  {
+   "en": "stereotypic",
+   "zh": "模式化的",
+   "abbrev": [],
+   "source_line": 6791
+  },
+  {
+   "en": "STS-temporalparietal junction",
+   "zh": "颞上沟-颞顶联合区",
+   "abbrev": [],
+   "source_line": 6842
+  },
+  {
+   "en": "theory of mind",
+   "zh": "心智理论",
+   "abbrev": [],
+   "source_line": 7162
+  },
+  {
+   "en": "ventral premotor cortex (PMv)",
+   "zh": "腹侧前运动皮层",
+   "abbrev": [
+    "PMv"
+   ],
+   "source_line": 7603
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

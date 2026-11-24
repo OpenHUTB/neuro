@@ -1,0 +1,100 @@
+1360    Part VIII / Learning, Memory, Language and Cognition
+continue to be born from precursor stem cells through­
+out adulthood and become incorporated into neural 
+circuits. Nevertheless, adult neurogenesis is limited to 
+granule neurons in two brain regions: inhibitory gran­
+ule cells in the olfactory bulb and the excitatory gran­
+ule neurons of the dentate gyrus. Recent experimental 
+findings raise the possibility that newly born granule 
+neurons in the adult are particularly important for 
+pattern separation, even though they represent only a 
+minor fraction of the total number of granule cells. Pro­
+cedures that stimulate neurogenesis enhance the ability 
+of a mouse to discriminate between closely related envi­
+ronments. Experimental silencing of all dentate gyrus 
+granule neurons except those newly born in the adult 
+does not seem to impair pattern separation, implying 
+that it is the newborn neurons that are most essential to 
+pattern separation. Although some uncertainties remain 
+on the role of neurogenesis in pattern separation and 
+memory encoding, methods that enhance neurogenesis 
+are currently being explored as a means of treating dif­
+ferent types of age-related memory loss.
+The CA3 Region Is Important for Pattern 
+Completion
+A key feature of explicit memory is that a few cues 
+are often sufficient to retrieve a complex stored mem­
+ory. Marr suggested in a second landmark paper in 
+1971 that the recurrent excitatory connections of CA3 
+pyramidal cells might underlie this phenomenon. He 
+proposed that when a memory is encoded, neuronal 
+activity patterns are stored as changes in connections 
+between active CA3 cells. During subsequent retrieval 
+of the memory, the reactivation of a subset of this 
+stored cell assembly would be sufficient to activate 
+the entire original neural ensemble that encodes the 
+memory because of the strong recurrent connections 
+between the cells of the ensemble. This restoration is 
+referred to as pattern completion.
+The importance of LTP for pattern completion in 
+the CA3 network is seen in studies with mice in which 
+the NMDA glutamate receptor is selectively deleted 
+from the CA3 neurons. These mice experience a selec­
+tive loss of LTP at the recurrent synapses between 
+CA3 neurons, with no change in LTP at the synapses 
+between mossy fibers and CA3 neurons or at the 
+Schaffer collateral synapses between CA3 and CA1 
+neurons. Despite this deficit, the mice show normal 
+learning and memory for finding a submerged plat­
+form in a water maze using a complete set of spatial 
+cues. However, when the mice are asked to find the 
+platform with fewer spatial cues, their performance 
+is impaired, indicating that LTP at the recurrent 
+synapses between CA3 neurons is important for pat­
+tern completion.
+The CA2 Region Encodes Social Memory
+Studies comparing neuronal representations in the den­
+tate gyrus and CA3 and CA1 areas have indicated that 
+each region has a unique function in the storage and 
+retrieval of hippocampal memory. Recent evidence sug­
+gests that the CA2 region plays a crucial role in social 
+memory, the ability of an individual to recognize and 
+remember other members of its own species (conspe­
+cifics). Genetic silencing of CA2 disrupts the ability of 
+a mouse to remember encounters with other mice, but 
+does not impair other forms of hippocampal-dependent 
+memory, including memory of objects and places.
+The CA2 region is also unique among hippocampal 
+regions in having very high levels of receptors for the 
+hormones oxytocin and vasopressin, important regu­
+lators of social behaviors. Selective stimulation of the 
+vasopressin inputs to CA2 neurons can greatly prolong 
+the duration of a social memory. Social memory also 
+depends on CA1 neurons in the ventral region of the 
+hippocampus, an area linked to emotional behavior, 
+which receives important input from CA2.
+A Spatial Map of the External World Is Formed 
+in the Hippocampus
+How do hippocampal neurons encode features of the 
+external environment to form a memory of spatial 
+locale, enabling an animal to navigate to a remembered 
+goal? At the end of the 1940s, the cognitive psycholo­
+gist Edward Tolman proposed that somewhere in the 
+brain there must be representations of one’s environ­
+ment. He referred to these neural representations as 
+cognitive maps. They were thought to form not only 
+an internal map of space but also a mental database in 
+which information is stored in relation to an animal’s 
+position in the environment, similar to the GPS coordi­
+nates of a photograph.
+Tolman did not have the opportunity to determine 
+whether a cognitive map actually existed in the brain, 
+but in 1971, John O’Keefe and John Dostrovsky dis­
+covered that many cells in the CA1 and CA3 areas of 
+the rat hippocampus fire selectively when an animal is 
+located at a specific position in a specific environment. 
+They called these cells “place cells” and the spatial loca­
+tion in the environment where the cells preferentially 
+fired “place fields“ (Figure 54–12A,B). When the animal 
+enters a new environment, new place fields are formed 
+within minutes and are stable for weeks to months.

@@ -1,0 +1,25 @@
+{"schema_version":"1.0","unit_id":"ch02_pre","agent":"terms","status":"ok",
+ "patches":[],
+ "inventory":[
+  {"kind":"concept","zh":"基因","en":"gene","source":"pdf","line_start":3},
+  {"kind":"concept","zh":"环境","en":"environment","source":"pdf","line_start":3},
+  {"kind":"concept","zh":"模式化行为","en":"stereotypic behavior","source":"glossary","line_start":4},
+  {"kind":"concept","zh":"先天特性","en":"innate properties","source":"pdf","line_start":4},
+  {"kind":"abbrev","zh":"核糖核酸","en":"ribonucleic acid (RNA)","source":"glossary","line_start":5},
+  {"kind":"concept","zh":"神经胶质细胞","en":"glia / glial cell","source":"glossary","line_start":6},
+  {"kind":"concept","zh":"突触","en":"synapse","source":"pdf","line_start":6},
+  {"kind":"concept","zh":"神经回路","en":"neuronal circuit","source":"pdf","line_start":6},
+  {"kind":"concept","zh":"遗传传递","en":"genetic transmission","source":"pdf","line_start":11},
+  {"kind":"concept","zh":"基因组","en":"genome","source":"glossary","line_start":13},
+  {"kind":"concept","zh":"蠕虫 / 果蝇 / 老鼠","en":"worms / flies / mice","source":"pdf","line_start":13},
+  {"kind":"concept","zh":"精神障碍","en":"psychiatric syndrome / mental disorder","source":"glossary","line_start":15},
+  {"kind":"concept","zh":"孤独症","en":"autism","source":"glossary","line_start":15},
+  {"kind":"concept","zh":"精神分裂症","en":"schizophrenia","source":"glossary","line_start":15},
+  {"kind":"concept","zh":"双相情感障碍","en":"bipolar disorder","source":"pdf","line_start":15}
+ ],
+ "conflicts":[
+  {"en":"mice","variants":["老鼠","小鼠"],"proposed_canonical":"小鼠","basis":"英文底稿为 mice（实验动物）；全书 小鼠 937 处 > 老鼠 134 处，科学文本规范作\"小鼠\"。本小节 13 行与本章 520 行均用\"老鼠\"，属章内自洽但与全书主流用词不合，宜全章一次性替换，故本单元不单点提 patch。"},
+  {"en":"bipolar disorder","variants":["双相情感障碍","双相障碍"],"proposed_canonical":"双相情感障碍","basis":"正文 92 处用\"双相情感障碍\"，仅 6 处（含术语表注）用\"双相障碍\"；以多数体例为准，术语表注应改从正文，而非回退正文。"},
+  {"en":"glia / glial cell","variants":["神经胶质细胞","胶质细胞"],"proposed_canonical":"神经胶质细胞","basis":"本小节与 chap03:32、chap07:29-31 均用全称；术语表 glial cell 条作简称\"胶质细胞\"，且把 neuropil 误配为\"神经胶质细胞\"，属术语表条目问题，建议术语表登记全称并更正 neuropil 条。"}
+ ],
+ "notes":"本小节（1-17 行）为章首导言，术语层面未发现明确误译，故 patches 为空。\"典型模式化行为\"中\"典型\"对应英文 most（the most stereotypic behaviors），属漏译/忠实度问题而非术语错误，留给语法 agent。术语核对：模式化行为=stereotypic（术语表 6791 行 stereotypic→模式化的），与正文 116 处一致；神经回路合于 CHANGELOG\"电路→回路\"；孤独症、精神分裂症、神经胶质细胞均与本书主流用法一致。体例观察（不改）：5 行把中文全称\"核糖核酸\"用 \\textit{} 包裹，与\"仅专有名词用斜体\"的规则不符，但改命令会破坏命令集合约束，且全书同类斜体甚多，属全局排版决策。可疑术语表条目（不在本单元行范围内，供 glossary 单元处理）：preface 4760 行 neuropil→\"神经胶质细胞\"应为\"神经毡\"。"}

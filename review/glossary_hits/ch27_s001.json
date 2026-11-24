@@ -1,0 +1,335 @@
+{
+ "unit_id": "ch27_s001",
+ "entries": [
+  {
+   "en": "angle of the foot in space",
+   "zh": "脚在空间中的角度",
+   "abbrev": [],
+   "source_line": 456
+  },
+  {
+   "en": "body tilt with respect to earth vertical or body-in-space (BS)",
+   "zh": "身体相对于地球垂直倾斜或身体在空间中倾斜",
+   "abbrev": [
+    "BS"
+   ],
+   "source_line": 848
+  },
+  {
+   "en": "descending vestibular nucleus",
+   "zh": "前庭神经下核",
+   "abbrev": [],
+   "source_line": 1770
+  },
+  {
+   "en": "gap junction",
+   "zh": "细胞间隙连接",
+   "abbrev": [],
+   "source_line": 2607
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "periaqueductal gray matter (PAG)",
+   "zh": "中脑导水管周围灰质",
+   "abbrev": [
+    "PAG"
+   ],
+   "source_line": 5317
+  },
+  {
+   "en": "perinodal astroglial processes (PNP)",
+   "zh": "神经结节周围的星状胶质细胞突起",
+   "abbrev": [
+    "PNP"
+   ],
+   "source_line": 5329
+  },
+  {
+   "en": "basal ganglia",
+   "zh": "基底神经节",
+   "abbrev": [],
+   "source_line": 720
+  },
+  {
+   "en": "Bithorax complex",
+   "zh": "双胸复合体",
+   "abbrev": [],
+   "source_line": 826
+  },
+  {
+   "en": "B-cell lymphoma-2 (Bcl-2)",
+   "zh": "B细胞淋巴瘤-2基因",
+   "abbrev": [
+    "Bcl-2"
+   ],
+   "source_line": 939
+  },
+  {
+   "en": "canal signals",
+   "zh": "半规管信号",
+   "abbrev": [],
+   "source_line": 976
+  },
+  {
+   "en": "central autonomic network",
+   "zh": "中枢自主神经网络",
+   "abbrev": [],
+   "source_line": 1071
+  },
+  {
+   "en": "cerebrospinal fluid (CSF)",
+   "zh": "脑脊液",
+   "abbrev": [
+    "CSF"
+   ],
+   "source_line": 1138
+  },
+  {
+   "en": "cochlear duct",
+   "zh": "耳蜗管",
+   "abbrev": [],
+   "source_line": 1323
+  },
+  {
+   "en": "Commissural fibers",
+   "zh": "连合纤维",
+   "abbrev": [],
+   "source_line": 1335
+  },
+  {
+   "en": "commissural interneurons (CIN)",
+   "zh": "连合中间神经元",
+   "abbrev": [
+    "CIN"
+   ],
+   "source_line": 1338
+  },
+  {
+   "en": "commissural neuron",
+   "zh": "连合神经元",
+   "abbrev": [],
+   "source_line": 1341
+  },
+  {
+   "en": "compound nerve action potential",
+   "zh": "复合神经动作电位",
+   "abbrev": [],
+   "source_line": 1376
+  },
+  {
+   "en": "congenital sensory neuropathy",
+   "zh": "先天性感觉性神经病变",
+   "abbrev": [],
+   "source_line": 1416
+  },
+  {
+   "en": "Dura",
+   "zh": "硬脑膜",
+   "abbrev": [],
+   "source_line": 1978
+  },
+  {
+   "en": "epidermal cell",
+   "zh": "表皮细胞",
+   "abbrev": [],
+   "source_line": 2165
+  },
+  {
+   "en": "epidermal growth factor (EGF)",
+   "zh": "表皮细胞生长因子",
+   "abbrev": [
+    "EGF"
+   ],
+   "source_line": 2168
+  },
+  {
+   "en": "epithelial sodium channels (ENac)",
+   "zh": "上皮钠离子通道",
+   "abbrev": [
+    "ENac"
+   ],
+   "source_line": 2180
+  },
+  {
+   "en": "fibroblast growth factor (FGF)",
+   "zh": "成纤维细胞生长因子",
+   "abbrev": [
+    "FGF"
+   ],
+   "source_line": 2363
+  },
+  {
+   "en": "fibrous astrocyte",
+   "zh": "纤维性星形胶质细胞",
+   "abbrev": [],
+   "source_line": 2366
+  },
+  {
+   "en": "functional connectivity",
+   "zh": "功能连接 functional electrical stimulation (FES) && 功能性电刺激",
+   "abbrev": [],
+   "source_line": 2547
+  },
+  {
+   "en": "gap-junction channel",
+   "zh": "间隙连接通道",
+   "abbrev": [],
+   "source_line": 2610
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "induced pluripotent stem cells (iPSCs)",
+   "zh": "诱导性多功能干细胞",
+   "abbrev": [
+    "iPSCs"
+   ],
+   "source_line": 3248
+  },
+  {
+   "en": "% A genetically identified type of mouse retinal ganglion cell called JAMB (J-RGC)3 JamB retinal ganglion cell (J-RGC)",
+   "zh": "JamB 视网膜神经节细胞",
+   "abbrev": [
+    "J-RGC",
+    "J-RGC"
+   ],
+   "source_line": 3493
+  },
+  {
+   "en": "lateral magnocellular nucleus of the anterior neostriatum (LMAN)",
+   "zh": "新纹状体前部大细胞核外侧部",
+   "abbrev": [
+    "LMAN"
+   ],
+   "source_line": 3813
+  },
+  {
+   "en": "lateral vestibular nucleus (LVN)",
+   "zh": "前庭外侧核",
+   "abbrev": [
+    "LVN"
+   ],
+   "source_line": 3840
+  },
+  {
+   "en": "likely gene disrupting (LGD)",
+   "zh": "可能的基因破坏",
+   "abbrev": [
+    "LGD"
+   ],
+   "source_line": 3930
+  },
+  {
+   "en": "Macrophage infiltration",
+   "zh": "巨噬细胞浸润",
+   "abbrev": [],
+   "source_line": 4047
+  },
+  {
+   "en": "magnocellular ganglion cell",
+   "zh": "大神经节细胞",
+   "abbrev": [],
+   "source_line": 4059
+  },
+  {
+   "en": "mammalian target of rapamycin complex 1 (mTORC1)",
+   "zh": "哺乳动物雷帕霉素靶蛋白复合体1",
+   "abbrev": [
+    "mTORC1"
+   ],
+   "source_line": 4089
+  },
+  {
+   "en": "Montreal Neurological Institute space (MNI)",
+   "zh": "蒙特利尔神经研究所空间",
+   "abbrev": [
+    "MNI"
+   ],
+   "source_line": 4469
+  },
+  {
+   "en": "neural apparatus",
+   "zh": "神经组织",
+   "abbrev": [],
+   "source_line": 4665
+  },
+  {
+   "en": "neurokinin-1 (NK1) receptor",
+   "zh": "神经激肽受体-1",
+   "abbrev": [
+    "NK1"
+   ],
+   "source_line": 4683
+  },
+  {
+   "en": "neuroligin 4X (NLGN4X)",
+   "zh": "神经连接蛋白4X",
+   "abbrev": [
+    "NLGN4X"
+   ],
+   "source_line": 4686
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

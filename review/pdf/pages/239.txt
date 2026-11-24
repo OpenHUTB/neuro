@@ -1,0 +1,113 @@
+194    Part II / Cell and Molecular Biology of Cells of the Nervous System
+thermodynamic principles by the German physical 
+chemist Walter Nernst:
+                           
+=
+E
+RT
+F
+z
+ln [X]
+[X] ,
+x
+o
+i
+       
+Nernst Equation
+where R is the gas constant, T the temperature (in 
+degrees Kelvin), z the valence of the ion, F the Faraday 
+constant, and [X]o and [X]i the concentrations of the 
+ion outside and inside the cell. (To be precise, chemical 
+activities rather than concentrations should be used.)
+Since RT/F is 25 mV at 25°C (77°F, room tempera­
+ture), and the constant for converting from natural 
+logarithms to base 10 logarithms is 2.3, the Nernst 
+equation can also be written as follows:
+E
+58mV
+z
+log [X]
+[X] .
+x
+o
+i
+=
+Thus, for K+, since z = +1 and given the concentra­
+tions inside and outside the squid axon in Table 9–1:
+E
+58mV
+1
+log [20]
+[400]
+75mV.
+K =
+= −
++ + + +
+– – – –
++ + + +
+– – – –
+Electrical
+potential
+difference
+drives K+
+into cell
+K+ concentration
+gradient drives 
+K+ out of cell
+Cl–
+Cl–
+Na+
+Na+
+Na+
+Na+
+K+ concentration
+gradient drives 
+K+ out of cell
+Extracellular
+side
+A
+B
+Cytoplasmic
+side
+Membrane
+K+
+K+
+K+
+K+
+A–
+A–
+Figure 9–3  The flux of K+ across a cell membrane is deter­
+mined by both the K+ concentration gradient and the mem­
+brane potential.
+A. In a cell permeable only to K+, the resting potential is gener­
+ated by the efflux of K+ down its concentration gradient.
+B. The continued efflux of K+ builds up an excess of positive 
+charge on the outside of the cell and leaves behind an excess 
+of negative charge inside the cell. This buildup of charge leads 
+to a potential difference across the membrane that impedes 
+the further efflux of K+, so eventually an equilibrium is reached: 
+The electrical and chemical driving forces are equal and oppo­
+site, so as many K+ ions move in as move out.
+The Nernst equation can be used to find the equilib­
+rium potential of any ion that is present on both sides 
+of a membrane permeable to that ion (the potential is 
+sometimes called the Nernst potential). The equilibrium 
+potentials for the distributions of Na+, K+, and Cl− ions 
+across the squid giant axon are given in Table 9–1.
+In our discussion so far, we have treated the gener­
+ation of the resting potential as a passive mechanism—the 
+diffusion of ions down their chemical gradients—
+one that does not require the expenditure of energy by 
+the cell. However, energy from hydrolysis of adeno­
+sine triphosphate (ATP) is required to set up the initial 
+concentration gradients and to maintain them in neu­
+rons, as we shall see below.
+Open Channels in Resting Nerve Cells Are 
+Permeable to Three Ion Species
+Unlike glial cells, nerve cells at rest are permeable to 
+Na+ and Cl− ions in addition to K+ ions. Of the abun­
+dant ion species in nerve cells, only the large organic 
+anions (A−) are unable to permeate the cell membrane. 
+How are the concentration gradients for the three per­
+meant ions (Na+, K+, and Cl−) maintained across the 
+membrane of a single cell, and how do these three 

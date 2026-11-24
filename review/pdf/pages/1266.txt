@@ -1,0 +1,90 @@
+Chapter 49 / Experience and the Refinement of Synaptic Connections     1221
+Figure 49–9  The timing of the critical period for ocular 
+dominance plasticity in mice is sensitive to the level 
+of GABAergic neurotransmission. Altering the status of 
+γ-aminobutyric acid (GABA) synthesis and signaling shifts 
+the period in which monocular deprivation can change the 
+response properties of neurons in the visual cortex. Enhancing 
+GABA signaling (through administration of benzodiazepines) 
+shifts the critical period for monocular deprivation to an earlier 
+developmental time. In contrast, delaying GABA signaling (by 
+reducing GABA synthesis genetically and then administering 
+benzodiazepines at a later time) shifts the critical period for 
+monocular deprivation to a later developmental time. (Adapted 
+from Hensch et al. 1998.)
+Control
+Deprivation before normal critical period
+Deprivation after normal critical period
+Contralateral
+Ipsilateral
+Contralateral
+Ipsilateral
+Cells (%)
+Contralateral
+Ipsilateral
+Contralateral
+Ipsilateral
+Enhanced GABA
+Control
+Cells (%)
+Plasticity
+Delayed GABA
+Normal
+Age
+Binocular
+vision
+Critical period for plasticity after monocular deprivation
+GABA function 
+enhanced
+GABA function 
+delayed
+Synaptic Structures Are Altered During the 
+Critical Period
+Many studies have sought structural changes that cor­
+relate with the altered responsiveness of the visual cor­
+tex to input from the closed and open eyes. Particular 
+attention has been paid to dendritic spines as potential 
+sites of plasticity.
+Spines are small protrusions from the dendrites of 
+many cortical neurons on which excitatory synapses 
+form. They are dynamic structures, and their appear­
+ance and loss are thought to reflect the formation and 
+elimination of synapses. Spine motility is especially 
+marked during early postnatal development, and 
+increases in spine dynamics and number have been 
+associated with changes in behavior.
+Striking alterations in the motility and number of 
+dendritic spines on neurons in the mouse visual cortex 
+are observed following closure of one eye. Two days after 
+eye closure in young mice, the motility and turnover of 
+dendritic spines on neurons in the visual cortex increases, 
+suggesting that synaptic connections are beginning to 
+rearrange (Figure 49–10). A few days later, the number 
+of spines begins to change; the number of spines on the 
+apical dendrites of pyramidal neurons decreases initially, 
+but after longer periods of deprivation increases again.
+These alterations in spine motility and number can 
+be correlated with three known features of the criti­
+cal period. First, rather than occurring in layer IV, the 
+changes occur primarily in superficial and deep layers 
+of the cortex, where binocular cells lie. Second, they 
+occur only in the portion of the visual cortex that nor­
+mally receives binocular input. Third, they fail to occur 
+following eye closure in adult mice (Figure 49–10).
+Together, these results support a linkage of spine 
+dynamics with critical period plasticity. According to 
+one model, spine motility may result from the imbal­
+ance of inputs to binocular neurons from the open and 
+closed eyes, and it may reflect the first stages in synap­
+tic rearrangement. In turn, the loss of spines, and pre­
+sumably of synapses, corresponds in time and space to 
+the loss of input from the closed eye and may provide 
+a structural basis for the permanence of this loss. The 
+later growth of new spines occurs as or after respon­
+siveness to the open eye increases and may underlie 
+the adaptive rearrangement that permits the cortex to 
+make the best use of the input available to it.
+Thalamic Inputs Are Remodeled During 
+the Critical Period
+How are local changes in spines related to the large-
+scale structural changes in ocular dominance columns 

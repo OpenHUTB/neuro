@@ -1,0 +1,107 @@
+Chapter 54 / The Hippocampus and the Neural Basis of Explicit Memory Storage     1351
+localized, the mutant mice have a serious deficit in 
+spatial memory (Figure 54–7).
+In some cases, genetic changes can actually enhance 
+both hippocampal LTP and spatial learning and mem­
+ory. One of the first examples of such an enhancement 
+comes from studies of a mutant mouse that overex­
+presses the NR2B subunit of the NMDA receptor. This 
+subunit is normally present at hippocampal synapses in 
+the early stages of development but is downregulated 
+in adults. Receptors that include this subunit allow 
+more Ca2+ influx than those without the subunit. In 
+mutant mice that overexpress the NR2B subunit, LTP 
+is enhanced, presumably because of an enhancement in 
+Ca2+ influx. Importantly, learning and memory for sev­
+eral different tasks are also enhanced (Figure 54–8).
+One concern with gene knockouts or transgene 
+expression is that such mutations might lead to subtle 
+developmental abnormalities. That is, changes in the 
+size of LTP and spatial memory in the mutant animals 
+could be the result of an early developmental alteration 
+in the wiring of the hippocampal circuit rather than a 
+change in the basic mechanisms of LTP. This possibil­
+ity can be addressed by reversibly turning on and off a 
+transgene that interferes with LTP.
+Reversible gene expression has been used to 
+explore the role of CaMKII, whose autophosphoryla­
+tion properties and function in LTP were discussed 
+earlier in this chapter (see also Chapter 2, Figure 
+2–9, for a description of the methodology). Mutation 
+of the autophosphorylation Thr286 site to the nega­
+tively charged amino acid aspartate mimics the effect 
+of autophosphorylation at Thr286 and converts the 
+CaMKII to a calcium-independent form. Transgenic 
+expression of this dominant mutation of CaMKII 
+(CaMKII-Asp286) results in a systematic shift in the 
+relation between the frequency of a tetanus and the 
+resultant change in synaptic strength during long-term 
+plasticity.
+In the transgenic mice, tetanic stimulation at an 
+intermediate frequency of 10 Hz, which normally 
+induces a small amount of LTP, induces long-term 
+depression of synaptic transmission in the Schaffer col­
+lateral pathway (Figure 54–9A). In contrast, the transgenic 
+mice showed normal LTP to a 100-Hz tetanus. The defect 
+in synaptic plasticity with 10-Hz stimulation is associ­
+ated with an inability of the mutant mice to remember 
+spatial tasks. However, the defects in the induction of 
+LTP and in spatial memory can be fully extinguished 
+when the mutant gene is switched off in the adult, 
+showing that the memory defect is not due to a devel­
+opmental abnormality (Figure 54–9).
+These several experiments using restricted knock­
+out and overexpression of the NMDA receptor and 
+regulated overexpression of CaMKII-Asp286 make it 
+clear that the molecular pathways important for LTP at 
+Schaffer collateral synapses are also required for spatial 
+memory. However, such results do not directly show 
+that spatial learning and memory are actually associ­
+ated with an enhancement in hippocampal synaptic 
+transmission. Mark Bear and his colleagues addressed 
+this question by monitoring the strength of synaptic 
+transmission at the Schaffer collateral synapses in vivo 
+in rats.
+Recordings were made of synaptic strength using 
+an array of extracellular electrodes to stimulate the 
+Schaffer collateral inputs and another array to record 
+the extracellular field EPSPs at various locations. Rats 
+were then trained to avoid one side of a box through 
+administration of a foot shock; the field EPSPs were 
+remeasured after training, showing a small but sig­
+nificant increase in the amplitude of synaptic trans­
+mission at a subset of the recording electrodes. Does 
+the increase in synaptic transmission during learning 
+result from LTP or some other mechanism? Because 
+the amount of LTP at a given synapse is finite, if learn­
+ing does indeed recruit an LTP-like process, then the 
+ability to induce LTP by tetanic stimulation after learn­
+ing should be reduced. Indeed, Bear and his colleagues 
+found that the magnitude of LTP is diminished at those 
+recording sites where the behavioral training pro­
+duced the greatest enhancement in the field EPSP. This 
+result is similar to findings in the amygdala, where 
+fear learning reduces the magnitude of LTP induced 
+by subsequent tetanic stimulation.
+If LTP-like changes take place during memory for­
+mation in the hippocampus, such changes would be 
+expected only in a small subset of synapses, namely 
+those that participate in the storage of the particular 
+memory. Different memories probably correspond 
+to different assemblies of cells with strengthened 
+synaptic interconnections. If this is true, however, 
+hippocampal memories should be vulnerable to dis­
+ruption by manipulations that indiscriminately alter 
+synaptic strength within the network as a whole. To 
+test this idea, investigators induced LTP throughout 
+the dentate gyrus after hippocampal-dependent spatial 
+training in the water maze task. This protocol indeed 
+impairs the animal’s memory of the goal location in 
+the water maze. Control animals that are given NMDA 
+receptor antagonists after learning but prior to high-
+frequency stimulation exhibit normal spatial memory. 
+These results indicate that the memory impairment 
+was generated specifically as a consequence of the 
+generation of indiscriminate LTP, which likely disrupts 
+the specific pattern of strong and weak synapses that 
+encode memory of the goal location.

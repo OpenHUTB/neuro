@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch06_s003_ss001",
+  "agent": "terms",
+  "status": "ok",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 529,
+      "line_end": 529,
+      "original": "面容失认症",
+      "replacement": "面孔失认症",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "prosopagnosia 在术语表中定为“面孔失认症”，本行译为“面容失认症”，与本段 FFA 译名“梭状回面孔区”、以及“面孔识别”的用词不一致。",
+      "confidence": 0.95,
+      "basis": "glossary_hits/ch06_s003_ss001.json: prosopagnosia → 面孔失认症"
+    },
+    {
+      "id": "g002",
+      "line_start": 531,
+      "line_end": 531,
+      "original": "面容失认症",
+      "replacement": "面孔失认症",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "同一概念 prosopagnosia 在本小节三种译名并存中的一处，统一为术语表规范译名“面孔失认症”。",
+      "confidence": 0.95,
+      "basis": "glossary_hits/ch06_s003_ss001.json: prosopagnosia → 面孔失认症"
+    },
+    {
+      "id": "g003",
+      "line_start": 532,
+      "line_end": 532,
+      "original": "面容失认症",
+      "replacement": "面孔失认症",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "同上，prosopagnosia 统一为“面孔失认症”，避免同段内“面容/面孔”混用。",
+      "confidence": 0.95,
+      "basis": "glossary_hits/ch06_s003_ss001.json: prosopagnosia → 面孔失认症"
+    },
+    {
+      "id": "g004",
+      "line_start": 506,
+      "line_end": 506,
+      "original": "人脸是一个明显的例子。",
+      "replacement": "面孔是一个明显的例子。",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "本小节表“face（名词）”时“面孔”（499、501、525 行）与“人脸”（506、538 行）两种译名并存；术语表以“面孔”对译 face（梭状回面孔区），故统一为“面孔”。",
+      "confidence": 0.7,
+      "basis": "glossary: fusiform face area → 梭状回面孔区；style_rules §五 同一英文多译名需统一"
+    },
+    {
+      "id": "g005",
+      "line_start": 538,
+      "line_end": 538,
+      "original": "人脸在视觉皮层上产生广泛分布的响应",
+      "replacement": "面孔在视觉皮层上产生广泛分布的响应",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "与 g004 同一理由，“face”作名词统一为“面孔”，与“面孔识别”“梭状回面孔区”保持一致。",
+      "confidence": 0.7,
+      "basis": "glossary: fusiform face area → 梭状回面孔区；style_rules §五"
+    },
+    {
+      "id": "g006",
+      "line_start": 522,
+      "line_end": 522,
+      "original": "刺激变化",
+      "replacement": "刺激操纵",
+      "category": "术语翻译错误",
+      "severity": "minor",
+      "rationale": "此处指实验中对刺激施加的操纵（如呈现倒置面孔），原英文为 stimulus manipulations；本章他处已用“操纵”（630 行“操纵特定心理过程”），“刺激变化”易与“刺激变异”混淆。",
+      "confidence": 0.6,
+      "basis": "章内用词一致（chap06.tex:630 操纵）；mechanism inferred"
+    }
+  ],
+  "inventory": [
+    {"kind": "concept", "zh": "功能性核磁共振成像", "en": "functional magnetic resonance imaging (fMRI)", "source": "glossary", "line_start": 507},
+    {"kind": "abbrev", "zh": "（未使用英文缩写，正文一律中文全称）", "en": "fMRI", "source": "glossary", "line_start": 499},
+    {"kind": "concept", "zh": "血氧水平依赖", "en": "blood oxygen level dependent (BOLD)", "source": "glossary", "line_start": 508},
+    {"kind": "concept", "zh": "梭状回面孔区", "en": "fusiform face area (FFA)", "source": "glossary", "line_start": 508},
+    {"kind": "concept", "zh": "面部识别块", "en": "face patch", "source": "glossary", "line_start": 516},
+    {"kind": "concept", "zh": "面孔失认症", "en": "prosopagnosia", "source": "glossary", "line_start": 529},
+    {"kind": "concept", "zh": "梭状回", "en": "fusiform gyrus", "source": "inferred", "line_start": 508},
+    {"kind": "concept", "zh": "同源物", "en": "homolog", "source": "inferred", "line_start": 515},
+    {"kind": "concept", "zh": "分布式神经回路", "en": "distributed neural circuit", "source": "glossary", "line_start": 517},
+    {"kind": "concept", "zh": "适应设计", "en": "adaptation design", "source": "inferred", "line_start": 524},
+    {"kind": "concept", "zh": "面部选择性", "en": "face selectivity", "source": "inferred", "line_start": 512},
+    {"kind": "concept", "zh": "因果干预", "en": "causal intervention", "source": "inferred", "line_start": 500},
+    {"kind": "concept", "zh": "定位", "en": "localization / localized", "source": "inferred", "line_start": 537},
+    {"kind": "symbol", "zh": "无本节专用符号", "en": "n/a", "source": "inferred", "line_start": 497},
+    {"kind": "style", "zh": "专有名词用 \\textit{} 包裹、每句一行", "en": "proper-term italics; one sentence per line", "source": "glossary", "line_start": 508}
+  ],
+  "conflicts": [
+    {
+      "en": "prosopagnosia",
+      "variants": ["面容失认症", "面孔失认症"],
+      "proposed_canonical": "面孔失认症",
+      "basis": "术语表 5781 行；且与“面孔识别”“梭状回面孔区”同词根一致"
+    },
+    {
+      "en": "face (noun)",
+      "variants": ["面孔", "面部", "人脸"],
+      "proposed_canonical": "面孔（名词）；面部作定语",
+      "basis": "术语表 fusiform face area→梭状回面孔区；本小节“面孔识别/面孔”为主，人脸仅 506、538 两处"
+    },
+    {
+      "en": "localized / localization",
+      "variants": ["局部化", "定位"],
+      "proposed_canonical": "定位",
+      "basis": "本节 537 行及小节标题 359 行、361/377/387/554 行均用“定位”，536 行“局部化”为孤立变体"
+    },
+    {
+      "en": "functional MRI",
+      "variants": ["功能性核磁共振成像", "核磁共振成像"],
+      "proposed_canonical": "功能性核磁共振成像",
+      "basis": "术语表；492 行导语省略“功能性”（该行不在本单元改动范围，仅记录）"
+    }
+  ],
+  "notes": "本单元术语主体与术语表一致：fMRI、BOLD、FFA、面部识别块（遵守 CHANGELOG 面部斑块→面部识别块）、回路（电路→回路）均无冲突。主要问题为 prosopagnosia 的“面容/面孔”混用。另：528 行 \\textit{有行为缺陷} 非专有名词，属体例问题，但删除 \\textit 会改动命令集合，故仅记录不提 patch；525 行“代表完整的面孔与以破坏行为识别的方式重新配置……”句法残缺，交语法 agent；536 行“局部化”与全书“定位”不一致，因替换后“定位的”读感稍差且涉及句式改写，仅列入 conflicts 未出 patch。"
+}

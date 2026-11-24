@@ -1,0 +1,339 @@
+{
+ "unit_id": "ch00_g062",
+ "entries": [
+  {
+   "en": "PTEN-induced putative kinase 1 (PINK1)",
+   "zh": "蛋白酪氨酸磷酸酶基因诱导假定激酶1",
+   "abbrev": [
+    "PINK1"
+   ],
+   "source_line": 5570
+  },
+  {
+   "en": "Positive and Negative Affect Schedule (PANAS)",
+   "zh": "正性负性情绪量表",
+   "abbrev": [
+    "PANAS"
+   ],
+   "source_line": 5638
+  },
+  {
+   "en": "positron emission tomography (PET)",
+   "zh": "正电子发射断层成像",
+   "abbrev": [
+    "PET"
+   ],
+   "source_line": 5603
+  },
+  {
+   "en": "Poly A binding protein",
+   "zh": "多聚腺苷酸结合蛋白",
+   "abbrev": [],
+   "source_line": 5576
+  },
+  {
+   "en": "Phosphatase and tensin homolog (PTEN)",
+   "zh": "蛋白酪氨酸磷酸酶基因",
+   "abbrev": [
+    "PTEN"
+   ],
+   "source_line": 5407
+  },
+  {
+   "en": "progressive supranuclear palsy",
+   "zh": "进行性核上性麻痹",
+   "abbrev": [],
+   "source_line": 5558
+  },
+  {
+   "en": "polygenic risk scores (PRS)",
+   "zh": "多基因风险评分",
+   "abbrev": [
+    "PRS"
+   ],
+   "source_line": 5579
+  },
+  {
+   "en": "polymodal nociceptor",
+   "zh": "多觉型伤害性感受器",
+   "abbrev": [],
+   "source_line": 5588
+  },
+  {
+   "en": "pontine micturition center (PMC)",
+   "zh": "脑桥排尿中枢",
+   "abbrev": [
+    "PMC"
+   ],
+   "source_line": 5600
+  },
+  {
+   "en": "postsynaptic density 95 (PSD-95)",
+   "zh": "突触后密度蛋白95",
+   "abbrev": [
+    "PSD-95"
+   ],
+   "source_line": 5623
+  },
+  {
+   "en": "pontomedullary reticular formation (PMRF)",
+   "zh": "桥髓网状结构",
+   "abbrev": [
+    "PMRF"
+   ],
+   "source_line": 5632
+  },
+  {
+   "en": "cytoplasmic polyadenylation element binding protein (CPEB)",
+   "zh": "胞质聚腺苷酸化元件结合蛋白",
+   "abbrev": [
+    "CPEB"
+   ],
+   "source_line": 1602
+  },
+  {
+   "en": "Posterior Parietal Cortex (PPC)",
+   "zh": "后顶叶皮层",
+   "abbrev": [
+    "PPC"
+   ],
+   "source_line": 5617
+  },
+  {
+   "en": "postsynaptic density (PSD)",
+   "zh": "突触后致密物",
+   "abbrev": [
+    "PSD"
+   ],
+   "source_line": 5620
+  },
+  {
+   "en": "population vector algorithm (PVA)",
+   "zh": "群体向量法",
+   "abbrev": [
+    "PVA"
+   ],
+   "source_line": 5635
+  },
+  {
+   "en": "posterior superior temporal gyri",
+   "zh": "上颞回后部",
+   "abbrev": [],
+   "source_line": 5641
+  },
+  {
+   "en": "cAMP response element binding protein (CREB)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CREB"
+   ],
+   "source_line": 973
+  },
+  {
+   "en": "CREB binding protein (CBP)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CBP"
+   ],
+   "source_line": 1517
+  },
+  {
+   "en": "paramedian pontine reticular formation (PPRF)",
+   "zh": "脑桥旁正中网状结构",
+   "abbrev": [
+    "PPRF"
+   ],
+   "source_line": 5134
+  },
+  {
+   "en": "posterior parietal cortex (PP)",
+   "zh": "后顶叶皮层",
+   "abbrev": [
+    "PP"
+   ],
+   "source_line": 5525
+  },
+  {
+   "en": "protooncogene src",
+   "zh": "原癌肉瘤基因",
+   "abbrev": [],
+   "source_line": 5567
+  },
+  {
+   "en": "cGMP-dependent protein kinase (PKG)",
+   "zh": "环磷酸腺苷依赖蛋白激酶",
+   "abbrev": [
+    "PKG"
+   ],
+   "source_line": 1151
+  },
+  {
+   "en": "medullary reticular formation",
+   "zh": "延髓网状结构",
+   "abbrev": [],
+   "source_line": 4284
+  },
+  {
+   "en": "mesencephalic reticular formation",
+   "zh": "中脑网状结构",
+   "abbrev": [],
+   "source_line": 4325
+  },
+  {
+   "en": "postural tone",
+   "zh": "姿势性张力",
+   "abbrev": [],
+   "source_line": 5626
+  },
+  {
+   "en": "% 寂静性伤害感受器广泛分布于皮肤、肌肉、关节和内脏中，通常的伤害性刺激并不能激活这些感受器，但炎症以及多种化学性刺激能使它们的发放阈值急剧降低，而可被较轻的伤害性刺激所激活，产生痛觉，在次级痛过敏和中枢敏感化中发挥重要作用。 silent nociceptor",
+   "zh": "寂静性伤害性感受器",
+   "abbrev": [],
+   "source_line": 6569
+  },
+  {
+   "en": "GTP-bindingprotein (G protein, GTP, Guanosine triphosphate)",
+   "zh": "三磷酸鸟苷结合蛋白",
+   "abbrev": [],
+   "source_line": 2874
+  },
+  {
+   "en": "guanylate kinase associated protein (GK-associated protein)",
+   "zh": "鸟苷酸激酶相关蛋白",
+   "abbrev": [],
+   "source_line": 2886
+  },
+  {
+   "en": "medial reticular formation (MRF)",
+   "zh": "内侧网状结构",
+   "abbrev": [
+    "MRF"
+   ],
+   "source_line": 4241
+  },
+  {
+   "en": "medulla nuclei",
+   "zh": "延髓网状结构",
+   "abbrev": [],
+   "source_line": 4278
+  },
+  {
+   "en": "muscle-specific trk-related receptor with a kringle domain(MuSK)",
+   "zh": "跨膜受体蛋白酪氨酸激酶",
+   "abbrev": [
+    "MuSK"
+   ],
+   "source_line": 4550
+  },
+  {
+   "en": "prostigmine",
+   "zh": "普洛斯的明",
+   "abbrev": [],
+   "source_line": 5561
+  },
+  {
+   "en": "polysomnogram",
+   "zh": "多导睡眠图",
+   "abbrev": [],
+   "source_line": 5594
+  },
+  {
+   "en": "Posterior cranial fossa",
+   "zh": "后颅窝",
+   "abbrev": [],
+   "source_line": 5610
+  },
+  {
+   "en": "% 丘脑 posterior group",
+   "zh": "后侧核群",
+   "abbrev": [],
+   "source_line": 5614
+  },
+  {
+   "en": "posterolateral fissure",
+   "zh": "后外侧裂",
+   "abbrev": [],
+   "source_line": 5644
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "RNA-binding protein",
+   "zh": "核糖核酸结合蛋白",
+   "abbrev": [],
+   "source_line": 6196
+  },
+  {
+   "en": "single-photon emission computed tomography (SPECT)",
+   "zh": "单光子发射计算机断层扫描",
+   "abbrev": [
+    "SPECT"
+   ],
+   "source_line": 6578
+  },
+  {
+   "en": "Calcium-calmodulin (CaM)-dependent protein kinase II (CaMKII)",
+   "zh": "钙/钙调蛋白依赖性蛋白激酶 2",
+   "abbrev": [
+    "CaM",
+    "CaMKII"
+   ],
+   "source_line": 955
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

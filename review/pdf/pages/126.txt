@@ -1,0 +1,99 @@
+Chapter 4 / The Neuroanatomical Bases by Which Neural Circuits Mediate Behavior    81
+pathway. They terminate within the gray matter of the 
+dorsal horn of the spinal cord. Second-order neurons 
+cross to the other side of the spinal cord and ascend in the 
+anterior and lateral spinothalamic tracts (Figure 4–6). 
+Both pathways ultimately terminate in the thalamus, 
+which sends projections to the primary somatosensory 
+area of the cerebral cortex. In the next section, we focus 
+on the epicritic system.
+The local and ascending branches from touch and 
+proprioceptive sensory neurons provide two func­
+tional pathways for somatosensory information enter­
+ing the spinal cord from dorsal root ganglion cells. The 
+local branches can activate local reflex circuits that 
+modulate motor output, while the ascending branches 
+carry information into the brain, where this informa­
+tion is further processed in the thalamus and cerebral 
+cortex.
+The Terminals of Central Axons of Dorsal Root 
+Ganglion Neurons in the Spinal Cord Produce a 
+Map of the Body Surface
+The manner in which the central axons of the dorsal 
+root ganglion cells terminate in the spinal cord forms a 
+neural map of the body surface. This orderly somato­
+topic distribution of inputs from different portions of 
+the body surface is maintained throughout the entire 
+ascending somatosensory pathway. This arrange­
+ment illustrates another important principle of neural 
+organization. Neurons that make up neural circuits at 
+any particular level are often connected in a systematic 
+fashion and appear similar from individual to indi­
+vidual. Similarly, fiber bundles that connect different 
+processing regions at different levels of the nervous 
+system are also arranged in a highly organized and 
+stereotypical fashion.
+Figure 4–6  (Opposite) Somatosensory information from the 
+limbs and trunk is conveyed to the thalamus and cerebral 
+cortex by two ascending pathways. Brain slices along the 
+neuraxis from the spinal cord to the cerebrum illustrate the 
+anatomy of the two principal pathways conveying somatosen­
+sory information to the cerebral cortex. The two pathways are 
+separated until they reach the pons, where they are juxtaposed.
+Dorsal column–medial lemniscal system (orange). Touch and 
+limb proprioception signals are conveyed to the spinal cord and 
+brain stem by large-diameter myelinated nerve fibers and trans­
+mitted to the thalamus in this system. In the spinal cord, the 
+fibers for touch and proprioception divide, one branch 
+going to the ipsilateral spinal gray matter and the other ascend­
+ing in the ipsilateral dorsal column to the medulla. The second-
+order fibers from neurons in the dorsal column nuclei cross the 
+midline in the medulla and ascend in the contralateral medial 
+lemniscus toward the thalamus, where they terminate in the 
+lateral and medial ventral posterior nuclei. Thalamic neurons in 
+these nuclei convey tactile and proprioceptive information to 
+the primary somatosensory cortex.
+Anterolateral system (brown). Pain, itch, temperature, and 
+visceral information is conveyed to the spinal cord by small-
+diameter myelinated and unmyelinated fibers that terminate in 
+the ipsilateral dorsal horn. This information is conveyed across 
+the midline by neurons within the spinal cord and transmitted 
+to the brain stem and the thalamus in the contralateral ante­
+rolateral system. Anterolateral fibers terminating in the brain 
+stem compose the spinoreticular and spinomesencephalic 
+tracts; the remaining anterolateral fibers form the spinothalamic 
+tract.
+Axons that enter the cord in the sacral region 
+ascend in the dorsal column near the midline, whereas 
+those that enter at successively higher levels ascend at 
+progressively more lateral positions within the dorsal 
+columns. Thus, in the cervical cord, where axons from 
+all portions of the body have already entered, sensory 
+fibers from the lower body are located medially in the 
+dorsal column, while fibers from the trunk, arm and 
+shoulder, and finally the neck occupy progressively 
+more lateral areas. In the cervical spinal cord, the axons 
+forming the dorsal columns are divided into two bun­
+dles: a medially situated gracile fascicle and a more lat­
+erally situated cuneate fascicle (Figure 4–1).
+Each Somatic Submodality Is Processed in a Distinct 
+Subsystem From the Periphery to the Brain
+The submodalities of somatic sensation—touch, pain, 
+temperature, and position sense—are processed in the 
+brain through different pathways that end in different 
+brain regions. We illustrate the specificity of these par­
+allel pathways by the path of information for the sub­
+modality of touch.
+The primary afferent fibers that carry information 
+about touch enter the ipsilateral dorsal column and 
+ascend to the medulla. Fibers from the lower body 
+run in the gracile fascicle and terminate in the gracile 
+nucleus, whereas fibers from the upper body run in the 
+cuneate fascicle and terminate in the cuneate nucleus. 
+Neurons in the gracile and cuneate nuclei give rise 
+to axons that cross to the other side of the brain and 
+ascend to the thalamus in a long fiber bundle called the 
+medial lemniscus (Figure 4–1).
+As in the dorsal columns of the spinal cord, the fib­
+ers of the medial lemniscus are arranged somatotopi­
+cally. Because the fibers carrying sensory information 

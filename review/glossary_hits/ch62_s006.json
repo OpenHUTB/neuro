@@ -1,0 +1,328 @@
+{
+ "unit_id": "ch62_s006",
+ "entries": [
+  {
+   "en": "autism spectrum disorder (ASD)",
+   "zh": "孤独症谱系障碍",
+   "abbrev": [
+    "ASD"
+   ],
+   "source_line": 639
+  },
+  {
+   "en": "genome-wide association studies (GWAS)",
+   "zh": "全基因组关联研究",
+   "abbrev": [
+    "GWAS"
+   ],
+   "source_line": 2655
+  },
+  {
+   "en": "Neuropathic pain",
+   "zh": "神经病理性疼痛",
+   "abbrev": [],
+   "source_line": 4751
+  },
+  {
+   "en": "% 研究心境（mood）和情绪（emotion）神经基础的科学 affective neuroscience",
+   "zh": "情感神经科学",
+   "abbrev": [],
+   "source_line": 243
+  },
+  {
+   "en": "generalized epilepsy with febrile seizures plus (GEFS+ syndrome)",
+   "zh": "全面性癫痫伴热性惊厥附加综合症",
+   "abbrev": [
+    "GEFS+ syndrome"
+   ],
+   "source_line": 2637
+  },
+  {
+   "en": "% high-function autism highfunctioning autism",
+   "zh": "高功能孤独症",
+   "abbrev": [],
+   "source_line": 3061
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "likely gene disrupting (LGD)",
+   "zh": "可能的基因破坏",
+   "abbrev": [
+    "LGD"
+   ],
+   "source_line": 3930
+  },
+  {
+   "en": "Molecular Genetics",
+   "zh": "分子遗传学",
+   "abbrev": [],
+   "source_line": 4460
+  },
+  {
+   "en": "Montreal Neurological Institute space (MNI)",
+   "zh": "蒙特利尔神经研究所空间",
+   "abbrev": [
+    "MNI"
+   ],
+   "source_line": 4469
+  },
+  {
+   "en": "neural cell adhesion molecule (NCAM)",
+   "zh": "神经细胞粘附分子",
+   "abbrev": [
+    "NCAM"
+   ],
+   "source_line": 4712
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "N-ethylmaleimide-sensitive fusion protein (NSF)",
+   "zh": "N-乙基顺丁烯二酰亚胺敏感性的融合蛋白",
+   "abbrev": [
+    "NSF"
+   ],
+   "source_line": 4880
+  },
+  {
+   "en": "organism biology",
+   "zh": "有机体生物学",
+   "abbrev": [],
+   "source_line": 5021
+  },
+  {
+   "en": "the biology of the mind",
+   "zh": "心理生物学",
+   "abbrev": [],
+   "source_line": 7143
+  },
+  {
+   "en": "% 运用生物医药研究成果 (前临床及临床)以支持药物开发的过程 translational science",
+   "zh": "转化科学",
+   "abbrev": [
+    "前临床及临床"
+   ],
+   "source_line": 7350
+  },
+  {
+   "en": "Usher syndrome",
+   "zh": "遗传性耳聋-色素性视网膜炎综合症",
+   "abbrev": [],
+   "source_line": 7516
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "alien hand syndrome (AHS)",
+   "zh": "异己手综合症",
+   "abbrev": [
+    "AHS"
+   ],
+   "source_line": 325
+  },
+  {
+   "en": "Amyloid neuropathy",
+   "zh": "淀粉样神经病变",
+   "abbrev": [],
+   "source_line": 387
+  },
+  {
+   "en": "Angelman Syndrome",
+   "zh": "天使综合症",
+   "abbrev": [],
+   "source_line": 447
+  },
+  {
+   "en": "Asperger syndrome",
+   "zh": "阿斯伯格综合症",
+   "abbrev": [],
+   "source_line": 618
+  },
+  {
+   "en": "autistic savant",
+   "zh": "孤独症学者",
+   "abbrev": [],
+   "source_line": 642
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "Balint syndrome",
+   "zh": "巴林特综合症",
+   "abbrev": [],
+   "source_line": 694
+  },
+  {
+   "en": "% 习惯上将较易以量的变化来表达身体的发育称为身体的生长（physical growth），而将与质相联系的行为型及机能的系列变化多称为行为发育（behavior development）。 behavior development",
+   "zh": "行为发育",
+   "abbrev": [],
+   "source_line": 774
+  },
+  {
+   "en": "BRAIN Initiative",
+   "zh": "脑计划",
+   "abbrev": [],
+   "source_line": 881
+  },
+  {
+   "en": "B-cell lymphoma-2 (Bcl-2)",
+   "zh": "B细胞淋巴瘤-2基因",
+   "abbrev": [
+    "Bcl-2"
+   ],
+   "source_line": 939
+  },
+  {
+   "en": "Capgras Sydrome",
+   "zh": "替身综合症",
+   "abbrev": [],
+   "source_line": 991
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "Complete androgen insensitivity syndrome (CAIS)",
+   "zh": "完全型雄激素不敏感综合症",
+   "abbrev": [
+    "CAIS"
+   ],
+   "source_line": 1361
+  },
+  {
+   "en": "congenital sensory neuropathy",
+   "zh": "先天性感觉性神经病变",
+   "abbrev": [],
+   "source_line": 1416
+  },
+  {
+   "en": "Dejerine-Roussy syndrome",
+   "zh": "丘脑综合征；德热里纳-鲁西综合症",
+   "abbrev": [],
+   "source_line": 1722
+  },
+  {
+   "en": "Dejerine-Sottas infantile neuropathy (Dejerine-Sottas Syndrome)",
+   "zh": "肥大性神经炎，德热里纳-索塔斯婴儿神经病",
+   "abbrev": [],
+   "source_line": 1725
+  },
+  {
+   "en": "DiGeorge syndrome",
+   "zh": "迪格奥尔格综合症",
+   "abbrev": [],
+   "source_line": 1818
+  },
+  {
+   "en": "Down syndrome",
+   "zh": "唐氏综合症",
+   "abbrev": [],
+   "source_line": 1926
+  },
+  {
+   "en": "dystonia",
+   "zh": "肌张力障碍",
+   "abbrev": [],
+   "source_line": 1972
+  },
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "Excited-Excited neuron (EE neuron)",
+   "zh": "双耳兴奋神经元",
+   "abbrev": [
+    "EE neuron"
+   ],
+   "source_line": 2237
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

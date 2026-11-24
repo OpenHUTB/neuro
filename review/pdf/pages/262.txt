@@ -1,0 +1,77 @@
+Chapter 10 / Propagated Signaling: The Action Potential    217
+Figure 10–4  The magnitude and polarity of the sodium and 
+potassium membrane currents vary with the amplitude of 
+membrane depolarization. Left: With progressive depolari­
+zation, the voltage-clamped membrane K+ current increases 
+monotonically, because both gK and (Vm – EK), the driving force 
+for K+, increase with increasing depolarization. The voltage dur­
+ing the depolarization is indicated at left. The direction and mag­
+nitude of the chemical (EK) and electrical driving force on K+, as 
+well as the net driving force, are given by arrows at the right 
+of each trace. (Up arrows = outward force; down arrows = 
+inward force.) Right: At first, the Na+ current becomes increas­
+ingly inward with greater depolarization due to the increase 
+in gNa. However, as the membrane potential approaches ENa 
+(+55 mV), the magnitude of the inward Na+ current begins to 
+decrease due to the decrease in inward driving force (Vm – ENa). 
+Eventually, INa goes to zero when the membrane potential 
+reaches ENa. At depolarizations positive to ENa, the sign of 
+(Vm – ENa) reverses and INa becomes outward.
+–50
+–30
+–10
++10
++35
+ENa +55
++75
+Vm
+Net Na+
+driving
+force
+Chemical
+driving
+force
+Electrical
+driving
+force
+Chemical
+driving
+force
+Electrical
+driving
+force
+Net K+
+driving
+force
+Na+ currents
+K+ currents
+is made more positive, thereby increasing the outward 
+K+ current.
+Voltage-Gated Sodium and Potassium Conductances 
+Are Calculated From Their Currents
+From the two preceding equations, Hodgkin and Huxley 
+were able to calculate gNa and gK by dividing measured 
+Na+ and K+ currents by the known Na+ and K+ electro­
+chemical driving forces. Their results provided direct 
+insight into how membrane voltage controls channel 
+opening because the values of gNa and gK reflect the num­
+ber of open Na+ and K+ channels (Box 10–2).
+Measurements of gNa and gK at various levels of 
+membrane potential reveal two functional similarities 
+and two differences between the Na+ and K+ channels. 
+Both types of channels open in response to depolariza­
+tion. Also, as the size of the depolarization increases, 
+the extent and rate of opening increase for both types 
+of channels. The Na+ and K+ channels differ, however, 
+in the rate at which they open and in their responses 
+to prolonged depolarization. At all levels of depolari­
+zation, the Na+ channels open more rapidly than K+ 
+channels (Figure 10–6). When the depolarization is 
+maintained for some time, the Na+ channels begin to 
+close, leading to a decrease of inward current. The pro­
+cess by which Na+ channels close during a prolonged 
+depolarization is termed inactivation.
+Thus, depolarization causes Na+ channels to switch 
+between three different states—resting, activated, or 
+inactivated—which represent three different confor­
+mations of the Na+ channel protein (see Figure 8–6). 

@@ -1,0 +1,15 @@
+{"schema_version":"1.0","unit_id":"ch05_s002","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":193,"line_end":193,"original":"由于许多揭示精细解剖结构的新方法","replacement":"由于出现了许多揭示精细解剖结构的新方法","category":"成分残缺","severity":"major","rationale":"“由于＋名词短语”后缺少谓语中心，介词结构悬空，全句没有交代“因何而扩展”；补出“出现了”使因果关系完整。","confidence":0.82,"basis":"汉语“由于”引导原因分句需有谓词性成分；本行原句“由于……新方法，……知识……正在迅速扩展”缺谓语。"},
+  {"id":"g002","line_start":198,"line_end":198,"original":"前向被定义为","replacement":"前馈被定义为","category":"术语翻译错误","severity":"major","rationale":"上一行已将 feedforward 译为“前馈”，本行改用“前向”，同一概念在同一段内出现两种译名，且“前向”在该语境不通行；改为“前馈”与上下文一致。","confidence":0.88,"basis":"197 行同段已使用“前馈”；中文神经科学文献 feedforward 通译“前馈”。"},
+  {"id":"g003","line_start":198,"line_end":198,"original":"更外围或主要区域","replacement":"更外周或初级区域","category":"术语翻译错误","severity":"minor","rationale":"原意为 more peripheral or primary areas；“primary”与前文“初级视觉皮层”同源，应作“初级”而非“主要”，“peripheral”在神经解剖中通译“外周”。","confidence":0.7,"basis":"同句括号内“初级视觉皮层”即 primary visual cortex，可作内部一致性依据。"},
+  {"id":"g004","line_start":209,"line_end":209,"original":"4 种基本的神经回路图案。","replacement":"4 种基本的神经回路模式。","category":"术语翻译错误","severity":"minor","rationale":"pattern 在此指连接的组织方式，“图案”多指装饰性图形，宜作“模式”；仅改 \\caption 文字，不涉及环境结构。","confidence":0.62,"basis":"本小节正文用“连接基序/模式”描述连接组织方式；style_rules 术语一致性要求。"},
+  {"id":"g005","line_start":211,"line_end":211,"original":"描述了少量的突触前神经元连接到大量的神经元","replacement":"描述了少量的突触前神经元连接到大量的突触后神经元","category":"成分残缺","severity":"minor","rationale":"发散连接的两端应为突触前与突触后神经元，原句后项只作“大量的神经元”，与前半“突触前神经元”不对称，语义不完整。","confidence":0.6,"basis":"同段 212、233 行均以“突触前/突触后神经元”成对表述。"},
+  {"id":"g006","line_start":212,"line_end":212,"original":"描述了连接到较小数量的大量突触前神经元。","replacement":"描述了大量突触前神经元连接到较小数量的突触后神经元。","category":"成分残缺","severity":"major","rationale":"原句“连接到较小数量的”悬空，缺连接对象（突触后神经元），且“大量突触前神经元”被误置于“较小数量”之后，句子不成立。","confidence":0.85,"basis":"汇聚连接定义为多个突触前神经元汇聚到少数突触后神经元；233 行“许多突触前神经元将输入发送到数量较少的突触后神经元”为同书内证。"},
+  {"id":"g007","line_start":213,"line_end":213,"original":"神经元之间的多个方向发生突触连接","replacement":"神经元之间在多个方向上发生突触连接","category":"语序不当","severity":"minor","rationale":"“多个方向”是方式状语，不能直接作“神经元之间”的定语式前置成分；改为“在多个方向上发生”，主谓状次序合汉语习惯。","confidence":0.75,"basis":"现代汉语状语应置于谓语前、由介词“在……上”引导。"},
+  {"id":"g008","line_start":221,"line_end":221,"original":"如果不通过抑制来检查","replacement":"如果不通过抑制加以制约","category":"搭配不当","severity":"minor","rationale":"此处 check 意为“制约、抑制”，译作“检查”与“突触兴奋”不搭配；改为“加以制约”。","confidence":0.7,"basis":"英文原文语义为 restrain/check by inhibition；汉语“检查兴奋”不成搭配。"},
+  {"id":"g009","line_start":223,"line_end":223,"original":"这种微调","replacement":"这种精细平衡","category":"指代不明","severity":"minor","rationale":"上文只提到“兴奋和抑制的接近平衡”，并未出现“微调”，指代对象缺失；改为“这种精细平衡”使指代明确。","confidence":0.6,"basis":"222 行“兴奋和抑制的接近平衡……可以增强……计算能力”为唯一可能指代对象。"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"仅审阅 190–237 行正文；figure 环境仅调整 209 行 \\caption 文字，未触及 \\includegraphics、\\label 等命令。199、212、231 行的阿拉伯数字“2”“4”符合体例，未作改动。"}

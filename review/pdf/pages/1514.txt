@@ -1,0 +1,105 @@
+Chapter 58 / Seizures and Epilepsy    1469
+ACh receptor, can also be caused by a mutation in the 
+α2-subunit. But not all family members who carry this 
+autosomal dominant mutation have epilepsy, indicat­
+ing that even in this form of monogenic epilepsy other 
+genes as well as nongenetic factors can influence the 
+phenotype. The GEFS+ syndrome (generalized epi­
+lepsy with febrile seizures plus) is a good example 
+of this heterogeneity. It is a childhood syndrome and 
+can involve different seizure types in different family 
+members. GEFS+ is seen in families with mutations in 
+the genes for one of three different Na+ channel subu­
+nits or one of two GABAA receptors. Family studies of 
+generalized onset epilepsy suggest that seizure types 
+may be heritable within families. These findings indi­
+cate that even monogenic epilepsies are likely modi­
+fied by other genes, environmental influences, and 
+even experience-dependent changes in synapses.
+Altered cortical development may be a common 
+cause of epilepsy. The increased resolution of MRI scans 
+has revealed an unexpectedly large number of cortical 
+malformations and localized areas of abnormal corti­
+cal folding in patients with epilepsy. Thus, mutations 
+that disturb the normal formation of the cortex or net­
+work wiring are candidate genes for epilepsy. This idea 
+is supported by the mapping of two X-linked corti­
+cal malformations with epileptic phenotypes: familial 
+periventricular heterotopia and familial subcortical 
+band heterotopia. The genes responsible for these two 
+disorders that encode filamin A and doublecortin, 
+respectively, are presumably important in neuronal 
+migration. Small focal cortical dysplasias can function 
+as seizure foci that give rise to partial and secondarily 
+generalized seizures, whereas more extensive cortical 
+malformations can cause a variety of seizure types and 
+usually are associated with other neurological problems.
+Another X-linked gene, aristaless related home­
+obox (ARX), is an example of a cell type–specific 
+transcription factor altering migration, because it 
+is expressed only in interneuron precursors. A par­
+ticularly instructive example is the association of 
+epilepsy with tuberous sclerosis complex (TSC), an 
+autosomal dominant genetic disorder that results 
+from the lack of the functional Tsc1-Tsc2 complex, 
+leading to hyperactivity of the mammalian target of 
+rapamycin (mTOR) complex 1 (mTORC1) signaling 
+pathway. Early clinical trials of mTOR inhibitors as 
+treatment for refractory epilepsy in these patients 
+have been promising. Such examples provide hope 
+for linking the underlying biology of epilepsy syn­
+dromes to clinically relevant treatments.
+The epilepsy genome is rapidly expanding, driven 
+by clinical exome sequencing and an appreciation of 
+the biological pathways leading to neural network 
+instability. Unfortunately, the vast majority of cases of 
+epilepsy cannot yet be explained by even the recent 
+surge in the identification of epilepsy genes. The iden­
+tification of large numbers of patients through online 
+registries may provide the population samples needed 
+to evaluate susceptibility genes that underlie complex 
+inheritance patterns.
+The Genesis of Acquired Epilepsies Is a 
+Maladaptive Response to Injury
+Epilepsy often develops following a discrete cortical 
+injury such as a penetrating head wound. This injury 
+serves as the nidus for a seizure focus, leading at some 
+later point to seizures. This has led to the idea that the 
+early insult triggers a set of progressive physiological or 
+anatomical changes that lead to chronic seizures. That 
+is, the characteristic “silent” interval (usually months 
+or years) between the insult and the onset of recurrent 
+seizures may reflect progressive maladaptive molecular 
+and cellular changes that might be amenable to thera­
+peutic manipulation. Although an attractive hypothesis, 
+a unified picture of this process has yet to emerge. The 
+most promising evidence has come from studies of tis­
+sue removed from patients undergoing temporal lobec­
+tomy and rodent models of limbic seizures.
+In one experimental model, hyperexcitability 
+is induced by repeated stimulation of limbic struc­
+tures, such as the amygdala or hippocampus. The 
+initial stimulus is followed by an electrical response 
+(the afterdischarge) that becomes more extensive and 
+prolonged with repeated stimuli until a generalized 
+seizure occurs. This process, called kindling, can be 
+induced by electrical or chemical stimuli. Many inves­
+tigators believe that kindling may contribute to the 
+development of epilepsy in humans.
+Kindling is thought to involve synaptic changes 
+in the hippocampal formation that resemble those 
+important in learning and memory (Chapters 53 
+and 54). These include short-term changes in excitabil­
+ity and persistent morphological changes, including 
+generation of adult-born neurons, axonal sprouting, 
+and synaptic reorganization. Rearrangements of synaptic 
+connections have been observed in the dentate gyrus 
+of patients with long-standing temporal lobe seizures 
+as well as following kindling in experimental ani­
+mals. In addition to axonal sprouting (Figure 58–16), 
+changes include alterations in dendritic structure, 
+control of transmitter release, and novel expression 
+and alterations in subunit stoichiometry of ion chan­
+nels and pumps.
+The long-term changes that lead to epilepsy 
+also are likely to involve specific patterns of gene 

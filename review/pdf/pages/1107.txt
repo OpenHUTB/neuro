@@ -1,0 +1,104 @@
+1062    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+Using these data as support, some influential 
+modern theories build on William James’s original 
+hypothesis and propose that the feeling of all emotions 
+is grounded in the brain’s representation of bodily 
+homeostasis. As in the case of the amygdala’s role in 
+both positive and negative emotions, the insula’s role 
+in processing both interoceptive and emotional infor­
+mation is still compatible with the possibility that these 
+processes are distinct. That is, different populations of 
+neurons within these structures may be involved in 
+processing different emotions. Therefore, fMRI may 
+not provide the level of resolution needed to elucidate 
+distinct yet anatomically intermingled neuronal popu­
+lations, and cellular techniques in animal models may 
+be required.
+Although most neuroscience research thus far has 
+focused on negatively valenced emotions, the neural 
+circuitry for positively valenced emotions is being elu­
+cidated in studies in both humans and animals. These 
+studies consistently implicate the medial prefrontal 
+cortex in computing the subjective value of rewards, as 
+well as the nucleus accumbens and other nuclei of the 
+basal ganglia in processing the hedonic component (or 
+pleasure) of positive emotions. A growing number of 
+functional imaging studies in humans—especially in 
+the fields of neuroeconomics and social neuroscience—
+links the role of these structures in emotion processing 
+to their role in value-based decision making and social 
+behavior.
+Highlights
+1.	 In the overall physiology of regulating the body 
+and behavior of organisms, emotion states carry 
+out functions intermediate to those of the simpler 
+processes of reflexes and homeostatic regulation, 
+on the one hand, and those of cognitive processes 
+and deliberate behavior on the other. Emotions 
+are more flexible, context-dependent, and con­
+trolled than are simple reflexes, but less flexible, 
+context-dependent, and controlled than deliberate 
+behavior. Emotions evolved to produce behavior 
+in response to recurring environmental and inter­
+nal challenges that are too varied for reflexes, but 
+sufficiently stereotyped that they do not require 
+the full flexibility of cognition.
+2.	 Emotion states need to be carefully distinguished 
+from the conscious experience of emotion (feel­
+ings) and also from the concepts and words that 
+we have in everyday language to describe emo­
+tions. For example, a hissing cat’s behavior is 
+caused by an emotion state, but whether the cat 
+consciously feels afraid is unclear. The cat prob­
+ably has no concept, and certainly no words, with 
+which to think about the emotion. Human sub­
+jects who recognize fear while observing a facial 
+expression are attributing fear to another person 
+and are thinking about a particular emotion, but 
+are not themselves necessarily in a state of fear or 
+experiencing fear. It is a major challenge in design­
+ing experiments, especially in humans, to inde­
+pendently control and manipulate these different 
+components of emotion.
+3.	 Emotions coordinate integrated changes in 
+many organismal parameters, including effects 
+on somatic behavior, autonomic and endocrine 
+responses, and cognition. We do not yet under­
+stand how this coordination arises, although it 
+is probably achieved through a combination of 
+hierarchical control (through brain regions that 
+function as “command centers” of sorts) and dis­
+tributed dynamics. Understanding how this is 
+accomplished in biological organisms will also 
+inform how we might engineer robots that exhibit 
+emotional behaviors in the future.
+4.	 Different specific emotions can be thought of cat­
+egorically (eg, happiness, fear, anger) or dimen­
+sionally (in terms of arousal and valence or other 
+dimensional frameworks). It is likely that many of 
+the categories for which we have words in a par­
+ticular language (like the examples just given) will 
+need to be revised once we have a more scientific 
+understanding. New analytic methods applied 
+to data acquired using fMRI, including methods 
+that take into account the spatial and temporal 
+patterns of brain activity and utilize powerful 
+machine-learning algorithms, may provide new 
+insights into how the brain mediates a broad 
+range of emotions.
+5.	 In humans, emotions can be regulated by sev­
+eral mechanisms. Thus, we have some control 
+over how we feel and some control over how we 
+express emotional behaviors, for instance, through 
+facial expressions. Nonhuman animals do not 
+have this same level of control, and so their emo­
+tional behaviors will generally be honest signals of 
+their emotion state, whereas humans often engage 
+in strategic deception.
+6.	 Fear is probably the emotion whose neurobiology 
+is best understood. It depends on the amygdala, 
+in both animals and humans. However, some data 
+suggest that certain types of fear, such as the panic 
+of suffocating induced by inhaling carbon dioxide, 
+are independent of the amygdala. Indeed, we now 
+know that the amygdala is part of a distributed 

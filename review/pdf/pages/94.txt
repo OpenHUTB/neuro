@@ -1,0 +1,105 @@
+Chapter 2 / Genes and Behavior    49
+problems than the general population and often have 
+serious impairments in adaptive functioning. How­
+ever, many autistic individuals are not as profoundly 
+affected and lead highly successful lives.
+Autism has a very strong heritable component (see 
+Figure 2–1A), which is likely to account for its being 
+among the first genetically complex neuropsychiatric 
+syndromes to yield to modern gene discovery tools 
+and methods. Autism spectrum disorder has broader 
+significance because it provides insight into behaviors 
+that are quintessentially human: language, complex 
+intelligence, and interpersonal interactions. Impor­
+tantly, the fact that the defects in social communication 
+seen in autism spectrum disorders can coexist with 
+normal intelligence and typical functioning in other 
+domains suggests that the brain is to some degree 
+modular with distinct cognitive functions that can 
+vary independently.
+While syndromic forms of autism spectrum disor­
+der account for a small fraction of all cases, the first 
+findings in more common so-called “idiopathic” or 
+“nonsyndromic” forms of the disorder also demon­
+strated a role for rare mutations carrying large bio­
+logical effects. For example, in 2003, the sequencing of 
+genes within a region on the X chromosome deleted in 
+a very small number of females with autistic features 
+led to the discovery of rare, loss-of-function mutations 
+in the gene neuroligin 4X (NLGN4X), a gene encoding a 
+synaptic adhesion molecule in excitatory neurons and 
+found in several affected male family members. Soon 
+thereafter, a linkage analysis of a large pedigree with 
+intellectual disability and autism spectrum disorder 
+showed that affected family members all carried a loss-
+of-function NLGN4X mutation.
+De novo submicroscopic deletions and duplica­
+tions in chromosomal structure may dramatically 
+increase an individual’s risk for autism spectrum 
+disorder. These copy number variations (CNVs) 
+cluster in specific regions of the genome, identifying 
+specific risk intervals. The earliest reports using this 
+approach showed that the de novo CNVs at chromo­
+some 16p11.2, although present in only about 0.5% to 
+1% of affected individuals, carried substantial (greater 
+than 10-fold) risk of autism spectrum disorder. Subse­
+quent studies have now identified a dozen or more de 
+novo CNVs that carry risk, including at chromosomes 
+16p11.2, 1q21, 15q11-13, and 3q29; deletions at 22q11, 
+22q13 (deleting the gene SHANK3), and 2p16 (deleting 
+the gene NXRN1); and de novo duplications of 7q11.23 
+(the Williams syndrome region).
+Interestingly, although these CNVs carry large 
+risks for autism spectrum disorder, studies of other 
+psychiatric disorders, including schizophrenia and 
+bipolar disorder, have found that many of the same 
+regions increase the risk for these conditions as well. 
+Moreover, studies of individuals ascertained by gen­
+otype (eg, 16p11.2 deletions and duplications) have 
+found a wide variety of associated behavioral pheno­
+types, ranging from specific language impairment to 
+intellectual disability to schizophrenia. This “one-to-
+many” phenomenon presents important challenges to 
+illuminating specific pathophysiological mechanisms 
+in psychiatric illness and to conceptualizing the steps 
+from gene discovery to therapies.
+The widespread and replicable findings that de 
+novo rare CNVs increase the risk for autism spectrum 
+disorder and other developmental disorders imme­
+diately raised the question of whether rare de novo 
+mutations in single genes might carry similar risks. 
+Indeed, the development of technology for low-cost, 
+high-throughput DNA sequencing, initially focused on 
+the coding portion of the genome, led to the identifica­
+tion of an excess of de novo mutations deemed likely 
+to disrupt gene function (LGD mutations) in affected 
+individuals. The repeated occurrence of these muta­
+tions in close proximity among unrelated individuals 
+has now been exploited as a means to identify specific 
+risk genes for autism spectrum disorders.
+Large-scale studies of de novo mutations in autism 
+spectrum disorders have now identified more than 
+100 associated genes, with about 45 of these reaching 
+the highest confidence level of statistical significance. 
+These genes have a wide range of known functions, 
+but analyses reveal a statistically significant overrepre­
+sentation of genes involved in synaptic formation and 
+function, and in regulation of transcription. Moreover, 
+there are a greater than expected number of risk genes 
+that encode RNAs that are targets of fragile X mental 
+retardation protein and/or proteins that are active in 
+early brain development.
+Identification of Genes for Schizophrenia 
+Highlights the Interplay of Rare and 
+Common Risk Variants
+Schizophrenia affects about 1% of all young adults, 
+causing a pattern of thought disorders and emotional 
+withdrawal that profoundly impairs life. It is strongly 
+heritable (see Figure 2–1B) and also has a strong envi­
+ronmental component that is associated with stress on 
+a developing fetus. Children born just after the Dutch 
+Hunger Winter famine of World War II had a greatly 
+increased risk of schizophrenia many years later, and 
+children whose mothers were infected with the rubella 
+virus during pregnancy in the 1960s pandemic were 
+also at considerably increased risk.

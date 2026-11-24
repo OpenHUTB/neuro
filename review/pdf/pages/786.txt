@@ -1,0 +1,108 @@
+Chapter 31 / The Motor Unit and Muscle Action    741
+Figure 31–3  Most human motor units produce low forces 
+and have intermediate contraction times. (Reproduced, with 
+permission, from Van Cutsem et al. 1997. © Canadian Science 
+Publishing.)
+A. Distribution of twitch torques for 528 motor units in the tibi­
+alis anterior muscle obtained from 10 subjects.
+B. Distribution of twitch contraction times for 528 motor units 
+in the tibialis anterior muscle.
+more fatigable. The order in which motor units are 
+recruited during a voluntary contraction begins with 
+the slow-contracting, low-force units and proceeds up 
+to the fast-contracting, high-force units. As observed 
+by Jacques Duchateau and colleagues, most motor 
+units in humans produce low forces and have interme­
+diate contraction times (Figure 31–3).
+The range of contractile properties exhibited by 
+motor units is partly attributable to differences in the 
+structural specializations and metabolic properties of 
+muscle fibers. One commonly used scheme to charac­
+terize muscle fibers is based on their reactivity to his­
+tochemical assays for the enzyme myosin adenosine 
+triphosphatase (ATPase), which is used as an index 
+Motor unit count (%)
+A  Twitch torques
+B  Twitch contraction times
+Motor unit count (%)
+Time to peak (ms)
+Twitch torque (mN•m)
+0
+0
+5
+10
+15
+20
+25
+30
+20
+40
+60
+80
+100
+120
+140
+160
+180
+20
+0
+5
+10
+15
+20
+40
+60
+80
+100
+of contractile speed. Histochemical stains for myosin 
+ATPase can identify two types of muscle fibers: type I 
+(low levels of myosin ATPase) and type II (high lev­
+els of myosin ATPase). Slow-contracting motor units 
+contain type I muscle fibers, and fast-contracting 
+units include type II fibers. The type II fibers can be 
+further classified as being less fatigable (type IIa) or 
+more fatigable (type IIb, IIx, or IId), due to the associa­
+tion between myosin ATPase content and the relative 
+abundance of oxidative enzymes. Another commonly 
+used scheme distinguishes muscle fibers on the basis 
+of genetically defined isoforms of the myosin heavy 
+chain (MHC). Muscle fibers in slow-contracting motor 
+units express MHC-I, those in the less fatigable fast-
+contracting units express MHC-IIA, and those in the 
+more fatigable fast-contracting units express MHC-IIX.
+In actuality, the contractile properties of single 
+muscle fibers are less distinct than the two classifica­
+tion schemes suggest (Figure 31–4). In addition to the 
+variability in the contractile properties of each type of 
+muscle fiber (MHC-I, -IIA, or -IIX), some muscle fibers 
+co-express more than one MHC isoform. Such hybrid 
+muscle fibers exhibit contractile properties that are 
+intermediate between the muscle fibers that compose a 
+Figure 31–4  The contractile properties of muscle fiber types 
+are distributed continuously. Peak power produced by seg­
+ments of single muscle fibers from the vastus lateralis muscle 
+with different types of myosin heavy chain (MHC) isoforms. 
+Two types of hybrid fibers (I-IIA and IIA-IIX) contain isoforms of 
+both types of MHCs. Power is calculated as the product of peak 
+tetanic force (Po) and maximal shortening velocity (segment 
+length per second [L/s]). (Adapted, with permission, from 
+Bottinelli et al. 1996. Copyright © 1996 The Physiological Society.)
+Number of ﬁbers
+Myosin heavy chain
+Power (Po ∙ L/s)
+0
+IIX
+IIA–IIX
+IIA
+I–IIA
+I
+0
+2
+4
+6
+8
+0.01
+0.02
+0.03
+0.04
+0.05 

@@ -1,0 +1,86 @@
+576    Part IV / Perception
+The relationship between vision and memory can be 
+studied by combining a neuropsychological approach 
+with single-cell electrophysiological methods.
+One behavioral paradigm used to study memory is 
+the delayed-response task. A subject is required to make a 
+specific response based on information remembered dur­
+ing a brief delay. In one form of this task, known as delayed 
+match-to-sample, the subject must indicate whether a visual 
+stimulus is the same or different from a previously viewed 
+cue stimulus (sample) (Figure 24–10A).
+When used in conjunction with single-cell record­
+ing, this task allows the experimenter to isolate three 
+key components of a neuronal response: (1) the sensory 
+component, the response elicited by the cue stimulus; 
+(2) the short-term or working-memory component, the 
+response that occurs during the delay between the cue 
+and the match; and (3) the recognition-memory or famil­
+iarity component, the difference between the response 
+elicited by the match stimulus and the earlier response 
+to the cue stimulus.
+A second behavioral paradigm, the visual paired-
+association task, has been used in conjunction with 
+electrophysiology to explore the cellular mechanisms 
+underlying the long-term storage and recall of asso­
+ciations. This task differs from the delayed match-to-
+sample task in that the match and cue are two different 
+stimuli (Figure 24–10B).
+The sample stimulus might consist of the letter A 
+and the match stimulus the letter B. Through repeated 
+temporal pairing and conditional reinforcement, sub­
+jects learn that A and B are predictive of one another: 
+They are associated.
+Box 24–1  Investigating Interactions Between Vision and Working Memory
+Figure 24–10A  Delayed match-to-sample task. In this 
+paradigm, a trial begins with the appearance of a 
+fixation spot that directs the subject’s attention and 
+gaze to the center of the computer screen. A cue stimu­
+lus (the “sample”) then appears briefly, typically for 
+500 ms, followed by a delay in which the display is 
+blank. The delay can be varied to fit the experimental 
+goals. Following the delay, the choice display appears, 
+which contains several images, one of which is the cue 
+(the “match”). The subject must respond by choosing 
+the cue stimulus, typically either by pressing a but­
+ton or by a saccade to the stimulus. In the task illus­
+trated here, all of the test images appear at once (a 
+simultaneous match-to-sample task). They can also be 
+presented sequentially (a sequential match-to-sample 
+task). Although the trial’s duration may be longer for the 
+sequential task, this paradigm can be advantageous for 
+electrophysiological studies by limiting the visual stimuli 
+present at any time.
+Figure 24–10B  The paired-association task.  This para­
+digm resembles the match-to-sample paradigm except 
+that the cue and match are different stimuli. In the illus­
+trated example, the basketball is the cue stimulus and the 
+airplane is the experimenter-designated match stimulus. 
+Because these stimuli have no inherent association, the 
+subject must discover the designated association through 
+trial-and-error learning. The task is thus to establish an 
+association between nonidentical stimuli. The paired-
+association task can also incorporate a delay between 
+presentation of the sample and test stimuli, and it can be 
+used in both simultaneous (shown) and sequential forms.
+Time
+Fixation
+A
+Cue
+Choice
+Reinforcement
+Delay
+Response
++
++
++
++
+Time
+Fixation
+Cue
+Choice
+Reinforcement
+Response
++
++
+B

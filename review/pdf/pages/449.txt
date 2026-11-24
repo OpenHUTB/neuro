@@ -1,0 +1,105 @@
+404    Part IV / Perception
+Direct, volitional control of the sensory information 
+that reaches consciousness can be readily demon­
+strated by suddenly directing your attention to a body 
+part, such as the fingers of your left hand, to which you 
+were initially oblivious as you were attending to this 
+text. Sensations from the fingers flood consciousness 
+until attention is redirected to the text. Neural record­
+ings in somatosensory and visual cortex confirm that 
+neurons change their sensitivity, as reflected in their 
+firing rates, much more so than their selectivity for 
+particular stimuli. At a more abstract level, for exam­
+ple, we can switch our attention from the subject mat­
+ter of a painting to the artist’s technique.
+Each primary sensory area of cortex has exten­
+sive projections back to its principal afferent relay 
+nucleus in the thalamus. In fact, the number of feed­
+back axons exceeds the number of afferent axons 
+from the thalamus to the cortex. These projections 
+have an important function that is not yet clear. One 
+possibility is that they modulate the activity of cer­
+tain neurons when attention and vigilance change or 
+during motor tasks.
+Centers in the brain are also able to modulate the 
+responsiveness of sensory receptors. For example, 
+neurons in the motor cortex can alter the sensitivity of 
+sensory receptors in skeletal muscle that signal muscle 
+length. Activation of gamma motor neurons by cor­
+ticospinal pathways enhances the sensory responses 
+of muscle spindle afferents to stretch. Neurons in the 
+brain stem can directly modulate the frequency sen­
+sitivity of hair cells in the cochlea. Thus, information 
+about a stimulus sent from peripheral sensory neurons 
+to the brain is conditioned by the entire organism.
+Top-Down Learning Mechanisms Influence 
+Sensory Processing
+What we perceive is always some combination of the 
+sensory stimulus itself and the memories it both evokes 
+and builds upon. The relationship between perception 
+and memory was originally developed by empiricists, 
+particularly the associationist philosophers James 
+and John Stuart Mill. Their idea was that sensory 
+and perceptual experiences that occur together or in 
+close succession, particularly those that do so repeat­
+edly, become associated so that thereafter the one trig­
+gers the other. Association is a powerful mechanism, 
+and much of learning consists of forging associations 
+through repetition.
+Contemporary neuroscientists using multineu­
+ronal recordings discovered that sensory events evoke 
+sequences of neuronal activation. These patterns of neu­
+ral activity are believed to trigger memories of previous 
+experiences of such stimulation patterns. For example, 
+as we hear a work of music over and over again, the 
+circuits of our auditory system are modified by the 
+experience, and we learn to anticipate what comes next, 
+completing the phrase before it occurs. Familiarity with 
+the phrasing and harmonies used by a composer allows 
+us to distinguish the operas of Verdi from those of 
+Mozart, and the symphonies of Bruckner from those of 
+Brahms. Likewise, when we drive to an unknown des­
+tination, our visual system is initially overwhelmed by 
+new landmarks, as we assess which are important and 
+which are not. With repeated trips, the journey becomes 
+second nature and seems to take less time.
+Percepts are uniquely subjective. When we look at 
+a work of art, we superimpose our personal experience 
+on the view; what we see is not just the image projected 
+on the retina, but its contextual meaning to us as indi­
+viduals. For example, when we view a historic photo­
+graph of important events in our lives, or persons we 
+admired or detested, we recall not only the event in the 
+image but also the words spoken and our emotional 
+reactions in the past. The emotional response is muted 
+or absent if we did not experience a direct connection 
+to the event or person illustrated.
+How can a network of neurons “recognize” a spe­
+cific pattern of inputs from a population of presynaptic 
+neurons? One potential mechanism is called template 
+matching. Each neuron in the target population has a 
+pattern of excitatory and inhibitory presynaptic con­
+nections. If the pattern of arriving action potentials 
+fits the postsynaptic neuron’s pattern of synaptic con­
+nections even approximately—activating many of its 
+excitatory synapses but mostly avoiding activating 
+its inhibitory synapses—the target neuron fires. The 
+codes may also be combinatorial: the overall activity 
+of a region remains the same with different stimuli, but 
+the specific subset of neurons that are active when a 
+particular input is presented constitute a “tag” specify­
+ing that input.
+Charles F. Stevens has identified these in very dif­
+ferent sensory systems and noted that such maximum 
+entropy codes are highly efficient, able to represent 
+many different stimuli for a set number of neurons. 
+Refining our understanding of efficient coding, the 
+Carandini and Harris labs have recently shown that 
+the neural code in mouse visual cortex is indeed effi­
+cient and preserves fine detail, but in a manner that 
+retains the ability to generalize by responding similarly 
+to closely related visual stimuli. Such computational or 
+algorithmic views have great promise for our under­
+standing of sensory systems. Artificial neural networks, 
+simulated using computers, can be trained on images 
+and taught to “see.” Daniel L. Yamins and James J. 

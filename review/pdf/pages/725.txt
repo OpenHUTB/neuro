@@ -1,0 +1,112 @@
+680    Part IV / Perception
+Selected Reading
+Bendor DA, Wang X. 2005. The neuronal representation of 
+pitch in primate auditory cortex. Nature 436:1161–1165.
+Chase SM, Young ED. 2006. Spike-timing codes enhance 
+the representation of multiple simultaneous sound-
+localization cues in the inferior colliculus. J Neurosci 
+26:3889–3898.
+Eliades SJ, Wang X. 2008. Neural substrates of vocalization 
+feedback monitoring in primate auditory cortex. Nature 
+453:1102–1106.
+Gao E, Suga N. 2000. Experience-dependent plasticity in 
+the auditory cortex and the inferior colliculus of bats: 
+role of the corticofugal system. Proc Natl Acad Sci U S A 
+97:8081–8086.
+Hofman PM, Van Riswick JG, Van Opstal AJ. 1998. Relearn­
+ing sound localization with new ears. Nat Neurosci 
+1:417–421.
+Joris PX, Smith PH, Yin TC. 1998. Coincidence detection 
+in the auditory system: 50 years after Jeffress. Neuron 
+21:1235–1238.
+Joris PX, Yin TCT. 2007. A matter of time: internal delays in 
+binaural processing. Trends Neurosci 30:70–78.
+Oertel D, Young ED. 2004. What’s a cerebellar circuit doing in 
+the auditory system? Trends Neurosci 27:104–110.
+Schneider DM, Mooney R. 2018. How movement modulates 
+hearing. Annu Rev Neurosci 41:553–572.
+Schreiner CE, Read HL, Sutter ML. 2000. Modular organiza­
+tion of frequency integration in primary auditory cortex. 
+Annu Rev Neurosci 23:501–529.
+Suga N. 1990. Cortical computational maps for auditory 
+imaging. Neural Netw 3:3–21.
+Wang X. 2018. Cortical coding of auditory features. Annu 
+Rev Neurosci 41:527–552.
+Zhang LI, Bao S, Merzenich MM. 2001. Persistent and spe­
+cific influences of early acoustic environments on primary 
+auditory cortex. Nat Neurosci 4:1123–1130.
+References
+Bartlett EL, Wang X. 2007. Neural representations of 
+temporally-modulated signals in the auditory thalamus 
+of awake primates. J Neurophysiol 97:1005–1017.
+Bendor DA, Wang X. 2006. Cortical representations of pitch in 
+monkeys and humans. Curr Opin Neurobiol 16:391–399.
+Brodal A. 1981. Neurological Anatomy in Relation to Clinical 
+Medicine. New York: Oxford Univ. Press.
+Cajal SR. 1909. Histologie du Systeme Nerveux de l’Homme et des 
+Vertebres. Paris: A. Maloine.
+Cariani PA, Delgutte B. 1996. Neural correlates of the pitch of 
+complex tones. I. Pitch and pitch salience. J Neurophysiol 
+76:1698–1716.
+Cohen YE, Knudsen EI. 1999. Maps versus clusters: differ­
+ent representations of auditory space in the midbrain and 
+forebrain. Trends Neurosci 22:128–135.
+Crapse TB, Sommer MA. 2008. Corollary discharge circuits in 
+the primate brain. Curr Opin Neurobiol 18:552–557.
+Darrow KN, Maison SF, Liberman MC. 2006. Cochlear effer­
+ent feedback balances interaural sensitivity. Nat Neurosci 
+9:1474–1476.
+Eliades SJ, Wang X. 2003. Sensory-motor interaction in the 
+primate auditory cortex during self-initiated vocaliza­
+tions. J Neurophysiol 89:2194–2207.
+Feng L, Wang X. 2017. Harmonic template neurons in pri­
+mate auditory cortex underlying complex sound process­
+ing. Proc Natl Acad Sci U S A 114:E840–E848.
+Gao L, Kostlan K, Wang Y, Wang X. 2016. Distinct subthresh­
+old mechanisms underlying rate-coding principles in pri­
+mate auditory cortex. Neuron 91:905–919.
+Geisler CD. 1998. From Sound to Synapse, Physiology of the 
+Mammalian Ear. New York: Oxford Univ. Press.
+Houde JF, Chang EF 2015. The cortical computations under­
+lying feedback control in vocal production. Curr Opin 
+Neurobiol 33:174–181.
+Hubel DH, Henson CO, Rupert A, Galambos R. 1959. Atten­
+tion units in the auditory cortex. Science 129:1279–1280.
+Jeffress LA. 1948. A place theory of sound localization. 
+J Comp Physiol Psychol 41:35–39.
+Kanold PO, Young ED. 2001. Proprioceptive information 
+from the pinna provides somatosensory input to cat dor­
+sal cochlear nucleus. J Neurosci 21:7848–7858.
+King AJ. 1999. Sensory experience and the formation of a 
+computational map of auditory space in the brain. BioEssays 
+21:900–911.
+King AJ, Bajo VM, Bizley JK, et al. 2007. Physiological and 
+behavioral studies of spatial coding in the auditory cor­
+tex. Hear Res 229:106–115. 
+Liberman MC. 1978. Auditory-nerve response from cats 
+raised in a low-noise chamber. J Acoust Soc Am 63:442–455.
+Lu T, Liang L, Wang X. 2001. Temporal and rate represen­
+tations of time-varying signals in the auditory cortex of 
+awake primates. Nature Neurosci 4:1131–1138.
+Merzenich MM, Knight PL, Roth GL. 1975. Representation of 
+cochlea within primary auditory cortex in the cat. J Neu­
+rophysiol 38:231–249.
+Mesgarani N, Cheung C, Johnson K, Chang EF. 2014. Pho­
+netic feature encoding in human superior temporal gyrus. 
+Science 343:1006–1010. 
+Middlebrooks JC. 2005. Auditory cortex cheers the overture 
+and listens through the finale. Nature Neurosci 8:851–852.
+Musicant AD, Chan JCK, Hind JE. 1990. Direction-dependent 
+spectral properties of cat external ear: new data and cross-
+species comparisons. J Acoust Soc Am 87:757–781.
+Oertel D, Bal R, Gardner SM, Smith PH, Joris PX. 2000. Detec­
+tion of synchrony in the activity of auditory nerve fibers 
+by octopus cells of the mammalian cochlear nucleus. Proc 
+Nat Acad Sci U S A 97:11773–11779.
+Palmer AR, King AJ. 1982. The representation of auditory 
+space in the mammalian superior colliculus. Nature 
+299:248–249.
+Penagos H, Melcher JR, Oxenham AJ. 2004. A neural repre­
+sentation of pitch salience in nonprimary human auditory 
+cortex revealed with functional magnetic resonance imag­
+ing. J Neurosci 24:6810–6815.

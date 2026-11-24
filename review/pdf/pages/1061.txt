@@ -1,0 +1,100 @@
+1016    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+Figure 41–3  Distinct cell types in peripheral 
+autonomic pathways selectively control target 
+cells with different phenotypes. Autonomic 
+motor neurons lie outside the central nervous 
+system in ganglia controlled by preganglionic 
+neurons in the spinal cord and brain stem. These 
+downstream neurons within parasympathetic and 
+sympathetic ganglia regulate three types of effec­
+tor cells: smooth muscle, gland cells, and cardiac 
+muscle. Additionally, downstream neurons found 
+only in sympathetic ganglia selectively control 
+brown adipocytes and immune cells in lymphoid 
+tissue. This figure illustrates the three basic cell 
+types—preganglionic neurons, downstream gangli­
+onic neurons, and different target effector cells—
+that control function.
+Langley also distinguished the autonomic and somatic 
+motor systems and in so doing, created much of our 
+current nomenclature.
+The autonomic system is divided into three divi­
+sions: sympathetic, parasympathetic, and enteric. All 
+neurons in sympathetic and parasympathetic gan­
+glia are controlled by preganglionic neurons whose cell 
+bodies are located in the spinal cord and brain stem. 
+The preganglionic neurons synthesize and release 
+the neurotransmitter acetylcholine (ACh), which acts 
+on nicotinic ACh receptors on postganglionic neurons, 
+producing fast excitatory postsynaptic potentials and 
+initiating action potentials that propagate to synapses 
+with effector cells in end organs (Figure 41–3). The sym­
+pathetic and parasympathetic systems are differenti­
+ated by five criteria:
+1.	 The segmental organization of their preganglionic 
+neurons in the spinal cord and brain stem
+2.	 The peripheral locations of their ganglia
+3.	 The types and locations of end organs they innervate
+4.	 The effects they produce on end organs
+5.	 The neurotransmitters employed by their post­
+ganglionic neurons
+Preganglionic Neurons Are Localized in Three 
+Regions Along the Brain Stem and Spinal Cord
+The parasympathetic pathways arise from a cranial 
+nerve zone in the brain stem and a second zone in 
+sacral segments of the spinal cord (Figure 41–4). These 
+parasympathetic zones surround a sympathetic zone 
+that extends continuously in thoracic and lumbar seg­
+ments of the cord.
+Smooth 
+muscle
+cell
+Gland 
+cell
+Cardiac 
+muscle
+cell
+Brown
+adipocytes
+Brain stem and 
+spinal cord
+Preganglionic
+neurons
+Postganglionic
+neurons
+Sympathetic and
+parasympathetic
+ganglia
+Effector cells
+The cranial parasympathetic pathways arise from 
+preganglionic neurons in the general visceral motor 
+nuclei of four cranial nerves: the oculomotor (N. III) in 
+the midbrain and the facial (N. VII), glossopharyngeal 
+(N. IX), and vagus (N. X) in the medulla. The cranial 
+parasympathetic nuclei are described in Chapter 40 
+together with the mixed cranial nerves (eg, the facial, 
+glossopharyngeal, and vagus). The spinal parasympa­
+thetic pathway originates in preganglionic neurons in 
+sacral segments S2–S4. Their cell bodies are located in 
+intermediate regions of the gray matter, and their axons 
+project in peripheral nerves through the ventral roots.
+The sympathetic preganglionic cell column extends 
+between the cervical and lumbosacral enlargements of 
+the spinal cord, corresponding to the first thoracic seg­
+ment and third lumbar segment (Figure 41–4). Most of 
+the cell bodies of sympathetic preganglionic neurons 
+are located in the intermediolateral cell column; others are 
+found in the central autonomic area surrounding the 
+central canal and in a band connecting the central area 
+with the intermediolateral cell column. The axons of 
+preganglionic sympathetic neurons project from the 
+spinal cord through the nearest ventral root and then 
+run with small connecting nerves known as rami com­
+municantes before terminating on postganglionic cells 
+in the paravertebral sympathetic chain (Figure 41–5).
+Sympathetic Ganglia Project to Many Targets 
+Throughout the Body
+The sympathetic motor system regulates systemic 
+physiological parameters such as blood pressure and 
+body temperature by influencing target cells within vir­
+tually every tissue throughout the body (Figure 41–4). 

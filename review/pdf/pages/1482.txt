@@ -1,0 +1,100 @@
+Chapter 57 / Diseases of the Peripheral Nerve and Motor Unit    1437
+and Lambert-Eaton syndrome are ameliorated by 
+administration of calcium gluconate or guanidine, 
+agents that promote the release of ACh. These drugs are 
+less effective than immunosuppressive treatments for 
+long-term control of Lambert-Eaton syndrome, which is 
+chronic. Botulism, on the other hand, is transient, and if 
+the patient is kept alive during the acute phase by treat­
+ing symptoms, the disorder disappears in weeks as the 
+infection is controlled and botulinum is inactivated.
+Diseases of Skeletal Muscle Can Be Inherited 
+or Acquired
+The weakness seen in any myopathy is usually attrib­
+uted to degeneration of muscle fibers. At first, the miss­
+ing fibers are replaced by regeneration of new fibers. 
+Ultimately, however, renewal cannot keep pace and 
+fibers are progressively lost. This leads to the appear­
+ance of compound motor unit potentials of brief dura­
+tion and reduced amplitude. The decreased number of 
+functioning muscle fibers then accounts for the dimin­
+ished strength, whether the skeletal muscle disease is 
+inherited or acquired.
+Dermatomyositis Exemplifies Acquired Myopathy
+The prototype of an acquired myopathy is dermatomy­
+ositis, defined by two clinical features: rash and myo­
+pathy. The rash has a predilection for the face, chest, 
+and extensor surfaces of joints, including the fingers. 
+The myopathic weakness primarily affects proximal 
+limb muscles. The rash and weakness usually appear 
+simultaneously and become worse in a matter of 
+weeks. The weakness may be mild or life-threatening.
+This disorder affects children or adults. About 10% 
+of adult patients have malignant tumors. Although 
+the pathogenesis is not known, dermatomyositis is 
+thought to be an autoimmune disorder of small intra­
+muscular blood vessels.
+Muscular Dystrophies Are the Most Common 
+Inherited Myopathies
+The best-known inherited muscle diseases are the 
+muscular dystrophies; several major types are distin­
+guished by clinical and genetic patterns (Table 57–4). 
+Some types are characterized by weakness alone 
+(Duchenne, facioscapulohumeral, and limb-girdle 
+dystrophies); others (eg, the myotonic muscular dys­
+trophies) have additional clinical features. Most are 
+recessively inherited and begin in early childhood 
+(Duchenne, Becker, and limb-girdle dystrophy); less 
+frequently, the dystrophies are dominantly inherited 
+(facioscapulohumeral or myotonic dystrophy). The 
+cardinal trait of limb-girdle dystrophies is slowly pro­
+gressive proximal weakness; in the myotonic muscular 
+dystrophies, progressive weakness is accompanied by 
+severe muscle stiffness.
+Duchenne muscular dystrophy affects only males 
+because it is transmitted as an X-linked recessive trait. 
+It starts in early childhood and progresses relatively 
+rapidly, so that patients are in wheelchairs by age 12 
+and usually die in their third decade. This dystrophy 
+is caused by mutations that severely reduce levels of 
+dystrophin, a skeletal muscle protein that apparently 
+confers tensile strength to the muscle cell. In a related 
+inherited muscle disorder, Becker muscular dystrophy, 
+dystrophin is present but is either abnormal in size or 
+reduced in quantity. Becker dystrophy is thus typi­
+cally much milder, although there is considerable clini­
+cal variability according to how much dystrophin is 
+retained; individuals with Becker dystrophy typically 
+are able to walk well into adulthood, albeit with weak­
+ness of the proximal leg and arm muscles.
+Dystrophin is encoded by the DMD gene, the sec­
+ond largest human gene, spanning about 2.5 million 
+base pairs, or 1% of the X chromosome and 0.1% of 
+the total human genome (Figure 57–10A). It contains at 
+least 79 exons that encode a 14-kb mRNA. The inferred 
+amino acid sequence of the dystrophin protein sug­
+gests a rod-like structure and a molecular weight of 
+427,000, with domains similar to those of two cytoskel­
+etal proteins, alpha-actinin and spectrin. Dystrophin 
+is localized to the inner surface of the plasma mem­
+brane. The amino terminus of dystrophin is linked to 
+cytoskeletal actin, whereas the carboxy terminus is 
+linked to the extracellular matrix by transmembrane 
+proteins (Figure 57–11).
+The majority of boys with Duchenne muscular 
+dystrophy have a deletion in the DMD gene; about a 
+third have point mutations. In either case, these muta­
+tions introduce premature stop codons in the mutant 
+RNA transcripts that prevent synthesis of full-length 
+dystrophin. Becker dystrophy is also caused by dele­
+tions and missense mutations, but the mutations do 
+not introduce stop codons. The resulting dystrophin 
+protein is nearly normal in length and can at least 
+partially substitute for normal dystrophin (Figure 
+57–10B). Some boys with Duchenne dystrophy ben­
+efit from treatment with ASOs that cause skipping of 
+specific mutant exons, generating a shortened but par­
+tially functional dystrophin protein (Figure 57–10C). 
+Another promising approach is to deliver a form of 
+the DMD gene to the muscle using adeno-associated 
+virus. While the full-length DMD gene is too large to fit 

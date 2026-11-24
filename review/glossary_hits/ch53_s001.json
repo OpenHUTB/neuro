@@ -1,0 +1,312 @@
+{
+ "unit_id": "ch53_s001",
+ "entries": [
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "delay eyeblink conditioning",
+   "zh": "延迟性眨眼条件反射",
+   "abbrev": [],
+   "source_line": 1731
+  },
+  {
+   "en": "conditioned response (CR)",
+   "zh": "条件反射",
+   "abbrev": [
+    "CR"
+   ],
+   "source_line": 1382
+  },
+  {
+   "en": "eyelid conditioning",
+   "zh": "眼睑条件反射",
+   "abbrev": [],
+   "source_line": 2298
+  },
+  {
+   "en": "instrumental conditioning",
+   "zh": "工具性条件反射",
+   "abbrev": [],
+   "source_line": 3408
+  },
+  {
+   "en": "operant conditioning",
+   "zh": "操作性条件反射",
+   "abbrev": [],
+   "source_line": 4984
+  },
+  {
+   "en": "Pavlovian conditioning",
+   "zh": "巴甫洛夫条件反射",
+   "abbrev": [],
+   "source_line": 5268
+  },
+  {
+   "en": "threat conditioning",
+   "zh": "威胁条件反射",
+   "abbrev": [],
+   "source_line": 7195
+  },
+  {
+   "en": "% 三突触回路 % 始于内嗅区皮质，轴突走向齿状回的颗粒细胞（称穿通回路），与其树突形成第一个突触联系； % 颗粒细胞的轴突形成苔状纤维，与海马CA3区锥体细胞的树突形成第二个突触联系； % CA3区锥体细胞发出的侧支与CAl区的锥体细胞形成第三个突触联系；CAl区锥体细胞的轴突再至内嗅区联系。 trisynaptic pathway",
+   "zh": "三突触通路",
+   "abbrev": [],
+   "source_line": 7407
+  },
+  {
+   "en": "unconditioned response (UR)",
+   "zh": "非条件反射",
+   "abbrev": [
+    "UR"
+   ],
+   "source_line": 7495
+  },
+  {
+   "en": "engram",
+   "zh": "记忆的痕迹",
+   "abbrev": [],
+   "source_line": 2138
+  },
+  {
+   "en": "left flexor motor neurons (lFmn)",
+   "zh": "左屈肌运动神经元",
+   "abbrev": [
+    "lFmn"
+   ],
+   "source_line": 3879
+  },
+  {
+   "en": "Montreal Neurological Institute space (MNI)",
+   "zh": "蒙特利尔神经研究所空间",
+   "abbrev": [
+    "MNI"
+   ],
+   "source_line": 4469
+  },
+  {
+   "en": "right flexor motor neurons (rFmn)",
+   "zh": "右屈肌运动神经元",
+   "abbrev": [
+    "rFmn"
+   ],
+   "source_line": 6166
+  },
+  {
+   "en": "% 镫骨肌声反射（acoustic stapedial reflex）：将耳塞探头塞入一侧外耳道内（指示耳），传送刺激信号的耳机戴在对侧耳（刺激耳）。一定强度（阈上70～100dB）的声刺激可引起双侧镫骨肌反射性收缩，增加听骨链的鼓膜劲度而出现声顺变化，这种变化可在平衡计上显示并画出响应曲线。这一客观指标可用来鉴别该反射通路上的各种病变。 stapedial reflex",
+   "zh": "镫骨肌反射",
+   "abbrev": [],
+   "source_line": 6751
+  },
+  {
+   "en": "abducens nerve (abducens)",
+   "zh": "外旋神经",
+   "abbrev": [
+    "abducens"
+   ],
+   "source_line": 101
+  },
+  {
+   "en": "abducens nucleus",
+   "zh": "外旋神经核",
+   "abbrev": [],
+   "source_line": 104
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "% XI accessory nerve",
+   "zh": "副神经",
+   "abbrev": [],
+   "source_line": 127
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "% 研究心境（mood）和情绪（emotion）神经基础的科学 affective neuroscience",
+   "zh": "情感神经科学",
+   "abbrev": [],
+   "source_line": 243
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "Amyloid neuropathy",
+   "zh": "淀粉样神经病变",
+   "abbrev": [],
+   "source_line": 387
+  },
+  {
+   "en": "ankle jerk",
+   "zh": "足踝反射",
+   "abbrev": [],
+   "source_line": 463
+  },
+  {
+   "en": "associative learning",
+   "zh": "联想学习",
+   "abbrev": [],
+   "source_line": 621
+  },
+  {
+   "en": "autobiographical memory",
+   "zh": "自传式记忆",
+   "abbrev": [],
+   "source_line": 645
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "axo-axonic synapse",
+   "zh": "轴–轴突触",
+   "abbrev": [],
+   "source_line": 685
+  },
+  {
+   "en": "basal ganglia",
+   "zh": "基底神经节",
+   "abbrev": [],
+   "source_line": 720
+  },
+  {
+   "en": "% 习惯上将较易以量的变化来表达身体的发育称为身体的生长（physical growth），而将与质相联系的行为型及机能的系列变化多称为行为发育（behavior development）。 behavior development",
+   "zh": "行为发育",
+   "abbrev": [],
+   "source_line": 774
+  },
+  {
+   "en": "bimodal neuron",
+   "zh": "双模态神经元",
+   "abbrev": [],
+   "source_line": 820
+  },
+  {
+   "en": "brain derived neurotrophic factor (BDNF)",
+   "zh": "脑源性神经营养因子",
+   "abbrev": [
+    "BDNF"
+   ],
+   "source_line": 878
+  },
+  {
+   "en": "Calyx of Held",
+   "zh": "花萼突触",
+   "abbrev": [],
+   "source_line": 964
+  },
+  {
+   "en": "canonical splice site mutation",
+   "zh": "经典剪切位点突变",
+   "abbrev": [],
+   "source_line": 988
+  },
+  {
+   "en": "central autonomic network",
+   "zh": "中枢自主神经网络",
+   "abbrev": [],
+   "source_line": 1071
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "central neuron",
+   "zh": "中枢神经元",
+   "abbrev": [],
+   "source_line": 1089
+  },
+  {
+   "en": "central visual pathway",
+   "zh": "中枢视觉通路",
+   "abbrev": [],
+   "source_line": 1098
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

@@ -1,0 +1,101 @@
+Chapter 38 / The Basal Ganglia    939
+this point, it is important not to think of the reentrant 
+loop architecture as comprising a series of independ­
+ent and isolated functional channels. At each node 
+or relay point in the loop (eg, in the cortex, the input 
+nuclei, the output nuclei, and the thalamus), there is 
+the opportunity for information flow within the loop to 
+be modified by information from outside the loop (see 
+the section on reinforcement learning below).
+At the beginning of this chapter, we stated that 
+behavior is an emergent property of signal processing 
+within a neural network. Having specified the systems-
+level network of the basal ganglia, we now consider 
+the signals that are being processed within this system.
+Physiological Signals Provide Further Clues 
+to Function in the Basal Ganglia
+The Striatum and Subthalamic Nucleus Receive 
+Signals Mainly from the Cerebral Cortex, 
+Thalamus, and Ventral Midbrain
+Signals received by the striatum from the cerebral 
+cortex and thalamus are conveyed by excitatory glu­
+tamatergic neurotransmission. These fast, phasically 
+active excitatory inputs are mediated predominantly 
+by α-amino-3-hydroxy-5-methyl-4-isoxazolepropionic 
+acid (AMPA) and kainate receptors when the medium 
+spiny neurons are near resting potential; N-methyl-
+d-aspartate (NMDA) receptors play a greater role 
+when the neurons are depolarized. Glutamatergic 
+inputs from both cerebral cortex and thalamus also 
+impinge on striatal interneurons.
+It is important to appreciate that these signals 
+come from external structures that are simultaneously 
+generating a wide range of behavioral options. Since 
+these options could not all be expressed at the same 
+time, these inputs to the basal ganglia are thought to 
+be in competition with each other. Another important 
+signal to the striatum is an efference copy of the out­
+put activity from the external structures that generate 
+behavioral responses. For example, the sensorimotor 
+territories of the dorsolateral striatum receive collat­
+eral fibers from motor cortex axons that send signals 
+to the spinal cord.
+The effects of dopaminergic inputs from the ven­
+tral midbrain on striatal neuronal activity are com­
+plicated, with many conflicting results. In part, this 
+is due to the problem of evoking normal patterns of 
+input activity in slice and anaesthetized preparations. 
+However, recent developments in optogenetic technol­
+ogy in alert, active animals have enabled investigators 
+both to record and manipulate dopamine signals to 
+the striatum in a temporally controlled manner. Con­
+sequently, current evidence suggests dopamine can 
+increase signal-to-noise ratios in the striatum, enhanc­
+ing the effects of strong external inputs while suppress­
+ing weak ones. There is further evidence that dopamine 
+can increase the excitability of medium spiny neurons 
+in the direct pathways while at the same time decreas­
+ing the excitability of those in the indirect pathway.
+Finally, dopamine input is necessary for both long-
+term potentiation and long-term depression of gluta­
+matergic inputs to striatal medium spiny neurons from 
+both cortex and thalamus. This latter point is of great 
+significance for the role played by the basal ganglia 
+in reinforcement learning (see below). Dopamine can 
+also influence the activity of GABAergic and cholin­
+ergic interneurons. Although anatomically significant, 
+much less is known about the role(s) of serotoninergic 
+inputs to the basal ganglia.
+The main external sources of input to the striatum 
+also provide parallel inputs to the subthalamic nucleus. 
+The subthalamus therefore receives phasic excitatory 
+(glutamatergic) signals from the cerebral cortex, thala­
+mus, and brain stem. Following cortical activation, 
+short-latency excitatory effects in the subthalamus are 
+thought to be mediated via these “hyperdirect” con­
+nections, whereas longer-latency suppressive effects 
+are more likely to come from indirect inhibitory inputs 
+from other basal ganglia nuclei, principally the exter­
+nal globus pallidus. The subthalamus receives short-
+latency excitatory sensory input from the brain stem 
+(eg, the superior colliculus); it is also influenced by 
+dopaminergic, serotonergic, and cholinergic modula­
+tory inputs.
+Ventral Midbrain Dopamine Neurons Receive 
+Input From External Structures and Other 
+Basal Ganglia Nuclei
+Afferent signals to the dopaminergic neurons in the 
+ventral midbrain come from a wide variety of auto­
+nomic, sensory, and motor areas and operate over 
+a range of time scales. For example, laterally located 
+neurons in the substantia nigra receive short-latency 
+excitatory inputs from cortical and subcortical senso­
+rimotor regions, while more medially positioned neu­
+rons receive both short-latency sensory signals and 
+autonomic-related inputs from the hypothalamus over 
+longer time scales.
+Important inhibitory control over dopaminergic 
+neurons is exercised by GABAergic neurons, both local 
+and distant from areas like the rostromedial tegmen­
+tum. However, the densest inputs to the dopaminergic 
+neurons are inhibitory inputs from the striatum and 

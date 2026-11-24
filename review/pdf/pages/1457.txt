@@ -1,0 +1,104 @@
+1412    Part VIII / Learning, Memory, Language and Cognition
+information processing, nor does it explain the neu­
+ral mechanisms that support these computations. It 
+mainly tells us about the level of brain organization that 
+carries out these operations. For example, consider the 
+search for the neurons that achieve knowledge about 
+the color red, despite changes in the spectral content 
+of the morning and evening light—a phenomenon 
+known as color constancy. Instead of searching in sen­
+sory areas for neurons that respond selectively to red 
+in this invariant way, one might look for neurons that 
+guide the choice of ripe fruit. This does not obviate the 
+computations required to recover the surface reflec­
+tance properties of the fruit’s skin, despite variation in 
+the spectral content of the illuminating light. The raw 
+data for such computations are supplied by sensory 
+neurons that lack color constancy and maintain tem­
+poral fidelity with changes in the environment. The 
+knowledge state “red,” however, is invariant to the 
+illuminant and likely persistent. In animals that lack 
+language, the knowledge state may not be dissociable 
+from “ripe vegetation.”
+The second caveat is that we have not distin­
+guished knowledge states that we are consciously 
+aware of from those that we experience unconsciously. 
+For example, as I make my way through the forest 
+trying to find the creek that I hear burbling, my brain 
+might consider locations of objects I pass that are 
+graspable, attached to vegetation, and with color sug­
+gesting ripeness. I may be unaware of this consciously. 
+Yet that evening in my search for food, I may return 
+to this part of the forest, guided by these unconscious 
+encounters. I may do this without knowing why, or the 
+memory might pierce consciousness. All that has been 
+said up to now could apply to conscious and noncon­
+scious experience. We are now prepared to elucidate 
+the difference.
+Consciousness Can be Understood Through the 
+Lens of Decision Making
+Clearly, we are unaware of most of the operations 
+that transpire in our brains, and this is true even for 
+the processes that ultimately pierce consciousness. 
+This is why Freud famously quipped that conscious­
+ness is overrated. Every thought that enters our 
+awareness began as neural computation preceding 
+the conscious awareness of that thought. Indeed, 
+the sophistication of nonconscious mental processes, 
+including those leading to “I’ve got it!” moments and 
+the activities we perform while occupied by a phone 
+call, involves decisions that transpire without con­
+scious awareness.
+It is difficult to study nonconscious processing 
+because people deny experience of the process. Indeed, 
+the term nonconscious experience seems like an oxy­
+moron. The experimenter must find a way to prove 
+that information processing has occurred despite the 
+fact that the subject is unaware of it. In recent years, it 
+has become possible to establish conditions whereby 
+information is provided to a human subject that has a 
+high likelihood of going unnoticed but is nonetheless 
+able to influence behavior, thereby permitting scien­
+tific characterization of nonconscious mental process­
+ing (Chapter 59). This has encouraged neuroscientists 
+to ask what it is about the neural activity that gives 
+rise to the thoughts, perceptions, and movements that 
+do reach conscious awareness. We will not review this 
+vast topic here but instead share a pertinent insight: 
+Viewed through the lens of decision-making, the prob­
+lem of consciousness may be simpler than imagined.
+Broadly speaking, two sets of phenomena fall under 
+the heading consciousness. The first concerns levels of 
+arousal. One is not conscious when one is asleep, under 
+general anesthesia, comatose, or having a generalized 
+seizure. One is fully conscious when awake, and there 
+are levels of consciousness between these extremes. 
+These states are associated with terms such as confu­
+sion, dissociation, stupor, and obtundation. Some alter­
+ations of consciousness are normal (eg, sleep), whereas 
+others are induced by toxins (eg, alcohol), metabolic dis­
+turbances (eg, hypoglycemia), low oxygen, trauma (eg, 
+concussion), or fever (eg, delirium).
+The neuroscience underlying these states—and the 
+transitions between them—is immensely important to 
+medicine. We might classify this group of phenomena 
+as neurology-consciousness. However, these topics are 
+not what most people mean when they speak of the 
+mystery of consciousness. This is partly because they 
+are less mysterious but also because their characteriza­
+tion is more objective and the phenomena can be stud­
+ied in animals. That said, there is much to be learned 
+about the mechanisms responsible for sleep, awaken­
+ing, anesthesia, and so forth. Much of the neuroscience 
+is unfolding at a rapid pace (Chapter 44).
+We will not say more about neurology-consciousness 
+here, except to seed one useful insight. Imagine a 
+mother and father sleeping comfortably in their bed­
+room as a storm ensues outdoors. There are also traf­
+fic sounds and even the occasional thunder. This scene 
+goes on for some time, until the cry of a baby awakens 
+the parents. This common occurrence tells us that the 
+nonconscious brain is capable of processing sounds 
+and deciding to become conscious. It decides, noncon­
+sciously, that some sounds afford an opportunity for 
+more sleep while others sound a call to nurture. This 

@@ -1,0 +1,102 @@
+Chapter 8 / Ion Channels    171
+have made it possible to obtain much higher resolution 
+by recording the current through single ion channels. 
+The first direct recordings of individual ion channels in 
+biological membranes were obtained by Erwin Neher 
+and Bert Sakmann in 1976. A glass micropipette con­
+taining ACh—the neurotransmitter that activates the 
+ACh receptors in the membrane of skeletal muscle—
+was pressed tightly against a muscle membrane. Small 
+unitary current pulses representing the opening and 
+closing of a single ACh receptor channel were recorded 
+from the membrane under the pipette tip. The current 
+pulses all had the same amplitude, indicating that the 
+channels open in an all-or-none fashion (Box 8–1).
+The pulses measured 2 pA (2 × 10–12 A) at a mem­
+brane potential of –80 mV, which according to Ohm’s 
+law (I = V/R) indicates that the channels had a resist­
+ance of 5 × 1011 ohms. In dealing with ion channels, it is 
+more useful to speak of conductance, the reciprocal of 
+resistance (γ = 1/R), as this provides an electrical meas­
+ure related to ion permeability. Thus, Ohm’s law for a 
+single ion channel can be expressed as i = γ × V. The 
+conductance of the ACh receptor channel is approxi­
+mately 25 × 10–12 siemens (S), or 25 picosiemens (pS), 
+where 1 S equals 1/ohm.
+The Flux of Ions Through a Channel Differs 
+From Diffusion in Free Solution
+The kinetic properties of ion permeation are best 
+described by the channel’s conductance, which is deter­
+mined by measuring the current (ion flux) through the 
+open channel in response to an electrochemical driving 
+force. The net electrochemical driving force is deter­
+mined by two factors: the electrical potential difference 
+across the membrane and the concentration gradients 
+of the permeant ions across the membrane. Changing 
+either one can change the net driving force (Chapter 9).
+Figure 8–3  Current–voltage rela­
+tions. In many ion channels, the rela­
+tion between current (i) through the 
+open channel and membrane voltage 
+(Vm) is linear (left plot). Such channels 
+are said to be “ohmic” because they 
+follow Ohm’s law, i = Vm /R or Vm × γ, 
+where γ is conductance. In other 
+channels, the relation between current 
+and membrane potential is nonlinear. 
+This kind of channel is said to “rectify,” 
+in the sense that it conducts current 
+more readily in one direction than 
+the other. The right plot shows an 
+outwardly rectifying channel for which 
+positive current (right side) is larger 
+than the negative current (left side) for 
+a given absolute value of voltage.
+Ohmic channel
+Rectifying channel
+i (pA)
+i (pA)
+Slope = conductance (γ)
+Vm (mV)
+Vm (mV)
+High
+conductance (γ)
+Low
+conductance (γ)
+In some open channels, the current varies linearly 
+with driving force—that is, the channels behave as 
+simple resistors. In others, the current is a nonlinear 
+function of driving force. This type of channel behaves 
+as a rectifier—it conducts ions more readily in one 
+direction than in the other because of asymmetry in the 
+channel’s structure or ionic environment (Figure 8–3).
+The rate of net ion flux (current) through a channel 
+depends on the concentration of the permeant ions in 
+the surrounding solution. At low concentrations, the 
+current increases almost linearly with concentration. 
+At higher concentrations, the current tends to reach a 
+point at which it no longer increases. At this point, the 
+current is said to saturate. This saturation effect indi­
+cates that ion flux across the cell membrane is not like 
+electrochemical diffusion in free solution but involves 
+the binding of ions to specific polar sites within the 
+pore of the channel. A simple electrodiffusion model 
+would predict that the ionic current should increase in 
+proportion to increases in concentration.
+The relation between current and ionic concentra­
+tion for a wide range of ion channels is well described 
+by a simple chemical binding equation, identical to 
+the Michaelis-Menten equation for enzymes, suggest­
+ing that a single ion binds within the channel during 
+permeation. The ionic concentration at which cur­
+rent reaches half its maximum defines the dissociation 
+constant, the concentration at which half of the chan­
+nels will be occupied by a bound ion. The dissocia­
+tion constant in plots of current versus concentration 
+is typically quite high, approximately 100 mM, indi­
+cating weak binding. (In typical interactions between 
+enzymes and substrates, the dissociation constant is 
+below 1 μM.) The rapid rate at which an ion unbinds 
+is necessary for the channel to achieve the very high 
+conduction rates responsible for the rapid changes in 
+membrane potential during signaling.

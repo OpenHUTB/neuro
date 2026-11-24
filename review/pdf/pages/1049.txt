@@ -1,0 +1,103 @@
+1004    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+a predator). The monoaminergic systems include impor­
+tant descending projections to the dorsal horn of the spi­
+nal cord that modulate pain perception (Chapter 20).
+The noradrenergic inputs to the spinal cord origi­
+nate from the pontine cell groups A5–A7, with the 
+locus ceruleus (A6) providing most of the input to the 
+dorsal horn. Similarly, the serotonergic raphe nuclei 
+in the medulla, particularly the nucleus raphe mag­
+nus, project to the dorsal horn where they modulate 
+the processing of information about noxious stimuli. 
+Direct application of serotonin to dorsal horn neurons 
+inhibits their response to noxious stimuli, and intrathe­
+cal administration of serotonin attenuates the defensive 
+withdrawal of the paw evoked by noxious stimuli. In 
+addition, intrathecal administration of antagonists of 
+serotonin receptors blocks the pain inhibition evoked 
+by stimulation of the raphe nuclei.
+Insight into the role of serotonin in pain process­
+ing has been used in treating migraine headaches. In 
+particular, the triptan agonists of 5-HT1D receptors 
+have been found to be therapeutically effective. One 
+of the possible mechanisms of action of this family of 
+tryptamine-based drugs includes presynaptic inhibi­
+tion of pain afferents from the meninges, preventing 
+sensitization of central neurons. Drugs that block 
+monoamine reuptake, including both traditional anti­
+depressants and selective serotonin reuptake inhibitors, 
+are effective in limiting pain in patients with chronic 
+pain and migraine headaches.
+Motor Activity Is Facilitated by 
+Monoaminergic Pathways
+The dopaminergic system is critical for normal motor 
+performance. A massive projection ascends from the 
+substantia nigra pars compacta to the striatum, where 
+dopaminergic fibers act on striatal neuron receptors to 
+release inhibition of motor responses (Chapter 38).
+Patients with Parkinson disease in whom midbrain 
+dopaminergic neurons have degenerated have trouble 
+initiating movement and difficulty sustaining move­
+ments. Such patients speak softly, write with small 
+letters, and take small steps. Conversely, drugs that 
+facilitate dopaminergic transmission in the striatum 
+can result in unintended behaviors, ranging from motor 
+tics (small muscle twitches), to chorea (large-scale, jerky 
+limb movements), to complex cognitive behaviors (such 
+as compulsive gambling or sexual activity).
+As first shown by Sten Grillner, serotonergic neu­
+rons play an important role in modulating motor pro­
+grams. Drugs that activate serotonin receptors can 
+induce hyperactivity, myoclonus, tremor, and rigid­
+ity, all of which are part of the “serotonin syndrome.” 
+Increases in the firing of raphe neurons have been 
+observed in animals during repetitive motor activi­
+ties such as feeding, grooming, locomotion, and deep 
+breathing. Conversely, the firing of both serotonergic 
+raphe and noradrenergic locus ceruleus neurons prac­
+tically ceases during the atonia and lack of movement 
+that occur during rapid eye movement (REM) sleep.
+Noradrenergic cell groups in the pons also send 
+extensive projections to motor cell groups. This modu­
+latory input acts on presynaptic β- and α1-adrenergic 
+receptors to facilitate excitatory inputs to motor neurons 
+(Chapter 31). The sum of these effects is to facilitate 
+motor neuron responses in stereotypic and repetitive 
+behaviors such as rhythmic chewing, swimming, or 
+locomotion. Conversely, increased β-adrenergic acti­
+vation during stress can exaggerate motor responses 
+and produce tremor. Drugs that block β-adrenergic 
+receptors are used clinically to reduce certain types of 
+tremor and are often taken by musicians prior to per­
+formances to minimize tremulousness.
+Ascending Monoaminergic Projections Modulate 
+Forebrain Systems for Motivation and Reward
+The forebrain is continuously bombarded with sen­
+sory information and must determine which stimuli 
+deserve attention. It must also decide which of many 
+available behaviors should receive priority, based in 
+part on experience—which behaviors have achieved 
+rewarding outcomes in the past. The ascending mono­
+aminergic systems play key roles in modulating all of 
+these choices.
+As noted earlier, dopaminergic inputs to the stria­
+tum adjust the likelihood that a specific motor pattern 
+or even a cognitive pattern will be expressed. Low 
+dopamine levels reduce output from the direct path­
+way striatal neurons (which release behaviors) and 
+increase activity of indirect pathway striatal neurons 
+(which inhibit behavior). Dopamine also has been 
+linked to reward-based learning. Rewards are objects 
+or events for which an animal will work (Chapter 42) 
+and are useful in positively reinforcing behavior. Activ­
+ity of dopaminergic neurons increases when a reward 
+(such as food or juice) is unexpectedly given. But after 
+animals are trained to expect a reward following a con­
+ditioned stimulus, the activity of the neurons increases 
+immediately after the conditioned stimulus rather than 
+after the reward. This pattern of activity indicates that 
+dopaminergic neurons provide a reward-prediction 
+error signal, an important element in reinforcement 
+learning. The importance of dopamine in learning is 
+also supported by observations that lesions of dopa­
+minergic systems prevent reward-based learning. 

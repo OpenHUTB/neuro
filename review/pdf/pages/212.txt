@@ -1,0 +1,107 @@
+Chapter 8 / Ion Channels    167
+molecules—they are hydrophilic (Figure 8–1). Ions 
+attract water because water molecules are dipolar: 
+Although the net charge on a water molecule is zero, 
+charge is separated within the molecule. The oxygen 
+atom in a water molecule tends to attract electrons 
+and so bears a small net negative charge, whereas the 
+hydrogen atoms tend to lose electrons and therefore 
+carry a small net positive charge. As a result of this 
+unequal distribution of charge, positively charged ions 
+(cations) are strongly attracted electrostatically to the 
+oxygen atoms of water, and negatively charged ions 
+(anions) are attracted to the hydrogen atoms. Similarly, 
+ions attract water; they become surrounded by electro­
+statically bound waters of hydration (Figure 8–1).
+An ion cannot move from water into the uncharged 
+hydrocarbon tails of the lipid bilayer in the membrane 
+unless a large amount of energy is expended to over­
+come the attraction between the ion and the surround­
+ing water molecules. For this reason, it is extremely 
+unlikely that an ion will move from solution into the 
+lipid bilayer, and therefore, the bilayer itself is almost 
+completely impermeable to ions. Rather, ions cross the 
+membrane through ion channels, where the energetics 
+favor ion movement.
+Although their molecular nature has been known 
+with certainty for only approximately 35 years, the idea 
+of ion channels dates to the work of Ernst Brücke at the 
+end of the 19th century. Physiologists had long known 
+that, despite the fact that the cell membrane acts as a 
+barrier, cell membranes are nevertheless permeable to 
+water and many small solutes, including some ions. 
+To explain osmosis, the flow of water across biologi­
+cal membranes, Brücke proposed that membranes con­
+tain channels or pores that allow water but not larger 
+solutes to flow. Over 100 years later, Peter Agre found 
+that a family of proteins termed aquaporins form chan­
+nels with a highly selective permeability to water. At 
+the beginning of the 20th century, William Bayliss sug­
+gested that water-filled channels would permit ions to 
+cross the cell membrane easily, as the ions would not 
+need to be stripped of their waters of hydration.
+The idea that ions move through channels leads 
+to a question: How can a water-filled channel con­
+duct ions at high rates and yet be selective? How, for 
+instance, does a channel allow K+ ions to pass while 
+excluding Na+ ions? Selectivity cannot be based solely 
+on the diameter of the ion because K+, with a crystal 
+radius of 0.133 nm, is larger than Na+ (crystal radius 
+of 0.095 nm). One important factor that determines 
+ion selectivity is the size of an ion’s shell of waters of 
+hydration, because the ease with which an ion moves 
+in solution (its mobility) depends on the size of the ion 
+together with the shell of water surrounding it. The 
+smaller an ion, the more highly localized is its charge 
+and the stronger its electric field. As a result, smaller 
+ions attract water more strongly. Thus, as Na+ moves 
+through solution, its stronger electrostatic attraction 
+for water causes it to have a larger water shell, which 
+tends to slow it down relative to K+. Because of its 
+larger water shell, Na+ behaves as if it is larger than K+. 
+The smaller an ion, the lower its mobility in solution. 
+Therefore, we can construct a model of a channel that 
+selects K+ rather than Na+ simply on the basis of the 
+interaction of the two ions with water in a water-filled 
+channel (Figure 8–1).
+Although this model explains how a channel can 
+select K+ and exclude Na+, it does not explain how a 
+channel could select Na+ and exclude K+. This prob­
+lem led many physiologists in the 1930s and 1940s to 
+abandon the channel theory in favor of the idea that 
+ions cross cell membranes by first binding to a specific 
+carrier protein, which then shuttles the ion through the 
+membrane. In this carrier model, selectivity is based on 
+the chemical binding between the ion and the carrier 
+protein, not on the mobility of the ion in solution.
+Even though we now know that ions can cross 
+membranes by means of a variety of transport macro­
+molecules, the Na+-K+ pump being a well-characterized 
+example (Chapter 9), many properties of membrane 
+ion permeability do not fit the carrier model. Most 
+important is the rapid rate of ion transfer across mem­
+branes. An example is provided by the transmembrane 
+current that is initiated when the neurotransmitter ace­
+tylcholine (ACh) binds its receptor in the postsynaptic 
+membrane of the nerve–muscle synapse. As described 
+later, the current conducted by a single ACh receptor 
+is 12.5 million ions per second. In contrast, the Na+-K+ 
+pump transports at most 100 ions per second.
+If the ACh receptor acted as a carrier, it would 
+have to shuttle an ion across the membrane in 0.1 μs 
+(one ten-millionth of a second), an implausibly fast 
+rate. The 100,000-fold difference in rates between the 
+Na+-K+ pump and ACh receptor strongly suggests that 
+the ACh receptor (and other ligand-gated receptors) 
+must conduct ions through a channel. Later measure­
+ments in many voltage-gated pathways selective for 
+K+, Na+, and Ca2+ also demonstrated large currents car­
+ried by single macromolecules, indicating that they too 
+are channels.
+But we are still left with the problem of what makes 
+a channel selective. To explain selectivity, Bertil Hille 
+extended the pore theory by proposing that channels 
+have narrow regions that act as molecular sieves. At 
+this selectivity filter, an ion must shed most of its waters 
+of hydration to traverse the channel; in their place, 
+weak chemical bonds (electrostatic interactions) form 

@@ -1,0 +1,345 @@
+{
+ "unit_id": "ch00_g032",
+ "entries": [
+  {
+   "en": "GTP-bindingprotein (G protein, GTP, Guanosine triphosphate)",
+   "zh": "三磷酸鸟苷结合蛋白",
+   "abbrev": [],
+   "source_line": 2874
+  },
+  {
+   "en": "guanylate kinase associated protein (GK-associated protein)",
+   "zh": "鸟苷酸激酶相关蛋白",
+   "abbrev": [],
+   "source_line": 2886
+  },
+  {
+   "en": "gutamate/apartate tansporter (GLAST)",
+   "zh": "谷氨酸/天冬氨酸转运体",
+   "abbrev": [
+    "GLAST"
+   ],
+   "source_line": 2910
+  },
+  {
+   "en": "growth associated protein 43 (GAP-43)",
+   "zh": "神经生长相关蛋白-43",
+   "abbrev": [
+    "GAP-43"
+   ],
+   "source_line": 2858
+  },
+  {
+   "en": "% somatostatin (SS) growth hormone-inhibiting hormone (GIH)",
+   "zh": "生长激素抑制激素",
+   "abbrev": [
+    "SS",
+    "GIH"
+   ],
+   "source_line": 2871
+  },
+  {
+   "en": "Mas-related G protein-coupled receptor (Mrgpr)",
+   "zh": "Mas相关三磷酸鸟苷结合蛋白偶联受体",
+   "abbrev": [
+    "Mrgpr"
+   ],
+   "source_line": 4146
+  },
+  {
+   "en": "growth hormone–releasing hormone (GHRH)",
+   "zh": "生长激素-释放激素",
+   "abbrev": [
+    "GHRH"
+   ],
+   "source_line": 2864
+  },
+  {
+   "en": "gravitoinertial acceleration (GIA)",
+   "zh": "重力-惯性加速度",
+   "abbrev": [
+    "GIA"
+   ],
+   "source_line": 2837
+  },
+  {
+   "en": "green fluorescent protein (GFP)",
+   "zh": "绿色荧光蛋白",
+   "abbrev": [
+    "GFP"
+   ],
+   "source_line": 2840
+  },
+  {
+   "en": "Guntram Kommerell",
+   "zh": "冈特拉姆科默累尔",
+   "abbrev": [],
+   "source_line": 2895
+  },
+  {
+   "en": "enhanced green fluorescent protein (eGFP)",
+   "zh": "增强型绿色荧光蛋白",
+   "abbrev": [
+    "eGFP"
+   ],
+   "source_line": 2141
+  },
+  {
+   "en": "Gregory Hickok",
+   "zh": "格雷戈里希科克",
+   "abbrev": [],
+   "source_line": 2843
+  },
+  {
+   "en": "Gregory McCarthy",
+   "zh": "格雷戈里麦卡锡",
+   "abbrev": [],
+   "source_line": 2846
+  },
+  {
+   "en": "Growth hormone release-inhibiting hormone (GIH, GHRIH)",
+   "zh": "生长抑素",
+   "abbrev": [
+    "GIH, GHRIH"
+   ],
+   "source_line": 2861
+  },
+  {
+   "en": "Guillain-Barré syndrome",
+   "zh": "古兰-巴雷综合症",
+   "abbrev": [],
+   "source_line": 2892
+  },
+  {
+   "en": "Gustatory afferent nerve",
+   "zh": "味觉传入神经",
+   "abbrev": [],
+   "source_line": 2898
+  },
+  {
+   "en": "Gustav Fechner",
+   "zh": "古斯塔夫费希纳",
+   "abbrev": [],
+   "source_line": 2904
+  },
+  {
+   "en": "Gustav Fritsch",
+   "zh": "古斯塔夫弗里奇",
+   "abbrev": [],
+   "source_line": 2907
+  },
+  {
+   "en": "guanosine diphosphate (GDP)",
+   "zh": "二磷酸鸟苷",
+   "abbrev": [
+    "GDP"
+   ],
+   "source_line": 2880
+  },
+  {
+   "en": "guanylate cyclase (GC)",
+   "zh": "鸟苷酸环化酶",
+   "abbrev": [
+    "GC"
+   ],
+   "source_line": 2889
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "guanylate kinase (GK)",
+   "zh": "鸟苷酸激酶",
+   "abbrev": [
+    "GK"
+   ],
+   "source_line": 2883
+  },
+  {
+   "en": "G-actin",
+   "zh": "球状肌动蛋白",
+   "abbrev": [],
+   "source_line": 2917
+  },
+  {
+   "en": "Hadyn Ellis",
+   "zh": "海丁埃利斯",
+   "abbrev": [],
+   "source_line": 2920
+  },
+  {
+   "en": "luteinizing hormone–releasing hormone (LHRH)",
+   "zh": "黄体生成素-释放激素",
+   "abbrev": [
+    "LHRH"
+   ],
+   "source_line": 4032
+  },
+  {
+   "en": "MECP2 duplication syndrome (MDS)",
+   "zh": "甲基-CpG结合蛋白重复综合症",
+   "abbrev": [
+    "MDS"
+   ],
+   "source_line": 4192
+  },
+  {
+   "en": "muscle-specific trk-related receptor with a kringle domain(MuSK)",
+   "zh": "跨膜受体蛋白酪氨酸激酶",
+   "abbrev": [
+    "MuSK"
+   ],
+   "source_line": 4550
+  },
+  {
+   "en": "Receptor tyrosine kinase",
+   "zh": "受体酪氨酸激酶",
+   "abbrev": [],
+   "source_line": 6000
+  },
+  {
+   "en": "adenylyl cyclase",
+   "zh": "腺苷酸环化酶",
+   "abbrev": [],
+   "source_line": 209
+  },
+  {
+   "en": "cAMP response element binding protein (CREB)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CREB"
+   ],
+   "source_line": 973
+  },
+  {
+   "en": "cGMP-dependent protein kinase (PKG)",
+   "zh": "环磷酸腺苷依赖蛋白激酶",
+   "abbrev": [
+    "PKG"
+   ],
+   "source_line": 1151
+  },
+  {
+   "en": "corticotropin-releasing hormone (CRH)",
+   "zh": "促肾上腺皮质激素释放激素",
+   "abbrev": [
+    "CRH"
+   ],
+   "source_line": 1504
+  },
+  {
+   "en": "CREB binding protein (CBP)",
+   "zh": "环磷酸腺苷应答元件结合蛋白",
+   "abbrev": [
+    "CBP"
+   ],
+   "source_line": 1517
+  },
+  {
+   "en": "cytoplasmic polyadenylation element binding protein (CPEB)",
+   "zh": "胞质聚腺苷酸化元件结合蛋白",
+   "abbrev": [
+    "CPEB"
+   ],
+   "source_line": 1602
+  },
+  {
+   "en": "Ephrin type-B receptor 6 (EphB6)",
+   "zh": "酪氨酸蛋白激酶受体B6",
+   "abbrev": [
+    "EphB6"
+   ],
+   "source_line": 2156
+  },
+  {
+   "en": "Ghrelin",
+   "zh": "生长激素释放肽",
+   "abbrev": [],
+   "source_line": 2694
+  },
+  {
+   "en": "glutamate-sensing fluorescent reporter (GluSnFR)",
+   "zh": "谷氨酸感应荧光受体",
+   "abbrev": [
+    "GluSnFR"
+   ],
+   "source_line": 2765
+  },
+  {
+   "en": "glutamate transporter (GLT)",
+   "zh": "谷氨酸转运体",
+   "abbrev": [
+    "GLT"
+   ],
+   "source_line": 2777
+  },
+  {
+   "en": "Gonadotropin-releasing hormone (GnRH)",
+   "zh": "促性腺激素释放激素",
+   "abbrev": [
+    "GnRH"
+   ],
+   "source_line": 2816
+  },
+  {
+   "en": "Graves disease",
+   "zh": "格氏眼病",
+   "abbrev": [],
+   "source_line": 2834
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

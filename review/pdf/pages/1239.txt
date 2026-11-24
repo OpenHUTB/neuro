@@ -1,0 +1,85 @@
+1194    Part VII / Development and the Emergence of Behavior
+Figure 48–11  Different laminin isoforms are localized at 
+synaptic and extrasynaptic areas of the basal lamina.
+A. Different laminin isoforms are found in synaptic (brown) and 
+extrasynaptic (green) areas of basal lamina. Isoforms, contain­
+ing the β2 chain, are concentrated in the synaptic areas.
+B. Maturation of neuromuscular junctions is impaired in mice 
+lacking β2 laminins. These mutants have few active zones, and 
+the synaptic cleft is invaded by Schwann cell processes (blue). 
+(Micrograph reproduced, with permission, from Noakes et al. 
+1995.)
+B  Laminin  mutant
+Schwann cell
+Schwann cell invasion of synaptic cleft
+A  Wild type
+Schwann cell
+Nerve
+terminal
+Basal 
+lamina
+Muscle
+growth factor and collagen IV families, as well as a 
+muscle membrane-associated protein, LRP4, that we 
+will soon encounter again in the context of postsynap­
+tic differentiation. Thus target-derived proteins from 
+multiple families collaborate to organize the presynap­
+tic nerve terminal.
+Differentiation of the Postsynaptic Muscle 
+Membrane Is Organized by the Motor Nerve
+Soon after myoblasts fuse to form myotubes, the genes 
+that encode ACh receptor subunits are activated. 
+Receptor subunits are synthesized, assembled into 
+pentamers in the endoplasmic reticulum, and inserted 
+into the plasma membrane. As noted above, some 
+receptors spontaneously form aggregates, but the 
+majority are distributed throughout the membrane at a 
+low density, approximately 1,000 per μm2.
+Once synapse formation is complete, however, the 
+distribution of the receptors changes drastically. The 
+receptors become concentrated at the synaptic sites of 
+the membrane (to a density up to 10,000 per μm2) and 
+depleted in the nonsynaptic membrane (reduced 
+to 10 per μm2 or less). This thousand-fold difference 
+in ACh receptor density occurs within a few tens of 
+micrometers from the edge of the nerve terminal.
+Appreciation of the critical role of the nerve in the 
+redistribution of ACh receptors inspired a search for 
+factors that might promote their clustering. This quest 
+led to the discovery of a proteoglycan, agrin. Agrin is 
+synthesized by motor neurons, transported down the 
+axon, released from nerve terminals, and incorporated 
+into the synaptic cleft (Figure 48–12A,B). Some agrin 
+isoforms are also made by muscle cells, but the neu­
+ronal isoforms are about a thousand-fold more active 
+in aggregating ACh receptors.
+The phenotype of mutant mice lacking agrin 
+shows that agrin has a central role in the organization 
+of ACh receptors. Agrin mutants have grossly per­
+turbed neuromuscular junctions and die at birth. The 
+number, size, and density of ACh receptor aggregates 
+are severely reduced in these mice (Figure 48–12C). 
+Other components of the postsynaptic apparatus—
+including cytoskeletal, membrane, and basal lamina 
+proteins—are also reduced. Interestingly, the differ­
+entiation of presynaptic elements is also perturbed. 
+However, the defects in the presynaptic element do not 
+result directly from lack of agrin in the motor neuron, 
+but rather indirectly from the failure of the disorgan­
+ized postsynaptic apparatus to generate signals for 
+presynaptic specialization.
+How does agrin work? Agrin’s major receptor is 
+a complex of a muscle-specific tyrosine kinase called 
+MuSK (muscle-specific trk-related receptor with a 
+kringle domain) and a coreceptor subunit called LRP4 
+(Figure 48–12A). MuSK and LRP4 are normally concen­
+trated at synaptic sites in the muscle membrane, and 
+muscles of mutant mice lacking MuSK or LRP4 do not 
+have ACh receptor clusters (Figure 48–12C). Myotubes 
+generated in vitro from these mutants express normal 
+levels of ACh receptors, but these receptors cannot 
+be clustered by agrin. Binding of agrin to the MuSK/
+LRP4 complex initiates a chain of events that ends in 
+receptor clustering. Key events are agrin-induced acti­
+vation of MuSK’s kinase activity; autophosphoryla­
+tion of the MuSK intracellular domain; recruitment of 

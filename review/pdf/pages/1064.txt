@@ -1,0 +1,103 @@
+Chapter 41 / The Hypothalamus: Autonomic, Hormonal, and Behavioral Control of Survival     1019
+(III) nerve projects to the ciliary ganglion, which con­
+trols pupillary size and focus by innervating the iris 
+and ciliary muscles. The facial (VII) nerve and a small 
+component of the glossopharyngeal (IX) nerve project 
+to the pterygopalatine (or sphenopalatine) ganglion, 
+which promotes production of tears by the lacrimal 
+glands and mucus by the nasal and palatine glands. 
+Cranial nerve IX and a small component of nerve VII 
+project to the otic ganglion. Its postganglionic neurons 
+innervate the parotid, the largest salivary gland. Nerve 
+VII also projects to the submandibular ganglion, which 
+controls secretion of saliva by the submaxillary and 
+sublingual glands.
+The vagus (X) nerve projects broadly to parasym­
+pathetic ganglia in the heart, lungs, liver, gallbladder, 
+and pancreas. It also projects to the stomach, small 
+intestine, and more rostral segments of the gastroin­
+testinal tract. The caudal parasympathetic outflow 
+supplies the large intestine, rectum, bladder, and 
+reproductive organs.
+The Enteric Ganglia Regulate the 
+Gastrointestinal Tract
+The entire gastrointestinal tract, from the esopha­
+gus to the rectum—and including the pancreas and 
+gallbladder—is controlled by the system of enteric 
+ganglia. This system, by far the largest and most com­
+plex division of the autonomic nervous system, con­
+tains as many as 100 million neurons.
+The enteric system has been studied most exten­
+sively in the small intestine of the guinea pig. Its activ­
+ity is coordinated by two interconnected plexuses, 
+small islands of interconnected neurons. The myen­
+teric plexus controls smooth muscle movements of the 
+gastrointestinal tract; the submucous plexus controls 
+mucosal function (Figure 41–6). Working together, this 
+distributed network of ganglia coordinates the orderly 
+peristaltic propulsion of gastrointestinal contents and 
+controls the secretions of the stomach and intestines 
+and other components of digestion. In addition, the 
+enteric system regulates local blood flow and also 
+immune function in Peyer’s patches. The enteric sys­
+tem is modulated by external inputs from sympathetic 
+prevertebral ganglia and from parasympathetic com­
+ponents of the vagus nerve.
+Unlike the sympathetic and parasympathetic divi­
+sions of the autonomic system, the enteric plexus con­
+tains interneurons and sensory neurons in addition 
+to motor neurons. This intrinsic neural circuitry can 
+maintain the basic functions of the gut even after the 
+splanchnic sympathetic and vagal parasympathetic 
+pathways are cut. Through splanchnic nerves and the 
+afferent portion of the vagus nerve, the gastrointes­
+tinal tract also sends sensory information about the 
+physiological status of the tract to the spinal cord 
+and brain stem.
+Acetylcholine and Norepinephrine Are the Principal 
+Transmitters of Autonomic Motor Neurons
+All preganglionic neurons in the sympathetic and 
+parasympathetic systems use ACh as their excita­
+tory neurotransmitter, activating ionotropic nicotinic 
+ACh receptors on ganglionic neurons. These receptors 
+resemble those at the neuromuscular junction in hav­
+ing nonselective cation pores, but they are encoded by 
+different genes.
+Activation of the ganglionic neurons triggers 
+action potentials that propagate to postganglionic 
+synapses with end organs in the periphery. At these 
+end organ synapses, parasympathetic neurons release 
+ACh, which activates muscarinic G protein–coupled 
+receptors; sympathetic neurons release norepineph­
+rine, which activates α- and β-adrenergic G protein–
+coupled receptors. The postsynaptic action can be 
+either excitatory or inhibitory, depending on the type 
+of target cell and its receptors (Table 41–2). Notable 
+exceptions to this organization are the sympathetic 
+postganglionic neurons that control sweat glands. 
+They assume a cholinergic phenotype after birth.
+In addition to acting on different receptors in dif­
+ferent postsynaptic cells, one transmitter can activate 
+different receptor types in the same postsynaptic cell. 
+This principle was first discovered in sympathetic gan­
+glia where ACh activates both nicotinic and muscarinic 
+postsynaptic receptors to produce both a fast and slow 
+excitatory postsynaptic potential (Figure 41–7A and 
+Chapter 14). In some cases, one transmitter can acti­
+vate both a postsynaptic receptor as well as a receptor 
+on the presynaptic terminals from which the transmit­
+ter was released. Such presynaptic responses can cause 
+either presynaptic inhibition or presynaptic facilitation 
+(Figure 41–7B and Chapter 15). This specialization of 
+synaptic transmission in sympathetic and parasympa­
+thetic neurons leads to functional diversity in the regu­
+lation of end organ function.
+Cholinergic and adrenergic synaptic transmission 
+in the peripheral autonomic motor system is often 
+modulated by the co-release of various neuropep­
+tides, nitric oxide, or adenosine triphosphate, which 
+by activating multiple receptor types further con­
+tribute to functional diversity (Table 41–2 and Figure 
+41–7C). The motor responses elicited in end organs 
+depend on the identity of the postganglionic neuro­
+transmitters and the pre- and postsynaptic receptors 

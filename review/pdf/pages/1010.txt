@@ -1,0 +1,104 @@
+Chapter 39 / Brain–Machine Interfaces    965
+has been demonstrated in BMIs with this design based 
+on a discrete decoder applied to preparatory activity. 
+The ITR of this BMI is approximately 6.5 bps, which 
+corresponds to approximately two to three targets per 
+second with greater than 90% accuracy.
+Recent studies have also investigated how quickly 
+and accurately a communication BMI employing a 
+continuous decoder and execution activity can oper­
+ate. Two different types of continuous decoders were 
+evaluated: a standard Kalman filter decoding move­
+ment velocity (V-KF) and a recalibrated feedback 
+intention-trained Kalman filter (ReFIT-KF). The V-KF 
+was calibrated using the neural activity recorded dur­
+ing actual arm movements (ie, open-loop control). The 
+ReFIT-KF incorporated the closed-loop nature of BMIs 
+into decoder calibration by assuming that the user 
+desired to move the cursor straight to the target at each 
+time step.
+To assess performance, both types of decoders 
+were used in closed-loop BMI control (Figure 39–8A). 
+Monkeys were required to move a computer cursor 
+from a central location to eight peripheral locations 
+and back. A gold standard for performance evaluation 
+was established by having the monkeys also perform 
+the same task using arm movements. The ReFIT-KF 
+outperformed the V-KF in several ways: Cursor move­
+ments using ReFIT-KF were straighter, producing less 
+movement away from a straight line to the target; cur­
+sor movements were faster, approaching the speed of 
+arm movements (Figure 39–8B); and there were fewer 
+(potentially frustrating) long trials.
+Given its performance benefits, the ReFIT-KF is 
+being used in clinical trials by people with paralysis 
+(Figure 39–8C). Spiking activity was recorded using 
+a 96-channel electrode array implanted in the hand 
+control area of the left motor cortex. Signals were fil­
+tered to extract action potentials and high-frequency 
+local field potentials, which were decoded to provide 
+“point-and-click” control of the BMI-controlled cursor. 
+The subject was seated in front of a computer monitor 
+and was asked, “How did you encourage your sons 
+to practice music?” By attempting to move her right 
+hand, the computer cursor moved across the screen 
+and stopped over the desired letter. By attempting to 
+squeeze her left hand, the letter beneath the cursor was 
+selected, much like clicking a mouse button.
+BMI performance in the clinical trials was assessed 
+by measuring the number of intended characters sub­
+jects were able to type (Figure 39–8D). Subjects were 
+able to demonstrate that the letters they typed were 
+intended by using the delete key to erase occasional 
+mistakes. These clinical tests showed that it is possible 
+to type at a rate of many words per minute using a BMI.
+Subjects Can Reach and Grasp Objects Using 
+BMI-Directed Prosthetic Arms
+Patients with paralysis would like to pick up objects, 
+feed themselves, and generally interact physically 
+with the world. Motor BMIs with prosthetic limbs 
+aim to restore this lost motor functionality. As before, 
+neural activity is decoded from the brain but is now 
+routed to a robotic arm where the wrist is moved in 
+three dimensions (x, y, and z) and the hand is moved in 
+an additional dimension (grip angle, ranging from an 
+open hand to a closed hand).
+In one test of a robotic arm, a patient with paralysis 
+was able to use her neural activity to direct the robotic 
+arm to reach out, grab a bottle of liquid, and bring it 
+to her mouth (Figure 39–9). The three-dimensional 
+reaches and gripping were slower and less accurate 
+than natural arm and hand movements. Importantly, 
+this demonstrated that the same BMI paradigm origi­
+nally developed with animals, including measuring 
+and decoding signals from motor cortex, works in peo­
+ple even years after the onset of neural degeneration or 
+the time of neural injury.
+BMI devices directing prosthetic arms and hands 
+are now able to do more than just control three-
+dimensional movement or open and close the hand. 
+They can also orient the hand and grasp, manipulate, 
+and carry objects. A person with paralysis was able to 
+move a prosthetic limb with 10 degrees of freedom to 
+grasp objects of different shapes and sizes and move 
+them from one place to another (Figure 39–10). Com­
+pletion times for grasping and moving objects were 
+considerably slower than natural arm movements, but 
+the results are encouraging. These studies illustrate 
+the existing capabilities of prosthetic arms and also the 
+potential for even greater capabilities in the future.
+Subjects Can Reach and Grasp Objects Using 
+BMI-Directed Stimulation of Paralyzed Arms
+An alternative to using a robotic arm is to restore lost 
+motor function to the biological arm. Arm paralysis 
+results from the loss of neural signaling from the spinal 
+cord and brain, but the muscles themselves are often 
+still intact and can be made to contract by electrical 
+stimulation. This capacity underlies functional electri­
+cal stimulation (FES), which sends electrical signals via 
+internal or external electrodes to a set of muscle groups. 
+By shaping and timing the electrical signals sent to the 
+different muscle groups, FES is able to move the arm 
+and hand in a coordinated fashion to pick up objects.
+Laboratory studies in monkeys have demon­
+strated that this basic approach is viable in principle. 

@@ -1,0 +1,318 @@
+{
+ "unit_id": "ch00_g027",
+ "entries": [
+  {
+   "en": "Fluorescent false neurotransmitter (FFN)",
+   "zh": "荧光假神经递质",
+   "abbrev": [
+    "FFN"
+   ],
+   "source_line": 2412
+  },
+  {
+   "en": "formyl peptide-related receptors (FPRs)",
+   "zh": "甲酰化多肽受体",
+   "abbrev": [
+    "FPRs"
+   ],
+   "source_line": 2452
+  },
+  {
+   "en": "flexor carpi ulnaris (FCU)",
+   "zh": "尺侧腕屈肌",
+   "abbrev": [
+    "FCU"
+   ],
+   "source_line": 2397
+  },
+  {
+   "en": "Focal seizure",
+   "zh": "局灶性癫痫发作",
+   "abbrev": [],
+   "source_line": 2427
+  },
+  {
+   "en": "form-cue invariance",
+   "zh": "形式线索不变性",
+   "abbrev": [],
+   "source_line": 2455
+  },
+  {
+   "en": "follicle-stimulating hormone (FSH)",
+   "zh": "卵泡刺激素",
+   "abbrev": [
+    "FSH"
+   ],
+   "source_line": 2434
+  },
+  {
+   "en": "flocculonodular lobe",
+   "zh": "绒球小结叶",
+   "abbrev": [],
+   "source_line": 2400
+  },
+  {
+   "en": "focal damage",
+   "zh": "局灶性损伤",
+   "abbrev": [],
+   "source_line": 2421
+  },
+  {
+   "en": "Focal onset",
+   "zh": "局灶性起源",
+   "abbrev": [],
+   "source_line": 2424
+  },
+  {
+   "en": "form agnosia",
+   "zh": "形状失认症",
+   "abbrev": [],
+   "source_line": 2443
+  },
+  {
+   "en": "formant frequencies",
+   "zh": "共振峰频率",
+   "abbrev": [],
+   "source_line": 2446
+  },
+  {
+   "en": "forward dynamic",
+   "zh": "前向动力学",
+   "abbrev": [],
+   "source_line": 2461
+  },
+  {
+   "en": "flutter-vibration task",
+   "zh": "震动任务",
+   "abbrev": [],
+   "source_line": 2418
+  },
+  {
+   "en": "foraging gene",
+   "zh": "觅食基因",
+   "abbrev": [],
+   "source_line": 2449
+  },
+  {
+   "en": "forward model",
+   "zh": "前向模型",
+   "abbrev": [],
+   "source_line": 2464
+  },
+  {
+   "en": "filopodia",
+   "zh": "线状伪足",
+   "abbrev": [],
+   "source_line": 2375
+  },
+  {
+   "en": "firing field",
+   "zh": "激活场",
+   "abbrev": [],
+   "source_line": 2381
+  },
+  {
+   "en": "firing rate",
+   "zh": "激活率",
+   "abbrev": [],
+   "source_line": 2384
+  },
+  {
+   "en": "fixation point",
+   "zh": "注视点",
+   "abbrev": [],
+   "source_line": 2387
+  },
+  {
+   "en": "florbetaben",
+   "zh": "氟比他班",
+   "abbrev": [],
+   "source_line": 2406
+  },
+  {
+   "en": "flutemetamol",
+   "zh": "富特米他",
+   "abbrev": [],
+   "source_line": 2415
+  },
+  {
+   "en": "follistatin",
+   "zh": "卵泡抑素",
+   "abbrev": [],
+   "source_line": 2437
+  },
+  {
+   "en": "inverse dynamic",
+   "zh": "反向动力学",
+   "abbrev": [],
+   "source_line": 3452
+  },
+  {
+   "en": "neurotransmitter sodium symporter (NSS)",
+   "zh": "神经递质钠转运体",
+   "abbrev": [
+    "NSS"
+   ],
+   "source_line": 4692
+  },
+  {
+   "en": "-melanocyte-stimulating hormone (-MSH)",
+   "zh": "-黑素细胞刺激素",
+   "abbrev": [
+    "-MSH"
+   ],
+   "source_line": 70
+  },
+  {
+   "en": "absence epilepsy (absence seizure)",
+   "zh": "失神性癫痫",
+   "abbrev": [
+    "absence seizure"
+   ],
+   "source_line": 119
+  },
+  {
+   "en": "% 最早由法国神经学家皮埃尔·弗劳伦斯（Pierre Flourens）提出，认为运动和感觉功能并不是简单地定位于特定的脑区，相反，这些功能也分布于脑的其余部分。对脑部造成的创伤或损毁似乎同等地影响着所有的高级功能。 % https://book.douban.com/people/savigny1779/annotation/3171969/ aggregate field theory",
+   "zh": "整合场理论",
+   "abbrev": [],
+   "source_line": 258
+  },
+  {
+   "en": "% 不能识别物体，但简单的感觉技巧可表现正常；通常由大脑后顶叶区的损伤所引起 agnosia",
+   "zh": "失认症",
+   "abbrev": [],
+   "source_line": 262
+  },
+  {
+   "en": "Apperceptive agnosia",
+   "zh": "统觉性失认症",
+   "abbrev": [],
+   "source_line": 548
+  },
+  {
+   "en": "designer receptors exclusively activated by designer drugs (DREADDs)",
+   "zh": "设计药物激活的设计受体",
+   "abbrev": [
+    "DREADDs"
+   ],
+   "source_line": 1773
+  },
+  {
+   "en": "% https://mp.weixin.qq.com/s?__biz=MzUxNDI5ODM5OQ==&mid=2247486772&idx=1&sn=21254ba04a61a10c204d8f7116220987&chksm=f9494a44ce3ec35227cf1e2764f6719daa59f0048382d5c67e94e5d9623b1fd4c1e2b3430e40&scene=27 % 向上勾足尖的运动称背屈(dorsal flexion)运动 dorsiflex",
+   "zh": "背屈",
+   "abbrev": [
+    "dorsal flexion"
+   ],
+   "source_line": 1917
+  },
+  {
+   "en": "% https://www.dxy.cn/bbs/newweb/pc/post/13835739 dunce gene",
+   "zh": "低能学生基因",
+   "abbrev": [],
+   "source_line": 1945
+  },
+  {
+   "en": "fimbria",
+   "zh": "海马伞",
+   "abbrev": [],
+   "source_line": 2378
+  },
+  {
+   "en": "floor plate (FP)",
+   "zh": "底板",
+   "abbrev": [
+    "FP"
+   ],
+   "source_line": 2403
+  },
+  {
+   "en": "florbetapir",
+   "zh": "洛贝平",
+   "abbrev": [],
+   "source_line": 2409
+  },
+  {
+   "en": "% L- 岩藻糖较大量地存在于海藻及树胶中 fucose",
+   "zh": "岩藻糖",
+   "abbrev": [],
+   "source_line": 2431
+  },
+  {
+   "en": "glutamate-sensing fluorescent reporter (GluSnFR)",
+   "zh": "谷氨酸感应荧光受体",
+   "abbrev": [
+    "GluSnFR"
+   ],
+   "source_line": 2765
+  },
+  {
+   "en": "% 估计斜率和截距 inverse model",
+   "zh": "反向模型",
+   "abbrev": [],
+   "source_line": 3449
+  },
+  {
+   "en": "% https://www.airitilibrary.com/Article/Detail/02575655-198501-1-1-28-46-a jimpy mouse",
+   "zh": "神经髓鞘形成不全鼠",
+   "abbrev": [],
+   "source_line": 3545
+  },
+  {
+   "en": "left flexor motor neurons (lFmn)",
+   "zh": "左屈肌运动神经元",
+   "abbrev": [
+    "lFmn"
+   ],
+   "source_line": 3879
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

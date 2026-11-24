@@ -1,0 +1,46 @@
+In this part of the book, we consider synaptic transmission in its 
+most elementary forms. We first compare and contrast the two major 
+classes of synapses, chemical and electrical (see Chapter 11). We then 
+focus on a model chemical synapse in the peripheral nervous system, 
+the neuromuscular junction between a presynaptic motor neuron and 
+a postsynaptic skeletal muscle fiber (see Chapter 12). Next we exam­
+ine chemical synapses between neurons in the central nervous system, 
+focusing on the postsynaptic cell and its integration of synaptic signals 
+from multiple presynaptic inputs acting on both ionotropic receptors 
+(see Chapter 13) and metabotropic receptors (see Chapter 14). We 
+then turn to the presynaptic terminal and consider the mechanisms by 
+which neurons release transmitter from their presynaptic terminals, 
+how transmitter release can be regulated by neural activity (see 
+Chapter 15), and the chemical nature of the neurotransmitters (see 
+Chapter 16). Because the molecular architecture of chemical synapses 
+is complex, many inherited and acquired diseases can affect chemical 
+synaptic transmission, which we consider in detail later in Chapter 57. 
+One key theme running throughout the chapters of this section, 
+and indeed throughout the book, is the concept of plasticity. At all 
+synapses, the strength of a synaptic connection is not fixed but can be 
+modified in various ways by behavioral context or experience, through 
+a variety of mechanisms referred to as synaptic plasticity. Some modi­
+fications result from the activity of the synapse itself (homosynaptic 
+plasticity). Other modifications depend on extrinsic factors, often due 
+to the release of a modulatory transmitter (heterosynaptic plasticity). 
+In Chapters 53 and 54, we will see how such modifications provide a 
+cellular substrate for different forms of memory storage that range in 
+duration from seconds to a lifetime. In the chapters of Part IX, we will 
+see how dysfunction in synaptic plasticity can contribute to a variety 
+of neurological and psychiatric disorders. 
+Part Editor: Steven A. Siegelbaum
+Part III
+Chapter 11	
+Overview of Synaptic Transmission
+Chapter 12	
+Directly Gated Transmission: The Nerve-Muscle 
+Synapse
+Chapter 13	
+Synaptic Integration in the Central Nervous System
+Chapter 14	
+Modulation of Synaptic Transmission and 
+Neuronal Excitability: Second Messengers
+Chapter 15	
+Transmitter Release
+Chapter 16	
+Neurotransmitters

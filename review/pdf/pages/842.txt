@@ -1,0 +1,90 @@
+Chapter 33 / Locomotion    797
+To unravel the functional organization of the large 
+neuronal networks in the spinal cord, researchers have 
+used molecular-genetic–driven network analysis to take 
+advantage of a molecular code that determines the spa­
+tial layout of the spinal locomotor networks.
+It has been well documented that motor neurons 
+develop and differentiate according to a genetic code 
+expressed in the embryonic spinal cord (Chapter 45). 
+This feature extends also to the development of spinal 
+interneurons, which can be identified by different tran­
+scription factors (Table 33–1). The cardinal classes of 
+interneuronal types belong to dorsally located interneu­
+rons (dI1–dI6) and ventrally located interneurons (V0–V3), 
+with further subdivision within these categories (eg, V0D 
+and V0V, V2a-Shox2Off, V2a-ShoxOn) where a combination 
+of transcription factors defines these subtypes (Table 
+33–1). Each group of interneurons has specific transmit­
+ter content and characteristic axonal projection patterns.
+The ability to manipulate these specific interneu­
+ron types gives an unparalleled opportunity to exam­
+ine the functional contribution of specific subsets of 
+interneurons in the mouse or zebrafish that is not pos­
+sible in species such as the cat. The molecular code of 
+the spinal cord neurons is used to mark cells with a 
+marker protein such as green fluorescent protein or for 
+the expression of proteins that allow for cell type-specific 
+ablation or activation/inactivation of cells types. Such 
+studies have ascribed specific locomotor functions to 
+the dI3, V0–V3, and Hb9 cells, all molecularly differen­
+tiated classes of neurons (Table 33–1).
+Box 33–3  Molecular-Genetics Combined With Anatomical, Electrophysiological, and Behavioral 
+Analyses Are Used to Unravel the Locomotor Network Organization
+Table 33–1  Developmental Molecular Codes Specify the Identity of Spinal Neurons in 
+the Spinal Cord
+Postmitotic transcription 
+factors
+Neuron type
+Transmitters
+Islt1/Tlx3
+dI3
+Glutamate
+Pax2/7
+V0D
+GABA/glycine
+Evx1
+V0V
+Glutamate
+Evx1/Pitx2
+V0C
+Acetylcholine
+Evx1/Pitx2
+V0D
+Glutamate
+En1
+V1
+GABA/glycine
+Chx10
+V2a-Shox2Off
+Glutamate
+Chx10/Shox2
+V2a-Shox2ON
+Glutamate
+GATA2/3
+V2b
+GABA/glycine
+Sox1
+V2c
+GABA/glycine
+Shox2
+V2d
+Glutamate
+Hb9/Islt1-2
+MN
+Acetylcholine
+Hb9
+Hb9
+Glutamate
+Sim1
+V3D
+Glutamate
+Sim1
+V3V
+Glutamate
+Chx10, Ceh-10 homeodomain-containing homolog; Evx1, even skipped homeobox 1; En1, 
+engrailed 1; GABA, γ-aminobutyric acid; GATA2/3, gata protein; Hb9, homeobox 9; Islt1-2, ISL1-2 
+transcription factor; Pax, paired box gene; Pitx2, paired-like homeodomain transcription factor 2; 
+Sim1, single-minded homolog 1; MN, motor neuron; Shox2, Short stature homeobox 2; Sox1, SRY 
+box-containing gene 1; Tlx1/3, T cell leukemia, homeobox 1/3.
+Source: Adapted from Jessell 2000, Goulding 2009, Dougherty et al. 2013.

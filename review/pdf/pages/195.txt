@@ -1,0 +1,104 @@
+150    Part II / Cell and Molecular Biology of Cells of the Nervous System
+pathways has been remarkably conserved from simple 
+unicellular prokaryotes (yeast) to neurons and glia of 
+multicellular organisms. Transport vesicles develop 
+from membrane, beginning with the assembly of 
+proteins that form coats, or coat proteins, at selected 
+patches of the cytosolic surface of the membrane. A 
+coat has two functions. It forms rigid cage-like struc­
+tures that produce evagination of the membrane into a 
+bud shape, and it selects the protein cargo to be incor­
+porated into the vesicles.
+There are several types of coats. Clathrin coats 
+assist in evaginating Golgi complex membrane and 
+plasmalemma during endocytosis. Two other coats, 
+COPI and COPII, cover transport vesicles that shut­
+tle between the endoplasmic reticulum and the Golgi 
+complex. Coats usually are rapidly dissolved once free 
+vesicles have formed. The fusion of vesicles with the 
+target membrane is mediated by a cascade of molec­
+ular interactions, the most important of which is the 
+reciprocal recognition of small proteins on the cytosolic 
+surfaces of the two interacting membranes: vesicular 
+soluble N-ethylmaleimide–sensitive factor attachment 
+protein receptors (v-SNAREs) and t-SNAREs (target-
+membrane SNAREs). The role of SNARE proteins 
+in neurotransmitter release through synaptic vesi­
+cle fusion with the plasma membrane is discussed in 
+Chapter 15.
+Vesicles from the endoplasmic reticulum arrive at 
+the cis side of the Golgi complex (the aspect facing the 
+nucleus) and fuse with its membranes to deliver their 
+contents into the Golgi complex. These proteins travel 
+from one Golgi compartment (cisterna) to the next, 
+from the cis to the trans side, undergoing a series of 
+enzymatic reactions. Each Golgi cisterna or set of cis­
+ternae is specialized for a particular type of reaction. 
+Several types of protein modifications, some of which 
+begin in the endoplasmic reticulum, occur within the 
+Golgi complex proper or within the transport station 
+adjacent to its trans side, the trans-Golgi network (the 
+aspect of the complex typically facing away from the 
+nucleus toward the axon hillock). These modifications 
+include the addition of N-linked oligosaccharides, 
+O-linked (on the hydroxyl groups of serine and threo­
+nine) glycosylation, phosphorylation, and sulfation.
+Both soluble and membrane-bound proteins that 
+travel through the Golgi complex emerge from the 
+trans-Golgi network in a variety of vesicles that have 
+different molecular compositions and destinations. 
+Proteins transported from the trans-Golgi network 
+include secretory products as well as newly synthe­
+sized components for the plasmalemma, endosomes, 
+and other membranous organelles (see Figure 7–2). 
+One class of vesicles carries newly synthesized 
+plasmalemmal proteins and proteins that are continu­
+ously secreted (constitutive secretion). These vesicles 
+fuse with the plasma membrane in an unregulated 
+fashion. An important type of these vesicles delivers 
+lysosomal enzymes to late endosomes.
+Still other classes of vesicles carry secretory pro­
+teins that are released by an extracellular stimulus 
+(regulated secretion). One type stores secretory prod­
+ucts, primarily neuroactive peptides, in high concen­
+trations. Called large dense-core vesicles because of their 
+electron-dense (osmophilic) appearance in the electron 
+microscope, these vesicles are similar in function and 
+biogenesis to peptide-containing granules of endocrine 
+cells. Large dense-core vesicles are targeted primarily 
+to axons but can be seen in all regions of the neuron. 
+They accumulate in the cytoplasm just beneath the 
+plasma membrane and are highly concentrated at axon 
+terminals, where their contents are released through 
+Ca2+-regulated exocytosis.
+Recent work has demonstrated that small syn­
+aptic vesicles—the electron-lucent vesicles responsi­
+ble for the rapid release of neurotransmitter at axon 
+terminals—are actively transported toward the synap­
+tic terminals as individual cargoes. It is thought that 
+protein components of small synaptic vesicles origi­
+nate from large precursor vesicles from the trans-Golgi 
+network. These synaptic vesicles already incorporate 
+most of the proteins that enable their fusion at the pre­
+synaptic active zone. The neurotransmitter molecules 
+stored in these synaptic vesicles are released by exocy­
+tosis regulated by Ca2+ influx through channels close 
+to the release site. The vesicles can then undergo cycles 
+of recycling/exocytosis as described in Chapter 15. 
+Importantly, these vesicles are refilled through spe­
+cialized transporters called vesicular transporters that 
+are specific for each neurotransmitter (eg, glutamate, 
+γ-aminobutyric acid [GABA], acetylcholine).
+Surface Membrane and Extracellular 
+Substances Are Recycled in the Cell
+Vesicular traffic toward the cell surface is continuously 
+balanced by endocytic traffic from the plasma membrane 
+to internal organelles. This traffic is essential for main­
+taining the area of the membrane in a steady state. It 
+can alter the activity of many important regulatory 
+molecules on the cell surface (eg, by removing recep­
+tors and adhesion molecules). It also removes nutrients 
+and molecules, such as expendable receptor ligands and 
+damaged membrane proteins, to the degradative com­
+partments of the cells. Finally, it serves to recycle synap­
+tic vesicles at nerve terminals (Chapter 15).

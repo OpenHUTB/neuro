@@ -1,0 +1,96 @@
+Chapter 33 / Locomotion    785
+The neuronal control of locomotion is studied experi­
+mentally in diverse vertebrate species that produce 
+swimming or over-ground locomotion, or both. The pre­
+vailing experimental models used for studying swim­
+ming are the lamprey, the tadpole, and the zebrafish; for 
+over-ground locomotion, the cat, rat, or mouse; and for 
+both swimming and locomotion, the turtle, salamander, 
+and frog.
+Semi-intact preparations—in which influences from 
+parts of the brain, all supraspinal inputs, and/or affer­
+ent inputs to the spinal cord have been removed—are 
+also commonly used in studies of the neuronal control 
+of locomotion in vertebrates (Figure 33–2A). Finally, 
+in vitro preparations of the spinal cord or of the brain 
+stem and spinal cord from young animals or adult and 
+anoxia-resistant animals are extensively used for circuit 
+analysis (Figure 33–2C).
+Intact Preparations Are Used to Study the 
+Behavioral Output
+In intact preparations, locomotion is studied either dur­
+ing walking over ground or on a motorized treadmill. 
+Chronic electromyographic (EMG) recordings of limb 
+muscles, coupled with video recordings of the movement, 
+reveal details of the rhythm of locomotion, the pattern of 
+muscle or joint activation, and interlimb coordination 
+(Figure 33–2B). Such studies allow researchers to under­
+stand how normal locomotion behavior is expressed.
+These behavioral studies are often combined with 
+experimental manipulations that modify the supraspi­
+nal or afferent control of locomotion. Such experiments 
+may use electrical stimulation or surgical ablation of 
+circumscribed areas in the central nervous system, 
+genetic inactivation or activation of defined popula­
+tions of nerve cells, or perturbation of the afferent input 
+to the spinal cord using genetic techniques or electrical 
+stimulation. Finally, single-cell activity in the brain can 
+be recorded from identified populations of neurons and 
+correlated with specific aspects of the locomotor behav­
+ior (eg, speed, postural adjustments, gait modifications, 
+flexor-extensor muscle activity). Cells are identified by 
+their anatomical location, their projection pattern, trans­
+mitter content, and molecular markers.
+Semi-intact Preparations Are Commonly Used 
+to Study the Central Control of Locomotion in 
+the Absence of Cortical Influence or Sensory 
+Feedback
+Decerebrate Preparations
+In the decerebrate preparation, the brain stem is com­
+pletely transected at the level of the midbrain (Figure 
+33–2A), disconnecting rostral brain centers, including 
+the cortex, basal ganglia, and thalamus, from locomotor-
+initiating centers in the brain stem and spinal cord. These 
+preparations allow investigation of the role of cerebellum 
+and brain stem structures in controlling locomotion in the 
+absence of influence from higher brain centers.
+Locomotion is generally evoked by electrical 
+stimulation of locomotor regions in the brain stem, as 
+described in the text. To increase recording stability, the 
+animals are often paralyzed by blocking transmission at 
+the neuromuscular junction. When locomotion is initi­
+ated in such an immobilized preparation, often referred 
+to as fictive locomotion, the motor nerves to flexors and 
+extensor muscles discharge (recorded as an electroneu­
+rogram), but no movement takes place.
+Spinal Preparations
+In spinal preparations, the spinal cord is completely 
+transected, generally at the lower thoracic level, thus 
+isolating the spinal segments that control the hindlimb 
+musculature from the rest of the central nervous system 
+(Figure 33–2A). This procedure allows investigations of 
+the spinal locomotor circuits without any influence from 
+supraspinal structures.
+Two types of spinal preparation are used: acute spinal 
+preparations, in which studies are performed immediately 
+after the spinalization, and chronic spinal preparations, in 
+which the animals are allowed to recover from the surgery 
+and are then studied over a period of time.
+In acute spinal preparations, locomotion is fre­
+quently induced chemically, either by intravenous 
+administration of drugs that stimulate monoaminer­
+gic and/or serotonergic receptors or by local applica­
+tion of glutamatergic receptor agonists. These drugs 
+increase the excitability in the spinal locomotor circuits, 
+Box 33–1  Preparations Used to Study the Neuronal Control of Locomotion
+(continued)
+contributes primarily to the planning and execution 
+of locomotion in situations in which vision is used 
+to make anticipatory modifications of gait. Finally, 
+two structures with no direct spinal connections, the 
+basal ganglia and the cerebellum, contribute to the 
+selection of locomotor activity and to its coordina­
+tion (Figure 33–1).
+The way in which all of these structures interact 
+and permit diverse modes of locomotion is the subject 
+of this chapter.

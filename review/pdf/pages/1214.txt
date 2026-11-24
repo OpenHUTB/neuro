@@ -1,0 +1,647 @@
+Figure 47–10  Extracellular cues use a variety of mecha-
+nisms to guide growth cones.  The axon can interact with 
+growth-promoting molecules in the extracellular matrix (1). 
+It can interact with adhesive cell-surface molecules on neu-
+ral cells (2). The growing axon can encounter another axon 
+from a “pioneer” neuron and track along it, a process termed 
+fasciculation (3). Soluble chemical signals can attract the grow-
+ing axon to its cellular source (4). Intermediate target cells that 
+express cell-surface repellent cues can cause the axon to turn 
+away (5). Soluble chemical signals can repel the growing axon 
+(6). Extracellular signals also lead to formation of collaterals 
+from axon shafts (7) or branching of the growing axon (8).
+2  Cell surface adhesion
+3  Fasciculation
+1  Extracellular matrix adhesion
+4  Chemoattraction
+5  Contact inhibition
+6  Chemorepulsion
+7  Collateral branching
+8  Terminal branching
++
++
++
++
++
++
++
++
++ +++
++++++
+++
++
++
+++
++
++
+++
++
++
++
++
+++
++
+++
++
++
+++
++
++
++ +++
++++++
+++
++
++
+++
++
++
++
+++
++
++
++
+++
++
+++
++
++
+++
++
++
++ +++
++++++
+++
++
++
+++
++
++
++
+++
++
++
++
+++
++
+++
++
++
+++
++
++
+–
+–
+–
+–
+–
+–
+– – ––
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+– –––
+–
+– – –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
++
++
++
++
++
++
++
++
++ +++
++++++
+++
++
++
+++
++
++
+++
++
++
++
++
++
++
++++
++
++
++
++ +++
++++++
+++
++
++
+++
++
++
+++
++
++
++
++
++
++++
++
++
++
+–
+–
+–
+–
+–
+–
+– – ––
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+– –––
+–
+– – –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++ +++
++++++
+++
++
++
+++
++
++
+++
++
++
++
++
++
++
++++
++
++
++
++ +++
++++++
+++
++
++
+++
++
++
++
+++
++
++
++
++
++
++++
++
++
++
+–
+–
+–
+–
+–
+–
+– – ––
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+– –––
+–
+– – –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
++ ++
++ +
++++++
+++
+++
+++
++
++
+++
++
++
++
++
+++
++
+++
++
++++
++
++
+–
+–
+–
+–
+–
+– – ––
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+– –––
+–
+– – –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
++ +++
++++++
+++
++
++
+++
++
++
++
+++
++
++
++
+++
++
+++
++
++
+++
++
++
+–
+–
+–
++ +++
++++++
+++
++
++
+++
++
++
+++
++
++
++
++
++
++
++++
++
++
++
+–
+–
+–
+–
+–
+–
+– – ––
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+– –––
+–
+– – –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
++ +++
++++++
+++
++
++
+++
++
++
++
+++
++
++
++
++
++
++++
++
++
++
++ +++
++++++
+++
++
++
+++
++
++
+++
++
++
++
++
++
++
++++
++
++
++
+–
+–
+–
+–
+–
+–
+– – ––
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+– –––
+–
+– – –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
++ ++ +
++++++
+++
+++
+++++
++
++
++ +
+++
++
++
++
+++
++
++
++
++
++
+++++
++
++
++ +++
++++++
+++
++
++
+++
++
++
++
+++
++
++
++
++
++
++++
++
++
++
++ +++
++++++
+++
++
++
+++
++
++
+++
++
++
++
++
++
++
++++
++
++
++
+–
+–
+–
+–
+–
+– – ––
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+– –––
+–
+– – –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
++ +++
+++ +++
+++
++
++
+++
++
++
+++
++
++
++
++
++
++
++++
++
++
++
+–
+–
+–
+–
+–
+–
+– – ––
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+– –––
+–
+– – –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+Pioneer
+neuron

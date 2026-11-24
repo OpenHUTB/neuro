@@ -1,0 +1,104 @@
+286    Part III / Synaptic Transmission
+flux. Such metabotropic functions of the NMDA receptor 
+may contribute to long-term depression, a form of syn­
+aptic plasticity in which low-frequency synaptic activity 
+produces a long-lasting decrease in glutamatergic syn­
+aptic transmission, the opposite of LTP. Metabotropic 
+actions of the NMDA receptor may also contribute to the 
+effect of β-amyloid, the peptide fragment implicated in 
+Alzheimer disease, in depressing synaptic function.
+A number of lines of evidence implicate NMDA 
+receptor malfunction in schizophrenia. Pharmacologi­
+cal blockade of NMDA receptors with drugs such as 
+phencyclidine or the general anesthetic ketamine, a 
+derivative of PCP, produces symptoms that resemble 
+the hallucinations associated with schizophrenia; in 
+contrast, certain antipsychotic drugs enhance current 
+through the NMDA receptor-channels. A particularly 
+Control
+100
+150
+200
+250
+fEPSP (percent of baseline)
+–10
+0
+10
+Time (min)
+20
+30
+A  Schaffer collateral pathway LTP
+B  Mechanism of LTP
+CA1
+CA3
+Schaffer collateral 
+pathway
+Extracellular
+recording
+APV
+Ca2+
+Ca2+
+Ca2+
+Mg2+
+Na+
+Na+
+Na+
+K+
+K+
+K+
+1  Normal
+    synaptic
+    transmission
+2  Induction of
+    long-term
+    potentiation
+3  Expression of
+   long-term
+   potentiation
+Retrograde
+signal
+Glu
+Glu
+Glu
+Glu
+Ca2+/
+calmodulin
+CA3
+neuron
+terminal
+CA1
+neuron
+spine
+AMPA 
+Glu receptor
+Dendritic
+shaft
+Mg2+
+NMDA 
+Glu receptor
+Enhanced
+transmitter
+release
+Presynaptic
+targets
+Retrograde
+messenger
+Glu
+Glu
+Na+
+K+
+K+
+NO? 
+Insertion of 
+new AMPA
+receptor
+Na+
+K+P
+Mg2+
+P
+NO 
+synthase 
+CaMKII
+P
+P
+PKC

@@ -1,0 +1,82 @@
+102    Part I / Overall Perspective
+Figure 5–3  Four basic neural circuit motifs.
+A. A feedforward circuit in which synaptic connections extend 
+in a single direction from one processing level of neurons to 
+another.
+B. Divergent feedforward connections describe a small num­
+ber of presynaptic neurons connecting to a larger number. 
+Convergent connections describe a large number of presynap­
+tic neurons connecting to a smaller number.
+C. In a recurrent network, synaptic connections occur in mul­
+tiple directions between neurons, forming looping pathways 
+through the circuit.
+Notably, sharp-wave ripples are prominent during 
+resting periods after recent learning, for example after 
+exploration of an environment. Spatial decoding of the 
+activity of place cells active within these short (50 to 
+500 ms) sharp-wave ripples reveals that hippocam­
+pal neurons recapitulate or replay discrete trajectories 
+through the recently explored environment. Although 
+these trajectories replicate paths taken through space, 
+the replayed activity sequences differ from those 
+observed during active exploration in several ways.
+First, replayed sequences within sharp-wave rip­
+ples are time compressed, occurring about 10 to 20 
+times faster than during exploration (Figure 5–2B). 
+Second, they can occur either in the same direction as 
+behavioral spatial trajectories (forward replay) or in 
+the opposite direction (reverse replay). Thus, decoding 
+a single postexploration, 200-ms, sharp-wave ripple-
+replay event may reveal a virtual mental trajectory 
+spanning 2 to 4 seconds of behavioral time replayed 
+backward from how it was experienced. Replay is 
+thought to represent a form of mental rehearsal by 
+which certain memories are gradually consolidated 
+and thus may be a crucial aspect of the role of the hip­
+pocampus in memory.
+Neural Circuit Motifs Provide a Basic Logic for 
+Information Processing
+Neurons tend to be highly interconnected, both with 
+nearby neurons and with neurons in distal brain areas. 
+Knowledge of neuronal connections, called connectom­
+ics, is expanding rapidly due to a number of new methods 
+for uncovering fine-scale anatomical structure. Patterns 
+of neuronal interconnection come in several varieties.
+A  Feedforward
+B  Divergent and convergent
+C  Recurrent
+Connections from one area to another, for example 
+from the thalamus to primary visual cortex, are termed 
+feedforward (Figure 5–3A). The forward direction is 
+defined as extending from a more peripheral or pri­
+mary area, such as the retina, thalamus, or primary vis­
+ual cortex, to a higher area with more complex response 
+properties, such as the visual areas that respond selec­
+tively to particular objects. In most cases, two areas that 
+have feedforward connections also have feedback con­
+nections; for example, there are numerous connections 
+from primary visual cortex back to the thalamus. Local 
+connections often extend from one neuron to another, 
+ultimately looping back onto the original neuron. Such 
+looping connectivity is called recurrent. Many neurons 
+are involved in all of these types of connectivity—
+feedforward, feedback, and recurrent—but it is useful 
+to consider the functional implications of these differ­
+ent connectivity motifs separately.
+Connections between neurons can be either excita­
+tory or inhibitory. Normally, excitatory connections 
+lead to increased neural firing and inhibitory connec­
+tions lead to decreased neural firing. Many neural cir­
+cuits receive strong excitatory drive from hundreds or 
+thousands of synapses. If not checked by inhibition, 
+this synaptic excitation would lead to unstable neural 
+activity. A near balance of excitation and inhibition is 
+a common feature of neural circuits that may enhance 
+their computational capacity. However, this fine tun­
+ing may make the circuits prone to generating seizure 
+activity if the balance between excitation and inhibition 
+is not properly maintained, as occurs during epilepsy.
+In mammals, visual information is processed in 
+a series of brain areas that are often approximated as 
+having feedforward circuitry. Feedforward circuits can 
+process information in sophisticated ways, for example 

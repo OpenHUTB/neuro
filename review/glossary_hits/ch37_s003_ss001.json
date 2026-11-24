@@ -1,0 +1,328 @@
+{
+ "unit_id": "ch37_s003_ss001",
+ "entries": [
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "deep cerebellar nucleus (DCN)",
+   "zh": "小脑深部核团",
+   "abbrev": [
+    "DCN"
+   ],
+   "source_line": 1707
+  },
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "Projection interneuron",
+   "zh": "投射中间神经元",
+   "abbrev": [],
+   "source_line": 5757
+  },
+  {
+   "en": "unipolar brush cell",
+   "zh": "单极刷状细胞",
+   "abbrev": [],
+   "source_line": 7507
+  },
+  {
+   "en": "commissural interneurons (CIN)",
+   "zh": "连合中间神经元",
+   "abbrev": [
+    "CIN"
+   ],
+   "source_line": 1338
+  },
+  {
+   "en": "Golgi cell",
+   "zh": "高尔基细胞",
+   "abbrev": [],
+   "source_line": 2806
+  },
+  {
+   "en": "Lugaro cell",
+   "zh": "卢加洛细胞",
+   "abbrev": [],
+   "source_line": 4026
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "Purkinje cell (PC)",
+   "zh": "浦肯野细胞",
+   "abbrev": [
+    "PC"
+   ],
+   "source_line": 5874
+  },
+  {
+   "en": "-aminobutyric acid (GABA)",
+   "zh": "-氨基丁酸",
+   "abbrev": [
+    "GABA"
+   ],
+   "source_line": 73
+  },
+  {
+   "en": "GABAB",
+   "zh": "-氨基丁酸B型",
+   "abbrev": [],
+   "source_line": 76
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "basket cell",
+   "zh": "篮状细胞",
+   "abbrev": [],
+   "source_line": 751
+  },
+  {
+   "en": "% 小脑表面有许多大致平行的浅沟,沟间稍隆起的部分称为小脑叶(cerebellar folia),是小脑的结构单位。 cerebellar folia",
+   "zh": "小脑小叶",
+   "abbrev": [
+    "cerebellar folia"
+   ],
+   "source_line": 1108
+  },
+  {
+   "en": "cerebellar flocculus",
+   "zh": "小脑小叶",
+   "abbrev": [],
+   "source_line": 1111
+  },
+  {
+   "en": "cerebellar glomerulus",
+   "zh": "小脑小球",
+   "abbrev": [],
+   "source_line": 1114
+  },
+  {
+   "en": "cerebellar lobule",
+   "zh": "小脑小叶",
+   "abbrev": [],
+   "source_line": 1117
+  },
+  {
+   "en": "chandelier cell",
+   "zh": "吊灯细胞",
+   "abbrev": [],
+   "source_line": 1160
+  },
+  {
+   "en": "Climbing fiber (CF)",
+   "zh": "攀缘纤维",
+   "abbrev": [
+    "CF"
+   ],
+   "source_line": 1292
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  },
+  {
+   "en": "fibrous astrocyte",
+   "zh": "纤维性星形胶质细胞",
+   "abbrev": [],
+   "source_line": 2366
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "GABA transporter (GAT)",
+   "zh": "-氨基丁酸转运蛋白",
+   "abbrev": [
+    "GAT"
+   ],
+   "source_line": 2589
+  },
+  {
+   "en": "GABAergic",
+   "zh": "-氨基丁酸能",
+   "abbrev": [],
+   "source_line": 2592
+  },
+  {
+   "en": "granule cell",
+   "zh": "颗粒细胞",
+   "abbrev": [],
+   "source_line": 2828
+  },
+  {
+   "en": "inferior olive",
+   "zh": "下橄榄核",
+   "abbrev": [],
+   "source_line": 3266
+  },
+  {
+   "en": "inhibitory postsynaptic potential (IPSP)",
+   "zh": "抑制性突触后电位",
+   "abbrev": [
+    "IPSP"
+   ],
+   "source_line": 3290
+  },
+  {
+   "en": "long-range projection neuron",
+   "zh": "长程投射神经元",
+   "abbrev": [],
+   "source_line": 3981
+  },
+  {
+   "en": "Mossy fiber",
+   "zh": "苔藓纤维",
+   "abbrev": [],
+   "source_line": 4488
+  },
+  {
+   "en": "multiform layer",
+   "zh": "多形细胞层",
+   "abbrev": [],
+   "source_line": 4532
+  },
+  {
+   "en": "neural cell adhesion molecule (NCAM)",
+   "zh": "神经细胞粘附分子",
+   "abbrev": [
+    "NCAM"
+   ],
+   "source_line": 4712
+  },
+  {
+   "en": "neuropilins",
+   "zh": "神经轴突指导分子",
+   "abbrev": [],
+   "source_line": 4763
+  },
+  {
+   "en": "Parallel fiber (PF)",
+   "zh": "平行纤维",
+   "abbrev": [
+    "PF"
+   ],
+   "source_line": 5131
+  },
+  {
+   "en": "% 阻遏物沉默转录因子（REST），也称为神经元限制性沉默因子（NRSF），是一种转录抑制因子，在多种恶性肿瘤中均有表达。 REST/NRSF",
+   "zh": "神经元限制性沉默因子",
+   "abbrev": [],
+   "source_line": 6070
+  },
+  {
+   "en": "retrosplenial complex (RSC)",
+   "zh": "压后皮层复合体",
+   "abbrev": [
+    "RSC"
+   ],
+   "source_line": 6091
+  },
+  {
+   "en": "stellate cell",
+   "zh": "星形细胞",
+   "abbrev": [],
+   "source_line": 6779
+  },
+  {
+   "en": "Suppressor of cytokine signaling 3 (SOCS3)",
+   "zh": "细胞因子信号通路抑制因子3",
+   "abbrev": [
+    "SOCS3"
+   ],
+   "source_line": 6971
+  },
+  {
+   "en": "ventral spinocerebellar tract (VSCT)",
+   "zh": "腹侧脊髓小脑束神经元",
+   "abbrev": [
+    "VSCT"
+   ],
+   "source_line": 7606
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

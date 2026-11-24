@@ -1,0 +1,205 @@
+Chapter 23 / Intermediate-Level Visual Processing and Visual Primitives     549
+Figure 23–4  Simple and complex cells in the visual cortex.  
+The receptive fields of simple cells are divided into subfields 
+with opposite response properties. In an ON subfield (indicated 
+by +), the onset of a light triggers a response in the neuron; 
+in an OFF subfield (indicated by −), the extinction of a bar of 
+light triggers a response. Complex cells have overlapping ON 
+and OFF regions and respond continuously as a line or edge 
+traverses the receptive field along an axis perpendicular to the 
+receptive-field orientation.
+Simple cells
++
++
++
++
++
++
++
++
++
++
++
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
++
++
++
++
++
++
++
++
++
++
++
+–
+–
+–
+–
+–
+–
+–
+–
+–
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+–
+–
+–
+–
+–
+–
+–
+–
+–
+Complex cell
++
+–
++
+–
++
+–
++
+–
++
+–
++
+–
++
+–
++
+–
++
+–
++
+–
++
+–
++
+–
++
+–
++
+–
++
+–
++
+–
++
+–
++
+–
++
+–
+magnocellular pathway in the monkey is equivalent to 
+the entire geniculostriate pathway in the cat, whereas 
+the parvocellular pathway, which mediates higher-
+resolution vision and color vision, is new to the primate.
+Moving stimuli are often used to study the recep­
+tive fields of visual cortex neurons, not only to simulate 
+the conditions under which an object moving in space 
+is detected but also to simulate the conditions pro­
+duced by eye movements.  As we scan the visual envi­
+ronment, the boundaries of stationary objects move 
+across the retina. In fact, visual perception requires eye 
+movement. Visual cortex neurons do not respond to an 
+image that is stabilized on the retina. These neurons 
+require transient stimulation (moving or flashing stimuli) 
+in order to be activated.
+Some visual cortex neurons have receptive fields 
+in which an excitatory center is flanked by inhibi­
+tory regions. Inhibitory regions along the axis of ori­
+entation, a property known as end-inhibition, restrict 
+a neuron’s responses to lines of a certain length 
+(Figure 23–5). End-inhibited neurons respond well to a 
+line that does not extend into the inhibitory flanks but 
+lies entirely within the excitatory part of the receptive 
+field. Because the inhibitory regions share the orien­
+tation preference of the central excitatory region, end-
+inhibited cells are selective for line curvature and also 
+respond well to corners.
+To define the shape of the object as a whole, the 
+visual system must integrate the information on local 
+orientation and curvature into object contours. The 
+way in which the visual system integrates contours 
+reflects the geometrical relationships present in the 
+natural world (Figure 23–6). As originally pointed out 
+by Gestalt psychologists early in the 20th century, con­
+tours that are immediately recognizable tend to follow 
+the rule of good continuation (curved lines maintain 
+a constant radius of curvature and straight lines stay 
+straight). In a complex visual scene, such smooth con­
+tours tend to “pop out,” whereas more jagged contours 
+are difficult to detect.
+The responses of a visual cortex neuron can be 
+modulated by stimuli that themselves do not activate 
+the cell and therefore lie outside the receptive field’s 
+core. This contextual modulation endows a neuron with 
+selectivity for more complex stimuli than would be 
+predicted by placing the components of a stimulus at 
+different positions in and around the receptive field. 
+The same visual features that facilitate the detection of 
+an object in a complex scene (Figure 23–6A) also apply 
+to contextual modulation. The properties of the fea­
+tures that confer perception of contours, even illusory 
+ones, are reflected in the responses of neurons in the 
+primary visual cortex, which are sensitive to the global 
+characteristics of contours, even those that extend well 
+outside their receptive fields.
+Contextual influences over large regions of visual 
+space are likely to be mediated by connections between 
+multiple columns of neurons in the visual cortex that 
+have similar orientation selectivity (Figure 23–6B). These 
+connections are formed by pyramidal-cell axons that run 
+parallel to the cortical surface (see Figure 21–16). The 
+extent and orientation dependency of these horizontal 
+connections provide the interactions that could mediate 
+contour saliency (see Figure 21–14).
+Central to the process of contour integration is the 
+idea of the association field. The association field refers 

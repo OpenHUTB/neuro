@@ -1,0 +1,77 @@
+{
+ "unit_id": "ch04_s006",
+ "applied": [
+  {
+   "unit_id": "ch04_s006",
+   "line_start": 609,
+   "original": "涉及对饥饿、口渴或睡眠等基本需求做出相应的行为",
+   "replacement": "涉及针对饥饿、口渴或睡眠等基本需求的行为",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“涉及”后接“对……做出行为”结构杂糅，“对需求做出行为”动宾搭配不合汉语习惯；改为“针对……需求的行为”，保留“involve behaviors that address basic needs”之意。",
+   "basis": "style_rules.md 第3条（搭配不当）",
+   "confidence": 0.62,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch04_s006",
+   "line_start": 620,
+   "original": "基本上投射到新皮层的所有部分",
+   "replacement": "几乎投射到新皮层的所有部分",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“基本上”表大体而言，与后文“所有部分”的全量表述相抵触；原文 virtually all parts 宜译“几乎”。",
+   "basis": "style_rules.md 第3条（搭配不当）",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch04_s006",
+   "line_start": 624,
+   "original": "自主运动程序",
+   "replacement": "随意运动程序",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "voluntary motor program 指由意志支配的骨骼肌运动，通行译作“随意运动”；“自主”在中文生理学语境中专指 autonomic（自主神经系统），易致误解。",
+   "basis": "style_rules.md 第8条；生理学通行译名（voluntary=随意，autonomic=自主）",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch04_s006",
+   "line_start": 629,
+   "original": "已经通过实验证明",
+   "replacement": "已经通过实验得到证明",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“力量”不能发出“证明”这一动作，原句被动义缺谓语支撑；补“得到”后“已通过实验得到证明”结构完整。",
+   "basis": "style_rules.md 第2条（成分残缺）",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch04_s006",
+   "line_start": 630,
+   "original": "他们更喜欢这种自我刺激",
+   "replacement": "它们更喜欢这种自我刺激",
+   "category": "指代不明",
+   "severity": "minor",
+   "rationale": "所指为上文的大鼠（动物），汉语指物第三人称复数应用“它们”；“他们”指人，指代对象错误。",
+   "basis": "style_rules.md 第6条（指代不明）",
+   "confidence": 0.85,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch04_s006",
+   "line_start": 615,
+   "original": "唤醒状态",
+   "replacement": "觉醒状态",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同一英文 arousal 在本小节译为两种中文：615 行作“唤醒状态”，617 行“一般觉醒水平”、618 行“觉醒或注意力”作“觉醒”；术语表定为“觉醒”，应统一，避免同一段内概念名漂移。",
+   "basis": "chap0/preface.tex:591 `arousal && 觉醒`；本章 370/617/618 行均用“觉醒”",
+   "confidence": 0.9,
+   "agent": "terms"
+  }
+ ]
+}

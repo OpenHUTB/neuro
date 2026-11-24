@@ -1,0 +1,100 @@
+1092    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+These studies suggest that in each stage of sleep 
+the cerebral cortex undergoes synaptic reorganiza­
+tion to consolidate the memory of specific types of 
+salient information. Conversely, this memory consoli­
+dation is lost when subjects are deprived of sleep or 
+have fragmented sleep. A related theory, proposed 
+by Giulio Tononi and Chiara Cirelli, is that rebalanc­
+ing of synaptic strengths based on recent experience 
+(synaptic homeostasis) occurs during sleep. The size 
+of many excitatory synapses is increased during learn­
+ing, requiring that some excitatory inputs be reduced 
+to avoid overexciting the target neuron. Tononi and 
+Cirelli found that the size of smaller synapses in motor 
+and sensory cortex is reduced during sleep, resulting 
+in strong inputs being strengthened while competing 
+weaker ones are removed.
+Diseases that cause sleep loss or that wake people 
+from sleep can impair cognition. For example, obstructive 
+sleep apnea can severely fragment sleep, resulting in 
+daytime sleepiness, inattention, and other cognitive 
+impairments. Fragmented sleep is also common in 
+Alzheimer disease. Alzheimer patients tend to have 
+fewer neurons in the ventrolateral preoptic nucleus, 
+and the extent of neuronal loss correlates with their 
+degree of sleep fragmentation. Whether treating sleep 
+fragmentation can improve cognition in Alzheimer 
+patients remains to be determined.
+Sleep Changes With Age
+Sleep changes with age in striking and characteristic 
+ways. As every new parent quickly learns, the lengthy 
+sleep time of a newborn is distributed almost ran­
+domly throughout the day. Although the EEG rhythms 
+in newborns are not as well formed as those of older 
+children or adults, more than 50% (8–9 hours per day) 
+of that sleep is spent in a state much like REM sleep.
+Sleep recordings from a premature infant exhibit 
+an even higher percentage of REM-like sleep, indicat­
+ing that in utero the fetus spends a large fraction of 
+the day in a brain-activated but movement-inhibited 
+state. As neuronal activity influences the development 
+of functional circuits in the brain (Chapters 48 and 49), 
+it is reasonable to think that the spontaneous activity of 
+the immature brain during sleep facilitates the devel­
+opment of neural circuits.
+By approximately 4 months of age, the average 
+baby begins to show diurnal rhythms that are synchro­
+nized with day and night, much to the relief of weary 
+parents. The total duration of sleep gradually declines, 
+and by 5 years of age, the child may sleep 11 hours 
+each night plus a nap, and 10 hours of sleep is typical 
+around age 10. At these early ages, sleep is deep; stage 
+N3 is prominent, with an abundance of delta waves in 
+the EEG. As a result, children are not easily wakened 
+by environmental stimuli.
+With age, sleep becomes lighter and more frag­
+mented. The percentage of time spent in stage N3 
+sleep drops across adulthood, and by the age of 50 to 
+60, it is not unusual for N3 to fade entirely, especially in 
+men. This shift toward lighter stages of non-REM sleep 
+results in two to three times as many spontaneous 
+awakenings and more easily disrupted sleep. Many 
+sleep disorders, including insomnia and sleep apnea, 
+become more prevalent with age, and insomnia is com­
+mon, often due to waking in response to neural signals 
+to empty the bladder or due to discomfort from meno­
+pausal symptoms or from arthritis and other diseases. 
+Why this change occurs with age is unclear; homeo­
+static sleep pressure appears normal, but the neural 
+mechanisms for producing deep non-REM sleep may 
+be less effective.
+Disruptions in Sleep Circuitry Contribute to 
+Many Sleep Disorders
+Insomnia May Be Caused by Incomplete Inhibition 
+of the Arousal System
+Insomnia is one of the most common problems in all 
+of medicine, yet the underlying neurobiology remains 
+a mystery. Insomnia is defined as difficulty falling 
+asleep or trouble staying asleep, so that function the 
+next day is impaired. Positron emission tomography 
+studies in patients with chronic insomnia demonstrate 
+unusual activation of brain arousal systems during 
+sleep, and the EEG often shows persistence of high-
+frequency activity (15–30 Hz) that is usually seen only 
+during wake.
+In addition, rats exposed to acute stress show 
+high-frequency EEG activity during sleep, as well as 
+simultaneous activity in neurons of the ventrolateral 
+preoptic nucleus and components of the arousal sys­
+tem, such as the locus ceruleus and histamine neurons. 
+This simultaneous activation can produce a unique 
+state in which the EEG shows slow waves consistent 
+with sleep along with high-frequency activity consist­
+ent with the awake state; this may explain why some 
+patients appear asleep on the polysomnogram record­
+ing but they may feel awake.
+Clinically, insomnia is often treated with cogni­
+tive behavioral therapy that is aimed at reducing 
+the hyperarousal and improving sleep habits. Some 
+patients may be treated with benzodiazepines and 

@@ -1,0 +1,63 @@
+16
+Neurotransmitters
+A Chemical Messenger Must Meet Four 
+Criteria to Be Considered a Neurotransmitter
+Before considering the biochemical processes involved 
+in synaptic transmission, it is important to make clear 
+what is meant by a chemical transmitter. The concept is 
+empirical and has changed over the years with increased 
+understanding of synaptic transmission and a corre­
+sponding expansion of signaling agents. The concept that 
+a released chemical could act as a transmitter was intro­
+duced by the British physician George Oliver and his 
+colleague Edward Albert Schaefer, who in 1894 reported 
+that injection of an adrenal gland extract increases blood 
+pressure (Sir Henry Dale claimed that Oliver discovered 
+this by injecting the extract into his own son). The constit­
+uent responsible was independently identified by three 
+laboratories in 1897, and competing claims for priority 
+provide one reason that this transmitter has 38 different 
+names in the Merck Index, including adrenaline (as it was 
+obtained from the adrenal gland) and epinephrine.
+Experiments reported in 1904 by Thomas Elliott, 
+a student in the lab of the physiologist John Langley, 
+are generally credited as the first report of chemical 
+neurotransmission. Elliott concluded that “adrenaline 
+might then be the chemical stimulant liberated on each 
+occasion when the impulse arrives at the periphery.” 
+Not incidentally, Elliott also proposed as early as 1914 
+that nerves could accumulate transmitter by an uptake 
+system, suggesting that adrenal gland signaling might 
+“depend on what could be picked up from the circulat­
+ing blood and stored in its nerve endings,” although 
+uptake mechanisms were not demonstrated until more 
+than 40 years later.
+A Chemical Messenger Must Meet Four Criteria to Be 
+Considered a Neurotransmitter
+Only a Few Small-Molecule Substances Act as Transmitters
+Acetylcholine
+Biogenic Amine Transmitters
+Amino Acid Transmitters
+ATP and Adenosine
+Small-Molecule Transmitters Are Actively Taken Up Into 
+Vesicles
+Many Neuroactive Peptides Serve as Transmitters
+Peptides and Small-Molecule Transmitters Differ in Several 
+Ways
+Peptides and Small-Molecule Transmitters Can Be 
+Co-released
+Removal of Transmitter From the Synaptic Cleft Terminates 
+Synaptic Transmission
+Highlights
+C
+hemical synaptic transmission can be 
+divided into four steps: (1) synthesis and stor­
+age of a transmitter substance, (2) release of 
+the transmitter, (3) interaction of the transmitter with 
+receptors at the postsynaptic membrane, and (4) 
+removal of the transmitter from the synapse. In the 
+previous chapters, we considered steps 2 and 3. We 
+now turn to the initial and final steps of chemical syn­
+aptic transmission: the synthesis and storage of trans­
+mitter molecules and their removal from the synaptic 
+cleft after synaptic action.

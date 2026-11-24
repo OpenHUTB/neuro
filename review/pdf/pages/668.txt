@@ -1,0 +1,76 @@
+Chapter 26 / Auditory Processing by the Cochlea    623
+Figure 26–18  The firing pattern of a cochlear nerve fiber.  A 
+cochlear nerve fiber is stimulated for somewhat more than 
+250 ms with a tone burst at about 5 kHz, the cell’s character­
+istic frequency. After a quiet period, the stimulus is repeated. 
+Histograms show the average response patterns of the fiber as 
+a function of stimulus level. The sample period is divided into 
+discrete temporal bins, and the number of spikes occurring in 
+each bin is displayed. An initial, phasic increase in firing is cor­
+related with the onset of the stimulus. The discharge continues 
+during the remainder of the stimulus during adaptation, but 
+decreases following termination. This pattern is evident when 
+the stimulus is 20 dB or more above threshold. Activity gradu­
+ally returns to baseline during the interval between stimuli. 
+(Adapted, with permission, from Kiang 1965.)
+0 dB SPL, characteristically have high rates of sponta­
+neous activity and produce saturating responses for 
+stimulation at moderate intensities, approximately 
+30 dB SPL. At the opposite extreme, the least sensitive 
+afferent fibers have very little spontaneous activity 
+and much higher thresholds, but respond in a graded 
+fashion to levels even in excess of 100 dB SPL. The 
+activity patterns of most fibers range between these 
+extremes.
+The afferent neurons of lowest sensitivity contact 
+the surface of an inner hair cell nearest the axis of the 
+cochlear spiral. The most sensitive afferent neurons, on 
+the other hand, contact the hair cell’s opposite side. The 
+multiple innervation of each inner hair cell is therefore 
+not redundant. Instead, the output from a given hair 
+cell is directed into parallel channels of differing sensi­
+tivity and dynamic range.
+The firing pattern of fibers in the eighth cranial 
+nerve exhibits both phasic and tonic components. 
+Brisk firing occurs at the onset of a tone but, as adap­
+tation occurs, the firing rate declines to a plateau level 
+over a few tens of milliseconds. When stimulation 
+ceases, there is usually a transitory cessation of activ­
+ity with a similar time course to that of adaptation, 
+before gradual resumption of the spontaneous firing 
+rate (Figure 26–18).
+When a periodic stimulus such as a pure tone is 
+presented, the firing pattern of a cochlear nerve fiber 
+encodes information about the periodicity of the stim­
+ulus. For example, a relatively low-frequency tone at a 
+moderate intensity might produce one spike in a nerve 
+fiber during each cycle of stimulation. The phase of 
+firing is also stereotyped. Each action potential might 
+occur, for example, during the compressive phase of 
+the stimulus. As the stimulation frequency rises, the 
+stimuli eventually become so rapid that the nerve fiber 
+can no longer produce action potentials on a cycle-by-
+cycle basis. Up to a frequency in excess of 3 kHz, how­
+ever, phase-locking persists; a fiber may produce an 
+action potential only every few cycles of the stimulus, 
+but its firing continues to occur at a particular phase in 
+the stimulus cycle.
+Periodicity in neuronal firing enhances the infor­
+mation about the stimulus frequency. Any pure tone 
+of sufficient level evokes firing in numerous cochlear 
+nerve fibers. Those fibers whose characteristic fre­
+quency coincides with the frequency of the stimulus 
+respond at the lowest stimulus level, but respond still 
+more briskly for stimuli of moderate intensity. Other 
+nerve fibers with characteristic frequencies further 
+from the stimulus also respond, although less vigor­
+ously. Regardless of their characteristic frequencies, 
+however, all the responsive fibers may display phase 
+10 dB
+20 dB
+30 dB
+40 dB
+0
+250
+Time (ms)
+Duration of tone at characteristic frequency

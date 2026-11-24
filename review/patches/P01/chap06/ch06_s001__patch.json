@@ -1,0 +1,161 @@
+{
+ "unit_id": "ch06_s001",
+ "applied": [
+  {
+   "unit_id": "ch06_s001",
+   "line_start": 34,
+   "original": "追踪大脑功能，这些变化是对神经活动的响应。",
+   "replacement": "追踪大脑功能。",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "前半句已用“响应神经活动而发生的……变化”说明因果关系，句末“这些变化是对神经活动的响应”重复同一信息，属同义反复的杂糅句式，删去后句意完整。",
+   "basis": "现代汉语避免同义反复；英文原文 changes in local blood oxygenation that occur in response to neural activity 只表达一次因果",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001",
+   "line_start": 40,
+   "original": "大多数现代\\textit{核磁共振成像}机器都是 3 \\textit{特斯拉}",
+   "replacement": "大多数现代\\textit{核磁共振成像}机器的场强都是 3 \\textit{特斯拉}",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“机器都是 3 特斯拉”缺中心语，机器本身不能等于场强单位，须补出“的场强”才与“3 特斯拉”搭配。",
+   "basis": "“以特斯拉为单位进行量化”一句已确立所量化对象为磁场强度",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001",
+   "line_start": 41,
+   "original": "会提供了一些优势",
+   "replacement": "会提供一些优势",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "能愿动词“会”表将来/可能，与表完成的“了”冲突，二者不能同现。",
+   "basis": "“会+了”为时体助词误用，汉语语法通则",
+   "confidence": 0.9,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001",
+   "line_start": 48,
+   "original": "头戴头盔状的头部线圈，接收来自大脑的信号",
+   "replacement": "头戴头盔状的头部线圈，该线圈接收来自大脑的信号",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "原句承前主语为“受试者”，则“接收来自大脑的信号”变成受试者接收，与物理事实不符；补出“该线圈”明确施事。",
+   "basis": "英文原文 which receives signals from the brain 的先行词为 head coil",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001",
+   "line_start": 50,
+   "original": "视觉刺激通常通过头部线圈上的一面镜子观察",
+   "replacement": "受试者通常通过头部线圈上的一面镜子观察视觉刺激",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“视觉刺激……观察”主谓错配，刺激不能被观察，缺“观察”的施事；改为受试者作主语、刺激作宾语。",
+   "basis": "英文原文 Visual stimuli are typically viewed through a mirror 为受事主语句，汉语宜还原施事",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001",
+   "line_start": 54,
+   "original": "使用按钮框的手动响应",
+   "replacement": "使用按键盒的手动响应",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "button box 在实验心理学/神经影像中通指“按键盒”，“按钮框”是逐字硬译，易误解为界面控件。",
+   "basis": "button box 通行译名“按键盒/反应盒”；本句语境为 MRI 被试手动反应装置",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001",
+   "line_start": 56,
+   "original": "限制了一些实验任务",
+   "replacement": "限制了可以开展的实验任务种类",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "原文 constrains which experimental tasks are possible 限制的是“任务可行性/范围”，译作“限制了一些实验任务”语义偏移且动宾搭配含混。",
+   "basis": "英文原文 which experimental tasks are possible 为范围限定",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001",
+   "line_start": 71,
+   "original": "大脑中氢原子中的质子",
+   "replacement": "大脑中氢原子内的质子",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "同一句中连用两个“中”，且“氢原子中的质子”与“大脑中”层级重复，改为“内”区分层次。",
+   "basis": "汉语避免同形介词叠用，层次宜用“中……内”区分",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001",
+   "line_start": 72,
+   "original": "这些轴的子集与该磁场对齐",
+   "replacement": "这些轴的一部分与该磁场对齐",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "subset 在此为普通量词义（一部分），译作数学术语“子集”不当，读者会误以为集合论概念。",
+   "basis": "英文原文 a subset of these axes 为日常用法",
+   "confidence": 0.65,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001",
+   "line_start": 77,
+   "original": "磁梯度可调整整个大脑正交方向的场强",
+   "replacement": "磁梯度可调整整个大脑中正交方向的场强",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“整个大脑正交方向的场强”缺少方位介词，修饰关系不清，补“中”后“整个大脑中/正交方向”层次明确。",
+   "basis": "汉语方位短语需介词衔接；“整个大脑”为处所而非修饰语",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001",
+   "line_start": 80,
+   "original": "时，并且由于质子在横向平面中由于与其他原子和分子的局部相互作用而变得不同步（T2），并且由于质子中的不均匀性磁场（T2 *）（4）。",
+   "replacement": "时，也发生在质子在横向平面中由于与其他原子和分子的局部相互作用而变得不同步（T2）时，以及由于磁场的不均匀性而不同步（T2*）（4）时。",
+   "category": "句式杂糅",
+   "severity": "major",
+   "rationale": "“发生在……时，并且由于……并且由于……”把“发生在……时”与“由于……”两种句式硬拼，后两个分句缺谓语；另“质子中的不均匀性磁场”语序颠倒，应为“磁场的不均匀性”。",
+   "basis": "英文原文为 this relaxation occurs when …, and because of …, and because of field inhomogeneities；汉语需补出“（也）发生在……时”",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001",
+   "line_start": 83,
+   "original": "处于基准状态时",
+   "replacement": "处于基线状态时",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "baseline 在影像学中指“基线（状态）”，“基准状态”多指测量基准/标准态，与上下文“该区域活跃时”的对照不符。",
+   "basis": "baseline condition 通行译法为“基线状态”；同段“活跃时”与之构成对照",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s001",
+   "line_start": 86,
+   "original": "导致更快的 T2 * 衰减和更低的",
+   "replacement": "导致更快的 T2* 衰减和更低的",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "T2* 为整体符号，星号前的空格系排版残留，会造成“T2 乘……”的误读，应与前文统一写作 T2*。",
+   "basis": "MRI 术语 T2*（T2 star）为不可分的符号；同小节 g011 处已统一",
+   "confidence": 0.7,
+   "agent": "grammar"
+  }
+ ]
+}

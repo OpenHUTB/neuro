@@ -1,0 +1,105 @@
+Chapter 30 / Principles of Sensorimotor Control    723
+influenced by our movements. For example, the ocular 
+motor system controls the eyes’ sensory input by ori­
+enting the fovea to points of interest within the visual 
+scene. Thus, movement can be used to efficiently gather 
+information, a process termed active sensing. Active 
+sensing involves two main processes: perception, by 
+which we process sensory information and make infer­
+ences about the world, and action, by which we choose 
+how to sample the world to obtain useful sensory 
+information. Eye movements can betray the difference 
+between skilled and amateur performers. For example, 
+a batsman in the game of cricket will make a predictive 
+saccade to the place where he expects a bowled ball to 
+hit the ground, wait for it to bounce, and use a pursuit 
+eye movement to follow the ball’s trajectory after the 
+bounce. A shorter latency for this first saccade distin­
+guishes expert from amateur batsmen. Therefore, the 
+motor system can also be used to improve our sensing 
+of the world so as to gather information that, in turn, 
+helps us achieve our motor goals.
+Prediction Can Compensate for 
+Sensorimotor Delays
+As we have seen, delays in feedback can lead to prob­
+lems during a movement, as the delayed informa­
+tion does not reflect the present state of the body and 
+world. Two strategies, intermittency and prediction, 
+can compensate for such delays and thus increase 
+accuracy of information during movement. With inter­
+mittency, movement is momentarily interrupted by 
+rest, as in eye saccades and manual tracking. Provided 
+the interval of rest is greater than the time delay of the 
+sensorimotor loop, intermittency fosters more accurate 
+sensory feedback. Prediction is a better strategy and, as 
+we have seen, can form a major component of a state 
+estimator.
+The nervous system uses different modes of con­
+trol that depend on prediction and sensory feedback 
+to different extents. These modes are nicely illustrated 
+by differences in object manipulation under different 
+conditions. When an object’s behavior is unpredictable, 
+sensory feedback provides the most useful signal for 
+estimating load. For example, when flying a kite, we 
+need to adjust our grip almost continuously in response 
+to unpredictable wind currents. When dealing with 
+such unpredictability, grip force needs to be high to pre­
+vent slippage because adjustments to grip tend to lag 
+behind changes in load force (Figure 30–6A).
+However, when handling objects with stable proper­
+ties, predictive control mechanisms can be effective. For 
+example, when the load is increased by a self-generated 
+action, such as moving the arm, the grip force increases 
+instantaneously with load force (Figure 30–6B). Sensory 
+detection of the load would be too slow to account for 
+this rapid increase in grip force.
+Such predictive control is essential for the rapid 
+movements commonly observed in dexterous behav­
+ior. Indeed, this predictive ability can be demonstrated 
+easily with the “waiter task.” Hold a weighty book on 
+the palm of your hand with an outstretched arm. If 
+you then use your other hand to remove the book (like 
+a waiter removing objects from a tray), the support­
+ing hand remains stationary. This shows our ability to 
+anticipate a change in load caused by our own action 
+and thus generate an appropriate and exquisitely timed 
+change in muscle activity. In contrast, if someone else 
+removes the book from your hand, even though you 
+are watching the removal, it is close to impossible to 
+maintain the hand stationary. We will see how cerebel­
+lar lesions affect this ability to predict, leading to a lack 
+of such a coordinated response (Chapter 37).
+Detecting any discrepancies between predicted 
+and actual sensory feedback is also essential in motor 
+control. This discrepancy, termed sensory prediction 
+error, can drive learning of internal models and also 
+be used for control. For example, when we pick up 
+an object, we anticipate when the object will lift off 
+the surface. The brain is particularly sensitive to the 
+occurrence of unexpected events or the nonoccurrence 
+of expected events (ie, to sensory prediction errors). 
+Thus, if an object is lighter or heavier than expected 
+and therefore lifts off too early or cannot be lifted, reac­
+tive responses are initiated.
+In addition to its use in compensating for delays, 
+prediction is a key element in sensory processing. 
+Sensory feedback can arise as a consequence of both 
+external events and our own movements. In the 
+sensory receptors, these two sources are not distin­
+guishable, as sensory signals do not carry a label of 
+“external stimulus” or “internal stimulus.” Sensitiv­
+ity to external events can be amplified by reducing 
+the feedback from our own movement. Thus, sub­
+tracting predictions of sensory signals that arise from 
+our own movements from the total sensory feedback 
+enhances the signals that carry information about 
+external events. Such a mechanism is responsible 
+for the fact that self-tickling is a less intense experi­
+ence than tickling by another. When subjects were asked 
+to tickle themselves using a robotic interface, but a 
+time delay was introduced between the motor com­
+mand and the resulting tactile input, the ticklishness 
+increased. With such delayed tactile input, the predic­
+tions become inaccurate and thus fails to cancel the 
+sensory feedback, resulting in the increased tickle 
+sensation. Such predictive modulation of sensory 

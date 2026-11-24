@@ -1,0 +1,339 @@
+{
+ "unit_id": "ch00_g049",
+ "entries": [
+  {
+   "en": "mitogen-activated/ERK kinase (MEK)",
+   "zh": "有丝分裂原活化/细胞外信号调节激酶",
+   "abbrev": [
+    "MEK"
+   ],
+   "source_line": 4439
+  },
+  {
+   "en": "mitogen-activated protein kinase (MAP kinase, MAPK)",
+   "zh": "有丝分裂原活化蛋白激酶",
+   "abbrev": [
+    "MAP kinase, MAPK"
+   ],
+   "source_line": 4436
+  },
+  {
+   "en": "miniature Excitatory PostSynaptic Potential (mEPSP)",
+   "zh": "微兴奋性突触后电位",
+   "abbrev": [
+    "mEPSP"
+   ],
+   "source_line": 4424
+  },
+  {
+   "en": "mid-subcallosal cingulate (Mid-SCC)",
+   "zh": "中下胼胝体扣带皮层",
+   "abbrev": [
+    "Mid-SCC"
+   ],
+   "source_line": 4412
+  },
+  {
+   "en": "Excitatory PostSynaptic Potential (EPSP)",
+   "zh": "兴奋性突触后电位",
+   "abbrev": [
+    "EPSP"
+   ],
+   "source_line": 2234
+  },
+  {
+   "en": "field excitatory postsynaptic potential (fEPSP)",
+   "zh": "兴奋性突触后电位场",
+   "abbrev": [
+    "fEPSP"
+   ],
+   "source_line": 2372
+  },
+  {
+   "en": "extracellular signal-regulated kinase",
+   "zh": "细胞外信号调节激酶",
+   "abbrev": [],
+   "source_line": 2276
+  },
+  {
+   "en": "midbrain-hindbrain boundary (MHB)",
+   "zh": "中脑和后脑边界",
+   "abbrev": [
+    "MHB"
+   ],
+   "source_line": 4379
+  },
+  {
+   "en": "microtubule-associated protein tau",
+   "zh": "微管相关蛋白, tau蛋白",
+   "abbrev": [],
+   "source_line": 4397
+  },
+  {
+   "en": "mild cognitive impairment (MCI)",
+   "zh": "轻度认知损伤",
+   "abbrev": [
+    "MCI"
+   ],
+   "source_line": 4415
+  },
+  {
+   "en": "excitatory postsynaptic currents (EPSCs)",
+   "zh": "兴奋性突触后电流",
+   "abbrev": [
+    "EPSCs"
+   ],
+   "source_line": 2231
+  },
+  {
+   "en": "microtubule-associated proteins (MAPs)",
+   "zh": "微管相关蛋白",
+   "abbrev": [
+    "MAPs"
+   ],
+   "source_line": 4385
+  },
+  {
+   "en": "middle cingulate cortex (MCC)",
+   "zh": "中扣带皮层",
+   "abbrev": [
+    "MCC"
+   ],
+   "source_line": 4403
+  },
+  {
+   "en": "Miyoshi myopathy",
+   "zh": "三好氏肌肉病变",
+   "abbrev": [],
+   "source_line": 4448
+  },
+  {
+   "en": "inhibitory postsynaptic potential (IPSP)",
+   "zh": "抑制性突触后电位",
+   "abbrev": [
+    "IPSP"
+   ],
+   "source_line": 3290
+  },
+  {
+   "en": "microRNA (miRNA)",
+   "zh": "微小核糖核酸",
+   "abbrev": [
+    "miRNA"
+   ],
+   "source_line": 4376
+  },
+  {
+   "en": "middle cerebellar peduncle (MCP)",
+   "zh": "小脑中脚",
+   "abbrev": [
+    "MCP"
+   ],
+   "source_line": 4382
+  },
+  {
+   "en": "midsagittal section",
+   "zh": "正中矢状断面",
+   "abbrev": [],
+   "source_line": 4388
+  },
+  {
+   "en": "membrane time constant",
+   "zh": "膜时间常数",
+   "abbrev": [],
+   "source_line": 4391
+  },
+  {
+   "en": "Mild Major Depressive Disorder",
+   "zh": "轻度抑郁",
+   "abbrev": [],
+   "source_line": 4418
+  },
+  {
+   "en": "MK801",
+   "zh": "佐环平/地卓西平",
+   "abbrev": [],
+   "source_line": 4451
+  },
+  {
+   "en": "Moderate Major Depressive Disorder",
+   "zh": "中度抑郁",
+   "abbrev": [],
+   "source_line": 4457
+  },
+  {
+   "en": "guanylate kinase associated protein (GK-associated protein)",
+   "zh": "鸟苷酸激酶相关蛋白",
+   "abbrev": [],
+   "source_line": 2886
+  },
+  {
+   "en": "Molecular Genetics",
+   "zh": "分子遗传学",
+   "abbrev": [],
+   "source_line": 4460
+  },
+  {
+   "en": "potential postsynaptic",
+   "zh": "突触后电位",
+   "abbrev": [],
+   "source_line": 5656
+  },
+  {
+   "en": "anterior cingulate cortex (ACC)",
+   "zh": "前扣带皮层",
+   "abbrev": [
+    "ACC"
+   ],
+   "source_line": 482
+  },
+  {
+   "en": "Calcium-calmodulin (CaM)-dependent protein kinase II (CaMKII)",
+   "zh": "钙/钙调蛋白依赖性蛋白激酶 2",
+   "abbrev": [
+    "CaM",
+    "CaMKII"
+   ],
+   "source_line": 955
+  },
+  {
+   "en": "cGMP-dependent protein kinase (PKG)",
+   "zh": "环磷酸腺苷依赖蛋白激酶",
+   "abbrev": [
+    "PKG"
+   ],
+   "source_line": 1151
+  },
+  {
+   "en": "dorsal anterior cingulate cortex (dACC)",
+   "zh": "背前扣带皮层",
+   "abbrev": [
+    "dACC"
+   ],
+   "source_line": 1863
+  },
+  {
+   "en": "Michael Young",
+   "zh": "迈克尔杨",
+   "abbrev": [],
+   "source_line": 4373
+  },
+  {
+   "en": "Michaelis-Menten equation",
+   "zh": "米氏方程",
+   "abbrev": [],
+   "source_line": 4394
+  },
+  {
+   "en": "Middle cranial fossa",
+   "zh": "中颅窝",
+   "abbrev": [],
+   "source_line": 4406
+  },
+  {
+   "en": "mind bindness",
+   "zh": "心智失明",
+   "abbrev": [],
+   "source_line": 4421
+  },
+  {
+   "en": "missense mutation",
+   "zh": "错义突变",
+   "abbrev": [],
+   "source_line": 4433
+  },
+  {
+   "en": "Mitral cell",
+   "zh": "僧帽细胞",
+   "abbrev": [],
+   "source_line": 4442
+  },
+  {
+   "en": "Mitral cell",
+   "zh": "僧帽细胞",
+   "abbrev": [],
+   "source_line": 4445
+  },
+  {
+   "en": "PIWI-interacting RNA (piRNA)",
+   "zh": "与Piwi蛋白相作用的核糖核酸",
+   "abbrev": [
+    "piRNA"
+   ],
+   "source_line": 5476
+  },
+  {
+   "en": "protein kinase A (PKA)",
+   "zh": "蛋白激酶A",
+   "abbrev": [
+    "PKA"
+   ],
+   "source_line": 5784
+  },
+  {
+   "en": "protein kinase B (PKA, Akt)",
+   "zh": "蛋白激酶B",
+   "abbrev": [
+    "PKA, Akt"
+   ],
+   "source_line": 5787
+  },
+  {
+   "en": "protein kinase C (PKC)",
+   "zh": "蛋白激酶C",
+   "abbrev": [
+    "PKC"
+   ],
+   "source_line": 5790
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

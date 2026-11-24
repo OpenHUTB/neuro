@@ -1,0 +1,97 @@
+Chapter 32 / Sensory-Motor Integration in the Spinal Cord    765
+Figure 32–2  The muscle spindle detects changes in 
+muscle length.
+A. The main components of the muscle spindle are 
+intrafusal muscle fibers, sensory axon endings, and motor 
+axon endings. The intrafusal fibers are specialized mus­
+cle fibers with central regions that are not contractile. 
+Gamma motor neurons innervate the contractile polar 
+regions of the intrafusal fibers. Contraction of the polar 
+regions pulls on the central regions of the intrafusal fiber 
+from both ends. The sensory endings spiral around the 
+central regions of the intrafusal fibers and are responsive 
+to stretch of these fibers. (Adapted, with permission, from 
+Hulliger 1984. Copyright © Springer-Verlag 1984.)
+B. The muscle spindle contains three types of intrafusal 
+fibers: dynamic nuclear bag, static nuclear bag, and 
+nuclear chain fibers. A single Ia sensory axon innervates all 
+three types of fibers, forming a primary sensory ending. 
+Type II sensory axons innervate the nuclear chain fibers 
+and static bag fibers, forming a secondary sensory ending. 
+Two types of motor neurons innervate different intrafusal 
+fibers. Dynamic gamma motor neurons innervate only 
+dynamic bag fibers; static gamma motor neurons inner­
+vate various combinations of chain and static bag fibers. 
+(Adapted, with permission, from Boyd 1980. Copyright © 
+1980. Published by Elsevier Ltd.)
+C. Selective stimulation of the two types of gamma motor 
+neurons has different effects on the firing of the Ia sen­
+sory fibers from the spindle. Without gamma stimulation, 
+the Ia fiber shows a small dynamic response to muscle 
+stretch and a modest increase in steady-state firing. When 
+a static gamma motor neuron is stimulated, the steady-
+state response of the Ia fiber increases but the dynamic 
+response decreases. When a dynamic gamma motor neu­
+ron is stimulated, the dynamic response of the Ia fiber is 
+markedly enhanced, but the steady-state response gradu­
+ally returns to its original level. (Adapted, with permission, 
+from Brown and Matthews 1966.)
+Afferent
+axons
+Efferent
+axons
+Gamma motor
+neuron endings
+Sensory
+endings
+Capsule
+Intrafusal
+muscle
+ﬁbers
+II sensory
+ﬁber
+Ia sensory
+ﬁber
+Static gamma
+motor neuron
+Dynamic gamma
+motor neuron
+A  Muscle spindle
+Dynamic nuclear
+bag ﬁber
+Static nuclear
+bag ﬁber
+Nuclear
+chain ﬁbers
+B  Intrafusal ﬁbers of the muscle spindle
+C  Response of Ia sensory ﬁber to selective
+ 
+activation of gamma motor neurons
+Stretch alone
+Dynamic response
+Steady-state response
+0
+Stimulate static gamma motor neurons
+200
+0
+Stimulate dynamic gamma motor neurons
+Stretch
+pps
+200
+0
+6
+0.2 s
+pps
+0
+200
+pps
+The pattern of connections of Ia fibers to motor 
+neurons can be shown directly by intracellular record­
+ing. Ia fibers from a given muscle excite not only the 
+motor neurons innervating that same (homonymous) 
+muscle but also the motor neurons innervating other 
+(heteronymous) muscles with a similar mechanical 
+action.
+Lorne Mendell and Elwood Henneman used a 
+computer enhancement technique called spike-triggered 
+averaging to determine the extent to which the action 

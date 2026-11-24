@@ -1,0 +1,104 @@
+Chapter 18 / Receptors of the Somatosensory System    409
+The information conveyed by receptors in the viscera 
+is crucial for regulating autonomic functions, particu­
+larly in the cardiovascular, respiratory, digestive, and 
+renal systems, although most of the stimuli registered 
+by these receptors do not lead to conscious sensations. 
+Interoceptors are primarily chemoreceptors that moni­
+tor organ function through such indicators as blood 
+gases and pH, and mechanoreceptors that sense tissue 
+distention, which may be perceived as painful.
+This diverse group of sensory functions may seem 
+an unlikely combination to form a sensory system. 
+We treat all of the somatic senses in one introductory 
+chapter because they are mediated by one class of sen­
+sory neurons, the dorsal root ganglion (DRG) neurons. 
+Somatosensory information from the skin, muscles, 
+joint capsules, and viscera is conveyed by DRG neu­
+rons innervating the limbs and trunk or by trigeminal 
+sensory neurons that innervate cranial structures (the 
+face, lips, oral cavity, conjunctiva, and dura mater). 
+These sensory neurons perform two major functions: 
+the transduction and encoding of stimuli into electri­
+cal signals and the transmission of those signals to the 
+central nervous system.
+The study of somatic sensation has been revo­
+lutionized in the past 10 years by three important 
+advances. First, the development of transgenic mice 
+with fluorescent reporters of gene expression in DRG 
+neurons has allowed neuroscientists to assess the 
+physiological responses of specific receptor classes 
+and their anatomical projections to sensory receptors 
+in the body and in the central nervous system. Func­
+tional imaging of individual DRG neurons expressing 
+genetically encoded calcium sensors such as GCaMP6 
+enables simultaneous optical recordings of activity 
+from populations of receptor neurons innervating a 
+specific region of the body, thereby providing a useful 
+tool for analyzing ensemble responses to somatosen­
+sory stimuli. Second, studies of isolated DRG neurons 
+in vitro, or in reduced skin-nerve preparations, ena­
+ble biophysical assessment of receptor responses and 
+characterization of ion channels expressed in individ­
+ual somatosensory neurons. Third, the identification of 
+Piezo protein ion channels as the molecular transduc­
+ers of touch and proprioception in mammalian mecha­
+noreceptors has provided a novel system for assessing 
+the role of these channels in the senses of touch, pro­
+prioception, and visceral function.
+In this chapter, we consider the principles com­
+mon to all DRG neurons and those that distinguish 
+their individual sensory function. We begin with a 
+description of the peripheral nerves and their organi­
+zation, followed by a survey of the receptor classes 
+responsible for each of the major bodily senses. We 
+also examine the sensory transduction mechanisms 
+that convert various stimulus energies into electrical 
+signals. We then describe the integration of informa­
+tion by the parent axon from multiple receptors in its 
+receptive field and conclude with a discussion of the 
+central processing centers for each submodality in the 
+spinal cord and brain stem. Higher-order processing of 
+touch, pain, proprioception, and autonomic regulation 
+of viscera is described in later chapters.
+Dorsal Root Ganglion Neurons Are the Primary 
+Sensory Receptor Cells of the Somatosensory 
+System
+The cell body of a DRG neuron lies in a ganglion on 
+the dorsal root of a spinal or cranial nerve. Dorsal root 
+ganglion neurons originate from the neural crest and 
+are intimately associated with the nearby segment of 
+the spinal cord. Individual neurons in a DRG respond 
+selectively to specific types of stimuli because of 
+morphological and molecular specializations of their 
+peripheral terminals.
+Dorsal root ganglion neurons are a type of bipo­
+lar cell, called pseudo-unipolar cells. The axon of a 
+DRG neuron has two branches, one projecting to the 
+periphery and one projecting to the central nervous 
+system (Figure 18–1). The peripheral terminals of indi­
+vidual DRG neurons innervate the skin, muscle, joint 
+capsules, or viscera and contain receptors special­
+ized for particular kinds of stimuli. The region of the 
+body innervated by these sensory endings is called a 
+dermatome (see Figure 18-13). Sensory peripheral nerve 
+endings differ in receptor morphology and stimulus 
+selectivity, allowing them to detect mechanical, ther­
+mal, or chemical events. The central branches termi­
+nate in the spinal cord or brain stem, forming the first 
+synapses in somatosensory pathways. Thus, the axon 
+of each DRG cell serves as a single transmission line 
+with one polarity between the receptor terminal and 
+the central nervous system. This axon is called the 
+primary afferent fiber.
+Individual primary afferent fibers innervating a 
+particular region of the body, such as the thumb or 
+fingers, are grouped together into bundles or fasci­
+cles of axons forming the peripheral nerves. They are 
+guided during development to a specific location in 
+the body by various trophic factors such as brain-
+derived neurotrophic factor (BDNF), neurotrophin-3 
+(NT3), neurotrophin-4 (NT4), or nerve growth fac­
+tor (NGF). The peripheral nerves also include motor 
+axons innervating nearby muscles, blood vessels, 
+glands, or viscera.

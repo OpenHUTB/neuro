@@ -1,0 +1,55 @@
+1200    Part VII / Development and the Emergence of Behavior
+B  Mature central synapse
+Axon
+Dendrite
+Spine
+Active zone
+protein
+Axonal process
+Mitochondria
+Active
+zone
+Vesicles
+Nerve terminal
+Dendrite
+A  Development stages
+t = 0
+t + 60 min
+t + 600 min
+Filopodium
+Immature
+spine
+NMDA and
+AMPA 
+receptors
+Figure 48–15  Ultrastructure of a synapse in the mammalian 
+central nervous system.
+A. Initial contact between an axon and a filopodium on 
+a developing dendrite leads to a stable dendritic spine 
+and an axodendritic synapse. This entire process can 
+take as little as 60 minutes. (Abbreviations: AMPA, 
+α-amino-3-hydroxy-5-methylisoxazole-4-propionate acid; NMDA, 
+N-methyl-d-aspartate.)
+B. In a mature interneuron synapse in the cerebellum, synaptic 
+vesicles in the nerve terminal are clustered at active zones 
+(arrows) directly opposite receptor-rich patches of postsynaptic 
+membrane. (Reproduced, with permission, from J.E. Heuser 
+and T.S. Reese.)
+dramatically. Whereas muscle fibers are ensheathed by 
+a basal lamina that has a distinctive molecular struc­
+ture at the neuromuscular junction, central neurons 
+do not have a prominent basal lamina. Instead, for­
+mation of central synapses is regulated in large part 
+by molecules embedded in the pre- and postsynaptic 
+membranes.
+Several interacting pairs of membrane proteins 
+have now been found that link the pre- and postsynaptic 
+membranes and also organize synaptic differentiation 
+as synapses form. Perhaps the best studied are a set of 
+proteins called neurexins, which are enriched in presyn­
+aptic membranes, and their partners, the neuroligins, 
+which are concentrated in postsynaptic membranes 
+(Figure 48–17A). There are three neurexin and four 
+neuroligin genes in the mammalian genome. The abil­
+ity of neurexins and neuroligins to promote synaptic 
+differentiation was first revealed by culturing neurons 

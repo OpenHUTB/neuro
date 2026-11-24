@@ -1,0 +1,106 @@
+858    Part V / Movement
+properties of the world and the body, as well as 
+acquire, retain, and recall new motor skills.
+13.  New technologies such as large-scale multi-
+neuron 
+recording 
+and 
+imaging 
+methods, 
+enhanced multi-neuron activity decoding algo­
+rithms, and optogenetic control of the activity of 
+specific neural populations will lead to deeper 
+insights into the functional architecture of corti­
+cal motor circuits.
+ Stephen H. Scott
+  John F. Kalaska 
+Selected Reading
+Battaglia-Mayer A, Babicola L, Satta E. 2016. Parieto-frontal 
+gradients and domains underlying eye and hand opera­
+tions in the action space. Neuroscience 334:76–92.
+Cisek P, Kalaska JF. 2010. Neural mechanisms for interacting 
+with a world full of action choices. Annu Rev Neurosci 
+33:269–298.
+Dum RP, Strick PL. 2002. Motor areas in the frontal lobe of 
+the primate. Physiol Behav 77:677–682.
+Hikosaka O, Isoda M. 2010. Switching from automatic to 
+controlled behaviour: cortico-basal ganglia mechanism. 
+Trends Cogn Sci 14:154–161.
+Lemon RN. 2008 Descending pathways in motor control. 
+Ann Rev Neurosci 31:195–218.
+Passingham RE, Bengtsson SL, Lau HC. 2010. Medial frontal 
+cortex: from self-generated action to reflection on one’s 
+own performance. Trends Cogn Sci 14:16–21.
+Scott SH. 2004. Optimal feedback control and the neural basis 
+of volitional motor control. Nat Rev Neurosci 5:532–546.
+References
+Batista AP, Buneo CA, Snyder LH, Andersen RA. 1999. Reach 
+plans in eye-centered coordinates. Science 285:257–260.
+Cheney PD, Fetz EE, Palmer SS. 1985. Patterns of facilita­
+tion and suppression of antagonist forelimb muscles from 
+motor cortex sites in the awake monkey. J Neurophysiol 
+53:805–820.
+Cherian A, Krucoff MO, Miller LE. 2011. Motor cortical pre­
+diction of EMG: evidence that a kinetic brain-machine 
+interface may be robust across altered movement dynam­
+ics. J Neurophysiol 106:564–575.
+Churchland MM, Shenoy KV. 2006. Temporal complexity 
+and heterogeneity of single-neuron activity in premotor 
+and motor cortex. J Neurophysiol 97:4235–4257.
+Cisek P, Crammond DJ, Kalaska JF. 2003. Neural activity in 
+primary motor and dorsal premotor cortex in reaching tasks 
+with the contralateral versus ipsilateral arm. J Neurophysiol 
+89:922–942.
+Cisek P, Kalaska JF. 2004. Neural correlates of mental 
+rehearsal in dorsal premotor cortex. Nature 431:993–996.
+Crammond DJ, Kalaska JF. 2000. Prior information in motor 
+and premotor cortex: activity in the delay period and effect 
+on pre-movement activity. J Neurophysiol 84:986–1005.
+Duhamel JR, Colby CL, Goldberg ME. 1998. Ventral intrapa­
+rietal area of the macaque: congruent visual and somatic 
+response properties. J Neurophysiol 79:126–136.
+Evarts EV. 1968. Relation of pyramidal tract activity to force 
+exerted during voluntary movement. J Neurophysiol 
+31:14–27.
+Evarts E, Tanji J. 1976. Reflex and intended responses in motor 
+cortex pyramidal tract neurons of monkey. J Neurophysiol 
+39:1069–1080.
+Fetz EE, Cheney PD. 1980. Postspike facilitation of forelimb 
+muscle activity by primate corticomotoneuronal cells. 
+J Neurophysiol 44:751–772.
+Ganguly K, Carmena JM. 2009. Emergence of a stable cortical 
+map for neuroprosthetic control. PLoS Biol. 7:e1000153.
+Georgopoulos AP, Caminiti R, Kalaska JF, Massey JT. 1983. 
+Spatial coding of movement: a hypothesis concerning the 
+coding of movement direction by motor cortical popula­
+tions. Exp Brain Res 49(Suppl 7):327–336.
+Georgopoulos AP, Kalaska, JF, Caminiti R, Massey JT. 1982. 
+On the relations between the direction of two-dimensional 
+arm movements and cell discharge in primate motor cortex. 
+J Neurosci 2:1527–1537.
+Georgopoulos AP, Kettner RE, Schwartz AB. 1988. Primate 
+motor cortex and free arm movements to visual tar­
+gets in three-dimensional space. II. Coding of the direc­
+tion of movement by a neuronal population. J Neurosci 
+8:2928–2937.
+Goodale MA, Milner AD. 1992. Separate visual pathways for 
+perception and action. Trends Neurosci 15:20–25.
+Griffin DM, Hudson HM, Belhaj-Saïf A, McKiernan BJ, 
+Cheney PD. 2008. Do corticomotoneuronal cells predict 
+target muscle EMG activity? J Neurophysiol 99:1169–1186.
+Heming EA, Lillicrap TP, Omrani M, Herter TM, Pruszynski 
+JA, Scott SH. 2016. Primary motor cortex neurons classi­
+fied in a postural task predict muscle activation patterns 
+in a reaching task. J Neurophysiol 115:2021–2032.
+Hepp-Reymond MC, Kirkpatrick-Tanner M, Gabernet L, 
+Qi Hx, Weber B. 1999. Context-dependent force cod­
+ing in motor and premotor cortical areas. Exp Brain Res 
+128:123–133.
+Humphrey DR, Tanji J. 1991. What features of voluntary 
+motor control are encoded in the neuronal discharge of 
+different cortical areas? In: DR Humphrey, H-J Freund 
+(eds). Motor Control: Concepts and Issues, pp 413–443. 
+New York: Wiley.
+Hwang EJ, Bailey PM, Andersen RA. 2013. Volitional control 
+of neural activity relies on the natural motor repertoire. 
+Curr Biol 23:353–361.

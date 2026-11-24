@@ -1,0 +1,103 @@
+1002    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+monoaminergic neurotransmission occurs by means 
+of metabotropic synaptic actions through G protein–
+coupled receptors. Many monoaminergic neurons 
+co-release neuropeptides, which have slow effects 
+through other G protein–coupled receptors. Thus, 
+although some monoaminergic synaptic actions involve 
+fast synaptic mechanisms (Chapter 13), many involve 
+slower metabotropic and neuromodulatory pathways 
+as well (Chapter 14).
+Autonomic Regulation and Breathing Are 
+Modulated by Monoaminergic Pathways
+Neurons in the adrenergic C1 group in the rostral vent­
+rolateral medulla play a key role in maintaining resting 
+vascular tone as well as adjusting vasomotor tone neces­
+sitated by various behaviors. For example, an upright 
+posture disinhibits neurons in the rostral ventrolateral 
+medulla that directly innervate the sympathetic pregan­
+glionic vasomotor neurons, thus increasing vasomotor 
+tone to prevent a drop in blood pressure (the barorecep­
+tor reflex). Neurons in the noradrenergic A5 group in 
+the pons inhibit the sympathetic preganglionic neurons 
+and play a role in depressor reflexes (eg, the fall in blood 
+pressure in response to deep pain).
+Serotonin regulates many different autonomic 
+functions including gastrointestinal peristalsis, ther­
+moregulation, cardiovascular control, and breathing. 
+Electrical stimulation of serotonergic neurons within 
+the medullary raphe nuclei increases heart rate and 
+blood pressure. Serotonergic neurons in the medulla 
+also project to neurons in the medulla and spinal cord 
+that regulate breathing, as described earlier.
+The role of serotonergic neurons as CO2 receptors 
+may explain why defects in the serotonergic system 
+have been linked to sudden infant death syndrome 
+(SIDS) (Figure 40–13A). SIDS is the leading cause of 
+postneonatal mortality in the Western world, respon­
+sible for six infant deaths every day in the United 
+States. A widely held theory holds that some SIDS 
+cases are due to defective CO2 chemoreception, 
+breathing, and arousal. A relatively high number of 
+serotonergic neurons are found in the raphe nuclei of 
+infants who die of SIDS, but these have an immature 
+morphology, and they are associated with relatively 
+low serotonin levels and low serotonergic receptor 
+densities.
+A plausible neurobiological mechanism for SIDS is 
+that a defect in development of serotonergic neurons 
+leads to reduced ability to detect a rise in partial pres­
+sure of CO2 when airflow is obstructed during sleep, 
+thus blunting the normal protective response, which 
+includes arousal and increased ventilation (Figure 
+40–13C). Infants sleeping face down would be unable 
+to arouse sufficiently to change position when bedding 
+blocks the airway. The Back to Sleep campaign, which 
+encourages parents to place infants on their backs 
+when put down to sleep, has reduced the incidence of 
+SIDS by 50%.
+Pain Perception Is Modulated by Monoamine 
+Antinociceptive Pathways
+Although pain is necessary for an animal to minimize 
+injury, continued pain following an injury may be mal­
+adaptive (eg, if the pain prevents vigorous escape from 
+Figure 40–13  (Opposite) Serotonergic neurons have a role 
+in the response to a rise in CO2 levels as well as sudden 
+infant death syndrome.
+A. Serotonergic neurons in the medulla are central respiratory 
+chemoreceptors that are thought to stimulate breathing in 
+response to an increase in arterial blood PCO2 (partial pres­
+sure of CO2). The dendrites of these neurons wrap around 
+large arteries and are stimulated by an increase in PCO2 (see 
+Figure 40–9C). They project to and excite motor neurons in the 
+medulla and spinal cord that control breathing.
+B. Serotonergic neurons in the midbrain are also PCO2 sensors. 
+Shown here is the increase in firing rate of a serotonergic neu­
+ron from the dorsal raphe nucleus in response to an increase in 
+PCO2 (monitored by the resultant decrease in external pH). This 
+increase in firing rate may sensitize ascending arousal pathways 
+from the parabrachial nucleus, which also receives input from 
+other CO2 sensory pathways. This important response prevents 
+suffocation during sleep when the airway is obstructed. 
+(Reproduced, with permission, from Richerson 2004. Copyright 
+© 2004 Springer Nature.)
+C. Sudden infant death syndrome (SIDS).
+1. Triple risk hypothesis of SIDS. Infants are at risk to die from 
+SIDS when three conditions coincide. First, the infant must be 
+vulnerable because of an underlying abnormality of the brain 
+stem, such as a genetic predisposition or an environmental 
+insult (eg, exposure to cigarette smoke). Second, the baby 
+must be in the stage of development (usually 2–6 months of 
+age) when it may be difficult to change position to escape 
+suffocation. Third, there also must be an exogenous stressor 
+(eg, lying face down in a pillow). (Reproduced, with permis­
+sion from, Filiano and Kinney 1994. © 1994 S. Karger AG.)
+2. Proposed mechanism of SIDS. The combination of abnormal 
+serotonergic neurons (eg, from exposure to cigarette smoke) 
+and postnatal immaturity of neurons involved in respiratory 
+control leads to the inability to respond effectively to airway 
+obstruction (eg, from lying face down in a crib). The infant then 
+does not wake up and turn its head or breathe faster, either 
+of which would correct the problem. As a result, blood oxy­
+genation decreases severely (hypoxia) while blood CO2 rises 
+(hypercapnia).

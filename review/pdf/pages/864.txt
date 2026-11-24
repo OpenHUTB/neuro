@@ -1,0 +1,105 @@
+Chapter 34 / Voluntary Movement: Motor Cortices    819
+cerebellum, also play critical roles in the global organi­
+zation of goal-directed voluntary behavior (Chapters 
+37 and 38).
+Several different nomenclatures have been used 
+in partitioning the precentral, postcentral, and parietal 
+cortex, based on regional differences in cytoarchitec­
+tonic and myeloarchitectonic details, cortico-cortical 
+connectivity, the distribution of different marker mol­
+ecules, and regional differences in neural response 
+properties. Here we will use some of the more widely 
+accepted terminology without describing approximate 
+homologies among the various nomenclatures.
+Based on the pioneering cytoarchitectonic stud­
+ies of humans by Brodmann, the different lobes of the 
+monkey’s cerebral cortex were divided into smaller 
+regions, including two in precentral cortex (areas 4 and 6), 
+four in the postcentral cortex (areas 1, 2, 3a, and 3b), 
+and at least two in the superior and inferior parietal 
+cortex (areas 5 and 7). While these cytoarchitectonic 
+divisions persist in the literature, subsequent anatomi­
+cal and functional studies have radically changed the 
+view of how the precentral and parietal cortices are 
+organized (Figure 34–2).
+Current maps usually place the primary motor cortex 
+(M1), the cortical region most directly involved in motor 
+execution in primates, in Brodmann’s area 4. Brod­
+mann’s area 6 is now typically divided into five or six 
+functional areas that are principally involved in different 
+aspects of the planning and control of motor actions of 
+different parts of the body. Arm-control regions include 
+the dorsal premotor cortex (PMd) and predorsal premotor 
+cortex (pre-PMd), in the caudal and rostral parts of the 
+dorsal convexity of lateral area 6, respectively. Hand-
+control regions include the ventral premotor cortex (PMv), 
+found on the ventral convexity of area 6, which has been 
+further divided into two or three smaller subregions. A 
+variety of functions related to motor selection, sequenc­
+ing, and initiation have been found in medial premotor 
+cortical regions. These include a region on the medial 
+surface of the cortical hemisphere that was originally 
+called the secondary motor cortex by Woolsey and col­
+leagues, who discovered it, but is now called the supple­
+mentary motor area. This region is in turn split into two 
+regions, a supplementary motor area proper (SMA) in the 
+caudal part and a presupplementary motor area (pre-SMA) 
+in the rostral part. Outside of Brodmann’s area 6, three 
+additional motor areas, the dorsal, ventral, and ros­
+tral cingulate motor areas (CMAd, CMAv, and CMAr, 
+respectively), are also involved in motor selection but 
+have not been as well studied as more lateral premotor 
+areas.
+The primary somatosensory cortex (S-I; includ­
+ing areas 1, 2, 3a, and 3b) is located in the anterior 
+postcentral gyrus. It processes cutaneous and mus­
+cle mechanoreceptor signals from the periphery and 
+transmits that information to other parietal and pre­
+central cortical regions (Chapter 19). Like area 6, 
+Brodmann’s parietal areas 5 and 7 are now divided 
+into several regions within and adjacent to the intra­
+parietal sulcus (IPS), each of which integrates various 
+types of sensory information about the body or spatial 
+goals for voluntary motor control. These include pari­
+etal lobe areas PE and PEc on the rostral or superior 
+bank, and PF, PFG, PG, and OPT on the caudal, inferior 
+bank. Areas inside the IPS include the anterior, lateral, 
+medial, and ventral intraparietal areas (AIP, LIP, MIP, 
+and VIP, respectively) as well as intraparietal area PEip 
+and higher visual area V6A.
+These precentral, postcentral, and parietal corti­
+cal regions are interconnected by complex patterns of 
+reciprocal, convergent, and divergent projections. The 
+SMA, PMd, and PMv have somatotopically organized 
+reciprocal connections not only with M1 but also with 
+each other. Both the SMA and M1 receive somatotopi­
+cally organized input from S-I and the dorsorostral 
+parietal cortex, whereas PMd and PMv are recipro­
+cally connected with progressively more caudal, 
+medial, and lateral parts of the parietal cortex. These 
+somatosensory and parietal inputs provide the pri­
+mary motor and caudal premotor regions with sensory 
+information related to behavioral goals, target objects, 
+and the position and motion of the body that is used to 
+plan and guide motor acts.
+In contrast, pre-SMA and pre-PMd project to 
+SMA and PMd but do not project to M1 and are 
+only weakly connected with the parietal lobe. They 
+instead have reciprocal connections with prefrontal 
+cortex and so may impose more arbitrary context-
+dependent control over voluntary behavior. Pre­
+frontal cortex is also connected with other premotor 
+cortical regions.
+The control of hand and arm motor actions is 
+implemented by partially segregated parallel circuits 
+distributed across several parietal and precentral 
+motor areas. Hand motor function is generally sup­
+ported by frontoparietal circuits that are located more 
+laterally, notably AIP and PMv. In contrast, proximal 
+arm motor function is supported by circuits that are 
+more medial, notably parietal areas PE and MIP and 
+precentral areas PMd, SMA, and pre-SMA.
+Descending Motor Commands Are Principally 
+Transmitted by the Corticospinal Tract
+Older textbooks often referred to the primary motor 
+cortex (M1) as the “final common path.” Other 

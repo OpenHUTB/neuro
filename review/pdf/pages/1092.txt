@@ -1,0 +1,99 @@
+Chapter 42 / Emotion    1047
+magnitude of the startle response) or arousal (eg, the 
+galvanic skin response), whereas others (eg, facial EMG) 
+can provide more fine-grained information about emo­
+tions. Facial expression has been used extensively but 
+has no simple relationship to specific emotions.
+Subjective ratings. Subjective ratings are often used in 
+human studies and include categorical and continuous 
+ratings  (Table 42–1). These ratings can range along emo­
+tion dimensions, such as valence (pleasantness/unpleas­
+antness), or the intensity of specific emotions. Subjective 
+ratings necessarily depend on culture-specific words and 
+concepts for emotions.
+Experience sampling. Psychologists use experience sam­
+pling to quantify the emotions that people actually expe­
+rience in everyday life. Participants might have their cell 
+phone sound an alarm every few hours, and they then 
+have to stop whatever activity they are doing and fill 
+out a brief questionnaire about what they are feeling at 
+the moment. In this way, a plot of the data can character­
+ize how people’s emotions change throughout the day 
+or over longer periods. It turns out that we are actually 
+fairly good at predicting what emotion people will feel 
+next, from knowing how they currently feel.
+Hormonal measures. Hormonal responses to emotional 
+states are typically slower than psychophysiological 
+measures. Emotion researchers measure a variety of 
+hormones to assay emotional states over these lengthy 
+periods. Relatively undifferentiated arousal responses 
+are used to evaluate stress. The stress hormone cortisol 
+(Chapter 61) is easily measured from people’s saliva.
+Specific experimental probes. Several specific behavioral 
+and physiological assays are used to probe emotions 
+with specific stimuli. These assays generally fall within 
+the field of psychophysiology. A common measure is 
+the amplitude of a subject’s eyeblink (or other startle 
+reflexes) when a loud sound is presented. This is poten­
+tiated when the subject is in a negatively valenced emo­
+tional state. Potentiation of the startle reflex is often used 
+to assay the level of anxiety in people, and the same 
+measure has also been validated in animals.
+Measures Commonly Used in 
+Nonhuman Animals
+Innate behavioral responses. Animals often exhibit ste­
+reotyped behaviors as a consequence of certain emo­
+tional states. Observing and scoring the behavior is 
+one method of measuring emotional behaviors. Such 
+behaviors can include approaching a stimulus that is 
+rewarding or that promises reward in the future (a 
+positively valenced emotional state), as well as avoid­
+ing or defending against threatening stimuli (a nega­
+tively valenced emotional state). In addition, analysis 
+of facial expressions can be utilized in many animal 
+model systems, and has even been used for mice.
+Psychophysiology and specific experimental probes. As in 
+the case of humans, animal studies can use several 
+psychophysiological measures (eg, heart rate, respira­
+tory rate, galvanic skin response, pupil diameter, star­
+tle). In addition, specific behavioral assays have been 
+developed in animals, often derived from initial obser­
+vations of their innate behavioral responses. Behaviors 
+such as freezing, attacking, exploring, approaching, 
+and hiding can be measured in response to well-
+controlled experimental stimuli that are designed to 
+induce certain emotional states. The correspondence 
+between human and animal behaviors, which Charles 
+Darwin originally noted in his 1872 book The Expres­
+sion of the Emotions in Man and Animals, provides pow­
+erful animal models for investigating human emotions 
+and their pathology.
+overt behaviors such as freezing, fight-or-flight, and 
+particular facial expressions. Together, these three sys­
+tems control the physiological expression of emotion 
+states in the body.
+We begin this chapter with a discussion of the 
+historical antecedents of modern research on the neu­
+roscience of emotion. We then describe the neural cir­
+cuits and cellular mechanisms that underlie the most 
+thoroughly studied emotion, fear, and in so doing, we 
+will focus on the amygdala. However, it is important 
+to note that there does not appear to be any single 
+brain structure that participates in only one emotion. 
+For instance, the amygdala, which has been known to 
+participate in negatively valenced emotions, also plays 
+a central role in positively valenced emotions: Distinct 
+populations of neurons within the amygdala process 
+positively valenced versus negatively valenced stimuli. 
+We briefly review how emotion states can be changed 
+through extinction and regulation and how emotion 
+interacts with other cognitive processes. We conclude 
+with a survey on the relevance of emotion research to 
+understanding psychiatric disorders.
+The Modern Search for the Neural Circuitry of 
+Emotion Began in the Late 19th Century
+The modern attempt to understand emotions began in 
+1890 when William James, the founder of American psy­
+chology, asked: What is the nature of fear? Do we run 
+from the bear because we are afraid, or are we afraid 
+because we run? James proposed that the conscious 

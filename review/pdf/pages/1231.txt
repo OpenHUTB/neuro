@@ -1,0 +1,91 @@
+1186    Part VII / Development and the Emergence of Behavior
+Figure 48–4  Odorant receptors promote specific connec­
+tions in the olfactory bulb by controlling expression of 
+guidance and recognition molecules. Activation of olfactory 
+receptors in olfactory sensory neurons leads to activation of 
+adenylyl cyclase and production of the second messenger 
+cyclic adenosine monophosphate (cAMP).
+A. Prenatally, prior to olfaction, the receptors are spontane­
+ously active. Different receptor types exhibit different levels of 
+spontaneous activity and therefore generate different levels of 
+cAMP, which in turn induce distinct, graded levels of axon guid­
+ance molecules such as neuropilins and semaphorins. These 
+guidance molecules mediate interactions among axons that 
+guide them to appropriate regions of the olfactory bulb. 
+(Abbreviations: CREB, cAMP response element-binding 
+protein; Nrp1, neuropilin1; PKA, protein kinase A.)
+B. Postnatally, olfactory receptors are activated by odorant mole­
+cules. This olfactory activity also generates distinct levels of cAMP 
+in each type of odorant receptor neuron, but now the second mes­
+senger acts through ion channels to induce new sets of guidance 
+molecules such as kirrels and ephrins. These molecules mediate 
+interactions that segregate axonal terminals into glomeruli. Thus, 
+successive phases of receptor activity, the first spontaneous and 
+the second evoked by odorants, act together to map olfactory sen­
+sory axons of different types onto different glomeruli.
+A  Immature olfactory sensory neurons
+B  Mature olfactory sensory neurons
+cAMP
+Ca2+
+Na+
+Cl–
+Odorant 
+receptor
+Golf
+Cl–
+channel
+cAMP
+PKA
+CREB
+Odorant
+receptor
+Adenylyl
+cyclase III
+Adenylyl
+cyclase III
+Low
+High
+Gs
+Nrp1
+Cyclic nucleotide-
+gated channel
+Odorant
+cAMP
+EphA5
+ephrin-A5
+Kirrel2
+Kirrel3
+Low
+High
+Kirrel2
+Kirrel3
+EphA
+ephrin-A
+Neuronal activity
+Glomerular segregation
+Homophilic adhesion
+Olfactory
+sensory 
+neurons
+Olfactory
+sensory 
+neuron
+Axon
+Glomeruli
+Posterior
+Anterior
+Contact-induced repulsion
+Regional guidance
+intracellular signaling, this activation leads to induc­
+tion of a second set of recognition molecules. These 
+molecules lead to convergence of axons onto glomeruli, 
+thus refining the projection by an activity-dependent 
+mechanism (Figure 48–4B). Segregation of axons first 
+to particular regions and then to particular glomeruli 
+occurs via both adhesive and repulsive interactions.
+Different Synaptic Inputs Are Directed to Discrete 
+Domains of the Postsynaptic Cell
+Nerve terminals not only discriminate among candi­
+date targets but also terminate on a specific portion of 
+the target neuron. In the cerebral cortex and hippocam­
+pus, for example, axons arriving in layered structures 

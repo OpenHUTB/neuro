@@ -1,0 +1,57 @@
+{
+ "unit_id": "ch04_s007",
+ "applied": [
+  {
+   "unit_id": "ch04_s007",
+   "line_start": 656,
+   "original": "肌肉和肢体位置",
+   "replacement": "肌肉和肢体的位置",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "并列定语\"肌肉\"与\"肢体\"共同修饰\"位置\"，缺结构助词\"的\"，读来易被误解为\"肌肉\"与\"肢体位置\"两项。",
+   "basis": "现代汉语并列定语与中心语之间需用\"的\"标示修饰关系；与同句\"身体表面触觉\"的省略结构并列时更需明确。",
+   "confidence": 0.78,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch04_s007",
+   "line_start": 662,
+   "original": "肠道系统",
+   "replacement": "肠神经系统",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "此处列举交感、副交感之外的第三支，即 enteric nervous system，应为\"肠神经系统\"；\"肠道系统\"既非通行译名，也与下一行（664 行）\"肠神经系统\"自相矛盾。",
+   "basis": "教材通行译名 enteric nervous system＝肠神经系统；本节 664 行已用该译名。",
+   "confidence": 0.92,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch04_s007",
+   "line_start": 664,
+   "original": "肠道分泌物",
+   "replacement": "肠道分泌",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "\"分泌物\"指分泌出来的物质，不能作\"控制……的功能\"的并列对象；此处指肠神经系统调控肠道的分泌活动，应为\"分泌\"。",
+   "basis": "与前半句\"控制平滑肌\"并列的是功能/活动（分泌），而非产物（分泌物）。",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch04_s007",
+   "line_start": 657,
+   "original": "一种或另一种物理能量",
+   "replacement": "在第四部分（感知）中，我们将看到这些受体在将某种物理能量（例如深压力或热量）转换为神经系统使用的电信号方面是多么的特化。\n",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "\"one form of physical energy or another\"直译为\"一种或另一种\"，在汉语中语义空转且与后文\"例如深压力或热量\"衔接不顺，宜作\"某种\"。",
+   "basis": "汉语中\"一种或另一种\"不作泛指限定语，泛指用\"某种\"。",
+   "confidence": 0.66,
+   "agent": "grammar",
+   "composed_from": [
+    "一种或另一种物理能量",
+    "专业化"
+   ]
+  }
+ ]
+}

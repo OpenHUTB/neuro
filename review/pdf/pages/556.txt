@@ -1,0 +1,80 @@
+Chapter 21 / The Constructive Nature of Visual Processing    511
+Optic 
+nerve
+Optic
+chiasm
+Optic tract
+Monocular
+zone
+Binocular zone of
+right hemiretina
+Lateral 
+geniculate
+nucleus
+Dorsal
+6
+5
+4
+3
+2
+1
+Ventral
+Optic 
+tract
+Parvocellular pathway
+(P channel)
+Magnocellular pathway
+(M channel)
+Contralateral
+Ipsilateral
+IVA
+IVB
+IVCα
+IVCβ 
+Figure 21–12  Projections from the lateral geniculate 
+nucleus to the visual cortex.  The lateral geniculate nucleus 
+in each hemisphere receives input from the temporal retina of 
+the ipsilateral eye and the nasal retina of the contralateral eye. 
+The nucleus is a layered structure comprising four parvocellular 
+layers (layers 3 to 6) and two magnocellular layers (layers 1 and 2). 
+Each is paired with an intercalated koniocellular layer. (These 
+layers are represented here by the gaps separating the primary 
+layers. They are unlabeled to avoid clutter. See Figure 21–14.) 
+The inputs from the two eyes terminate in different geniculate 
+layers: The contralateral eye projects to layers 1, 4, and 6, 
+whereas the ipsilateral eye sends input to layers 2, 3, and 5. 
+Neurons from these geniculate layers then project to different 
+layers of cortex. The parvocellular geniculate neurons project 
+to layer IVCβ, the magnocellular ones project to layer IVCα, and 
+the koniocellular ones project to “blobs” in the upper cortical 
+layers (see Figures 21–14 and 21–15). In addition, the afferents 
+from the ipsilateral and contralateral layers of the lateral genicu­
+late nucleus are segregated into alternating ocular-dominance 
+columns.
+Figure 21–11  (Opposite) Functional architecture of the 
+primary visual cortex. (Courtesy of M. Kinoshita and A. Das, 
+reproduced with permission.)
+A. The surface of the primary visual cortex is functionally organ­
+ized as a map of the visual field. The elevations and azimuths 
+of visual space are organized in a regular grid that is distorted 
+because of variation in the magnification factor (see Figure 21–10). 
+The grid is visible here in the dark stripes (visualized with intrinsic-
+signal optical imaging), which reflect the pattern of neurons that 
+responded to a series of vertical candy stripes. Within this surface 
+map, one finds repeated superimposed cycles of functionally spe­
+cific columns of cells, as illustrated in B, C, and D.
+B. The dark and light stripes represent the surface view of 
+the left and right ocular dominance columns. These stripes 
+intersect the border between areas V1 and V2, the representa­
+tion of the vertical meridian, at right angles.
+C. Some columns contain cells with similar selectivity for the 
+orientation of stimuli. The different colors indicate the orienta­
+tion preference of the columns. The orientation columns in 
+surface view are best described as pinwheels surrounding 
+singularities of sudden changes in orientation (the center of the 
+pinwheel). The scale bar represents 1 mm. (Surface image of 
+orientation columns on the left courtesy of G. Blasdel, repro­
+duced with permission.)
+D. Patterns of blobs in V1 and stripes in V2 represent other 
+modules of functional organization. These patterns are visual­
+ized with cytochrome oxidase.

@@ -1,0 +1,72 @@
+346    Part III / Synaptic Transmission
+lipid vesicles indicate that synaptobrevin, syntaxin, and 
+SNAP-25 can catalyze fusion, but the in vitro reaction 
+shows little regulation by Ca2+, and the reaction is much 
+slower and less efficient than vesicle fusion in a real 
+synapse. One important additional protein required for 
+exocytosis of synaptic vesicles is Munc18 (mammalian 
+unc18 homolog). Homologs of Munc18, referred to as SM 
+proteins (sec1/Munc18-like proteins), are essential for all 
+SNARE-mediated intracellular fusion reactions. Munc18 
+binds to syntaxin before the SNARE complex assembles. 
+Deletion of Munc18 prevents all synaptic fusion in neu­
+rons. The core fusion machinery is thus composed of 
+SNARE and SM proteins that are modulated by various 
+accessory factors specific for particular fusion reactions. 
+Finally, the synaptic SNARE complex also interacts 
+with a small soluble protein called complexin, which 
+suppresses the spontaneous release of transmitter but 
+enhances Ca2+-dependent evoked release.
+Synaptobrevin
+1
+2
+3
+SNAP-25
+Syntaxin
+Syntaxin
+Synaptobrevin
+1
+Ca2+
+Fusion
+SNAP  
+NSF
+ATP
+4
+ADP + Pi
+Zippering
+SNAP  
+NSF
+A  SNARE cycle
+B  SNARE complex
+C
+C
+C
+N
+N
+N
+Core 
+complex
+SNAP-25
+Habc domain
+Munc18
+Munc18
+Figure 15–12  Formation and dissociation of the SNARE com­
+plex drives fusion of the synaptic vesicle and plasma mem­
+branes. (Adapted, with permission, from Rizo and Südhof 2002. 
+Copyright © 2002 Springer Nature.)
+A. The SNARE cycle. 1. Synaptobrevin interacts with two plasma 
+membrane proteins, the transmembrane protein syntaxin and the 
+peripheral membrane protein SNAP-25. 2. The three proteins form 
+a tight complex bringing the vesicle and presynaptic membranes in 
+close apposition. Munc18 binds to the SNARE complex. 3. Calcium 
+influx triggers rapid fusion of the vesicle and plasma membranes; 
+the SNARE complex now resides in the plasma membrane. 4. 
+Two proteins, NSF and SNAP (unrelated to SNAP-25), bind to the 
+SNARE complex and cause it to dissociate in an ATP-dependent 
+reaction.
+B. The SNARE complex consists of a bundle of four α-helixes, one 
+each from synaptobrevin and syntaxin and two from SNAP-25. 
+The structure shown here is for the docked vesicle prior to fusion. 
+(The actual structure of the transmembrane domains has not been 
+determined, but the domains are drawn here along with the vesicle 
+and plasma membranes for illustrative purposes.)

@@ -1,0 +1,98 @@
+Chapter 46 / Differentiation and Survival of Nerve Cells    1131
+developmental processes determine whether the neu­
+ron will live or die. Remarkably, approximately half 
+of the neurons generated in the mammalian nervous 
+system are lost through programmed cell death. We 
+examine the factors that regulate the survival of neu­
+rons and the possible benefits of widespread neuronal 
+loss. Finally, we describe a core biochemical pathway 
+in nerve cells destined for elimination.
+The Proliferation of Neural Progenitor 
+Cells Involves Symmetric and Asymmetric 
+Cell Divisions
+Histologists in the late 19th century showed that neu­
+ral epithelial cells close to the ventricular lumen of the 
+embryonic brain exhibit features of mitosis. We now 
+know that the proliferative zones surrounding the ven­
+tricles are the major sites for the production of neural 
+cells in the central nervous system. Moreover, newborn 
+cells in the proliferative zones often become committed 
+to neuronal or glial fates before migrating from these 
+zones.
+At early stages of embryonic development, most 
+progenitor cells in the ventricular zone of the neural 
+tube proliferate rapidly. Many of these early neural 
+progenitors have the properties of stem cells: They 
+can generate additional copies of themselves, a pro­
+cess called self-renewal, and also give rise to differen­
+tiated neurons and glial cells. In a later chapter, we 
+will describe the more recent discovery that stem cells 
+resembling those of embryos also exist in the adult 
+brain and may be harnessed for therapeutic purposes 
+(Chapter 50).
+As with other types of stem cells, neural progeni­
+tor cells undergo stereotyped programs of cell divi­
+sion. One mode of cell division is symmetric: Neural 
+stem cells divide to produce two stem cells, and in this 
+way expand the population of proliferative progenitor 
+cells. This mode predominates at the earliest times, as 
+the neuroepithelium expands. A second mode is asym­
+metric: The progenitor produces one differentiated 
+daughter and another daughter that retains its stem 
+cell–like properties. This mode retains but does not 
+amplify the stem cell population. A third mode leads 
+to production of two differentiated daughters. In this 
+symmetric mode, the stem cell population is depleted. 
+All three modes have been found in the embryonic cer­
+ebral cortex in vivo and in cortical cells grown in tissue 
+culture (Figure 46–1).
+The incidence of symmetric and asymmetric cell 
+division is influenced by signals in the local envi­
+ronment of the dividing cell, making it possible to 
+control the probability of self-renewal or differentia­
+tion. Environmental factors can influence the outcome 
+of progenitor cell divisions in two fundamental ways. 
+They can act in an “instructive” manner, biasing the 
+outcome of the division process and causing the stem 
+cell to adopt one fate at the expense of others. Or they 
+can act in a “selective” manner, permitting the survival 
+and maturation of only certain cell progeny.
+Radial Glial Cells Serve as Neural Progenitors 
+and Structural Scaffolds
+Radial glial cells are the earliest morphologically dis­
+tinguishable cell type to appear within the primitive 
+neural epithelium. Their cell bodies are located in the 
+ventricular zone, and their long process extends to the 
+pial surface. As the brain thickens, the processes of 
+radial glial cells remain attached to the ventricular and 
+pial surfaces. After the generation of neurons is com­
+plete, many radial glial cells differentiate into astro­
+cytes. The elongated shape of the radial glial cell places 
+it in a favorable position to serve as a scaffold for the 
+migration of neurons that emerge from the ventricular 
+zone (Figure 46–2).
+The ventricular zone was once thought to con­
+tain two major cell types: radial glial cells and a set of 
+neuroepithelial progenitors that serve as the primary 
+source of neurons. More recently, this classical view 
+has changed dramatically. Once symmetric divisions 
+of stem cells have expanded the neuroepithelium, 
+these cells give rise to radial glial cells. The radial glial 
+cells serve as progenitor cells that generate both neu­
+rons and astrocytes in addition to their role in neuronal 
+migration (Figure 46–2). Labeling of radial glial cells 
+with fluorescent dyes or viruses shows that their clonal 
+progeny include both neuronal and radial glial cells. 
+These findings indicate that radial glial cells are able to 
+undergo both asymmetric and self-renewing cell divi­
+sion and serve as a major source of postmitotic neu­
+rons as well as astrocytes.
+The Generation of Neurons and Glial Cells Is 
+Regulated by Delta-Notch Signaling and Basic 
+Helix-Loop-Helix Transcription Factors
+How do radial glial cells make the decision to self-
+renew, generate neurons, or give rise to mature 
+astrocytes? The answer to this question involves an 
+evolutionarily conserved signaling system.
+In flies and vertebrates, neural fate is regulated 
+by a cell-surface signaling system, comprised of the 

@@ -1,0 +1,79 @@
+1040    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+Figure 41–16  Sexually dimorphic neural structures com­
+prise highly interconnected behavioral circuits. Hypotha­
+lamic and amygdalar nuclei that regulate sexually dimorphic 
+behaviors are extensively interconnected. These areas pro­
+cess pheromonal information, and subsets of adult neurons 
+within each of these regions express sex hormone receptors; 
+neurons within some of these regions (blue) also express 
+aromatase. (Abbreviations: BNSTmpm, medial division 
+of the posteromedial bed nucleus of the stria terminalis; 
+MeA, medial amygdala; PAG, periaqueductal gray; PMV, 
+ventral premammillary nucleus; POA, preoptic hypothalamus; 
+VMHvl, ventrolateral component of the ventromedial hypo­
+thalamus.) (Reproduced, with permission, from Yang and Shah 
+2014. Copyright © 2014 Elsevier Inc.)
+Males and females differ in their sexual, aggres­
+sive, and parenting behaviors. These differences are 
+especially notable in animals, for example in mice, 
+where they are clearly hardwired (ie, require no prior 
+training). These differences include mounting and lor­
+dosis by males and females, respectively; territorial-
+related behaviors such as marking and aggression by 
+males; and the tendency toward nurturing in females 
+versus aggressive behavior in males when dealing 
+with the young. The latent capacity for these sexu­
+ally dimorphic behaviors is the product of sex steroid 
+action on the brain during embryogenesis (Chapter 51). 
+Full actualization of adult sex-specific behaviors also 
+requires adult levels of gonadal steroids. Sex chromo­
+some–specific genes, other than Sry, which causes male 
+sex determination, as well as genes that are imprinted 
+in a sexually dimorphic way, also subtly modulate sex-
+specific behaviors independent of gonadal steroids. 
+Ultimately, the behaviors themselves are triggered by 
+cues from the environment, such as pheromones.
+Two regions of the hypothalamus are critically 
+involved in the control of these behaviors, the POA and 
+the ventral lateral aspect of the ventromedial hypotha­
+lamic nucleus (vlVMH). Both sites are sexually dimor­
+phic: The POA contains more neurons in males, and 
+the vlVMH contains more progesterone-expressing 
+neurons in females. These sites are heavily intercon­
+nected, and they receive strong input from two other 
+sexually dimorphic areas outside the hypothalamus: 
+the medial division of the posteromedial bed nucleus 
+of the stria terminalis (BNSTmpm) and medial amyg­
+dala (MeA).
+Sexual Behavior and Aggression Are Controlled by 
+the Preoptic Hypothalamic Area and a Subarea of 
+the Ventromedial Hypothalamic Nucleus
+Brain lesion studies have demonstrated that the sexu­
+ally dimorphic brain regions—the accessory olfac­
+tory bulb, BNSTmpm, MeA, and particularly POA 
+and vlVMH—play important roles in sex-specific 
+behaviors. Neurons in these regions are highly inter­
+connected, are downstream of pathways involved in 
+detecting and responding to pheromones (BNSTmpm 
+and MeA), express sex hormone receptors, and, with 
+the exception of neurons in the vlVMH, also express 
+aromatase (Figure 41–16). Neurons in both the POA 
+and vlVMH send strong projections to the lateral peri­
+aqueductal gray area, which is thought to mediate and 
+coordinate the motor and autonomic aspects of sexual 
+and aggressive behavior.
+The vlVMH plays a critical role in controlling 
+sexually dimorphic behaviors. Firing rates of vlVMH 
+neurons in male mice increase during mating or peri­
+ods of aggression toward a male intruder. Stimula­
+tion of these neurons triggers intense attack behavior 
+toward intruder males and toward atypical targets 
+for male aggression such as castrated males, females, 
+or even rubber gloves! Silencing these neurons elimi­
+nates aggressive behavior toward male intruders. 
+BNSTmpm
+POA
+VMHvl
+PMV
+MeA
+PAG

@@ -1,0 +1,66 @@
+574    Part IV / Perception
+13
+10
+7
+4
+–500
+0
+500
+1000
+1500
+2000
+1
+100% Cat
+80% Cat
+60% Cat
+60% Dog
+80% Dog
+100% Dog
+A
+B
+Time from sample stimulus onset (ms)
+Interclass correlations
+Choice
+Sample
+Fixation
+Delay
+Lateral
+prefrontal
+cortex
+Figure 24–8  Neural coding for categorical perception. 
+(Reproduced, with permission, from Freedman et al. 2002.)
+A. The images combine cat and dog features in varying propor­
+tions. Monkeys were trained to categorize an image as cat or 
+dog if it had 50% or more features of that animal.
+B. Peristimulus time histograms illustrate the responses of 
+a prefrontal cortex neuron to the images shown in part A. 
+The neuron responded much more weakly to images of cats 
+(100%, 80%, and 60%) than to images of dogs (60%, 80%, 
+and 100%). Responses to images from the same category 
+were very similar despite variations in retinal images that were 
+as large as or even larger than the differences in retinal images 
+between categories. Thus, the cell was category-specific. Such 
+category-specific responses were common among visual neu­
+rons of the lateral prefrontal cortex.
+develop close to the temporal lobe face patches dis­
+cussed earlier.
+Two issues concerning interaction between vision 
+and memory have been investigated. First, how is 
+visual information maintained in short-term working 
+memory? Working memory has a limited capacity, act­
+ing like a buffer in a computer operating system, and 
+consolidation into long-term memory is susceptible to 
+interference (Chapter 54). Second, how are long-term 
+visual memories and the associations between them 
+stored and recalled?
+In a visual delayed-response task requiring access 
+to stimulus information beyond the duration of the 
+stimulus (Box 24–1), many vision-related neurons in 
+both the inferior temporal and prefrontal cortices con­
+tinue firing during the delay. This delay-period activ­
+ity is thought to maintain information in short-term 
+working memory (Figure 24–11). Delay-period activity 
+in the inferior temporal and prefrontal cortices differs 
+in a number of ways. For one, activity in the inferior 
+temporal cortex is associated with the short-term stor­
+age of visual patterns and color information, whereas 

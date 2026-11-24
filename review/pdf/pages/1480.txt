@@ -1,0 +1,94 @@
+Chapter 57 / Diseases of the Peripheral Nerve and Motor Unit    1435
+Figure 57–9  Morphological abnormali­
+ties of the neuromuscular junction are 
+characteristic of myasthenia gravis. At 
+the neuromuscular junction, acetylcho­
+line (ACh) is released by exocytosis 
+of synaptic vesicles at active zones in 
+the nerve terminal. Acetylcholine flows 
+across the synaptic cleft to reach ACh 
+receptors that are concentrated at the 
+peaks of junctional folds. Acetylcho­
+linesterase in the cleft rapidly terminates 
+transmission by hydrolyzing ACh. The 
+myasthenic junction has reduced num­
+bers of ACh receptors, simplified synap­
+tic folds, a widened synaptic space, but a 
+normal nerve terminal.
+Normal
+Muscle
+ﬁber
+Synaptic
+vesicle
+Mitochondrion
+Axon
+Myasthenia gravis
+ACh
+receptors
+Nerve
+terminal
+Junctional
+folds
+ACh away from the synaptic cleft and further reduce 
+the probability of ACh interacting with the few remain­
+ing functional receptors. As a result, the amplitude of 
+the end-plate potential is reduced to the point where it 
+is barely above threshold (Figure 57–8).
+Thus, in myasthenia, synaptic transmission is 
+readily blocked even though the vesicles in the presyn­
+aptic terminals contain normal amounts of ACh and 
+the process of transmitter release is intact. Both the 
+physiological abnormality (the decremental response) 
+and the clinical symptoms (muscle weakness) are par­
+tially reversed by drugs that inhibit acetylcholinester­
+ase. This is because the released ACh molecules remain 
+unhydrolyzed for a longer time, and this increases the 
+probability that they will interact with receptors.
+How do antibodies cause the symptoms of myas­
+thenia? The antibodies do not simply occupy the ACh 
+binding site. Rather, they appear to react with epitopes 
+elsewhere on the receptor molecule. This increases the 
+turnover of nicotinic ACh receptors, probably because 
+myasthenic antibodies bind and cross-link the recep­
+tors, triggering their degradation (Figure 57–9). In 
+addition, some myasthenic antibodies bind proteins of 
+the complement cascade of the immune system, caus­
+ing lysis of the postsynaptic membrane.
+Despite the evidence documenting the primary 
+role of antibodies against the nicotinic ACh receptor in 
+myasthenia, about one-fifth of patients with myasthe­
+nia do not have these antibodies—including some who 
+respond to anti-immune therapy like plasmapheresis. 
+Instead, the majority of these patients have antibodies 
+to other postsynaptic proteins, such as MuSK (muscle-
+specific trk-related receptor with a Kringle domain) 
+and lipoprotein-related protein 4 (LPR4), which is an 
+activator of MuSK. MuSK is a muscle-specific recep­
+tor tyrosine kinase that interacts with another post­
+synaptic protein, agrin, to organize the nicotinic ACh 
+receptors into clusters at the neuromuscular junction 
+(Chapter 48); it appears to be functionally important 
+both during development and in the adult. The anti-
+MuSK antibodies block some of the normal clustering 
+of the nicotinic ACh receptors following the interaction 
+of agrin with MuSK. Anti-LPR4 antibodies also block 
+ACh receptor clustering.
+Treatment of Myasthenia Is Based on the 
+Physiological Effects and Autoimmune 
+Pathogenesis of the Disease
+Anticholinesterases, especially pyridostigmine, pro­
+vide some symptomatic relief but do not alter the basic 
+disease. Immunosuppressive therapies such as corti­
+costeroids and azathioprine or related drugs suppress 
+antibody synthesis. Intravenous infusions of pooled 
+immunoglobulins reduce levels of the pathogenic 
+autoantibodies and ameliorate symptoms, often within 
+a few days. An analogous benefit is achieved by plasma­
+pheresis, which involves filtering the plasma. Although 
+the benefit of these interventions is short-lived, it may 
+be sufficient to prepare a patient for thymectomy or to 
+support the patient through more severe episodes.
+There Are Two Distinct Congenital Forms of 
+Myasthenia Gravis
+In two distinct types of myasthenia, symptoms may 
+be present from birth or shortly thereafter. In neonatal 

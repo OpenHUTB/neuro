@@ -1,0 +1,73 @@
+Chapter 48 / Formation and Elimination of Synapses    1187
+Figure 48–5  The axons of inhibitory 
+interneurons in the cerebellum terminate 
+on a distinct region of the cerebellar 
+Purkinje cell. Many neurons form synapses 
+on cerebellar Purkinje neurons, each select­
+ing a distinct domain on the Purkinje cell. The 
+axons of inhibitory basket cells form most of 
+their synapses on the axon hillock and initial 
+segment. Basket cells select these domains 
+by recognizing neurofascin, a cell surface 
+immunoglobulin superfamily adhesion mole­
+cule that is anchored to the initial segment of 
+the axon by ankyrin G. When the localization 
+of neurofascin is perturbed, basket cell axons 
+fail to restrict synapse formation to the initial 
+segment. (Adapted from Huang 2006.)
+often confine their terminals to one layer, even if the 
+dendritic tree of the postsynaptic cell traverses numer­
+ous layers. In the cerebellum, the axons of different 
+types of neurons terminate on distinct domains of the 
+Purkinje neurons. Granule cell axons contact distal 
+dendritic spines, climbing fiber axons contact proximal 
+dendritic shafts, and basket cell axons contact the axon 
+hillock and initial segment (Figure 48–5).
+Such specificity presumably relies on molecular 
+cues on the postsynaptic cell surface. For Purkinje neu­
+rons of the cerebellum, one such cue is neurofascin, an 
+adhesion molecule of the immunoglobulin superfam­
+ily. Neurofascin is present at high levels on the axonal 
+initial segment, thus directing basket cells to form 
+axons selectively on this axonal domain. Adhesion 
+molecules can therefore also serve as recognition mol­
+ecules for particular domains of a neuron. Since indi­
+vidual neurons can form synapses with several classes 
+of pre- and postsynaptic cells, it follows that each neu­
+ronal subtype must express a variety of synaptic recog­
+nition molecules.
+Neural Activity Sharpens Synaptic Specificity
+So far, we have emphasized the role of recognition 
+molecules in the initial formation of synapses. Once 
+Basket cell
+Neurofascin
+Receptor
+Ankyrin G
+Climbing 
+ﬁber
+synapses form, however, neural activity within the cir­
+cuit plays a critical role in refining synaptic patterns. 
+For example, as described above, guidance of olfactory 
+neurons to the olfactory bulb includes an initial activity-
+independent crude mapping followed by an activity-
+dependent phase in which the projection is refined.
+A similar biphasic pattern has been studied in 
+detail in the visual system. Retinal ganglion cells pro­
+ject to the optic tectum (superior colliculus), where 
+interactions between ephrins and Eph kinases result in 
+formation of a crude retinotopic map of retinal axons 
+on the tectal surface (Chapter 47). Activity-dependent 
+processes then sculpt the axonal arbors of retinal 
+ganglion cells. The axons initially form broad diffuse 
+arbors, which gradually become denser but more 
+focused, sharpening the tectal map (Figure 48–6). This 
+refinement is inhibited when the activity of synapses 
+is blocked. The molecular mechanisms of this activity-
+dependent refinement are largely unknown. As in the 
+olfactory system, an attractive idea is that the level and 
+pattern of neuronal activity regulate the expression of 
+recognition molecules.
+These examples from the olfactory and visual sys­
+tems illustrate a widespread phenomenon: Molecu­
+lar cues initially control synapse specificity, but once 
+the circuit begins to function, specificity is sharpened 

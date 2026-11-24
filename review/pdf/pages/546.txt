@@ -1,0 +1,68 @@
+Chapter 21 / The Constructive Nature of Visual Processing    501
+underlying nerve damage or occlusion (ranging from 
+optic nerve degeneration, such as due to multiple scle­
+rosis, to tumors, strokes, or physical trauma).
+Beyond the optic chiasm, the axons from nasal and 
+temporal hemiretinas carrying input from one hemi­
+field join in the optic tract, which extends to the lateral 
+geniculate nucleus (LGN) of the thalamus. The LGN in 
+primates consists of six primary layers: four parvocel­
+lular (Latin Parvus, small) and two magnocellular, each 
+paired with a thin but dense intercalated or koniocel­
+lular (Greek konio, dust) layer (see Figure 21–14). The 
+term “koniocellular” refers to the substantially smaller 
+cell bodies in these layers relative to those of magno­
+cellular or parvocellular layers. The parallel channels 
+established in the retinas remain anatomically segre­
+gated through the LGN. Parvocellular layers get input 
+from the midget retinal ganglion cells, which are the 
+most numerous in the primate retina (~70%) and carry 
+red-green opponent information (Chapter 22). Mag­
+nocellular layers get achromatic contrast information 
+from the parasol ganglion cells (~10%). Koniocellular 
+layers get input from the small and large bistratified 
+ganglion cells, carrying blue-yellow information, that 
+together make up the third most populous set of retinal 
+projections to the LGN (~8%). Koniocellular layers also 
+get inputs from a number of other numerically much 
+smaller classes of retinal ganglion cells.
+Each geniculate layer receives input from either 
+the ipsilateral or the contralateral eye (see Figure 
+21–12) but is aligned so as to come from a matching 
+region of the contralateral hemifield. Thus, they form 
+a set of concordant maps stacked atop one another. 
+The thalamic neurons then relay retinal information to 
+the primary visual cortex. But the LGN is not simply a 
+relay; the retinal information it receives can be strongly 
+modulated by attention and arousal through inhibi­
+tory connections to this brain region and by feedback 
+from the visual cortex.
+The primary visual pathway is also called the 
+geniculostriate pathway (Figure 21–6A) because it 
+passes through the LGN on its way to the primary visual 
+cortex (V1), also known as the striate cortex because 
+of the myelin-rich stripe that runs through its middle 
+layers. A second pathway extends from the retina to 
+the pretectal area of the midbrain, where neurons medi­
+ate the pupillary reflexes that control the amount of light 
+entering the eyes (Figure 21–6B). A third pathway from 
+the retina runs to the superior colliculus and is important 
+in controlling eye movements. This pathway continues 
+to the pontine formation in the brain stem and then to 
+the extraocular motor nuclei (Figure 21–6C).
+Each LGN projects to the primary visual cortex 
+through a pathway known as the optic radiation. These 
+afferent fibers form a complete neural map of the con­
+tralateral visual field in the primary visual cortex. Beyond 
+the striate cortex lie the extrastriate areas, a set of higher-
+order visual areas that are also organized as neural maps 
+of the visual field. The preservation of the spatial arrange­
+ment of inputs from the retina is called retinotopy, and a 
+neural map of the visual field is described as retinotopic 
+or having a retinotopic frame of reference.
+The primary visual cortex constitutes the first 
+level of cortical processing of visual information. From 
+there, information is transmitted over two major path­
+ways. A ventral pathway into the temporal lobe carries 
+information about what the stimulus is, and a dorsal 
+Priming image for Figure 21–3

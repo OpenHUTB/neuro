@@ -1,0 +1,107 @@
+Chapter 57 / Diseases of the Peripheral Nerve and Motor Unit    1439
+within that virus, there is evidence that some truncated 
+versions of dystrophin retain partial function; indeed, 
+severely shortened dystrophins have been discovered 
+in patients with very mild forms of Becker dystrophy. 
+Packaging of genes encoding mini-dystrophins into the 
+adeno-associated virus is feasible, permitting delivery 
+to skeletal muscle and improvement of the dystrophic 
+process (Figure 57–10C).
+The discovery of the affected gene product in 
+Duchenne muscular dystrophy by Louis Kunkel in 
+the mid-1980s stimulated rapid discovery of numer­
+ous other novel muscle proteins, some with an inti­
+mate relationship to dystrophin. As a result, the 
+primary genetic and protein defects underlying most 
+major muscular dystrophies have now been identified 
+(Figure 57–11). From these, several themes have 
+emerged in our understanding of the biology of the 
+muscular dystrophies.
+First, and perhaps most important, is the con­
+cept that normal muscle requires a functional unit 
+linking the contractile proteins through dystrophin 
+to a complex of dystrophin-associated transmem­
+brane proteins (sarcoglycans, β-dystroglycan) that, in 
+turn, are linked to proteins at the membrane surface 
+(eg, α-dystroglycan) and the extracellular matrix (eg, 
+laminin). Disruption of this linked network due to a 
+mutation in one of the proteins leads to reductions in 
+levels of many of the proteins (Table 57–4).
+Second, some of these proteins have attached 
+sugar groups that are critical for binding the extracel­
+lular matrix proteins. Genetic defects in several of the 
+intracellular Golgi proteins (fukutin, fukutin-related 
+peptide, POMT1, POMTGn1) impair the deposition of 
+the sugars (glycosylation) of the transmembrane pro­
+teins, often leading to aberrant muscle development 
+and pronounced clinical pathology, not only in muscle 
+but sometimes in the brain.
+Third, the integrity of the extracellular matrix is 
+essential for normal muscle function: Defects in extra­
+cellular matrix proteins (laminin α2 or α7-integrin) 
+also cause muscular dystrophies.
+Fourth, other proteins (eg, dysferlin), distinct from 
+those complexed with dystrophin, mediate membrane 
+repair after injury. Whereas dystrophin is important in 
+maintaining the tensile strength and integrity of the 
+muscle membrane, dysferlin and its binding partner 
+caveolin-3 are central to generating rafts of vesicles 
+that coalesce and heal breaches that occur in the mus­
+cle membrane.
+It is of clinical interest that disorders due to defects 
+in many of these proteins are less aggressive and more 
+slowly disabling than those in Duchenne dystrophy. 
+Defects in this diverse group of skeletal muscle proteins 
+lead to the limb-girdle phenotype, characterized by 
+slowly progressive proximal weakness of the arms and 
+legs. Most are recessively inherited; mutations in both 
+copies of a particular gene prevent expression of the 
+normal protein product and lead to loss of function of 
+that protein. Some limb-girdle genes are dominantly 
+transmitted; mutations in only one copy of the gene in 
+a pair can cause pathology. As in most primary mus­
+cle diseases, in the limb-girdle phenotype, weakness 
+is prominent in the torso and in proximal muscles of 
+the arms and legs. Why this pattern is so common is 
+not known, especially since the affected proteins are 
+expressed in both distal and proximal muscles. The 
+pattern of degeneration most likely reflects muscle use. 
+The proximal muscles are, on average, more subject to 
+low-level but chronic contractile activity because they 
+serve as antigravity muscles.
+Myotonic dystrophy has several distinctive fea­
+tures including an autosomal inheritance pattern, 
+weakness that is predominantly distal, involvement 
+of nonmuscle tissues, and striking muscle stiffness 
+(myotonia). The stiffness is induced by excessive elec­
+trical discharges of the muscle membrane associated 
+with voluntary muscle contractions or percussion or 
+electrical stimulation of the muscle. It is most intense 
+within the first few movements after a period of rest 
+and improves with continued muscular activity 
+(“warm-up” phenomenon). Patients typically have 
+difficulty relaxing the grip of a handshake for several 
+seconds, opening the eyelids after forceful squinting, 
+or moving their legs with the first few steps after rising 
+from a chair. EMG demonstrates that the muscle cell 
+membrane is electrically hyperexcitable in myotonic 
+dystrophy; after a contraction, bursts of repetitive 
+action potentials wax and wane in amplitude and fre­
+quency (20–100 Hz) over several seconds and thereby 
+delay relaxation (Figure 57–12A). This sustained con­
+traction is truly myogenic and independent of nerve 
+supply because it persists after blockade of either the 
+incoming motor nerve or neuromuscular transmission 
+with agents such as curare.
+The manifestations of myotonic dystrophy are 
+not confined to muscles, however. Almost all patients 
+have cataracts; affected men commonly have testicular 
+atrophy and baldness and often develop cardiac con­
+duction system defects that lead to irregularities in the 
+heartbeat. The primary genetic defect is a dominantly 
+transmitted expansion of a triplet of base pairs (CTG) 
+in a noncoding region of a gene (myotonin kinase) 
+on chromosome 19. RNA transcripts of the expanded 
+CTG segments accumulate in the nucleus and alter 
+splicing of several critical genes, including the ClC-1 
+Cl– channel. Loss of function of this channel leads to 

@@ -1,0 +1,62 @@
+Chapter 46 / Differentiation and Survival of Nerve Cells    1149
+Figure 46–15  The neurotrophic factor 
+hypothesis.
+A. Neurons extend their axons to target 
+cells, which secrete low levels of neuro­
+trophic factors. (For simplicity, only one 
+target cell is shown.) The neurotrophic 
+factor binds to specific receptors and is 
+internalized and transported to the cell 
+body, where it promotes neuronal survival.
+B. Neurons that fail to receive adequate 
+amounts of neurotrophic factor die through 
+a program of cell death termed apoptosis.
+Figure 46–16  Particular neurotrophic factors promote the 
+survival of distinct populations of dorsal root ganglion 
+neurons.  Proprioceptive sensory neurons that innervate 
+muscle spindles depend on neurotrophin-3 (NT-3); nociceptive 
+neurons that innervate skin depend on nerve growth factor 
+(NGF) and neurturin; mechanoreceptive neurons that innervate 
+Merkel cells depend on NT-3; and those that innervate hair 
+follicles depend on neurotrophin-4 and -5 (NT-4/-5) and brain-
+derived neurotrophic factor. Motor neurons depend on glial 
+cell line–derived neurotrophic factor (GDNF) and other fac­
+tors. Sympathetic neurons depend on NGF, NT-3, and GDNF. 
+(Adapted from Reichardt and Fariñas 1997.)
+A
+Neurons approach target
+Degenerating neuron
+Target source of
+neurotrophic factor
+Limited supply of 
+neurotrophic factor
+B
+Skin
+Free nerve
+endings 
+Hair
+follicle
+Merkel cell
+Viscera
+Sympathetic
+ganglion
+neuron
+Cutaneous 
+sensory
+neurons 
+Muscle sensory
+neuron 
+Motor
+DRG
+DRG
+neuron
+NT-3
+NT-3
+Muscle
+spindle
+GDNF
+NGF
+NT-3
+NT-4/-5
+NGF
+GDNF

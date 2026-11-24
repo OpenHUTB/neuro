@@ -1,0 +1,67 @@
+35
+The Control of Gaze
+I
+n preceding chapters, we learned about the motor 
+systems that control the movements of the body in 
+space. In this and the next chapter, we consider the 
+motor systems that control our gaze, balance, and posture 
+as we move through the world around us. In examining 
+these motor systems, we will focus on three biological 
+challenges that these systems resolve: How do we visu­
+ally explore our environment quickly and efficiently? 
+How do we compensate for planned and unplanned 
+movements of the head? How do we stay upright?
+In this chapter, we describe the oculomotor sys­
+tem and how it uses visual information to guide eye 
+movements. It is one of the simplest motor systems, 
+requiring the coordination of only the 12 evolutionar­
+ily old muscles that move the two eyes. In humans 
+and other primates, the primary objective of the ocu­
+lomotor system is to control the position of the fovea, 
+the central point in the retina that has the highest den­
+sity of photoreceptors and thus the sharpest vision. 
+The fovea is less than 1 mm in diameter and covers 
+less than 1% of the visual field. When we want to 
+examine an object, we must move its image onto the 
+fovea (Chapter 22).
+The Eye Is Moved by the Six Extraocular Muscles
+Eye Movements Rotate the Eye in the Orbit
+To a good approximation, the eye is a sphere that sits 
+in a socket, the orbit. Eye movements are simply rota­
+tions of the eye in the orbit. The eye’s orientation can 
+be defined by three axes of rotation—horizontal, ver­
+tical, and torsional—that intersect at the center of the 
+eyeball, and eye movements are described as rotations 
+The Eye Is Moved by the Six Extraocular Muscles
+Eye Movements Rotate the Eye in the Orbit
+The Six Extraocular Muscles Form Three Agonist–
+Antagonist Pairs
+Movements of the Two Eyes Are Coordinated
+The Extraocular Muscles Are Controlled by 
+Three Cranial Nerves
+Six Neuronal Control Systems Keep the Eyes on Target
+An Active Fixation System Holds the Fovea on a 
+Stationary Target
+The Saccadic System Points the Fovea Toward 
+Objects of Interest
+The Motor Circuits for Saccades Lie in the Brain Stem
+Horizontal Saccades Are Generated in the Pontine 
+Reticular Formation
+Vertical Saccades Are Generated in the Mesencephalic 
+Reticular Formation
+Brain Stem Lesions Result in Characteristic Deficits in 
+Eye Movements
+Saccades Are Controlled by the Cerebral Cortex Through the 
+Superior Colliculus
+The Superior Colliculus Integrates Visual and Motor 
+Information into Oculomotor Signals for the Brain Stem
+The Rostral Superior Colliculus Facilitates Visual Fixation
+The Basal Ganglia and Two Regions of Cerebral Cortex 
+Control the Superior Colliculus
+The Control of Saccades Can Be Modified by Experience
+Some Rapid Gaze Shifts Require Coordinated Head and 
+Eye Movements
+The Smooth-Pursuit System Keeps Moving Targets on the Fovea
+The Vergence System Aligns the Eyes to Look at Targets at 
+Different Depths
+Highlights

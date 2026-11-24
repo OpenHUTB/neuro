@@ -1,0 +1,105 @@
+1538    Part IX / Diseases of the Nervous System
+contemporary genomic approaches, examining large 
+sections of the genome simultaneously, allow for 
+unbiased approaches to be used in the study of groups 
+of risk genes in an effort to identify points of conver­
+gence among disparate ASD genes.
+To date, biological approaches that examine multi­
+ple systems have been divided roughly into two types 
+of efforts: those that attempt to identify the types of 
+biological processes reflected in the growing list of 
+ASD genes and those that attempt to identify biologi­
+cal points of convergence at either the molecular or cel­
+lular level. The latter approach is based on the notion 
+that multiple types of genetically driven perturbations 
+in differing pathways may lead to a common pheno­
+type due to their convergence on specific cell types, 
+regions, or circuits at specific time points during the 
+development of the human brain.
+Biological processes or pathways in which ASD 
+risk genes are present in a greater proportion than 
+expected under the null hypothesis include chromatin 
+modification, synaptic function, the WNT signaling 
+pathway, and targets of FMRP. This list is clearly not 
+exhaustive. For example, what we learned from genes 
+involved in genetic syndromes as well as genes that 
+cause nonsyndromic or idiopathic ASD implicates syn­
+aptic local protein synthesis as well as neurogenesis as 
+points of potential biological convergence of disparate 
+risk mutations.
+Some variability in these findings is almost cer­
+tainly attributable to different selection criteria for 
+ASD risk genes as well as differences in the data used 
+to annotate their function. This latter issue is impor­
+tant to keep in mind as numerous confounding factors 
+are inherent in current efforts to annotate the biological 
+processes assigned to a given gene or protein. These 
+include the sources of data. For example, the assigned 
+function of a gene can be markedly influenced by pub­
+lication bias, whether in vitro or in vivo assays were 
+employed, and what types of tissues and model sys­
+tems were used to generate the data. Moreover, most 
+functional annotations provide limited information on 
+the time course of function for genes that may be devel­
+opmentally regulated and biologically pleiotropic. 
+Nonetheless, it is the increasing consistency in findings 
+that is most striking. Despite the varying approaches, 
+the biological processes noted above have been repeat­
+edly identified among diverse rigorous studies.
+As noted, an alternative approach to determining 
+where multiple autism risk genes overlap involves 
+examining not just their function but also their devel­
+opmental expression pattern. Such studies are predi­
+cated on the notion that multiple risk genes may have 
+different overt functions but share the ability to disrupt 
+the same circuit, cellular, or developmental process. 
+For example, a mutation in a gene encoding a protein 
+known to mediate synaptic adhesion and a separate 
+mutation in a gene encoding a chromatin modifier 
+may both lead to identical abnormalities in the devel­
+opment of early cortical striatal connections. In such 
+cases, the timing and location of the perturbation may 
+be as relevant as a specific molecular pathway or the 
+assigned molecular function of the individual gene(s). 
+These studies have also tended to rely on assaying 
+developmental expression trajectories genome-wide to 
+minimize some of the confounding factors associated 
+with other available annotation systems. For instance, 
+it is now possible to assay essentially every gene in 
+the genome simultaneously—eliminating the need to 
+rely on prior research to assign a specific function to 
+a gene. Moreover, such studies increasingly examine 
+gene expression in human and/or nonhuman primate 
+brain, mitigating some of the challenges of relying on 
+in vitro data. Of course, such studies must still contend 
+with the limits of resolution of expression analyses as 
+well as a less than complete (and potentially biased) 
+representation of different brain regions. Nonetheless, 
+to date, the degree of agreement among varying stud­
+ies is reassuring.
+Despite differences in analytical and statistical 
+approaches used in these types of studies, there has been 
+general agreement to date that ASD risk genes point to 
+vulnerability in human mid-fetal cortical development. 
+There is also emerging evidence that these genes point 
+to the involvement of both deep and upper layer projec­
+tion neurons in cerebral cortex and of striatum and cere­
+bellum (although the data on developmental expression 
+in these regions remain limited in publicly accessible 
+databases compared to cortical regions).
+Autism Spectrum Disorder Genes Have Been 
+Studied in a Variety of Model Systems
+As a result of the tremendous progress of late, even 
+a cursory description of the literature on the study 
+of ASD in animal models is beyond the scope of 
+this chapter. In part, this is a consequence of the 
+sheer number of studies; in part, it is a product of the 
+marked differences in the type of perturbation studied 
+(eg, well-validated genetic models, “candidate gene” 
+models, pharmacological models such as valproate 
+exposure, or maternal immune activation). Moreover, 
+differences in brain regions, cell types, developmental 
+periods, and the biological processes assayed make 
+summary generalizations problematic. In short, no 
+consensus has yet been reached regarding the range of 
+pathophysiological mechanisms relevant to ASD.

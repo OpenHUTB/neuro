@@ -1,0 +1,75 @@
+Chapter 24 / High-Level Visual Processing: From Vision to Cognition     579
+Figure 24–13  Circuits for visual association and recall.  
+Bottom-up signals—afferent signals conveying information 
+about objects in the observer’s visual field—are combined 
+into object representations in the inferior temporal cortex. 
+Before associative learning, a neuron (blue) responds well 
+to the circus tent but not to the horse. Learned associations 
+between objects are mediated in the inferior temporal cortex 
+by strengthening connections between neurons representing 
+each of the paired objects (the indirect pathway in the figure). 
+Thus, recall of the circus tent following presentation of the 
+horse is achieved by activating the indirect pathway. Indirect 
+activation can also be triggered by the contents of working 
+memory (feedback from the prefrontal cortex). Under 
+normal conditions, visual perception is the product of a 
+combination of direct and indirect inputs to inferior 
+temporal neurons.
+Prefrontal 
+cortex
+(working 
+memory)
+Inferior 
+temporal cortex
+(memory store)
+Medial 
+temporal lobe
+(consolidation)
+Low- and 
+intermediate-level 
+visual processing
+Indirect 
+pathway 
+Before associative learning
+After associative learning
+would be maintained in working memory. As we have 
+seen, the continued firing of many prefrontal neurons 
+during the delay period of a delayed match-to-sample 
+task initially represents information about the sam­
+ple image but changes to the associated image that is 
+expected to follow. Signals from prefrontal cortex to the 
+inferior temporal cortex would selectively activate neu­
+rons representing the associated image, and that activa­
+tion would constitute the neural correlate of visual recall.
+Highlights
+  1.  A key function of high-level vision is object 
+recognition. Object recognition imbues visual 
+perception with meaning. As the eminent neu­
+ropsychologist Hans-Lukas Teuber once wrote, 
+failure of object recognition “would appear in its 
+purest form as a normal percept that has some­
+how been stripped of its meaning.”
+  2.  Object recognition is difficult, primarily because 
+of changes in appearance with changes in 
+position, distance, orientation, or lighting condi­
+tions, possibly rendering different objects similar 
+in appearance. Building computer models mim­
+icking primate object recognition capabilities is a 
+major challenge for current and future research.
+  3.  Object recognition relies on a region of the tem­
+poral lobe called inferior temporal cortex. Visual 
+information reaching inferior temporal cortex 
+has already been processed through mechanisms 
+of low- and mid-level vision.
+  4.  Lesions to inferior temporal cortex cause visual 
+agnosia, a loss in the ability to recognize objects. 
+Apperceptive agnosia, the inability to match 
+or copy complex objects, is distinguished from 
+associative agnosia, the impairment of the abil­
+ity to recognize an object’s meaning or function. 
+Predicting the exact nature of an agnosia from 
+the pattern of lesioned or inactivated areas, and 
+thus to go from understanding the correlates to 
+the causes of neural object representations, is a 
+major goal for the field of object recognition and 
+neurology.

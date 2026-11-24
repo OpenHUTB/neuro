@@ -1,0 +1,98 @@
+1072    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+Table 43–1  Major Classes of Addictive Drugs
+Class
+Source
+Molecular target
+Examples
+Opiates
+Opium poppy
+μ opioid receptor (agonist)1
+Morphine, methadone, 
+oxycodone, heroin, many others
+Psychomotor stimulants
+Coca leaf
+Synthetic2
+Synthetic
+Dopamine transporter (antagonist)3
+Cocaine
+Amphetamines
+Methamphetamine
+Cannabinoids
+Cannabis
+CB1 cannabinoid receptors (agonist)
+Marijuana
+Nicotine
+Tobacco
+Nicotinic acetylcholine receptor (agonist)
+Tobacco
+Ethyl alcohol
+Fermentation
+GABAA receptor (agonist), NMDA-type glu­
+tamate receptor (antagonist), and 
+multiple other targets
+Various beverages
+Phencyclidine-like drugs
+Synthetic
+NMDA-type glutamate receptor (antagonist)
+Phencyclidine (PCP, angel dust)
+Sedative/hypnotics
+Synthetic
+GABAA receptor (positive allosteric modulator) Barbiturates, benzodiazepines
+Inhalants
+Varied
+Unknown
+Glues, gasoline, nitrous oxide, 
+others
+1The signaling pathways induced by μ receptor activation differ between opiates, differences that might be related to different addiction liabilities. 
+Additionally, most opiates activate the δ opioid receptor, although the action at μ receptors is most important for reward and addiction.
+2The original synthesis of amphetamine was based on the natural plant product ephedrine.
+3While cocaine is an antagonist of the transporter, amphetamine and methamphetamine act differently: They are substrates for the 
+transporter and, once in the nerve terminal cytoplasm, act to stimulate dopamine release.
+GABA, γ-aminobutyric acid; NMDA, N-methyl-d-aspartate.
+Note: Caffeine can produce mild physical dependence but does not result in compulsive use. Some illegal drugs that are abused can be 
+harmful but do not generally produce addiction; these include the hallucinogens lysergic acid diethylamide (LSD), mescaline, psilocybin, 
+and 3,4-methylenedioxymethamphetamine (MDMA), popularly known as ecstasy.
+remain: What specific adaptations mediate the behav­
+ioral syndrome of addiction, and why are some indi­
+viduals more likely to become addicted?
+We know—in both animals and humans—that 
+roughly 50% of the risk for addiction across all drugs of 
+abuse is genetic, but the specific genes that confer risk 
+remain largely unknown. As for most other common 
+chronic conditions, the genetic risk for addiction is highly 
+complex, reflecting the combined actions of hundreds of 
+genetic variations, each of which has a very small effect. 
+The other 50% of the risk, while incompletely under­
+stood, involves a host of environmental factors including 
+early life stress, stress throughout life, and peer pressure.
+Historically, the adaptations induced by repeated 
+drug exposure have been described by a series of 
+pharmacological terms. Tolerance refers to the dimin­
+ishing effect of a drug after repeated administration at 
+the same dose or to the need for an increase in dose 
+to produce the same effect. Sensitization, also known 
+as reverse tolerance, occurs when repeated adminis­
+tration of the same drug dose elicits escalating effects. 
+Dependence is defined as an adaptive state that develops 
+in response to repeated drug administration and is 
+unmasked during withdrawal, which occurs when drug 
+taking stops. The symptoms of withdrawal vary from 
+drug to drug and include effects opposite to a drug’s 
+acute actions. Tolerance, sensitization, and depend­
+ence/withdrawal are seen with many drugs that are 
+not addicting. For instance, two drugs used to treat 
+hypertension, the β-adrenergic antagonist proprano­
+lol and the α2-adrenergic agonist clonidine, produce 
+strong dependence as evidenced by severe hyperten­
+sion upon their sudden withdrawal.
+Drugs of abuse are unique in causing tolerance, 
+sensitization, and dependence/withdrawal in reward- 
+and motivation-related behaviors, and these behaviors 
+contribute to the syndrome of addiction. Reward tol­
+erance, which can be viewed as homeostatic suppres­
+sion of endogenous reward mechanisms in response 
+to repeated drug exposure, is one factor leading to 
+escalating patterns of drug use. Motivational depend­
+ence, which is manifested as negative emotional 
+(eg, depression- and anxiety-like) symptoms seen 
+during early drug withdrawal and also mediated by 

@@ -1,0 +1,94 @@
+620    Part IV / Perception
+Mammals are not alone in possessing sensitive and 
+frequency-selective hearing. Amphibians and rep­
+tiles, including birds, also do. It is a remarkable fact 
+that these various groups of land vertebrates actually 
+acquired their good hearing systems largely indepen­
+dently. The small, dedicated auditory receptor organ 
+was present in the inner ear of their common ancestor. 
+Much later, the ancestors of modern lizards, birds, and 
+mammals each independently evolved middle-ear sys­
+tems with eardrums collecting sound from the outside 
+world. Some species, such as birds and their relatives, 
+even evolved two groups of sensory hair cells that have 
+a division of labor similar to that of mammalian inner 
+and outer hair cells. Comparison of middle-ear and 
+inner-ear structures and functions across all living ver­
+tebrate groups has revealed that they share many com­
+mon features and that hearing performance is largely 
+comparable between them. Sound amplification associ­
+ated with active hair-bundle motility was already pre­
+sent in the very first hair cells that evolved, even before 
+the first fishes. This amplifying system was inherited 
+by all groups and, as described earlier, plays a critical 
+role in improving hearing sensitivity and sharpening 
+frequency selectivity. The greatest difference between 
+mammals and the other groups is that the upper fre­
+quency limit of hearing is generally higher in mam­
+mals. Nonmammalian ears are limited in response to 
+frequencies lower than about 12 to 14 kHz, whereas 
+some mammals can hear beyond 100 kHz.
+In addition to active hair-bundle motility, the second 
+mechanism that tunes individual hair cells to specific 
+frequencies in many nonmammalian ears is electrical 
+in nature. In many fishes, amphibians, and birds, the 
+membrane potential of each hair cell resonates at a par­
+ticular frequency. Several factors, including alternative 
+splicing of the mRNA encoding cochlear K+ channels 
+and expression of these channels’ auxiliary β subunit, 
+tune the characteristic frequency of the resonance along 
+the tonotopic axis of the auditory organ. Whether elec­
+trical resonance contributes to frequency tuning in the 
+ears of mammals, including humans, remains uncertain. 
+It is plausible that mammalian hair cells use instead an 
+interplay between somatic electromotility, which seems 
+absent in nonmammalian species, and the microme­
+chanical environment, including hair-bundle motility, to 
+actively amplify and filter their inputs.
+The key signatures of a Hopf bifurcation have been 
+recognized in spontaneous mechanical oscillations of 
+the hair bundle, in electrical oscillations of the mem­
+brane potential, and in sound-evoked vibration of the 
+basilar membrane. It is likely that the parallel evolu­
+tion of hearing organs in different groups of vertebrates 
+resulted in several ways of benefitting from the generic 
+properties of critical oscillation.
+Box 26–2  The Evolutionary History of Hearing Resulted in Similarities Between Groups
+chemical neurotransmitter is released. An active zone 
+is characterized by four prominent morphological fea­
+tures (Figure 26–16).
+A presynaptic dense body or synaptic ribbon 
+lies in the cytoplasm adjacent to the release site. This 
+fibrillar structure may be spherical, ovoidal, or flat­
+tened, and usually measures a few hundred nanometers 
+across. The dense body resembles the synaptic rib­
+bon of a photoreceptor cell and represents a special­
+ized elaboration of the smaller presynaptic densities 
+found at many other synapses. In addition to molecu­
+lar components shared with conventional synapses, 
+ribbon synapses contain large amounts of the protein 
+ribeye.
+The presynaptic ribbon is surrounded by clear 
+synaptic vesicles, each 35 to 40 nm in diameter, which 
+are attached to the dense body by tenuous filaments. 
+Between the dense body and the presynaptic cell mem­
+brane lies a striking presynaptic density that comprises 
+several short rows of fuzzy-looking material. Within 
+the cell membrane, rows of large particles are aligned 
+with the strips of presynaptic density. These particles 
+include the Ca2+ channels involved in the release of 
+transmitter as well as the K+ channels that participate 
+in electrical resonance in nonmammalian vertebrates.
+Studies of nonmammalian experimental models 
+show that, as with most other synapses (Chapter 15), 
+the release of transmitter by hair cells is evoked by 
+presynaptic depolarization and requires influx of Ca2+ 
+from the extracellular medium. Hair cells lack synap­
+totagmins 1 and 2, however, and the role of those pro­
+teins as rapid Ca2+ sensors has probably been assumed 
+by the protein otoferlin, which also promotes the 
+replenishment of synaptic vesicles. Although gluta­
+mate is the principal afferent neurotransmitter, other 
+substances are released as well.
+The presynaptic apparatus of hair cells has several 
+unusual features that underlie the signaling abilities of 

@@ -1,0 +1,88 @@
+Chapter 45 / Patterning the Nervous System    1115
+Figure 45–6  Local signaling centers in the devel­
+oping neural tube. This side view of the neural tube 
+at a later stage shows the positions of three key 
+signaling centers that pattern the neural tube along 
+the anterior-posterior axis: the anterior neural ridge, 
+the zona limitans intrathalamica (ZLI) at the boundary 
+between the rostral and caudal forebrain (diencepha­
+lon), and the isthmic organizer, the boundary of the 
+midbrain and hindbrain. The ZLI is a source of sonic 
+hedgehog, and the isthmic organizer and anterior 
+neural ridge are sources of fibroblast growth factor 
+(see Figure 45–5).
+Other cell groups serve similar roles in subdivid­
+ing the neural tube into domains. For example, at the 
+very rostral margin of the neural tube, a specialized 
+group of cells, called the anterior neural ridge, secretes 
+FGF that patterns the telencephalon (Figure 45–6). 
+More caudally is a restricted region called the zona 
+limitans intrathalamica, which appears as a pair of horn-
+like spurs within the diencephalon. Zona limitans 
+intrathalamica cells secrete the protein sonic hedgehog 
+(Shh), which patterns nearby cells that give rise to the 
+nuclei of the thalamus. FGFs and Shh are described in 
+detail below in the context of their prominent role in 
+patterning the cortex and spinal cord, respectively.
+Repressive Interactions Divide the Hindbrain 
+Into Segments
+An important next step in patterning the neural tube 
+along the rostrocaudal axis is the subdivision of the 
+forebrain and hindbrain into segments, compartmen­
+tal units that are arrayed along the rostrocaudal axis. 
+These units are called prosomeres in the forebrain and 
+rhombomeres in the hindbrain.
+We use the formation of rhombomeres 3 and 4 (of 7 
+total) to illustrate the mechanisms leading to segmen­
+tation (Figure 45–7). An initial morphogen gradient 
+leads to expression of two distinct transcription fac­
+tors in this region—krox20 in what will become rhom­
+bomere 3, endowing these cells with a rhombomere 3 
+identity, and hoxb1 in what will become rhombomere 
+4, endowing these cells with a rhombomere 4 identity. 
+Cells near the border express both factors and there­
+fore have an uncertain identity. However, these two 
+factors inhibit each other’s expression, so eventually 
+the identity of each cell is fixed.
+Notochord
+Isthmic 
+organizer
+ZLI
+Anterior
+neural ridge
+Telencephalon
+Midbrain
+Hindbrain
+Diencephalon
+The problem is that some cells are trapped within 
+the wrong rhombomere. This intermingling is recti­
+fied in several ways, one of which is a second inhibi­
+tory interaction, this one of a markedly different type. 
+Krox20 and Hoxb1 induce the expression of cell sur­
+face recognition and signaling molecules called EphA4 
+and ephrinB3, respectively. These two proteins bind 
+to each other, leading to transmission of a repulsive 
+signal that separates the cells. We will see below that 
+this repulsion is also key to later decisions that axons 
+make as they grow to their targets. In the hindbrain, 
+before neurons form, it sharpens the borders between 
+rhombomeres. More broadly, rhombomere segregation 
+provides another example of a general theme in neural 
+development: that inductive or adhesive interactions 
+combine with repressive or inhibitory ones to pattern 
+the nervous system.
+Dorsoventral Patterning of the Neural Tube 
+Involves Similar Mechanisms at Different 
+Rostrocaudal Levels
+As the neural epithelium acquires its rostrocaudal 
+character, cells located at different positions along its 
+dorsoventral axis also begin to acquire distinct iden­
+tities. Together, patterning along the rostrocaudal and 
+dorsoventral axes divides the neural tube into a three-
+dimensional grid of molecularly distinct cell types, 
+leading eventually to generation of the various neu­
+ronal and glial cell types that distinguish one part of 
+the nervous system from another.
+In contrast to the diversity of signals and organ­
+izing centers responsible for rostrocaudal patterning of 
+developing neurons, there is a striking consistency in 

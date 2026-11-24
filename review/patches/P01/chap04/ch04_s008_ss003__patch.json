@@ -1,0 +1,65 @@
+{
+ "unit_id": "ch04_s008_ss003",
+ "applied": [
+  {
+   "unit_id": "ch04_s008_ss003",
+   "line_start": 739,
+   "original": "确实因缺血发作后\\textit{阿蒙角}1 区域的细胞丢失而遭受",
+   "replacement": "确实在缺血发作后因\\textit{阿蒙角}1 区域的细胞丢失而遭受",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "“因……后……而……”把表原因的“因”与表时间的“后”叠加在同一状语位置，两种构式硬拼，读来时而像“因缺血发作”、时而像“缺血发作后”。改为“在……后因……而……”，由“在……后”承担时间状语、“因……而……”承担因果，层次清楚且不改变语义。",
+   "basis": "现代汉语“在……后”与“因……而……”两个状语框架不宜嵌套为“因……后……而……”；上下文语义为“缺血发作之后，因细胞丢失而遭受记忆障碍”。",
+   "confidence": 0.62,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch04_s008_ss003",
+   "line_start": 746,
+   "original": "该回路从\\textit{内嗅皮层}第 2 层的细胞开始到\\textit{齿状回}，然后投射到",
+   "replacement": "该回路从\\textit{内嗅皮层}第 2 层的细胞开始，终止于\\textit{齿状回}，然后投射到",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“从……开始到……”中“开始”与“到”两个介词性成分直接拼接，缺少与“到”呼应的谓语，句子结构不完整，读者需自行补出“延伸/终止”才能成句。补出“终止于”既补足谓语，又准确点明该段投射的终点，与后文“然后投射到……阿蒙角3 区”形成“起点—第一站—第二站”的清晰链条。",
+   "basis": "“从 A 开始到 B”为介词框架残缺，标准表述应为“从 A 开始，终止于 B”或“起自 A，止于 B”；本图为海马回路串联通路，需明确各站终止关系。",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch04_s008_ss003",
+   "line_start": 748,
+   "original": "下托突出到内嗅皮层",
+   "replacement": "下托投射到内嗅皮层",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "此处原文为 subiculum projects to the entorhinal cortex，指轴突投射；“突出”在汉语中意为 protrude/stand out，本章其余各处均用它表示“突出的（prominent）层”，如“非常突出的第四层”。以“突出”对译 project 会被误读为“下托凸出到内嗅皮层”这一形态学描述，而非纤维联系。本章 project/projection 一律作“投射”，此处应统一为“投射”。仅就本句提出局部修正，全书统一译名由术语 agent 裁定。",
+   "basis": "CHANGELOG neuro 2.2.1 已定“投影→投射”；本章 47、49、146、222、300、301、303、369、443、500、501、525 等行均用“投射”表轴突联系；“突出”在本章仅用于 prominent 义（458、459、461、469、488、729 行）。",
+   "confidence": 0.95,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch04_s008_ss003",
+   "line_start": 755,
+   "original": "其内嗅皮层和大部分海马系统其余部分被移除后",
+   "replacement": "其内嗅皮层和海马系统其余部分的大部分被移除后",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "“大部分海马系统其余部分”把数量定语“大部分”置于“海马系统其余部分”之前，两层定语套叠且“其余部分”与“大部分”语义重复，读者会短暂读成“大部分海马系统”与“其余部分”两个并列项。改为“海马系统其余部分的大部分”，中心语与数量限定关系明确，语义即“内嗅皮层及海马系统其余部分的大部分被移除”，与英文 the entorhinal cortex and much of the rest of the hippocampal system 对应。",
+   "basis": "汉语多项定语次序：领属/范围定语在前、数量定语紧贴中心语；“其余部分的大部分”为规范搭配。",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch04_s008_ss003",
+   "line_start": 747,
+   "original": "\\textit{阿蒙角}3 部分",
+   "replacement": "\\textit{阿蒙角}3 区",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "“部分”是 region/part 的直译，指代 CA3 亚区时与前一行图注“阿蒙角}3 区”不一致；亚区应统一称“区”。",
+   "basis": "本小节 746 行“海马体的\\textit{阿蒙角}3 区”；术语表 cornu Ammonis (CA)→阿蒙角",
+   "confidence": 0.85,
+   "agent": "terms"
+  }
+ ]
+}

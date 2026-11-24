@@ -1,0 +1,104 @@
+Chapter 36 / Posture    897
+a voluntary head turn, likely because somatosensory 
+inputs that encode trunk and head motion are mis­
+interpreted in the absence of vestibular inputs. The 
+postural system erroneously senses that the body is 
+falling to the side away from the head tilt and gener­
+ates a response in the opposite direction, resulting in 
+imbalance.
+Immediately following vestibular loss, neck 
+muscles are abnormally activated during ordinary 
+movements and often the head and trunk are moved 
+together as a unit. After several months, routine move­
+ment becomes more normal through vestibular com­
+pensation, which may involve greater reliance on the 
+remaining sensory information. However, more chal­
+lenging tasks are hampered by a residual hypermetria, 
+stiffness in head–trunk control, and instability, espe­
+cially when visual and somatosensory information is 
+unavailable for postural orientation. Vestibular infor­
+mation is critical for balance when visual information 
+is reduced and the support surface is not stable, for 
+example, at night on a sandy beach or on a boat deck.
+Visual Inputs Provide the Postural System With 
+Orientation and Motion Information
+Vision reduces body sway when standing still and pro­
+vides stabilizing cues, especially when a new balanc­
+ing task is attempted or balance is precarious. Skaters 
+and dancers maintain stability while spinning by fix­
+ing their gaze on a point in the visual field. However, 
+visual processing is too slow to significantly affect the 
+postural response to a sudden and unexpected distur­
+bance of balance. Vision does play an important role 
+in anticipatory postural adjustments during voluntary 
+movements, such as planning where to place the feet 
+when walking over obstacles.
+Vision can have a powerful influence on postural 
+orientation, evident when watching a movie scene 
+filmed from the perspective of a moving viewer and 
+projected on a large screen. Simulated rides in a roller 
+coaster or airplane can induce strong sensations of 
+motion along with activation of postural muscles. An 
+illusion of movement is induced when sufficiently 
+large regions of the visual field are stimulated, as when 
+a large disk in front of a standing subject is rotated. 
+The subject responds to this illusion by tilting his body; 
+clockwise rotation of the visual field is interpreted by 
+the postural system as the body falling to the left, to 
+which the subject compensates by leaning to the right 
+(Figure 36–10B). The rate and direction of optic flow—
+the flow of images across the retina as people move 
+about—provide clues about body orientation and 
+movement.
+Information From a Single Sensory Modality Can 
+Be Ambiguous
+Any one sensory modality alone may provide ambigu­
+ous information about postural orientation and body 
+motion. The visual system, for example, cannot dis­
+tinguish self-motion from object motion. We have all 
+experienced the fleeting sensation while sitting in a 
+stationary vehicle of not knowing whether we are 
+moving or the adjacent vehicle is moving.
+Vestibular information can also be ambiguous for 
+two reasons. First, vestibular receptors are located in the 
+head and therefore provide information about accelera­
+tion of the head but not about the rest of the body. The 
+postural control system cannot use vestibular informa­
+tion alone to distinguish between the head tilting on 
+a stationary trunk and the whole body tilting by rota­
+tion at the ankles, both of which activate the semicir­
+cular canals and otolith organs. Additional information 
+from somatosensory receptors is required to resolve this 
+ambiguity. The otolith organs also cannot distinguish 
+between acceleration owing to gravity and linear accel­
+eration of the head. Tilting to the left, for example, can 
+produce the same otolithic stimulation as acceleration of 
+the body to the right (Figure 36–11).
+Studies suggest that there are neural circuits that 
+can disambiguate the head-tilt component of a lin­
+ear acceleration by using a combination of canal and 
+otolith inputs. Output from this circuit may allow the 
+postural system to determine the orientation of grav­
+ity relative to the head regardless of head position and 
+motion. The distinction between tilt and linear motion 
+is especially important while standing on an unstable 
+or a tilting surface.
+Somatosensory inputs may also provide ambigu­
+ous information about body orientation and motion. 
+When we stand upright, mechanoreceptors in the soles 
+of our feet and proprioceptors in muscles and joints 
+signal the motion of our body relative to the support 
+surface. But somatosensory inputs alone cannot distin­
+guish between body and surface motion, for example, 
+whether ankle flexion stems from forward body sway 
+or tilting of the surface. Our common experience is that 
+the ground beneath us is stable and that somatosen­
+sory inputs reflect movements of the body’s center of 
+mass as we sway. But surfaces may move relative to 
+the earth, such as a boat’s deck, or may be pliant under 
+our weight, like a soft or spongy surface. Therefore, 
+somatosensory information must be integrated with 
+vestibular and visual inputs to give the nervous sys­
+tem an accurate picture of the stability and inclination 
+of the support surface and of our body’s relationship 
+to earth vertical.

@@ -1,0 +1,180 @@
+Chapter 2 / Genes and Behavior    29
+Figure 2–2  Structure of DNA. Four different nucleotide bases, 
+adenine (A), thymine (T), cytosine (C), and guanine (G), are 
+assembled on a sugar phosphate backbone in the double-stranded 
+DNA helix. (Adapted from Alberts et al. 2002.)
+3′
+3′
+5′
+5′
+5′
+3′
+5′
+3′
+5′
+3′
+Phosphate
+Sugar
+phosphate
+Hydrogen-bonded
+base pairs
+Sugar-phosphate
+backbone
+Base
+Nucleotide
+G
+G
+C
+A
+T
+C
+C
+C
+C
+A
+A
+A
+T
+T
+G
+G
+G
+G
+G
+C
+T
+T
+A
+G
+Building blocks of DNA
+Double-stranded DNA
+DNA double helix
+DNA strand
+Sugar
+A
+T
+C
+C
+C
+A
+A
+G
+G
+G
+G
+T
+A
+C
+A
+G
+A
+T
++
+5′
+N
+O
+C
+H
+H
+3′
+3′
+5′
+CH3
+C
+C
+O
+N
+N
+N
+C
+C
+N
+N
+C
+N
+C
+N
+C
+C
+C
+C
+N
+C
+O
+N
+C
+O
+O
+C
+N
+N
+N
+C
+N
+C
+N
+C
+C
+Hydrogen
+bond
+Thymine
+Cytosine
+Guanine
+Adenine
+Sugar-
+phosphate
+backbone
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+C
+T
+Many functional RNA transcripts do not encode 
+proteins. In fact, in the human genome, over 40,000 
+noncoding transcripts have been characterized as 
+compared with approximately 20,000 protein-coding 
+genes. Such genes include ribosomal RNAs (rRNAs) 
+and transfer RNAs (tRNAs), essential components of 
+the machinery for mRNA translation. Additional non­
+coding RNAs (ncRNA) include long noncoding RNAs 
+(lncRNAs), arbitrarily defined as longer than 200 bp in 
+length, that do not encode proteins but can have roles 
+in gene regulation; small noncoding RNAs of several 
+types, including small nuclear RNAs (snRNAs), that 
+guide mRNA splicing; and microRNAs (miRNAs) that 
+pair with complementary sequences in specific mRNAs 
+to inhibit their translation.
+Each cell in the body contains the DNA for every 
+gene but only expresses a specific subset of the genes 
+as RNAs. The part of the gene that is transcribed into 
+RNA is flanked by noncoding DNA regions that may 
+be bound by other proteins, including transcription 
+factors, to regulate gene expression. These sequence 
+motifs include promoters, enhancers, silencers, and 
+insulators, which together allow accurate expression 
+of the RNA in the right cells at the right time. Pro­
+moters are typically found close to the beginning of 
+the region to be transcribed; enhancers, silencers, 
+and insulators may reside at a distance from the 
+gene being regulated. Each type of cell has a unique 
+complement of DNA-binding proteins that interact 
+with promoters and other regulatory sequences to 
+regulate gene expression and the resulting cellular 
+properties.
+The brain expresses a greater number of genes 
+than any other organ in the body, and within the 
+brain, diverse populations of neurons express differ­
+ent groups of genes. The selective gene expression 
+controlled by promoters, other regulatory sequences, 
+and the DNA-binding proteins that interact with them 

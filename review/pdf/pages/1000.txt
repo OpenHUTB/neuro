@@ -1,0 +1,69 @@
+Chapter 39 / Brain–Machine Interfaces    955
+Figure 39–1  Concept of motor and communication 
+brain–machine interfaces. One or more electrode arrays are 
+implanted in brain regions such as the primary motor cortex, 
+dorsal and ventral premotor cortex, or intraparietal cortex. They 
+record action potentials from tens to hundreds of neurons and 
+local field potentials. The recorded neural activity is then con­
+verted by a decoding algorithm into (1) computer commands 
+for controlling a computer interface or a prosthetic (robotic) 
+arm, or (2) stimulation patterns for functional electrical stimula­
+tion of muscles in a paralyzed arm.
+precise movement of the arm along a desired path and 
+with a desired speed profile. Such control is indeed 
+an ambitious ultimate goal, but even intermediate 
+steps toward this goal could improve quality of life by 
+restoring some lost motor function and improving the 
+patient’s ability to carry out “activities of daily living.” 
+For example, numerous people with tetraplegia could 
+benefit from being able to feed themselves.
+Communication BMIs are designed to provide 
+a fast and accurate interface with a plethora of elec­
+tronic devices. The ability to move a computer cursor 
+around an on-screen keyboard allows a patient to type 
+commands for computers, smart phones, voice syn­
+thesizers, smart homes, and the “internet of things.” 
+Ideally, communication BMIs would allow for a com­
+munication rate at which most people speak or type. 
+Such BMIs would benefit people with amyotrophic 
+lateral sclerosis (ALS), who often become “locked in” 
+and unable to communicate with the outside world 
+through any movements. Communication BMIs would 
+also benefit people with other neurodegenerative dis­
+eases that severely compromise the quality of move­
+ment and speech, as well as those with upper spinal 
+cord injury. The ability to reliably type several words 
+per minute is a meaningful improvement in quality of 
+life for many patients.
+Motor and communication BMIs build on basic 
+neuroscientific research in voluntary movement 
+(Chapter 34). The design and development of BMIs have 
+so far depended on laboratory animal research, largely 
+with nonhuman primates; recently, however, pilot clini­
+cal trials with humans with paralysis have begun.
+Visual
+cortex
+Injury
+Decoding
+algorithm
+Neural
+signals
+Neuron 1
+Neuron 2
+Neuron 3
+Computer
+signals
+Computer
+interface
+Prosthetic
+arm
+Paralyzed
+arm
+Functional
+electrical
+stimulation
+Motor
+cortex
+Electrode
+array
+Retina

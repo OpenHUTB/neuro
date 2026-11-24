@@ -1,0 +1,83 @@
+Chapter 25 / Visual Processing for Attention and Action    593
+Figure 25–12  A neuron in the lateral intraparietal area 
+fires before a saccade to a significant stable object.  On 
+each trial, one object in a stable array becomes significant 
+to the monkey because the monkey must make a saccade 
+to it. The monkey fixates a point outside the array, and a 
+cue that matches an object in the array appears outside 
+the neuron’s receptive field. The monkey must then make 
+a saccade to the center of the array and a second saccade 
+to the object that matches the cue. Two experiments are 
+shown (in parts A and B). The left panel shows the neu­
+ron’s response to the appearance of the cue outside the 
+receptive field, the center panel shows the response after 
+the first saccade brings the cued object into the receptive 
+field, and the right panel shows the response just before 
+the second saccade to the cued object. The cues are 
+shown here in green for clarity but were black in the 
+experiment. The visual scene at the time of the saccade is 
+identical in both experiments.
+A. The monkey is trained to make the second saccade to 
+the cued object; the cell fires intensely when the first sac­
+cade brings the object into the receptive field.
+B. The monkey is trained to make the second saccade to 
+an object outside the receptive field; the cell fires much 
+less when the saccade brings the task-irrelevant stimulus 
+into the receptive field.
+A  Saccade brings a task-related symbol into receptive ﬁeld
+B  Saccade brings a task-irrelevant symbol into receptive ﬁeld
+50 spikes/s
+Second 
+saccade
+First 
+saccade
+First 
+saccade
+Second 
+saccade
+Second saccade
+Second saccade
+Cue
+First saccade
+Cue
+First saccade
+Cue identifying target 
+of second saccade
+Fixation Point
+Receptive ﬁeld
+Cue
+Cue
+200 ms
+50 spikes/s
+whereas the recently flashed stimulus evokes attention 
+and a much larger response. Stable objects can evoke 
+enhanced responses when they become relevant to the 
+animal’s current behavior.
+A stable object can also be made behaviorally impor­
+tant. In that case, the neurons increase their firing rate 
+when the monkey has to attend to the stable object brought 
+into the receptive field by the saccade (Figure 25–12).
+The neural operations behind visually guided move­
+ments involve identifying targets, specifying their 
+qualities, and ultimately generating a motor program 
+to accomplish the movement. Neurons in the parietal 
+cortex provide the visual information necessary for 
+independent movement of the fingers.
+The representation of space in the parietal cor­
+tex is not organized into a single map like the reti­
+notopic map in primary visual cortex. Instead, it is 
+divided into at least four areas (LIP, MIP, VIP, AIP) 
+that analyze the visual world in ways appropri­
+ate for individual motor systems. These four areas 
+project visual information to the areas of premotor 
+and frontal cortex that control individual voluntary 
+movements (Figure 25–13).
+Neurons in the medial intraparietal area describe 
+the targets for reaching movements and project to the 
+premotor area that controls reaching movements. The 
+anterior intraparietal cortex has neurons that signal 
+the size, depth, and orientation of objects that can be 
+grasped. Neurons in this area respond to stimuli that 
+could be the targets for a grasping movement, and 
+these neurons are also active when the animal makes 
+the movement (Figure 25–14). Neurons in the lateral 

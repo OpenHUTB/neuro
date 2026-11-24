@@ -1,0 +1,40 @@
+{"schema_version":"1.0","unit_id":"ch03_s005","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":649,"line_end":649,"original":"脉冲峰率","replacement":"放电率",
+   "category":"术语统一","severity":"major","rationale":"同句后半即用“运动皮层神经元的放电率”，本节其余 7 处也一律作“放电率”；“脉冲峰率”既非通行译名，也与全节术语体系冲突，应统一为“放电率”。","confidence":0.9,"basis":"本节 643/644/645/648/649/650/651/670 行均作“放电率”；preface.tex:6691 spike → 脉冲，firing rate 见 preface.tex:2384"},
+  {"id":"g002","line_start":651,"line_end":651,"original":"其他关联区域","replacement":"其他联合区域",
+   "category":"术语错误","severity":"major","rationale":"英文 association area/cortex 的通行译名为“联合区/联合皮层”，本节第 660、670 行及 chap04 均用“联合区”；“关联区域”是误译且造成同节两名。","confidence":0.85,"basis":"chap03:660/670“联合区”；chap04:534-536“联合区/联合皮层”；style_rules 术语统一要求"},
+  {"id":"g003","line_start":644,"line_end":644,"original":"肌肉紧张的程度","replacement":"肌肉牵张的程度",
+   "category":"术语错误","severity":"major","rationale":"牵张受体（肌梭）编码的是肌肉被牵张/伸长的程度，肌肉张力由高尔基肌腱器官等编码；“紧张”把 stretch 误作 tension，改为“牵张”方与“牵张受体”及本节牵张反射语境一致。","confidence":0.65,"basis":"inferred（英文摘录未含本节）；chap18:231/303 肌梭在肌肉伸展时兴奋、编码肌肉伸展"},
+  {"id":"g004","line_start":639,"line_end":639,"original":"撤回","replacement":"缩回",
+   "category":"术语错误","severity":"minor","rationale":"withdrawal 在术语表固定为“缩回”（withdrawal reflex → 缩回反射），此处指身体部分遇有害刺激的回缩动作，宜与术语表统一为“缩回”。","confidence":0.7,"basis":"glossary_hits: withdrawal reflex → 缩回反射（preface.tex:7881）"},
+  {"id":"g005","line_start":639,"line_end":639,"original":"关键命令神经元","replacement":"指令神经元",
+   "category":"术语统一","severity":"minor","rationale":"command neuron 的通行译名为“指令神经元”（或“命令神经元”），“关键命令神经元”叠用两个修饰语且非规范术语；本句强调“仅一个神经元即可触发”，改为“指令神经元”更准确统一。","confidence":0.6,"basis":"inferred（术语表未收 command neuron）；中文神经科学文献通译“指令神经元”"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"反射回路","en":"reflex circuit","source":"inferred","line_start":637},
+  {"kind":"concept","zh":"牵张反射","en":"stretch reflex","source":"glossary","line_start":637},
+  {"kind":"concept","zh":"牵张受体","en":"stretch receptor","source":"inferred","line_start":644},
+  {"kind":"concept","zh":"放电率","en":"firing rate","source":"glossary","line_start":643},
+  {"kind":"concept","zh":"脉冲峰率（应为放电率）","en":"spike rate","source":"inferred","line_start":649},
+  {"kind":"concept","zh":"运动神经元","en":"motor neuron","source":"glossary","line_start":649},
+  {"kind":"concept","zh":"感觉神经元","en":"sensory neuron","source":"inferred","line_start":637},
+  {"kind":"concept","zh":"联合区","en":"association area/cortex","source":"inferred","line_start":651},
+  {"kind":"concept","zh":"运动皮层","en":"motor cortex","source":"inferred","line_start":649},
+  {"kind":"concept","zh":"膝跳反射","en":"knee-jerk reflex","source":"inferred","line_start":649},
+  {"kind":"concept","zh":"足踝反射","en":"ankle jerk","source":"glossary","line_start":665},
+  {"kind":"concept","zh":"撤回（宜作缩回）","en":"withdrawal","source":"glossary","line_start":639},
+  {"kind":"concept","zh":"指令神经元","en":"command neuron","source":"inferred","line_start":639},
+  {"kind":"concept","zh":"分级（放电率）","en":"graded (firing rate)","source":"inferred","line_start":650},
+  {"kind":"style","zh":"普通名词误加 \\textit{}（足踝反射），膝跳反射未加","en":"italic only for proper nouns","source":"inferred","line_start":665}
+ ],
+ "conflicts":[
+  {"en":"firing rate","variants":["放电率","激活率"],"proposed_canonical":"放电率","basis":"preface.tex:2384 作“激活率”，但全书正文（本节 8 处、chap05/10/18/27）一致作“放电率”，且“激活率”易与 activation rate 混淆；建议以“放电率”为全书规范并回改术语表"},
+  {"en":"spike rate","variants":["脉冲峰率","放电率"],"proposed_canonical":"放电率","basis":"同一句内与“放电率”并用，语义同为神经元单位时间脉冲数；本节其余处均作“放电率”"},
+  {"en":"association area / association cortex","variants":["联合区","关联区域","联合皮层"],"proposed_canonical":"联合区（皮层）","basis":"chap03:660/670、chap04:534-536、chap01:499 均用“联合区/联合皮层”，“关联区域”仅此一处"},
+  {"en":"withdrawal (reflex)","variants":["撤回","缩回"],"proposed_canonical":"缩回","basis":"preface.tex:7881 withdrawal reflex → 缩回反射"},
+  {"en":"command neuron","variants":["关键命令神经元","命令神经元","指令神经元"],"proposed_canonical":"指令神经元","basis":"中文神经科学通行译名；本句“关键命令”叠用修饰语，非固定术语"},
+  {"en":"ankle jerk","variants":["\\textit{足踝反射}","膝跳反射（无斜体）"],"proposed_canonical":"非专有名词不加 \\textit{}","basis":"README 241-249：仅专有名词用 \\textit{}；同句“膝跳反射”未加斜体，体例自相矛盾，建议交 style agent 统一"}
+ ],
+ "notes":"仅读取原文，未修改任何 .tex。共提 5 条术语 patch（其中“脉冲峰率”“关联区域”“肌肉紧张”为实质性误译/误名）。术语表 firing rate→激活率 与正文“放电率”存在全书性冲突，本条只登记未强改，建议全书统一时一并处理。第 665 行“\\textit{足踝反射}”属体例问题，按职责交 style/format agent，未提 patch；第 672 行“感官认知转换”等“感官/感觉”混用属可接受文体差异，未列入 patch，仅提示可在通稿时统一为“感觉”。本节无缩写、无数学符号。"
+}

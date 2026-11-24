@@ -1,0 +1,56 @@
+Chapter 34 / Voluntary Movement: Motor Cortices    839
+Figure 34–14  A mirror neuron in the ventral premotor cortex 
+(area F5) of a monkey. (Reproduced, with permission, from 
+Rizzolatti et al. 1996. Copyright © 1996 Elsevier Science B.V.)
+A. The neuron is active when the monkey grasps an object.
+B. The same neuron is also excited when the monkey observes 
+another monkey grasping the object.
+C. The neuron is similarly activated when the monkey observes 
+the human experimenter grasping the object.
+    Time zero in the cell activity rasters corresponds approxi­
+mately to the time of presentation of the object to grasp (panel 
+A) or the onset of the observed grasping actions (panels B 
+and C).
+Neural-recording and brain-imaging studies show 
+that humans are also endowed with a mirror-like mecha­
+nism to match observed actions with actions encoded in 
+their motor system. This activity arises in various areas of 
+cortex, including the rostral inferior parietal lobule, IPS, 
+PMv, and posterior sector of the inferior frontal gyrus.
+Cortical motor circuits appear to be involved in 
+understanding and predicting the outcomes of observed 
+events. In one experiment, PMd neurons implicated 
+in the selection of reaching targets using visual cues 
+(Figure 34–8) also discharged when monkeys sim­
+ply watched the same cues and cursor motions on the 
+monitor while an unseen party performed the task. The 
+monkeys received a free juice reward when the cursor 
+moved to the correct target but not if it moved to the 
+wrong target. The monkeys began to lick the juice tube 
+shortly after the cursor started to move to the correct 
+target well before the juice was actually delivered, but 
+A
+B
+C
+0.5
+0
+1.0
+1.5 s
+quickly removed their mouth from the tube when the 
+cursor moved toward the wrong target. This behavior 
+showed that the monkeys correctly interpreted what 
+they saw and accurately predicted its consequences.
+Remarkably, the activity of most of the task-
+related PMd neurons was strikingly similar whether 
+the monkeys used visual cues to plan and make arm 
+movements or simply observed the visual events 
+and predicted their outcome. Those neurons stopped 
+responding during observation if no reward was deliv­
+ered after correct trials or if the animal was sated and 
+not interested in drinking juice. This showed that the 
+neurons were not simply responding to the sensory 
+inputs, but instead were processing the observed sen­
+sory events to predict their ultimate outcome for the 
+monkey, namely the likelihood of a free juice reward.
+This activation in connection with passive obser­
+vation supports the idea that activation of premotor 

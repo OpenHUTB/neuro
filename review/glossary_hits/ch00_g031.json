@@ -1,0 +1,344 @@
+{
+ "unit_id": "ch00_g031",
+ "entries": [
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "glutamate-sensing fluorescent reporter (GluSnFR)",
+   "zh": "谷氨酸感应荧光受体",
+   "abbrev": [
+    "GluSnFR"
+   ],
+   "source_line": 2765
+  },
+  {
+   "en": "% https://en.wiktionary.org/wiki/glycipan % 蛋白聚糖的一种形式 glycipan",
+   "zh": "一种蛋白聚糖",
+   "abbrev": [],
+   "source_line": 2788
+  },
+  {
+   "en": "glycogen synthase kinase type 3",
+   "zh": "糖原合成酶激酶-3",
+   "abbrev": [],
+   "source_line": 2791
+  },
+  {
+   "en": "% https://zhuanlan.zhihu.com/p/711237930 Golgi cisternae",
+   "zh": "高尔基间隙",
+   "abbrev": [],
+   "source_line": 2810
+  },
+  {
+   "en": "Gonadotropin-releasing hormone (GnRH)",
+   "zh": "促性腺激素释放激素",
+   "abbrev": [
+    "GnRH"
+   ],
+   "source_line": 2816
+  },
+  {
+   "en": "glutamate excitotoxicity",
+   "zh": "谷氨酸兴奋性中毒",
+   "abbrev": [],
+   "source_line": 2759
+  },
+  {
+   "en": "glycine transporter (GLYT2)",
+   "zh": "甘氨酸转运蛋白",
+   "abbrev": [
+    "GLYT2"
+   ],
+   "source_line": 2783
+  },
+  {
+   "en": "Glucagonlike peptide-1 (GLP-1)",
+   "zh": "胰高糖素样肽-1",
+   "abbrev": [
+    "GLP-1"
+   ],
+   "source_line": 2747
+  },
+  {
+   "en": "glucocorticoid receptor (GR)",
+   "zh": "糖皮质激素受体",
+   "abbrev": [
+    "GR"
+   ],
+   "source_line": 2753
+  },
+  {
+   "en": "glutamate decarboxylase (GAD)",
+   "zh": "谷氨酸脱羧酶",
+   "abbrev": [
+    "GAD"
+   ],
+   "source_line": 2756
+  },
+  {
+   "en": "glutamatergic neurons",
+   "zh": "谷氨酸能神经元",
+   "abbrev": [],
+   "source_line": 2768
+  },
+  {
+   "en": "glutamine synthetase (GS)",
+   "zh": "谷氨酰胺合成酶",
+   "abbrev": [
+    "GS"
+   ],
+   "source_line": 2774
+  },
+  {
+   "en": "glutamate transporter (GLT)",
+   "zh": "谷氨酸转运体",
+   "abbrev": [
+    "GLT"
+   ],
+   "source_line": 2777
+  },
+  {
+   "en": "vesicular glutamate transporter (V-GluT, VGlut)",
+   "zh": "囊泡谷氨酸转运蛋白",
+   "abbrev": [
+    "V-GluT, VGlut"
+   ],
+   "source_line": 7671
+  },
+  {
+   "en": "vesicular glutamate transporter 2 (VGLUT2)",
+   "zh": "囊泡谷氨酸转运蛋白2型",
+   "abbrev": [
+    "VGLUT2"
+   ],
+   "source_line": 7674
+  },
+  {
+   "en": "corticotropin-releasing hormone (CRH)",
+   "zh": "促肾上腺皮质激素释放激素",
+   "abbrev": [
+    "CRH"
+   ],
+   "source_line": 1504
+  },
+  {
+   "en": "glucocerebrosidase-1 (GBA1)",
+   "zh": "葡糖脑甘酯酶-1",
+   "abbrev": [
+    "GBA1"
+   ],
+   "source_line": 2750
+  },
+  {
+   "en": "Golgi tendon organ",
+   "zh": "高尔基腱器",
+   "abbrev": [],
+   "source_line": 2813
+  },
+  {
+   "en": "Gören Westling",
+   "zh": "格伦韦斯特林",
+   "abbrev": [],
+   "source_line": 2822
+  },
+  {
+   "en": "type 5 metabotropic glutamate receptor (mGluR5)",
+   "zh": "代谢5型谷氨酸受体",
+   "abbrev": [
+    "mGluR5"
+   ],
+   "source_line": 7467
+  },
+  {
+   "en": "Goldman equation",
+   "zh": "戈德曼方程",
+   "abbrev": [],
+   "source_line": 2800
+  },
+  {
+   "en": "Golgi cell",
+   "zh": "高尔基细胞",
+   "abbrev": [],
+   "source_line": 2806
+  },
+  {
+   "en": "Gordon Holmes",
+   "zh": "戈登霍姆斯",
+   "abbrev": [],
+   "source_line": 2819
+  },
+  {
+   "en": "metabotropic glutamate receptor (mGluR)",
+   "zh": "代谢型谷氨酸受体",
+   "abbrev": [
+    "mGluR"
+   ],
+   "source_line": 4343
+  },
+  {
+   "en": "Ephrin type-B receptor 6 (EphB6)",
+   "zh": "酪氨酸蛋白激酶受体B6",
+   "abbrev": [
+    "EphB6"
+   ],
+   "source_line": 2156
+  },
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "GABA transporter (GAT)",
+   "zh": "-氨基丁酸转运蛋白",
+   "abbrev": [
+    "GAT"
+   ],
+   "source_line": 2589
+  },
+  {
+   "en": "Glossopharyngeal nerve",
+   "zh": "舌咽神经",
+   "abbrev": [],
+   "source_line": 2744
+  },
+  {
+   "en": "glutamine (Gln)",
+   "zh": "谷氨酰胺",
+   "abbrev": [
+    "Gln"
+   ],
+   "source_line": 2771
+  },
+  {
+   "en": "Golgi apparatus",
+   "zh": "高尔基体",
+   "abbrev": [],
+   "source_line": 2803
+  },
+  {
+   "en": "granule cell",
+   "zh": "颗粒细胞",
+   "abbrev": [],
+   "source_line": 2828
+  },
+  {
+   "en": "growth hormone–releasing hormone (GHRH)",
+   "zh": "生长激素-释放激素",
+   "abbrev": [
+    "GHRH"
+   ],
+   "source_line": 2864
+  },
+  {
+   "en": "gutamate/apartate tansporter (GLAST)",
+   "zh": "谷氨酸/天冬氨酸转运体",
+   "abbrev": [
+    "GLAST"
+   ],
+   "source_line": 2910
+  },
+  {
+   "en": "luteinizing hormone–releasing hormone (LHRH)",
+   "zh": "黄体生成素-释放激素",
+   "abbrev": [
+    "LHRH"
+   ],
+   "source_line": 4032
+  },
+  {
+   "en": "muscle-specific trk-related receptor with a kringle domain(MuSK)",
+   "zh": "跨膜受体蛋白酪氨酸激酶",
+   "abbrev": [
+    "MuSK"
+   ],
+   "source_line": 4550
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "Receptor tyrosine kinase",
+   "zh": "受体酪氨酸激酶",
+   "abbrev": [],
+   "source_line": 6000
+  },
+  {
+   "en": "Thyrotropin-releasing hormone (TRH)",
+   "zh": "促甲状腺素释放激素",
+   "abbrev": [
+    "TRH"
+   ],
+   "source_line": 7216
+  },
+  {
+   "en": "% 术语表 % 安装英文字母的顺序进行排列（但不区分大小写） % 空格、数字在英文字符之前，特殊符号在英文符号之后 % 参考： https://zhuanlan.zhihu.com/p/273186198 %chap:preface %tablehtbp % 2tabular@#1@#2tabular %换行指令 % % 名词列表 tab:0_1 1.0 %设置表格内行间距 %4.5mm longtablelll % 参考：https://blog.csdn.net/weixin_43849277/article/details/115249293 % 设置标题的字体 % 字体设为small（对应五号字体，还有其他选择） % bf表示加粗显示 % stretch=1.25表示1.25倍行距 % justification=raggedright设置左对齐，默认情况应该就是左对齐，不齐可能是设置了首部缩进。 font=large,bf,stretch=1.25 % https://blog.csdn.net/maths_girl/article/details/107030167 *专用名词中英对照表 tab:0_1 英文（缩略词）",
+   "zh": "中文",
+   "abbrev": [],
+   "source_line": 24
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

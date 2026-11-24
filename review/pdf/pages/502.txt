@@ -1,0 +1,89 @@
+Chapter 19 / Touch    457
+The Receptive Fields of Cortical Neurons Integrate 
+Information From Neighboring Receptors
+The neurons in S-I are at least three synapses beyond 
+touch receptors in the skin. Their inputs represent 
+information processed in the dorsal column nuclei, the 
+thalamus, and the cortex itself. Each cortical neuron 
+receives inputs arising from receptors in a specific area 
+of the skin, and these inputs together are its receptive 
+field. We perceive that a particular location on the skin 
+is touched because specific populations of neurons in 
+the cortex are activated. This experience can be induced 
+experimentally by electrical or optogenetic stimulation 
+of the same cortical neurons.
+The receptive fields of cortical neurons are much 
+larger than those of somatosensory fibers in periph­
+eral nerves. For example, the receptive fields of SA1 
+and RA1 fibers innervating the fingertip are tiny spots 
+on the skin (Figure 19–5), whereas those of the corti­
+cal neurons receiving these inputs cover an entire 
+fingertip or several adjacent fingers (Figure 19–17B). 
+The receptive field of a neuron in area 3b represents a 
+Figure 19–16  (Opposite)  The “barrel cortex” of rodents 
+represents the vibrissae in topographic patterns.  The 
+barrel cortex, a subregion of the rodent primary soma­
+tosensory (S-I) cortex that represents the facial vibrissae, 
+is a widely studied structure used to decipher cortical 
+circuits. (Adapted from Bennett-Clarke et al. 1997 and 
+Wimmer et al. 2010.)
+A. Tangential histological section through layer IV of the 
+somatosensory cortex of a juvenile rat stained for sero­
+tonin. The darker immunoreactive patches correspond to 
+cortical representations of specific body parts. The largest 
+part of the rodent somatosensory cortical map is devoted 
+to the vibrissae.
+B. Enlarged view of the macrovibrissae representation in 
+S-I. The spatial pattern of the whiskers on the face is ste­
+reotyped from animal to animal, allowing each cortical “barrel” 
+to be identified by row with the letter, and by arc (column) 
+with the number of the corresponding whisker. Neurons in 
+each barrel are most responsive to motion of this principal 
+whisker.
+C. A rat brain section cut obliquely along the path axons 
+travel from the ventroposterior medial (VPM) thalamic 
+nucleus to S-I. Green fluorescent protein–labeled VPM 
+axons project through the internal capsule (IC) to the sub­
+cortical white matter and travel parallel to the pial surface 
+before entering the cortex. The axons densely innervate 
+layer IV where they form discrete barrels and more 
+sparsely and diffusely innervate the border of layers V and 
+VI. Scale bar = 1 mm.
+D. The topographic arrangement of the barrels in the cor­
+tex matches the spatial arrangement of vibrissae on the 
+face in rows (letters) and arcs (numbers).
+Many mammalian species actively move these large 
+facial whiskers using specialized muscles that wrap like 
+slings around each individual follicle. Mice and rats, two 
+of the most commonly used vertebrate model organisms, 
+rely more heavily on their sense of whisker-mediated 
+touch than on their other senses during exploration.
+Rodents rhythmically sweep their whiskers across 
+objects in much the same way that humans palpate 
+objects with their fingertips. Despite their structural 
+differences, vibrissae and fingertips afford similar psy­
+chophysical thresholds and discriminative sensitivities. 
+Whiskers mediate diverse abilities, including localizing 
+objects in space, discriminating textures and shapes, 
+navigating the environment, interacting socially, and 
+capturing prey.
+The rodent somatosensory cortex has evolved pro­
+portional to this system’s high ethological relevance. For 
+instance, the rat somatosensory cortex is thicker than the 
+primary visual cortex of the cat, a highly visual animal.
+The representation of the largest whiskers (mac­
+rovibrissae) in rodent S-I is enlarged relative to that of 
+other parts of the body (Figure 19–16). In contrast to the 
+continuous representations of the skin or retina, the cor­
+tical networks dedicated to processing information from 
+individual whiskers are discrete and anatomically iden­
+tifiable. Each whisker maps one-to-one onto a distinct 
+cluster of excitatory neurons visible in cortical layer IV 
+called a barrel.
+Barrels are densely interconnected networks that 
+are established during development by the interaction of 
+thalamocortical axons with cortical neurons. This unique 
+correspondence facilitates diverse studies of cortical micro­
+circuits, development, experience-dependent plasticity, 
+sensorimotor integration, tactile behavior, and disease.
+Randy M. Bruno

@@ -1,0 +1,103 @@
+Chapter 28 / Auditory Processing by the Central Nervous System    659
+Figure 28–4  (Opposite) Different types of cells in the coch­
+lear nuclei extract distinct types of acoustic information 
+from cochlear nerve fibers.
+A. The differing sizes and shapes of terminals along the length 
+of each cochlear nerve fiber in the ventral cochlear nucleus of 
+a newborn dog reflect differences in their postsynaptic targets. 
+The large end bulbs form synapses on bushy cells; smaller 
+boutons contact stellate and octopus cells. The nerve fibers 
+shown here are color-coded as in Figure 28–3: the yellow fiber 
+encodes the highest frequencies and the red fiber the lowest. 
+(Adapted, with permission, from Cajal 1909.)
+B. A layer of mouse granule cells (light brown) separates the 
+unlayered ventral cochlear nucleus (pink) from the layered 
+dorsal nucleus (tan and light brown). In the dorsal cochlear 
+nucleus, the cell bodies of fusiform and granule cells are inter­
+mingled in a region between the outermost molecular layer and 
+the deep layer. Cochlear nerve fibers, color-coded for frequency 
+as in Figure 28–3, terminate in both nuclei but with different 
+patterns of convergence on the principal cells. Each bushy, 
+stellate, and fusiform cell receives input from a few auditory 
+nerve fibers and is sharply tuned, whereas individual octopus 
+cells are contacted by many auditory nerve fibers and are 
+broadly tuned.
+C. Differences in the intrinsic electrical properties of the 
+principal cells of mouse cochlear nuclei are reflected in the 
+patterns of voltage change in the cells. When steadily depo­
+larized, stellate and fusiform cells fire repetitive action poten­
+tials, whereas repetitive firing in bushy and octopus cells is 
+prevented by low-voltage-activated conductances. The low 
+input resistance of bushy and octopus cells in the depolar­
+ized voltage range makes depolarizing voltage changes 
+rapid but also small; the rise and fall of voltage changes in 
+stellate and fusiform cells is slower. Synaptic potentials, 
+too, are different. The brief synaptic potentials in bushy and 
+octopus cells require larger synaptic currents but encode the 
+timing of auditory nerve inputs more faithfully than do the 
+longer-lasting synaptic potentials in stellate or fusiform cells. 
+(Reproduced, with permission, from N. Golding.)
+medial superior olive with delay lines just as Jeffress 
+had suggested, but the branches that terminate in the 
+ipsilateral medial superior olive are of equal length 
+(see Figure 28–5C).
+The conduction delays are such that each medial 
+superior olive receives coincident excitatory inputs 
+from the two ears only when sounds come from the 
+contralateral half of space. As sound sources move 
+from the midline to the most lateral point on the con­
+tralateral side of the head, the earlier arrival of sounds 
+at the contralateral ear needs to be compensated by 
+successively longer delay lines. This results in inputs 
+from the two ears coinciding at successively more 
+posterior and lateral regions of the medial superior 
+olive. Inhibition superimposed on these excitatory 
+inputs plays a significant role in sharpening the map 
+of interaural phase.
+In encoding interaural phase, individual neu­
+rons in the medial superior olive provide ambiguous 
+information about interaural time differences. Phase 
+ambiguities are resolved when sounds have energy at 
+multiple frequencies, as natural sounds almost always 
+do. The sheet of neurons of the medial superior olive 
+forms a representation of interaural phase along the 
+rostrocaudal and lateromedial dimensions. The array 
+of bushy cell inputs also imposes a tonotopic organi­
+zation in the dorsoventral dimension. Sounds that 
+contain energy at multiple frequencies evoke maxi­
+mal coincident firing in a single dorsoventral column 
+of neurons that localizes sound sources unambigu­
+ously. The beauty of using interaural phase to encode 
+interaural time disparities is that the brain receives 
+information about interaural time differences not just 
+at the beginning and end of the sound but with every 
+cycle of an ongoing sound.
+Principal cells of the medial superior olive also 
+receive sharply timed inhibition driven by sounds 
+from both the ipsilateral and contralateral sides 
+through the lateral and medial nuclei of the trapezoid 
+body, respectively. Remarkably, the inhibition through 
+pathways from both sides precedes the arrival of exci­
+tation and sharpens the summation of excitation even 
+though inhibition is mediated through a pathway that 
+has an additional synapse. The great conduction speed 
+through the disynaptic pathway through the medial 
+nucleus of the trapezoid body is made possible by the 
+large axons of globular bushy cells and the large calyceal 
+terminals of Held that activate neurons in the medial 
+nucleus of the trapezoid body with short and con­
+sistently timed delays. The pathway that brings ipsi­
+lateral inhibition through the lateral nucleus of the 
+trapezoid body is less well understood.
+Each medial superior olive thus forms a map of 
+the location of sound sources in the contralateral hemi­
+field. The striking difference between this spatial repre­
+sentation of stimuli and those in other sensory systems 
+is that it is not the result of the spatial arrangement of 
+inputs, like retinotopic or somatosensory maps, but is 
+inferred by the brain from computations made in the 
+afferent pathways.
+The Lateral Superior Olive Detects Interaural 
+Intensity Differences
+Sounds with wavelengths that are similar to or smaller 
+than the head are deflected by the head, causing the 

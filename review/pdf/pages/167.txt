@@ -1,0 +1,101 @@
+122    Part I / Overall Perspective
+a baseline task that does not involve trial-and-error 
+learning (eg, studying cues with their categories pro­
+vided). Such comparisons generally reveal activation 
+in the striatum, but also reliably in the hippocampus 
+(see Chapter 52).
+In summary, fMRI studies of tasks thought to rely 
+on declarative memory often recruit regions outside of 
+the hippocampus, and tasks thought to rely on proce­
+dural memory can recruit the hippocampus. In both 
+cases, these discoveries were serendipitous and made 
+possible only because data were obtained from the 
+whole brain with fMRI. Although these began as unex­
+pected results, they led to systematic follow-up studies 
+that have updated our understanding of the organi­
+zation of memory. Chiefly, they challenged the origi­
+nal emphasis on conscious awareness as the defining 
+characteristic of hippocampal processing. This in turn 
+helped relate the findings from human studies to those 
+from animal studies, where the notion of conscious 
+memory is less central and where tasks that engage the 
+hippocampus often involve spatial navigation. Thus, 
+fMRI findings in humans have been transformative 
+for our understanding of theoretical models of mem­
+ory, in terms of both neural structures and cognitive 
+behaviors.
+fMRI Studies Have Tested Predictions From Animal 
+Studies and Computational Models
+The integration of computational models with fMRI 
+has been an important development in cognitive neu­
+roscience. One example of this comes from studies of 
+how the brain learns to predict and obtain rewards, 
+combined with models of reinforcement learning that 
+formalize this process. These models co-evolved with 
+studies of reward-based decision-making in animals, 
+which also inspired later human studies.
+Central to these studies and theories, midbrain 
+dopaminergic neurons increase their firing in response 
+to unexpected rewards, such as juice (Chapter 43). 
+Once a predictive cue has been reliably paired with a 
+reward, the neurons shift their response in time to this 
+predictive cue. If a predicted reward fails to occur, fir­
+ing decreases. This pattern of responses suggests that 
+midbrain dopaminergic neurons signal the difference 
+between expected and actual rewards. This difference is 
+commonly known as reward prediction error and has been 
+modeled using equations based on reinforcement learn­
+ing theory. When this model is applied to human tasks 
+involving rewards, hypothesized reward prediction 
+errors can be estimated on a trial-by-trial basis. These 
+estimates can then be used to predict BOLD activity 
+and identify voxels and regions that may be involved in 
+reinforcement learning in the human brain.
+In a typical study of this type, subjects perform a 
+learning task during fMRI, making a series of choices 
+about visual cues to predict possible rewards. They 
+learn the outcome immediately after each choice. 
+For example, a subject might view two shapes (eg, 
+circle, triangle), choose one by pressing a button, 
+and then learn whether the choice led to a monetary 
+reward. The key feature of such tasks is that the associ­
+ation between shapes and rewards is probabilistic and 
+changes over the course of the experiment. Because of 
+this noisy relationship, subjects must learn to track the 
+likelihood of reward for each shape. Reward predic­
+tion error can be calculated on each trial based on the 
+history of the subject’s choices and rewards and then 
+included in the analysis of their fMRI data. Many stud­
+ies using this approach have found that trial-by-trial 
+reward prediction error correlates with BOLD activity 
+in the ventral striatum, an area that receives input from 
+midbrain dopaminergic neurons.
+Other computational models, such as deep neural 
+networks, which integrate cognitive psychology, com­
+puter science, and neuroscience, have also served an 
+important theoretical purpose by generating novel 
+hypotheses about brain activity. Because these mod­
+els are often inspired by the architecture and func­
+tions of the brain, they help bridge levels of analysis, 
+from physiological recordings in animals to fMRI 
+in humans. They also serve a useful purpose in data 
+analysis by simulating variables of psychological and 
+neurobiological interest that can be sought in the brain, 
+an approach often referred to as model-based analysis.
+Functional MRI Studies Require 
+Careful Interpretation
+The examples provided earlier illustrate how fMRI 
+can improve our understanding of the links between 
+brain and behavior. At the interface with psychology, 
+fMRI can complement purely behavioral measure­
+ments. Many complex human behaviors (eg, memory 
+recall, decision-making) depend on multiple process­
+ing stages and components. Measuring these processes 
+with fMRI can provide richer and more mechanistic 
+explanations of behavior than those based on simple 
+behavioral measurements such as accuracy or response 
+time alone. At the interface with systems neurosci­
+ence, fMRI complements direct neuronal recordings. 
+Most brain areas (eg, hippocampus) support multiple 
+behaviors and do so in concert with other regions. The 
+ability to image the whole brain with fMRI makes it 

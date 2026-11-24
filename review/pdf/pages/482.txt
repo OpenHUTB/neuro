@@ -1,0 +1,81 @@
+Chapter 19 / Touch    437
+Figure 19–1  Four types of mechanoreceptors are responsible 
+for the sense of touch in the human hand.  The terminals of 
+myelinated sensory nerves innervating the hand are surrounded by 
+specialized structures that detect contact on the skin. The recep­
+tors differ in morphology, innervation patterns, location in the skin, 
+receptive field size, and physiological responses to touch. (Adapted, 
+with permission, from Johansson and Vallbo 1983.)
+A. The superficial and deep layers of the glabrous (hairless) skin 
+of the hand each contain distinct types of mechanoreceptors. 
+The superficial layers contain small receptor cells: Meissner 
+corpuscles (RA1, rapidly adapting type 1) and Merkel cells (SA1, 
+slowly adapting type 1). The sensory nerve fibers that innervate 
+these receptors have branching terminals that innervate multiple 
+receptors of one type. The deep layers of the skin and subcuta­
+neous tissue contain large receptors: Pacinian corpuscles (RA2, 
+rapidly adapting type 2) and Ruffini endings (SA2, slowly adapt­
+ing type 2). Each of these receptors is innervated by a single 
+nerve fiber, and each fiber innervates only one receptor.
+B. The receptive field of a mechanoreceptor reflects the loca­
+tion and distribution of its terminals in the skin. Touch receptors 
+in the superficial layers of the skin have smaller receptive fields 
+than those in the deep layers.
+C. The nerve fibers innervating each type of mechanoreceptor 
+respond differently when activated. The schematic spike trains 
+show responses of each type of nerve when its receptor is 
+activated by slowly increasing and constant pressure against 
+the skin. The rapidly adapting fibers respond to motion at the 
+onset and end of a pressure stimulus and adapt rapidly to con­
+stant stimulation, whereas the slowly adapting fibers respond 
+to both steady pressure and motion and adapt slowly.
+the ability to recognize form through touch (stereognosis). 
+These tests measure the sensitivity and function of 
+various receptors for touch. Deviations from expected 
+values may help diagnose sensory deficits or lesions 
+that underlie somatosensory dysfunction. The neural 
+mechanisms underlying these tests are discussed in 
+this chapter. Other common tests of somatosensory 
+function—tendon reflexes, pinprick, and thermal 
+tests—are discussed in other chapters.
+The Hand Has Four Types of Mechanoreceptors
+Tactile sensations in the human hand arise from four 
+kinds of mechanoreceptors: Meissner corpuscles, Mer­
+kel cells, Pacinian corpuscles, and Ruffini endings 
+Meissner
+corpuscle
+(RA1)
+Stimulus
+Neural
+spike train
+Receptors
+A  
+C
+B 
+Receptive
+ﬁeld
+Merkel
+cells
+(SA1)
+Pacinian
+corpuscle
+(RA2)
+Rufﬁni
+endings
+(SA2)
+(Figure 19–1). Each receptor responds in a distinctive 
+manner depending on its morphology, innervation 
+pattern, and depth in the skin. The sense of touch can 
+be understood as the combined result of the informa­
+tion provided by these four systems acting in concert.
+Touch receptors are innervated by slowly adapting 
+or rapidly adapting axons. Slowly adapting (SA) fibers 
+respond to steady skin indentation with a sustained 
+discharge, whereas rapidly adapting (RA) fibers stop 
+firing when indentation becomes stationary (Figure 
+19–1 and Table 19–1). Sustained mechanical sensations 
+from the hand must accordingly arise from the SA 
+fibers; the sensation of motion on or across the skin is 
+signaled primarily by RA fibers.
+Touch receptors in the hand are further subdivided 
+into two types based on size and location in the skin. 

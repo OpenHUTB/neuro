@@ -1,0 +1,101 @@
+1074    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+suppressed endogenous reward mechanisms, is a lead­
+ing factor in driving the return to drug use, or relapse. 
+Reward sensitization, which typically occurs after longer 
+withdrawal periods, can trigger relapse in response to 
+exposure to the drug itself or to drug-associated cues 
+(eg, being with people or in a place where drug was 
+previously used).
+Interestingly, a given drug can produce all of these 
+adaptations—tolerance, sensitization, and dependence—
+simultaneously, due to different acute effects of the 
+drug; this phenomenon emphasizes the involvement 
+of multiple cell types and circuits in mediating a 
+drug’s global actions. The key challenge for neuro­
+scientists is to identify the changes in specific types 
+of neurons and glia—and in their consequent con­
+tributions to circuit function—that are induced by 
+repeated drug exposure and that mediate the behav­
+ioral features that define a state of addiction.
+Lasting Molecular Adaptations Are Induced in 
+Brain Reward Regions by Repeated Drug Exposure
+An extensive literature shows that repeated exposure 
+to a drug of abuse in animal models alters the levels 
+of many neurotransmitters and neurotrophic factors, 
+their receptors and intracellular signaling pathways, 
+and transcriptional regulatory proteins throughout the 
+brain’s reward circuitry. Most of these changes can­
+not be studied in living patients—only a small num­
+ber of neurotransmitters and receptors can be assessed 
+in patients with brain imaging—although studies 
+of postmortem human brain tissue are being used 
+increasingly to validate findings from animal models. 
+Most of the reported research has focused on the ven­
+tral tegmental area and nucleus accumbens, although 
+an increasing number of studies are examining other 
+parts of the reward circuitry.
+The most robust experimental findings are available 
+for psychostimulants and opiates, probably because the 
+changes induced by these drugs are larger in magnitude 
+than those of other drugs of abuse. This likely reflects 
+the greater inherent addictiveness of psychostimulants 
+and opiates: With equivalent exposures, a larger fraction 
+of people will become addicted to these drugs as com­
+pared with other classes of abused substances. Never­
+theless, given the dominant public health consequences 
+of alcohol, nicotine, and marijuana addictions, more 
+attention should be given to these drugs.
+Below, we summarize this large literature by 
+focusing on a small number of drug-induced adapta­
+tions that have been linked causally to specific behav­
+ioral features of addiction in animal models. As will be 
+clear in the next section, the present research focus is 
+on relating these and many other molecular changes 
+to synaptic and circuit adaptations also implicated in 
+addiction.
+Upregulation of the cAMP-CREB Pathway
+Several drugs of abuse activate Gi protein–linked 
+receptors, such as the D2 dopamine receptor; the μ, 
+δ, and κ opioid receptors; and the CB1 cannabinoid 
+receptor. This means that, to a certain extent, many 
+drugs of abuse will activate Gi protein–linked signal­
+ing pathways, with effects such as inhibition of adeny­
+lyl cyclase (Chapter 14), in the nucleus accumbens and 
+other target neurons.
+Work over the past two decades has established 
+that, after repeated exposure, the affected neurons 
+adapt to this sustained suppression of the cyclic aden­
+osine monophosphate (cAMP) pathway by upregu­
+lating it, including induction of certain isoforms of 
+adenylyl cyclase and protein kinase A. Repeated drug 
+exposure likewise induces upregulation of the tran­
+scription factor CREB, which is normally activated by 
+the cAMP pathway. Such upregulation of the cAMP-
+CREB pathway can be seen as a molecular mechanism 
+of tolerance and dependence: It restores normal activ­
+ity of these pathways despite the presence of a drug 
+(tolerance and dependence), and when the drug is 
+removed, the upregulated pathway is unopposed, 
+causing abnormally high activity of the pathway 
+(withdrawal) (Figure 43–5). Indeed, upregulation of 
+the cAMP-CREB pathway in nucleus accumbens neu­
+rons has been shown to mediate both reward tolerance 
+and motivational dependence and withdrawal in ani­
+mal models.
+Induction of ∆FosB
+∆FosB is a member of the Fos family of transcription 
+factors. It is a truncated product of the FosB gene gen­
+erated through alternative splicing. In contrast to all 
+other members of the Fos family, which are induced 
+rapidly and transiently in response to many pertur­
+bations in neural activity or cell signaling, ∆FosB is 
+induced only slightly by initial presentation of stimuli. 
+However, with repeated drug exposure, ∆FosB accu­
+mulates in neurons because of its unusual stability, 
+unique among all Fos family proteins.
+This phenomenon occurs within neurons of the 
+nucleus accumbens and several other brain reward 
+areas after repeated exposure to virtually any drug of 
+abuse, including cocaine and other psychomotor stim­
+ulants, opiates, nicotine, ethanol, cannabinoids, and 
+phencyclidine. Recent studies involving the selective 

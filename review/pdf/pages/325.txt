@@ -1,0 +1,110 @@
+Figure 13–5  Atomic structure of an ionotropic glutamate 
+receptor.
+A. Schematic organization of the ionotropic glutamate recep­
+tors. The receptors contain a large extracellular amino terminus, 
+a transmembrane domain containing three membrane-spanning 
+α-helixes (M1, M3, and M4), and a loop that dips into the cyto­
+plasmic side of the membrane (M2). The ligand-binding domain 
+is formed by the extracellular region of the receptor on the 
+amino-terminal side of the M1 segment and by the extracellular 
+loop connecting M3 and M4. These two regions intertwine to 
+form a clamshell-like structure that binds glutamate and various 
+pharmacological agonists and competitive antagonists. A simi­
+lar structure is formed at the extreme amino terminus of the 
+receptor. In ionotropic glutamate receptors, this amino-terminal 
+domain does not bind glutamate but is thought to modulate 
+receptor function and synapse development. (Reproduced, with 
+permission, from Armstrong et al. 1998.)
+B. Three-dimensional X-ray crystal structure of a single AMPA 
+receptor GluA2 subunit. This side view shows the amino-terminal, 
+ligand-binding, and transmembrane domains (compare to 
+panel A). The M1, M3, and M4 transmembrane α-helixes are 
+indicated, as is a short α-helix in the M2 loop. A molecule of 
+a competitive antagonist of glutamate bound to the ligand-
+binding domain is shown (red space-filling representation). 
+The cytoplasmic loops connecting the membrane α-helixes 
+were not resolved in the structure and have been drawn as 
+dashed lines. (Reproduced, with permission, from Sobolevsky, 
+Rosconi, and Gouaux 2009.)
+C. This side view shows the structure of a receptor assembled 
+from four identical GluA2 subunits (the subunits are colored 
+differently for illustrative purposes). The subunits associate 
+through their extracellular domains as a pair of dimers (two-
+fold symmetry). In the amino-terminal domain, one dimer is 
+formed by the blue and yellow subunits, the other dimer by 
+the red and green subunits. In the ligand-binding domain, the 
+subunits change partners. In one dimer, the blue subunit asso­
+ciates with the red subunit, whereas in the other dimer, the 
+yellow subunit associates with the green subunit. In the trans­
+membrane region, the subunits associate as a four-fold sym­
+metric tetramer. The significance of this highly unusual subunit 
+arrangement is not fully understood. (Reproduced, with permis­
+sion, from Sobolevsky, Rosconi, and Gouaux 2009.)
+D. Cartoon side view of auxiliary TARP subunits (blue) associated 
+with pore-forming GluA2 subunits. For simplicity, only the trans­
+membrane and ligand-binding domain of two of the four GluA2 
+subunits is shown. Two of four TARP subunits are also shown. Bind­
+ing of glutamate causes the clamshell-like ligand-binding domain 
+to close, leading to a conformational change in the transmembrane 
+domain that opens the pore. An electrostatic interaction between 
+TARP and GluA2 stabilizes the receptor in the open state. (Adapted, 
+with permission, from Mayer 2016. Copyright © 2016 Elsevier Ltd.)
+E. Three-dimensional structure of the TARP-GluA2 complex. The 
+α-helixes are shown as cylinders. The four TARP subunits are 
+shown in blue. Transmembrane and ligand-binding domains of 
+GluA2 subunits are shown in yellow and green. (Adapted, with 
+permission, from Mayer 2016. Copyright © 2016 Elsevier Ltd.)
+COOH
+COOH
+A
+C
+B
+M1
+M3
+M4
+M2
+Amino
+terminal
+domain
+Ligand-
+binding
+domain
+Ligand-
+binding
+domain
+Transmembrane
+domain
+Transmembrane
+domain
+NH2
+M1
+M3
+M4
+M2
+Glutamate
+antagonist
+– – –
+– – –
++++
+–
+–
+–
+–
+–
+–
++
++
++
++++
++
++
++
+Activation
+Na+
+E
+D
+TARP
+TARP
+Resting state
+Active state
+Glutamate

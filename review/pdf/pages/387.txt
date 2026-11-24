@@ -1,0 +1,98 @@
+342    Part III / Synaptic Transmission
+I
+Full fusion
+Foot
+Fusion pore alone
+Complete
+fusion
+Carbon
+electrode
+Serotonin
+release
+Cell 
+surface
+area
+Reversible opening
+of a fusion pore
+Im
+Patch
+electrode
+Carbon
+electrode
+Irelease
+A2
+A1
+B  Transmitter release through fusion pore 
+Cg
+rp
+Cm
+A  Electrical events associated with opening of fusion pore 
+0.1 pF
+10 pA
+Cm
+I
+2 ms
+Pore diameter (nm)
+0
+8
+7
+6
+5
+4
+3
+2
+1
+5
+Time (ms)
+10
+0
+Figure 15–9  Reversible opening and closing of fusion pores.
+A. A whole cell patch clamp is used to record membrane cur­
+rent associated with the opening of a fusion pore. As a vesicle 
+fuses with the plasma membrane, the capacitance of the 
+vesicle (Cg) is initially connected to the capacitance of the rest 
+of the cell membrane (Cm) through the high resistance of the 
+fusion pore (rp). Because the membrane potential of the vesicle 
+(lumenal side negative) is normally much more negative than 
+the membrane potential of the cell, charge flows from the vesi­
+cle to the cell membrane during fusion. This transient current (I) 
+is associated with the increase in membrane capacitance (Cm).
+    The magnitude of the conductance of the fusion pore (gp) can 
+be calculated from the time constant of the transient current 
+according to τ = Cgrp = Cg /gp. The pore diameter can be calcu­
+lated from the pore conductance, assuming that the pore spans 
+two lipid bilayers and is filled with a solution whose resistivity is 
+equal to that of the cytoplasm. The plot on the right shows the 
+pore has an initial conductance of approximately 200 pS, similar 
+to the conductance of a gap-junction channel, corresponding 
+to a pore diameter of approximately 2 nm. The pore diameter 
+and conductance rapidly increase as the pore dilates to approxi­
+mately 7 to 8 nm in 10 ms (filled circles). (Reproduced, with per­
+mission, from Monck and Fernandez 1992. Permission conveyed 
+through Copyright Clearance Center, Inc; and adapted, with per­
+mission, from Spruce et al. 1990.)
+B. Transmitter release is measured by amperometry. A cell is 
+voltage-clamped with a whole cell patch electrode while an 
+extracellular carbon fiber is pressed against the cell surface. 
+A large voltage applied to the tip of the carbon electrode 
+oxidizes certain amine transmitters (such as serotonin or nor­
+epinephrine). This oxidation of one molecule generates one or 
+more free electrons, which results in an electrical current that 
+is proportional to the amount of transmitter release. The cur­
+rent can be recorded through an amplifier (A2) connected to 
+the carbon electrode. Membrane current and capacitance are 
+recorded through the patch electrode amplifier (A1). Record­
+ings of serotonin release (top traces) and capacitance meas­
+urements (bottom traces) from mast cell secretory vesicles 
+are shown at the right. The records indicate that serotonin 
+may be released through the reversible opening and closing 
+of the fusion pore prior to full fusion (traces on left). During 
+these brief openings, small amounts of transmitter escape 
+through the pore, resulting in a low-level signal (a foot) that 
+precedes a large spike of transmitter release upon full fusion. 
+During the foot, the cell surface area (proportional to mem­
+brane capacitance) undergoes reversible step-like changes as 
+the fusion pore opens and closes. Sometimes the reversible 
+opening and closing of the fusion pore are not followed by 
+full fusion (traces on right). (Adapted, with permission, from 
+Neher 1993.)

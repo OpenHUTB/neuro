@@ -1,0 +1,66 @@
+37
+The Cerebellum
+The Cerebellum Is Necessary for Motor Learning in 
+Several Different Movement Systems
+Learning Occurs at Several Sites in the Cerebellum
+Highlights
+T
+he cerebellum constitutes only 10%  of the 
+total volume of the brain but contains more than 
+one-half of its neurons. The cerebellar cortex 
+comprises a series of highly regular, repeating units, 
+each of which contains the same basic microcircuit. 
+Different regions of the cerebellum receive projections 
+from distinct brain and spinal structures and then pro­
+ject back to the brain. The similarity of the architecture 
+and physiology in all regions of the cerebellum implies 
+that different regions of the cerebellum perform simi­
+lar computational operations on different inputs.
+The symptoms of cerebellar damage in humans 
+and experimental animals provide compelling evi­
+dence that the cerebellum participates in the control of 
+movement. The symptoms, in addition to being diag­
+nostic for clinicians, thus help define the possible roles 
+of the cerebellum in controlling behavior.
+Several fundamental principles define our under­
+standing of the physiological function of the cerebel­
+lum. First, the cerebellum acts in advance of sensory 
+feedback arising from movement, thus providing feed­
+forward control of muscular contractions. Second, to 
+achieve such control, the cerebellum relies on internal 
+models of the body to process and compare sensory 
+inputs with copies of motor commands. Third, the cer­
+ebellum plays a special role in motor and perceptual 
+timing. Fourth, the cerebellum is critical for adapting 
+Damage of the Cerebellum Causes Distinctive Symptoms 
+and Signs
+Damage Results in Characteristic Abnormalities of 
+Movement and Posture
+Damage Affects Specific Sensory and Cognitive Abilities
+The Cerebellum Indirectly Controls Movement Through 
+Other Brain Structures
+The Cerebellum Is a Large Subcortical Brain Structure
+The Cerebellum Connects With the Cerebral Cortex 
+Through Recurrent Loops
+Different Movements Are Controlled by Functional 
+Longitudinal Zones
+The Cerebellar Cortex Comprises Repeating Functional 
+Units Having the Same Basic Microcircuit
+The Cerebellar Cortex Is Organized Into Three 
+Functionally Specialized Layers
+The Climbing-Fiber and Mossy-Fiber Afferent Systems 
+Encode and Process Information Differently
+The Cerebellar Microcircuit Architecture Suggests a 
+Canonical Computation
+The Cerebellum Is Hypothesized to Perform Several 
+General Computational Functions
+The Cerebellum Contributes to Feedforward 
+Sensorimotor Control
+The Cerebellum  incorporates an Internal Model of the 
+Motor Apparatus
+The Cerebellum Integrates Sensory Inputs and 
+Corollary Discharge
+The Cerebellum Contributes to Timing Control
+The Cerebellum Participates in Motor Skill Learning
+Climbing-Fiber Activity Changes the Synaptic 
+Efficacy of Parallel Fibers

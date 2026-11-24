@@ -1,0 +1,103 @@
+Chapter 23 / Intermediate-Level Visual Processing and Visual Primitives     559
+the next depending on the functional architecture of 
+each area. In the visual cortex, these connections medi­
+ate interactions between orientation columns of simi­
+lar specificity, thus integrating information over a large 
+area of visual cortex that represents a great expanse of 
+the visual field (see Figure 21–16).
+The fact that these horizontal connections link 
+neurons similar in function but representing distant 
+locations in the visual field suggests that these con­
+nections have a role in contour integration. Contour 
+integration and the related property of contour sali­
+ency reflect the Gestalt principle of good continua­
+tion. Both are mediated by the horizontal connections 
+in V1 (see Figure 23–6).
+A final feature of cortical connectivity important 
+for visuospatial integration is feedback projections 
+from higher-order cortical areas. Feedback connections 
+are as extensive as the feedforward connections that 
+originate in the thalamus or at earlier stages of cortical 
+processing. Little is known about the function of these 
+feedback projections. They likely play a role in mediat­
+ing the top-down influences of attention, expectation, 
+and perceptual task, all of which are known to affect 
+early stages in cortical processing.
+Perceptual Learning Requires Plasticity in 
+Cortical Connections
+The synaptic connections in ocular-dominance col­
+umns are adaptable to experience only during a critical 
+period in development (Chapter 49). This suggests that 
+the functional properties of visual cortex neurons are 
+fixed in adulthood. Nevertheless, many properties of 
+cortical neurons remain mutable throughout life. For 
+example, changes in the visual cortex can occur follow­
+ing retinal lesions.
+When focal lesions occur in corresponding posi­
+tions on the two retinas, the corresponding part of the 
+cortical map, referred to as the lesion projection zone, 
+is initially deprived of visual input. Over a period of 
+several months, however, the receptive fields of cells 
+within this region shift from the lesioned part of the 
+retina to the functioning area surrounding the lesion. 
+As a result, the cortical representation of the lesioned 
+part of the retina shrinks while that of the surrounding 
+region expands (Figure 23–13).
+The plasticity of cortical maps and connections 
+did not evolve as a response to lesions but as a neural 
+mechanism for improving our perceptual skills. Many 
+of the attributes analyzed by the visual cortex, includ­
+ing stereoscopic acuity, direction of movement, and 
+orientation, become sharper with practice. Hermann 
+von Helmholtz stated in 1866 that “the judgment of the 
+senses may be modified by experience and by train­
+ing derived under various circumstances, and may 
+be adapted to the new conditions. Thus, persons may 
+learn in some measure to utilize details of the sensation 
+which otherwise would escape notice and not contrib­
+ute to obtaining any idea of the object.” This percep­
+tual learning is a variety of implicit learning that does 
+not involve conscious processes (Chapter 52).
+Perceptual learning involves repeating a discrimi­
+nation task many times and does not require error 
+feedback to improve performance. Improvement man­
+ifests itself, for example, as a decrease in the threshold 
+for discriminating small differences in the attributes of 
+a target stimulus or in the ability to detect a target in 
+a complex environment. Several areas of visual cortex, 
+including the primary visual cortex, participate in per­
+ceptual learning.
+An important aspect of perceptual learning is its 
+specificity: Training on one task does not transfer to 
+other tasks. For example, in a three-line bisection task, 
+the subject must determine whether the centermost of 
+three parallel lines is closer to the line on the left or the 
+one on the right. The amount of offset from the cen­
+tral position required for accurate responses decreases 
+substantially after repeated practice.
+Learning of this task is specific to the location in 
+the visual field and to the orientation of the lines. This 
+specificity suggests that early stages of visual process­
+ing are responsible, for in the early stages, receptive 
+fields are smallest, visuotopic maps are most precise, 
+and orientation tuning is sharpest. The learning is also 
+specific for the stimulus configuration. Training on 
+three-line bisection does not transfer to a vernier dis­
+crimination task in which the context is a line that is 
+collinear with the target line (Figure 23–14A).
+The response properties of neurons in the primary 
+visual cortex change during the course of perceptual 
+learning in a way that tracks the perceptual improve­
+ment. An example of this is seen in contour saliency. 
+With practice, subjects can more easily detect con­
+tours embedded in complex backgrounds. Detection 
+improves with contour length, as do the responses of 
+neurons in V1. With practice, subjects improve their 
+ability to detect shorter contours and V1 neurons 
+become correspondingly more sensitive to shorter con­
+tours (Figure 23–14B).
+Visual Search Relies on the Cortical Representation 
+of Visual Attributes and Shapes
+The detectability of features such as color, orientation, 
+and shape is related to the process of visual search. In a 
+complex image, certain objects stand out or “pop out” 

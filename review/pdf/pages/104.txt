@@ -1,0 +1,107 @@
+Chapter 3 / Nerve Cells, Neural Circuitry, and Behavior    59
+its neighbors. Second, the neurons that do take up the 
+stain are delineated in their entirety, including the cell 
+body, axon, and full dendritic tree. The stain reveals 
+that there is no cytoplasmic continuity between neu­
+rons, and Cajal concluded, prophetically and correctly, 
+that there is no continuity even at synapses between 
+two cells.
+Ramón y Cajal applied Golgi’s method to the 
+embryonic nervous systems of many animals as well 
+as humans. By examining the structure of neurons in 
+almost every region of the nervous system, he could 
+describe classes of nerve cells and map the precise con­
+nections between many of them. In this way, Ramón 
+y Cajal deduced, in addition to the neuron doctrine, 
+two other principles of neural organization that would 
+prove particularly valuable in studying communica­
+tion in the nervous system.
+The first of these, the principle of dynamic polariza­
+tion, states that electrical signals within a nerve cell 
+flow in only one direction: from the postsynaptic sites 
+of the neuron, usually the dendrites and cell body, to 
+the trigger region at the axon. From there, the action 
+potential is propagated along the entire length of the 
+axon to its terminals. In most neurons studied to date, 
+electrical signals in fact travel along the axon in one 
+direction.
+The second principle advanced by Ramón y Cajal, 
+connectional specificity, states that nerve cells do not 
+connect randomly with one another in the formation of 
+networks but make specific connections—at particular 
+contact points—with certain postsynaptic target cells 
+and not with others. The principles of dynamic polari­
+zation and connectional specificity are the basis of the 
+modern cellular-connectionist approach to studying 
+the brain.
+Ramón y Cajal was also among the first to realize 
+that the feature that most distinguishes one type of 
+neuron from another is form, specifically the number 
+of the processes arising from the cell body. Neurons are 
+thus classified into three large groups: unipolar, bipo­
+lar, and multipolar.
+Unipolar neurons are the simplest because they have 
+a single primary process, which usually gives rise to 
+many branches. One branch serves as the axon; other 
+branches function as receiving structures (Figure 3–3A). 
+These cells predominate in the nervous systems of 
+invertebrates; in vertebrates, they occur in the auto­
+nomic nervous system.
+Bipolar neurons have an oval soma that gives rise 
+to two distinct processes: a dendritic structure that 
+receives signals from other neurons and an axon that 
+carries information toward the central nervous system 
+(Figure 3–3B). Many sensory cells are bipolar, including 
+those in the retina and olfactory epithelium of the nose. 
+The receptor neurons that convey touch, pressure, and 
+pain signals to the spinal cord develop initially as bipo­
+lar cells, but the two cell processes fuse into a single 
+continuous structure that emerges from a single point 
+in the cell body, and the dendrite is endowed with the 
+specializations that render it an axon. In these so-called 
+pseudo-unipolar cells, one axon transmits information 
+from the sensory receptors in the skin, joints, and mus­
+cle toward the cell body, while the other carries this 
+sensory information to the spinal cord (Figure 3–3C).
+Multipolar neurons predominate in the nervous sys­
+tem of vertebrates. They typically have a single axon 
+and many dendritic structures emerging from various 
+points around the cell body (Figure 3–3D). Multipolar 
+cells vary greatly in shape, especially in the length of 
+their axons and in the extent, dimensions, and intri­
+cacy of their dendritic branching. Usually the extent 
+of branching correlates with the number of synaptic 
+contacts that other neurons make onto them. A spi­
+nal motor neuron with a relatively modest number of 
+dendrites receives about 10,000 contacts—1,000 on the 
+cell body and 9,000 on dendrites. In Purkinje cells in 
+the cerebellum, the dendritic tree is much larger and 
+bushier, receiving as many as a million contacts!
+Nerve cells are also classified into three major func­
+tional categories: sensory neurons, motor neurons, and 
+interneurons. Sensory neurons carry information from 
+the body’s peripheral sensors into the nervous system 
+for the purpose of both perception and motor coordina­
+tion. Some primary sensory neurons are called afferent 
+neurons, and the two terms are used interchangeably. 
+The term afferent (carried toward the central nervous 
+system) applies to all information reaching the central 
+nervous system from the periphery, whether or not 
+this information leads to sensation. The term sensory 
+designates those afferent neurons that convey infor­
+mation to the central nervous system from the sensory 
+epithelia, from joint sensory receptors, or from muscle, 
+but the concept has been expanded to include neurons 
+in primary and secondary cortical areas that respond 
+to changes in a sensory feature, such as displacement 
+of an object in space, a shift in sound frequency, or the 
+angular rotation of the head (via vestibular organs in 
+the ear) or even something as complex as a face.
+The term efferent applies to all information car­
+ried from the central nervous system toward the 
+motor organs, whether or not this information leads to 
+action. Motor neurons carry commands from the brain 
+or spinal cord to muscles and glands (efferent infor­
+mation). The traditional definition of a motor neuron 
+(or motoneuron) is a neuron that excites a muscle, but 
+the designation of motor neuron now includes other 

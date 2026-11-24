@@ -1,0 +1,105 @@
+Chapter 62 / Disorders Affecting Social Cognition: Autism Spectrum Disorder     1539
+Nonetheless, given recent progress in human genet­
+ics, it is increasingly important to distinguish between 
+models based on reproducible genetic findings, includ­
+ing those leading to syndromic ASD, and models based 
+on unreliable candidate gene loci or solely on behaviors 
+(ie, those that appear to reproduce human symptoms). 
+Given the multiple options now available to study 
+genetic variations that demonstrably increase the risk in 
+humans for ASD in the phenotypes of interest, the study 
+of models with more tenuous links to human patho­
+physiology is increasingly difficult to justify.
+Many publications reporting rodent models of 
+ASD, regardless of their origins, focus on phenotypes 
+that resemble symptoms seen in the human syndrome, 
+including changes in social interactions, vocaliza­
+tions, and behaviors reminiscent of human anxiety or 
+aggression. Even with a bias toward publishing posi­
+tive findings, results vary dramatically. Of note, there 
+has been a long-standing debate over the relevance of 
+animal models for ASD, given the important differ­
+ences in brain development, organization, and func­
+tion between humans and the most commonly used 
+experimental animals. Nevertheless, unbiased assess­
+ments of a wide range of animal behaviors—not nec­
+essarily prioritizing those that “look” like core ASD 
+symptoms—may well provide a valuable window into 
+pathophysiological mechanisms. For example, some of 
+the most commonly observed phenotypes reported to 
+date across various ASD genetic models (and by vari­
+ous laboratories) involve motor behavior. In this case, 
+it seems far less important that the observed behaviors 
+are reminiscent of core diagnostic features in humans 
+than that the observations suggest an important point 
+of biological convergence, providing clues to cell types, 
+circuits, and processes involved in ASD.
+Although rodent models continue to dominate 
+the ASD literature, a wide range of other models have 
+already provided important insights into biology. These 
+include the fruit fly, worm, zebrafish, frogs, voles, non­
+human primates, induced pluripotent stem cells and 
+brain organoids, and human postmortem samples. 
+Given the complexity of the problems at hand, the dif­
+fering strengths and limitations of various models, and 
+the important differences in brain structure and devel­
+opment across species, continued progress will likely 
+require integrating data across a wide range of existing 
+models, from flies and worms to humans.
+Postmortem and Brain Tissue Studies Provide 
+Insight Into Autism Spectrum Disorder Pathology
+The neuropathology of autism at a microscopic level is 
+also not yet clear, but several studies provide evidence 
+for the potential for multiple anatomical correlates. 
+The multiple correlates may in part be due to the small 
+number of brains available for pathological analysis. 
+Moreover, only a small fraction of these have under­
+gone quantitative analysis. Another problem is the fre­
+quent occurrence of epilepsy. Approximately 30% of 
+individuals with autism also have seizure disorders, 
+and seizures may damage the amygdala and many 
+other brain regions implicated in ASD.
+One of the earliest and most consistent anatomical 
+findings in ASD has been the lower number of Purkinje 
+cells in the cerebellum in some individuals. When 
+neural stains are used to mark cell bodies, gaps in the 
+orderly arrays of Purkinje cells are noticeable. Whether 
+this reduction in cell number is because of ASD, epi­
+lepsy, or the co-occurrence of both disorders is not 
+clear. It is also not clear whether the reduced number 
+of Purkinje cells is characteristic of ASD in particular or 
+neurodevelopmental disorders more generally. A wide 
+variety of cerebellar changes were identified in cases 
+of idiopathic intellectual disability, in Williams syn­
+drome, and in other neurodevelopmental disorders. A 
+few cases of alterations of brain stem nuclei that are 
+connected to the cerebellum, such as the olivary com­
+plex, have also been reported. Finally, contemporary 
+analyses have found considerable heterogeneity in 
+cell number, with only a subset of samples showing a 
+decrease in the number of Purkinje cells.
+Microscopic abnormalities have also been observed 
+in the autistic cerebral cortex, including defects in the 
+migration of cells into the cortex, such as ectopias 
+(nests of cells in white matter that failed to enter the 
+cortex). It has also been proposed that the columnar 
+organization of the autistic cortex is abnormal. These 
+findings still await confirmation in larger studies using 
+quantitative strategies. Finally, one study found fewer 
+neurons in the mature amygdala of people with ASD 
+without epilepsy.
+In one of the few reported descriptions of live 
+pathological tissue samples from patients with ASD 
+(removed from three patients during surgery for 
+intractable epilepsy), multiple cytoarchitectural abnor­
+malities were identified in the temporal cortices. These 
+individuals all carried rare recessive loss-of-function 
+mutations in the gene contactin associated protein-like 2. 
+Multiple histological abnormalities were observed 
+in these patients, including areas of cortical thicken­
+ing and blurring of the boundary between gray mat­
+ter and white matter. Moreover, the authors described 
+neurons in multiple cortical regions that were abnor­
+mally organized into tightly packed columns or clus­
+ters. In both the hippocampus and temporal cortex, 
+the number of neurons was increased, and many of the 

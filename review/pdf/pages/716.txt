@@ -1,0 +1,75 @@
+Chapter 28 / Auditory Processing by the Central Nervous System    671
+PP
+PFC
+T2/T3
+Where
+What
+Core
+MGB
+Cortex
+PB
+PB
+PP
+T2/T3
+PFC
+Belt
+Belt
+Core (A1 and
+association
+cortex)
+Thalamus
+Figure 28–11  The “what” and “where” 
+streams in the auditory cortical system of 
+primates.  The ventral “what” stream and dorsal 
+“where” stream originate in different parts of 
+primary and belt cortex and ultimately project to 
+distinct regions of prefrontal cortex through inde­
+pendent paths. (MGB, medial geniculate body of 
+the thalamus; PB, parabelt cortex; PFC, prefron­
+tal cortex; PP, posterior parietal cortex; T2/T3, 
+areas of temporal cortex.) (Adapted, with permis­
+sion, from Rauschecker and Tian 2000. Copyright 
+2000 National Academy of Sciences; adapted 
+from Romanski and Averbeck 2009.)
+sensory pathways as purely feedforward circuits and 
+suggests that we should regard the thalamus and cor­
+tex as reciprocally and highly interconnected circuits 
+in which the cortex exercises some top-down control 
+of perception.
+The Cerebral Cortex Forms Complex 
+Sound Representations
+The Auditory Cortex Uses Temporal and Rate Codes 
+to Represent Time-Varying Sounds
+An important function of the auditory system is to 
+represent time-varying sounds across multiple time 
+scales, from a few milliseconds to tens and hundreds 
+of milliseconds or even longer. In the auditory nerve, 
+firing patterns largely mirror the temporal structure of 
+sounds, firing in phase with sounds to the limit of the 
+phase-locking. The precision of this temporally based 
+neural representation gradually decreases as informa­
+tion ascends toward the auditory cortex due to synap­
+tic integration at the soma and dendrites.
+The upper limit of the phase-locking to periodic 
+sounds progressively decreases along the ascend­
+ing auditory pathway from approximately 3,000 Hz 
+in the auditory nerve to less than approximately 
+300 Hz in the medial geniculate body in the thala­
+mus and less than 100 Hz in A1. The upper limit of 
+the phase-locking in A1 is similar to that found in the 
+primary visual and somatosensory areas of cortex. 
+In the auditory cortex, the temporal firing pattern 
+alone is inadequate to represent the entire range of 
+time-varying sounds that are perceived by humans 
+and animals.
+Cortical neurons use an alternative method to rep­
+resent time-varying sounds that change more rapidly 
+than the upper limit of the phase-locking in A1. When 
+an animal listens to a sequence of periodic clicks, two 
+types of neural responses are observed in A1. One 
+population of neurons displays phase-locked peri­
+odic firing in response to click trains with long inter­
+vals between clicks or slowly varying sounds, but not 
+to click trains with short intervals between clicks or 
+rapidly varying sounds (Figure 28–12A). The second 
+population of neurons does not respond to click trains 

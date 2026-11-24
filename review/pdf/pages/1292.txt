@@ -1,0 +1,84 @@
+Chapter 50 / Repairing the Damaged Brain    1247
+Figure 50–9  A conditioning lesion promotes regeneration 
+of the central branch of a primary sensory neuron axon.  
+After lesions of the spinal cord, there is little regeneration 
+of the central branch beyond the injury site. However, if the 
+peripheral branch of the axon is sectioned before the central 
+branch is damaged, the latter will grow beyond the lesion site. 
+The impact of such a “conditioning lesion” can be mimicked by 
+elevating levels of cyclic adenosine monophosphate (cAMP) 
+or of the growth-associated protein GAP-43 in the peripheral 
+branch.
+mature and is further inhibited by a phosphatase called 
+PTEN. Analogous to SOCS3 and JAK/STAT signaling, 
+deletion of the PTEN gene in mice promotes axonal 
+regrowth following injury to the optic nerve or spinal 
+cord (Figure 50–10B). Moreover, loss of SOCS3 and 
+PTEN stimulates regeneration significantly more than 
+loss of either one. Although their multiple roles make 
+it unlikely that either SOCS3 or PTEN is a useful target 
+for therapy, the signaling pathways they regulate pro­
+vide multiple starting points for designing drugs that 
+could augment regeneration.
+Formation of New Connections by Intact Axons Can 
+Lead to Recovery of Function Following Injury
+So far, we have discussed interventions designed to 
+enhance the limited regenerative capacity of injured 
+central axons. An alternative strategy focuses on the 
+significant, although incomplete, functional recovery 
+that can occur following injury even without appreci­
+able regeneration of cut axons. If the basis for this lim­
+ited recovery of function can be understood, it may be 
+possible to enhance it.
+A rearrangement of existing connections in 
+response to injury may contribute to recovery of func­
+tion. We have learned that axotomy leads to changes in 
+both the inputs to and the targets of the injured neuron. 
+Although many of these changes are detrimental to 
+function, some are beneficial. In particular, the central 
+nervous system can, following injury, spontaneously 
+undergo adaptive reorganization that helps it regain 
+function. For example, after transection of the descend­
+ing corticospinal pathway, which occurs with many 
+traumatic injuries of the spinal cord, the cortex can no 
+longer transmit commands to motor neurons below 
+the site of the lesion. Over several weeks, however, 
+intact corticospinal axons rostral to the lesion begin to 
+sprout new terminal branches and form synapses on 
+spinal interneurons whose axons extend around the 
+lesion, thereby forming an intraspinal detour that con­
+tributes to limited recovery of function (Figure 50–11).
+Similar instances of functional reorganization have 
+been demonstrated in the motor cortex and brain stem. 
+These compensatory responses attest to the latent plas­
+ticity of the nervous system. The ability of the nervous 
+system to rewire itself is most vigorous during the crit­
+ical periods of early postnatal life but can be revived by 
+traumatic events in adulthood (Chapter 49).
+How can the rewiring ability of the central nerv­
+ous system be improved? It is possible that some of 
+the beneficial effects of grafts in experimental animals 
+reflect reorganization of intact axons rather than regen­
+eration of transected axons. As the nervous system’s 
+Central 
+axon
+Peripheral 
+axon
+Sensory
+neuron
+A  Intact
+B  Central lesion
+Regeneration
+zone
+Lesion site
+No
+regeneration
+Prior
+peripheral  
+lesion
+promotes 
+regeneration
+promotes 
+regeneration
+cAMP
+GAP-43

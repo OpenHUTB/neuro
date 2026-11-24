@@ -1,0 +1,349 @@
+{
+ "unit_id": "ch51_s001_ss002",
+ "entries": [
+  {
+   "en": "sex-determining region on Y (SRY)",
+   "zh": "Y染色体性别决定区",
+   "abbrev": [
+    "SRY"
+   ],
+   "source_line": 6504
+  },
+  {
+   "en": "Müllerian inhibiting substance (MIS)",
+   "zh": "副中肾管抑制物",
+   "abbrev": [
+    "MIS"
+   ],
+   "source_line": 4556
+  },
+  {
+   "en": "chromosomal sex",
+   "zh": "染色体性别",
+   "abbrev": [],
+   "source_line": 1265
+  },
+  {
+   "en": "glucocorticoid receptor (GR)",
+   "zh": "糖皮质激素受体",
+   "abbrev": [
+    "GR"
+   ],
+   "source_line": 2753
+  },
+  {
+   "en": "growth associated protein 43 (GAP-43)",
+   "zh": "神经生长相关蛋白-43",
+   "abbrev": [
+    "GAP-43"
+   ],
+   "source_line": 2858
+  },
+  {
+   "en": "% somatostatin (SS) growth hormone-inhibiting hormone (GIH)",
+   "zh": "生长激素抑制激素",
+   "abbrev": [
+    "SS",
+    "GIH"
+   ],
+   "source_line": 2871
+  },
+  {
+   "en": "induced pluripotent stem cells (iPSCs)",
+   "zh": "诱导性多功能干细胞",
+   "abbrev": [
+    "iPSCs"
+   ],
+   "source_line": 3248
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "Mas-related G protein-coupled receptor (Mrgpr)",
+   "zh": "Mas相关三磷酸鸟苷结合蛋白偶联受体",
+   "abbrev": [
+    "Mrgpr"
+   ],
+   "source_line": 4146
+  },
+  {
+   "en": "medial amygdala (MeA)",
+   "zh": "内侧杏仁核",
+   "abbrev": [
+    "MeA"
+   ],
+   "source_line": 4195
+  },
+  {
+   "en": "medial division of the posteromedial bed nucleus of the stria terminalis (BNSTmpm)",
+   "zh": "终纹床核后侧的内侧分裂",
+   "abbrev": [
+    "BNSTmpm"
+   ],
+   "source_line": 4198
+  },
+  {
+   "en": "sexually dimorphic nucleus of the preoptic area (SDN-POA)",
+   "zh": "视前区性二态核团",
+   "abbrev": [
+    "SDN-POA"
+   ],
+   "source_line": 6513
+  },
+  {
+   "en": "ventrolateral component of the ventromedial hypothalamus (VMHvl)",
+   "zh": "下丘脑腹内侧的腹外侧部分",
+   "abbrev": [
+    "VMHvl"
+   ],
+   "source_line": 7619
+  },
+  {
+   "en": "5-Dihydrotestosterone (DHT)",
+   "zh": "5-二氢睾酮",
+   "abbrev": [
+    "DHT"
+   ],
+   "source_line": 51
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "bed nucleus of the stria terminalis (BNST)",
+   "zh": "终纹床核",
+   "abbrev": [
+    "BNST"
+   ],
+   "source_line": 770
+  },
+  {
+   "en": "bimodal neuron",
+   "zh": "双模态神经元",
+   "abbrev": [],
+   "source_line": 820
+  },
+  {
+   "en": "bone morphogenetic protein receptors (BMPR)",
+   "zh": "骨形态发生蛋白受体",
+   "abbrev": [
+    "BMPR"
+   ],
+   "source_line": 854
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "% 特定物种的雄性和雌性在行为上往往表现出性别差异。 % 这种二态性行为（dimorphic behaviors）大致可分为两类：一类是“纯”二态性行为，即 2 种性别表现出不重叠的运动模式，以达到相似的目标； % 另一类是“混合”二态性行为，即其中某些行为是两性共有的，而其他行为则不一致。 sexually dimorphic behavior",
+   "zh": "性二态行为",
+   "abbrev": [],
+   "source_line": 1842
+  },
+  {
+   "en": "dorsomedial nucleus of the hypothalamus (DMH)",
+   "zh": "下丘脑背内侧核",
+   "abbrev": [
+    "DMH"
+   ],
+   "source_line": 1900
+  },
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "Excited-Inhibited neuron (EI neuron)",
+   "zh": "兴奋-抑制神经元",
+   "abbrev": [
+    "EI neuron"
+   ],
+   "source_line": 2240
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "% https://en.wiktionary.org/wiki/glycipan % 蛋白聚糖的一种形式 glycipan",
+   "zh": "一种蛋白聚糖",
+   "abbrev": [],
+   "source_line": 2788
+  },
+  {
+   "en": "Gonadotropin-releasing hormone (GnRH)",
+   "zh": "促性腺激素释放激素",
+   "abbrev": [
+    "GnRH"
+   ],
+   "source_line": 2816
+  },
+  {
+   "en": "hippocampal formation",
+   "zh": "海马体结构",
+   "abbrev": [],
+   "source_line": 3076
+  },
+  {
+   "en": "hormonal action",
+   "zh": "荷尔蒙作用",
+   "abbrev": [],
+   "source_line": 3121
+  },
+  {
+   "en": "hypothalamic–pituitary–adrenal (HPA)",
+   "zh": "下丘脑-垂体-肾上腺",
+   "abbrev": [
+    "HPA"
+   ],
+   "source_line": 3191
+  },
+  {
+   "en": "low-density lipoprotein receptor-related protein 4 (LRP4)",
+   "zh": "低密度脂蛋白受体相关蛋白",
+   "abbrev": [
+    "LRP4"
+   ],
+   "source_line": 4008
+  },
+  {
+   "en": "luteinizing hormone–releasing hormone (LHRH)",
+   "zh": "黄体生成素-释放激素",
+   "abbrev": [
+    "LHRH"
+   ],
+   "source_line": 4032
+  },
+  {
+   "en": "midsagittal section",
+   "zh": "正中矢状断面",
+   "abbrev": [],
+   "source_line": 4388
+  },
+  {
+   "en": "movement-related neuron",
+   "zh": "运动相关神经元",
+   "abbrev": [],
+   "source_line": 4520
+  },
+  {
+   "en": "Müllerian duct",
+   "zh": "副中肾管",
+   "abbrev": [],
+   "source_line": 4529
+  },
+  {
+   "en": "neuroligin 4X (NLGN4X)",
+   "zh": "神经连接蛋白4X",
+   "abbrev": [
+    "NLGN4X"
+   ],
+   "source_line": 4686
+  },
+  {
+   "en": "Neuroligins (NLs)",
+   "zh": "神经连接蛋白",
+   "abbrev": [
+    "NLs"
+   ],
+   "source_line": 4689
+  },
+  {
+   "en": "Neuroendocrine cell",
+   "zh": "神经内分泌细胞",
+   "abbrev": [],
+   "source_line": 4733
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

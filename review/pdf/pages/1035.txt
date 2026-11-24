@@ -1,0 +1,101 @@
+990    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+is represented ventrally and the oral region dorsally, 
+with the tongue extending medially toward the taste 
+region of the nucleus of the solitary tract, with which it 
+shares some afferent information concerning food tex­
+ture and temperature. Axons from the spinal trigemi­
+nal nucleus descend on the same side of the brain 
+stem into the cervical spinal cord, where they cross 
+the midline in the anterior commissure with spinotha­
+lamic axons and join the opposite spinothalamic tract. 
+(For this reason, upper cervical spinal cord injury may 
+cause facial numbness.) The trigeminothalamic axons 
+then ascend back through the brain stem in close asso­
+ciation with the spinothalamic tract, providing inputs 
+to brain stem nuclei for reflex motor and autonomic 
+responses in addition to carrying pain and tempera­
+ture information to the thalamus.
+The principal sensory trigeminal nucleus lies in the 
+mid-pons just lateral to the trigeminal motor nucleus. 
+It receives the axons of neurons in the trigeminal gan­
+glion concerned with position sense and fine touch 
+discrimination, the same types of sensory information 
+carried from the rest of the body by the dorsal col­
+umns. The axons from this nucleus are bundled just 
+medial to those from the dorsal column nuclei in the 
+medial lemniscus, through which they ascend to the 
+ventroposterior medial thalamus.
+The mesencephalic trigeminal nucleus, located at the 
+midbrain level in the lateral surface of the periaque­
+ductal gray matter, relays mechanosensory information 
+from the muscles of mastication and the periodontal 
+ligaments. The large cells of this nucleus are not cen­
+tral neurons but primary sensory ganglion cells that 
+derive from the neural crest and, unlike their relatives 
+in the trigeminal ganglion, migrate into the brain dur­
+ing development. The central branches of the axons of 
+these pseudo-unipolar cells contact motor neurons in 
+the trigeminal motor nucleus, providing monosynap­
+tic feedback to the jaw musculature, critical for rapid 
+and precise control of chewing movements.
+Special Somatic Sensory Column
+The special somatic sensory column has inputs from the 
+acoustic and vestibular nerves and develops from the 
+intermediate region of the alar plate. The cochlear nuclei 
+(N. VIII), which lie at the lateral margin of the brain 
+stem at the pontomedullary junction, receive affer­
+ent fibers from the spiral ganglion of the cochlea. The 
+output of the cochlear nuclei is relayed through the 
+pons to the superior olivary and trapezoid nuclei and 
+bilaterally on to the inferior colliculus (Chapter 28). 
+The vestibular nuclei (N. VIII) are more complex. They 
+include four distinct cell groups that relay information 
+from the vestibular ganglion to various motor sites in 
+the brain stem, cerebellum, and spinal cord concerned 
+with maintaining balance and coordination of eye and 
+head movements (Chapter 27).
+Visceral Sensory Column
+The visceral sensory column is concerned with spe­
+cial visceral information (taste) and general visceral 
+information from the facial (VII), glossopharyngeal 
+(IX), and vagus nerves (X). It is derived from the most 
+medial tier of neurons in the alar plate. All of the affer­
+ent axons from these sources terminate in the nucleus 
+of the solitary tract. The solitary tract is analogous to 
+the spinal trigeminal tract or Lissauer’s tract, bun­
+dling afferents from different cranial nerves as they 
+course rostrocaudally along the length of the nucleus. 
+As a result, sensory information from different regions 
+of the viscera produces a unified map of the internal 
+body in the nucleus.
+Special visceral afferents from the anterior two-
+thirds of the tongue travel to the nucleus of the soli­
+tary tract through the chorda tympani branch of the 
+facial nerve, whereas those from the posterior parts 
+of the tongue and oral cavity arrive through the glos­
+sopharyngeal and vagus nerves. These afferents ter­
+minate in roughly somatotopic fashion in the anterior 
+third of the nucleus of the solitary tract (or solitary 
+nucleus). General visceral afferents are relayed through 
+the glossopharyngeal and vagus nerves. Those from 
+the rest of the gastrointestinal tract (down to the trans­
+verse colon) terminate in the middle portion of the sol­
+itary nucleus in topographic order, whereas those from 
+the cardiovascular and respiratory systems terminate 
+in the caudal and lateral portions.
+The solitary nucleus projects directly to parasym­
+pathetic and sympathetic preganglionic motor neurons 
+in the medulla and spinal cord that mediate various 
+autonomic reflexes, as well as to parts of the reticular 
+formation that coordinate autonomic and respiratory 
+responses. Most ascending projections from the soli­
+tary nucleus that carry information from the viscera 
+to the forebrain are relayed through the parabrachial 
+nucleus in the pons, although some reach the forebrain 
+directly. Together, the solitary and parabrachial nuclei 
+supply visceral sensory information to the hypothala­
+mus, basal forebrain, amygdala, thalamus, and cer­
+ebral cortex.
+General Visceral Motor Column
+All motor neurons initially develop adjacent to the 
+floor plate, a longitudinal strip of non-neuronal cells 

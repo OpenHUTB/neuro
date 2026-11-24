@@ -1,0 +1,320 @@
+{
+ "unit_id": "ch37_s004_ss004",
+ "entries": [
+  {
+   "en": "Richard Ivry",
+   "zh": "理查德伊夫里",
+   "abbrev": [],
+   "source_line": 6142
+  },
+  {
+   "en": "Steven Keele",
+   "zh": "史蒂文基尔",
+   "abbrev": [],
+   "source_line": 6797
+  },
+  {
+   "en": "compound muscle action potential (CMAP)",
+   "zh": "复合肌肉动作电位",
+   "abbrev": [
+    "CMAP"
+   ],
+   "source_line": 1373
+  },
+  {
+   "en": "executive control processes",
+   "zh": "执行控制过程",
+   "abbrev": [],
+   "source_line": 2243
+  },
+  {
+   "en": "Kalman filter decoding movement velocity (V-KF)",
+   "zh": "解码运动速度卡尔曼滤波器",
+   "abbrev": [
+    "V-KF"
+   ],
+   "source_line": 3657
+  },
+  {
+   "en": "lateral hypothalamic area (LHA)",
+   "zh": "下丘脑外侧区",
+   "abbrev": [
+    "LHA"
+   ],
+   "source_line": 3792
+  },
+  {
+   "en": "lateral motor columns (LMC)",
+   "zh": "外侧运动柱",
+   "abbrev": [
+    "LMC"
+   ],
+   "source_line": 3816
+  },
+  {
+   "en": "medial nucleus of the dorsolateral thalamus (DLM)",
+   "zh": "丘脑背外侧内侧核",
+   "abbrev": [
+    "DLM"
+   ],
+   "source_line": 4226
+  },
+  {
+   "en": "Miyoshi myopathy",
+   "zh": "三好氏肌肉病变",
+   "abbrev": [],
+   "source_line": 4448
+  },
+  {
+   "en": "reaction time",
+   "zh": "响应时间",
+   "abbrev": [],
+   "source_line": 5976
+  },
+  {
+   "en": "Rhythm-generating extensor (eR)",
+   "zh": "产生节律的伸肌",
+   "abbrev": [
+    "eR"
+   ],
+   "source_line": 6118
+  },
+  {
+   "en": "Rhythm-generating flexor (fR)",
+   "zh": "产生节律的屈肌",
+   "abbrev": [
+    "fR"
+   ],
+   "source_line": 6121
+  },
+  {
+   "en": "Richard Andersen",
+   "zh": "理查德安德森",
+   "abbrev": [],
+   "source_line": 6136
+  },
+  {
+   "en": "Richard Bagnall",
+   "zh": "理查德巴格诺尔",
+   "abbrev": [],
+   "source_line": 6139
+  },
+  {
+   "en": "Richard L. Gregory",
+   "zh": "理查德格里高利",
+   "abbrev": [],
+   "source_line": 6145
+  },
+  {
+   "en": "Richard Morris",
+   "zh": "理查德莫里斯",
+   "abbrev": [],
+   "source_line": 6148
+  },
+  {
+   "en": "Richard Thompson",
+   "zh": "理查德汤普森",
+   "abbrev": [],
+   "source_line": 6151
+  },
+  {
+   "en": "Richard Semon",
+   "zh": "理查德西蒙",
+   "abbrev": [],
+   "source_line": 6154
+  },
+  {
+   "en": "Richard Wagner",
+   "zh": "理查德瓦格纳",
+   "abbrev": [],
+   "source_line": 6157
+  },
+  {
+   "en": "Stanley S. Stevens",
+   "zh": "史坦利史蒂文斯",
+   "abbrev": [],
+   "source_line": 6747
+  },
+  {
+   "en": "Steven Kuffler",
+   "zh": "史蒂文库夫勒",
+   "abbrev": [],
+   "source_line": 6800
+  },
+  {
+   "en": "Steven McCarroll",
+   "zh": "史蒂文麦卡罗",
+   "abbrev": [],
+   "source_line": 6803
+  },
+  {
+   "en": "Steven Waxman",
+   "zh": "史蒂文韦克斯曼",
+   "abbrev": [],
+   "source_line": 6806
+  },
+  {
+   "en": "Steven Wise",
+   "zh": "史蒂文怀斯",
+   "abbrev": [],
+   "source_line": 6809
+  },
+  {
+   "en": "ventrolateral component of the ventromedial hypothalamus (VMHvl)",
+   "zh": "下丘脑腹内侧的腹外侧部分",
+   "abbrev": [
+    "VMHvl"
+   ],
+   "source_line": 7619
+  },
+  {
+   "en": "a disintegrin and metalloproteinase (ADAM)",
+   "zh": "一种去整合蛋白和金属蛋白酶",
+   "abbrev": [
+    "ADAM"
+   ],
+   "source_line": 79
+  },
+  {
+   "en": "abducens motor neurons",
+   "zh": "外旋运动神经元",
+   "abbrev": [],
+   "source_line": 107
+  },
+  {
+   "en": "abduction",
+   "zh": "外转（角膜向外的眼球运动）",
+   "abbrev": [],
+   "source_line": 110
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "action potential (AP)",
+   "zh": "动作电位",
+   "abbrev": [
+    "AP"
+   ],
+   "source_line": 163
+  },
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "actuator",
+   "zh": "执行器",
+   "abbrev": [],
+   "source_line": 182
+  },
+  {
+   "en": "% 最早由法国神经学家皮埃尔·弗劳伦斯（Pierre Flourens）提出，认为运动和感觉功能并不是简单地定位于特定的脑区，相反，这些功能也分布于脑的其余部分。对脑部造成的创伤或损毁似乎同等地影响着所有的高级功能。 % https://book.douban.com/people/savigny1779/annotation/3171969/ aggregate field theory",
+   "zh": "整合场理论",
+   "abbrev": [],
+   "source_line": 258
+  },
+  {
+   "en": "% 支配骨骼肌 梭外 纤维的神经元 alpha motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 332
+  },
+  {
+   "en": "amnesic patients (AMN)",
+   "zh": "失忆症患者",
+   "abbrev": [
+    "AMN"
+   ],
+   "source_line": 376
+  },
+  {
+   "en": "Amyloid neuropathy",
+   "zh": "淀粉样神经病变",
+   "abbrev": [],
+   "source_line": 387
+  },
+  {
+   "en": "anterior lateral (AL)",
+   "zh": "前外侧",
+   "abbrev": [
+    "AL"
+   ],
+   "source_line": 494
+  },
+  {
+   "en": "anterior medial",
+   "zh": "前内侧",
+   "abbrev": [],
+   "source_line": 515
+  },
+  {
+   "en": "anterolateral system",
+   "zh": "前外侧系统",
+   "abbrev": [],
+   "source_line": 524
+  },
+  {
+   "en": "anticipatory control",
+   "zh": "超前控制",
+   "abbrev": [],
+   "source_line": 533
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

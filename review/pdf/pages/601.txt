@@ -1,0 +1,55 @@
+556    Part IV / Perception
+Figure 23–11  The aperture problem and barber-pole illusion.
+A. Although an object moves in one direction, each component 
+edge when viewed through a small aperture appears to move 
+in a direction perpendicular to its orientation. The visual system 
+must integrate such local motion signals into a unified percept 
+of a moving object.
+B. Gratings are used to test whether a neuron is sensitive to 
+local or global motion signals. When the gratings are superim­
+posed and moved independently in different directions, one 
+does not see the two gratings sliding past each other but rather 
+a plaid pattern moving in a single, intermediate direction. Neu­
+rons in the middle temporal area of monkeys are responsive to 
+such global motion rather than to local motion.
+C. Motion perception is influenced by scene segmentation 
+cues, as seen in the barber-pole illusion. Even though the pole 
+rotates around its axis, one perceives the stripes as moving 
+vertically, due to the global vertical rectangle surround of the 
+barber pole enclosure.
+B 
+C 
++
+=
+Global / object direction
+Local / component direction
+Illusory direction 
+A 
+that illuminates them changes from natural to artificial 
+light, from sunlight to shadow, or from dawn to mid­
+day (Figure 23–12A).
+As we move about or as the ambient illumination 
+changes, the retinal image of an object—its size, shape, 
+and brightness—also changes. Yet under most condi­
+tions, we do not perceive the object itself to be chang­
+ing. As we move from a brightly lit garden into a dimly 
+lit room, the intensity of light reaching the retina may 
+vary a thousandfold. Both in the room’s dim illumina­
+tion and in the sun’s glare, we nevertheless see a white 
+shirt as white and a red tie as red. Likewise, as a friend 
+walks toward you, she is seen as coming closer; you do 
+not perceive her to be growing larger even though the 
+image on your retina does expand. Our ability to per­
+ceive an object’s size and color as constant illustrates 
+again a fundamental principle of the visual system: It 
+does not record images passively, like a camera, but 
+instead uses transient and variable stimulation of the 
+retina to construct representations of a stable, three-
+dimensional world.
+Another example of contextual influence is color 
+induction, whereby the appearance of a color in one 
+region shifts toward that in an adjoining region. Shape 
+also plays an important role in the perception of sur­
+face brightness. Because the visual system assumes 
+that illumination comes from above, gray patches on a 
+folded surface appear very different when they lie on 

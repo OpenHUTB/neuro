@@ -1,0 +1,116 @@
+1566    Part IX / Diseases of the Nervous System
+Figure 64–6  Life span can be increased through genetic 
+mutation. Genetic mutations in specific receptors and signal­
+ing proteins markedly enhance life span in mutant strains of the 
+worm, fly, and mouse, indicating that genetic regulatory mecha­
+nisms affect aging and life span. (Top adapted from Hekimi and 
+Guarente 2003; middle reproduced, with permission, from 
+Yi, Seroude, and Benzer 1998. Copyright © 1998 AAAS; bottom 
+adapted from Brown-Borg et al. 1996.)
+or environmental strategies for extending life span or 
+health span (the period during which one remains gen­
+erally healthy).
+To date, the best-validated environmental strategy 
+for extending life span (in organisms ranging from yeast 
+to worms to primates) is caloric restriction. It appears 
+that caloric restriction acts through genes in the insu­
+lin pathway mentioned above and may involve a set 
+of enzymes called sirtuins. The sirtuins are activated 
+by the compound resveratrol, originally isolated from 
+red wine. Resveratrol, in turn, retards some aspects 
+of aging, including cognitive decline, when adminis­
+tered to mice. While it is unlikely that resveratrol will 
+serve as a fountain of youth in humans, it neverthe­
+less exemplifies the new chemistries that are currently 
+under consideration. These chemical strategies use 
+model organisms to explore not only the positive fac­
+tors that lead to aging but also the constraints that pre­
+vent model organisms, and presumably humans, from 
+remaining generally healthy throughout their life span.
+Cognitive Decline Is Significant and 
+Debilitating in a Substantial Fraction 
+of the Elderly
+In most people, age-related cognitive changes do not 
+seriously compromise the quality of life. In some elderly 
+people, however, cognitive decline reaches a level that 
+can be viewed as pathological. At the lower end of the 
+abnormal range is a constellation of changes known as 
+mild cognitive impairment (MCI). This syndrome is 
+characterized by memory loss with or without other 
+cognitive impairments that go beyond what is seen in 
+normal aging. Individuals with MCI may be able to 
+carry out most activities of daily living, although the 
+impairments are noticeable to others and often influ­
+ence the ability of the affected person to carry out cer­
+tain activities that are important or pleasurable to them, 
+such as managing finances or playing word games.
+Importantly, MCI is a syndrome, not a diagnosis. 
+Many underlying problems such as depression, over­
+medication, strokes, and neurodegenerative diseases 
+can contribute to MCI. Approximately half of indi­
+viduals with MCI have underlying Alzheimer disease, 
+and more than 90% of this group will progress to full-
+blown dementia within 5 years from the time of diag­
+nosis of MCI (Figure 64–7). As discussed below, there 
+are now biomarkers that can suggest the presence 
+of underlying Alzheimer disease pathology. As yet, 
+however, there are no good biomarkers for predicting 
+progression to dementia in people with MCI resulting 
+from diseases other than Alzheimer.
+% Alive 
+Mouse
+Days
+Worm
+% Alive 
+Wild type
+100
+100
+120
+80
+80
+60
+60
+40
+40
+20
+20
+0
+100
+80
+60
+40
+20
+0
+100
+80
+60
+40
+20
+0
+0
+Fly
+% Alive 
+Wild type
+Methuselah
+(G protein- 
+coupled receptor)
+0
+20
+40
+60
+80
+Ames dwarf
+(growth hormone 
+receptor signalling)
+Wild type
+500
+0
+700
+900
+1,100
+1,300
+1,500
+Lipid 
+metabolism
+Insulin-like
+receptor

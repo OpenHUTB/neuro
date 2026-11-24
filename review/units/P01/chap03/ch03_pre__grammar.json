@@ -1,0 +1,11 @@
+{"schema_version":"1.0","unit_id":"ch03_pre","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":6,"line_end":6,"original":"并有望明智地报告这些运作过程及其心理表现给其他的大脑。","replacement":"并有望明智地向其他的大脑报告这些运作过程及其心理表现。","category":"语序不当","severity":"minor","rationale":"“报告……给……”的介词短语后置不合汉语习惯，将“给其他的大脑”前移为状语更顺畅，语义不变。","confidence":0.85,"basis":"汉语动宾结构与介词短语状语常规语序"},
+  {"id":"g002","line_start":12,"line_end":12,"original":"不如说是它们组织成具有精确功能的解剖回路。","replacement":"不如说是因为它们组织成具有精确功能的解剖回路。","category":"句式杂糅","severity":"minor","rationale":"“与其说是……不如说是……”要求前后成分对应，原句前为名词短语“一个因素”、后为小句“它们组织成……”，结构失衡；补出“因为”使后项成为原因小句。","confidence":0.7,"basis":"“与其说A，不如说B”句式前后项须同类"},
+  {"id":"g003","line_start":17,"line_end":17,"original":"由于神经系统的组织原则相对较少，但其功能却相当复杂","replacement":"神经系统的组织原则相对较少，但其功能却相当复杂","category":"句式杂糅","severity":"minor","rationale":"“由于……但……”把因果句与转折句硬拼，且后文另有“因此”承担因果，删去“由于”即可消除杂糅。","confidence":0.85,"basis":"“由于”与“但/因此”不能同句叠用"},
+  {"id":"g004","line_start":34,"line_end":34,"original":"由更复杂和可延展的回路调节。","replacement":"这些行为由更复杂和可延展的回路调节。","category":"成分残缺","severity":"minor","rationale":"“由……调节”前无被调节的对象，句子缺主语；补出“这些行为”指代前一分句的“更复杂的行为”。","confidence":0.8,"basis":"被动式“由……调节”须有受事主语"},
+  {"id":"g005","line_start":33,"line_end":33,"original":"我们检查单个细胞","replacement":"我们考察单个细胞","category":"搭配不当","severity":"minor","rationale":"“检查”多用于排查病症或核对事项，与“细胞如何组织和传输信号”这一探究性宾语搭配不当，“考察/审视”更合汉语习惯。","confidence":0.55,"basis":"动宾搭配习惯"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"本小节为章首导言，正文以短段落为主；第4行“取决于一套精密复杂的感官接收器与大脑的连接”结构可作两种切分，因不确定未提出修改。"}

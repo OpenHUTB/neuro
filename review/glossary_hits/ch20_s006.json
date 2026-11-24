@@ -1,0 +1,336 @@
+{
+ "unit_id": "ch20_s006",
+ "entries": [
+  {
+   "en": "active sensing",
+   "zh": "主动感知",
+   "abbrev": [],
+   "source_line": 166
+  },
+  {
+   "en": "anterior cingulate cortex (ACC)",
+   "zh": "前扣带皮层",
+   "abbrev": [
+    "ACC"
+   ],
+   "source_line": 482
+  },
+  {
+   "en": "anticipatory control",
+   "zh": "超前控制",
+   "abbrev": [],
+   "source_line": 533
+  },
+  {
+   "en": "autonomous control",
+   "zh": "自动控制",
+   "abbrev": [],
+   "source_line": 654
+  },
+  {
+   "en": "Barrel cortex",
+   "zh": "桶状皮层",
+   "abbrev": [],
+   "source_line": 707
+  },
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "cortical plate (CP)",
+   "zh": "皮层板",
+   "abbrev": [
+    "CP"
+   ],
+   "source_line": 1486
+  },
+  {
+   "en": "corticomotoneuronal (CM)",
+   "zh": "皮层运动神经",
+   "abbrev": [
+    "CM"
+   ],
+   "source_line": 1489
+  },
+  {
+   "en": "corticospinal tract (CST)",
+   "zh": "皮层脊髓束",
+   "abbrev": [
+    "CST"
+   ],
+   "source_line": 1492
+  },
+  {
+   "en": "% 共转译：蛋白质的合成和转运同时发生 cotranslational transfer",
+   "zh": "翻译转运同步机制",
+   "abbrev": [],
+   "source_line": 1511
+  },
+  {
+   "en": "dorsal anterior cingulate cortex (dACC)",
+   "zh": "背前扣带皮层",
+   "abbrev": [
+    "dACC"
+   ],
+   "source_line": 1863
+  },
+  {
+   "en": "dorsal premotor cortex (PMd)",
+   "zh": "背侧前运动皮层",
+   "abbrev": [
+    "PMd"
+   ],
+   "source_line": 1879
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  },
+  {
+   "en": "dorsomedial prefrontal cortex (DMPFC)",
+   "zh": "背内侧前额叶皮层",
+   "abbrev": [
+    "DMPFC"
+   ],
+   "source_line": 1897
+  },
+  {
+   "en": "electrocorticography (ECoG)",
+   "zh": "脑皮层电图",
+   "abbrev": [
+    "ECoG"
+   ],
+   "source_line": 2051
+  },
+  {
+   "en": "entorhinal cortex (Ent)",
+   "zh": "内嗅皮层",
+   "abbrev": [
+    "Ent"
+   ],
+   "source_line": 2150
+  },
+  {
+   "en": "executive control processes",
+   "zh": "执行控制过程",
+   "abbrev": [],
+   "source_line": 2243
+  },
+  {
+   "en": "Extrastriate",
+   "zh": "纹外皮层",
+   "abbrev": [],
+   "source_line": 2285
+  },
+  {
+   "en": "feedback control",
+   "zh": "反馈控制",
+   "abbrev": [],
+   "source_line": 2345
+  },
+  {
+   "en": "frontoinsular cortex (FI)",
+   "zh": "前岛叶皮层",
+   "abbrev": [
+    "FI"
+   ],
+   "source_line": 2525
+  },
+  {
+   "en": "frontopolar cortex (FPC)",
+   "zh": "额极皮层",
+   "abbrev": [
+    "FPC"
+   ],
+   "source_line": 2528
+  },
+  {
+   "en": "hypercolumn",
+   "zh": "皮层柱",
+   "abbrev": [],
+   "source_line": 3166
+  },
+  {
+   "en": "inferior posterior regions of prefrontal cortex (IPPFC)",
+   "zh": "后下部前额叶皮层",
+   "abbrev": [
+    "IPPFC"
+   ],
+   "source_line": 3269
+  },
+  {
+   "en": "inferotemporal cortex",
+   "zh": "下颞皮层",
+   "abbrev": [],
+   "source_line": 3278
+  },
+  {
+   "en": "infralimbic cortex",
+   "zh": "下边缘皮层",
+   "abbrev": [],
+   "source_line": 3284
+  },
+  {
+   "en": "intracortical microstimulation (ICMS)",
+   "zh": "皮层内微刺激",
+   "abbrev": [
+    "ICMS"
+   ],
+   "source_line": 3390
+  },
+  {
+   "en": "Intracortical electrodes",
+   "zh": "皮层内电极",
+   "abbrev": [],
+   "source_line": 3396
+  },
+  {
+   "en": "medial frontal cortex (mF10)",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [
+    "mF10"
+   ],
+   "source_line": 4204
+  },
+  {
+   "en": "medial prefrontal cortex",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [],
+   "source_line": 4232
+  },
+  {
+   "en": "midsagittal section",
+   "zh": "正中矢状断面",
+   "abbrev": [],
+   "source_line": 4388
+  },
+  {
+   "en": "middle cingulate cortex (MCC)",
+   "zh": "中扣带皮层",
+   "abbrev": [
+    "MCC"
+   ],
+   "source_line": 4403
+  },
+  {
+   "en": "mid-subcallosal cingulate (Mid-SCC)",
+   "zh": "中下胼胝体扣带皮层",
+   "abbrev": [
+    "Mid-SCC"
+   ],
+   "source_line": 4412
+  },
+  {
+   "en": "Neuropathic pain",
+   "zh": "神经病理性疼痛",
+   "abbrev": [],
+   "source_line": 4751
+  },
+  {
+   "en": "occipitotemporal cortex",
+   "zh": "枕颞皮层",
+   "abbrev": [],
+   "source_line": 4898
+  },
+  {
+   "en": "olfactory cortex",
+   "zh": "嗅觉皮层",
+   "abbrev": [],
+   "source_line": 4938
+  },
+  {
+   "en": "orbital frontal cortex (OFC, OF11)",
+   "zh": "眶额皮层",
+   "abbrev": [
+    "OFC, OF11"
+   ],
+   "source_line": 5012
+  },
+  {
+   "en": "parietal rostroventral cortex (PR)",
+   "zh": "顶叶头腹侧皮层",
+   "abbrev": [
+    "PR"
+   ],
+   "source_line": 5180
+  },
+  {
+   "en": "parietal ventral cortex (PV)",
+   "zh": "顶叶腹侧皮层",
+   "abbrev": [
+    "PV"
+   ],
+   "source_line": 5183
+  },
+  {
+   "en": "parieto-insular vestibular cortex (PIVC)",
+   "zh": "顶-岛前庭皮层",
+   "abbrev": [
+    "PIVC"
+   ],
+   "source_line": 5186
+  },
+  {
+   "en": "penetrating intracortical electrode",
+   "zh": "穿透性皮层内电极",
+   "abbrev": [],
+   "source_line": 5290
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

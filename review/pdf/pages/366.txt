@@ -1,0 +1,102 @@
+Chapter 14 / Modulation of Synaptic Transmission and Neuronal Excitability: Second Messengers    321
+Figure 14–13  The modulatory action of dopamine on the 
+pyloric rhythm of the lobster stomatogastric ganglion 
+results from numerous actions.
+A. A circuit diagram shows the interactions between three 
+of the pyloric circuit neurons. The anterior burster (AB) and 
+pyloric dilator (PD) neurons are strongly electrically coupled 
+by gap-junction channels. Both the AB and PD neurons form 
+inhibitory synapses with the pyloric (PY) neuron that gener­
+ate inhibitory postsynaptic potentials (IPSPs) in this cell. 
+Intracellular voltage recordings illustrate phases of pyloric 
+rhythm from PD, AB, and PY neurons without dopaminergic 
+input (control) and with dopamine. On the right, the voltage 
+traces from control cells (C) and cells with dopaminergic 
+input (DA) are overlaid. Dopamine enhances the amplitude 
+of the slow-wave burst in the AB neuron (in this neuron, 
+axonal action potentials are highly attenuated by the cable 
+properties of the neuron and appear in the soma as faint 
+ripples) but hyperpolarizes and decreases the amplitude of 
+the slow wave in the PD neurons. These combined actions 
+result in a shorter IPSP in the PY neuron, enabling it to fire 
+earlier relative to the PD neurons. (Adapted, with 
+permission, from Eisen and Marder 1984.)
+B. Dopamine modulates a number of different voltage-depend­
+ent channels in the AB, PD, and PY neurons. These include 
+Ca2+ currents (ICa), a calcium-activated K+ current (IK,Ca), an 
+inactivating K+ current (IK,A), a delayed rectifier K+ current (IKv), 
+the hyperpolarization-activated cation current (Ih), and a persis­
+tent Na+ current (INa). Lines with arrowheads indicate current 
+increase, lines ending in short line segment indicate current 
+decrease. (Adapted, with permission, from Marder and Bucher 
+2007. For effects of dopamine on the complete pyloric circuit, 
+see Harris-Warrick, 2011.)
+0.25 sec
+10 mV
+PY
+AB
+PD
+C
+C
+C
+DA
+DA
+DA
+PY
+–
+Control
+Dopamine
+Control
+Dopamine
+–
+–
+AB
+PD
+PY
+–
+AB
+PD
+A
+B
+AB
+PD
+Excites
+Inhibits
+ICa
+ICa
+ICa
+INa
+IK,A
+IK,A
+Ih
+IK,A
+IK,Ca
+Ih
+IKv
+IKv
+Dopamine 
+receptor
+Dopamine
+AB
+PD
+PY
+Highlights
+  1.  Neuromodulators are substances that bind to 
+receptors, most of which are metabotropic, to 
+alter the excitability of neurons, the likelihood 
+of transmitter release, or the functional state of 
+receptors on postsynaptic neurons.
+  2.  When 
+neuromodulators 
+activate 
+second-
+messenger pathways, the modulator can influence 
+the properties of ion channels and other targets 
+at some distance from the site of release.
+  3.  Some neuromodulatory systems have wide­
+spread and pronounced actions over many neu­
+rons and many brain areas.
+  4.  There are two major families of metabotropic 
+receptors: G protein–coupled receptors and recep­
+tor tyrosine kinases. Many important brain 
+signaling molecules, such as norepinephrine, 

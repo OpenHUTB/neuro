@@ -1,0 +1,115 @@
+468    Part IV / Perception
+Felleman DJ, Van Essen DC. 1991. Distributed hierarchical 
+processing in the primate cerebral cortex. Cereb Cortex 
+1:1–47.
+Fitzgerald PJ, Lane JW, Thakur PH, Hsiao SS. 2006. Receptive 
+field properties of the macaque second somatosensory 
+cortex: representation of orientation on different finger 
+pads. J Neurosci 26:6473–6484.
+Flanagan JR, Vetter P, Johansson RS, Wolpert DM. 2003. 
+Prediction precedes control in motor learning. Curr Biol 
+13:146–150.
+Fogassi L, Luppino G. 2005. Motor functions of the parietal 
+lobe. Curr Opin Neurobiol 15:626–631.
+Gardner EP. 1988. Somatosensory cortical mechanisms of 
+feature detection in tactile and kinesthetic discrimination. 
+Can J Physiol Pharmacol 66:439–454.
+Gardner EP. 2008. Dorsal and ventral streams in the sense of 
+touch. In: JH Kaas, EP Gardner (eds). The Senses: A Com­
+prehensive Reference. Vol. 6, Somatosensation, pp. 233–258. 
+Oxford: Elsevier.
+Gardner EP, Babu KS, Ghosh S, Sherwood A, Chen J. 2007. 
+Neurophysiology of prehension: III. Representation of 
+object features in posterior parietal cortex of the macaque 
+monkey. J Neurophysiol 98:3708–3730.
+Hikosaka O, Tanaka M, Sakamoto M, Iwamura Y. 1985. Defi­
+cits in manipulative behaviors induced by local injections 
+of muscimol in the first somatosensory cortex of the con­
+scious monkey. Brain Res 325:375–380.
+Hinkley LB, Krubitzer LA, Nagarajan SS, Disbrow EA. 2007. 
+Sensorimotor integration in S2, PV, and parietal rostro­
+ventral areas of the human Sylvian fissure. J Neurophysiol 
+97:1288–1297.
+Hyvärinen J, Poranen A. 1978. Movement-sensitive and 
+direction and orientation-selective cutaneous receptive 
+fields in the hand area of the post-central gyrus in mon­
+keys. J Physiol (Lond) 283:523–537.
+Iwamura Y, Iriki A, Tanaka M. 1994. Bilateral hand represen­
+tation in the postcentral somatosensory cortex. Nature 
+369:554–556.
+Iwamura Y, Tanaka M, Sakamoto M, Hikosaka O. 1993. Ros­
+trocaudal gradients in neuronal receptive field complex­
+ity in the finger region of the alert monkey’s postcentral 
+gyrus. Exp Brain Res 92:360–368.
+Jenmalm P, Birznieks I, Goodwin AW, Johansson RS. 2003. 
+Influence of object shape on responses of human tactile 
+afferents under conditions characteristic of manipulation. 
+Eur J Neurosci 18:164–176.
+Johansson RS. 1996. Sensory control of dexterous manipula­
+tion in humans. In: AM Wing, P Haggard, JR Flanagan 
+(eds). Hand and Brain, pp. 381–414. San Diego, CA: 
+Academic Press.
+Johansson RS, Flanagan JR. 2009. Coding and use of tactile 
+signals from the fingertips in object manipulation tasks. 
+Nat Rev Neurosci 10:345–359.
+Johansson RS, Landström U, Lundström R. 1982. Responses 
+of mechanoreceptive afferent units in the glabrous skin of 
+the human hand to sinusoidal skin displacements. Brain 
+Res 244:17–25.
+Johansson RS, Vallbo ÅB. 1983. Tactile sensory coding in 
+the glabrous skin of the human hand. Trends Neurosci 
+6:27–32.
+Johnson KO, Phillips JR. 1981. Tactile spatial resolution: I. 
+Two-point discrimination, gap detection, grating resolu­
+tion and letter recognition. J Neurophysiol 46:1177–1191.
+Jones EG, Powell TPS. 1969. Connexions of the somatic sen­
+sory cortex of the rhesus monkey. I. Ipsilateral cortical 
+connexions. Brain 92:477–502.
+Klatzky RA, Lederman SJ, Metzger VA. 1985. Identifying 
+objects by touch: an “expert system.” Percept Psychophys 
+37:299–302.
+Koch KW, Fuster JM. 1989. Unit activity in monkey parietal 
+cortex related to haptic perception and temporary mem­
+ory. Exp Brain Res 76:292–306.
+LaMotte RH, Mountcastle VB. 1979. Disorders in somethe­
+sis following lesions of parietal lobe. J Neurophysiol 
+42:400–419.
+Lederman SJ, Klatzky RL. 1987. Hand movements: a 
+window into haptic object recognition. Cogn Psychol 19:
+342–368.
+Lieber JD, Xia X, Weber AI, Bensmaia SJ. 2017. The neural 
+code for tactile roughness in the somatosensory nerves. 
+J Neurophysiol 118:3107–3117.
+Manfredi LR, Saal, HP, Brown KJ, et al. 2014. Natural scenes 
+in tactile texture. J Neurophysiol 111:1792–1802.
+Mountcastle VB. 1997. The columnar organization of the neo­
+cortex. Brain 120:701–722.
+Mountcastle VB, LaMotte RH, Carli G. 1972. Detection 
+thresholds for stimuli in humans and monkeys: com­
+parison with threshold events in mechanoreceptive affer­
+ent fibers innervating the monkey hand. J Neurophysiol 
+35:122–136.
+Mountcastle VB, Lynch JC, Georgopoulos AP, Sakata H, 
+Acuna C. 1975. Posterior parietal association cortex of 
+the monkey: command functions for operations within 
+extrapersonal space. J Neurophysiol 38:871–908.
+Muniak MA, Ray S, Hsiao SS, Dammann JF, Bensmaia SJ. 
+2007. The neural coding of stimulus intensity: linking the 
+population response of mechanoreceptive afferents with 
+psychophysical behavior. J Neurosci 27:11687–11699.
+Murray EA, Mishkin M. 1984. Relative contributions of SII 
+and area 5 to tactile discrimination in monkeys. Behav 
+Brain Res 11:67–83.
+Nelson RJ, Sur M, Felleman DJ, Kaas JH. 1980. Representa­
+tions of the body surface in postcentral parietal cortex of 
+Macaca fascicularis. J Comp Neurol 192:611–643.
+Nolano M, Provitera V, Crisci C, et al. 2003. Quantification 
+of myelinated endings and mechanoreceptors in human 
+digital skin. Ann Neurol 54:197–205.
+Oberlaender M, de Kock CP, Bruno RM, et al. 2012. Cell type-
+specific three-dimensional structure of thalamocortical 
+circuits in a column of rat vibrissal cortex. Cereb Cortex 
+22:2375–2391.
+Pandya DN, Seltzer B. 1982. Intrinsic connections and archi­
+tectonics of posterior parietal cortex in the rhesus monkey. 
+J Comp Neurol 204:196–210.

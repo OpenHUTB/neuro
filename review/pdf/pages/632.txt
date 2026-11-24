@@ -1,0 +1,105 @@
+Chapter 25 / Visual Processing for Attention and Action    587
+We take this point to be the monkey’s perception of the 
+original target location. If the target were not perceived 
+to move, it must be in the same location as before the 
+saccade; in a normal monkey, that point is close to zero 
+(Figure 25–5B).
+We now have a corollary discharge that can pro­
+vide the vector for each saccade and a task for a mon­
+key that allows us to determine where it perceives the 
+target to be at the end of the saccade. If the corollary 
+discharge contributes to the monkey’s perception, then 
+inactivating the corollary discharge should change the 
+animal’s perception of target location. It does. The 
+purple curve in Figure 25–5B represents the perceived 
+location after corollary discharge inactivation; the 
+curve shifts to the left after inactivation of the medial 
+dorsal nucleus of the thalamus. The conclusion is that 
+the corollary discharge does provide the vector of the 
+saccade, which is necessary for the monkey to perceive 
+that the target had moved. With each saccade, corol­
+lary discharge information provides perceptual infor­
+mation for determining the amplitude and direction of 
+the current saccade, and it does so with machine-like 
+precision several times per second.
+The corollary discharge provides the vector infor­
+mation available before the saccade is made, but it is 
+not the only source of information. Two other types of 
+information must be evaluated after the saccade has 
+taken place: visual cues and eye muscle propriocep­
+tion. Visual cues are unlikely to be a factor in the per­
+ceptual experiment described (Figure 25–5) because 
+the experiment was done in total darkness except for 
+light scattered from the very dim fixation point and 
+saccade target. In the light, however, could  visual 
+cues be a factor? In fact, repeating the experiment in 
+the light did not improve the monkey’s judgment and 
+frequently made it worse.
+Oculomotor proprioception is unlikely to pro­
+vide the vector information at the end of the saccade 
+because, on average, the metrics of the saccades before 
+and during inactivation do not change, so there is little 
+reason to expect that the muscle proprioception will 
+have changed. In addition, while the corollary discharge 
+begins at least 100 ms before the saccade, neuronal activ­
+ity from oculomotor proprioception reaches the lateral 
+intraparietal area about 150 ms after the saccade. As 
+we will see in the next section, the role of propriocep­
+tion in perception might be to provide information 
+long after the saccade ends.
+Finally, there is a second potential disruption of 
+vision produced by saccades: a blur as the saccade 
+sweeps the visual scene across the retina. The blur is 
+not seen, however, because neuronal activity in a num­
+ber of visual areas is suppressed around the time of 
+every saccade. This so-called saccadic suppression 
+was first seen in the superior colliculus and has subse­
+quently been seen in the thalamus and areas of visual 
+cortex beyond primary visual cortex.
+A corollary discharge contributes to this neuronal 
+activity suppression because the suppression occurs 
+even in total darkness (no vision) and even if eye 
+movement is blocked (no proprioception). Suppres­
+sion can also be produced by visual masking, which 
+occurs when one stimulus reduces the perception of 
+a following or preceding stimulus. If a saccade starts 
+in total darkness, and an object is then flashed and 
+extinguished before the saccade ends, a blur can be 
+seen during the  saccade. If a mask is flashed after the 
+saccade, the blur is suppressed. A correlate of such a 
+masking effect is clearly seen in neurons in primary 
+visual cortex. The suppression resulting from a corol­
+lary discharge is relatively weak but is present with all 
+saccades; that from visual masking is much stronger 
+but is present only in the light.
+Oculomotor Proprioception Can Contribute to 
+Spatially Accurate Perception and Behavior
+Charles Sherrington suggested that the way the brain 
+compensates for a moving eye is to measure directly 
+where the eyes are in the orbit and adjust the visual 
+signal for changes in position. Richard Andersen and 
+Vernon Mountcastle discovered that the responses of 
+parietal visual neurons with retinotopic receptive fields 
+are modulated by the position of the eye in the orbit in a 
+linear fashion called the gain field (Figure 25–6). From this 
+relationship, the position of an object in head-centered 
+(craniotopic) coordinates can easily be calculated.
+Where does the eye position signal that creates the 
+gain fields come from? It could come from a corollary 
+discharge of eye position, or it could come from a pro­
+prioceptive mechanism. Human eye muscles have two 
+structures that could contribute to oculomotor pro­
+prioception: muscle spindles and myotendinous cyl­
+inders, or palisade endings, an eye-specific structure. 
+Area 3a, the region of somatosensory cortex to which 
+skeletal muscle spindles project, has a representation 
+of the position of the eye, which arises from proprio­
+ceptors in the contralateral orbit (Figure 25–7).
+However, the proprioceptive measurement of eye 
+position lags changes in eye position by 60 ms, and for 
+150 ms after a saccade, the gain fields modulate the vis­
+ual response as if the monkey were still looking at the 
+presaccadic target, long after the corollary discharge 
+has remapped the visual response. Therefore, the eye 
+position signal creating the gain fields probably arises 
+from a proprioceptive mechanism. The possibility 

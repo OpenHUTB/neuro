@@ -1,0 +1,105 @@
+1426    Part IX / Diseases of the Nervous System
+In chronic neurogenic diseases, the muscle inner­
+vated by a dying motor neuron becomes atrophic and 
+some muscle fibers disappear. Axons of surviving 
+neurons tend to sprout and reinnervate some of the 
+adjacent remaining muscle fibers. Because the motor 
+neuron determines the biochemical and thus histo­
+chemical properties of a muscle fiber, the reinnervated 
+muscle fibers assume the histochemical properties of 
+the innervating neuron. As a result, the fibers of a muscle 
+in neurogenic disease become clustered by type (a pat­
+tern called fiber-type grouping).
+If the disease is progressive and the neurons in the 
+surviving motor units also become affected, atrophy 
+occurs in groups of adjacent muscle fibers belonging 
+to the same histochemical type, a process called group 
+atrophy. In contrast, in myopathic diseases, the muscle 
+fibers are affected in a more or less random fashion. 
+Sometimes an inflammatory cellular response is evi­
+dent, and sometimes there is prominent infiltration of 
+the muscle by fat and connective tissue.
+Fasciculations—visible twitches of muscle that 
+can be seen as flickers under the skin—are often signs 
+of neurogenic diseases. They result from involuntary 
+but synchronous contractions of all muscle fibers in a 
+motor unit. Fibrillations—spontaneous contractions 
+within single muscle fibers—can also be signs of ongo­
+ing denervation of muscle. Fibrillations are not vis­
+ible but can be recorded with an EMG. The electrical 
+record of a fibrillation is a low-amplitude potential that 
+reflects electrical activity in a single muscle cell. Elec­
+trophysiological studies suggest that fasciculations 
+arise in the motor nerve terminal.
+In diagnosing motor neuron disorders, clinicians 
+have historically distinguished between so-called lower 
+motor neurons and premotor neurons. Lower motor 
+neurons are motor neurons of the spinal cord and brain 
+stem that directly innervate skeletal muscles. Premotor 
+neurons, also known as “upper” motor neurons, origi­
+nate in the motor cortex and issue commands for move­
+ments to the lower motor neurons through their axons 
+in the corticospinal (pyramidal) tract.
+Diseases of upper motor neurons can be distin­
+guished from those affecting lower motor neurons by 
+distinct sets of symptoms. Disorders of lower motor 
+neurons cause atrophy, fasciculations, decreased mus­
+cle tone, and loss of tendon reflexes, whereas disorders 
+of upper motor neurons and their axons result in spas­
+ticity, overactive tendon reflexes, and abnormal plan­
+tar extensor reflex (the Babinski sign).
+The primary symptom of disorders of the neuro­
+muscular junction is weakness; in some neuromuscu­
+lar junction diseases, this weakness is quite variable 
+even over the course of a single day.
+A Variety of Diseases Target Motor Neurons 
+and Peripheral Nerves
+Motor Neuron Diseases Do Not Affect Sensory 
+Neurons (Amyotrophic Lateral Sclerosis)
+The best-known disorder of motor neurons is amyo­
+trophic lateral sclerosis (ALS; Lou Gehrig disease). 
+“Amyotrophy” is another term for neurogenic atro­
+phy of muscle; “lateral sclerosis” refers to the hardness 
+felt when the pathologist examines the spinal cord at 
+autopsy. This hardness results from the proliferation 
+of astrocytes and scarring of the lateral columns of the 
+spinal cord due to degeneration of the corticospinal 
+tracts.
+The symptoms of ALS usually start with painless 
+weakness in a single arm or leg. Typically, the patient, 
+often a man in his 40s or 50s, discovers that he has 
+trouble in executing fine movements of the hands—
+typing, playing the piano, playing baseball, fingering 
+coins, or working with tools. This focal weakness then 
+spreads over 3 or 4 years to involve all four limbs, as 
+well as the muscles of chewing, speaking, swallowing, 
+and breathing.
+Most cases of ALS involve both the upper and the 
+lower motor neurons. Some motor neurons are spared, 
+notably those supplying ocular muscles and those 
+involved in voluntary control of bladder sphincters. The 
+typical weakness of the hand is associated with wasting 
+of the small muscles of the hands and feet and fascicu­
+lations of the muscles of the forearm and upper arm. 
+These signs of lower motor neuron disease are often 
+associated with hyperreflexia, an over-responsiveness 
+in tendon reflexes characteristic of corticospinal upper 
+motor neuron disease. The cause of most cases (90%) of 
+ALS is not known; the disease is progressive and ulti­
+mately affects the muscles of respiration. There is no 
+effective treatment for this fatal condition.
+About 10% of cases are inherited in a dominant 
+manner (Table 57–2). In North America, greater than 
+25% of inherited cases arise from mutations in the gene 
+C9orf72. The offending genetic defect is an expansion 
+in an intronic hexanucleotide repeat, from 30 or fewer in 
+normal individuals to hundreds or even thousands 
+in affected individuals. Besides giving rise to conven­
+tional ALS, mutations in C9orf72 can also cause fronto­
+temporal dementia. The toxicity of the mutant C9orf72 
+protein probably reflects both a reduction in total 
+activity of the mutant protein and toxic effects of the 
+intronic expansion. For example, the expanded intronic 
+segments produce intranuclear deposits of RNA that 
+likely sequester and inactivate important nuclear pro­
+teins. In addition, the expanded RNA is translated to 

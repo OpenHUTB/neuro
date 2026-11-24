@@ -1,0 +1,5 @@
+{"schema_version":"1.0","unit_id":"ch00_g004","agent":"grammar","status":"ok",
+ "patches":[],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"本小节为术语表条目（英文词条 && 中文译名 \\\\），无成句正文，8 类语法/标点错误均未发现，故未出 patch。以下为备注，不作改动：(1) line 273 英文 agoutirelated peptide 缺连字符，应为 agouti-related peptide，该行不在本单元行范围 [274,366] 内，仅记录；(2) line 304 Alexander Luria 译“卢力亚”，通行译名为“鲁利亚”，但 chap52 line 829 亦作“卢力亚”，属全书统一译名问题，交术语 agent 裁定；(3) line 342 Å 译“埃米”，标准译名为“埃”，chap08 多处以“埃米”表示 Å，为既有系统性用法；(4) line 319 all-or-none 译“全有或全无”，神经生理学通行译名为“全或无”，但全书（chap03/09/10/12/13/15 等）一致使用“全有或全无”，属体例既定选择；(5) line 345 Åke Vallbo 译“亚克$\u00b7$威尔波”，Åke 通行译“奥克”，把握不足未改；(6) line 349、352、356、362 行 & 与 \\\\ 前空格数与相邻条目不一致，属排版空白，非语法问题。"}

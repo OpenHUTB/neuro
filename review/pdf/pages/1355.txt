@@ -1,0 +1,112 @@
+1310    Part VIII / Learning, Memory, and Cognition
+Suggested Reading
+Baddeley AD. 1986. Working Memory. Oxford: Oxford Univ. 
+Press.
+Eichenbaum H. 2017. Prefrontal-hippocampal interactions in 
+episodic memory. Nat Rev Neurosci 18:547–558.
+Eichenbaum H, Cohen NJ. 2001. From Conditioning to Con­
+scious Recollection: Memory Systems of the Brain. Oxford: 
+Oxford Univ. Press.
+Kamin LJ. 1969. Predictability, surprise, attention, and 
+conditioning. In: BA Campbell, RM Church (eds). Pun­
+ishment and Aversive Behavior, pp. 279–296. New York: 
+Appleton–Century–Crofts.
+Kumaran D, Hassabis D, McClelland JL. 2016. What learn­
+ing systems do intelligent agents need? Complemen­
+tary learning systems theory updated. Trends Cog Sci 
+20:512–534.
+Milner B, Squire LR, Kandel ER. 1998. Cognitive neurosci­
+ence and the study of memory. Neuron 20:445–468.
+Schacter DL, Benoit RG, Szpunar KK. 2017. Episodic future 
+thinking: mechanisms and functions. Curr Opin Behav 
+Sci 17:41–50.
+Shohamy D, Turk-Browne NB. 2013. Mechanisms for wide­
+spread hippocampal involvement in cognition. J Exp 
+Psychol Gen 142:1159–1170.
+Tulving E. 1983. Elements of Episodic Memory. Oxford: Oxford 
+Univ. Press.
+Yonelinas AP, Ranganath C, Ekstrom A, Wiltgen B. 2019. A 
+contextual binding theory of episodic memory: systems 
+consolidation reconsidered. Nat Rev Neurosci 20:364–375.
+References
+Adcock RA, Thangavel A, Whitfield-Gabrieli S, Knutson B, 
+Gabrieli JD. 2006. Reward motivated learning: mesolimbic 
+activation precedes memory formation. Neuron 50:507–517.
+Bartlett FC. 1932. Remembering: A Study in Experimental and 
+Social Psychology. Cambridge: Cambridge Univ. Press.
+Blakemore C. 1977. Mechanics of the Mind. Cambridge: 
+Cambridge Univ. Press.
+Brewer JB, Zhao Z, Desmond JE, et al. 1998. Making memo­
+ries: brain activity that predicts how well visual experi­
+ence will be remembered. Science 281:1185–1187.
+Brown TI, Carr VA, LaRocque KF, et al. 2016. Prospective rep­
+resentation of navigational goals in the human hippocam­
+pus. Science 352:1323–1326.
+Corkin S. 2002. What’s new with the amnesic patient H.M.? 
+Nat Rev Neurosci 3:153–160.
+Corkin S, Amaral DG, González RG, et al. 1997. H.M.’s 
+medial temporal lobe lesion: findings from magnetic reso­
+nance imaging. J Neurosci 17:3964–3979.
+Craik FIM, Lockhart RS. 1972. Levels of processing: a frame­
+work for memory research. J Verb Learn Verb Behav 
+11:671–684.
+Duncan K, Doll BB, Daw ND, Shohamy D. 2018. More than 
+the sum of its parts: a role for the hippocampus in con­
+figural reinforcement learning. Neuron 98:646–657.
+Eichenbaum H, Cohen NJ. 2014. Can we reconcile the declar­
+ative memory and spatial navigation views on hippocam­
+pal function? Neuron 83:764–770.
+Eldridge LL, Knowlton BJ, Furmanski CS, et al. 2000. Remem­
+bering episodes: a selective role for the hippocampus dur­
+ing retrieval. Nat Neurosci 3:1149–1152.
+Hebb DO. 1966. A Textbook of Psychology. Philadelphia: Saunders.
+Luria AR. 1968. The Mind of a Mnemonist. New York: Basic 
+Books.
+Naya Y, Yoshida M, Miyashita Y. 2001. Backward spreading 
+of memory-related signal in the primate temporal cortex. 
+Science 291:661–664.
+Nyberg L, Habib R, McIntosh AR, Tulving E. 2000. Reacti­
+vation of encoding-related brain activity during memory 
+retrieval. Proc Natl Acad Sci U S A 97:11120–11124.
+Pavlov IP. 1927. Conditioned Reflexes: Investigation of the 
+Physiological Activity of the Cerebral Cortex. GV Anrep 
+(transl). London: Oxford Univ. Press.
+Penfield W. 1958. Functional localization in temporal and deep 
+sylvian areas. Res Publ Assoc Res Nerv Ment Dis 36:210–226.
+Petrides M. 1994. Frontal lobes and behavior. Curr Opin 
+Neurobiol 4:207–211.
+Poldrack RA, Clark J, Pare-Blagoev EJ, et al. 2001. Interactive 
+memory systems in the human brain. Nature 414:546–550.
+Rainer G, Asaad WF, Miller EK. 1998. Memory fields of neu­
+rons in the primate prefrontal cortex. Proc Natl Acad Sci 
+U S A 95:15008–15013.
+Rescorla RA. 1968. Probability of shock in the presence 
+and absence of CS in fear conditioning. J Comp Physiol 
+Psychol 66:1–5.
+Rescorla RA. 1988. Behavioral studies of Pavlovian condi­
+tioning. Annu Rev Neurosci 11:329–352.
+Schacter DL. 2001. The Seven Sins of Memory: How the Mind 
+Forgets and Remembers. Boston and New York: Houghton 
+Mifflin.
+Schacter DL, Addis DR. 2007. The cognitive neuroscience of 
+constructive memory: remembering the past and imagin­
+ing the future. Philos Trans Roy Soc B 362:773–786.
+Schacter DL, Addis DR, Buckner RL. 2007. Remembering the 
+past to imagine the future: the prospective brain. Nat Rev 
+Neurosci 8:657–661.
+Schacter DL, Guerin SA, St. Jacques PL. 2011. Memory distor­
+tion: an adaptive perspective. Trends Cog Sci 15:467–474.
+Sestieri C, Shulman GL, Corbetta M. 2017. The contribution 
+of the human posterior parietal cortex to episodic mem­
+ory. Nat Rev Neurosci 18:183–192.
+Shohamy D, Adcock RA. 2010. Dopamine and adaptive 
+memory. Trends Cog Sci 14:464–472.
+Skinner BF. 1938. The Behavior of Organisms: An Experimental 
+Analysis. New York: Appleton–Century–Crofts.
+Squire LR. 1987. Memory and Brain. New York: Oxford Univ. 
+Press.
+Thorndike EL. 1911. Animal Intelligence: Experimental Studies. 
+New York: Macmillan.
+Tomita H, Ohbayashi M, Nakahara K, et al. 1999. Top-down 
+signal from prefrontal cortex in executive control of mem­
+ory retrieval. Nature 401:699–703.

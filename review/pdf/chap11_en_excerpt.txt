@@ -1,0 +1,189 @@
+11
+Overview of Synaptic Transmission
+neuron. Whereas the Purkinje cell of the cerebellum 
+receives up to 100,000 synaptic inputs, the neighboring 
+granule neurons, the most numerous class of neurons 
+in the brain, receive only around four excitatory inputs. 
+Although many of the synaptic connections in the central 
+and peripheral nervous systems are highly specialized, 
+all neurons make use of one of the two basic forms of 
+synaptic transmission: electrical or chemical. Moreover, 
+the strength of both forms of synaptic transmission is 
+not fixed, but can be enhanced or diminished by neu­
+ronal activity. This synaptic plasticity is crucial for mem­
+ory and for other higher brain functions.
+Electrical synapses are employed primarily to send 
+rapid and stereotyped depolarizing signals. In contrast, 
+chemical synapses are capable of more variable signaling 
+and thus can produce more complex interactions. They 
+can produce either excitatory or inhibitory actions in post­
+synaptic cells and initiate changes in the postsynaptic cell 
+that last from milliseconds to hours. Chemical synapses 
+also serve to amplify neuronal signals, so even a small 
+presynaptic nerve terminal can alter the response of large 
+postsynaptic cells. Because chemical synaptic transmis­
+sion is so central to understanding brain and behavior, it 
+is examined in detail in the next four chapters.
+Synapses Are Predominantly Electrical or 
+Chemical
+The term synapse was introduced at the beginning 
+of the 20th century by Charles Sherrington to describe 
+the specialized zone of contact at which one neuron 
+communicates with another. This site had first been 
+Synapses Are Predominantly Electrical or Chemical
+Electrical Synapses Provide Rapid Signal Transmission
+Cells at an Electrical Synapse Are Connected by 
+Gap-Junction Channels
+Electrical Transmission Allows Rapid and Synchronous 
+Firing of Interconnected Cells
+Gap Junctions Have a Role in Glial Function and Disease
+Chemical Synapses Can Amplify Signals
+The Action of a Neurotransmitter Depends on the 
+Properties of the Postsynaptic Receptor
+Activation of Postsynaptic Receptors Gates Ion Channels 
+Either Directly or Indirectly
+Electrical and Chemical Synapses Can Coexist and Interact
+Highlights
+W
+hat gives nerve cells their special ability to 
+communicate with one another rapidly and 
+with such great precision? We have already 
+seen how signals are propagated within a neuron, from 
+its dendrites and cell body to its axonal terminals. With 
+this chapter, we begin to consider the signaling between 
+neurons through the process of synaptic transmission. 
+Synaptic transmission is fundamental to the neural 
+functions we consider in this book, such as perception, 
+voluntary movement, and learning.
+Neurons communicate with one another at a spe­
+cialized site called a synapse. The average neuron forms 
+several thousand synaptic connections and receives 
+a similar number of inputs. However, this number 
+can vary widely depending on the particular type of 
+
+242    Part III / Synaptic Transmission
+described histologically at the level of light microscopy 
+by Ramón y Cajal in the late 19th century.
+All synapses were initially thought to operate by 
+means of electrical transmission. In the 1920s, however, 
+Otto Loewi discovered that a chemical compound, 
+most likely acetylcholine (ACh), conveys signals from 
+the vagus nerve to slow the beating heart. Loewi’s dis­
+covery provoked considerable debate in the 1930s over 
+whether chemical signaling existed at the fast synapses 
+between motor nerve and skeletal muscle as well as 
+synapses in the brain.
+Two schools of thought emerged, one physiologi­
+cal and the other pharmacological. Each championed a 
+single mechanism for all synaptic transmission. Led by 
+John Eccles (Sherrington’s student), the physiologists 
+argued that synaptic transmission is electrical, that the 
+action potential in the presynaptic neuron generates a 
+current that flows passively into the postsynaptic cell. 
+The pharmacologists, led by Henry Dale, argued that 
+transmission is chemical, that the action potential in 
+the presynaptic neuron leads to the release of a chemi­
+cal substance that in turn initiates current in the post­
+synaptic cell. When physiological and ultrastructural 
+techniques improved in the 1950s and 1960s, it became 
+clear that both forms of transmission exist. While most 
+neurons initiate electrical signaling with a chemical 
+transmitter, many others produce an electrical signal 
+directly in the postsynaptic cell.
+Once the fine structure of synapses was made vis­
+ible with the electron microscope, chemical and electri­
+cal synapses were found to have different structures. 
+At chemical synapses, the presynaptic and postsynap­
+tic neurons are completely separated by a small space, 
+the synaptic cleft; there is no continuity between the 
+cytoplasm of one cell and the next. In contrast, at elec­
+trical synapses, the pre- and postsynaptic cells commu­
+nicate through special channels that directly connect 
+the cytoplasm of the two cells.
+Table 11–1  Distinguishing Properties of Electrical and Chemical Synapses
+Type of 
+synapse
+Distance 
+between pre- and 
+postsynaptic cell 
+membranes
+Cytoplasmic 
+continuity 
+between pre- and 
+postsynaptic cells
+Ultrastructural 
+components
+Agent of 
+transmission
+Synaptic 
+delay
+Direction of 
+transmission
+Electrical
+4 nm
+Yes
+Gap-junction 
+channels
+Ion current
+Virtually 
+absent
+Usually 
+bidirectional
+Chemical
+20–40 nm
+No
+Presynaptic ves­
+icles and active 
+zones; postsyn­
+aptic receptors
+Chemical 
+transmitter
+Significant: at 
+least 0.3 ms, 
+usually 1–5 ms 
+or longer
+Unidirectional
+The main functional properties of the two types of 
+synapses are summarized in Table 11–1. The most impor­
+tant difference can be observed by injecting a positive 
+current into the presynaptic cell to elicit a depolarization. 
+At both types of synapses, outward current across the 
+presynaptic cell membrane deposits positive charge on 
+the inside of its membrane, thereby depolarizing the cell 
+(Chapter 9). At electrical synapses, some of the current 
+will enter the postsynaptic cell through the gap-junction 
+channels, depositing a positive charge on the inside of 
+the membrane and depolarizing it. The current leaves the 
+postsynaptic cell across the membrane through resting 
+channels (Figure 11–1A). If the depolarization exceeds 
+threshold, voltage-gated ion channels in the postsynaptic 
+cell open and generate an action potential. By contrast, at 
+chemical synapses, there is no direct low-resistance path­
+way between the pre- and postsynaptic cells. Instead, the 
+action potential in the presynaptic neuron initiates the 
+release of a chemical transmitter, which diffuses across 
+the synaptic cleft and binds with receptors on the mem­
+brane of the postsynaptic cell (Figure 11–1B).
+Electrical Synapses Provide Rapid Signal 
+Transmission
+During excitatory synaptic transmission at an electrical 
+synapse, voltage-gated ion channels in the presynaptic 
+cell generate the current that depolarizes the postsyn­
+aptic cell. Thus, these channels not only depolarize 
+the presynaptic cell above the threshold for an action 
+potential but also generate sufficient ionic current to 
+produce a change in potential in the postsynaptic cell. 
+To generate such a large current, the presynaptic ter­
+minal must be big enough for its membrane to contain 
+many ion channels. At the same time, the postsynaptic 
+cell must be relatively small. This is because a small 
+cell has a higher input resistance (Rin) than a large cell 
+
+Chapter 11 / Overview of Synaptic Transmission    243
+Figure 11–1  Functional properties of electrical and chemical 
+synapses.
+A. At an electrical synapse, some current injected into the 
+presynaptic cell escapes through resting (nongated) ion channels 
+in the cell membrane. However, some current also enters the 
+postsynaptic cell through gap-junction channels that connect the 
+cytoplasm of the pre- and postsynaptic cells and th

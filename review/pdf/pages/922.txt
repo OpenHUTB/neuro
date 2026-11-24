@@ -1,0 +1,98 @@
+Chapter 35 / The Control of Gaze    877
+Figure 35–14  Directing the fovea to an object when 
+the head is moving requires coordinated head and eye 
+movements.
+A. For a small gaze shift, the eye and head move in sequence. 
+The eye begins to move 300 ms after the target appears. Near 
+the end of the eye movement, the head begins to move as 
+well. The eye then rotates back to the center of the orbit to 
+compensate for the head movement. The gaze record is the 
+sum of eye and head movements. (Abbreviations: L, left; 
+R, right.) (Reproduced, with permission, from Zee 1977.)
+B. For a large gaze shift, the eye and head move in the same 
+direction simultaneously. Near the end of the gaze shift, the 
+vestibulo-ocular reflex returns, the eye begins to compensate 
+for head movement as in part A, and gaze becomes still. 
+(Reproduced, with permission, from Laurutis and Robinson 
+1986.)
+if the superior colliculus responds to a parietal signal 
+that generates attention to the stimulus without the 
+frontal-nigral control that normally prevents saccades 
+in response to parietal signals.
+The Control of Saccades Can Be Modified 
+by Experience
+Quantitative study of the neural control of movement is 
+possible because the discharge rate of a motor neuron has 
+a predictable effect on a movement. For example, a cer­
+tain frequency of firing in the abducens motor neuron has 
+a predictable effect on eye position and velocity.
+This relationship can change if disease dam­
+ages an oculomotor nerve or causes an eye muscle to 
+become weak, although the brain can compensate to 
+some degree for such changes. Guntram Kommerell 
+described a case that dramatically illustrates this point. 
+A diabetic patient had an acute partial abducens nerve 
+lesion affecting one eye and a retinal hemorrhage in the 
+other. Because of the poor vision in the eye with a nor­
+mal abducens nerve, he ordinarily used the eye with 
+the newly weakened lateral rectus muscle. After a few 
+days, the eye recovered the ability to make fairly accu­
+rate eye movements. When the weak eye was patched 
+and the subject attempted to make a saccade with the 
+visually poor eye, the saccade overshot the target. This 
+implies that in order to compensate for the weakness 
+of the visually normal eye the brain increased the neu­
+ral signal to both eyes, resulting in too large a signal to 
+the eye with normal motor input. This change in the 
+motor response depends on the fastigial nucleus and 
+vermis of the cerebellum (Figure 35–9A) and results 
+from the visual system signaling that the preceding 
+eye movement was inaccurate.
+Some Rapid Gaze Shifts Require Coordinated 
+Head and Eye Movements
+So far, we have described how the eyes are moved 
+when the head is still. When we look around, however, 
+our head is moving as well. Head and eye movements 
+must be coordinated to direct the fovea to a target.
+Because the head has a much greater inertia than 
+the eyes, a small shift in gaze drives the fovea to its 
+target before the head begins to move. A small gaze 
+shift usually consists of a saccade followed by a small 
+head movement during which the vestibulo-ocular 
+reflex moves the eyes back to the center of the orbit in 
+the new head position (Figure 35–14). For larger gaze 
+shifts, the eyes and the head move simultaneously in 
+the same direction. Because the vestibulo-ocular reflex 
+ordinarily moves the eyes in the direction opposite that 
+of the head, the reflex must be temporarily suppressed.
+20°
+20°
+L
+A  Small gaze shift
+B  Large gaze shift
+R
+L
+R
+Eye
+0°
+20°
+20°
+Head
+0°
+20°
+20°
+Gaze
+Target
+0°
+–40°
+40°
+0
+0.5
+Time (s)
+0°
+205°
+Eye
+Head
+Gaze
+163°
+420°/s

@@ -1,0 +1,102 @@
+992    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+which the nerve exits. The abducens nucleus (N. VI), 
+which innervates the lateral rectus muscle, is located 
+at the midpontine level. The hypoglossal nucleus 
+(N. XII) in the medulla consists of several columns of 
+neurons, each of which innervates a single muscle of 
+the tongue.
+The Organization of the Brain Stem Differs From 
+the Spinal Cord in Three Important Ways
+One major difference between the organization of the 
+brain stem and that of the spinal cord is that many 
+long ascending and descending sensory tracts that run 
+along the outside of the spinal cord are incorporated 
+within the interior of the brain stem. Thus, the ascend­
+ing sensory tracts (the medial lemniscus and spinotha­
+lamic tract) run through the reticular formation of the 
+brain stem, as do the auditory, vestibular, and visceral 
+sensory pathways.
+A second major difference is that in the brain stem, 
+the cerebellum and its associated pathways form addi­
+tional structures that are superimposed on the basic 
+plan of the spinal cord. Fibers of the cerebellar tracts 
+and nuclei are bundled with those of the pyramidal 
+and extrapyramidal motor systems to form a large 
+ventral portion of the brain stem. Thus, from the mid­
+brain to the medulla, the brain stem is divided into 
+a dorsal portion, the tegmentum, which follows the 
+basic segmental plan of the spinal cord, and a ventral 
+portion, which contains the structures associated with 
+the cerebellum and the descending motor pathways. 
+At the level of the midbrain, the ventral (motor) por­
+tion includes the cerebral peduncles, substantia nigra, 
+and red nuclei. The base of the pons includes the 
+pontine nuclei, corticospinal tract, and middle cer­
+ebellar peduncle. In the medulla, the ventral motor 
+structures include the pyramidal tracts and inferior 
+olivary nuclei.
+A third major difference is that, although the hind­
+brain is segmented into rhombomeres during develop­
+ment, there is no clear repeating pattern in the adult 
+brain. In contrast, the spinal cord is not segmented 
+during development, but the final pattern consists of 
+repeating segments. The prominent ladder-like arrays 
+of ventral root axons and dorsal root ganglia suggest 
+that segmentation is imposed by a polarizing effect 
+of the adjacent body segments, or somites into which 
+they migrate—in each somite, the rostral part attracts 
+axonal growth cones and neural crest cells, whereas the 
+caudal part is repulsive. In the head, such patterning is 
+lacking as the cranial mesoderm is not segmented into 
+somites but rather develops under the influence of the 
+rhombomeres.
+Neuronal Ensembles in the Brain Stem 
+Reticular Formation Coordinate Reflexes and 
+Simple Behaviors Necessary for Homeostasis 
+and Survival
+In the 19th century, Charles Darwin pointed out in his 
+book The Expression of the Emotions in Man and Animals 
+that the muscles of facial expression are activated in 
+similar patterns in all mammals during similar emo­
+tional situations (fear, anger, disgust, happiness). He 
+hypothesized that the patterns of facial expression 
+must be deeply embedded in the organization of the 
+brain stem. We now recognize that a wide range of 
+reflexes and simple, repetitive, coordinated behaviors, 
+such as facial emotional expression, breathing, and eat­
+ing, are controlled by neurons in the brain stem reticu­
+lar formation called pattern generators, which produce 
+stereotyped innate responses. Impairment of cranial 
+nerve reflexes and motor patterns in patients with neu­
+rological disease can indicate the precise site of brain 
+stem damage.
+Cranial Nerve Reflexes Involve Mono- and 
+Polysynaptic Brain Stem Relays
+The responses of the pupils to light (pupillary light 
+reflexes) are determined by the balance between sym­
+pathetic tone in the pupillodilator muscles and para­
+sympathetic tone in the pupilloconstrictor muscles of 
+the iris. Sympathetic tone is maintained by postgangli­
+onic neurons in the superior cervical ganglion, which 
+in turn are innervated by preganglionic neurons in the 
+first and second thoracic spinal segments. Parasympa­
+thetic tone is supplied by postganglionic ciliary gan­
+glion cells under the control of preganglionic neurons 
+in the Edinger-Westphal nucleus and adjacent areas of 
+the midbrain.
+Light impinging on the retina activates a special 
+class of retinal ganglion cells that act as brightness 
+detectors. These cells receive inputs from photopig­
+ment-containing rod and cone cells, but they also have 
+their own photopigment, melanopsin, which allows 
+them to respond to light even when the rods and cones 
+have degenerated. These cells send their axons through 
+the optic nerve, chiasm, and tract to the olivary pretec­
+tal nucleus, where they terminate on neurons whose 
+axons project to preganglionic neurons in the Edinger-
+Westphal nucleus (Figure 40–7). Thus, injury to the 
+dorsal midbrain in the region of the posterior commis­
+sure can prevent pupillary light responses (midposi­
+tion, fixed pupils), whereas injury to the oculomotor 
+nerve eliminates parasympathetic tone to that pupil 
+(fixed and dilated pupil). The melanopsin-containing 

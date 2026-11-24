@@ -1,0 +1,80 @@
+1192    Part VII / Development and the Emergence of Behavior
+Figure 48–9  Nerve and muscle cells express synaptic 
+components, but synaptic organization requires cell inter­
+actions. Acetylcholine receptors (AChR) are synthesized by 
+muscle cells cultured without neurons. Many receptors are 
+diffusely distributed, but some form high-density aggregates 
+similar to those found in the postsynaptic membrane of the 
+neuromuscular junction. When neurons first contact muscle, 
+they do not restrict themselves to the receptor-rich aggregates. 
+Instead, new receptor aggregates form at sites of neurite-
+muscle contact, and many of the preexisting clusters disperse. 
+Similarly, motor axons contain synaptic vesicles that cluster at 
+sites of neurite contact with muscle cells. (Adapted, with per­
+mission, from Anderson and Cohen 1977; Lupa, Gordon, and 
+Hall 1990.)
+Myocyte
+Motor 
+neuron
+AChR
+cluster
+packed in synaptic areas than in extrasynaptic areas of 
+the cell. Damaged peripheral axons regenerate readily 
+(unlike those in the central nervous system) and form 
+new neuromuscular junctions that look and perform 
+much like the original ones.
+A century ago, Fernando Tello-Muñóz, a student of 
+Santiago Ramón y Cajal, noted that the new junctions 
+form at preexisting synaptic sites on the denervated 
+muscle fibers even though the postsynaptic speciali­
+zations occupy only 0.1% of the muscle fiber surface 
+(Figure 48–10A). Later, electron microscopy showed 
+that specialization in the axon occurs only in the termi­
+nals that contact the muscle. For example, active zones 
+form directly opposite the mouths of the postsynaptic 
+junctional folds. This striking example of subcellular 
+specificity implies that motor axons recognize signals 
+associated with the postsynaptic apparatus.
+When regenerating axons reach a muscle fiber, 
+they encounter the basal lamina of the synaptic cleft. 
+To explore the significance of this association, muscles 
+were damaged in vivo in a way that killed the mus­
+cle fibers but left their basal lamina intact. The necrotic 
+fibers were phagocytized, leaving behind basal lamina 
+sheaths on which synaptic sites were readily recogniz­
+able. At the same time that the muscle was damaged, 
+the nerve was cut and allowed to regenerate. Under 
+these conditions, motor axons reinnervated the empty 
+basal lamina sheaths, contacting synaptic sites as pre­
+cisely as they would have if muscle fibers were present. 
+Moreover, nerve terminals developed at these sites and 
+active zones even formed opposite struts of basal lam­
+ina that once lined junctional folds. These observations 
+implied that components of the basal lamina organize 
+presynaptic specialization (Figure 48–10B).
+Several such molecular organizers have now been 
+identified. Among the best studied are isoforms of the 
+protein laminin. Laminins are major components of all 
+basal laminae and promote axon outgrowth in many 
+neuronal types. They are heterotrimers of α, β, and γ 
+chains, comprising a family of five α, four β, and three γ 
+chains (Chapter 47). Muscle fibers synthesize multiple 
+laminin isoforms and incorporate them into the basal 
+lamina. Laminin-211, a heterotrimer containing the 
+α2, β1, and γ1 chains, is the major laminin in the basal 
+lamina, and its absence leads to severe muscular dys­
+trophy. In the synaptic cleft, however, isoforms bearing 
+the β2 chain predominate (Figure 48–11A), and nerve 
+terminals fail to differentiate fully in mutant mice that 
+lack the β2 laminin (Figure 48–11B). The β2 laminins 
+appear to act by binding to voltage-sensitive calcium 
+channels that reside in the axon terminal membrane, 
+where they couple activity to transmitter release. 
+Laminins act on the extracellular domain of the chan­
+nels, whereas the intracellular segment recruits or 
+stabilizes other components of the release apparatus.
+The finding that presynaptic differentiation is 
+only partially compromised in the absence of laminins 
+indicated that additional muscle-derived organizers 
+of axonal specialization must exist. Several have now 
+been identified, including members of the fibroblast 

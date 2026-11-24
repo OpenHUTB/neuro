@@ -1,0 +1,105 @@
+1350    Part VIII / Learning, Memory, Language and Cognition
+that relief of Mg2+ block of the NMDA receptor-channel 
+requires a large depolarization, which is achieved only 
+when the postsynaptic cell receives input from a large 
+number of presynaptic cells.
+Second, LTP at synapses with NMDA receptor-
+channels is associative. A weak presynaptic input normally 
+does not produce enough postsynaptic depolarization 
+to induce LTP. However, if the weak input is paired 
+with a strong input that produces a suprathreshold 
+depolarization, the resulting large depolarization will 
+propagate to the synapses with weak input, leading to 
+relief of the Mg2+ blockade of the NMDA receptors and 
+induction of LTP at those synapses.
+Third, NMDA receptor-dependent LTP is synapse 
+specific. If a particular synapse is not activated during 
+a period of strong synaptic stimulation, the NMDA 
+receptors at that site will not be able to bind glutamate 
+and thus will not be activated despite the strong post­
+synaptic depolarization. As a result, that synapse will 
+not undergo LTP.
+Each of these three properties—cooperativity, 
+associativity, and synapse specificity—underlies a key 
+requirement of memory storage. Cooperativity ensures 
+that only events of a high degree of significance, those 
+that activate sufficient inputs, will result in memory 
+storage. Associativity, like associative Pavlovian con­
+ditioning, allows an event (or conditioned stimulus) 
+that has little significance in and of itself to be endowed 
+with a higher degree of meaning if that event occurs 
+just before or simultaneously with another more signif­
+icant event (an unconditioned stimulus). In a network 
+with strong recurrent connections, such as CA3, asso­
+ciative LTP enables a pattern of activity in one group of 
+cells to become linked to a distinct pattern of activity in 
+a separate, but partially overlapping, group of synapti­
+cally coupled cells. Such linkages of cell assemblies are 
+thought to enable related events to become associated 
+with one another and to be important for storing and 
+recalling large varieties of experiences, as occurs with 
+explicit memory. Finally, synapse specificity ensures 
+that inputs that convey information not related to a par­
+ticular event will not be strengthened. Synapse speci­
+ficity is critical when large amounts of information 
+must be stored in one network, because much more 
+information can be stored in a cell through functional 
+alterations at individual synapses than through blanket 
+changes in a property of the cell, such as its excitability.
+Spatial Memory Depends on Long-Term 
+Potentiation
+Long-term potentiation is an experimentally induced 
+change in synaptic strength produced by strong direct 
+stimulation of neural pathways. Does this or a related 
+form of synaptic plasticity occur physiologically dur­
+ing explicit memory storage? If so, how important is it 
+for explicit memory storage in the hippocampus?
+To date, a large number of experimental approaches 
+have shown that inhibiting LTP interferes with spatial 
+memory. In one approach, a mouse is placed in a pool 
+filled with an opaque fluid (the Morris water maze); 
+to escape from the liquid, the mouse must swim to 
+find a platform submerged in the fluid and completely 
+hidden from view. The animal is released at random 
+locations around the pool and initially encounters the 
+platform by chance. However, in subsequent trials, the 
+mouse quickly learns to locate the platform and then 
+remembers its position based on spatial information—
+distal markings on the walls of the room in which the 
+pool is located. This task requires the hippocampus. In 
+a nonspatial, or cued, version of this test, the platform 
+is raised above the water surface or marked with a flag 
+so that it is visible, permitting the mouse to navigate 
+directly to it using brain pathways that do not require 
+the hippocampus.
+When NMDA receptors are blocked by a pharma­
+cological antagonist injected into the hippocampus 
+immediately before an animal is trained to navigate 
+the Morris water maze, the animal cannot remem­
+ber the location of the hidden platform using spatial 
+information but can find it in the version of the task 
+with the visible marker. These experiments thus sug­
+gest that some mechanism involving NMDA receptors 
+in the hippocampus, perhaps LTP, is involved in spa­
+tial learning. However, if the NMDA receptor blocker 
+is injected into the hippocampus after an animal has 
+learned a spatial memory task, it does not inhibit sub­
+sequent memory recall for that task. This is consistent 
+with findings that NMDA receptors are required for 
+the induction, but not the maintenance, of LTP.
+More direct evidence correlating memory forma­
+tion and LTP comes from experiments with mutant 
+mice that have genetic lesions that interfere with LTP. 
+One interesting mutation is produced by the genetic 
+deletion of the NR1 subunit of the NMDA receptor. 
+Neurons lacking this subunit fail to form functional 
+NMDA receptors. Mice with a general deletion of the 
+subunit die soon after birth, indicating the importance 
+of these receptors for neural function. However, it is 
+possible to generate lines of conditional mutant mice 
+in which the NR1 deletion is restricted to CA1 pyrami­
+dal neurons and occurs only 1 or 2 weeks after birth 
+(see Chapter 2, Figure 2–8, for a description of how 
+this mouse line is generated). These mice survive into 
+adulthood and show a loss of LTP in the Schaffer col­
+lateral pathway. Although this disruption is highly 

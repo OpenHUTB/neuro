@@ -1,0 +1,90 @@
+98    Part I / Overall Perspective
+Box 5–1  Optical Neuroimaging
+Optical imaging methods are a rapidly advancing field 
+of technology for large-scale monitoring of neural cir­
+cuit dynamics. Most of these approaches use fluorescent 
+sensors—synthetic dyes or genetically engineered and 
+encoded proteins—that signal changes in neural activity 
+via changes in the magnitude or the wavelength of their 
+emitted light following excitation. Various florescence 
+imaging approaches have been developed, depending 
+on the source of fluorescence excitation, including single-
+photon, multiphoton, and super-resolution fluorescent 
+microscopic imaging.
+The most commonly used fluorescence indicators 
+signal changes in intracellular calcium levels as a proxy 
+for the electrical activity of neurons. While the temporal 
+resolution of fluorescence calcium imaging is generally 
+lower than that of electrophysiology, fluorescent imag­
+ing with genetically encoded calcium indicators enables 
+simultaneous monitoring of many thousands of indi­
+vidually identified neurons in the behaving animal over 
+several days to weeks and months.
+In addition to calcium imaging, synthetic and 
+genetically encoded fluorescent indicators of electri­
+cal activity (eg, genetically encoded voltage indicators 
+[GEVIs]), neurotransmitter concentration reporters (eg, 
+glutamate-sensing fluorescent reporter [GluSnFR]), 
+activity states of intracellular signaling molecules, and 
+gene expression provide rapidly expanding and versa­
+tile techniques for monitoring neural activity on multi­
+ple spatial and temporal scales.
+present in a noisy recording. Data analysis often con­
+sists of reducing the dimensionality of a large data set, 
+not simply to make it more compact but to identify the 
+essential components from which it is built.
+Models of neural systems range from detailed 
+simulations of the morphology and electrophysiology 
+of individual neurons to more abstract models of large 
+populations of neurons. Whatever the level of detail, 
+the aim of models is to reveal how the measured fea­
+tures of a neuron or network of neurons contribute to 
+the function of the neuron or neural circuit.
+In addition, at the highest levels of functionality, 
+such as identifying images, playing games, or perform­
+ing tasks at human levels, ideas from machine learning 
+are increasingly impacting neuroscience research.
+In this chapter, we introduce ideas, techniques, 
+and approaches that are used to characterize and inter­
+pret the activity of neural populations and circuits, 
+with examples drawn from a number of areas of brain 
+research. Many of these topics are covered in greater 
+detail later in the book.
+Neural Firing Patterns Provide a Code for 
+Information
+Sensory Information Is Encoded by Neural Activity
+Animals and humans continually accumulate infor­
+mation about the world through their senses, make 
+decisions on the basis of that information, and, when 
+necessary, take action. In order for sensory information 
+to be processed for decision making and action, it must 
+be transformed into electrical signals that produce 
+patterns of neural activity in the brain. Studying such 
+neural representations and their relationship to exter­
+nal sensory cues, known collectively as neural coding, 
+is a major area of neuroscience research. The process 
+through which features of a stimulus are represented 
+by neural activity is called encoding.
+The structure of a neural representation plays an 
+important role in how information is further processed 
+by the nervous system. For example, visual informa­
+tion is initially encoded in the retina by photorecep­
+tor responses to the color and light intensity over a 
+small region of the visual field. This information is 
+then transformed in the brain within the primary vis­
+ual cortex to encode a visual scene on the basis of the 
+edges and shapes that define the scene as well as on 
+where these features are located. Further transforma­
+tions occur in higher-order visual areas that extract 
+complex shapes and further structure from the scene, 
+including the identification of objects and even indi­
+vidual faces. In other brain areas, auditory encoding 
+reflects the frequency spectrum of sounds, and touch 
+is encoded in maps that represent the surface of the 
+body. The sequence of action potentials fired by a 
+neuron in response to a sensory stimulus represents 
+how that stimulus changes over time. Research on 
+neural coding aims to understand both the stimulus 
+features that drive a neuron to respond and the tem­
+poral structure of the response and its relationship to 
+changes in the external world.

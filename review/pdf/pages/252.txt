@@ -1,0 +1,105 @@
+Chapter 9 / Membrane Potential and the Passive Electrical Properties of the Neuron    207
+diameter of the axon, the lower is the axial resistance to 
+the flow of current down the axon because the number 
+of charge carriers (ions) per unit length of the axon is 
+greater. Because more current enters the larger axon, 
+the axon is depolarized more efficiently than a smaller 
+axon. For these reasons, larger axons are recruited at 
+low values of current; axons with smaller diameter are 
+recruited only at relatively greater current strengths.
+The fact that larger axons conduct more rapidly 
+and have a lower current threshold for excitation aids 
+in the interpretation of clinical nerve-stimulation tests. 
+Neurons that convey different types of information 
+(eg, motor versus sensory) often differ in axon diame­
+ter and thus conduction velocity (Chapter 18). In addi­
+tion, a specific disease may preferentially affect certain 
+functional classes of axons. Thus, using conduction 
+velocity as a criterion to determine which classes of 
+axons have defective conduction properties can help 
+one infer the neuronal basis for the neurological deficit.
+Passive Membrane Properties and Axon Diameter 
+Affect the Velocity of Action Potential Propagation
+The passive spread of depolarization during conduc­
+tion of the action potential is not instantaneous. In fact, 
+electrotonic conduction is a rate-limiting factor in the 
+propagation of the action potential. We can understand 
+this limitation by considering a simplified equivalent 
+circuit of two adjacent segments of axon membrane 
+connected by a segment of axoplasm.
+An action potential generated in one segment of 
+membrane supplies depolarizing current to the adja­
+cent membrane, causing it to depolarize gradually 
+toward threshold (Figure 9–12). According to Ohm’s 
+law, the larger the axoplasmic resistance, the smaller 
+is the current between adjacent membrane segments 
+(I = V/R) and thus the longer it takes to change the 
+charge on the membrane capacitance of the adjacent 
+segment.
+Recall that, since ΔV = ΔQ/C, the membrane poten­
+tial changes slowly if the current is small because ΔQ, 
+equal to the magnitude of the current multiplied by 
+time, changes slowly. Similarly, the larger the membrane 
+capacitance, the more charge must be deposited on the 
+membrane to change the potential across the membrane, 
+so the current requires a longer time to produce a given 
+depolarization. Therefore, the time it takes for depolari­
+zation to spread along the axon is determined by both 
+the axial resistance ra and the capacitance per unit length 
+of the axon cm (units F/cm). The rate of passive spread 
+of charge varies inversely with the product racm. If this 
+product is reduced, the rate of passive spread increases 
+and the action potential propagates faster.
+Rapid propagation of the action potential is func­
+tionally important, and two adaptations have evolved to 
+increase it. One is an increase in the diameter of the axon 
+core. Because ra decreases in proportion to the square of 
+axon diameter, whereas cm increases in direct proportion 
+to diameter, the net effect of an increase in diameter is a 
+decrease in racm. This adaptation has been carried to an 
+extreme in the giant axon of the squid, which can reach a 
+diameter of 1 mm. No larger axons have evolved, presum­
+ably because of the competing need to keep neuronal size 
+small so that many cells can be packed into a limited space.
+The second adaptation that increases conduction 
+velocity is the wrapping of a myelin sheath around an 
+axon (Chapter 7). This process is functionally equivalent 
+to increasing the thickness of the axonal membrane by 
+as much as 100-fold. Because the capacitance of a par­
+allel-plate capacitor such as the membrane is inversely 
+proportional to the thickness of the insulation, myeli­
+nation decreases cm and thus racm. Each layer of myelin 
+is extremely thin—only 80 Å. Therefore, myelination 
+results in a proportionately much greater decrease in 
+racm than does the same increase in the diameter of a 
+bare axon core, because the many layers of membrane 
+in the myelin sheath produce a large decrease in cm with 
+a relatively small increase in overall axon diameter. For 
+this reason, conduction in myelinated axons is faster 
+than in nonmyelinated axons of the same diameter.
+In a neuron with a myelinated axon, the action poten­
+tial is triggered at the nonmyelinated initial segment 
+of the axon. The inward current through this region of 
+membrane is available to discharge the capacitance of the 
+myelinated axon ahead. Even though the capacitance of 
+the axon is quite small (because of the myelin insulation), 
+the amount of current down the core of the axon from the 
+trigger zone is not enough to discharge the capacitance 
+along the entire length of the myelinated axon.
+To prevent the action potential from dying out, 
+the myelin sheath is interrupted every 1 to 2 mm by 
+the nodes of Ranvier, bare patches of axon membrane 
+approximately 1 μm in length (Chapter 7). Although the 
+area of membrane at each node is quite small, the nodal 
+membrane is rich in voltage-gated Na+ channels and 
+thus can generate an intense depolarizing inward Na+ 
+current in response to the passive spread of depolariza­
+tion down the axon. These regularly distributed nodes 
+thus periodically boost the amplitude of the action 
+potential, preventing it from decaying with distance.
+The action potential, which spreads quite rapidly 
+along the internodal region because of the low capaci­
+tance of the myelin sheath, slows down as it crosses 
+the high-capacitance region of each bare node. Conse­
+quently, as the action potential moves down the axon, it 
+jumps quickly from node to node (Figure 9–13A). For this 

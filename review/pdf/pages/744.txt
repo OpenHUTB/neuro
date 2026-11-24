@@ -1,0 +1,91 @@
+Chapter 29 / Smell and Taste: The Chemical Senses    699
+Figure 29–15  Tastants recognized by T1R and T2R recep­
+tors. A calcium-sensitive dye was used to test whether T1R 
+and T2R receptors expressed in a tissue culture cell line could 
+detect tastants.
+A. Cells expressing both rat T1R2 and rat T1R3 responded to a 
+number of sweet compounds. (Reproduced, with permission, 
+from Nelson et al. 2001.)
+B. Cells expressing mouse T1R1 and mouse T1R3 responded 
+to numerous l-amino acids (umami taste). Responses were 
+potentiated by inosine monophosphate (IMP). (Reproduced, 
+with permission, from Nelson et al. 2002. Copyright © 2002 
+Springer Nature.)
+C. Cells expressing different T2R receptors responded selec­
+tively to different bitter compounds. Cells expressing mouse 
+T2R5 responded most vigorously to cycloheximide (CYX), 
+whereas cells expressing mouse T2R8 responded preferentially 
+to denatonium (DEN) and 6-n-propyl-2-thiouracil (PROP). (ATR, 
+atropine; CON, control; PTC, phenyl thiocarbamide; SOA, 
+sucrose octaacetate; STR, strychnine.) (Reproduced, with per­
+mission, from Chandrashekar et al. 2000.)
+Cys
+Ala
+Gin
+Ser
+Met
+Asn
+Gly
+Thr
+Arg
+Val
+Asp
+Glu
+Lys
+Pro
+Leu
+Phe
+His
+lle
+D-Ala
+L-AP4
+A  T1R2 + T1R3 recognizes sweet tastants
+B  T1R1 + T1R3 recognizes umami tastants
+Control
+Amino acids
+Amino acids + IMP
+Response
+C  T2R receptors recognize bitter tastants   
+CON
+CYX
+ATR
+DEN
+PTC
+PROP
+STR
+SOA
+T2R-8
+T2R-5
+GA-1
+GA-2
+Sucrose
+Fructose
+AceK
+Dulcin
+Saccharin
+N-me-sac
+Glucose
+Maltose
+Lactose
+Galactose
+Palatinose
+Thaumatin
+Cyclamate
+Aspartame
+Response
+Response
+Response
+the detection of all sweet compounds except for high 
+concentrations of sugars, which may also be detected 
+by T1R3 alone.
+Umami Taste Receptor
+Umami is the name given to the savory taste of mon­
+osodium glutamate, an amino acid widely used as a 
+flavor enhancer. It is believed that the pleasurable 
+sensation associated with umami taste encourages the 
+ingestion of proteins and is thus evolutionarily impor­
+tant for nutrition.
+The receptor for umami taste is a complex of two 
+T1R receptor subunits: T1R1, specific to the umami 
+receptor, and T1R3, present in both sugar and umami 
+receptors (Figure 29–14). In mice, the T1R1/T1R3 

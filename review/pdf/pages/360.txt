@@ -1,0 +1,107 @@
+Chapter 14 / Modulation of Synaptic Transmission and Neuronal Excitability: Second Messengers    315
+the increase in M-type K+ current in response to the 
+prolonged depolarization, which helps repolarize the 
+membrane below threshold. As a result, if the same 
+prolonged stimulus is applied during a slow EPSP 
+(when the M-type K+ channels are closed), the neuron 
+remains depolarized above threshold during the entire 
+stimulus and thus fires a prolonged burst of impulses 
+(Figure 14–8C). As this modulation by ACh illustrates, 
+the M-type K+ channels do more than help set the rest­
+ing potential—they also control excitability.
+Although it has been known for some time that 
+muscarinic receptor actions in autonomic ganglia result 
+in the activation of PLC and the production of DAG 
+and IP3, the precise mechanism by which this signaling 
+cascade produces M-type channel closure remained 
+mysterious. However, it is now clear that M-channel 
+closure upon muscarinic receptor activation is not 
+due to the production of a second messenger. Rather, 
+the M-channels, as well as a number of other types 
+of channels (eg, see Figure 14–10), bind membranous 
+PIP2 as a cofactor for their proper functioning. Thus, 
+muscarinic receptor activation closes M-type channels 
+by activating PLC, and thereby decreasing the levels 
+of PIP2 in the membrane due to hydrolysis by PLC. 
+We shall next discuss the mechanisms by which other 
+signaling cascades are capable of modulating other 
+types of ion channels. We start by describing the sim­
+plest mechanism, the direct gating of ion channels by 
+G proteins, and then consider a more complex mecha­
+nism dependent on protein phosphorylation by PKA.
+G Proteins Can Modulate Ion Channels Directly
+The simplest mechanism for the indirect gating of a 
+channel occurs when transmitter binding to a metabo­
+tropic receptor releases a G protein subunit that 
+directly interacts with the channel to modify its open­
+ing. This mechanism is used to gate two kinds of ion 
+channels: the G protein–gated inward-rectifier K+ chan­
+nels (GIRK1–4; encoded by the KCNJ1–4 genes) and 
+a voltage-dependent Ca2+ channel. With both kinds of 
+channels, it is the G protein’s βγ complex that binds to 
+and regulates channel opening (Figure 14–9A).
+The GIRK channel, like other inward-rectifier 
+channels, passes current more readily in the inward 
+than the outward direction, although in physiologi­
+cal situations, K+ current is always outward. Inward-
+rectifier channels resemble a truncated voltage-gated 
+K+ channel in having two transmembrane regions con­
+nected by a P-region loop that forms the selectivity fil­
+ter in the channel (see Figure 8–11).
+In the 1920s, Otto Loewi described how the release 
+of ACh in response to stimulation of the vagus nerve 
+slows the heart rate (Figure 14–9B). We now know that 
+ACh activates muscarinic receptors to stimulate G pro­
+tein activity, which directly opens the GIRK channel. 
+For many years, this transmitter action was puzzling 
+because it has properties of both ionotropic and metabo­
+tropic receptor actions. The time course of activation of 
+the K+ current following release of ACh is slower (50- to 
+100-ms rise time) than that of ionotropic receptors (rise 
+time <1 ms). However, the rate of GIRK channel activation 
+is much faster than that of second-messenger-mediated 
+actions that depend on protein phosphorylation (which 
+can take many seconds to turn on). Although biochemi­
+cal and electrophysiological studies clearly demon­
+strated that a G protein was required for this action, 
+patch-clamp experiments showed that the G protein did 
+not trigger production of a diffusible second messenger 
+(Figure 14–9C). These findings were reconciled when it 
+was found that the GIRK channel was activated directly 
+by the G protein’s βγ-subunit complex, which becomes 
+available to interact with the GIRK channel when it dis­
+sociates from the G protein α-subunit upon activation of 
+the muscarinic receptors.
+The mechanism by which the βγ-subunits activate 
+the GIRK channel was recently elucidated at the atomic 
+resolution through the solving of the X-ray crystal 
+structure of the GIRK channel in a complex with the 
+βγ-subunits. Each of the four GIRK channel subunits 
+binds a single βγ-subunit complex, which interacts 
+with the cytoplasmic surface of the channel, leading to 
+a conformational change that promotes channel open­
+ing (Figure 14–10).
+Activation of GIRK channels hyperpolarizes the 
+membrane in the direction of EK (–80 mV). In certain 
+classes of spontaneously active neurons, the outward K+ 
+current through these channels acts predominantly to 
+decrease the neuron’s intrinsic firing rate, opposing the 
+slow depolarization caused by excitatory pacemaker cur­
+rents carried by the hyperpolarization-activated, cyclic 
+nucleotide-regulated channels, which are encoded by 
+the HCN gene family (Chapter 10). Because GIRK chan­
+nels are activated by neurotransmitters, they provide a 
+means for synaptic modulation of the firing rate of excit­
+able cells. These channels are regulated in a wide vari­
+ety of neurons by a large number of transmitters and 
+neuropeptides that act on different G protein–coupled 
+receptors to activate either Gi or Go, thereby releasing 
+the βγ-subunits.
+Several G protein–coupled receptors also act to inhibit 
+the opening of certain voltage-gated Ca2+ channels, again 
+as a result of the direct binding of the βγ complex of Gi or 
+Go to the channel. Because Ca2+ influx through voltage-
+gated Ca2+ channels normally has a depolarizing effect, 
+the dual action of G protein βγ-subunits—Ca2+ channel 
+inhibition and K+ channel activation—strongly inhibits 
+neuronal firing. As we will see in Chapter 15, inhibition 

@@ -1,0 +1,107 @@
+22    Part I / Overall Perspective
+in the course of studying patients in whom the corpus 
+callosum—the major tract connecting the two cerebral 
+hemispheres—was severed as a treatment for epilepsy. 
+They found that each hemisphere had a consciousness 
+that functioned independently of the other.
+Thus while one patient was reading a favorite 
+book held in his left hand, the right hemisphere, which 
+controls the left hand but plays only a minor role in 
+language comprehension, found that the raw visual 
+information it received from simply looking at the book 
+was boring. The right hemisphere commanded the left 
+hand to put the book down. Another patient would 
+put on his clothes with the left hand while at the same 
+time taking them off with the other. Each hemisphere 
+has a mind of its own! In addition, the dominant hemi­
+sphere sometimes commented on the performance of 
+the nondominant hemisphere, frequently manifest­
+ing a false sense of confidence regarding problems to 
+which it could not know the solution, which was pro­
+vided exclusively to the nondominant hemisphere.
+Such findings have brought the study of con­
+sciousness, once the domain of philosophy and psy­
+choanalysis, into the fold of neural science. As we shall 
+see in later chapters, many of the issues described in 
+this chapter reemerge in neural theories of conscious­
+ness. No one questions the idea that much information 
+processing—perhaps the lion’s share—does not reach 
+conscious awareness. When sensory information, a 
+plan of action, or an idea does become conscious, 
+neural science seeks to explain the mechanisms that 
+mediate this transition. While there is as yet no satis­
+factory explanation, some brain scientists would liken 
+the process to a shift in the focus of attention, mediated 
+by distinct groups of neurons, whereas others believe 
+that awareness requires a qualitative change in the 
+functional interaction between widely separated areas 
+of the brain.
+The main reason it has taken so long to understand 
+which mental activities are mediated by which regions 
+of the brain is that we are dealing with biology’s deep­
+est riddle: the neural mechanisms that account for con­
+sciousness and self-awareness. There is at present no 
+satisfactory theory that explains why only some infor­
+mation that reaches our eyes leads to a state of subjec­
+tive awareness of an item, person, or scene. We know 
+that we are consciously aware of only a small fraction 
+of our mental deliberations, and those thoughts that do 
+pierce conscious awareness must arise from steps car­
+ried out by the brain unconsciously. As we propose in 
+Chapter 56, some answers to the riddles of conscious­
+ness may be closer than imagined.
+Meanwhile, the current gap in our understand­
+ing also poses practical, epistemological challenges 
+for neural science. We cannot help but rely on our con­
+scious experiences of the world, body, and ideation in 
+our characterization of perception, behavior, and cog­
+nition. In doing so, however, we risk mischaracterizing 
+many mental processes that do not pierce conscious 
+awareness. For example, we tend to characterize the 
+problem of perception in terms consistent with the 
+subjective experience of sensory information, whereas 
+even sophisticated but nonconscious knowledge of the 
+content of perception may have greater resemblance 
+to a behavioral utility (affordance), in effect an answer 
+to whether this is something I might choose to eat, sit 
+upon, or engage further. Similarly, cognitive processes, 
+such as reasoning, strategizing, and decision making, 
+are likely to be carried out by the brain in ways that 
+only loosely resemble the steps we infer from con­
+scious deliberation.
+These cautionary notes have a bright corollary. 
+The insight that many cognitive functions transpire 
+without conscious awareness raises the possibility that 
+principles of neural science revealed in the study of 
+more rudimentary behaviors can furnish insight into 
+more complex cognitive processes. Neural recordings 
+from the brains of animals trained to perform complex 
+tasks have led to an understanding of cognitive pro­
+cesses such as decision making, reasoning, planning, 
+and allocating attention. These experimental models 
+often extrapolate to human functions, and where they 
+fall short, they inspire new hypotheses. For more often 
+than not, there is inspiration if not insight to be gleaned 
+from the gaps in our understanding.
+To analyze how the brain gives rise to a specific 
+mental process, we must determine not only which 
+aspects of the process depend on which regions of the 
+brain but also how the relevant information is repre­
+sented, routed, and transformed. Modern neural science 
+seeks to integrate such understanding across many 
+scales. For example, studies at the level of both the sin­
+gle nerve cell and its molecular constituents elucidate 
+the mechanisms underlying electrical excitability and 
+synaptic connections. Studies of cells and simple cir­
+cuits lend insights into neural computations, ranging 
+from basic operations, like controlling net excitation, 
+to more masterful feats of computation, such as the 
+derivation of meaningful information from raw sen­
+sory data. Studies of the interactions between circuits 
+and brain areas can explain how we coordinate widely 
+separated muscle groups or express a belief in a prop­
+osition. Knowledge at all these levels is knit together 
+by mathematical formalizations, computer simulation, 
+and psychological theory. These conceptual tools can 
+now be combined with modern physiological tech­
+niques and brain imaging methods, making it possible 

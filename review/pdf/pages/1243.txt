@@ -1,0 +1,102 @@
+1198    Part VII / Development and the Emergence of Behavior
+As we have seen, ACh receptors aggregate in the 
+plane of the membrane as the neuromuscular junc­
+tion begins to form, and receptor gene transcription 
+is enhanced in postsynaptic nuclei. A few days later, 
+activity begins to decrease the level of extrasynaptic 
+receptors. These transcriptional changes are soon fol­
+lowed by changes in the stability of the receptors. In 
+embryonic muscle, ACh receptors are turned over rap­
+idly (with a half-life of approximately 1 day) in both 
+synaptic and extrasynaptic regions. In contrast, in 
+adult muscle, the receptors are relatively stable (with a 
+half-life of approximately 2 weeks). The metabolic sta­
+bilization of ACh receptors helps concentrate them at 
+synaptic sites and stabilize the postsynaptic apparatus.
+Yet another alteration is in the composition of the 
+ACh receptors. In the embryo, ACh receptors are com­
+posed of α-, β-, δ-, and γ-subunits. During the first few 
+postnatal days, the γ gene is turned off and a closely 
+related gene called ε is activated. As a result, new ACh 
+receptors inserted in the membrane are composed of 
+α-, β-, δ-, and ε-subunits. This altered subunit com­
+position tunes the receptor in a way that is suited to 
+its mature function. However, although it occurs at 
+the same time as the metabolic stabilization, the two 
+changes are not causally linked.
+These molecular changes in the ACh receptors are 
+accompanied by changes in their distribution (Figure 
+48–14). Soon after birth, junctional folds begin to form 
+in the postsynaptic membrane and ACh receptors 
+become concentrated at the crests of the folds, along 
+with rapsyn, whereas other membrane and cytoskel­
+etal proteins are localized in the depths of the folds. 
+The initial aggregate of ACh receptors appears to have 
+a plaque-like appearance. Perforations that undergo 
+fusion and fission eventually transform the dense 
+plaque into a pretzel shape that follows the branches 
+of the nerve ending. New receptor-associated cytoskel­
+etal proteins are added to the aggregate, presumably 
+to drive the geometric changes. Finally, the postsynap­
+tic membrane enlarges and eventually contains many 
+more ACh receptors than were present in the initial 
+cluster. Each of these changes occurs while the synapse 
+is functional, suggesting that ongoing activity plays an 
+important role in synaptic maturation.
+Central Synapses and Neuromuscular Junctions 
+Develop in Similar Ways
+Synapses in the central nervous system are structur­
+ally and functionally similar to neuromuscular junc­
+tions in many ways. Presynaptically, most of the major 
+protein components of synaptic vesicles are identical 
+at both types of synapses. Likewise, the mechanisms 
+of transmitter release differ only quantitatively, not 
+qualitatively. Postsynaptically, neurotransmitter recep­
+tors are concentrated beneath the nerve terminal and 
+associated with “clustering” proteins.
+These parallels extend to synaptic development. 
+Studies of cultured neurons have shown that the cel­
+lular logic of synapse formation is conserved between 
+neuromuscular junctions and central synapses. At both 
+synaptic types, pre- and postsynaptic elements regulate 
+each other’s differentiation by organizing synaptic com­
+ponents rather than by inducing their expression, and 
+synapses develop in a progressive series of steps (Figure 
+48–15). The molecular details differ, however. Neuromus­
+cular organizing molecules such as agrin and laminins 
+do not play key roles at central synapses, suggesting that 
+other synaptic organizers are involved. Recently, some of 
+these organizing molecules have been identified.
+Neurotransmitter Receptors Become Localized 
+at Central Synapses
+The concentration of neurotransmitter receptors in the 
+postsynaptic membrane is a feature shared by many 
+synapses. In the brain, receptors for glutamate, gly­
+cine, γ-aminobutyric acid (GABA), and other neuro­
+transmitters are concentrated in patches of membrane 
+aligned with nerve terminals that contain the corre­
+sponding transmitter.
+The processes by which these receptors become local­
+ized may be similar to those at the neuromuscular junc­
+tion. In cultures of dissociated hippocampal neurons, for 
+example, both glutamatergic and GABAergic nerve termi­
+nals appear to stimulate clustering of appropriate recep­
+tors in the postsynaptic membrane. Moreover, nerves can 
+induce expression of genes encoding glutamate receptors 
+in central neurons, much as occurs for ACh receptors in 
+muscle. Finally, electrical activity also regulates expres­
+sion of neurotransmitter receptors in neurons.
+In forming receptor clusters, central neurons face 
+an obvious challenge that myotubes do not: They are 
+contacted by axon terminals from distinct classes of 
+neurons that use different neurotransmitters (Figure 
+48–16A). Thus, the nerve terminal probably has an 
+instructive role in the clustering of receptors. In cul­
+tures of hippocampal neurons, glutamatergic and 
+GABAergic axons terminate on adjacent regions of the 
+same dendrite. Initially, glutamate and GABA recep­
+tors are dispersed, but soon, each type becomes selec­
+tively clustered beneath terminals that release that 
+neurotransmitter. This observation implies the exist­
+ence of multiple clustering signals with parallel path­
+ways of signal transduction.

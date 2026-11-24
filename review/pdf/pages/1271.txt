@@ -1,0 +1,64 @@
+1226    Part VII / Development and the Emergence of Behavior
+Figure 49–14  Correlated waves of neural activity in the 
+developing retina.
+A. Microscopic visualization of the activity of retinal ganglion 
+neurons in a flat-mounted preparation of mammalian retina. 
+Spontaneous waves of neural activity are visualized by moni­
+toring Ca2+ transients (yellow domain) after loading of cells 
+with dyes that change their fluorescent emission spectrum in 
+response to changes in intracellular Ca2+ concentration.
+B. These still images from a movie sequence show the propa­
+gation of one Ca2+ activity focus (yellow domain) across the 
+retina. Images were taken 1 second apart. Many cells within 
+the activity focus are activated synchronously. (Reproduced, 
+with permission, from Blankenship et al. 2009. Copyright © 
+2009 Elsevier Inc.)
+C. Retinal activity waves recorded over time are superim­
+posed in this image. Discrete waves are indicated in different 
+colors; the origin of a wave is indicated by a darker hue. These 
+waves originate in different retinal foci and spread in distinct, 
+unpredictable directions. (Reproduced, with permission, from 
+Meister et al. 1991. Copyright © 1991 AAAS.)
+Retina
+whole 
+mount
+A  Imaging retinal activity 
+Time (s) 
+Ca2+ 
+wave 
+Quiescent
+region
+C  Superimposed retinal waves
+B  Dynamic Ca2+ waves
+0
++ 2 
++ 3 
++ 4 
++ 5 
++ 8 
+of the topographic distribution of retinal ganglion cell 
+axons onto their central targets, a topic we introduced 
+in Chapter 47. In vertebrates, molecular cues such as 
+ephrins guide axons from the retina to appropriate 
+sites in the optic tectum (called the superior colliculus 
+in mammals—see Figure 47–11), but they are not suf­
+ficient to form the refined visual map.
+Histological and physiological studies have 
+found that the map formed initially in the superior 
+colliculus/optic tectum is coarse and that individual 
+retinal ganglion cell axons have large, overlapping 
+arbors. These axonal arbors are later pruned to their 
+mature size, resulting in a more restricted and precise 
+field of termination. If retinal activity is inhibited, only 
+the initial coarse map forms.
+Is it the pattern of activity or activity itself that is 
+important in visual map formation? Put another way, is 
+activity simply a precondition for refinement, or does 
+it have an organizing role, determining exactly which 
+axons win or lose the competition? Many experiments 
+show that the latter idea is closer to the truth.
+In one study, the accuracy of the retinotectal map 
+was assessed in fish raised in a tank illuminated only 
+by brief flashes from a strobe light. A control group 
+was raised in a normal laboratory environment. The 
+total light intensity presented to the fish was similar 

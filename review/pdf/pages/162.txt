@@ -1,0 +1,110 @@
+Figure 6–2  Collecting and analyzing fMRI data.
+A. An fMRI experiment typically involves subjects performing a 
+behavioral task while BOLD activity is measured from the brain.
+1. The example task consists of two conditions (a, b) that alter­
+nate in time, each with two events depicted (black rectangles).
+2. The time course of BOLD activity in six example voxels (dif­
+ferent colors) from a region of interest (ROI) during the task. 
+Analysis often focuses on an ROI or other subset of voxels in 
+the brain to reduce the number of statistical tests performed. 
+When all voxels in the brain are analyzed, statistical corrections 
+are applied to reduce the number of false positives. The results 
+of such analyses are often overlaid on a structural MRI as a 
+color-coded heat map. The map is the result of extensive pre­
+processing and analysis and does not directly reflect neuronal 
+activity or even blood oxygenation. Rather, voxels are colored 
+to indicate that they have passed the threshold of being consid­
+ered significant in a statistical test.
+B. Three analysis approaches are often used in fMRI experiments 
+such as the one depicted in A.
+1. Univariate activation analysis attempts to explain the BOLD 
+activity of each individual voxel in terms of what happened in the 
+task. This is accomplished using a statistical model that contains a 
+regressor for each task condition specifying the predicted hemo­
+dynamic response (bell curves) for trial events from that condition 
+(gray rectangles). The result of fitting the model to BOLD activity 
+is a beta value for each regressor in every voxel, quantifying the 
+average response of the voxel to trials of that condition. The beta 
+values for a voxel can be subtracted to measure whether there 
+is a greater response in one condition than another. To determine 
+statistical significance, this difference in activation between condi­
+tions in each voxel is compared across subjects.
+2. Multivariate pattern analysis considers the pattern of BOLD 
+activity across voxels. These spatial patterns are extracted for 
+each trial from a subset of voxels (six depicted) and at a particu­
+lar moment in time, often the peak of the predicted hemody­
+namic response (color saturation indicates amplitude of BOLD 
+activity in each voxel on that trial). There are two common ways 
+of analyzing these patterns. The first (shown) involves calculat­
+ing the spatial correlation of patterns from a pair of trials to 
+explore how similarly voxels responded to the trials. If a brain 
+region represents different information across conditions, this 
+pattern similarity should be higher for pairs of trials from the 
+same versus different conditions. The second type of multi­
+variate pattern analysis (not shown) uses a type of machine 
+learning known as pattern classification. Some of the patterns 
+and their corresponding condition labels are used to train a clas­
+sifier model, assigning weights to voxels based on how useful 
+they are at distinguishing between conditions. The model is 
+then tested with other patterns on which it was not trained. If 
+a brain region represents different information across condi­
+tions, the model should be able to correctly guess from which 
+condition the patterns were extracted. To determine statistical 
+significance, spatial correlations or classification accuracies in a 
+region are compared across subjects.
+3. Functional connectivity analysis examines how BOLD activity 
+is correlated between voxels over time. Typically, a seed voxel 
+or ROI is chosen and its time course (pink curve) is correlated 
+with the time courses of other voxels (two shown here). This 
+can be performed while the subject is resting, resulting in a 
+correlation value for every voxel that can be used to identify 
+brain networks in a baseline state. Functional connectivity can 
+also be calculated in different time windows of a task (dashed 
+lines), resulting in a correlation value for each trial that can be 
+used to understand the dynamics of these networks. To deter­
+mine statistical significance, temporal correlations for each 
+voxel are compared across subjects between conditions or 
+against zero.
+A  Collection of fMRI data
+1  Behavioral task
+2  fMRI
+Region of
+interest
+Voxels
+BOLD activity
+Time
+Conditions
+Trial events
+a
+b
+B  Types of fMRI analysis
+1  Univariate activation
+2  Multivariate patterns
+3  Functional connectivity
+Time
+Regressors
+Predicted hemodynamic response
+βa
+βb
+a
+b
+Condition label
+BOLD activity
+pattern
+across voxels
+Spatial
+correlation
+Temporal
+correlation
+Seed voxel
+Other
+voxels
+a
+b
+a
+b
+Time windows
+a
+b
+a
+b

@@ -1,0 +1,87 @@
+Periaqueductal 
+gray matter
+Pontine 
+micturition center
+(Barrington’s nucleus)
+Pons
+Lumbar 
+spinal cord
+Sacral 
+spinal cord
+Onuf's nucleus
+Sacral
+parasympathetic
+nucleus
+Dorsal root
+ganglion
+Sympathetic inferior
+mesenteric ganglion
+Pelvic nerve
+Parasympathetic
+bladder ganglion
+Pelvic nerve
+Pudendal nerve
+Hypogastric nerve
+Urinary bladder- 
+smooth muscle
+Detrusor
+Urethra
+External 
+sphincter
++
+–
+GABA
++ Nic
++ M3, + P2X
+– NO
++
++
++
++
+– α2
+– β3
++ α1
+–
++
++
+GABA
++
++
+Figure 41–8  The micturition reflex requires interplay 
+between the parasympathetic and sympathetic divisions of 
+the autonomic system. (Adapted from DeGroat, Booth, and 
+Yoshimura 1993.)
+    When bladder volume is low, urinary outflow is inhibited 
+because activity in the sympathetic pathway is greater than activ­
+ity in the parasympathetic pathway. Mild distension of the detru­
+sor (storage portion of the bladder) initiates a low level of sensory 
+activity, which reflexively activates spinal preganglionic neurons. 
+The resulting low level of preganglionic activity is effectively 
+transmitted and amplified by the sympathetic inferior mesenteric 
+ganglion but filtered out by the parasympathetic bladder ganglion 
+because of differences in patterns of synaptic convergence in 
+the two ganglia. The resulting predominance of sympathetic tone 
+keeps the detrusor relaxed and the urethra constricted. Sympa­
+thetic postganglionic fibers also reduce parasympathetic activity 
+by inhibiting preganglionic release of acetylcholine. In addition to 
+their effects on the autonomic outflow, the sensory signals are 
+sufficient to keep the external urinary sphincter closed.
+     When filling causes the bladder to reach a critical volume, 
+the associated increase in sensory activity reaches a thresh­
+old that allows impulses to pass through the pontine micturi­
+tion center (Barrington’s nucleus). Descending activity from 
+this nucleus then further excites the parasympathetic outflow. 
+The resulting increase in parasympathetic preganglionic fir­
+ing promotes summation of fast excitatory postsynaptic 
+potentials and initiation of postsynaptic action potentials in 
+the bladder ganglion as it switches to its “on” state. During 
+the emptying process, descending pathways also inhibit the 
+sympathetic and somatic outflows through inhibitory spinal 
+interneurons. Inhibition of somatic motor neurons in Onuf’s 
+nucleus causes relaxation and opening of the external sphinc­
+ter. In this figure, the sacral spinal cord is enlarged relative to 
+the other slices.
+    (Abbreviations: α1, alpha-1 adrenergic receptor, α2, alpha-2 
+adrenergic receptor, β3, beta-3 adrenergic receptor, GABA, 
+γ-aminobutyric acid; M3, muscarinic ACh receptor 3; nic, nico­
+tinic receptor; NO, nitric oxide; P2X, purinergic receptor.)

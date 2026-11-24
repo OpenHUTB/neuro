@@ -1,0 +1,104 @@
+Chapter 49 / Experience and the Refinement of Synaptic Connections     1233
+to compete with a long-existing pattern. These differ­
+ences help explain the special behavioral, pharmaco­
+logical, or genetic interventions needed to stimulate 
+plasticity in adults.
+Highlights
+  1.  Although the nervous system is malleable 
+throughout life, plasticity is particularly great 
+during restricted intervals in early postnatal life 
+called critical periods. Alterations that occur dur­
+ing these periods are nearly irreversible.
+  2.  Critical periods vary in time among brain areas 
+and tasks. For example, children with strabismus 
+(crossed eyes) will never have good stereoscopic 
+vision unless their eyes are brought into align­
+ment during the first few postnatal years, and 
+people cannot learn a new language without an 
+accent after their early teens.
+  3.  The richest understanding of critical periods 
+comes from studies initiated by Hubel and Wiesel 
+on how input from the two eyes is integrated 
+in the cortex. They deprived one eye of vision 
+for varying periods in young cats or monkeys. 
+In normal animals, most neurons in visual cor­
+tex are binocularly responsive, but following 
+monocular deprivation for a brief period in early 
+postnatal life, most cortical cells permanently 
+lost responsiveness to input from the once-closed 
+eye. Responses in the eye itself and the lateral 
+geniculate nucleus were nearly normal, pinpoint­
+ing the cortex as the site of change. Much longer 
+deprivation in adulthood had little effect.
+  4.  A structural basis for the loss of binocularity 
+was seen in the alternating pattern of ocular 
+dominance columns, within which neurons are 
+dominated by input from one eye or the other. 
+Following monocular deprivation during the 
+critical period, columns representing the open 
+eye expanded at the expense of those represent­
+ing the closed eye. This form of plasticity may be 
+designed to optimize the use of cortical space for 
+each individual at each time period—for exam­
+ple, subtly shifting binocular interactions as the 
+head grows and the eyes become further apart.
+  5.  The binocular interaction reflects competition 
+between the two sets of inputs, since vision and 
+symmetrical columns are retained following bin­
+ocular deprivation. Many lines of evidence indicate 
+that the competition depends on patterns of activity 
+arising in the two eyes, with inputs from each eye 
+being more synchronous with each other than with 
+inputs from the other eye. Postnatally, synchrony is 
+driven by visual experience. Prenatally or prior to 
+eye opening, patterned spontaneous activity in the 
+two eyes accounts for the synchrony.
+  6.  Cellular mechanisms underlying the effects of 
+monocular deprivation have been studied in 
+greatest detail in mice. Following monocular 
+deprivation, input from the closed eye is weak­
+ened rapidly by a process akin to long-term 
+depression (LTD). Shortly thereafter, input from 
+the other eye is strengthened, partly by a com­
+pensatory mechanism called homeostatic plastic­
+ity. Structural remodeling of thalamic axons and 
+cortical dendrites occurs later.
+  7.  Maturation of inhibitory interneurons is a main 
+determinant of when the critical period opens. 
+The end of the critical period is marked by the 
+formation of myelin and proteoglycan-rich 
+perineuronal structures that hamper structural 
+remodeling.
+  8.  Although plasticity of binocular interactions was 
+initially believed to be confined to early postnatal 
+life, it is now apparent that critical periods can 
+be “reopened” to some extent in adults. In some 
+cases, this can be done by altering the animal’s 
+environment or the way in which the altered 
+experience is delivered. Critical periods can also 
+be reopened by manipulating some of the factors 
+that normally close them in adolescence.
+  9.  Plasticity in adulthood is modest in magnitude 
+and difficult to trigger compared to early post­
+natal critical periods. Nonetheless, reopening of 
+critical periods could, if properly controlled, enable 
+reorganization to compensate for losses incurred 
+from injuries, disease, and early maladaptive 
+experience.
+10.  Critical periods occur during development of 
+numerous systems, such as formation of orderly 
+maps of auditory, somatosensory, and visual 
+input onto relevant sensory cortices. Many of the 
+principles and mechanisms that characterize the 
+plasticity of binocular interactions also regulate 
+these critical periods, including roles of sponta­
+neous and experience-dependent activity, com­
+petition, alterations in excitatory and inhibitory 
+synapses, and selective growth and pruning of 
+inputs to achieve appropriate patterns of adult 
+connectivity.
+11.  The existence of critical periods demonstrates 
+that the brain’s ability to remodel declines pre­
+cipitously in adulthood. This seems disadvan­
+tageous but may represent a useful adaptation, 
+allowing each brain to adapt to its environment 

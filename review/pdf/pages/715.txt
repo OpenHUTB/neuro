@@ -1,0 +1,102 @@
+670    Part IV / Perception
+Experiments in barn owls have produced particu­
+larly compelling evidence. The ability of owls to ori­
+ent to sounds in space is unaffected by inactivation of 
+the avian equivalent of the frontal eye fields. Similarly, 
+when the midbrain sound localization pathway is dis­
+rupted by pharmacological inactivation of the superior 
+colliculus, the probability of an accurate head turn is 
+decreased, but animals still respond correctly more 
+than half of the time. In contrast, when both structures 
+are inactivated, animals are completely unable to ori­
+ent accurately to acoustic stimuli on the contralateral 
+side. Thus, cortical and subcortical sound-localization 
+pathways have parallel access to gaze control centers, 
+perhaps providing some redundancy. Moreover, when 
+only the frontal eye fields are inactivated, birds lose 
+their ability to orient their gaze toward a target that 
+has been extinguished and must be remembered, just 
+as is seen with mammalian A1 lesions. Thus, in both 
+mammals and birds, cortical pathways are required for 
+more complex sound-localization tasks.
+This appears to be a general difference between 
+cortical and subcortical pathways. Subcortical cir­
+cuits are important for rapid and reliable performance 
+of behaviors that are critical to survival. Cortical cir­
+cuitry allows for working memory, complex recogni­
+tion tasks, and selection of stimuli and evaluation of 
+their significance, resulting in slower but more differ­
+entiated performance. Examples of this also exist in 
+auditory pathways not involved in localization. Con­
+ditioned fear responses to simple auditory stimuli are 
+mediated by direct rapid pathways from the auditory 
+thalamus to the amygdala; they can still be elicited 
+after cortical inactivation. However, fear responses 
+that require more complex discrimination of auditory 
+stimuli require pathways through the cortex and are 
+accordingly slower but more specific.
+Auditory Circuits in the Cerebral Cortex Are 
+Segregated Into Separate Processing Streams
+In the visual system, the output from the primary vis­
+ual cortex is segregated into separate dorsal and ven­
+tral streams concerned respectively with object location 
+in space and object identification. A similar division of 
+labor is thought to exist in the somatosensory cortex, 
+and recent evidence suggests that the auditory cortex 
+also follows this plan.
+Anatomical tracing studies of the three most acces­
+sible belt areas in monkeys show that the more rostral 
+and ventral areas connect primarily to the more rostral 
+and ventral areas of the temporal lobe, whereas the 
+more caudal area projects to the dorsal and caudal 
+temporal lobe. In addition, these belt areas and their 
+temporal lobe targets both project to largely different 
+areas of the frontal lobes (Figure 28–11).
+The frontal areas receiving anterior auditory 
+projections are generally implicated in nonspatial 
+functions, whereas those that are targets of posterior 
+auditory areas are implicated in spatial processing. 
+Electrophysiological and imaging studies provide 
+support for this. Caudal and parietal areas are more 
+active when a stimulus must be localized or moves, 
+and ventral areas are more active during identifica­
+tion of the same stimulus or analysis of its pitch. Thus 
+anterior-ventral pathways may identify auditory 
+objects by analyzing spectral and temporal character­
+istics of sounds, whereas the more dorsal-posterior 
+pathways may specialize in sound-source location, 
+detection of sound-source motion, and spatial segre­
+gation of sources.
+Although the idea that all sensory areas of the 
+cerebral cortex initially segregate object identification 
+and location is attractive, it is likely an oversimplifica­
+tion. It is clear that the medial-belt areas of the audi­
+tory cortex project to both dorsal and ventral frontal 
+cortices, and neurons with broad spatial responsive­
+ness are distributed throughout caudal and anterior 
+areas. Nonetheless, although the details may differ 
+between systems, the basic concept holds that sensory 
+systems deconstruct stimuli into features and analyze 
+each type in discrete pathways.
+The Cerebral Cortex Modulates Sensory Processing 
+in Subcortical Auditory Areas
+An intriguing feature of all mammalian cortical areas, 
+and one shared by the auditory system, is the massive 
+projection from the cortex back to lower areas. There 
+are almost 10 times as many corticofugal fibers enter­
+ing the sensory thalamus as there are axons projecting 
+from the thalamus to the cortex. Projections from the 
+auditory cortex also innervate the inferior colliculus, 
+olivocochlear neurons, some basal ganglionic struc­
+tures, and even the dorsal cochlear nucleus.
+Insights into possible functions of this feedback 
+have come from the bat’s auditory system. Silencing 
+of frequency-specific cortical areas leads to decreased 
+responses in thalamus and inferior colliculus in the 
+corresponding frequency-specific areas, whereas acti­
+vation of cortical projections increases and sharpens 
+the responses of some neurons. The auditory cortex 
+can therefore actively adjust and improve auditory 
+signal processing in subcortical structures. A variety of 
+evidence suggests that cortical feedback also occurs in 
+other mammals. This challenges the view of ascending 

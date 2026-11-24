@@ -1,0 +1,91 @@
+268    Part III / Synaptic Transmission
+Figure 12–12  A high-resolution three-dimensional 
+structural model of a neuronal nicotinic ACh receptor-
+channel. High-resolution models of the pentameric family of 
+ligand-gated channels are shown for the closed, open, and 
+desensitized states of the receptor-channel. Two out of five of 
+the M2 α-helixes are shown. The desensitized structure is from 
+the human neuronal ACh receptor. The closed and open states 
+are based on structures of neuronal glycine receptors, which 
+are closely related in amino acid sequence to ACh receptor sub­
+units. Key amino acid side chains are illustrated for the desen­
+sitized ACh receptor with position numbering on the right and 
+amino acid abbreviations on the left. According to convention, 
+position 0 is near the intracellular surface of the phospholipid 
+bilayer; other positions are labeled according to relative position 
+in the primary amino acid sequence. A conserved leucine in 
+the middle of the M2 segment (position 9) forms a gate that 
+constricts the pore in the closed state. Ligand binding causes 
+the subunits to tilt outward and twist, opening up the leucine 
+gate. A further conformational change during desensitization 
+causes the subunits to tilt inward near the bottom, constricting 
+the pore near the intracellular side of the channel and thereby 
+producing a nonconducting state. The negatively charged glu­
+tamates at positions 20, –1, and –4 correspond to the external 
+(1), middle (2), and internal (3) rings of charge in Figure 12–11C. 
+The negatively charged glutamate at position –1 and the elec­
+tronegative threonine at position 2 form the selectivity filter 
+of the channel. (Reproduced, with permission, from Morales-
+Perez et al. 2016. Copyright © 2016 Springer Nature.)
+2
+–1
+–4
+20
+9
+Glu
+Leu
+Leu
+Leu
+Thr
+Glu
+Glu
+Open 
+Desensitized 
+Closed 
+Extracellular
+side
+Cytoplasmic
+side
+M3 transmembrane segments. This motion exerts a 
+force on the M2 segment that leads to its rotation and 
+tilting, thereby opening up the hydrophobic leucine 
+gate in the middle of the pore and allowing ion per­
+meation. Although future studies will no doubt refine 
+our understanding of the structural bases for nicotinic 
+receptor-channel and function, these recent advances 
+give us an unprecedented molecular understanding 
+of one of the most fundamental processes in the nerv­
+ous system: synaptic transmission and, specifically, the 
+signaling of information from nerve to muscle.
+Highlights
+1.	 The terminals of motor neurons form synapses 
+with muscle fibers at specialized regions in the 
+muscle membrane called end-plates. When an 
+action potential reaches the terminals of a presyn­
+aptic motor neuron, it causes the release of ACh.
+2.	 ACh diffuses across the narrow (100-nm) synaptic 
+cleft in a matter of microseconds and binds to nic­
+otinic ACh receptors in the end-plate membrane. 
+The energy of binding is translated into a con­
+formational change that opens a cation-selective 
+channel in the protein, allowing Na+, K+, and Ca2+ 
+to flow across the postsynaptic membrane. The 
+net effect, due largely to the influx of Na+ ions, 
+produces a depolarizing synaptic potential called 
+the end-plate potential.
+3.	 Because the ACh receptor-channels are concen­
+trated at the end-plate, the opening of these chan­
+nels produces a local depolarization. This local 
+depolarization is large enough (75 mV) to exceed 
+the threshold for action potential generation by a 
+factor of three to four.
+4.	 It is important that the safety factor of nerve-
+muscle transmission be at a high level, as it deter­
+mines our ability to move, breath, and escape from 
+danger. Decreases in ACh receptor number or func­
+tion as a result of autoimmune disease or genetic 
+mutations can contribute to neurological disorders.
+5.	 Patch-clamp recordings have revealed the step-
+like increase and decrease in current in response 
+to the opening and closing of single ACh receptor-
+channels. A typical excitatory postsynaptic current 

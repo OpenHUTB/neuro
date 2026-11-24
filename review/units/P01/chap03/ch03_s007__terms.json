@@ -1,0 +1,36 @@
+{"schema_version":"1.0","unit_id":"ch03_s007","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":705,"line_end":705,"original":"突触目标","replacement":"突触靶标",
+   "category":"terminology","severity":"minor","rationale":"\"synaptic target\" 本节译作\"突触目标\"，而同章第 23 行同一概念译作\"靶标\"（\"神经细胞与其靶标……的连接模式\"），且目标可为肌肉或腺体，\u201c靶细胞\u201d范围过窄，故统一为\"突触靶标\"。","confidence":0.82,"basis":"internal-consistency: chap03.tex:23 靶标；glossary target 用法"},
+  {"id":"g002","line_start":709,"line_end":709,"original":"2.神经胶质细胞","replacement":"2. 神经胶质细胞",
+   "category":"style","severity":"minor","rationale":"要点列表中第 1、3、4、5、6 项均为\"序号+空格\"，仅第 2 项缺空格，体例不一致。","confidence":0.95,"basis":"internal-style: 第 700/714/721/726/730 行均为\"N. 文本\""},
+  {"id":"g003","line_start":723,"line_end":723,"original":"相对抗的肌肉","replacement":"相拮抗的肌肉",
+   "category":"terminology","severity":"minor","rationale":"同章多处统一使用\"拮抗肌\"（第 270、283、290、330、341 行），此处\"相对抗的肌肉\"为同一概念（antagonist muscle）的临时说法，宜统一为\"拮抗\"。","confidence":0.8,"basis":"internal-consistency: chap03.tex:270,283,290,330,341 拮抗肌"},
+  {"id":"g004","line_start":727,"line_end":727,"original":"感知-运动转换","replacement":"感觉-运动转换",
+   "category":"terminology","severity":"major","rationale":"术语表登记 sensorimotor transformation 为\"感觉-运动转换\"（第 6477 行），此处\"感知-运动转换\"与之不一致；sensorimotor 的规范译名为\"感觉运动\"，应统一。","confidence":0.9,"basis":"glossary: sensorimotor transformation → 感觉-运动转换"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"信号单元","en":"signaling unit","source":"pdf","line_start":700},
+  {"kind":"concept","zh":"神经细胞","en":"nerve cell","source":"pdf","line_start":700},
+  {"kind":"concept","zh":"神经元","en":"neuron","source":"pdf","line_start":716},
+  {"kind":"concept","zh":"胶质细胞（神经胶质细胞）","en":"glial cell","source":"glossary","line_start":709},
+  {"kind":"concept","zh":"动作电位","en":"action potential (AP)","source":"glossary","line_start":705},
+  {"kind":"concept","zh":"轴突","en":"axon","source":"inferred","line_start":705},
+  {"kind":"concept","zh":"突触","en":"synapse","source":"inferred","line_start":705},
+  {"kind":"concept","zh":"神经递质","en":"neurotransmitter","source":"inferred","line_start":706},
+  {"kind":"concept","zh":"受体","en":"receptor","source":"inferred","line_start":703},
+  {"kind":"concept","zh":"离子通道","en":"ion channel","source":"inferred","line_start":717},
+  {"kind":"concept","zh":"回路","en":"circuit","source":"glossary","line_start":721},
+  {"kind":"concept","zh":"牵张反射","en":"stretch reflex","source":"pdf","line_start":722},
+  {"kind":"concept","zh":"可塑性","en":"plasticity","source":"inferred","line_start":732},
+  {"kind":"concept","zh":"感知-运动转换","en":"sensorimotor transformation","source":"glossary","line_start":727},
+  {"kind":"symbol","zh":"全有或全无","en":"all-or-none","source":"glossary","line_start":705}
+ ],
+ "conflicts":[
+  {"en":"sensorimotor transformation","variants":["感知-运动转换","感觉-运动转换"],"proposed_canonical":"感觉-运动转换","basis":"术语表 ch03_s007 命中项；sensorimotor 通行译名为\"感觉运动\""},
+  {"en":"neuron / nerve cell","variants":["神经细胞","神经元"],"proposed_canonical":"神经元（\"神经细胞\"用于固定表述\"信号单元\"）","basis":"第 714 行\"神经细胞\"与第 716 行\"神经元\"指同一对象"},
+  {"en":"synaptic target","variants":["突触目标","突触靶标","突触后靶细胞"],"proposed_canonical":"突触靶标","basis":"chap03.tex:23 用\"靶标\"；靶标可为肌肉/腺体，不宜用\"靶细胞\""},
+  {"en":"glial cell","variants":["神经胶质细胞","胶质细胞"],"proposed_canonical":"胶质细胞","basis":"小节标题及正文（232-244 行）统一作\"胶质细胞\"；术语表亦为\"胶质细胞\""},
+  {"en":"antagonist muscle","variants":["相对抗的肌肉","拮抗肌"],"proposed_canonical":"拮抗肌","basis":"chap03.tex:270,283,290,330,341 均作\"拮抗肌\""}
+ ],
+ "notes":"英文 PDF 摘录仅含章级标题与正文片段，要点条目英文未收录，sensorimotor 等以术语表为准。第 706 行\"影响目标化学物质（神经递质）释放\"句法混乱，属语法/表达问题，留给语法 agent，未在术语 patch 中改动。第 709 行\"神经胶质细胞\"与全书\"胶质细胞\"并存，已在 conflicts 登记但未改（该章第 32 行亦用\"神经胶质细胞\"，单点修改会造成新的不一致）。"}

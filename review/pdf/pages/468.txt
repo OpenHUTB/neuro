@@ -1,0 +1,108 @@
+Chapter 18 / Receptors of the Somatosensory System    423
+Figure 18–10  Transient receptor potential ion channels.  TRP 
+channels consist of membrane proteins with six transmem­
+brane α-helices. A pore is formed between the fifth (S5) and 
+sixth (S6) helices from the four subunits. Most of these recep­
+tors contain ankyrin repeats in the N-terminal domains and a 
+common 25-amino acid motif adjacent to S6 in the C-terminal 
+domain. Individual TRP channels are composed of four identical 
+TRP proteins. All TRP channels are gated by temperature and 
+various chemical ligands, but different types respond to differ­
+ent temperature ranges and have different activation thresh­
+olds. At least six types of TRP receptors have been identified in 
+sensory neurons; the thermal sensitivity of a neuron is deter­
+mined by the particular TRP receptors expressed in its nerve 
+terminals. At 32°C (90°F), the resting skin temperature 
+(asterisk), only TRPV4 and some TRPV3 receptors are 
+stimulated. TRPA1and TRPM8 receptors are activated by 
+cooling and cold stimuli. TRPM8 receptors also respond to 
+menthol and various mints; TRPA1 receptors respond to allium-
+expressing plants such as garlic and radishes. TRPV3 receptors 
+are activated by warm stimuli and also bind camphor. TRPV1 
+and TRPV2 receptors respond to heat and produce burning 
+pain sensations. TRPV1 channels also respond to a variety of 
+substances, temperatures, or forces that can elicit pain. Their 
+sites of action on the receptor include binding sites for chili 
+peppers‘ active ingredient (capsaicin), acids (lemon juice), spider 
+venoms, and phosphorylation sites for second messenger-
+activated kinases. TRPV4 receptors are active at normal skin 
+temperatures and respond to touch. (Adapted, with permission, 
+from Jordt, McKemy, and Julius 2003; adapted from Dhaka, 
+Viswanath, and Patapoutian 2006.)
+by touch, the thermal qualities of objects are uniquely 
+somatosensory. Humans recognize four distinct types 
+of thermal sensation: cold, cool, warm, and hot. These 
+sensations result from differences between the normal 
+skin temperature of approximately 32°C (90°F) and the 
+external temperature of the air or of objects contacting 
+the body. Temperature sense, like the other protopathic 
+modalities of pain and itch, is mediated by a combinatorial 
+code of multiple receptor types, transmitted by small-
+diameter afferent fibers.
+Although humans are exquisitely sensitive to sud­
+den changes in skin temperature, we are normally 
+unaware of the wide swings in skin temperature that 
+occur as our cutaneous blood vessels expand or con­
+tract to discharge or conserve body heat. If skin tem­
+perature changes slowly, we are unaware of changes 
+in the range 31° to 36°C (88–97°F). Below 31°C (88°F), 
+the sensation progresses from cool to cold and, finally, 
+Extracellular 
+side
+Cytoplasmic 
+side
+TRPV4
+TRPA1
+TRPA1 (< 17°) 
+TRPM8 (around 8–28°)
+TRPV4 (> 27°)
+TRPV3
+TRPV1
+TRPM8
+TRPV2
+N
+N
+N
+N
+N
+N
+C
+C
+C
+C
+C
+C
+Ankyrin
+domain
+*
+Receptor 
+temperature 
+range (°C)
+TRPV3 (> 31 or 39°)
+TRPV1 (> 43°)
+TRPV2 (> 52°)
+0
+10
+20
+30
+40
+50
+60
+beginning at 10° to 15°C (50–59°F), to pain. Above 36°C 
+(97°F), the sensation progresses from warm to hot and 
+then, beginning at 45°C (113°F), to pain.
+Thermal sensations are mediated by free nerve end­
+ings in the epidermis. The temperature ranges signaled 
+by these nerve fibers are determined by the molecular 
+composition of receptor molecules expressed in the 
+distal nerve terminals and cell bodies of small-diameter 
+DRG neurons. Studies by David Julius and his col­
+leagues revealed that thermal stimuli activate specific 
+classes of transient receptor potential (TRP) channels in 
+these neurons (Figure 18–10). TRP channels are encoded 
+by genes belonging to the same gene superfamily as 
+the voltage-gated channels that give rise to the action 
+potential (Chapter 8). They form nonselective cation 
+channels that mediate inward depolarizing current. 
+TRP channels comprise four identical protein subunits, 
+each of which contains six transmembrane α-helices, 

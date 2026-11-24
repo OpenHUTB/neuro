@@ -1,0 +1,89 @@
+550    Part IV / Perception
+Figure 23–5  End-inhibited receptive 
+fields. Some receptive fields have a 
+central excitatory region flanked by 
+inhibitory regions that have the same 
+orientation selectivity. Thus, a short 
+line segment or a long curved line will 
+activate the neuron (A and C), but a 
+long straight line will not (B). A neuron 
+with a receptive field that displays only 
+one inhibitory region in addition to the 
+excitatory region can signal the pres­
+ence of corners (D).
+Cell 
+response
+Stimulus
+Receptive
+ﬁeld
+A
+B
+C
+D
+to the interactions across visual space required to per­
+ceptually link contour elements into global contours. 
+It underlies the Gestalt principle of good continuation 
+and the perceptual saliency of smooth contours embed­
+ded in complex scenes. Physiologically, it underlies the 
+facilitation of neuronal responses by contour elements 
+extending outside their “classical” receptive fields. 
+Anatomically, it is mediated in part by the relation­
+ship between long-range horizontal connections and 
+cortical functional architecture. Though it has been 
+investigated most extensively in primary visual cor­
+tex, because of the ubiquity of horizontal connections 
+across all areas of cortex, it is likely to be a strategy for 
+associating bits of information that are mapped within 
+every cortical area. The functional role of the associa­
+tion field in cortical areas outside of V1 depends on 
+how information is mapped across the cortical sur­
+face and the relationship between these maps and the 
+plexus of horizontal connections.
+Depth Perception Helps Segregate Objects 
+From Background
+Depth is another key feature in determining the per­
+ceived shape of an object. An important cue for the 
+perception of depth is the difference between the two 
+eyes’ views of the world, which must be computed and 
+reconciled by the brain. The integration of binocular 
+input begins in the primary visual cortex, the first level 
+at which individual neurons receive signals from both 
+eyes. The balance of input from the two eyes, a property 
+known as ocular dominance, varies among cells in V1.
+Binocular neurons in many visual cortical areas 
+are also selective for depth, which is computed from 
+the relative retinal positions of objects placed at differ­
+ent distances from the observer. An object that lies in 
+the plane of fixation produces images at corresponding 
+positions on the two retinas (Figure 23–7). The images 
+of objects that lie in front of or behind the plane of fixa­
+tion fall on slightly different locations in the two eyes, 
+a property known as binocular disparity. Individual 
+neurons can be selective for a narrow range of dispari­
+ties and therefore positions in depth. Some are selec­
+tive for objects lying on the plane of fixation (tuned 
+excitatory or inhibitory cells), whereas others respond 
+only when objects lie in front of the plane of fixation 
+(near cells) or behind that plane (far cells).
+Depth plays an important role in the perception 
+of object shape, in surface segmentation, and in estab­
+lishing the three-dimensional properties of a scene. 
+Objects that are placed near an observer can partially 
+occlude those situated farther away. A surface pass­
+ing behind an object is perceived as continuous even 
+though its two-dimensional image on each retina rep­
+resents two surfaces separated by the occluder. When 
+the brain encounters a surface interrupted by gaps that 
+have appropriate alignment and contrast, and lying in 
+the near-depth plane, it fills in the gaps to create a con­
+tinuous surface (Figure 23–8).
+Although the depth of a single object can be 
+established easily, determining the depths of multiple 
+objects within a scene is a much more complex problem 
+that requires linking the retinal images of all objects 
+in the two eyes. The disparity calculation is therefore 
+a global one: The calculation in one part of the visual 
+image influences the calculation for other parts. When 
+the assignment of depth is unambiguous in one part 
+of an image, that information is applied to other parts 
+of the image where there is insufficient information to 

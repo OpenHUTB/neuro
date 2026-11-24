@@ -1,0 +1,88 @@
+202    Part II / Cell and Molecular Biology of Cells of the Nervous System
+Figure 9–8  The electrical 
+equivalent circuit used to cal­
+culate the resting membrane 
+potential. In this example, it is 
+assumed that the Cl− cotrans­
+porter maintains intracellular 
+Cl− at a relatively low value. As a 
+result, the Cl− equilibrium poten­
+tial is more negative than the 
+resting potential.
+An equivalent circuit model of the resting membrane can 
+be used to calculate the resting potential (Figure 9–8). 
+To simplify the calculation, we ignore the electrogenic 
+influence of the Na+-K+ pump because it is small. 
+We also ignore membrane capacitance because Vm is 
+unchanging, so the charge on the capacitance is also not 
+changing.
+Because there are more resting channels for K+ than 
+for Na+, the membrane conductance for K+ is much 
+greater than that for Na+. In the equivalent circuit in 
+Figure 9–8, gK (10 × 10−6 S) is 20 times higher than gNa 
+(0.5 × 10−6 S). For most nerve cells, the value of gCl ranges 
+from one-fourth to one-half of gK. In this example, gCl 
+equals 4.0 × 10−6 S. Given these values and the values of 
+EK, ECl, and ENa, we can calculate Vm as follows.
+Since the membrane potential is constant, there is 
+no net current through the three sets of ion channels:
+                            IK+ ICl + INa = 0.                           (9–2)
+We can easily calculate each current in two steps. 
+First, we add up the separate potential differences across 
+each branch of the circuit. For example, in the K+ branch, 
+the total potential difference is the sum of the the battery 
+EK and the voltage drop across gK given by Ohm’s law 
+(Vm = IK/gK):*
+Vm = EK + IK/gK
+Similarly, for the Na+ and Cl− conductance branches:
+Vm = ECl + ICl/gCl
+Vm = ENa + INa/gNa
+Next, we rearrange and solve for the ionic current I 
+in each branch:
+                     INa = gNa × (Vm − ENa)                        (9–3a)
+                      IK = gK × (Vm − EK)                          (9–3b)
+                      ICl = gCl × (Vm – ECl).                         (9–3c)
+These equations are similar to Equation 9–1, in 
+which the net current through a single ion channel 
+is derived from the currents caused by the individual 
+Box 9–2  Using the Equivalent Circuit Model to Calculate Resting Membrane Potential
+gNa = 0.5 × 10–6 S
+ENa = +55 mV
+INa
+ICl
+gCI = 4.0 × 10–6 S
+ECI = – 73 mV
+gK = 10 × 10–6 S
+EK = –75 mV
+Vm
+Extracellular side
+Cytoplasmic side
++
+–
+–
++
+IK
+–
++
+*Because we have defined Vm as Vin − Vout, the following convention must be used for these equations. Outward current (in this case 
+IK) is positive and inward current is negative. Batteries whose positive pole is directed toward the inside of the membrane (eg, ENa) 
+are given positive values in the equations. The reverse is true for batteries whose negative pole is directed toward the inside, such 
+as the K+ battery.
+What determines the rate of change in potential 
+with time or distance? What determines whether a 
+stimulus will or will not produce an action potential? 
+Here we consider the neuron’s passive electrical prop­
+erties and geometry and how these relatively constant 
+properties affect the cell’s electrical signaling. The 
+actions of the gated channels and the ionic currents 
+that change the membrane potential are described in 
+the next five chapters.
+Neurons have three passive electrical properties 
+that are important for electrical signaling. We have 
+already described the resting membrane conductance 
+or resistance (gr = 1/Rr) and the membrane capaci­
+tance, Cm. A third important property that determines 
+signal propagation along dendrites or axons is their 
+intracellular axial resistance (ra). Although the resistiv­
+ity of cytoplasm is much lower than that of the mem­
+brane, the axial resistance along the entire length of an 

@@ -1,0 +1,65 @@
+8
+Ion Channels
+ear respond to tiny movements of atomic dimensions. 
+These sensory responses ultimately lead to the firing of 
+an action potential during which the membrane poten­
+tial changes at up to 500 volts per second.
+The rapid changes in membrane potential that 
+underlie signaling throughout the nervous system 
+are mediated by specialized pores or openings in the 
+membrane called ion channels, a class of integral mem­
+brane proteins found in all cells of the body. The ion 
+channels of nerve cells are optimally tuned to respond 
+to specific physical and chemical signals. They are also 
+heterogeneous—in different parts of the nervous sys­
+tem different types of channels carry out specific sign­
+aling tasks.
+Because of their key roles in electrical signaling, 
+malfunctioning of ion channels can cause a wide vari­
+ety of neurological diseases (Chapters 57 and 58). Dis­
+eases caused by ion channel malfunction are not limited 
+to the brain; for example, cystic fibrosis, skeletal mus­
+cle disease, and certain types of cardiac arrhythmia are 
+also caused by ion channel malfunction. Moreover, ion 
+channels are often the site of action of drugs, poisons, 
+or toxins. Thus, ion channels have crucial roles in both 
+the normal physiology and pathophysiology of the 
+nervous system.
+In addition to ion channels, nerve cells contain 
+a second important class of proteins specialized for 
+moving ions across cell membranes, the ion transport­
+ers and pumps. These proteins do not participate in 
+rapid neuronal signaling but rather are important for 
+establishing and maintaining the concentration gra­
+dients of physiologically important ions between the 
+inside and outside of the cell. As we will see in this and 
+Ion Channels Are Proteins That Span the Cell Membrane
+Ion Channels in All Cells Share Several Functional 
+Characteristics
+Currents Through Single Ion Channels Can Be Recorded
+The Flux of Ions Through a Channel Differs From 
+Diffusion in Free Solution
+The Opening and Closing of a Channel Involve 
+Conformational Changes
+The Structure of Ion Channels Is Inferred From Biophysical, 
+Biochemical, and Molecular Biological Studies
+Ion Channels Can Be Grouped Into Gene Families
+X-Ray Crystallographic Analysis of Potassium Channel 
+Structure Provides Insight Into Mechanisms of Channel 
+Permeability and Selectivity
+X-Ray Crystallographic Analysis of Voltage-Gated 
+Potassium Channel Structures Provides Insight Into 
+Mechanisms of Channel Gating
+The Structural Basis of the Selective Permeability of 
+Chloride Channels Reveals a Close Relation Between 
+Channels and Transporters
+Highlights
+S
+ignaling in the brain depends on the ability of 
+nerve cells to respond to very small stimuli with 
+rapid and large changes in the electrical poten­
+tial difference across the cell membrane. In sensory 
+cells, the membrane potential changes in response to 
+minute physical stimuli: Receptors in the eye respond 
+to a single photon of light; olfactory neurons detect a 
+single molecule of odorant; and hair cells in the inner 

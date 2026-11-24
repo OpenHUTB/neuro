@@ -1,0 +1,100 @@
+494    Part IV / Perception
+altered activity in the dorsal horn—a central sen­
+sitization process that contributes to spontane­
+ous activity of pain-transmission neurons and 
+amplification of nociceptive signals. Glutamate 
+activation of spinal cord NMDA receptors and 
+activation of microglia and astrocytes contribute, 
+in particular, to the neuropathic pains that can 
+occur after peripheral nerve injury. Understand­
+ing the consequences of central sensitization is 
+critical to preventing the transition from acute to 
+chronic pain.
+  8.  Under normal conditions, input carried by large-
+diameter, nonnociceptive afferents can reduce 
+the transmission of nociceptive information to 
+the brain by engaging GABAergic inhibitory cir­
+cuits in the dorsal horn. This inhibitory control is 
+the basis of the pain relief produced by vibration 
+and transcutaneous electrical stimulation. How­
+ever, when injury induces central sensitization, 
+Aβ input mediates mechanical allodynia.
+  9.  Opiates are the most effective pharmacologi­
+cal tool for the management of severe pain. 
+The inhibitory action of opiates and the related 
+endogenous opioid peptides result from reduced 
+neurotransmitter release or by hyperpolariza­
+tion of postsynaptic neurons. All opioid actions 
+can be blocked by the opiate receptor antagonist 
+naloxone.
+10.  Endogenous opioids, including enkephalin and 
+dynorphin, and their opioid receptor targets are 
+not expressed only in pain-relevant areas of the 
+brain. As a result, systemic administration of opi­
+ates is associated with many adverse side effects, 
+including constipation, respiratory depression, 
+and activation of the reward system. The latter 
+can lead to psychological dependence and even­
+tual misuse. Many of these adverse side effects 
+limit opiate use for long-term pain control.
+11.  The brain not only receives nociceptive informa­
+tion leading to a perception of pain, but also reg­
+ulates the output of the spinal cord to reduce pain 
+by an endorphin-mediated pain control system. 
+Electrical stimulation of the midbrain periaque­
+ductal gray can engage a descending inhibitory 
+control system, likely involving endorphins, 
+which reduces the transmission of pain messages 
+from the spinal cord to the brain.
+12.  The pain relief produced by some psychological 
+manipulations (e.g., placebo analgesia) involves 
+endorphin release; other manipulations, such as 
+hypnosis, do not.
+13.  Tolerance and psychological dependence can 
+arise after prolonged opiate use. Tolerance is 
+manifested as a requirement for higher doses 
+of the opiate to achieve the same physiological 
+endpoint. Psychological dependence, in contrast, 
+involves activation of the brain’s reward system 
+and the development of craving that can lead to 
+misuse of opiates. Development of nonreward­
+ing opioid analgesics, which can regulate the 
+sensory-discriminative but not the emotional 
+features of the pain experience, may significantly 
+impact the ongoing opioid epidemic.
+ Allan I. Basbaum 
+Selected Reading
+Basbaum AI, Bautista DM, Scherrer G, Julius D. 2009 Cellular 
+and molecular mechanisms of pain. Cell 139:267–284.
+Basbaum AI, Fields HL. 1984. Endogenous pain control sys­
+tems: brainstem spinal pathways and endorphin circuitry. 
+Annu Rev Neurosci 7:309–338.
+Dib-Hajj SD, Geha P, Waxman SG. 2017. Sodium channels in 
+pain disorders: pathophysiology and prospects for treat­
+ment. Pain 158(Suppl 1):S97–S107.
+Grace PM, Hutchinson MR, Maier SF, Watkins LR. 2014. 
+Pathological pain and the neuroimmune interface. Nat 
+Rev Immunol 14:217–231.
+Ji RR, Chamessian A, Zhang YQ. 2016. Pain regulation by non-
+neuronal cells and inflammation. Science 354:572–577.
+Peirs C, Seal RP. 2016. Neural circuits for pain: recent 
+advances and current views. Science 354:578–584.
+Tracey I. 2017. Neuroimaging mechanisms in pain: from dis­
+covery to translation. Pain 158:S115–S122.
+References
+Akil H, Mayer DJ, Liebeskind JC. 1976. Antagonism of 
+stimulation-produced analgesia by naloxone, a narcotic 
+antagonist. Science 191:961–962.
+Bautista DM, Jordt SE, Nikai T, et al. 2006. TRPA1 mediates 
+the inflammatory actions of environmental irritants and 
+proalgesic agents. Cell 124:1269–1282.
+Bautista DM, Siemens J, Glazer JM, et al. 2007. The menthol 
+receptor TRPM8 is the principal detector of environmen­
+tal cold. Nature 44:204–208.
+Benedetti F. 2014. Placebo effects: from the neurobiological 
+paradigm to translational implications. Neuron 84:623–637.
+Bliss TV, Collingridge GL, Kaang BK, Zhuo M. 2016. Synap­
+tic plasticity in the anterior cingulate cortex in acute and 
+chronic pain. Nat Rev Neurosci 17:485–496.
+Caterina MJ, Schumacher MA, Tominaga M, Rosen TA, 
+Levine JD, Julius D. 1997. The capsaicin receptor: a 

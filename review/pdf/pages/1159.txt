@@ -1,0 +1,104 @@
+1114    Part VII / Development and the Emergence of Behavior
+Figure 45–5  (Left) Early anteroposterior patterning signals 
+establish distinct transcription factor domains and define 
+the position of the midbrain–hindbrain boundary region.
+A. The anteroposterior pattern of the neural plate is established 
+by exposure of neural cells to a gradient of Wnt signals. Ante­
+rior (A) regions of the neural plate are exposed to Wnt inhibitors 
+secreted from the endoderm and thus perceive only low levels 
+of Wnt activity. Progressively more posterior (P) regions of the 
+neural plate are exposed to high levels of Wnt signaling from 
+the paraxial mesoderm and to lower levels of Wnt inhibitors.
+B. In response to this Wnt signaling gradient and other signals, 
+cells in anterior and posterior regions of the neural plate begin 
+to express different transcription factors: Otx2 at anterior levels 
+and Gbx2 at more posterior levels. The intersection of these 
+two transcription factor domains marks the region of the 
+midbrain–hindbrain boundary (MHB), where Engrailed transcrip­
+tion factors are expressed. The neural tube then forms 
+segments anterior and posterior to the MHB.
+C. Fibroblast growth factor (FGF) signals from the isthmic 
+organizer act in concert with sonic hedgehog (Shh) signals 
+from the ventral midline to specify the identity and position of 
+dopaminergic and serotonergic neurons. The distinct fates of 
+these two classes of neurons result from the expression of 
+Otx2 in the midbrain and Gbx2 in the hindbrain.
+(Adapted, with permission, from Wurst and Bally-Cuif 2001. 
+Copyright © 2001 Springer Nature.)
+centers impose neural pattern, we describe the origin 
+and signaling activities of the isthmic organizer.
+The rostrocaudal positional character of the neural 
+plate stems from the expression of homeodomain tran­
+scription factors, the homeodomain being a section of 
+the protein that binds to a specific DNA sequence in 
+regulatory regions of genes, leading to changes in the 
+gene’s transcription. Cells in forebrain and midbrain 
+domains of the neural plate express Otx2, whereas 
+cells in the hindbrain domain express Gbx2, both of 
+which are homeodomain transcription factors. The 
+point of transition between Otx2 and Gbx2 expression 
+A
+Neural plate
+Otx2
+Gbx2
+Wnt inhibtors
+Wnt signals
+P
+Hindbrain
+Engrailed
+Midbrain
+Forebrain
+Hindbrain
+Spinal cord
+Midbrain
+Forebrain
+MHB
+C
+A
+B
+Notochord
+Notochord
+Prechordal plate
+Serotonergic 
+neurons
+Dopaminergic  
+neurons
+Shh
+FGF signals 
+from isthmic 
+organizer
+Isthmic 
+organizer
+Otx2 
+expressed
+Gbx2 
+expressed
+is located at the midbrain–hindbrain boundary (Figure 
+45–5B) and marks the position at which the isthmic 
+organizer will emerge after neural tube closure. At this 
+boundary, other transcription factors are expressed, 
+notably En1 (an Engrailed class transcription factor).
+These transcription factors in turn control the 
+expression of two signaling factors, Wnt1 and FGF8, 
+by cells of the isthmic organizer. Wnt1 is involved in 
+the proliferation of cells in the midbrain–hindbrain 
+domain and in the maintenance of FGF8 expression. 
+The spread of FGF8 from the isthmic organizer into the 
+midbrain domain marked by Otx2 expression induces 
+differentiation of dopaminergic neurons, whereas its 
+spread into the hindbrain domain marked by Gbx2 
+expression triggers the differentiation of serotonergic 
+neurons (Figure 45–5C).
+The roles of FGF8 and Wnt1 in signaling from the 
+isthmic organizer illustrate an important economy in 
+early neural patterning. The early actions of inductive 
+signals impose discrete domains of transcription fac­
+tor expression, and these transcriptional domains then 
+allow cells to interpret the actions of the same secreted 
+factor in different ways, producing different neuronal 
+subtypes. In this way, a relatively small number of 
+secreted factors—FGFs, BMPs, hedgehog proteins, 
+Wnt proteins, and retinoic acid—are used in differ­
+ent regions and at different times to program the vast 
+diversity of neuronal cell types generated within the 
+central and peripheral nervous systems.

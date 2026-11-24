@@ -1,0 +1,104 @@
+Chapter 41 / The Hypothalamus: Autonomic, Hormonal, and Behavioral Control of Survival     1011
+cycles. Survival of a species requires that individuals 
+be fertile, mate, and nurture their offspring, and that 
+aggression toward others be appropriate and adaptive. 
+Neurons in the hypothalamus control all of these key 
+survival activities.
+As we shall learn in this chapter, the hypothala­
+mus together with interconnected areas of the brain 
+responds to bodily and emotional challenges by recruit­
+ing appropriate behavioral and physiological responses. 
+Coordination of these activities ensures constancy of the 
+internal environment, a process known as homeosta­
+sis. The hypothalamus acts on three major systems: the 
+autonomic motor system, the neuroendocrine system, 
+and neural pathways that mediate motivated behavior.
+The autonomic motor system is distinct from the 
+somatic motor system, which controls skeletal muscle. 
+Whereas somatic motor neurons regulate contractions 
+of striated muscles (Chapter 31), autonomic motor 
+neurons regulate blood vessels, the heart, the skin, 
+and visceral organs through synapses upon smooth 
+and cardiac muscle cells, upon glands cells that serve 
+endocrine and exocrine functions, and upon metabolic 
+targets such as adipocytes. The neuroendocrine system 
+works differently, by secreting several peptide hor­
+mones from the pituitary, the “master gland,” located 
+just beneath the hypothalamus. These pituitary hor­
+mones control water retention by the kidney, parturi­
+tion, lactation, somatic growth, gamete development, 
+and also the release of nonpeptide hormones from 
+three downstream glands—the gonads, adrenal cortex, 
+and thyroid.
+Although largely involuntary, autonomic and 
+neuroendocrine responses are tightly integrated with 
+voluntary behavior executed by the somatic motor sys­
+tem. Running, climbing, and lifting exemplify volun­
+tary actions that have metabolic, cardiovascular, and 
+thermoregulatory consequences. These needs are auto­
+matically met by the autonomic and neuroendocrine 
+systems through changes in cardiorespiratory drive, 
+cardiac output, regional blood flow, heat dissipation, 
+and fuel mobilization. Such compensatory changes are 
+implemented primarily by feedforward central com­
+mands, supplemented by reflexes activated by sensory 
+feedback. Similarly, emotional states evoke autonomic 
+and neuroendocrine responses. Feelings of fear, anger, 
+happiness, and sadness have characteristic autonomic 
+and hormonal manifestations.
+In this chapter, we first explore the concept of 
+homeostasis and the general means by which it is 
+achieved. We then discuss the anatomical and func­
+tional organization of the hypothalamus and its two 
+“involuntary” motor arms—the autonomic and neu­
+roendocrine systems. After that, we focus in depth on 
+three classic examples of hypothalamic homeostatic 
+control—regulation of body temperature, of water 
+balance and its related deficiency drive, thirst, and of 
+energy balance and its drive, hunger. We conclude by 
+examining sexually dimorphic regions of the hypo­
+thalamus and their role in regulating sexual behavior, 
+aggression, and parenting. Additional discussion of 
+sleep cycles and regulation of circadian rhythms can 
+be found in Chapter 44.
+Homeostasis Keeps Physiological Parameters 
+Within a Narrow Range and Is Essential 
+for Survival
+In the mid-19th century, the French physiologist and 
+founder of experimental medicine Claude Bernard 
+drew attention to the stability of the body’s internal 
+environment over a broad range of behavioral states 
+and external conditions. “The internal environment 
+(le milieu interior),” he wrote, “is a necessary condition 
+for a free life.” Building on this idea, in the 1930s, the 
+American physiologist Walter B. Cannon introduced 
+the concept of homeostasis to describe the mechanisms 
+that maintain the constancy of composition of the bod­
+ily fluids, body temperature, blood pressure, and other 
+physiological variables—all of which are necessary for 
+survival.
+Homeostatic mechanisms are highly adaptive 
+because they greatly extend the range of conditions 
+that can be tolerated. For example, during exercise, 
+many parameters can increase dramatically—cardiac 
+output by 4- to 5-fold, oxygen and fuel consumption by 
+5- to 10-fold, and heat production to a similar degree. 
+In the absence of compensatory responses, blood pres­
+sure would increase in proportion to cardiac output, 
+rupturing blood vessels; circulating fuels would fall 
+to critically low levels, starving cells of energy; and 
+hyperthermia would denature cell proteins. Indeed, 
+the capacity of homeostasis is remarkable, making it 
+possible for animals to survive at high latitudes where 
+seasonal temperatures can fluctuate by 70°C and for 
+humans to run 251 km in the sands of the extremely 
+hot Sahara Desert (Marathon des Sables). Homeostatic 
+mechanisms greatly extend the range of habitats, activ­
+ities, and traumas that can be survived.
+Homeostasis requires negative sensory feed­
+back from the body. The concept of feedback loops 
+evolved from the discovery of sensors that detect criti­
+cal physiological variables and then couple them with 
+behavioral, autonomic, and neuroendocrine motor 
+outputs. Drawing upon the engineering principle of 
+negative feedback control, this led to the concept that 

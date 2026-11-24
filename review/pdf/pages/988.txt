@@ -1,0 +1,103 @@
+Chapter 38 / The Basal Ganglia    943
+an autonomous mobile robot. Subsequently, it was con­
+firmed that a biologically constrained computer simu­
+lation of basal ganglia architecture could do likewise. 
+This work with artificial agents is important because it 
+confirms that selection is indeed an emergent property 
+of systems-level basal ganglia circuitry. The next ques­
+tion is: If the overall architecture can select, are there 
+mechanisms within the basal ganglia that would sup­
+port or facilitate this function?
+Intrinsic Mechanisms in the Basal Ganglia 
+Promote Selection
+At each of the major relay points within each of the reen­
+trant loops passing though the basal ganglia (external 
+structures, input nuclei, intrinsic nuclei, output nuclei, 
+and the thalamus), signals flowing within the paral­
+lel channels can be subjected to influences originating 
+outside the loop. The selection model outlined above 
+requires features within the internal circuitry of the 
+basal ganglia that permit different channels to interact 
+competitively with each other. Several of these can be 
+identified (Figure 38–7). Together, these mechanisms 
+can be viewed as a cooperative sequence of processes, 
+each of which would facilitate the overall goal of selec­
+tion. In addition, there is substantial evidence that the 
+relative activity of direct and indirect striatal projection 
+pathways is critical for action selection. The traditional 
+and widely accepted view is that the relative activity in 
+the direct and indirect pathways determines whether 
+or not an animal will perform a particular movement. 
+For example, recent optogenetic stimulation of direct 
+pathway neurons leads to more movement, while 
+optogenetic stimulation of indirect pathway neurons 
+leads to less movement. However, an alternative view 
+for which there is increasing evidence is that simultane­
+ous activity in both pathways is critical for the process 
+of selecting what to do. Here, the idea is that the direct 
+pathway conveys signals representing the most sali­
+ent options, while the indirect pathway is important 
+for inhibiting the competing weaker options. The latter 
+idea is consistent with the now repeated observations 
+that both projection pathways are concurrently active 
+during movement initiation and that specific patterns 
+of activity in each pathway are associated with differ­
+ent movements.
+Selection Function of the Basal Ganglia 
+Questioned
+Despite the wide appeal of the selection hypothesis of 
+basal ganglia function, it is by no means universally 
+accepted. Indeed, arguments against it have been 
+voiced based on different studies, the results of which 
+are considered incompatible with the selection model. 
+For example, it has been reported that lesions or sup­
+pression of neural activity in motor territories of the 
+internal globus pallidus failed to alter the reaction time 
+between a sensory cue and the triggered movement.
+These results could indicate that the basal ganglia 
+are mainly involved in selecting and executing actions 
+that are self-paced, or memory-driven, rather than 
+cue-driven. However, a possibility not considered by 
+these studies is that for well-practiced tasks it is likely 
+that the sensory regions of the basal ganglia will be 
+the most important. This is because such tasks can 
+be performed under stimulus–response habitual con­
+trol, where selection of the stimulus that triggers the 
+response would be the critical selection. Thus, a failure 
+to disrupt sensory cue selection in such tasks following 
+experimental disruption of the relevant sensory region 
+of basal ganglia would be far stronger evidence against 
+the selection model.
+Another recent study claims that in some tasks 
+action choice is already clear in cortical activity even 
+before it reaches the basal ganglia and that the basal 
+ganglia activity is mainly related to reinforcing the 
+commitment to perform the action. This study, and 
+many others like it, base their claims on recordings 
+from afferent structures showing that the neurons 
+are coding the selected stimulus/action/motor pro­
+gram prior to relevant neural responses recorded from 
+within the basal ganglia. An alternative interpretation 
+of these data would be that recordings from all afferent 
+structures that provide competing inputs to the basal 
+ganglia will have shorter latencies than related sig­
+nals recorded from within the basal ganglia. If in these 
+experiments afferent recordings were from the struc­
+ture proving the most salient of the competing inputs, 
+then it will be coding for the ultimately selected option 
+before it has been selected by basal ganglia.
+Other findings are that recordings in the basal gan­
+glia correlate with metrics of movement (eg, speed) 
+and that dopamine signals in the striatum can affect 
+the probability and also the vigor of movement. It is 
+sometimes argued that these results are more indica­
+tive of the basal ganglia helping to commit to move­
+ment and determining the parameters of movement 
+rather than simply selecting what to do. At least two 
+alternative views could explain why recorded activity 
+in the basal ganglia correlates with movement metrics. 
+First, as mentioned above, one of the significant inputs 
+to the striatum is an efference copy of signals relayed 
+to the motor plant. It would be strange if these signals 
+did not contain information about movement metrics. 
+Second, at this point, it is probably wise to recognize 

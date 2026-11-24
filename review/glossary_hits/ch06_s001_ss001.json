@@ -1,0 +1,334 @@
+{
+ "unit_id": "ch06_s001_ss001",
+ "entries": [
+  {
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "zh": "功能性核磁共振成像",
+   "abbrev": [
+    "fMRI"
+   ],
+   "source_line": 2550
+  },
+  {
+   "en": "body tilt with respect to earth vertical or body-in-space (BS)",
+   "zh": "身体相对于地球垂直倾斜或身体在空间中倾斜",
+   "abbrev": [
+    "BS"
+   ],
+   "source_line": 848
+  },
+  {
+   "en": "angle of the foot in space",
+   "zh": "脚在空间中的角度",
+   "abbrev": [],
+   "source_line": 456
+  },
+  {
+   "en": "body angle relative to the foot (BF)",
+   "zh": "身体相对于脚的角度",
+   "abbrev": [
+    "BF"
+   ],
+   "source_line": 845
+  },
+  {
+   "en": "Ernst equation",
+   "zh": "能斯特方程",
+   "abbrev": [],
+   "source_line": 2195
+  },
+  {
+   "en": "Larmor equation",
+   "zh": "拉莫尔方程",
+   "abbrev": [],
+   "source_line": 3759
+  },
+  {
+   "en": "Larmor frequency",
+   "zh": "拉莫尔频率",
+   "abbrev": [],
+   "source_line": 3774
+  },
+  {
+   "en": "echo planar imaging (EPI)",
+   "zh": "平面回波成像",
+   "abbrev": [
+    "EPI"
+   ],
+   "source_line": 1987
+  },
+  {
+   "en": "Nernst Equation",
+   "zh": "能斯特方程",
+   "abbrev": [],
+   "source_line": 4656
+  },
+  {
+   "en": "quantitative magnetic resonance imaging (qMRI)",
+   "zh": "定量磁共振成像",
+   "abbrev": [
+    "qMRI"
+   ],
+   "source_line": 5910
+  },
+  {
+   "en": "Ernst equation",
+   "zh": "能斯特韦伯",
+   "abbrev": [],
+   "source_line": 2198
+  },
+  {
+   "en": "Montreal Neurological Institute space (MNI)",
+   "zh": "蒙特利尔神经研究所空间",
+   "abbrev": [
+    "MNI"
+   ],
+   "source_line": 4469
+  },
+  {
+   "en": "where/how pathway/stream",
+   "zh": "空间通路",
+   "abbrev": [],
+   "source_line": 7817
+  },
+  {
+   "en": "brown adipose tissue",
+   "zh": "棕色脂肪组织",
+   "abbrev": [],
+   "source_line": 908
+  },
+  {
+   "en": "center of mass (CoM)",
+   "zh": "质心",
+   "abbrev": [
+    "CoM"
+   ],
+   "source_line": 1065
+  },
+  {
+   "en": "elevation, supraduction",
+   "zh": "上转（角膜向上的眼球运动）",
+   "abbrev": [],
+   "source_line": 2076
+  },
+  {
+   "en": "Ernst Brücke",
+   "zh": "能斯特布吕克",
+   "abbrev": [],
+   "source_line": 2192
+  },
+  {
+   "en": "formant frequencies",
+   "zh": "共振峰频率",
+   "abbrev": [],
+   "source_line": 2446
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "gravitoinertial acceleration (GIA)",
+   "zh": "重力-惯性加速度",
+   "abbrev": [
+    "GIA"
+   ],
+   "source_line": 2837
+  },
+  {
+   "en": "Head direction cell",
+   "zh": "头部朝向细胞",
+   "abbrev": [],
+   "source_line": 2982
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "induced pluripotent stem (iPS)",
+   "zh": "诱导的多能性干细胞",
+   "abbrev": [
+    "iPS"
+   ],
+   "source_line": 3239
+  },
+  {
+   "en": "Medial Nucleus of the Trapezoid Body (MNTB)",
+   "zh": "斜方体内侧核",
+   "abbrev": [
+    "MNTB"
+   ],
+   "source_line": 4229
+  },
+  {
+   "en": "membrane time constant",
+   "zh": "膜时间常数",
+   "abbrev": [],
+   "source_line": 4391
+  },
+  {
+   "en": "percentage of maximum score possible (POMP)",
+   "zh": "可能的最大分数百分比",
+   "abbrev": [
+    "POMP"
+   ],
+   "source_line": 5305
+  },
+  {
+   "en": "peripheral nervous system",
+   "zh": "周围神经系统",
+   "abbrev": [],
+   "source_line": 5338
+  },
+  {
+   "en": "place field",
+   "zh": "位置场",
+   "abbrev": [],
+   "source_line": 5485
+  },
+  {
+   "en": "rab-interacting molecules (RIMs)",
+   "zh": "Rab相互作用分子",
+   "abbrev": [
+    "RIMs"
+   ],
+   "source_line": 5913
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "vertical limb of the diagonal band (DBv)",
+   "zh": "斜角带垂直支",
+   "abbrev": [
+    "DBv"
+   ],
+   "source_line": 7659
+  },
+  {
+   "en": "where pathway",
+   "zh": "空间通路",
+   "abbrev": [],
+   "source_line": 7814
+  },
+  {
+   "en": "a disintegrin and metalloproteinase (ADAM)",
+   "zh": "一种去整合蛋白和金属蛋白酶",
+   "abbrev": [
+    "ADAM"
+   ],
+   "source_line": 79
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "Best Frequency (BF)",
+   "zh": "最佳频率",
+   "abbrev": [
+    "BF"
+   ],
+   "source_line": 811
+  },
+  {
+   "en": "brain derived neurotrophic factor (BDNF)",
+   "zh": "脑源性神经营养因子",
+   "abbrev": [
+    "BDNF"
+   ],
+   "source_line": 878
+  },
+  {
+   "en": "bulk concentration",
+   "zh": "本体浓度",
+   "abbrev": [],
+   "source_line": 923
+  },
+  {
+   "en": "canal signals",
+   "zh": "半规管信号",
+   "abbrev": [],
+   "source_line": 976
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "cerebrospinal fluid (CSF)",
+   "zh": "脑脊液",
+   "abbrev": [
+    "CSF"
+   ],
+   "source_line": 1138
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

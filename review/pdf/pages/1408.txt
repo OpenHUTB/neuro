@@ -1,0 +1,58 @@
+Chapter 54 / The Hippocampus and the Neural Basis of Explicit Memory Storage     1363
+A  Entorhinal cortex
+B  Hippocampus
+1
+2
+3
+1
+3
+2
+Grid spacing (cm)
+Position
+along 
+dorsoventral 
+axis 
+100
+80
+60
+40
+Dorsal
+Ventral
+Dorsal
+Ventral
+Dorsal
+Ventral
+Dorsal
+Ventral
+1
+3
+4
+2
+min
+max
+1
+2
+3
+4
+Figure 54–13  Grid fields and place fields expand in size as a 
+function of neuronal location along the dorsoventral axis of 
+the entorhinal cortex and hippocampus.
+A. Topographical organization of grid scale in the entorhinal 
+cortex. Grid spacing (distance between grid fields) was deter­
+mined for 49 grid cells (colored dots) recorded in the same rat 
+at successive dorsal to ventral levels in the medial entorhinal 
+cortex (green area in the sagittal brain section on the right). 
+Dashed lines indicate mean grid-spacing values, indicating 
+that grid-spacing falls in one of four discrete modules, with 
+points colored according to module. Firing rate maps for four 
+of the cells are shown in the middle (similar to those of Figure 
+54–12C). Recording locations for these cells are indicated by 
+numbers 1 to 4 to the right. (Adapted, with permission, from 
+Stensola et al. 2012.)
+B. Place fields from three different locations along the dors­
+oventral axis of the hippocampus. Right: Recording positions 
+(numbers) in the hippocampal formation are shown at right. 
+Left: Color-coded maps show the firing fields of each place cell 
+at the recording locations. The field size expands in cells along 
+the dorsoventral axis of the hippocampus. (Reproduced, with 
+permission, from Kjelstrup et al. 2008.)

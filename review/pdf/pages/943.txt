@@ -1,0 +1,87 @@
+898    Part V / Movement
+Figure 36–11  Vestibular inputs regarding body posture and 
+motion can be ambiguous.  The postural system cannot dis­
+tinguish between tilt and linear acceleration of the body based 
+on otolith inputs alone. The mechanoreceptors of the vestibular 
+system are hair bundles that bend in response to shearing 
+forces, thus changing the firing rate of the tonically active sen­
+sory afferents. The same shearing force can result from tilting 
+of the head (left), which exposes the hair cells to a portion of 
+the acceleration (a) owing to gravity (Fg), or from horizontal 
+linear acceleration of the body (right).
+Subject tilts head left
+Increased ﬁring of afferents
+Subject is moved right
+Increased ﬁring 
+of afferents
+Fg
+a
+a
+The Postural Control System Uses a Body Schema 
+That Incorporates Internal Models for Balance
+Because of the mechanical complexity of the body, 
+with its many skeletal segments and muscles, the nerv­
+ous system requires a detailed representation of the 
+body and its interaction with the environment. To exe­
+cute the simple movement of raising your hand and 
+touching your nose with your index finger while your 
+eyes are closed, your nervous system must know the 
+characteristics (length, mass, and connections) of each 
+segment of the arm, the shoulder, and head as well as 
+the orientation of your arm with respect to the gravity 
+vector and your nose. Thus, information from multiple 
+sensory systems is integrated into a central representa­
+tion of the body, often called the body schema.
+The body schema for postural control, as developed 
+by Viktor Gurfinkel, is not simply a sensory map like 
+the somatotopic representation of the skin in primary 
+sensory cortex. Instead, it incorporates internal models 
+of the body’s relationship with the environment. The 
+body schema is used to compute appropriate anticipa­
+tory and automatic postural reactions to maintain bal­
+ance and postural orientation. A simplified example of 
+such an internal model is one in which the body is rep­
+resented as a single segment hinged at the foot (Figure 
+36–12A). The internal model generates an estimate of 
+the orientation of the foot in space, which also serves 
+as an estimate of the orientation of the support surface, 
+a variable that cannot be directly sensed.
+Henry Head, a neurologist working in the early 
+part of the 20th century, described the body schema 
+as a dynamic system in which both spatial and tem­
+poral features are continually updated, a concept that 
+remains current. To allow adequate planning of move­
+ment strategies, the body schema must incorporate not 
+only the relationship of body segments to space and to 
+each other but also the mass and inertia of each seg­
+ment and an estimate of the external forces acting on 
+the body including gravity.
+The body schema integrates sensory information 
+from the somatosensory, vestibular, and visual systems 
+to orient the body to vertical. Even in the dark, peo­
+ple can accurately reorient a projected line to a vertical 
+position (visual vertical) and they can reorient them­
+selves to vertical when sitting on a tilting swing (gravi­
+tational vertical). Visual vertical and gravitational 
+vertical are independent of each other. Patients with 
+asymmetrical vestibular function show abnormal vis­
+ual vertical but normal gravitational vertical, whereas 
+patients with hemi-neglect from stroke show abnormal 
+gravitational vertical but normal visual vertical.
+Another component of the body schema is a model 
+of the sensory information expected as a result of a 
+movement. Disorientation or motion sickness may 
+result when the actual sensory information received 
+by the nervous system does not match the expected 
+sensory information, as in the microgravity environ­
+ment of space flight. With continued exposure to the 
+new environment, however, the model is gradually 
+updated until expected and actual sensory information 
+agree and the person is no longer spatially disoriented.
+The internal model for balance control must be 
+continually updated, both in the short term, as we 
+use experience to improve our balance strategies, and 
+in the long term, as we age and our bodies change in 
+shape and size. One way the body schema is updated 
+is by changing the relative sensitivity or weighting of 
+each sensory system.

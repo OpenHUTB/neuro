@@ -1,0 +1,64 @@
+514    Part IV / Perception
+Figure 21–15  The intrinsic circuitry of the primary visual 
+cortex.
+A. Examples of neurons in different cortical layers responsible 
+for excitatory connections in cortical circuits. Layer IV is the 
+principal layer of input from the lateral geniculate nucleus of 
+the thalamus. Fibers from the parvocellular layer terminate in 
+layer IVCβ, whereas the magnocellular fibers terminate in layer 
+IVCα. The intrinsic cortical excitatory connections are mediated 
+by spiny stellate and pyramidal cells. A variety of γ-aminobutyric 
+acid (GABA)-ergic smooth stellate cells (not shown) are respon­
+sible for inhibitory connections. Dendritic arbors are colored 
+blue, and axonal arbors are shown in brown. (Cortical neurons 
+courtesy of E. Callaway, reproduced with permission. Thalamic 
+afferents adapted, with permission, from Blasdel and Lund 
+1983. Copyright © 1983 Society for Neuroscience.)
+B. Diagram of excitatory connections within the primary visual 
+cortex. Output to other regions of cortex is sent from every 
+layer of visual cortex.
+B  Simpliﬁed diagram of intrinsic circuitry
+Other
+cortical
+areas
+Superior
+colliculus
+Lateral
+geniculate
+nucleus
+Parvocellular
+layers
+II, III
+IVCβ
+V
+VI
+IVCα
+IVB
+Koniocellular
+layers
+Magno-
+cellular
+layers
+A  Distribution of cell types in the primary visual cortex
+Thalamic
+afferents
+Layer IVCβ
+spiny stellate cell 
+projecting to 
+layer III
+Layer IVB
+pyramid
+projecting to 
+layers II, III, and V
+Layer IVCα
+spiny stellate
+projecting to 
+layer IV
+I
+II, III
+IVA
+IVB
+IVCα
+IVCβ
+V
+VI

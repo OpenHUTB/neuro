@@ -1,0 +1,76 @@
+1454    Part IX / Diseases of the Nervous System
+Figure 58–4  The electroencephalogram (EEG) can provide 
+clues to the location of a seizure focus. Each trace repre­
+sents the electrical activity between pairs of scalp electrodes 
+as indicated in the electrode map. For example, electrode 
+pairs 11–15 and 15–13 measure activity from the right tempo­
+ral area. EEG activity in a patient with epilepsy shows sharp 
+waves in the electrodes over the right temporal area (record 
+enclosed in boxes). Such paroxysmal activity arises suddenly 
+and disrupts the normal background EEG pattern. The focal 
+abnormality may indicate that the seizure focus in this patient 
+is in the right temporal lobe. Because the patient had no clini­
+cal seizures during the recording, these are interictal spikes 
+(see Figure 58-7). (Adapted, with permission, from Lothman 
+and Collins 1990.)
+wave or EEG spike can also provide a clue to the 
+location of a seizure focus in a patient with epilepsy 
+(Figure 58–4). New recording and analytical methods 
+such as spectral analysis of the EEG are increasingly 
+being used to detect abnormal zones of synchrony (fast 
+ripples) within a seizure focus.
+Focal Onset Seizures Originate Within a Small 
+Group of Neurons
+Despite the variety of clinically defined seizures, 
+important insights into the generation of seizure activ­
+ity can largely be understood by comparing the elec­
+trographic patterns of focal onset seizures with those 
+of generalized onset seizures.
+The defining feature of focal onset seizures is that 
+the abnormal electrical activity originates from a seizure 
+focus. The seizure focus is considered to be nothing 
+more than a small group of neurons, perhaps 1,000 or 
+so, that have enhanced excitability and the ability to 
+occasionally spread that activity to neighboring regions 
+and thereby cause a seizure. The enhanced excitability 
+(epileptiform activity) may result from many different 
+1 s
+50 µv
+7
+11
+6
+10
+7
+3
+5
+3
+7
+5
+15
+11
+13
+15
+13
+11
+factors such as altered cellular properties, glial dysfunc­
+tion, or altered synaptic connections caused by a local 
+scar, blood clot, or tumor. The development of a focal 
+onset seizure can be arbitrarily divided into four phases: 
+(1) the interictal period between seizures followed by (2) 
+synchronization of activity within the seizure focus, (3) 
+seizure spread, and finally, (4) secondary generalization. 
+Phases 2 to 4 represent the ictal phase of the seizure. Dif­
+ferent factors contribute to each phase.
+Much of our knowledge about the electrical events 
+during seizures comes from studies of animal models 
+of focal onset seizures. A seizure is induced in an ani­
+mal by focal electrical stimulation or by acute injection 
+of a convulsant agent. This approach along with in 
+vitro studies of tissue from these animal models has 
+provided a good understanding of electrical events 
+within the focus during a seizure as well as during the 
+onset of the interictal period.
+Neurons in a Seizure Focus Have Abnormal 
+Bursting Activity
+How does electrical activity in a single neuron or group 
+of neurons lead to a focal onset seizure? Each neuron 

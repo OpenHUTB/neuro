@@ -1,0 +1,328 @@
+{
+ "unit_id": "ch00_g044",
+ "entries": [
+  {
+   "en": "long noncoding RNA (lncRNA)",
+   "zh": "长链非编码核糖核酸",
+   "abbrev": [
+    "lncRNA"
+   ],
+   "source_line": 3978
+  },
+  {
+   "en": "limb-girdle muscular dystrophy (LGMD)",
+   "zh": "肢带型肌营养不良",
+   "abbrev": [
+    "LGMD"
+   ],
+   "source_line": 3936
+  },
+  {
+   "en": "likely gene disrupting (LGD)",
+   "zh": "可能的基因破坏",
+   "abbrev": [
+    "LGD"
+   ],
+   "source_line": 3930
+  },
+  {
+   "en": "Lissauer’s tract",
+   "zh": "背外侧束，利绍尔束",
+   "abbrev": [],
+   "source_line": 3949
+  },
+  {
+   "en": "long-range projection neuron",
+   "zh": "长程投射神经元",
+   "abbrev": [],
+   "source_line": 3981
+  },
+  {
+   "en": "lipoprotein-related protein 4 (LPR4)",
+   "zh": "脂蛋白相关蛋白4",
+   "abbrev": [
+    "LPR4"
+   ],
+   "source_line": 3946
+  },
+  {
+   "en": "Lloyd Jeffress",
+   "zh": "劳埃德杰夫里斯",
+   "abbrev": [],
+   "source_line": 3952
+  },
+  {
+   "en": "% 局部场电位代表了电极附近的空间加权活动 local field potential (LFP)",
+   "zh": "局部场电位",
+   "abbrev": [
+    "LFP"
+   ],
+   "source_line": 3956
+  },
+  {
+   "en": "low voltage activated (LVA)",
+   "zh": "低电压激活",
+   "abbrev": [
+    "LVA"
+   ],
+   "source_line": 4005
+  },
+  {
+   "en": "small noncoding RNA",
+   "zh": "小非编码核糖核酸",
+   "abbrev": [],
+   "source_line": 6629
+  },
+  {
+   "en": "Ligand-gated channel",
+   "zh": "配体门控通道",
+   "abbrev": [],
+   "source_line": 3924
+  },
+  {
+   "en": "log-likelihood ratio (logLR)",
+   "zh": "对数似然比",
+   "abbrev": [
+    "logLR"
+   ],
+   "source_line": 3971
+  },
+  {
+   "en": "long-term depression (LTD)",
+   "zh": "长时程抑制",
+   "abbrev": [
+    "LTD"
+   ],
+   "source_line": 3984
+  },
+  {
+   "en": "long-term potentiation (LTP)",
+   "zh": "长时程增强",
+   "abbrev": [
+    "LTP"
+   ],
+   "source_line": 3993
+  },
+  {
+   "en": "Louis Kunkel",
+   "zh": "路易斯孔克尔",
+   "abbrev": [],
+   "source_line": 3999
+  },
+  {
+   "en": "Louis Ptácˇek",
+   "zh": "路易斯普塔切克",
+   "abbrev": [],
+   "source_line": 4002
+  },
+  {
+   "en": "Non-coding RNA (ncRNA)",
+   "zh": "非编码核糖核酸",
+   "abbrev": [
+    "ncRNA"
+   ],
+   "source_line": 4814
+  },
+  {
+   "en": "Becker muscular dystrophy",
+   "zh": "贝克肌营养不良",
+   "abbrev": [],
+   "source_line": 767
+  },
+  {
+   "en": "Congenital muscular dystrophy",
+   "zh": "先天性肌营养不良",
+   "abbrev": [],
+   "source_line": 1410
+  },
+  {
+   "en": "Emery-Dreifuss muscular dystrophy",
+   "zh": "埃默里-德赖弗斯肌营养不良",
+   "abbrev": [],
+   "source_line": 2103
+  },
+  {
+   "en": "Fukuyama congenital muscular dystrophy",
+   "zh": "福山型先天性肌营养不良",
+   "abbrev": [],
+   "source_line": 2540
+  },
+  {
+   "en": "local neuron",
+   "zh": "局部神经元",
+   "abbrev": [],
+   "source_line": 3959
+  },
+  {
+   "en": "Long-term facilitation",
+   "zh": "长时程易化",
+   "abbrev": [],
+   "source_line": 3987
+  },
+  {
+   "en": "Lorne Mendell",
+   "zh": "洛恩孟德尔",
+   "abbrev": [],
+   "source_line": 3996
+  },
+  {
+   "en": "Oculopharyngeal dystrophy",
+   "zh": "眼咽型肌营养不良",
+   "abbrev": [],
+   "source_line": 4917
+  },
+  {
+   "en": "PIWI-interacting RNA (piRNA)",
+   "zh": "与Piwi蛋白相作用的核糖核酸",
+   "abbrev": [
+    "piRNA"
+   ],
+   "source_line": 5476
+  },
+  {
+   "en": "dystroglycan",
+   "zh": "肌营养不良蛋白聚糖",
+   "abbrev": [],
+   "source_line": 1981
+  },
+  {
+   "en": "growth associated protein 43 (GAP-43)",
+   "zh": "神经生长相关蛋白-43",
+   "abbrev": [
+    "GAP-43"
+   ],
+   "source_line": 2858
+  },
+  {
+   "en": "Ligand gating",
+   "zh": "配体门控",
+   "abbrev": [],
+   "source_line": 3921
+  },
+  {
+   "en": "light period (LP)",
+   "zh": "光照周期",
+   "abbrev": [
+    "LP"
+   ],
+   "source_line": 3927
+  },
+  {
+   "en": "Logothetis",
+   "zh": "洛戈塞蒂斯",
+   "abbrev": [],
+   "source_line": 3968
+  },
+  {
+   "en": "% 纵向研究 longitudinal study",
+   "zh": "追踪研究",
+   "abbrev": [],
+   "source_line": 3975
+  },
+  {
+   "en": "Long-term memory",
+   "zh": "长时记忆",
+   "abbrev": [],
+   "source_line": 3990
+  },
+  {
+   "en": "low-density lipoprotein receptor-related protein 4 (LRP4)",
+   "zh": "低密度脂蛋白受体相关蛋白",
+   "abbrev": [
+    "LRP4"
+   ],
+   "source_line": 4008
+  },
+  {
+   "en": "Myotonic dystrophy",
+   "zh": "强直性肌营养不良",
+   "abbrev": [],
+   "source_line": 4598
+  },
+  {
+   "en": "pentameric ligand-gated ion channels (pLGIC)",
+   "zh": "五聚体配体门控离子通道",
+   "abbrev": [
+    "pLGIC"
+   ],
+   "source_line": 5293
+  },
+  {
+   "en": "RNA-binding protein",
+   "zh": "核糖核酸结合蛋白",
+   "abbrev": [],
+   "source_line": 6196
+  },
+  {
+   "en": "% voltage-dependent calcium channel voltage-gated Ca^2+ channels (VGCCs, Cav)",
+   "zh": "电压门控~Ca^2+通道",
+   "abbrev": [
+    "VGCCs, Cav"
+   ],
+   "source_line": 7747
+  },
+  {
+   "en": "contactin-associated protein-like 2 (Caspr2)",
+   "zh": "接触蛋白相关蛋白2",
+   "abbrev": [
+    "Caspr2"
+   ],
+   "source_line": 1440
+  },
+  {
+   "en": "DMD",
+   "zh": "进行性肌营养不良症",
+   "abbrev": [],
+   "source_line": 1833
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

@@ -1,0 +1,106 @@
+Chapter 56 / Decision-Making and Consciousness    1405
+Figure 56–7  (Opposite) Persistent neural activity maintains 
+working memory, attention, and plans of action.  The mon­
+key is asked to view a scene and respond to a visual stimulus 
+(S) by either moving its eyes (E) or reaching (R) or grasping 
+(G) with its hand. Each histogram represents the firing rate of 
+a representative neuron as a function of time following pres­
+entation of the visual stimulus. The dashed circles show the 
+response fields. This term is preferable to receptive and move­
+ment field because these neurons are neither purely sensory 
+nor purely motor. The blue line shows where on the screen the 
+monkey is asked to initially fixate its gaze.
+A. Neurons in the lateral intraparietal area (LIP) fire when a 
+monkey is preparing to make an eye movement to an object 
+or when the monkey directs attention to the object’s location. 
+Most LIP neurons are not selective for object features such as 
+shape and color. This neuron fires when the object is presented 
+in the neuron’s response field, which lies in the circled area to 
+the right of where the monkey is looking (1). The neuron’s fir­
+ing is enhanced if the object is presented while the monkey’s 
+attention is directed to this location or if the monkey is asked 
+to plan an eye movement to the location (2). The firing can per­
+sist for several seconds after the stimulus has been removed 
+(2), thereby providing a potential mechanism for maintaining a 
+short-term or working memory of its location. The neuron does 
+not fire if an object is presented outside the neuron’s response 
+field (eg, to the left) (3) even if the monkey is asked to attend to 
+the location of the neuron’s response field (4). An object must 
+appear there even if only briefly (2).
+B. In the medial intraparietal area (MIP), neurons fire when 
+the monkey is preparing to reach for a visual target. This neu­
+ron starts firing shortly after the appearance of a target in the 
+response field of the neuron, in this case, a fixed angle to the 
+right of where the monkey is looking, whether its gaze is on 
+the left edge (2) or the center (3) of the screen, and it continues 
+to fire as the monkey waits to reach. The neuron does not fire 
+when the monkey reaches for a target at the center of its gaze 
+(1) or when the monkey plans to shift its gaze to a target in the 
+response field, without reaching (4). The physical direction of 
+the reach is not a factor in the neuron’s firing: It is the same in 
+1 and 2, and yet the neuron fires only in 2.
+C. In the anterior intraparietal area (AIP), neurons fire when the 
+monkey is looking at or preparing to grasp an object and are 
+selective for objects of particular shapes. This neuron fires when 
+the monkey is viewing a ring (1) or making a memory-guided 
+reach to it in the dark (2). It fires especially strongly when the 
+monkey is grasping the ring under visual guidance (3). It does not 
+fire during viewing or grasping of other objects (4).
+expectations derived from sources such as personal 
+experience, books, friends, and spreadsheets. Some are 
+based on internal (subjective) valuation or preference. 
+Many involve reasoning from sources of evidence 
+that may differ in reliability and that must be weighed 
+against costs and benefits. To what extent do the neu­
+ral mechanisms of perceptual decision-making apply 
+to these other types of decisions?
+Imagine the following scenario. As you leave your 
+home in the morning, you realize that you will be out­
+doors from 4 to 5 pm and must decide whether to carry 
+an umbrella. To make this interesting, assume this 
+occurred before the age of the internet and accurate 
+satellite weather prediction. You must decide based on 
+yesterday’s forecast of “possible chance of rain“, the 
+clear appearance of the sky at 7:00 am, a small drop 
+in the barometric pressure compared to 1 hour before, 
+and the observation that among a dozen pedestrians 
+visible from your window only one seems to be car­
+rying an umbrella. Let us assume further that you 
+have experience with such decisions and have some 
+sense of how reliable these indicators are. Finally, the 
+cumbersomeness of carrying the umbrella is such that 
+your decision boils down to a reasoned assessment of 
+whether rain is more likely than not.
+The right way to make this decision is to consider 
+each of the indicators and ask how likely they would 
+be if rain does or does not occur in the afternoon. 
+These likelihoods are learned estimates of conditional 
+probabilities, the probability of observing the indicator 
+when it rains in the afternoon, and the probability of 
+the same observation when it does not rain. For exam­
+ple, suppose through experience you have learned that 
+the forecast, chance of rain, implies a 1 in 4 chance of 
+rain. Then, the conditional probabilities are 1 in 4 and 
+3 in 4 that it will or will not rain, respectively, given the 
+weather report. The ratio of these two probabilities is 
+termed the likelihood ratio (LR), which is 1 in 3 in this 
+case. If the LR is greater than 1, it favors rain, and if the 
+LR is less than 1, it favors no rain. There is an LR for each 
+of the four indicators. If the product of the four LRs is 
+greater than 1, then you should carry the umbrella.
+For reasons that will be clear in a moment, it is 
+useful take logarithms of LRs, termed the log-likeli­
+hood ratio (logLR). This provides a more natural scale 
+for belief, and it allows us to replace multiplication 
+with addition [recall that log(xy)=log(x)+log(y)]. To 
+appreciate the scale, assume that the one passerby 
+with an umbrella would be equally likely to carry 
+the umbrella whether or not rain is a prospect. Both 
+probabilities are 1 in 2. The LR is therefore 1, and the 
+log(1)=0, which corresponds to the intuition that this 
+observation is uninformative. LRs greater than 1 have 
+positive logarithms, and LRs less than 1 have nega­
+tive logarithms, consistent with the way they bear on 
+the prediction of rain.
+Monkeys can be trained to perform a version of this 
+weather prediction task. In the experiment depicted in 

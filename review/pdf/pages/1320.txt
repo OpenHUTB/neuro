@@ -1,0 +1,105 @@
+Chapter 51 / Sexual Differentiation of the Nervous System    1275
+their mother to a foster mother at birth, their mater­
+nal behavior and stress responses as adults resemble 
+those of their foster mother rather than those of their 
+biological mother. Thus, experience in infancy can lead 
+to lifelong behavioral patterns. Because these patterns 
+impact maternal behavior, their influence can endure 
+over many generations.
+How does brief and early experience lead to such 
+long-lasting changes? One mechanism involves a 
+covalent modification of the genome. Stress responses 
+are coordinated by glucocorticoids acting on gluco­
+corticoid receptors in the hippocampus. Throughout 
+life, tactile stimulation, including grooming, leads to 
+transcriptional activation of the glucocorticoid recep­
+tor gene, which ultimately leads to reduced release of 
+hypothalamic hormones that trigger stress responses. 
+Tactile stimulation during early life also regulates the 
+glucocorticoid receptor gene in a second way. A key 
+site in the glucocorticoid receptor gene is methylated 
+by the enzyme DNA methyltransferase, leading to 
+gene inactivation. Initially, gene methylation occurs 
+in all pups, but pups reared by high-LG mothers are 
+selectively demethylated. Thus, in animals reared by 
+high-LG mothers, the effects of adult experience are 
+potentiated. This is an example of epigenetic modifi­
+cation by which genes can be turned on or off more 
+or less permanently. These animals exhibit blunted 
+behavioral responses to stressful stimuli later in life.
+What are the biological links between early expe­
+rience and behavioral variation? A peptide hormone, 
+oxytocin, plays a major role. Classic work showed that 
+oxytocin regulates provision of milk by the mother, 
+which occurs via reflex ejection in response to suck­
+ling (milk let-down). Oxytocin is synthesized by neu­
+rons in the hypothalamus and released into the general 
+circulation through their projections in the posterior 
+pituitary. It elicits smooth muscle contraction in the 
+mammary gland, resulting in milk ejection. Oxytocin 
+release from the pituitary is controlled by suckling, 
+which provides a sensory stimulus that is conveyed to 
+the hypothalamus by spinal afferent nerves.
+Oxytocin and a related polypeptide hormone vas­
+opressin also play important roles in regulating mater­
+nal bonding and other social behaviors (Chapter 2). In 
+these cases, experience appears to modulate behaviors 
+by affecting both release of oxytocin and levels of the 
+oxytocin receptor in specific brain areas. In both rats 
+and voles, individual differences in the care females 
+provide their offspring correlate with variations in 
+oxytocin receptor level in specific brain areas. Espe­
+cially noteworthy is that oxytocin receptor levels in 
+several regions are higher in female offspring reared 
+by high-LG mothers than in female progeny of low 
+LG-mothers. Thus, sensory stimulation may affect 
+activity of these polypeptide hormone systems, which 
+in turn regulate maternal and other social behaviors.
+A Set of Core Mechanisms Underlies Many Sexual 
+Dimorphisms in the Brain and Spinal Cord
+In the previous few sections, we described neural cir­
+cuits that regulate several sexually dimorphic behav­
+iors. Can we discern any common themes?
+A variety of sexually dimorphic neural circuits, or 
+wiring diagrams, can in principle generate sex differ­
+ences in behavior (Figure 51–11). Although it is chal­
+lenging to trace the chain of causality from genetic 
+factors to dimorphic circuits to sex-specific behaviors, 
+there are a few general possibilities. In one, a neural 
+circuit, from sensory input to motor output, might be 
+unique to one sex. In fact, this alternative is seldom 
+encountered. Most behaviors are shared between the 
+sexes, and even behaviors such as feeding, maternal 
+retrieval of a pup by the scruff of its neck, or biting 
+(during territorial scuffles between males) all call upon 
+similar jaw movements. Consistent with this com­
+monality, it appears that most sexual dimorphisms in 
+behavior arise from sex differences in key neuronal 
+populations within common circuits. The activity and 
+connectivity of these populations alter behavioral out­
+put in a male- or female-typical manner.
+Estrogen can act not only during development 
+but also in adults to periodically reconfigure presyn­
+aptic connectivity within a hypothalamic neural cir­
+cuit, ensuring that female mice only mate when they 
+are ovulating and fertile. These studies paint a picture 
+of dynamic neural circuits in the female brain: Wir­
+ing diagrams are plastic and responsive to hormonal 
+changes across the estrous cycle, which is analogous to 
+the menstrual cycle in humans. Similarly, estrogen also 
+exerts cycle-related effects on dendritic spine plasticity 
+in other brain regions, although the behavioral conse­
+quences in these instances are less well understood.
+Another recurring theme in the developing brain 
+is that masculinization is controlled by estrogen dur­
+ing the organizational phase. This control has pro­
+found enduring effects on social behaviors in adult life. 
+Testosterone (which is aromatized into estrogen) or 
+estrogen treatment of neonatal rodent females mascu­
+linizes the brain. As adults, these females are no longer 
+sexually receptive to males, and in fact display male-
+typical social interactions, albeit at reduced intensity. 
+Providing testosterone to these females, to mimic adult 
+levels of testosterone in males, boosts the intensity of 
+social behaviors, including territorial aggression (the 
+propensity of animals to fight over territory or mates), 

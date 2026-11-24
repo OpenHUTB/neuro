@@ -1,0 +1,90 @@
+Chapter 14 / Modulation of Synaptic Transmission and Neuronal Excitability: Second Messengers    319
+Figure 14–12  A single neurotrans­
+mitter can have either short-term or 
+long-term effects on an ion chan­
+nel. In this example, a short exposure 
+to transmitter activates the cAMP 
+second-messenger system (1), which in 
+turn activates PKA (2). The kinase phos­
+phorylates a K+ channel; this leads to a 
+synaptic potential that lasts for several 
+minutes and modifies the excitability of 
+the neuron (3). With sustained activation 
+of the receptor, the kinase translocates 
+to the nucleus, where it phosphoryl­
+ates one or more transcription factors 
+that turn on gene expression (4). As a 
+result of the new protein synthesis, the 
+synaptic actions are prolonged—closure 
+of the channel and changes in neuronal 
+excitability last days or longer (5). (Pol, 
+polymerase.)
+Receptor
+Adenylyl
+cyclase
+ATP
++ ATP
+Extracellular side
+Membrane
+Cytoplasmic side
+Transmitter
++ ATP
+K+
+Protein
+mRNA
+Transcription
+PKA
+cAMP
+Regulatory
+protein
+Pol
+Enhancer
+Promoter
+Nucleus
+Coding region
+1
+2
+3
+4
+5
++
+–
++
+–
++
+–
++
+P
+P
+P
+pathways to alter the activity of ion channels, recep­
+tors, and synapses in individual neurons. However, 
+in the intact brain, modulatory transmitters released 
+either from diffuse projections over large areas of the 
+brain (Chapter 16) or from more locally targeted con­
+nections can alter the dynamics of brain circuits in a 
+number of important ways. In this section, we exam­
+ine one well-studied example of modulatory control 
+of circuit function—the control of crustacean feeding 
+behavior by the neurons of the stomatogastric gan­
+glion to illustrate the following general properties.
+1.	 Modulatory projection neurons or neurohormones 
+can coordinately influence the properties of large 
+numbers of neurons to change the state of a neu­
+ral circuit or of the entire animal. For example, 
+modulators released from a relatively small number 
+of neurons are important in the control of the transi­
+tions between sleep and wakefulness (Chapter 44).
+2.	 Neuromodulators act over intermediate time scales, 
+ranging from many milliseconds to hours. Fast syn­
+aptic transmission and rapid action potential prop­
+agation are well suited for rapid computation of all 
+kinds of processes important for behavior. Never­
+theless, modulators that act over longer time scales 
+can bias a circuit’s dynamics to expand its dynamic 
+range or to adapt it to the behavioral needs of the 
+animal. For example, many sensory processes will 
+evoke very different responses depending on the 
+behavioral state of the animal, and modulators that 
+alter synaptic strength and intrinsic excitability are 
+often involved in such actions.

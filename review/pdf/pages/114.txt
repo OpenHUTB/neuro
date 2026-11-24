@@ -1,0 +1,117 @@
+Chapter 3 / Nerve Cells, Neural Circuitry, and Behavior    69
+Figure 3–10  The sequence of signals that produces a reflex 
+action.
+A.  The stretching of a muscle produces a receptor potential in 
+the specialized receptor (the muscle spindle). The amplitude 
+of the receptor potential is proportional to the intensity of the 
+stretch. This potential spreads passively to the integrative or 
+trigger zone at the first node of Ranvier. If the receptor poten­
+tial is sufficiently large, it triggers an action potential that then 
+propagates actively and without change along the axon to the 
+axon terminal. At specialized sites in the terminal, the action 
+potential leads to the release of a chemical neurotransmitter, 
+the output signal. The transmitter diffuses across the synaptic 
+cleft between the axon terminal and a target motor neuron that 
+innervates the stretched muscle; it then binds to receptor mol­
+ecules on the external membrane of the motor neuron.
+B.  This interaction initiates a synaptic potential that spreads 
+passively to the trigger zone of the motor neuron’s axon, where 
+it initiates an action potential that propagates actively to the 
+terminal of the motor neuron’s axon. At the axon terminal, 
+the action potential leads to release of a neurotransmitter near 
+the muscle fiber.
+C.  The neurotransmitter binds receptors on the muscle fiber, 
+generating a synaptic potential. The synaptic potential triggers 
+an action potential in the muscle, which causes a contraction.
+Muscle spindle
+Stretch
+Sensory neuron
+Motor neuron
+Graded
+receptor
+potential
+Action
+potential
+Receptor
+potential
+Graded
+synaptic
+potential
+Graded
+synaptic
+potential
+Synaptic
+potential
+Synaptic
+potential
+Action
+potential
+Action
+potential
+Action
+potential
+Action
+potential
+Action
+potential
+Action
+potential
+Action
+potential
+Input
+Stimulus
+Integration
+Conduction Output
+(transmitter
+release)
+Input
+Integration
+Conduction
+Output
+(transmitter
+release)
+Input
+Integration
+Conduction Output
+(behavior)
+Muscle
+A  Sensory signals
+C  Muscle signals
+B  Motor signals
+Contraction
+C
+A
+B
+These stages of signaling have their counterparts in 
+the motor neuron (Figure 3–10B) and in the muscle 
+(Figure 3–10C).
+Nerve Cells Differ Most at the Molecular Level
+The model of neuronal signaling we have outlined is a 
+simplification that applies to most neurons, but there 
+are some important variations. For example, some 
+neurons do not generate action potentials. These are 
+typically local interneurons without a conductive com­
+ponent; they have no axon or such a short one that 
+regeneration of the signal is not required. In these neu­
+rons, the input signals are summed and spread pas­
+sively to the presynaptic terminal region near where 
+transmitter is released. Neurons that are spontane­
+ously active do not require sensory or synaptic inputs 
+to fire action potentials because they have a special 
+class of ion channels that permit Na+ current flow even 
+in the absence of excitatory synaptic input.
+Even cells that are similar morphologically can 
+differ importantly in molecular details. For example, 
+they can have different combinations of ion channels. 
+As we shall learn in Chapter 10, different ion channels 
+provide neurons with various thresholds, excitabil­
+ity properties, and firing patterns. Such neurons can 
+encode synaptic potentials into different firing pat­
+terns and thereby convey different information.
+Neurons also differ in the chemical substances they 
+use as transmitters and in the receptors that receive 
+transmitter substances from other neurons. Indeed, 
+many drugs that act on the brain do so by modifying 
+the actions of specific chemical transmitters or recep­
+tors. Because of physiological differences among neu­
+rons, a disease may affect one class of neurons but 

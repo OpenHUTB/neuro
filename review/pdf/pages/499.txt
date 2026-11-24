@@ -1,0 +1,103 @@
+454    Part IV / Perception
+each of the six cortical layers project to specific targets 
+(Figure 19–14). Recurrent horizontal connections link 
+pyramidal neurons in the same or neighboring col­
+umns, allowing them to share information when acti­
+vated simultaneously by the same stimulus. Neurons 
+in layers II and III also project to layer V in the same 
+column, to higher cortical areas in the same hemi­
+sphere, and to mirror-image locations in the opposite 
+hemisphere. These feedforward connections to higher 
+cortical areas allow complex signal integration, as 
+described later in this chapter.
+Pyramidal neurons in layer V provide the princi­
+pal output from each column. They receive excitatory 
+inputs from neurons in layers II and III in the same 
+and adjacent columns as well as sparse thalamocorti­
+cal inputs. Neurons in the superficial portion of layer 
+V (layer V-A) send feedforward outputs bilaterally 
+to layer IV of higher-order cortical areas (see Figure 
+19–17C) as well as to the striatum. Neurons deeper 
+in layer V (layer V-B) project to subcortical structures, 
+including the basal ganglia, superior colliculus, pon­
+tine and other brain stem nuclei, the spinal cord, and 
+dorsal column nuclei. Layer VI neurons project to local 
+cortical neurons, and back to the thalamus, particu­
+larly to regions of the ventral posterior nuclei provid­
+ing inputs to that column.
+In addition to feedforward signals of information 
+from touch receptors, feedback signals from layers II 
+and III of higher somatosensory cortical areas are pro­
+vided to layer I in lower cortical areas, regulating their 
+excitability. Such feedback signals originate not only 
+in somatosensory cortical areas but also in sensorimo­
+tor areas of the posterior parietal cortex, frontal motor 
+areas, limbic areas, and regions of the medial temporal 
+lobe involved in memory formation and storage. These 
+feedback signals are thought to play a role in the selec­
+tion of sensory information for cognitive processing 
+(by the mechanisms of attention) and in short-term 
+memory tasks. Feedback pathways may also gate sen­
+sory signals during motor activity. Various local inhibi­
+tory interneurons within each column serve to focus 
+columnar output.
+Cortical Columns Are Organized Somatotopically
+The columns within the primary somatic sensory cor­
+tex are arranged topographically such that there is a 
+complete somatotopic representation of the body in 
+each of the four areas of S-I (Figure 19–15). The corti­
+cal map of the body corresponds roughly to the spinal 
+dermatomes (see Figure 18–13). Sacral segments are 
+represented medially, lumbar and thoracic segments 
+centrally, cervical segments more laterally, and the 
+trigeminal representation of the face at the most lateral 
+portion of S-I cortex. Knowledge of the neural map of 
+the body in the brain is important for localizing dam­
+age to the cortex from stroke or head trauma.
+The body surface is represented in at least 10 dis­
+tinct neural maps in the parietal lobe: four in S-I, four in 
+S-II, and at least two in the posterior parietal cortex. As 
+a result, these regions mediate different aspects of tac­
+tile sensation. Neurons in areas 3b and 1 of S-I process 
+details of surface texture, whereas those in area 2 rep­
+resent the size and shape of objects. These attributes of 
+somatic sensation are further elaborated in S-II and the 
+posterior parietal cortex, where neurons are engaged in 
+object discrimination and manipulation, respectively.
+Another important feature of somatotopic maps 
+is the amount of cerebral cortex devoted to each body 
+part. The neural map of the body in the human brain, 
+termed the homunculus, does not duplicate exactly the 
+spatial topography of the skin. Rather, each part of 
+the body is represented in proportion to its importance 
+to the sense of touch. Disproportionately large areas are 
+Figure 19–15  (Opposite) Each region of the primary soma­
+tosensory cortex contains a topographic neural map of the 
+entire body surface. (Adapted, with permission, from Nelson 
+et al. 1980. Copyright © 1980 Alan R. Liss, Inc.)
+A. The primary somatosensory cortex in the macaque monkey 
+lies caudal to the central sulcus as in the human brain. The 
+colored areas on the macaque cortex correspond to the homol­
+ogous Brodmann’s areas of the human brain in Figure 19–12. 
+Area 5 in the macaque monkey is homologous to areas 5 and 7 
+in humans. Area 7 in macaques is homologous to areas 39 and 
+40 in humans. 
+B. The flat map diagram on the right shows the somatosensory 
+cortex of the macaque monkey unfolded along the central sulcus 
+(dotted line that parallels the border between areas 3b and 1). 
+The upper part of the diagram includes cortex unfolded from 
+the medial wall of the hemisphere. Body maps were obtained 
+from microelectrode recordings in the postcentral gyrus. The 
+body surface is mapped to columns within rostrocaudal bands 
+arranged in the order of the spinal dermatomes. The body maps 
+in areas 3b and 1 form mirror images of the distal-proximal or 
+dorsal-ventral axes of each dermatome. Each finger (D5–D1) 
+has its own representation along the medial-lateral axis of the 
+cortex in areas 3b and 1, but inputs from several adjacent fin­
+gers converge in the receptive fields of neurons in areas 2 and 5.
+C. Cortical magnification of highly innervated skin areas. 
+Although the trunk (violet) is covered by a greater area of skin 
+than the fingers (red), the number of cortical columns respond­
+ing to touch on the fingers is nearly three times the number 
+activated by touching the trunk because of the higher innerva­
+tion density of the fingers.

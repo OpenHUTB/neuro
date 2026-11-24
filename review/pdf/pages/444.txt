@@ -1,0 +1,74 @@
+Chapter 17 / Sensory Coding    399
+Figure 17–9  The visual resolution of scenes and objects 
+depends on the density of photoreceptors that mediate the 
+image. The resolution of detail is inversely correlated with the 
+area of the receptive field of individual neurons. Each square 
+or pixel in these images represents a receptive field. The gray 
+scale in each pixel is proportional to the average light intensity 
+in the corresponding receptive field. If there are a small number 
+of neurons, and each spans a large area of the image, the 
+result is a very schematic representation of the scene (A). As 
+the density of neurons increases, and the size of each recep­
+tive field decreases, the spatial detail becomes clearer (B, C). 
+The increased spatial resolution comes at the cost of the larger 
+number of neurons required to transmit the information. (Photo­
+graphs reproduced, with permission, from Daniel Gardner.)
+A  20 × 20  pixels
+B  60 × 60 pixels
+C  400 × 400 pixels
+The brain has evolved to process and respond to 
+this rich ensemble of sensory information. The acti­
+vation of sensory, cognitive, and motor systems in 
+the human brain can be visualized in real time with 
+fMRI techniques. Maurizio Corbetta, Marcus Raichle, 
+and colleagues discovered coherent fluctuations 
+in low-frequency (0.01–0.1 Hz) components of the 
+blood oxygen level–dependent (BOLD) signal dur­
+ing the “resting” state in brain areas that are anatomi­
+cally connected and activated together during specific 
+behaviors. Figure 17–10 highlights three functionally 
+specialized networks of brain areas that respond to 
+auditory (in red), somatomotor (in green), and visual 
+(in blue) inputs. Other areas are multisensory, inte­
+grating information from several different modalities. 
+Spontaneous correlation of firing of these networks in 
+the absence of direct sensory stimuli or performance 
+of motor tasks suggests that excitability within resting 
+state sensory or motor networks may signal readiness 
+to process information for future sensation or action. 
+Deficits in sensory, cognitive, or motor function following 
+local brain injury may result not just from impairment of 
+one specific area, or node, but rather disruption of the cir­
+cuit or circuits that include that node.
+Synapses in sensory pathways provide an opportu­
+nity to modify the signals from receptors. Most neurons 
+in relay nuclei receive convergent excitatory inputs from 
+many presynaptic neurons (Figure 17–11A), integrate 
+those inputs, combine them with inhibitory and top-
+down signals, and transmit the processed information 
+to higher brain areas. Horace Barlow proposed that 
+sensory systems demonstrate efficient coding, which 
+includes sensory relays recoding sensory messages so 
+that their redundancy is reduced, but comparatively 
+little information is lost. Likewise, each receptor neu­
+ron excites multiple postsynaptic relay neurons.
+Convergent excitatory networks provide a mech­
+anism for spatial summation of inputs, strengthen­
+ing signals of functional importance. One example of 
+how such circuits are used is detection of synchronous 
+inputs from multiple nearby locations but not others, 
+thereby providing the first step toward orientation tuning of 
+central neurons. Relay neurons are also interconnected 
+with their neighbors, forming recurrent excitatory con­
+nections that amplify sensory signals. Such recurrent 
+networks are also a feature of some deep learning algo­
+rithms used by artificial neural networks to classify 
+sensory patterns.
+A relay neuron’s receptive field is also shaped by 
+inhibitory input. The inhibitory region of a receptive 
+field provides an important mechanism for enhanc­
+ing the contrast between stimuli, giving the sensory 
+system additional power to resolve spatial detail. 
+Inhibitory interneurons modulate the excitability of 
+neurons in relay nuclei, thereby regulating the amount 
+of sensory information transmitted to higher levels of 

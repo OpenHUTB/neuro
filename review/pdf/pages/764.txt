@@ -1,0 +1,104 @@
+Chapter 30 / Principles of Sensorimotor Control    719
+Feedback Control Uses Sensory Signals to 
+Correct Movements
+To correct movement errors as they arise, movement must 
+be monitored. Systems that perform error correction are 
+known as feedback or closed-loop control because the 
+sensorimotor loop is complete (Figure 30–2B).
+The simplest form of feedback control is one in 
+which the control system generates a fixed response 
+when the error exceeds some threshold. Such a sys­
+tem is seen in most central heating systems in which 
+a thermostat is set to a desired temperature. When the 
+house temperature falls below the specified level, the 
+heating is turned on until the temperature reaches that 
+level. Although such a system is simple and can be 
+effective, it has the drawback that the amount of heat 
+being put into the house does not relate to the discrep­
+ancy between the actual and desired temperature (the 
+error). A better system is one in which the control sig­
+nal is proportional to the error.
+Such proportional control of movement involves 
+sensing the error between the actual and desired posi­
+tion of, for example, the hand. The size of the correc­
+tive motor command is in proportion to the size of the 
+error and in a direction to reduce the error. The amount 
+by which the corrective motor command is increased 
+or decreased per unit of positional error is called the 
+gain. By continuously correcting a movement, feed­
+back control can be robust both to noise in the sensori­
+motor system and to environmental perturbations.
+While feedback control can update commands 
+in response to deviations that arise during the move­
+ment, it is sensitive to feedback delays. Without any 
+delay, as the gain of the feedback controller increases, 
+the system will track a desired position with increas­
+ing fidelity (Figure 30–4). However, as feedback delay 
+increases, the control system may start to oscillate and 
+eventually become unstable. This is because with a 
+delay the system may respond to errors that no longer 
+exist and may therefore even correct in the wrong 
+direction.
+Smooth pursuit eye movement, used to track a 
+moving object, is an example of a movement driven 
+primarily by feedback. Smooth pursuit uses feedback 
+to minimize the velocity error on the retina (the dif­
+ference between the gaze and target velocity). We can 
+compare the efficiency of feedforward and feedback 
+control in minimizing error. Compare how easy it is 
+to fixate on your outstretched stationary finger when 
+quickly rotating your head back and forth versus try­
+ing to track your finger when it is moving it rapidly 
+sinusoidally left and right while your head remains 
+stationary. Although the relative motion of finger to 
+head is the same in both conditions, the former is pre­
+cise because it uses the vestibulo-ocular reflex, whereas 
+the latter uses feedback (requiring an error in velocity 
+to drive the eye movement) and thus is less precise, 
+particularly as the frequency of motion increases.
+In most motor systems, movement control is 
+achieved through a combination of feedforward and 
+feedback processes. We will see later that these two 
+components arise naturally in a unified model of 
+movement production.
+Estimation of the Body’s Current State Relies on 
+Sensory and Motor Signals
+Accurate control of movement requires information 
+about our body’s current state, for example, the posi­
+tions and velocities of the different segments of the 
+body. To grasp an object, we need to know not only the 
+location, shape, and surface properties of the object but 
+also the current configuration of our arm and fingers 
+so as to appropriately shape and position the hand.
+Estimating the state of the body is not a trivial 
+problem. First, as we have seen, sensory signals are 
+delayed due to sensory transduction and conduction 
+time. Therefore, signals from our muscles, joints, and 
+vision are all out of date by the time they reach the 
+central nervous system. Second, the sensory signals 
+we receive are often imprecise and corrupted by neu­
+ral noise. For example, if you touch the underside of a 
+table with the finger of one hand and try to estimate its 
+location on the top of the table with your other hand, 
+you can be off by a considerable distance. Third, we often 
+do not have sensors that directly communicate rele­
+vant information. For example, although we have sen­
+sors that report muscle length and joint angle, we have 
+no sensors within the limb that directly determine the 
+location of the hand in space. Therefore, sophisticated 
+computation is required to estimate current body 
+states as accurately as possible. Several principles have 
+emerged as to how the brain estimates state.
+First, state estimation relies on internal models of 
+sensorimotor transformations. Given the fixed lengths 
+of our limb segments, there is a mathematical relation 
+between the muscle lengths or joint angles of the arm 
+and the location of the hand in space. A neural rep­
+resentation of this relation allows the central nervous 
+system to estimate hand position if it knows the joint 
+angles and segment lengths. Neural circuits that com­
+pute such sensorimotor transformations are examples 
+of internal models (Box 30–1).
+Second, state estimation can be improved by 
+combining multiple sensory modalities. For example, 
+information about the state of our limbs arrives from 

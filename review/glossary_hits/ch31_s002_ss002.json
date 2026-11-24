@@ -1,0 +1,336 @@
+{
+ "unit_id": "ch31_s002_ss002",
+ "entries": [
+  {
+   "en": "activity-regulated cytoskeleton (ARC)",
+   "zh": "活性调节的细胞骨架",
+   "abbrev": [
+    "ARC"
+   ],
+   "source_line": 176
+  },
+  {
+   "en": "desmin",
+   "zh": "肌间线蛋白",
+   "abbrev": [],
+   "source_line": 1776
+  },
+  {
+   "en": "Desmin storage myopathy",
+   "zh": "肌间线蛋白储存性肌病",
+   "abbrev": [],
+   "source_line": 1779
+  },
+  {
+   "en": "F-Actin",
+   "zh": "纤维状肌动蛋白",
+   "abbrev": [],
+   "source_line": 2577
+  },
+  {
+   "en": "Nebulin",
+   "zh": "伴肌动蛋白",
+   "abbrev": [],
+   "source_line": 4635
+  },
+  {
+   "en": "nebulin",
+   "zh": "伴肌动蛋白",
+   "abbrev": [],
+   "source_line": 4644
+  },
+  {
+   "en": "wingless-type MMTV integration site family, member 1 (Wnt1)",
+   "zh": "无翅型乳腺瘤病毒整合位点家族成员1",
+   "abbrev": [
+    "Wnt1"
+   ],
+   "source_line": 7878
+  },
+  {
+   "en": "a disintegrin and metalloproteinase (ADAM)",
+   "zh": "一种去整合蛋白和金属蛋白酶",
+   "abbrev": [
+    "ADAM"
+   ],
+   "source_line": 79
+  },
+  {
+   "en": "% 一种存在于所有细胞中的细胞骨架蛋白，也是肌纤维中主要的细肌丝蛋白；它通过与肌球蛋白之间特殊外学作用而引起肌肉的收缩 actin, actinin",
+   "zh": "肌动蛋白",
+   "abbrev": [],
+   "source_line": 160
+  },
+  {
+   "en": "Charcot-Marie-Tooth disease (CMT)",
+   "zh": "腓骨肌萎缩症",
+   "abbrev": [
+    "CMT"
+   ],
+   "source_line": 1184
+  },
+  {
+   "en": "contactin-associated protein-like 2 (Caspr2)",
+   "zh": "接触蛋白相关蛋白2",
+   "abbrev": [
+    "Caspr2"
+   ],
+   "source_line": 1440
+  },
+  {
+   "en": "dynactin",
+   "zh": "动力肌动蛋白",
+   "abbrev": [],
+   "source_line": 1948
+  },
+  {
+   "en": "Dynactin subunit 1",
+   "zh": "动力肌动蛋白亚单位1",
+   "abbrev": [],
+   "source_line": 1951
+  },
+  {
+   "en": "growth associated protein 43 (GAP-43)",
+   "zh": "神经生长相关蛋白-43",
+   "abbrev": [
+    "GAP-43"
+   ],
+   "source_line": 2858
+  },
+  {
+   "en": "guanylate kinase associated protein (GK-associated protein)",
+   "zh": "鸟苷酸激酶相关蛋白",
+   "abbrev": [],
+   "source_line": 2886
+  },
+  {
+   "en": "G-actin",
+   "zh": "球状肌动蛋白",
+   "abbrev": [],
+   "source_line": 2917
+  },
+  {
+   "en": "KCNJ",
+   "zh": "钾内向整流通道亚家族 J 成员",
+   "abbrev": [],
+   "source_line": 3678
+  },
+  {
+   "en": "lipoprotein-related protein 4 (LPR4)",
+   "zh": "脂蛋白相关蛋白4",
+   "abbrev": [
+    "LPR4"
+   ],
+   "source_line": 3946
+  },
+  {
+   "en": "low-density lipoprotein receptor-related protein 4 (LRP4)",
+   "zh": "低密度脂蛋白受体相关蛋白",
+   "abbrev": [
+    "LRP4"
+   ],
+   "source_line": 4008
+  },
+  {
+   "en": "mammalian target of rapamycin complex 1 (mTORC1)",
+   "zh": "哺乳动物雷帕霉素靶蛋白复合体1",
+   "abbrev": [
+    "mTORC1"
+   ],
+   "source_line": 4089
+  },
+  {
+   "en": "microtubule-associated proteins (MAPs)",
+   "zh": "微管相关蛋白",
+   "abbrev": [
+    "MAPs"
+   ],
+   "source_line": 4385
+  },
+  {
+   "en": "microtubule-associated protein tau",
+   "zh": "微管相关蛋白, tau蛋白",
+   "abbrev": [],
+   "source_line": 4397
+  },
+  {
+   "en": "myelin-associated glycoprotein (MAG)",
+   "zh": "髓磷脂相关糖蛋白",
+   "abbrev": [
+    "MAG"
+   ],
+   "source_line": 4580
+  },
+  {
+   "en": "myofibril",
+   "zh": "肌原纤维",
+   "abbrev": [],
+   "source_line": 4589
+  },
+  {
+   "en": "oligodendrocyte-myelin glycoprotein (OMgp)",
+   "zh": "髓鞘少突胶质细胞糖蛋白",
+   "abbrev": [
+    "OMgp"
+   ],
+   "source_line": 4965
+  },
+  {
+   "en": "skelemins",
+   "zh": "骨架蛋白",
+   "abbrev": [],
+   "source_line": 6596
+  },
+  {
+   "en": "spinobulbar muscular atrophy (SBMA)",
+   "zh": "脊髓延髓肌萎缩症",
+   "abbrev": [
+    "SBMA"
+   ],
+   "source_line": 6718
+  },
+  {
+   "en": "% ‌Tetraspan membrane protein in hair-cell stereocilia‌，也被称为Lhfpl5（Lipoma HMGIC fusion partner-like 5 protein），是一种跨膜蛋白，主要表达在听觉系统的内耳毛细胞立体纤毛上。该蛋白在维持毛细胞的机械敏感性和听觉功能中起着重要作用‌ % 官方命名法 LHFPL5 基因 tetraspan membrane protein in hair-cell stereocilia (TMHS, LHFPL5)",
+   "zh": "毛细胞静纤毛中的四跨膜蛋白",
+   "abbrev": [
+    "TMHS, LHFPL5"
+   ],
+   "source_line": 7134
+  },
+  {
+   "en": "-actin",
+   "zh": "肌动蛋白",
+   "abbrev": [],
+   "source_line": 7937
+  },
+  {
+   "en": "amyotrophic lateral sclerosis (ALS), Lou Gehrig disease",
+   "zh": "肌萎缩侧索硬化",
+   "abbrev": [
+    "ALS"
+   ],
+   "source_line": 396
+  },
+  {
+   "en": "aristaless related homeobox (ARX)",
+   "zh": "Aristaless相关同源异型盒基因",
+   "abbrev": [
+    "ARX"
+   ],
+   "source_line": 585
+  },
+  {
+   "en": "% 昼夜节律转录因子 BMAL1",
+   "zh": "脑和肌肉芳烃受体核转位蛋白1",
+   "abbrev": [],
+   "source_line": 839
+  },
+  {
+   "en": "B-cell lymphoma-2 (Bcl-2)",
+   "zh": "B细胞淋巴瘤-2基因",
+   "abbrev": [
+    "Bcl-2"
+   ],
+   "source_line": 939
+  },
+  {
+   "en": "calcitonin gene–related peptide (CGRP)",
+   "zh": "降钙素基因相关肽",
+   "abbrev": [
+    "CGRP"
+   ],
+   "source_line": 952
+  },
+  {
+   "en": "compound muscle action potential (CMAP)",
+   "zh": "复合肌肉动作电位",
+   "abbrev": [
+    "CMAP"
+   ],
+   "source_line": 1373
+  },
+  {
+   "en": "dentatorubro-pallidoluysian atrophy (DRPLA)",
+   "zh": "齿状核红核苍白球路易体萎缩症",
+   "abbrev": [
+    "DRPLA"
+   ],
+   "source_line": 1755
+  },
+  {
+   "en": "distal myofibrillar myopathy",
+   "zh": "远端肌纤维性肌病",
+   "abbrev": [],
+   "source_line": 1827
+  },
+  {
+   "en": "elastin (ELN)",
+   "zh": "弹性蛋白",
+   "abbrev": [
+    "ELN"
+   ],
+   "source_line": 2042
+  },
+  {
+   "en": "extracellular signal-regulated kinase",
+   "zh": "细胞外信号调节激酶",
+   "abbrev": [],
+   "source_line": 2276
+  },
+  {
+   "en": "extrafusal fiber",
+   "zh": "梭外肌纤维",
+   "abbrev": [],
+   "source_line": 2279
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

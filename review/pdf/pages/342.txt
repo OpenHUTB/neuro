@@ -1,0 +1,107 @@
+Chapter 13 / Synaptic Integration in the Central Nervous System     297
+potentials is unclear, they may provide a temporally 
+precise mechanism for enhancing current through 
+NMDA receptor-channels by providing the depolari­
+zation necessary to remove the Mg2+ block, thereby 
+contributing to the induction of synaptic plasticity 
+(Figure 13–10).
+NMDA receptors are able to mediate another type 
+of nonlinear integration in dendrites as a result of their 
+voltage dependence. Moderate synaptic stimuli are 
+able to activate a sufficient number of AMPA recep­
+tors to produce an intermediate level of depolarization 
+that is able to lead to expulsion of Mg2+ from a frac­
+tion of NMDA receptors. As these receptors begin to 
+conduct cations into the postsynaptic dendrite, they 
+produce a further depolarization that leads to even 
+greater unblocking of Mg2+, increasing further the size 
+of the NMDA receptor EPSC, resulting in even greater 
+depolarization. In some instances, this leads to a local 
+regenerative depolarization, referred to as an NMDA 
+spike. Such NMDA spikes are purely local events—
+they cannot propagate actively in the absence of synap­
+tic stimulation because they require glutamate release. 
+NMDA spikes have been implicated in different forms 
+of synaptic plasticity and in the enhancement of den­
+dritic integration of synaptic inputs.
+Under what conditions do active conductances 
+influence dendritic integration? There is now evi­
+dence that dendrites may switch between passive 
+and active integration depending on the precise tim­
+ing and strength of synaptic inputs. One interesting 
+example of such a switch is the way some cortical 
+neurons respond to inputs arriving at their distal and 
+proximal dendrites. In many neurons, inputs from 
+relatively nearby neurons arrive at more proximal 
+regions of the dendrites, closer to the cell body. Inputs 
+from more distant brain areas arrive at the distal tips 
+of dendrites. Although excitatory synaptic inputs to 
+the distal dendrites usually produce only a very small 
+depolarizing response at the soma, due to electronic 
+decay along the dendritic cable, these inputs can 
+significantly enhance spike firing when paired with 
+excitatory inputs to more proximal regions of the 
+dendrites. Thus, a single strong EPSP at a proximal 
+site (or a single brief somatic current pulse) normally 
+produces a single action potential at the axon initial 
+segment, which can then backpropagate into the den­
+drites. However, when a distal stimulus is paired with 
+a proximal stimulus, the backpropagating spike sum­
+mates with the distal EPSP to trigger a long-lasting type 
+of dendritic spike called a plateau potential, which 
+depends on activation of voltage-gated Ca2+ channels 
+and NMDA receptors. When the plateau potential 
+arrives at the cell body, it can trigger a brief burst of 
+three or more spikes at rates as high as 100 Hz (Figure 
+13–17C). These spike bursts are thought to provide 
+a very potent means of inducing long-term synaptic 
+plasticity and releasing transmitter as the burst prop­
+agates to the presynaptic terminal.
+A more localized form of synaptic integration 
+occurs in dendritic spines. Even though some excita­
+tory inputs occur on dendritic shafts, close to 95% of all 
+excitatory inputs in the brain terminate on spines, sur­
+prisingly avoiding dendritic shafts (see Figure 13–2). 
+Although the function of spines is not completely 
+understood, their thin necks provide a barrier to dif­
+fusion of various signaling molecules from the spine 
+head to the dendritic shaft. As a result, a relatively 
+small Ca2+ current through the NMDA receptors can 
+lead to a relatively large increase in [Ca2+] that is local­
+ized to the head of the individual spine that is synap­
+tically activated (Figure 13–18A). Moreover, because 
+action potentials can backpropagate from the cell body 
+to the dendrites, spines also serve as sites at which 
+information about presynaptic and postsynaptic activ­
+ity is integrated.
+Indeed, when a backpropagating action potential 
+is paired with presynaptic stimulation, the spine Ca2+ 
+signal is greater than the linear sum of the individual 
+Ca2+ signals from synaptic stimulation alone or action 
+potential stimulation alone. This “supralinearity” 
+is specific to the activated spine and occurs because 
+depolarization during the action potential causes 
+Mg2+ to be expelled from the NMDA receptor-channel, 
+allowing it to conduct Ca2+ into the spine. The resultant 
+Ca2+ accumulation thus provides, at an individual syn­
+apse, a biochemical detector of the near simultaneity of 
+the input (EPSP) and output (backpropagating action 
+potential), which is thought to be a key requirement of 
+memory storage (Chapter 54).
+Because the thin spine neck restricts, at least 
+partly, the rise in Ca2+ and, thus, long-term plastic­
+ity to the spine that receives the synaptic input, 
+spines also ensure that activity-dependent changes 
+in synaptic function, and thus memory storage, are 
+restricted to the synapses that are activated. The abil­
+ity of spines to implement such synapse-specific local 
+learning rules may be of fundamental importance 
+for the ability of neural networks to store meaning­
+ful information (Chapter 54). Finally, in some spines, 
+local synaptic potentials are filtered as they propagate 
+through the spine neck and enter the dendrite, such 
+that the size of the EPSP at the cell body is reduced. 
+The regulation of this electrical filtering could pro­
+vide another means of controlling the efficacy with 
+which a given synaptic conductance is able to excite 
+the cell body.

@@ -1,0 +1,103 @@
+Chapter 31 / The Motor Unit and Muscle Action    757
+those experienced by thigh muscles during the swing 
+phase of running (Figure 31–16A).
+Muscles that span more than one joint can be 
+used to control these motion-dependent interactions 
+between body parts. At the end of the swing phase in 
+running, activation of the hamstring muscles causes 
+both the thigh and lower leg to accelerate backward 
+(Figure 31–16B). If a hip extensor muscle is used to 
+accelerate the thigh backward instead of the hamstring 
+muscles, the lower leg would accelerate forward, 
+requiring activation of a knee flexor muscle to control 
+the unwanted lower leg motion so that the foot could 
+be placed on the ground. Use of the two-joint ham­
+string muscles is a more economical strategy, but one 
+that can subject the hamstrings to high stresses during 
+fast movements, such as sprinting. The control of such 
+motion-dependent interactions often involves length­
+ening contractions, which maximize muscle stiffness 
+and the ability of muscle to resist changes in length.
+For most movements, the nervous system must 
+establish rigid connections between some body parts 
+for two reasons. First, as expressed in Newton’s law 
+of action and reaction, a reaction force must provide 
+a foundation for the acceleration of a body part. For 
+example, in a reaching movement performed by a 
+person standing upright, the ground must provide a 
+reaction force against the feet. The muscle actions that 
+produce the arm movement exert forces that are trans­
+mitted through the body to the feet and are opposed 
+by the ground. Different substrates provide different 
+amounts of reaction force, which is why ice or sand can 
+influence movement capabilities.
+Figure 31–17  An initial phase of negative work augments 
+subsequent positive work performed by the muscle. (Repro­
+duced, with permission, from Finni, Komi, and Lepola 2000. 
+Copyright © 2000, Springer-Verlag; Gregor et al. 1988.)
+A. The force in the Achilles tendon (orange) and patellar tendon 
+(purple) vary during the ground-contact phase of two-legged 
+hopping. The feet contact the ground at touchdown (TD) and 
+leave the ground at toe-off (TO). For approximately the first half 
+of the movement, the quadriceps and triceps surae muscles 
+lengthen, performing negative work (negative velocity). The 
+muscles perform positive work when they shorten (positive 
+velocity). The sites of force transducer measurements are 
+indicated by rectangles.
+B. The force exerted by the soleus muscle of a cat running at 
+moderate speed varies from the instant the paw touches the 
+ground (TD) until it leaves the ground (TO). The force exerted by 
+the muscle during the shortening contraction (positive 
+velocity) is greater than the peak forces measured when the 
+muscle contracts maximally against various constant loads 
+(isotonic loading). Negative velocity reflects a lengthening 
+contraction in the soleus muscle. The power produced by the 
+soleus muscle of the cat during running is greater than that 
+produced in an isolated-muscle experiment (dashed line). The 
+phase of negative power corresponds to the lengthening con­
+traction just after the paw is placed on the ground (TD), when 
+the muscle performs negative work.
+B
+Velocity (mm/s)
+Velocity (mm/s)
+Time on
+ground
+TO
+TO
+TD
+TD
+Time
+Time on
+ground
+Force (kN)
+Force (N)
+Power (W)
+Isotonic
+loading
+Running
+A
+Extensors stretching
+Extensors shortening
+Muscle velocity (mm/s)
+TD
+TO
+0
+–250
+–125
+0
+125
+250
+–250
+–125
+125
+250
+0.4
+–0.2
+0.2
+–0.4
+1
+2
+25
+3
+1
+–1

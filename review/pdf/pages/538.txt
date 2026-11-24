@@ -1,0 +1,104 @@
+Chapter 20 / Pain    493
+Opiates also act on receptors in the cerebral cor­
+tex. There is evidence, for example, that opiates can 
+influence the affective component of the pain expe­
+rience by an action in the anterior cingulate gyrus. 
+Most interestingly, there is considerable evidence 
+that placebo analgesia involves endorphin release 
+and can be reversed by naloxone. This finding 
+emphasizes that responses to a placebo do not indi­
+cate that the pain was somehow imaginary. Moreo­
+ver, placebo analgesia is a component of the overall 
+analgesic action of any pain-relieving drug, includ­
+ing morphine, provided that the patient believes that 
+the treatment will be effective. On the other hand, 
+some other psychological interventions to relieve 
+pain, namely hypnosis, do not appear to involve 
+release of endorphins.
+Tolerance to and Dependence on Opioids Are 
+Distinct Phenomena
+The chronic use of morphine invites major problems, 
+most notably tolerance and psychological depend­
+ence (addiction) (Chapter 43). The repeated use of 
+morphine for pain relief can cause patients to develop 
+resistance to the analgesic effects of the drug, such 
+that progressively higher drug doses are required to 
+achieve the same therapeutic effect. One theory holds 
+that tolerance results from uncoupling of the opioid 
+receptor from its G protein transducer. However, as 
+the binding of naloxone to µ-opioid receptors can pre­
+cipitate withdrawal symptoms in tolerant subjects, it 
+appears that the opioid receptor is still active in the 
+tolerance state. Tolerance may therefore also reflect a 
+cellular response to the activation of opioid receptors, 
+a response that counteracts the effects of the opiate 
+and resets the system. It follows that when the opiate 
+is abruptly removed or naloxone is administered, this 
+compensatory response is unmasked and withdrawal 
+results.
+Such physiological tolerance differs from depend­
+ence/addiction, which is a psychological craving for 
+the drug, one that is associated with its misuse and that 
+contributes to opiate use disorders. Given the alarm­
+ing increases in opiate-related deaths, either because of 
+misuse and overdose of prescription opioids or a host 
+of socioeconomic factors, further studies of the mecha­
+nisms that contribute to the development of and dis­
+tinguish between tolerance and addiction are essential. 
+Unquestionably, morphine and other opiate drugs are 
+very useful in the management of postoperative pain. 
+Whether they are equally effective for the management 
+of chronic pain in noncancer patients remains contro­
+versial and needs further study.
+Highlights
+  1.  Peripheral nociceptive axons, with cell bodies 
+in dorsal root ganglia, include small-diameter 
+unmyelinated (C) and myelinated (Aδ) afferents. 
+Larger diameter Aβ afferents respond only to 
+innocuous stimulation but, following injury, can 
+activate central nervous system pain circuitry.
+  2.  All nociceptors use glutamate as their excitatory 
+neurotransmitter; many also express an excita­
+tory neuropeptide cotransmitter, such as sub­
+stance P or CGRP.
+  3.  Nociceptors are also molecularly distinguished 
+by their expression of different receptors sensi­
+tive to temperature, plant products, mechani­
+cal stimuli, or ATP. As many of these molecules, 
+including the Nav1.7 subtype of voltage-gated 
+Na+ channels, are exclusively expressed in sen­
+sory neurons, their selective pharmacological 
+targeting suggests a novel approach to analgesic 
+drug development.
+  4.  Nociceptors terminate in the dorsal horn of the 
+spinal cord where they excite interneurons and 
+projection neurons. Neuropeptides are also 
+released from the peripheral terminals of nocice­
+ptors and contribute to neurogenic inflammation, 
+including vasodilatation of and extravasation 
+from peripheral vessels. The development of 
+antibodies to CGRP, to block vasodilation, is a 
+new approach to managing migraine.
+  5.  A major brain target of dorsal horn projection 
+neurons is the ventroposterolateral thalamus, 
+which processes location and intensity features 
+of the painful stimulus. Other neurons target 
+the parabrachial nucleus (PB) of the dorsolat­
+eral pons. PB neurons, in turn, project to limbic 
+regions of the brain, which process affective/
+emotional features of the pain experience.
+  6.  Allodynia, pain produced by an innocuous stim­
+ulus, results in part from peripheral sensitization 
+of nociceptors. Peripheral sensitization occurs 
+when there is tissue injury and inflammation and 
+involves NSAID-sensitive production of prosta­
+glandins, which lower the threshold for activat­
+ing nociceptors. A great advantage of NSAIDs 
+is that they act in the periphery, illustrating the 
+importance of efforts to develop pharmacother­
+apies, such as antibodies to NGF, which cannot 
+cross the blood–brain barrier, thus reducing their 
+likelihood of having adverse side effects in the 
+central nervous system.
+  7.  Hyperalgesia (exacerbated pain in response to 
+a painful stimuli) and allodynia also arise from 

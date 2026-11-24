@@ -1,0 +1,109 @@
+Chapter 28 / Auditory Processing by the Central Nervous System    661
+Figure 28–5  (Opposite) Interaural differences in the arrival 
+of a sound help localize sound in the horizontal plane.
+A. When a sound such as a pure tone arises from the right, the 
+right ear detects the sound earlier than the left ear. The differ­
+ence in the time of arrival at the two ears is the interaural time 
+delay (ITD). Cochlear nerve fibers and their bushy cell targets 
+fire in phase with pressure changes. Although individual bushy 
+cells may fail to fire at some cycles, a set of cells will encode 
+the timing of a low-frequency sound and its frequency with 
+every cycle. Comparison of the onset of action potentials in the 
+bushy cells at the two sides reveals the ITDs (slanted black 
+lines).
+B. Interaural time differences can be measured by an array of 
+neurons whose inputs from the two ears are delay lines as 
+proposed by Lloyd Jeffress (1948). Action potentials propagate 
+to reach the nearest terminals before they reach the farthest 
+ones; thus, in the delay line from the right, terminals will gen­
+erate synaptic potentials sequentially from right to left, and in 
+the delay line from the left, terminals will generate synaptic 
+potentials sequentially from left to right. Suppose that such 
+postsynaptic neurons are coincidence detectors, firing only 
+when they receive excitatory postsynaptic potentials (EPSPs) 
+simultaneously from the right and left. Sounds that arise at the 
+midline reach the right and left ears simultaneously with no 
+interaural time disparity (ITD = 0). The neuron in the middle of 
+the array that receives input from equally long axons from the 
+two sides will thus receive simultaneous EPSPs from the two 
+sides. When sounds come from the right, signals from the right 
+ear arrive at the central nervous system earlier than those from 
+the left ear (ITD >0). Sound from the right generates synchro­
+nous EPSPs in the (yellow) neuron because the earlier arrival of 
+sound from the right (red) is compensated by a longer conduc­
+tion delay relative to that from the left (blue). Likewise, when 
+sound arises from the left, the ITD <0 and conduction delays 
+from the left (blue) compensate for the early arrival at the left. 
+Such a neuronal circuit produces a map of interaural time dis­
+parities in the coincidence detectors; as sounds move from the 
+right to left, they activate coincidence detectors sequentially 
+from left to right. Such an arrangement of delay lines has been 
+found in the nucleus laminaris of the barn owl, the homolog of 
+the mammalian medial superior olivary nucleus.
+C. Mammals use delay lines only in the nucleus contralateral 
+to a sound source to form a map of interaural time differences. 
+The bitufted neurons of the medial superior olivary nucleus 
+form a sheet that is contacted on its lateral face by bushy cells 
+from the ipsilateral cochlear nucleus and on the medial face by 
+bushy cells from the contralateral cochlear nucleus. (Although 
+it is depicted here schematically in a coronal section of the 
+brain stem, the encoding of interaural disparities is in a sheet 
+of neurons that also has a rostrocaudal dimension.) On the 
+ipsilateral side, the branches of the bushy cell axon are of equal 
+length and thus initiate synaptic currents in their targets in the 
+medial superior olive simultaneously. On the contralateral side, 
+the branches deliver synaptic currents sequentially first to the 
+regions closest to the midline, and then to progressively more 
+lateral regions. Neurons of the medial superior olive detect syn­
+chronous excitation from the two ears only when sounds arise 
+from the contralateral half of space. When sounds arise from 
+the right side, their early arrival at the right ear is compensated 
+by progressively longer conduction delays to activate neurons 
+more and more toward the lateral end of the left medial supe­
+rior olive (the yellow cell is activated by a sound from the far 
+right, as in part B). When sounds arise from the front and there 
+is no interaural time difference, neurons in the anterior end of 
+the medial superior olive are activated synchronously from both 
+sides. Each medial superior olive forms a map of where sounds 
+arise in the contralateral hemifield. (Adapted, with permission, 
+from Yin 2002.)
+intensity at the near ear to be greater than that at the 
+far ear. In humans, interaural intensities can differ 
+in sounds that have frequencies greater than about 
+2 kHz. Interaural intensity differences produced by 
+such head shadowing are detected by a neuronal circuit 
+that includes the medial nucleus of the trapezoid body 
+and the lateral superior olive.
+Although the lateral superior olive does not form 
+a map of the location of sounds in the horizontal plane, 
+it performs the first of several integrative steps that 
+use interaural intensity differences to localize sounds. 
+Neurons in this nucleus balance ipsilateral excitation 
+with contralateral inhibition. Excitation comes from 
+small spherical bushy cells and stellate cells in the ipsi­
+lateral ventral cochlear nucleus. Inhibition comes from 
+a disynaptic pathway that includes globular bushy 
+cells in the contralateral ventral cochlear nucleus and 
+principal neurons of the ipsilateral medial nucleus of 
+the trapezoid body (Figure 28–6A). Sounds that arise 
+ipsilaterally generate relatively strong excitation and 
+relatively weak inhibition, whereas those that arise 
+contralaterally generate stronger inhibition than exci­
+tation. Neurons in the lateral superior olive are acti­
+vated more strongly by sounds from the ipsilateral 
+than from the contralateral hemifield. The firing of 
+lateral superior olivary neurons is a function of the 
+location of the sound source and thus carries informa­
+tion about where sounds arise in the horizontal plane 
+(Figure 28–6B).
+In order to balance excitation and inhibition stim­
+ulated by one sound, the ipsilateral excitation and 
+contralateral inhibition must arrive at neurons in the 
+lateral superior olive at the same time. Thus, excitation 
+that arises monosynaptically from the ipsilateral ven­
+tral cochlear nucleus must arrive at the same time as 
+inhibition that arises disynaptically from the contralat­
+eral ventral cochlear nucleus. The inhibition comes 
+from the medial nucleus of the trapezoid body whose 
+inputs through large axons of globular bushy cells 
+and large calyces of Held produce synaptic responses 

@@ -1,0 +1,75 @@
+Chapter 48 / Formation and Elimination of Synapses    1197
+Figure 48–13  Clustering of acetylcholine (ACh) receptors 
+at the neuromuscular junction results from transcriptional 
+regulation and local protein trafficking.
+A. ACh receptors (AChR) are distributed diffusely on the sur­
+face of embryonic myotubes.
+B. After the muscle is innervated by a motor axon, the num­
+ber of receptors in extrasynaptic regions decreases, whereas 
+receptor density at the synapse increases. This reflects the 
+aggregation of preexisting receptors and enhanced expression 
+of ACh receptor genes in nuclei that lie directly beneath the 
+nerve terminal. In addition, the transcription of receptor genes 
+is repressed in nuclei in extrasynaptic regions. Electrical activ­
+ity in muscle represses ACh gene expression in nonsynaptic 
+nuclei, leading to a lower density of ACh receptors in these 
+regions. The nuclei at synaptic sites are immune to this repres­
+sive effect. Following denervation, ACh receptor gene expres­
+sion is upregulated in extrasynaptic nuclei, although not to 
+the high level attained by synaptic nuclei. Paralysis mimics the 
+effect of denervation, whereas electrical stimulation of dener­
+vated muscle mimics the influence of the nerve and decreases 
+the density of ACh receptors in the extrasynaptic membrane.
+AChR gene
+transcription
+repressed     
+Paralysis
+Denervation
+Reinnervation
+Electrical
+stimulation
+AChR gene
+transcription 
+increased
+AChR gene
+transcription
+increased     
+A  Embryonic muscle ﬁber
+AChR
+B  Adult muscle ﬁber
+Increase in 
+AChR gene
+transcription 
+Aggregation 
+of existing 
+AChR proteins
+Decrease in 
+AChR
+transcription 
+Nucleus
+AChR
+AChR
+AChR
+at postsynaptic sites on dendritic spines in the brain. 
+Local synthesis in muscle is advantageous since ACh 
+receptors synthesized near the ends of fibers would 
+never reach the synapse without degradation.
+Many components of the postsynaptic appara­
+tus are regulated in ways similar to those we have 
+described for ACh receptors—their aggregation 
+depends on agrin and MuSK, and their transcription is 
+enhanced in synaptic nuclei and repressed in extrasyn­
+aptic nuclei by electrical activity. Thus, synaptic com­
+ponents have tailor-made regulatory mechanisms, but 
+many of these components are regulated in parallel.
+The Neuromuscular Junction Matures in 
+a Series of Steps
+The adult neuromuscular junction is dramatically dif­
+ferent in its molecular architecture, shape, size, and 
+functional properties from the simple nerve-muscle 
+contact that initiates neurotransmission in the embryo. 
+Maturation of the nerve terminal, the postsynaptic 
+membrane, and the intervening synaptic cleft occurs 
+in a complex series of steps. We illustrate this stepwise 
+synaptic construction with a continued focus on the 
+development of ACh receptors.

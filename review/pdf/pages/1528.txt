@@ -1,0 +1,104 @@
+Chapter 59 / Disorders of Conscious and Unconscious Mental Processes     1483
+(a former British Prime Minister) and discussed a 
+building job they were both working on.
+The creative mechanisms needed to reconstruct 
+memories of past episodes are also involved when 
+imagining events that might happen in the future. In 
+amnesic patients with damage to the hippocampus, the 
+ability to imagine new events is markedly impaired.
+Behavioral Observation Needs to Be 
+Supplemented With Subjective Reports
+By the middle of the 20th century, it had become clear 
+that the classic behaviorist approach was inadequate 
+for the exploration of many psychological processes. 
+Language acquisition, selective attention, and working 
+memory cannot be understood in terms of relations 
+between stimuli and responses, however complex the 
+relationships postulated.
+The demonstration that some cognitive processes 
+are unconscious requires that we move even further 
+from behaviorism. If we want to explore the whole 
+range of conscious and unconscious cognitive pro­
+cesses, we will not be able to do so by focusing on 
+overt behavior alone. We cannot assume that a subject 
+making purposeful, goal-directed actions is necessar­
+ily aware of the stimuli eliciting the action or even 
+of the action itself. We must supplement behavioral 
+observations with subjective reports. We have to ask 
+the subject, “Did you see the stimulus? Did you move 
+your hand?”
+One hundred years ago, introspection was the 
+major method for obtaining data in psychology. How 
+else could one study consciousness? But different 
+schools of psychology obtained different results and, 
+as John B. Watson emphasized, there seemed to be no 
+objective way of deciding who was right. How can you 
+independently confirm subjective experience? Thus, 
+the method fell into disrepute. During the decades in 
+which psychology was dominated by behaviorism, 
+subjective reports were not considered an appropri­
+ate source of data. As a result, methods for recording 
+subjective reports lag far behind methods for record­
+ing overt behavior. Regrettably, many studies of cogni­
+tive processes still do not require reports of subjective 
+experience from subjects because of the long tradition 
+of excluding such reports.
+The one domain of psychology in which subjective 
+reports continued to be used was psychophysics, the 
+study of the relationship between sensation (physi­
+cal energy) and perception (psychological experience) 
+introduced by Fechner in 1860. Such studies give 
+robust and reliable results and have created some of 
+the few laws in psychology, such as Weber’s law (the 
+just-noticeable difference between two stimuli is pro­
+portional to the magnitude of the stimuli). In these 
+studies, subjects are typically asked “Did you see the 
+stimulus?” or “How confident are you that you saw 
+the stimulus?”
+Signal detection theory, developed in the 1950s, 
+provides a robust methodology for measuring the abil­
+ity to detect a stimulus (discriminability, d′) indepen­
+dently of any reporting biases (Chapter 17). If your 
+discriminability is high, then you will successfully 
+detect small changes in the stimuli. More recently, there 
+has been increasing interest in the second question, 
+“How confident are you that you saw the stimulus?” 
+Reporting one’s confidence requires metacognition, the 
+ability to reflect on our cognitive processes. This abil­
+ity has an important role in the control of behavior. For 
+example, if we realize that we are not performing some 
+task very well, we might slow down and pay more 
+attention to what we are doing.
+The ability to reflect on our perception can be meas­
+ured objectively. Likewise, the ability to reflect on the 
+quality of our cognitive processes can also be assessed 
+quantitatively. If your metacognitive accuracy is high, 
+then you will successfully discriminate between 
+your right and wrong answers. In other words, a cor­
+rect detection will usually be associated with a high 
+degree of confidence, whereas an incorrect detection 
+will be associated with a low degree of confidence. 
+However, your metacognitive accuracy need not be 
+related to your signal detection ability. You could be 
+good at detecting signals while at the same time poor 
+at knowing whether your answers are likely to be right 
+or wrong. In fact, patients with damage to anterior pre­
+frontal cortex retain the ability to detect visual signals 
+but show a marked deficit in metacognitive accuracy.
+Verbal reports cannot, of course, be used in signal 
+detection experiments with laboratory animals or pre­
+verbal infants. One alternative is to identify aspects of 
+behaviors that reflect confidence. For example, if we 
+are confident that we left our keys somewhere in the 
+living room, we will spend more time looking there 
+before we switch to the hall. Louise Goupil and Sid 
+Kouider applied this insight to the study of metacogni­
+tion in preverbal infants. The infants had to remember 
+which of two boxes had contained a toy that was later 
+removed without their knowledge. They spent more 
+time searching inside the correct box. The infants were 
+also more likely to ask an adult for help to open the 
+correct box. These effects did not occur after long inter­
+vals. This behavior suggests that the infants had some 
+insight into their current state of knowledge. They 
+knew when they could no longer remember which was 

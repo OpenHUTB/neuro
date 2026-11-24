@@ -1,0 +1,61 @@
+552    Part IV / Perception
+Figure 23–7  Stereopsis and binocular disparity.
+A. Depth is computed from the positions at which images 
+occur in the two eyes. The image of an object lying in the 
+plane of fixation (green) falls on corresponding points on the 
+two retinas. Images of objects lying in front of the plane of 
+fixation (blue) or behind it (yellow) fall on noncorresponding 
+locations on the two retinas, a phenomenon termed binocular 
+disparity.
+B. Neurons in many visual cortical areas are selective for par­
+ticular ranges of disparity. Each plot shows the responses of a 
+neuron to binocular stimuli with different disparities (abscissa). 
+Some neurons are tuned to a narrow range of disparities and 
+thus have particular disparity preferences (tuned excitatory or 
+tuned inhibitory neurons), whereas others are tuned broadly for 
+objects in front of the fixation plane (near cells) or beyond the 
+plane (far cells). (Adapted, with permission, from Poggio 1995. 
+Copyright © 1995 Oxford University Press.)
+Plane of 
+ﬁxation
+Fovea
+Near
+Far
+Tuned excitatory cells
+A  Binocular disparity of retinal images    
+B  Disparity-selective neurons
+0
+–1.0
+1.0
+0
+–1.0
+1.0
+0
+–1.0
+1.0
+Tuned inhibitory cell
+Horizontal disparity (deg)
+Near and far cells 
+Near
+Far
+Zero
+determine depth, a phenomenon known as disparity 
+capture.
+Random-dot stereograms provide a dramatic dem­
+onstration of the global scope of disparity analysis. The 
+visual information presented to each eye appears to be 
+incoherent, but when the stereogram is viewed binocu­
+larly, the disparity between the random array of dots in 
+the two images allows an embedded shape to become 
+visible (Figure 23–8C). The calculation underlying this 
+percept is not simple, but requires determining which 
+features shown to the left eye correspond to features 
+seen by the right eye and propagating local disparity 
+information across the image.
+Neurons in area V2 display sensitivity to global 
+disparity cues. Distant depth cues can be used to link 
+contour elements that belong to an object, and to sepa­
+rate them from the object background (Figure 23-B).
+In addition to binocular disparity, the visual sys­
+tem also uses many monocular cues to discriminate 
+depth. Depth determination through monocular 

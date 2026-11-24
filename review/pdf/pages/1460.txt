@@ -1,0 +1,96 @@
+Chapter 56 / Decision-Making and Consciousness    1415
+Thus, by studying the neuroscience of decision-
+making, we are also studying the neuroscience of 
+consciousness. There is still much to be learned about 
+the mechanisms of the simplest decisions described in 
+the first part of the chapter. For example, we do not 
+know what sets the bounds and how thresholds are 
+implemented in brain circuits. Nevertheless, answers 
+to these and other fundamental questions are in the 
+crosshairs of modern neuroscience, and therefore, so is 
+human consciousness.
+Highlights
+  1.  A decision is a commitment to a proposition, 
+action, or plan—among options—based on evi­
+dence, prior knowledge, and expected outcomes. 
+The commitment does not necessitate immediate 
+action or any behavior, and it may be modified.
+  2.  Decision-making provides a window on the 
+neuroscience of cognition. It models contingent 
+behavior and mental operations that are free 
+from the immediate demands of sensory process­
+ing and control of the body’s musculature.
+  3.  A decision is formed by applying a rule to the 
+state of evidence bearing on the alternatives. A 
+simple decision rule for choosing between two 
+alternatives employs a criterion. If the evidence 
+exceeds the criterion, then choose the alterna­
+tive supported by the evidence; if not, choose the 
+other alternative.
+  4.  For certain perceptual decisions, the source of evi­
+dence and its neural representation are known.
+  5.  The accuracy of many decisions is limited by 
+considerations of the signal strength and its 
+associated noise. For neural systems, this noise 
+is attributed to the variable discharge of sin­
+gle neurons, hence the variable firing rate of 
+small populations of neurons that represent the 
+evidence.
+  6.  Many decisions benefit from multiple samples of 
+evidence, which are combined across time. Such 
+decision processes take time and require neural 
+representations that can hold and update the 
+accumulated evidence (ie, the decision variable). 
+Neurons in the prefrontal and parietal cortex, 
+which are capable of holding and updating their 
+firing rates, represent the evolving decision vari­
+able. These neurons are also involved in plan­
+ning, attention, and working memory.
+  7.  The speed–accuracy trade-off is controlled by 
+setting a bound or threshold on the amount of 
+evidence required to terminate a decision. It is 
+an example of a policy that makes one decision-
+maker different from another.
+  8.  Many decisions are about propositions, items, or 
+goals that differ in value to the organism. Such 
+value-based decisions depend on stored associa­
+tions between items and valence.
+  9.  The source of evidence for many decisions is mem­
+ory and active interrogation of the environment—
+information seeking. These operations come into 
+play when animals forage and explore, and when 
+a jazz musician improvises.
+10.  Decision-making invites us to consider knowl­
+edge not as an emergent property of neural rep­
+resentations but the result of directed, mostly 
+nonconscious interrogation of evidence bearing 
+on propositions, plans, and affordances. The 
+intention is provisional in that no overt action 
+need ensue. Just as the provisional intention to 
+foveate corresponds to preconscious knowledge 
+of the location of an as yet unidentified object 
+in the periphery, the possibility of reporting to 
+another agent (or self), about whom we have the­
+ory of mind, corresponds to the knowledge of an 
+item in the ways we are aware of it consciously.
+11.  Viewed through the lens of decision-making, con­
+scious awareness of an item might arise when the 
+nonconscious brain reaches a decision to report to 
+another mind. The affordance has the quality of 
+narrative, much like silent speech or the idea pre­
+ceding its expression in language. It also imbues 
+objects with a presence in the environment inhab­
+ited by other minds, hence independent of the 
+mind of the perceiver. It confers private and public 
+content to aspects of the object as perceived.
+ Michael N. Shadlen 
+ Eric R. Kandel 
+Selected Reading
+Clark A. 1997. Being There: Putting brain, body, and world 
+together again. Cambridge, MA: MIT Press. 269 pp.
+Dehaene S. 2014. Consciousness and the Brain: Deciphering How 
+the Brain Codes Our Thoughts. New York: Viking.
+Dennett D. 1991. Consciousness Explained. Boston: Little, 
+Brown.
+Donlea JM, Pimentel D, Talbot CB, et al. 2018. Recurrent circuitry 
+for balancing sleep need and sleep. Neuron 97:378–389.e4.

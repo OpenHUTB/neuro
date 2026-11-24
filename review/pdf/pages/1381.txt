@@ -1,0 +1,101 @@
+1336    Part VIII / Learning, Memory, Language and Cognition
+models for studying associative learning and memory 
+in the mammalian brain. In part, this is due to the fact 
+that the behavioral paradigm has been applied suc­
+cessfully across diverse species, from flies to humans, 
+and thus builds upon the earlier progress that inverte­
+brate models have made.
+Learning-Induced Changes in the Structure 
+of the Brain Contribute to the Biological Basis 
+of Individuality
+To what extent do the anatomical alterations in syn­
+apses required for long-term memory storage alter the 
+large-scale functional architecture of the mature brain? 
+The answer is well illustrated by the fact that the maps 
+of the body surface in the primary somatic sensory cor­
+tex differ among individuals in a manner that reflects 
+their use of specific sensory pathways. This remark­
+able finding results from the expansion or retraction 
+of the connections of sensory pathways in the cortex 
+according to the specific experience of the individual 
+(Chapter 49).
+The reorganization of afferent inputs as a result of 
+behavior is also evident at lower levels in the brain, 
+specifically at the level of the dorsal column nuclei, 
+which contain the first synapses of the somatic sensory 
+system. Therefore, organizational changes probably 
+occur throughout the somatic afferent pathway.
+The process by which experience alters the maps 
+of somatosensory inputs in the cortex is illustrated in 
+an experiment in which adult monkeys were trained to 
+use their middle three fingers at the expense of other 
+fingers to obtain food. After several thousand trials of 
+this behavior, the area of cortex devoted to the middle 
+fingers expanded greatly (Figure 53–16A). Thus, prac­
+tice may expand synaptic connections by strengthen­
+ing the effectiveness of existing connections.
+The normal development of somatosensory input 
+to cortical neurons may depend on the level of activ­
+ity in neighboring afferent axons. In one experiment 
+using monkeys, the skin surfaces of two adjacent fin­
+gers were surgically connected so that the connected 
+fingers were always used together, thus ensuring that 
+their afferent somatosensory axons were normally 
+coactivated. As a result, the normally sharp disconti­
+nuity between the zones in the somatosensory cortex 
+that receive inputs from these digits was abolished. 
+Thus, normal development of the boundaries of rep­
+resentation of adjacent fingers in the cortex may be 
+guided not only genetically but also through experi­
+ence. Fine tuning of cortical connections may depend 
+on associative mechanisms such as LTP, similar to the 
+role of cooperative activity in shaping the develop­
+ment of ocular dominance columns in the visual sys­
+tem (Chapter 49).
+This plasticity is evident in humans as well. People 
+trained to perform a task with their fingers show an 
+expansion in the fMRI signal in the primary motor 
+cortex during performance of the task (Figure 53–16B). 
+Thomas Elbert explored the hand representation in 
+the motor cortex of string instrument players. These 
+musicians use their left hand for fingering the strings, 
+manipulating the fingers in a highly individuated way. 
+By contrast, the right hand, used for bowing, is used 
+almost like a fist. The representation of the right hand 
+in the cortex of string instrument players is the same as 
+that of nonmusicians. But the representation of the left 
+hand is greater than in nonmusicians and substantially 
+more prominent in players who started to play their 
+instrument prior to age 13 years (Figure 53–16B).
+Because each of us is brought up in a somewhat 
+different environment, experiencing different com­
+binations of stimuli and developing motor skills in 
+different ways, each individual’s brain is uniquely 
+modified. This distinctive modification of brain archi­
+tecture, along with a unique genetic makeup, consti­
+tutes a biological basis for individuality.
+Highlights
+1.	 Many aspects of personality are guided by implicit 
+memory. A great deal of what we experience—
+what we perceive, think, fantasize—is not directly 
+controlled by conscious thought.
+2.	 In mammals, both innate and learned defensive 
+responses involve the amygdala. The amygdala-
+based defense system quickly learns about new 
+dangers. It can associate a new neutral (con­
+ditioned) stimulus with a known threatening 
+(unconditioned) stimulus on a single paired expo­
+sure, and this learned association is often retained 
+throughout life.
+3.	 During Pavlovian conditioning, the strength of 
+synaptic transmission is modified in the lateral 
+amygdala by pairing the conditioned and uncon­
+ditioned stimuli. As a result, electrophysiological 
+responses of neurons in the lateral amygdala are 
+enhanced and behavioral learning occurs.
+4.	 Many of the molecular mechanisms underlying 
+threat conditioning in invertebrates also contrib­
+ute to conditioning in mammals.
+5.	 Damage to the human amygdala impairs implicit 
+threat conditioning but does not affect the explicit 
+memory of having been conditioned.

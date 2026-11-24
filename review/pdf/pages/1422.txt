@@ -1,0 +1,103 @@
+Chapter 55 / Language    1377
+does not appear to reflect a process in which innately 
+provided options are chosen based on language experi­
+ence. Rather, infants learn language implicitly through 
+detailed analysis of the patterns of statistical variation 
+in the natural speech they hear and sophisticated anal­
+ysis of information provided through social interaction 
+(eg, eye gaze). The learning of these patterns in turn 
+alters perception to favor the native language. In sum­
+mary, both the statistical properties of language and 
+the social cues provided during language interactions 
+help infants learn. Language evolved to capitalize on 
+the kinds of cues that infants are innately able to recog­
+nize. This mirrors the argument that the development 
+of phonetic units was significantly influenced by the 
+features of mammalian hearing, ensuring that infants 
+would find it easy to discriminate phonemes, the fun­
+damental units of meaning in language.
+There Is a Critical Period for Language Learning
+Children learn language more naturally and efficiently 
+than adults, a paradox given that the cognitive skills of 
+adults are superior. Why should this be the case?
+Many consider language acquisition to be an 
+example of a skill that is learned best during a criti­
+cal period in development. Eric Lenneberg proposed 
+that maturational factors at puberty cause a change in 
+the neural mechanisms that control language acquisi­
+tion. Evidence supporting this view comes from clas­
+sic studies of Chinese and Korean immigrants to the 
+United States who had been immersed in English at 
+ages ranging from 3 to 39 years. When asked to iden­
+tify errors in sentences containing grammatical mis­
+takes, an easy task for native speakers, the responses 
+of second-language learners declined with the age of 
+arrival in the United States. A similar trend emerges 
+when one compares individuals exposed to ASL from 
+birth to those exposed between 5 and 12 years of age. 
+Those exposed from birth were best at identifying 
+errors in ASL, those exposed at age 5 were slightly 
+poorer, and those exposed after the age of 12 years 
+were substantially poorer.
+What restricts our ability to learn a new language 
+after puberty? Developmental studies suggest that 
+prior learning plays a role. Learning a native language 
+produces a neural commitment to detection of the acous­
+tic patterns of that language, and this commitment 
+interferes with later learning of a second language. 
+Early exposure to language results in neural circuitry 
+that is “tuned” to detect the phonetic units and pro­
+sodic patterns of that language. Neural commitment 
+to native language enhances the ability to detect pat­
+terns based on those already learned (eg, phonetic 
+learning supports word learning) but reduces the 
+ability to detect patterns that do not conform. Learn­
+ing the motor patterns required to speak a language 
+also results in neural commitment. The motor patterns 
+learned for one language (eg, lip rounding in French) 
+can interfere with those required for pronunciation of 
+a second language (eg, English) and thus can hinder 
+efforts to pronounce the second language without an 
+accent. Early in life, two or more languages can be eas­
+ily learned because interference effects are minimal 
+until neural patterns are well established.
+Neurobiologist Takao Hensch has been working 
+on identifying the chemical switches that open and 
+close neurodevelopmental critical periods in learning, 
+including those in animals and humans. Hensch has 
+found that the neurotransmitter γ-aminobutyric acid 
+(GABA) opens the critical period by inhibiting the fir­
+ing of excitatory neurons, bringing them into balance 
+with the firing of inhibitory neurons so as to create 
+an excitatory–inhibitory (EI) balance. Studies testing 
+this hypothesis in humans are difficult to conduct, but 
+investigations on the infants of mothers who altered 
+the EI balance of the fetus during pregnancy by taking 
+psychotropic medications (serotonin reuptake inhibi­
+tors [SRIs]) for depression support the EI hypothesis. 
+One of fluoxetine’s off-target effects is to increase the 
+sensitivity of some GABA receptors to GABA. When 
+compared to infants of depressed mothers who were 
+not exposed prenatally to SRIs and control mothers 
+without depression or SRIs, infants exposed prenatally 
+to SRIs showed an accelerated phonetic learning pro­
+cess, indicating that the well-established timing of the 
+early transition in infants’ phonetic perception can be 
+altered.
+We do not completely lose the ability later in life 
+to learn a new language, but it is far more difficult. 
+Regardless of the age at which learning begins, second-
+language learning is improved by a training regimen 
+that mimics critical components of early learning—
+long periods of listening in a social context (immer­
+sion), the use of both auditory and visual information, 
+and exposure to simplified and exaggerated speech 
+resembling “parentese.”
+The “Parentese” Speaking Style Enhances 
+Language Learning
+Everyone agrees that when adults talk to their chil­
+dren they sound unusual. Discovered by linguists and 
+anthropologists in the early 1960s as they listened to 
+languages spoken around the world, “motherese” (or 
+“parentese,” as fathers produce it as well) is a spe­
+cial speaking style used when addressing infants and 

@@ -1,0 +1,105 @@
+1314    Part VIII / Learning, Memory, Language and Cognition
+eye blink reflexes, and also defensive behaviors such 
+as freezing. These simple forms of implicit memory 
+involve changes in the effectiveness of the synaptic 
+pathways that mediate the behavior.
+Habituation Results From Presynaptic Depression 
+of Synaptic Transmission
+Habituation is the simplest form of implicit learning. It 
+occurs, for example, when an animal learns to ignore 
+a novel stimulus. An animal reacts to a new stimulus 
+with a series of orienting responses. If the stimulus is 
+neither beneficial nor harmful, the animal learns to 
+ignore it after repeated exposure.
+The physiological basis of this behavior was first 
+investigated by Charles Sherrington while studying 
+posture and locomotion in cats. Sherrington observed a 
+decrease in the intensity of certain reflexes in response 
+to repeated electrical stimulation of the motor path­
+ways. He suggested that this decrease, which he called 
+habituation, is caused by diminished synaptic effective­
+ness in the stimulated pathways.
+Habituation was later investigated at the cellular 
+level by Alden Spencer and Richard Thompson. They 
+found close cellular and behavioral parallels between 
+habituation of a spinal flexion reflex in cats (the with­
+drawal of a limb from a noxious stimulus) and habitu­
+ation of more complex human behaviors. They showed 
+that during habituation the strength of the input from 
+local excitatory interneurons onto motor neurons in 
+the spinal cord decreased, whereas the input to the 
+same interneurons from sensory neurons innervating 
+the skin was unchanged.
+Because the organization of interneurons in the 
+vertebrate spinal cord is quite complex, it was difficult 
+to analyze further the cellular mechanisms of habitu­
+ation in the flexion reflex. Progress required a simpler 
+system. The marine mollusk Aplysia californica, which 
+has a simple nervous system of about 20,000 central 
+neurons, proved to be an excellent system for studying 
+implicit forms of memory.
+Aplysia has a repertory of defensive reflexes for 
+withdrawing its respiratory gill and siphon, a small 
+fleshy spout above the gill used to expel seawater and 
+waste (Figure 53–2A). These reflexes are similar to the 
+withdrawal reflex of the leg studied by Spencer and 
+Thompson. Mild touching of the siphon elicits reflex 
+withdrawal of both the siphon and gill. With repeated 
+stimulation, these reflexes habituate. As we shall see, 
+these responses can also be dishabituated, sensitized, 
+and classically conditioned.
+The neural circuit mediating the gill-withdrawal 
+reflex in Aplysia has been studied in detail. Touching 
+the siphon excites a population of mechanoreceptor 
+sensory neurons that innervate the siphon. The release 
+of glutamate from sensory neuron terminals gener­
+ates fast excitatory postsynaptic potentials (EPSPs) 
+in interneurons and motor cells. The EPSPs from the 
+sensory cells and interneurons summate on motor 
+cells both temporally and spatially, causing them to 
+discharge strongly, thereby producing vigorous with­
+drawal of the gill. If the siphon is repeatedly touched, 
+however, the monosynaptic EPSPs produced by sen­
+sory neurons in both interneurons and motor cells 
+decrease progressively, paralleling the habituation 
+of gill withdrawal. In addition, repeated stimulation 
+also leads to a decrease in the strength of synaptic 
+transmission from the excitatory interneurons to the 
+motor neurons; the net result is that the reflex response 
+diminishes (Figure 53–2B,C).
+What reduces the effectiveness of synaptic trans­
+mission between the sensory neurons and their post­
+synaptic cells during repeated stimulation? Quantal 
+analysis (Chapter 15) revealed that the amount of syn­
+aptic glutamate released from presynaptic terminals 
+of sensory neurons decreases. That is, fewer synaptic 
+vesicles are released with each action potential in the 
+sensory neuron; the sensitivity of the postsynaptic glu­
+tamate receptors does not change. Because the reduc­
+tion in transmission occurs in the activated pathway 
+itself and does not require another modulatory cell, the 
+reduction is referred to as homosynaptic depression. This 
+depression lasts many minutes.
+An enduring change in the functional strength 
+of synaptic connections thus constitutes the cellu­
+lar mechanism mediating short-term habituation. As 
+change of this type occurs at several sites in the gill-
+withdrawal reflex circuit, memory is distributed and 
+stored throughout the circuit. Depression of synaptic 
+transmission by sensory neurons, interneurons, or 
+both is a common mechanism underlying habituation 
+of escape responses of crayfish and cockroaches as well 
+as startle reflexes in vertebrates.
+How long can the effectiveness of a synapse 
+change last? In Aplysia, a single session of 10 stimuli 
+leads to short-term habituation of the withdrawal 
+reflex lasting minutes. Four sessions separated by 
+periods ranging from several hours to 1 day produce 
+long-term habituation, lasting as long as 3 weeks 
+(Figure 53–3).
+Anatomical studies indicate that long-term habit­
+uation is caused by a decrease in the number of syn­
+aptic contacts between sensory and motor neurons. 
+In naïve animals, 90% of the sensory neurons make 
+physiologically detectable connections with identi­
+fied motor neurons. In contrast, in animals trained for 

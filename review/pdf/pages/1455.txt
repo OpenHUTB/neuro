@@ -1,0 +1,94 @@
+1410    Part VIII / Learning, Memory, Language and Cognition
+Box 56–1  Affordances, Perception, and Knowledge
+James J. Gibson, known for his ecological theory of per­
+ception, referred to affordances as properties of objects 
+and the environment. The term comes from the verb 
+afford. An object affords possible behaviors, such as lift­
+ing, grabbing, filling, hiding in, drawing/writing upon 
+(eg, parchment) or with (eg, a brush), or walking upon. 
+The affordance refers to the potential behaviors of the 
+animal. The same object, say a stone, could afford grasp­
+ing, dropping, breaking (ie, used as a tool), throwing (as 
+a missile weapon), or pinning (as a paperweight).
+Gibson was widely criticized for claiming that per­
+ceptual processes picked up these affordances directly 
+from the optical array, what he termed “direct percep­
+tion.” The term is commonly misunderstood as antitheti­
+cal to computational accounts of information processing. 
+By “direct perception,” Gibson did not mean that there 
+were no computations on the data received through the 
+senses. He promoted the mathematical understanding 
+of these operations. He meant that we do not perceive 
+the intermediates.
+We do perceive the parts of objects that are acciden­
+tally occluded by something in our line of sight, and we 
+perceive the back of an opaque object that is occluded 
+by its front. We do not perceive the outlines, the line art, 
+and many other details, but that is not to say that they do 
+not register on the retina and the visual cortex. Gibson 
+held that representation of visual information is not a 
+sufficient condition for perception. From the perspective 
+of the neuroscience of decision-making, one might place 
+emphasis on the representation of potential behavior—
+something like a provisional commitment to a plan.
+Affordance still refers to a category of actions, but it 
+is about the organization of the action (eg, throwing) or 
+strategy, and also—but not necessarily—a quality of the 
+object. The modifier, “provisional,” emphasizes that the 
+action may not actually ensue now or ever. This modi­
+fier would have been superfluous in Gibson’s use of the 
+term affordance, because an affordance was a property of 
+the object (in his ecological framework) and therefore 
+had a permanence independent of the perceiver.
+of the latter draws on learning and foraging; we learn, 
+through play and social interaction (eg, school), how 
+to look for hidden items and how to explore in a goal-
+directed way.
+The beautiful thing about this construction is that 
+an answer to the question confers a kind of meaning. 
+Even for such a mundane question like “Might I look 
+there?,” an affirmative answer—a decision to (possibly) 
+look at an as yet undefined object in the periphery of 
+one’s visual field—confers a spatial knowledge about 
+the item. Before we have looked directly at it to identify 
+what it is, we know about its thereness. From the perspec­
+tive of decision-making, the location of an object is not 
+perceived because there is a neural activity in a map of 
+the visual field. Rather, the location is perceived because 
+some aspect of the visual field—a fleck of contrast, change 
+in brightness, appearance or disappearance—answered 
+the question above in the affirmative.
+This way of thinking helps us understand the dis­
+ease states known by the term agnosia, from the Greek 
+word meaning “absence of knowledge.” The classic 
+example is visual hemineglect, which is caused by dam­
+age to the parietal lobe (Chapter 59). A patient with a 
+right parietal lesion will ignore the left side of the vis­
+ual field and also the left side of objects even when the 
+entire object is in the right visual field (Figure 56–10; see 
+also Figure 59–1). Unlike the left side blindness, called 
+homonymous hemianopsia (or hemiblind), which 
+accompanies damage to the right visual cortex (homon­
+ymous because it is the same regardless of which eye is 
+used), the patient with a parietal lesion does not com­
+plain of an inability to see. She is unaware of the deficit, 
+so much so that crossing a street is a major hazard.
+A hemiblind patient with damage to the right vis­
+ual cortex still expects to interrogate and receive infor­
+mation from the left visual field. When that patient 
+receives no visual information, he knows to turn to 
+face parallel to the street, thereby placing its contents 
+in the intact right hemifield. In contrast, the patient 
+with hemineglect does not interrogate the left hemi­
+field in the first place. She does not perceive a lack of 
+visual information because the apparatus to conduct 
+the interrogation is not working. Like most deficits, 
+there is enough redundancy in the brain (or the dam­
+age partial) that some visual capacities are present. In 
+fact, when confronted with a single spot of light on a 
+dark background, the same patient may report its pres­
+ence accurately even in the affected hemifield.
+There are other versions of hemineglect that 
+involve an absence of knowledge of the body. For 
+example, a patient with a right parietal injury may 
+deny that her left arm is hers. She may recognize it as 

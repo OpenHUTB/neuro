@@ -1,0 +1,98 @@
+Chapter 23 / Intermediate-Level Visual Processing and Visual Primitives     555
+Figure 23–10  Directional selectivity of movement. A neu­
+ron’s selectivity for direction of movement depends on the 
+response latencies of presynaptic neurons relative to the onset 
+of a stimulus. The response latencies of presynaptic neurons 
+a and b are somewhat longer than those of neurons d and e. 
+When a stimulus moves from left to right, neurons a and then 
+b are activated first, but because their response latencies are 
+longer, their inputs arrive at the target neuron superimposed 
+with the inputs from neurons d and e, and the summated 
+inputs cause the neuron to fire. In contrast, stimuli moving 
+leftward produce signals that arrive in the target neuron at dif­
+ferent times and therefore do not reach the cell’s threshold for 
+firing. (Abbreviation: EPSP, excitatory postsynaptic potential.) 
+(Adapted, with permission, from Priebe and Ferster 2008. 
+Copyright © 2008 Elsevier.)
+a
+b
+c
+d
+e
+a
+b
+c
+Target 
+cell
+d
+e
+Preferred direction
+Nonpreferred direction
+Summed 
+EPSPs
+Threshhold
+Spiking 
+response 
+in target
+cell 
+e
+d
+c
+b
+a
+a
+b
+d
+e
+b
+c
+Stimulus onset
+different directions and at different velocities (Figure 
+23–11A).
+Determining the direction of motion of an object 
+requires resolving multiple cues. This can be dem­
+onstrated readily by placing one grating on top of 
+another and moving the two in different directions. 
+The resulting checkerboard pattern appears to move 
+in an intermediate direction between the trajectories of 
+the individual gratings (Figure 23–11B). This percept 
+depends on the relative contrast of the gratings and the 
+area of grating overlap. With large relative contrasts, 
+the gratings appear to slide across each other, moving 
+in their individual directions rather than together in a 
+common direction.
+An important determinant of perceived direction 
+is scene segmentation, the separation of moving ele­
+ments into foreground and background. In a scene 
+with moving objects, segmentation is not based on 
+local cues of direction; instead, perception of direction 
+depends on scene segmentation. The barber-pole illu­
+sion provides another example of the predominance 
+of global relationships over the perception of simple 
+attributes. The rotating stripes are perceived as mov­
+ing vertically along the long axis of the pole (Figure 
+23–11C). The perception of motion in the visual field 
+uses a complex algorithm that integrates the bottom-
+up analysis of local motion signals with top-down 
+scene segmentation.
+Integration of local motion signals in monkeys 
+has been observed in the middle temporal area (area 
+MT or V5), an area specializing in motion. The neu­
+rons in this area are selective for a particular direction 
+of movement of an overall pattern, rather than indi­
+vidual components of the pattern. This dependency on 
+the overall pattern is also seen in the correspondence 
+of their responses with the perceived direction in the 
+barber-pole effect.
+Context Determines the Perception of 
+Visual Stimuli
+Brightness and Color Perception Depend on Context
+The visual system measures the surface characteristics 
+of objects by comparing the light arriving from differ­
+ent parts of the visual field. As a result, the percep­
+tion of brightness and color is highly dependent on 
+context. In fact, perceived brightness and color can be 
+quite different from what is expected from the physical 
+properties of an object. At the same time, perceptual 
+constancies make objects appear similar even when 
+the brightness and wavelength distribution of the light 

@@ -1,0 +1,105 @@
+Chapter 13 / Synaptic Integration in the Central Nervous System     279
+into two groups: The GluN1 gene encodes one type 
+of subunit, whereas four distinct GluN2 genes (A–D) 
+encode a second type. Each NMDA receptor contains 
+two GluN1 subunits and two GluN2 subunits.
+Glutamate Receptors Are Constructed From a Set of 
+Structural Modules
+All ionotropic glutamate receptor subunits share a com­
+mon architecture with similar motifs. Eric Gouaux and 
+colleagues have provided important insights into the 
+structure of the ionotropic glutamate receptors, initially 
+through an X-ray crystallographic model of an AMPA 
+receptor composed of four GluA2 subunits. The sub­
+units have a large extracellular amino-terminal domain, 
+which is followed in the primary amino acid sequence 
+by an extracellular ligand-binding domain and a trans­
+membrane domain (Figures 13–4B and 13–5). The 
+transmembrane domain contains three transmembrane 
+α-helixes (M1, M3, and M4) and a loop (M2) between 
+the M1 and M3 helixes that dips into and out of the cyto­
+plasmic side of the membrane. This M2 loop resembles 
+the pore-lining P loop of K+ channels and helps form the 
+selectivity filter of the channel (see Figure 8–12).
+Both extracellular domains are homologous to bac­
+terial amino acid binding protein domains. The ligand-
+binding domain is a bi-lobed clamshell-like structure 
+(Figure 13–5A), whereas the amino-terminal domain 
+is homologous to the glutamate-binding domain of 
+metabotropic glutamate receptors but does not bind 
+glutamate. Instead, in the ionotropic glutamate recep­
+tors, this domain is involved in subunit assembly, the 
+modulation of receptor function by ligands other than 
+glutamate, and/or the interaction with other synaptic 
+proteins to regulate synapse development.
+The ligand-binding domain is formed by two dis­
+tinct regions in the linear sequence of the protein. One 
+region comprises the end of the amino-terminal domain 
+up to the M1 transmembrane helix; the second region is 
+formed by the large extracellular loop connecting the M3 
+and M4 helixes (Figure 13–5A). In the ionotropic recep­
+tors, the binding of a molecule of glutamate within the 
+clamshell triggers the closure of the lobes of the clam­
+shell; competitive antagonists also bind to the clamshell 
+but fail to trigger clamshell closure. This suggests that 
+the conformational change associated with clamshell 
+closure is important for opening the ion channel.
+In addition to the core subunits that form the 
+receptor-channel, AMPA receptors contain additional 
+(or auxiliary) subunits that regulate receptor trafficking 
+to the membrane and function. One important class of 
+auxiliary subunits comprises the transmembrane AMPA 
+receptor regulatory proteins (TARPs). A TARP subunit 
+has four transmembrane domains, and its association 
+with the pore-forming AMPA receptor subunits enhances 
+the surface membrane trafficking, synaptic localization, 
+and gating of the AMPA receptors. The first TARP fam­
+ily member to be identified was stargazin, which was 
+isolated through a genetic screen in the stargazer mutant 
+mouse, so named because these animals have a tendency 
+to tip their heads backward and stare upward. Loss of 
+stargazin leads to a complete loss of AMPA receptors 
+from cerebellar granule cells, which results in cerebellar 
+ataxia and frequent seizures. Other members of the TARP 
+family are similarly required for AMPA receptor traffick­
+ing to the surface membrane in other types of neurons.
+High-resolution cryo-electron microscopy has 
+revealed the structure of TARP subunits in association 
+with the AMPA receptor subunits (Figure 13–5D,E). 
+These studies suggest that interactions between a 
+TARP subunit and the ligand-binding domain clam­
+shell of an AMPA receptor can stabilize the receptor 
+in the glutamate-bound open state, thereby enhancing 
+the channel open time, single-channel conductance, 
+and affinity for glutamate.
+Given the homology among the various subtypes 
+of glutamate receptors, it is not surprising that the 
+overall structure of the kainate and NMDA receptors is 
+similar to that of the homomeric GluA2 receptor. How­
+ever, there are some important differences that give 
+rise to the distinct physiological functions of the dif­
+ferent receptors. The high permeability of the NMDA 
+receptor-channels to Ca2+ has been localized to a single 
+amino acid residue in the pore-forming M2 loop. All 
+NMDA receptor subunits contain the neutral residue 
+asparagine at this position in the pore. In most types 
+of AMPA receptor subunits, the residue at this position 
+is the uncharged amino acid glutamine; in the GluA2 
+subunit, however, the corresponding M2 residue is 
+arginine, a positively charged basic amino acid. Inclu­
+sion of even a single GluA2 subunit prevents the AMPA 
+receptor-channel from conducting Ca2+ (Figure 13–6B), 
+most likely as a result of strong electrostatic repulsion by 
+the arginine. The opening of AMPA receptor-channels 
+in cells that lack the GluA2 subunit can produce a sig­
+nificant Ca2+ influx because the pores of these receptors 
+lack the positively charged arginine residue.
+Interestingly, the DNA of the GluA2 gene does not 
+encode an arginine residue at this position in the M2 
+loop but rather codes for a glutamine residue. After 
+transcription, the codon for glutamine in the GluA2 
+mRNA is replaced with one for arginine through an 
+enzymatic process termed RNA editing (Figure 13–6A). 
+The importance of this RNA editing was investigated 
+using a genetically modified mouse whose GluA2 gene 
+was engineered so that the relevant nucleotide in the 

@@ -1,0 +1,98 @@
+Chapter 37 / The Cerebellum    917
+Figure 37–7  The interposed and dentate nuclei are involved 
+in the precise timing of agonist and antagonist activa­
+tion during rapid movements.  The interposed (medial) 
+and dentate (lateral) nuclei are highlighted in the drawing of 
+the cerebellum. The records of limb movement show how 
+a monkey normally makes a rapid elbow flexion limb move­
+ment and attempts to make the same movement when the 
+interposed and dentate nuclei are inactivated by cooling. The 
+electromyographic (EMG) traces show limb position and veloc­
+ity and EMG responses of the biceps and triceps muscles. 
+When the deep nuclei are inactivated, activation of the agonist 
+(biceps) becomes slower and more prolonged. Activation of the 
+antagonist (triceps), which is needed to stop the movement at 
+the correct location, is likewise delayed and protracted so that 
+the initial movement overshoots its appropriate extent. Delays 
+in successive phases of the movement produce oscillations 
+similar to the terminal tremor seen in patients with cerebellar 
+damage.
+Position
+Deep nuclei inactive
+Control
+Velocity
+Agonist 
+(biceps) 
+EMG
+Limb
+Antagonist
+(triceps) 
+EMG
+0
+700 ms
+12°
+300°/s
+Interposed and 
+dentate nuclei
+The cerebrocerebellum comprises the lateral parts of 
+the hemispheres (Figure 37–4). These areas are phylo­
+genetically the most recent and are much larger rela­
+tive to the rest of the cerebellum in humans and apes 
+than in monkeys and cats. Almost all of the inputs to 
+and outputs from this region involve connections with 
+the cerebral cortex. The output is transmitted through 
+the dentate nucleus, which projects via the thalamus to 
+contralateral motor, premotor, parietal, and prefrontal 
+cortices. The dentate nucleus also projects to the con­
+tralateral red nucleus. The lateral hemispheres have 
+many functions but seem to participate most exten­
+sively in planning and executing movement. They also 
+have a role in cognitive functions unconnected with 
+motor planning, such as visuospatial and language 
+processes. There is now some correlative evidence 
+implicating the cerebellar hemispheres in aspects of 
+schizophrenia (Chapter 60), dystonia (Chapter 38), and 
+autism (Chapter 62).
+Two important principles of cerebellar function 
+have emerged from recordings of the action potentials 
+of single neurons in the cerebellar cortex and deep 
+cerebellar nuclei during arm movements, along with 
+controlled, temporary inactivation of specific cerebel­
+lar regions.
+First, neurons in these areas discharge vigorously 
+in relation to voluntary movements. Cerebellar out­
+put is related to the direction and speed of movement. 
+The deep nuclei are organized into somatotopic maps 
+of different limbs and joints, as in the motor cortex, 
+although the organization of the cerebellar cortex has 
+been characterized as “fractured somatotopy” with 
+multiple disconnected and partial maps. Moreover, 
+the interval between the onset of modulation of the 
+firing of cerebellar neurons and movement is remark­
+ably similar to that for neurons in the motor cortex. 
+This result emphasizes the cerebellum’s participation 
+in recurrent circuits that operate synchronously with 
+the cerebral cortex.
+Second, the cerebellum provides feedforward con­
+trol of muscle contractions to regulate the timing of 
+movements. Rather than awaiting sensory feedback, 
+cerebellar output anticipates the muscular contractions 
+that will be needed to bring a movement smoothly, 
+accurately, and quickly to its desired endpoint. Failure 
+of these mechanisms causes the intention tremor of 
+cerebellar disorders. For example, a rapid single-joint 
+movement is initiated by the contraction of an ago­
+nist muscle and terminated by an appropriately timed 
+contraction of the antagonist. The contraction of the 
+antagonist starts early in the movement, well before 
+there has been time for sensory feedback to reach the 
+brain, and therefore must be programmed as part of 
+the movement. When the dentate and interposed 
+nuclei are experimentally inactivated, however, con­
+traction of the antagonist muscle is delayed until the 
+limb has overshot its target. The programmed antici­
+patory contraction of the antagonist in normal move­
+ments is replaced by a correction driven by sensory 
+feedback. This correction is itself dysmetric and results 
+in another error, necessitating a new adjustment 
+(Figure 37–7).

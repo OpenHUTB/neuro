@@ -1,0 +1,84 @@
+714    Part V / Movement
+Figure 30–1  The challenges of sensorimotor control.
+others. Many of the principles discussed in this chapter 
+cannot be easily attributed to a single brain or spinal 
+area. Instead, distributed neural processing is likely to 
+underlie the computational mechanisms that subserve 
+sensorimotor control.
+The Control of Movement Poses Challenges for 
+the Nervous System
+Motor systems produce neural commands that act on 
+the muscles, causing them to contract and generate 
+movement. The ease with which we move, from tying 
+our shoelaces to returning a tennis serve, masks the 
+complexity of the control processes involved. Many 
+factors inherent in sensorimotor control are responsi­
+ble for this complexity, which becomes clearly evident 
+when we try to build machines to perform human-like 
+movement (Chapter 39). Although computers can now 
+beat the world’s best players at chess and Go, no robot 
+can manipulate a chess piece with the dexterity of a 
+6-year-old child.
+The act of returning a tennis serve illustrates why 
+the control of movement is challenging for the brain 
+(Figure 30–1). First, motor systems have to contend 
+with different forms of uncertainty, such as our incom­
+plete knowledge with regard to the state of the world 
+and the rewards we might gain. On the sensory side, 
+although the player may see the serve, she cannot be 
+certain where her opponent will aim or where the ball 
+might strike the racket. On the motor side, there is 
+Time-varying
+properties
+eg, tool use,
+muscle fatigue
+Uncertainty
+eg, where the ball
+will strike the racket
+Complex dynamics
+eg, raising arm causes
+postural instability
+Noise
+Sensory
+Motor
+Time delays
+sensory and motor
+Perceived
+Actual
+Multiple degrees of freedom
+Around
+200 joints
+and 600
+muscles
+to control
+uncertainty as to the likely success of different possible 
+returns. Skilled performance requires reducing uncer­
+tainty by anticipating events we may encounter (the 
+trajectory of an opponent’s tennis serve) and by motor 
+planning (adopting an appropriate stance to return the 
+expected serve).
+Second, even if the player can reliably estimate the 
+ball’s trajectory, she must determine from sensory sig­
+nals which of the 600 muscles she will use in order to 
+move her body and racket to intercept the ball. Con­
+trolling such a system can be challenging as it is hard to 
+explore all possible actions effectively in a system with 
+many degrees of freedom (eg, a large number of indi­
+vidual muscles), making learning difficult. We will see 
+how the motor system reduces the degrees of freedom 
+of the musculoskeletal system by controlling groups of 
+muscles, termed synergies, to simplify control.
+Third, unwanted disturbances, termed noise, cor­
+rupt many signals and are present at all stages of sen­
+sorimotor control, from sensory processing, through 
+planning, to the outputs of the motor system. For 
+example, in a tennis serve, such noise will cause the 
+ball to land in different places even when the server is 
+trying to hit the same location on the court. Both sen­
+sory feedback, reflecting the ball’s location, and motor 
+outputs are contaminated with noise. The variability 
+inherent in such noise limits our ability to perceive 
+accurately and act precisely. The amount of noise in 
+our motor commands tends to increase with stronger 
+commands (ie, more force). This limits our ability to 
+move rapidly and accurately at the same time and thus 

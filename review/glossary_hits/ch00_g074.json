@@ -1,0 +1,332 @@
+{
+ "unit_id": "ch00_g074",
+ "entries": [
+  {
+   "en": "soluble N-ethylmaleimide-sensitive factor attachment receptors (SNAREs)",
+   "zh": "可溶性N-乙基马来酰亚胺敏感因子附着受体",
+   "abbrev": [
+    "SNAREs"
+   ],
+   "source_line": 6657
+  },
+  {
+   "en": "vesicular soluble N-ethylmaleimide–sensitive factor attachment protein receptors (v-SNAREs)",
+   "zh": "囊泡可溶性N-乙基马来酰亚胺敏感因子附着受体",
+   "abbrev": [
+    "v-SNAREs"
+   ],
+   "source_line": 7680
+  },
+  {
+   "en": "targetmembrane SNAREs (t-SNAREs)",
+   "zh": "靶膜可溶性N-乙基马来酰亚胺敏感因子附着受体",
+   "abbrev": [
+    "t-SNAREs"
+   ],
+   "source_line": 7058
+  },
+  {
+   "en": "spike timing–dependent plasticity (STDP)",
+   "zh": "脉冲时序的可塑性",
+   "abbrev": [
+    "STDP"
+   ],
+   "source_line": 6694
+  },
+  {
+   "en": "spinal nucleus of the bulbocavernosus (SNB)",
+   "zh": "球海绵体肌脊髓核",
+   "abbrev": [
+    "SNB"
+   ],
+   "source_line": 6700
+  },
+  {
+   "en": "spinobulbar muscular atrophy (SBMA)",
+   "zh": "脊髓延髓肌萎缩症",
+   "abbrev": [
+    "SBMA"
+   ],
+   "source_line": 6718
+  },
+  {
+   "en": "Speech Interpretation \\& Recognition Interface (Siri)",
+   "zh": "语音识别接口",
+   "abbrev": [
+    "Siri"
+   ],
+   "source_line": 6688
+  },
+  {
+   "en": "Spinal trigeminal nucleus (STN)",
+   "zh": "三叉神经脊髓核",
+   "abbrev": [
+    "STN"
+   ],
+   "source_line": 6709
+  },
+  {
+   "en": "% 3型 spinocerebellar ataxias (SCAs)",
+   "zh": "脊髓小脑共济失调",
+   "abbrev": [
+    "SCAs"
+   ],
+   "source_line": 6722
+  },
+  {
+   "en": "sporadic AD",
+   "zh": "散发性阿尔茨海默病",
+   "abbrev": [],
+   "source_line": 6728
+  },
+  {
+   "en": "N-ethylmaleimide-sensitive fusion protein (NSF)",
+   "zh": "N-乙基顺丁烯二酰亚胺敏感性的融合蛋白",
+   "abbrev": [
+    "NSF"
+   ],
+   "source_line": 4880
+  },
+  {
+   "en": "somatic motor system",
+   "zh": "躯体运动系统",
+   "abbrev": [],
+   "source_line": 6663
+  },
+  {
+   "en": "Spinal proprioceptor",
+   "zh": "脊髓本体感受器",
+   "abbrev": [],
+   "source_line": 6706
+  },
+  {
+   "en": "Sonic Hedgehog Protein (Shh)",
+   "zh": "音猬蛋白",
+   "abbrev": [
+    "Shh"
+   ],
+   "source_line": 6673
+  },
+  {
+   "en": "% 深度睡眠的最深阶段，脑电图呈现慢波 stage N3",
+   "zh": "非快速眼动阶段 3",
+   "abbrev": [],
+   "source_line": 6735
+  },
+  {
+   "en": "trigeminal motor nucleus",
+   "zh": "三叉神经运动核",
+   "abbrev": [],
+   "source_line": 7388
+  },
+  {
+   "en": "Bulbocavernosus muscle",
+   "zh": "球海绵体肌",
+   "abbrev": [],
+   "source_line": 920
+  },
+  {
+   "en": "pyramidal motor system",
+   "zh": "锥体运动系统",
+   "abbrev": [],
+   "source_line": 5895
+  },
+  {
+   "en": "spectrin-fodrin",
+   "zh": "血影蛋白-胞影蛋白",
+   "abbrev": [],
+   "source_line": 6685
+  },
+  {
+   "en": "spike discriminator",
+   "zh": "脉冲鉴别器",
+   "abbrev": [],
+   "source_line": 6691
+  },
+  {
+   "en": "Alzheimer disease (AD)",
+   "zh": "阿尔茨海默病",
+   "abbrev": [
+    "AD"
+   ],
+   "source_line": 338
+  },
+  {
+   "en": "bone morphogenetic protein receptors (BMPR)",
+   "zh": "骨形态发生蛋白受体",
+   "abbrev": [
+    "BMPR"
+   ],
+   "source_line": 854
+  },
+  {
+   "en": "extrapyramidal motor system",
+   "zh": "锥体外运动系统",
+   "abbrev": [],
+   "source_line": 2282
+  },
+  {
+   "en": "motor system",
+   "zh": "运动系统",
+   "abbrev": [],
+   "source_line": 4508
+  },
+  {
+   "en": "nucleus of the solitary tract (NST, NTS)",
+   "zh": "孤束核",
+   "abbrev": [
+    "NST, NTS"
+   ],
+   "source_line": 4856
+  },
+  {
+   "en": "primary somatosensory cortex",
+   "zh": "初级体感皮层",
+   "abbrev": [],
+   "source_line": 5549
+  },
+  {
+   "en": "primary somatosensory cortex (S-I, S1)",
+   "zh": "初级躯体感觉皮层",
+   "abbrev": [
+    "S-I, S1"
+   ],
+   "source_line": 5717
+  },
+  {
+   "en": "principal sensory trigeminal nucleus",
+   "zh": "三叉神经感觉主核",
+   "abbrev": [],
+   "source_line": 5736
+  },
+  {
+   "en": "secondary somatosensory cortex (S-II, S2)",
+   "zh": "次级躯体感觉皮层",
+   "abbrev": [
+    "S-II, S2"
+   ],
+   "source_line": 6398
+  },
+  {
+   "en": "soleus muscle",
+   "zh": "比目鱼肌",
+   "abbrev": [],
+   "source_line": 6651
+  },
+  {
+   "en": "Somatosensory cortex",
+   "zh": "体感皮层",
+   "abbrev": [],
+   "source_line": 6660
+  },
+  {
+   "en": "% 发现当这类因子发生突变时，果蝇的幼虫表皮上会长满了短的倒刺，就好像刺猬的模样 sonic hedgehog",
+   "zh": "音猬因子",
+   "abbrev": [],
+   "source_line": 6670
+  },
+  {
+   "en": "sound-pressure level (SPL)",
+   "zh": "声压级",
+   "abbrev": [
+    "SPL"
+   ],
+   "source_line": 6676
+  },
+  {
+   "en": "spatial summation",
+   "zh": "空间累积",
+   "abbrev": [],
+   "source_line": 6679
+  },
+  {
+   "en": "spectral information",
+   "zh": "频谱信息",
+   "abbrev": [],
+   "source_line": 6682
+  },
+  {
+   "en": "spinal preparation",
+   "zh": "脊髓样品",
+   "abbrev": [],
+   "source_line": 6703
+  },
+  {
+   "en": "spinalization",
+   "zh": "脊髓横切术",
+   "abbrev": [],
+   "source_line": 6712
+  },
+  {
+   "en": "ventral spinocerebellar tract (VSCT)",
+   "zh": "腹侧脊髓小脑束神经元",
+   "abbrev": [
+    "VSCT"
+   ],
+   "source_line": 7606
+  },
+  {
+   "en": "Alois Alzheimer",
+   "zh": "阿尔茨海默",
+   "abbrev": [],
+   "source_line": 328
+  },
+  {
+   "en": "Ataxin-1 (ATXN1)",
+   "zh": "共济失调蛋白-1",
+   "abbrev": [
+    "ATXN1"
+   ],
+   "source_line": 624
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

@@ -1,0 +1,98 @@
+Chapter 35 / The Control of Gaze    871
+Figure 35–9  Cortical pathways for 
+saccades.
+A. In the monkey, the saccade generator in 
+the brain stem receives a command from the 
+superior colliculus. That command is relayed 
+through the pontine and mesencephalic burst 
+circuits, providing the motor signals that drive 
+the extraocular muscles for saccades. The col­
+liculus receives direct excitatory projections 
+from the frontal eye fields and the lateral intra­
+parietal area (LIP) and an inhibitory projection 
+from the substantia nigra. The substantia nigra 
+is suppressed by the caudate nucleus, which 
+in turn is excited by the frontal eye fields. 
+Thus, the frontal eye fields directly excite the 
+colliculus and indirectly release it from sup­
+pression by the substantia nigra by exciting 
+the caudate nucleus, which inhibits the sub­
+stantia nigra. The oculomotor vermis (OMV) 
+of the cerebellum, acting through the fastigial 
+nucleus (FN), calibrates the burst to keep 
+saccades accurate.
+B. This lateral scan of a human brain shows 
+areas of cortex activated during saccades. 
+(Adapted from Curtis and Connolly 2008.)
+A lesion of the cerebellar fastigial nucleus 
+causes ipsiversive saccades to overshoot their targets 
+(hypermetric saccades), due to failure of normal termi­
+nation of the saccadic burst. Contraversive saccades 
+undershoot their targets (hypometric saccades). Cor­
+respondingly, damage to the oculomotor vermis dis­
+inhibits the fastigial nucleus and causes hypometric 
+ipsiversive saccades. This may be due to an additional 
+failure to compensate for the position-dependent pas­
+sive forces of the orbital tissues.
+Saccades Are Controlled by the Cerebral Cortex 
+Through the Superior Colliculus
+The pontine and mesencephalic burst circuits provide 
+the motor signals necessary to drive the extraocu­
+lar muscles for saccades. However, among higher 
+Frontal
+eye ﬁeld
+Supplementary
+eye ﬁeld
+Posterior 
+parietal 
+cortex (LIP) 
+Caudate
+nucleus
+Substantia nigra
+pars reticulata
+Selects 
+target
+Relays cortical 
+decision to 
+motor centers
+Transforms 
+cortical target 
+choice into 
+muscle signals
+Superior
+colliculus
+B  Human
+A  Monkey
+Frontal 
+eye ﬁeld
+Supplementary
+eye ﬁeld
+Intraparietal
+sulcus
+Calibrates 
+innervation for 
+saccade 
+accuracy
+Mesencephalic
+and pontine reticular
+formations
+Nucleus reticularis 
+tegmenti pontis
+FN
+OMV
+mammals, eye movements are ultimately driven by 
+cognitive behavior. The decision of when and where to 
+make a saccade that is behaviorally important is usu­
+ally made in the cerebral cortex. A network of corti­
+cal and subcortical areas controls the saccadic system 
+through the superior colliculus (Figure 35–9).
+The Superior Colliculus Integrates Visual and 
+Motor Information into Oculomotor Signals 
+for the Brain Stem
+The superior colliculus in the midbrain is a major visu­
+omotor integration region, the mammalian homolog of 
+the optic tectum in nonmammalian vertebrates. It can 
+be divided into two functional regions: the superficial 
+layers and the intermediate and deep layers.
+The three superficial layers receive both direct 
+input from the retina and a projection from the striate 

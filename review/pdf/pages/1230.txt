@@ -1,0 +1,62 @@
+Chapter 48 / Formation and Elimination of Synapses    1185
+Figure 48–3  (Right) Odorant receptors influence the targeting 
+of sensory axons to discrete glomeruli in the olfactory bulb.  
+(Adapted, with permission, from Sanes and Yamagata 2009.)
+A. Each olfactory receptor neuron expresses one of approxi­
+mately 1,000 possible odorant receptors. Neurons expressing 
+the same receptor are distributed sparsely throughout the 
+olfactory epithelium of the nose. The axons of these neurons 
+form synapses with target neurons in a single glomerulus in 
+the olfactory bulb.
+B. In mouse mutants in which an odorant receptor gene has 
+been deleted, the sensory neurons that would have expressed 
+the gene send their axons to other glomeruli, in part because 
+these neurons now express other receptors.
+C. When one odorant receptor gene replaces another in a set 
+of sensory neurons, their axons project improperly.
+bulb, forming synapse-rich glomeruli (Figure 48–3A). 
+When an individual olfactory receptor is deleted, the 
+axons that normally express the receptor reach the 
+olfactory bulb but fail to converge into specific glo­
+meruli or to terminate on the appropriate postsynap­
+tic cells (Figure 48–3B). Conversely, when neurons are 
+forced to express a different odorant receptor, their 
+axons form glomeruli at a different position within the 
+olfactory bulb (Figure 48–3C).
+Together, these experiments suggest that olfactory 
+receptors not only determine a neuron’s responsive­
+ness to specific odorants but also help the axon to form 
+appropriate synapses on target neurons. Initially, it 
+was suspected that specific olfactory receptors served 
+not only as odor detectors but also as recognition mol­
+ecules. More recent studies provide evidence for a dif­
+ferent mechanism: that second messengers generated 
+from activation of the olfactory receptors influence the 
+expression of recognition molecules that match olfac­
+tory axons with appropriate targets in the olfactory 
+bulb.
+The matching occurs in two steps. First, intrinsic 
+differences in the abilities of olfactory receptors to 
+stimulate formation of the second messenger cyclic 
+adenosine monophosphate lead to differential expres­
+sion of guidance molecules in embryos, generating a 
+coarse matching of olfactory neurons and olfactory 
+bulb targets along the anterior-posterior axis. Second, 
+selective expression of recognition molecules by four 
+groups of olfactory sensory neurons targets them to 
+corresponding domains along the dorsoventral axis of 
+the olfactory bulb.
+Thus, an early phase of molecular recognition 
+generates a coarse map of nose-to-brain connectivity 
+by activity-independent mechanisms (Figure 48–4A). 
+Then, postnatally, odorant receptors are activated by 
+odorants, and because of developmental changes in 
+Olfactory bulb
+Glomeruli
+A  Wild type
+Olfactory receptor cells
+Olfactory
+epithelium
+C  Receptor swap
+B  Receptor deletion
+Receptors

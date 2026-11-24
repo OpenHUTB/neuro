@@ -1,0 +1,70 @@
+1394    Part VIII / Learning, Memory, Language and Cognition
+Figure 56–1  The framework of signal detection theory 
+formalizes the relationship between evidence and deci­
+sions. In panels A through C, we consider simple yes–no 
+decisions in which a decision-maker receives just one 
+measurement.
+A. The height of the curves represents the probability of 
+observing a measurement on the x-axis (be it number of spikes 
+per second, radioactive counts, or blood pressure) under two 
+conditions: signal present or absent. In both cases, the meas­
+urement is variable, giving rise to the spread of possible values 
+associated with the two conditions. If the signal is present, the 
+decision-maker receives a random sample from the Signal + 
+noise probability distribution (red). If the signal is absent, the 
+decision-maker receives a sample from the Noise only prob­
+ability distribution (blue). The decision arises by comparing the 
+measure to a criterion, or threshold, and answering yes or no, 
+signal is present or absent, if the value is greater or less than 
+the criterion.
+B. The criterion is an expression of policy, as illustrated in medi­
+cal decision-making. Suppose the measure is derived from 
+calcifications detected in a screening mammogram—a score 
+combining number, density, and shape. The criterion 1 (left line) 
+for interpreting the test as a positive or negative (breast cancer 
+or not) is liberal. It leads to many false positives (83%), but very 
+few women with cancer receive a negative result. Criterion 
+2 (right line) is conservative. It would miss many cases of 
+cancer, but it would rarely render a positive result to a healthy 
+person. That would make sense if a positive decision were 
+rationale for a dangerous (or painful) procedure.
+C. The receiver operating characteristic shows the combination 
+of proportions of “yes” decisions that are correct (hit rate) and 
+incorrect (false alarm rate) for all possible criteria. The liberal 
+and conservative criteria are shown by the black and gray 
+symbols, respectively.
+D. The framework also applies to decisions between two alter­
+natives. Here, the decision is whether a vibration applied to the 
+index finger has a higher frequency than a vibration applied a 
+few seconds before. The same depiction of overlapping distri­
+butions might conform to neural responses from some part of 
+the brain that represents a sensory stimulus. For example, a 
+neuron in the somatosensory cortex might respond over many 
+individual trials with a higher average spike rate to vibratory 
+stimulation of the finger at 23 Hz than stimulation at 20 Hz. 
+However, the distributions overlap so that on any given presen­
+tation we cannot say with 100% certainty whether the vibration 
+was at 20 Hz or 23 Hz based on the neuron’s response.
+A
+Measured quantity
+False alarm rate
+Criterion 2
+Criterion 1
+B
+Criterion 1
+Criterion 2
+Calcium density score
+D
+C
+Firing rate
+Healthy
+Cancer
+20 Hz
+ﬂutter
+23 Hz
+ﬂutter
+Noise
+only
+Signal
++ noise
+Hit rate

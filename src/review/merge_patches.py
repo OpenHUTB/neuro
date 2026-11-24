@@ -1,0 +1,278 @@
+"""Merge grammar/terminology agent patches into .tex files centrally.
+
+Agents only write JSON under review/units/. This script validates every
+patch, resolves conflicts, enforces LaTeX invariants, writes the source
+files, and leaves a full audit trail under review/patches and review/audit.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+from collections import Counter, defaultdict
+from datetime import datetime
+from pathlib import Path
+
+from texcheck import compare
+
+ROOT = Path(__file__).resolve().parents[2]
+OUT = ROOT / "review"
+CATEGORIES = {"错别字", "成分残缺", "搭配不当", "语序不当", "句式杂糅",
+              "指代不明", "标点误用", "术语翻译错误", "术语统一", "体例统一"}
+SEVERITIES = {"critical", "major", "minor"}
+
+
+def load_json(path: Path):
+    text = path.read_text(encoding="utf-8").strip()
+    if text.startswith("```"):
+        text = text.split("\n", 1)[1].rsplit("```", 1)[0].strip()
+    return json.loads(text)
+
+
+def read_lines(path: Path) -> list[str]:
+    with path.open("r", encoding="utf-8", newline="") as fh:
+        return fh.readlines()
+
+
+def write_lines(path: Path, lines: list[str]) -> None:
+    with path.open("w", encoding="utf-8", newline="") as fh:
+        fh.writelines(lines)
+
+
+def in_caption(lines: list[str], line_no: int) -> bool:
+    """True when line_no lies inside a \\caption{...} spanning several lines."""
+    for i in range(line_no - 1, max(-1, line_no - 201), -1):
+        if "\\caption{" not in lines[i]:
+            continue
+        depth, esc = 0, False
+        for ch in "".join(lines[i:line_no]):
+            if esc:
+                esc = False
+            elif ch == "\\":
+                esc = True
+            elif ch == "{":
+                depth += 1
+            elif ch == "}":
+                depth -= 1
+        return depth > 0
+    return False
+
+
+def effective_protected(ranges: list[list[int]], lines: list[str]) -> list[list[int]]:
+    """Protected ranges with caption text removed (captions are editable)."""
+    out: list[list[int]] = []
+    for a, b in ranges:
+        start = None
+        for n in range(a, b + 1):
+            editable = "\\caption" in lines[n - 1] or in_caption(lines, n)
+            if not editable and start is None:
+                start = n
+            if editable and start is not None:
+                out.append([start, n - 1])
+                start = None
+        if start is not None:
+            out.append([start, b])
+    return out
+
+
+def is_protected(line_no: int, ranges: list[list[int]], line: str,
+                 lines: list[str] | None = None) -> bool:
+    if not any(a <= line_no <= b for a, b in ranges):
+        return False
+    return not ("\\caption" in line or (lines is not None and in_caption(lines, line_no)))
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--part", default=None)
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--allow-partial", action="store_true")
+    ap.add_argument("--batch", default="", help="free-form batch tag for logs")
+    ap.add_argument("--force", action="store_true", help="reprocess already-applied units")
+    args = ap.parse_args()
+
+    manifest = load_json(OUT / "manifest.json")
+    units = [u for u in manifest if not args.part or u["part_id"] == args.part]
+    quarantined: list[dict] = []
+    conflicts: list[dict] = []
+    rejected: list[dict] = []
+    applied: list[dict] = []
+    inventory: list[dict] = []
+    line_cache: dict[str, list[str]] = {}
+    file_cache: dict[str, str] = {}
+    stats = Counter()
+    applied_units_path = OUT / "audit" / "applied_units.json"
+    applied_units: set[str] = set()
+    if applied_units_path.exists():
+        applied_units = set(json.loads(applied_units_path.read_text(encoding="utf-8")))
+
+    for unit in units:
+        uid = unit["unit_id"]
+        if uid in applied_units and not args.force:
+            stats["skipped_already_applied"] += 1
+            continue
+        results = []
+        for agent in ("grammar", "terms"):
+            p = OUT / "units" / unit["part_id"] / unit["chapter"] / f"{uid}__{agent}.json"
+            if not p.exists():
+                stats["missing_result"] += 1
+                continue
+            try:
+                data = load_json(p)
+            except Exception as exc:
+                quarantined.append({"unit_id": uid, "agent": agent, "reason": f"bad_json:{exc}"})
+                stats["bad_json"] += 1
+                continue
+            if data.get("schema_version") != "1.0" or data.get("unit_id") != uid or data.get("agent") != agent:
+                quarantined.append({"unit_id": uid, "agent": agent, "reason": "envelope_mismatch"})
+                stats["envelope_mismatch"] += 1
+                continue
+            results.append(data)
+            for item in data.get("inventory", []):
+                inventory.append({"unit_id": uid, **item})
+        if not results or (len(results) < 2 and not args.allow_partial):
+            continue
+
+        rel = ("chap0/preface.tex" if unit["chapter"] == "chap0"
+               else unit["chapter"] + "/" + unit["chapter"] + ".tex")
+        src = ROOT / rel
+        if rel not in line_cache:
+            line_cache[rel] = read_lines(src)
+            file_cache[rel] = "".join(line_cache[rel])
+        lines = line_cache[rel]
+        candidates: list[dict] = []
+        for data in results:
+            for raw in data.get("patches", []):
+                stats["patches_proposed"] += 1
+                try:
+                    start = int(raw["line_start"])
+                    end = int(raw["line_end"])
+                    old = str(raw["original"])
+                    new = str(raw["replacement"])
+                    conf = float(raw.get("confidence", 1.0))
+                    cat = str(raw.get("category", ""))
+                except Exception as exc:
+                    quarantined.append({"unit_id": uid, "reason": f"bad_patch:{exc}"})
+                    continue
+                if not old or "\n" in new or start != end or not (unit["start_line"] <= start <= unit["end_line"]):
+                    quarantined.append({"unit_id": uid, "reason": "patch_shape", "line_start": start})
+                    continue
+                if conf < 0.6:
+                    quarantined.append({"unit_id": uid, "reason": "low_confidence", "line_start": start,
+                                        "original": old, "replacement": new})
+                    continue
+                if cat not in CATEGORIES and cat:
+                    quarantined.append({"unit_id": uid, "reason": "bad_category", "category": cat})
+                    continue
+                line = lines[start - 1]
+                if line.count(old) != 1:
+                    quarantined.append({"unit_id": uid, "reason": "original_not_unique", "line_start": start,
+                                        "original": old})
+                    continue
+                if is_protected(start, unit["protected_ranges"], line, lines):
+                    quarantined.append({"unit_id": uid, "reason": "protected", "line_start": start,
+                                        "original": old})
+                    continue
+                candidates.append({"unit_id": uid, "line_start": start, "original": old,
+                                   "replacement": new, "category": cat,
+                                   "severity": raw.get("severity", "minor") if raw.get("severity") in SEVERITIES else "minor",
+                                   "rationale": str(raw.get("rationale", "")),
+                                   "basis": str(raw.get("basis", "")), "confidence": conf,
+                                   "agent": data["agent"]})
+
+        # de-duplicate and resolve same-line conflicts by composing longest-first
+        by_key: dict[tuple, dict] = {}
+        for p in candidates:
+            key = (p["line_start"], p["original"])
+            if key not in by_key or p["confidence"] > by_key[key]["confidence"]:
+                by_key[key] = p
+        by_line: dict[int, list[dict]] = defaultdict(list)
+        for p in by_key.values():
+            by_line[p["line_start"]].append(p)
+        accepted: list[dict] = []
+        for lineno, group in by_line.items():
+            replacements = {p["replacement"] for p in group}
+            if len(replacements) == 1:
+                accepted.append(group[0])
+                continue
+            cur = lines[lineno - 1]
+            composed = sorted(group, key=lambda p: -len(p["original"]))
+            ok = True
+            for p in composed:
+                if cur.count(p["original"]) != 1:
+                    ok = False
+                    break
+                cur = cur.replace(p["original"], p["replacement"], 1)
+            if ok:
+                merged = dict(group[0])
+                merged["replacement"] = cur
+                merged["composed_from"] = [p["original"] for p in composed]
+                accepted.append(merged)
+            else:
+                conflicts.append({"unit_id": uid, "line_start": lineno,
+                                  "candidates": [{"original": p["original"], "replacement": p["replacement"],
+                                                  "agent": p["agent"], "basis": p["basis"]} for p in group]})
+                stats["conflicts"] += 1
+
+        if not accepted:
+            applied_units.add(uid)
+            continue
+        before = "".join(lines)
+        after_lines = list(lines)
+        for p in accepted:
+            if "composed_from" in p:
+                after_lines[p["line_start"] - 1] = p["replacement"]
+            else:
+                after_lines[p["line_start"] - 1] = lines[p["line_start"] - 1].replace(
+                    p["original"], p["replacement"], 1)
+        after = "".join(after_lines)
+        issues = compare(before, after, effective_protected(unit["protected_ranges"], lines))
+        if issues:
+            rejected.append({"unit_id": uid, "issues": issues})
+            stats["units_rejected"] += 1
+            continue
+        stats["units_applied"] += 1
+        stats["patches_applied"] += len(accepted)
+        applied_units.add(uid)
+        if not args.dry_run:
+            write_lines(src, after_lines)
+            line_cache[rel] = after_lines
+            file_cache[rel] = after
+            pdir = OUT / "patches" / unit["part_id"] / unit["chapter"]
+            adir = OUT / "audit" / unit["part_id"] / unit["chapter"]
+            pdir.mkdir(parents=True, exist_ok=True)
+            adir.mkdir(parents=True, exist_ok=True)
+            (pdir / f"{uid}__patch.json").write_text(
+                json.dumps({"unit_id": uid, "applied": accepted}, ensure_ascii=False, indent=1),
+                encoding="utf-8")
+            audit = [f"# {uid} 审阅改动", "", f"- 章：{unit['chapter']} / {unit['chapter_title']}",
+                     f"- 小节：{unit['heading']}", f"- 原文件行：{unit['start_line']}–{unit['end_line']}", ""]
+            for p in accepted:
+                n = p["line_start"]
+                audit += [f"## 第 {n} 行 — {p['category']}（{p['severity']}）",
+                          f"- 改前：`{lines[n-1].rstrip()}`", f"- 改后：`{after_lines[n-1].rstrip()}`",
+                          f"- 理由：{p['rationale']}", f"- 依据：{p['basis']} / {p['agent']}", ""]
+            (adir / f"{uid}__before_after.md").write_text("\n".join(audit), encoding="utf-8")
+            applied += accepted
+
+    (OUT / "global").mkdir(parents=True, exist_ok=True)
+    (OUT / "audit").mkdir(parents=True, exist_ok=True)
+    applied_units_path.write_text(json.dumps(sorted(applied_units), ensure_ascii=False, indent=0),
+                                  encoding="utf-8")
+    (OUT / "global" / "inventory.jsonl").write_text(
+        "\n".join(json.dumps(x, ensure_ascii=False) for x in inventory), encoding="utf-8")
+    (OUT / "global" / "conflicts.json").write_text(
+        json.dumps(conflicts, ensure_ascii=False, indent=1), encoding="utf-8")
+    (OUT / "audit" / "quarantined.jsonl").write_text(
+        "\n".join(json.dumps(x, ensure_ascii=False) for x in quarantined), encoding="utf-8")
+    (OUT / "audit" / "rejected.jsonl").write_text(
+        "\n".join(json.dumps(x, ensure_ascii=False) for x in rejected), encoding="utf-8")
+    summary = {"timestamp": datetime.now().isoformat(timespec="seconds"),
+               "part": args.part or "ALL", "dry_run": args.dry_run,
+               "batch": args.batch, "stats": dict(stats), "inventory_items": len(inventory)}
+    (OUT / "audit" / f"merge_{args.part or 'ALL'}.json").write_text(
+        json.dumps(summary, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(json.dumps(summary, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()

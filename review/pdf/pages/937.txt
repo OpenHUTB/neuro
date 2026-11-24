@@ -1,0 +1,104 @@
+892    Part V / Movement
+Figure 36–7  Postural responses can be 
+learned and retained with practice.
+A. Displacement of body center mass 
+(CoM, gold oscillation) in response to 
+forward and backward platform oscilla­
+tions of varying amplitudes (gray) as a 
+healthy subject learns to reduce postural 
+instability.
+B. Displacement of the body CoM by 
+forward–backward surface oscillations is 
+reduced across training sessions on 
+day 1, and this improvement is retained 
+on day 2 in healthy control subjects. 
+People with multiple sclerosis also learn 
+to reduce CoM displacements but do not 
+retain this improvement the next day. 
+The mean and standard error of group 
+changes in gain (CoM/surface displace­
+ment) are compared. (Adapted, with per­
+mission, from Gera et al. 2016.)
+learning. For example, when subjects practice stand­
+ing on an oscillating surface, they gradually learn to 
+decrease the extent of the displacement of their center 
+of mass, and much of this improvement is retained the 
+next day (Figure 36–7). Patients with neurological dis­
+orders, such as multiple sclerosis or Parkinson disease, 
+who have significantly impaired postural responses 
+can often learn to improve their postural control with 
+practice, although they may need more practice than 
+normal to retain the improvements (Figure 36–7).
+Anticipatory Postural Adjustments Compensate for 
+Voluntary Movement
+Voluntary movements can also destabilize postural 
+orientation and equilibrium. For example, rapidly lift­
+ing the arms forward while standing produces forces 
+that extend the hips, flex the knees, and dorsiflex the 
+ankles, moving the body’s center of mass forward 
+relative to the feet. The nervous system has advance 
+knowledge of the effects of voluntary movement on 
+postural alignment and stability and activates antici­
+patory postural adjustments, often in advance of the 
+primary movement (Figure 36–8A).
+Anticipatory postural adjustments are specific 
+to biomechanical conditions. When a freely standing 
+subject rapidly pulls on a handle fixed to the wall, the 
+leg muscles (gastrocnemius and hamstrings) are acti­
+vated before the arm muscles (Figure 36–8B). When the 
+0.04
+Body CoM
+Platform
+5
+10
+15
+Time (s)
+–15
+–10
+–5
+0
+5
+10
+15
+Multiple 
+sclerosis 
+Control 
+Training
+(day 1) 
+Retention
+(day 2)
+CoM / platform displacement
+Displacement
+A
+B
+Backward
+Forward
+subject performs the same pull while his shoulders are 
+propped against a rigid bar, no anticipatory leg muscle 
+activity occurs because the nervous system relies on 
+the support of the bar to prevent the body from mov­
+ing forward. When the handle is pulled in response to 
+an external cue, the arm muscles are activated faster in 
+the supported condition than in the freestanding con­
+dition. Thus, voluntary arm muscle activation is nor­
+mally delayed when the task requires active postural 
+stability.
+Another common preparatory postural adjustment 
+occurs when one begins to walk. The center of mass 
+is accelerated forward and laterally by the unweight­
+ing of one leg. This postural adjustment appears to be 
+independent of the stepping program that underlies 
+ongoing locomotion (Chapter 33). Similarly, a forward 
+shift of the center of mass precedes the act of standing 
+on the toes. A subject is unable to remain standing on 
+his toes if he simply activates the calf muscles without 
+moving his center of mass forward; he rises onto his 
+toes only momentarily before gravity restores a flat-
+footed stance. Moving the center of mass forward over 
+the toes before activating the calf muscles aligns it over 
+the anticipated base of support and thus stabilizes the 
+toe stance.
+Postural equilibrium during voluntary movement 
+requires control not only of the position and motion 
+of the body’s center of mass but also of the angu­
+lar momentum about the center of mass. A diver can 

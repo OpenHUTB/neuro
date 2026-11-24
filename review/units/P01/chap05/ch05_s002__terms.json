@@ -1,0 +1,26 @@
+{"schema_version":"1.0","unit_id":"ch05_s002","agent":"terms","status":"ok",
+"patches":[
+{"id":"g001","line_start":198,"line_end":198,"original":"前向被定义为从更外围或主要区域","replacement":"前馈被定义为从更外围或主要区域","category":"术语统一","severity":"major","rationale":"同段197/199/203行均用“前馈”对应 feedforward，唯独198行起句用“前向”，指同一概念，属同义异名；统一为“前馈”。","confidence":0.93,"basis":"chap05.tex:197,199,203 及图5-3 caption“一种前馈回路”；“前向”在别处专用于 forward model/forward dynamics，含义不同。"},
+{"id":"g002","line_start":212,"line_end":212,"original":"\\textit{汇聚}连接描述了连接到较小数量的大量突触前神经元","replacement":"\\textit{汇聚}连接描述了大量的突触前神经元连接到数量较少的突触后神经元","category":"术语翻译错误","severity":"major","rationale":"原文句意颠倒：convergence 是“许多突触前神经元汇聚到较少的突触后神经元”；原译“连接到较小数量的大量突触前神经元”主语与逻辑均错。","confidence":0.72,"basis":"正文233行“许多突触前神经元将输入发送到数量较少的突触后神经元”；图5-3 B 汇聚语义；\u6838\u5fc3\u672f\u8bed convergence→汇聚(preface.tex:1455)"},
+{"id":"g003","line_start":219,"line_end":219,"original":"神经放电增加","replacement":"神经元放电增加","category":"术语统一","severity":"minor","rationale":"firing 指神经元发放动作电位；“神经放电”搭配不合术语习惯，改为“神经元放电”，与本章 firing patterns 的表述衔接。","confidence":0.7,"basis":"preface.tex:2384 “firing rate→激活率”；CHANGELOG “发射频率→激活率”；本章标题 Neural Firing Patterns。"},
+{"id":"g004","line_start":221,"line_end":221,"original":"通过抑制来检查","replacement":"通过抑制来制约","category":"术语翻译错误","severity":"minor","rationale":"此处 check 意为“抑制/制衡”，译作“检查”为字面硬译，语义错误；改为“制约”以表达抑制对兴奋的制衡作用。","confidence":0.66,"basis":"上下文兴奋—抑制平衡；英语 check 在神经生理语境常译“制约/抑制”。"}
+],
+"inventory":[
+{"kind":"concept","zh":"神经回路基序","en":"neural circuit motif","source":"inferred","line_start":190},
+{"kind":"concept","zh":"前馈","en":"feedforward","source":"pdf","line_start":197},
+{"kind":"concept","zh":"反馈","en":"feedback","source":"glossary","line_start":199},
+{"kind":"concept","zh":"循环/递归","en":"recurrent / recurrence","source":"pdf","line_start":202},
+{"kind":"concept","zh":"发散连接","en":"divergent connection","source":"inferred","line_start":211},
+{"kind":"concept","zh":"汇聚连接","en":"convergent connection","source":"glossary","line_start":212},
+{"kind":"concept","zh":"兴奋性连接","en":"excitatory connection","source":"glossary","line_start":218},
+{"kind":"concept","zh":"抑制性连接","en":"inhibitory connection","source":"glossary","line_start":218},
+{"kind":"concept","zh":"神经元放电","en":"neural firing","source":"glossary","line_start":219},
+{"kind":"concept","zh":"癫痫发作活动","en":"epileptic seizure activity","source":"glossary","line_start":223},
+{"kind":"concept","zh":"计算能力","en":"computational power","source":"inferred","line_start":222},
+{"kind":"style","zh":"图案/模式","en":"pattern","source":"inferred","line_start":209}
+],
+"conflicts":[
+{"en":"feedforward","variants":["前馈","前向"],"proposed_canonical":"前馈","basis":"197/199/203行及图5-3 caption 均作“前馈”；“前向”保留给 forward model/forward dynamics。"},
+{"en":"recurrent","variants":["循环","循环回路","递归"],"proposed_canonical":"循环（连接/网络一致用“循环”）","basis":"202行“称为循环”、213行“循环网络”、228行“循环回路”均用“循环”，本段自洽；仅提示与全书可能存在的“递归”变体，不强行改动。"},
+{"en":"pattern","variants":["图案","模式"],"proposed_canonical":"模式","basis":"图5-3 caption“回路图案”与“回路基序/模式”混用；pattern 通用译法为“模式”，留给体例统一处理。"}],
+"notes":"共4条 patch。核心冲突为 feedforward 的“前馈/前向”。汇聚句(212)存在语义颠倒，已修正。保留“循环”不改，因本段自洽且术语表有 reentrant loop→可重入循环 先例；不建议单独改 figure caption 内部（仅 caption 可改，但“图案”留待体例统一）。"}

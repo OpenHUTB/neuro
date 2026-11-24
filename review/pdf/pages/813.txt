@@ -1,0 +1,78 @@
+768    Part V / Movement
+Figure 32–4  The Hoffmann reflex.
+A. The Hoffmann reflex (H-reflex) is evoked by electrically 
+stimulating Ia sensory fibers from muscle spindles. The 
+sensory fibers excite alpha motor neurons, which in turn 
+activate the muscle. When a mixed nerve is used, the 
+motor neurons axons may also be activated directly.
+B. At intermediate stimulus strengths, an M-wave pre­
+cedes the H-wave (H-reflex) in the electromyogram (EMG).
+C. As the stimulus strength increases, the orthodromic 
+motor neuron spikes generated reflexively by the spindle 
+sensory fibers are obliterated by antidromic spikes initi­
+ated by the electrical stimulus in the same motor axons. 
+(Adapted, with permission, from Schieppati 1987. 
+Copyright © 1987. Published by Elsevier Ltd.)
+The characteristics of the monosynaptic connections from 
+Ia sensory fibers to spinal motor neurons in humans can 
+be studied using an important technique introduced in the 
+1950s and based on early work by Paul Hoffmann. This 
+technique involves electrically stimulating the Ia sensory 
+fibers in a peripheral nerve and recording the reflex elec­
+tromyogram (EMG) response in the homonymous muscle. 
+The response is known as the Hoffmann reflex, or H-reflex.
+The H-reflex is readily measured in the soleus mus­
+cle, an ankle extensor. The Ia fibers from the soleus and 
+its synergists are excited by an electrode placed above the 
+tibial nerve behind the knee (Figure 32–4A). The response 
+recorded from the soleus muscle depends on stimulus 
+strength. At low stimulus strengths, a pure H-reflex is 
+evoked, for the threshold for activation of the Ia fibers is 
+lower than the threshold for motor axons. Increasing the 
+stimulus strength excites the motor axons innervating the 
+soleus, producing two successive responses.
+The first results from direct activation of the motor 
+axons, and the second is the H-reflex evoked by stimula­
+tion of the Ia fibers (Figure 32–4B). These two compo­
+nents of the evoked EMG are called the M-wave and 
+H-wave. The H-wave occurs later because it results from 
+signals that travel to the spinal cord, across a synapse, 
+and back again to the muscle. The M-wave, in contrast, 
+results from direct stimulation of the motor axon inner­
+vating the muscle.
+As the stimulus strength is increased still fur­
+ther, the M-wave continues to become larger and the 
+H-wave progressively declines (Figure 32–4C). The 
+decline in the H-wave amplitude occurs because 
+action potentials in the motor axons propagate toward 
+the cell body (antidromic conduction) and cancel 
+reflexively evoked action potentials in the same motor 
+axons. At very high stimulus strengths, only the 
+M-wave persists.
+Box 32–3  The Hoffmann Reflex
+Orthodromic
+motor signal (reﬂex)
+Antidromic
+motor signal
+Stimulus
+A
+B
+C
+Sensory
+Motor
+EMG
+10 ms
+Stimulus
+M-wave
+H-reﬂex
+Response amplitude (mV)
+040
+80
+Stimulus strength (V)
+120
+8
+H
+M
+6
+4
+2

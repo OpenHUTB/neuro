@@ -1,0 +1,105 @@
+902    Part V / Movement
+deficits in balance corrections. Certain regions in the 
+pons and medulla facilitate or depress extensor tonus 
+and could be involved in antigravity support.
+The brain stem and cerebellum are sites of integra­
+tion of sensory inputs, perhaps generating the inter­
+nal model of body orientation and balance. Vestibular 
+and visual inputs are distributed to brain stem cent­
+ers (Chapters 25 and 27) and the vestibulocerebellum. 
+The spinocerebellum receives signals from rapidly 
+conducting proprioceptive and cutaneous fibers. More 
+slowly conducting somatosensory fibers project to the 
+vestibular nuclei and reticular formation.
+Two major descending systems carry signals from 
+the brain stem and cerebellum to the spinal cord and 
+could trigger automatic postural responses for balance 
+and orientation. The medial and lateral vestibulospi­
+nal tracts originate from the vestibular nuclei, and the 
+medial and lateral reticulospinal tracts originate from 
+the reticular formation of the pons and medulla (see 
+Figure 37–5). Lesions of these tracts result in profound 
+ataxia and postural instability. In contrast, lesions of 
+the corticospinal and rubrospinal tracts have minimal 
+effect on balance even though they produce profound 
+disturbance of voluntary limb movements.
+The Spinocerebellum and Basal Ganglia Are 
+Important in Adaptation of Posture
+Patients with spinocerebellar disorders such as alco­
+holic anterior-lobe syndrome and basal ganglia deficits 
+such as Parkinson disease experience postural diffi­
+culties. Studies suggest that the spinocerebellum and 
+basal ganglia play complementary roles in adapting 
+postural responses to changing conditions.
+The spinocerebellum is where the amplitude of 
+postural responses is adapted based on experience. The 
+basal ganglia are important for quickly adjusting the 
+postural set when conditions suddenly change. Both 
+the spinocerebellum and the basal ganglia regulate 
+muscle tone and force for voluntary postural adjust­
+ments. They are not necessary, however, for triggering 
+or constructing the basic postural patterns.
+Patients with disorders of the spinocerebellum 
+have difficulty modifying the magnitude of balance 
+adjustments with practice, over the course of repeated 
+trials, but can readily adapt postural responses imme­
+diately after a change in conditions based on sensory 
+feedback. For example, a patient standing on a movable 
+platform scales the size of postural responses appro­
+priately when platform velocity is increased with each 
+trial. These postural adjustments rely on velocity infor­
+mation, which is encoded by somatosensory inputs at 
+the beginning of platform movement.
+In contrast, patients with cerebellar disorders 
+cannot scale the size of postural responses based on 
+feedforward control using the anticipated amplitude 
+of postural displacements. Because the amplitude of 
+platform movement is not known until the platform 
+has stopped moving, well after the initial postural 
+response is complete, a subject cannot use feedback 
+from the trial at hand to guide the response but must 
+instead use his experience from previous trials to 
+inform his response in a subsequent trial of the same 
+amplitude. Whereas a healthy subject does this quite 
+readily, a patient with spinocerebellar disorders is una­
+ble to efficiently adapt his postural responses based on 
+recent experience (Figure 36–14A).
+A healthy subject standing on a moveable plat­
+form is able to scale muscle activity during sudden 
+backward motion of the platform to counteract the 
+forward sway induced by the perturbation. A subject 
+with spinocerebellar disease always overresponds, 
+although the timing of muscle activation is normal 
+(Figure 36–14B). As a result, this individual returns 
+beyond the upright position and oscillates back and 
+forth. Reminiscent of the hypermetria observed imme­
+diately after labyrinthectomy, cerebellar hypermetria 
+may also result from loss of Purkinje cell inhibition on 
+spinal motor centers.
+A patient with Parkinson disease can, with suffi­
+cient practice, gradually modify his postural responses 
+but has difficulty changing responses when conditions 
+change suddenly. Such postural inflexibility is seen 
+when initial posture changes. For example, when a 
+normal subject switches from standing upright to sit­
+ting on a stool on a movable platform, the pattern of 
+his automatic postural response to backward move­
+ment of the platform changes immediately. Because leg 
+muscle activity is no longer necessary after the switch 
+from standing to sitting, this component ceases to be 
+recruited.
+In contrast, a patient with Parkinson disease 
+employs the same muscle activation pattern for both 
+sitting and standing (Figure 36–15). l-DOPA replace­
+ment therapy does not improve the patient’s ability 
+to switch postural set. With repetition of trials in 
+the seated posture, however, the leg muscle activity 
+eventually disappears, showing that enough expe­
+rience permits adaptation of postural responses. A 
+patient with Parkinson disease also has difficulty 
+when instructed to increase or decrease the magni­
+tude of a postural response, a difficulty that is con­
+sistent with the inability to change cognitive sets 
+quickly.
+Patients with Parkinson disease have problems 
+with postural tone and force generation in addition to 

@@ -1,0 +1,191 @@
+35
+The Control of Gaze
+I
+n preceding chapters, we learned about the motor 
+systems that control the movements of the body in 
+space. In this and the next chapter, we consider the 
+motor systems that control our gaze, balance, and posture 
+as we move through the world around us. In examining 
+these motor systems, we will focus on three biological 
+challenges that these systems resolve: How do we visu­
+ally explore our environment quickly and efficiently? 
+How do we compensate for planned and unplanned 
+movements of the head? How do we stay upright?
+In this chapter, we describe the oculomotor sys­
+tem and how it uses visual information to guide eye 
+movements. It is one of the simplest motor systems, 
+requiring the coordination of only the 12 evolutionar­
+ily old muscles that move the two eyes. In humans 
+and other primates, the primary objective of the ocu­
+lomotor system is to control the position of the fovea, 
+the central point in the retina that has the highest den­
+sity of photoreceptors and thus the sharpest vision. 
+The fovea is less than 1 mm in diameter and covers 
+less than 1% of the visual field. When we want to 
+examine an object, we must move its image onto the 
+fovea (Chapter 22).
+The Eye Is Moved by the Six Extraocular Muscles
+Eye Movements Rotate the Eye in the Orbit
+To a good approximation, the eye is a sphere that sits 
+in a socket, the orbit. Eye movements are simply rota­
+tions of the eye in the orbit. The eye’s orientation can 
+be defined by three axes of rotation—horizontal, ver­
+tical, and torsional—that intersect at the center of the 
+eyeball, and eye movements are described as rotations 
+The Eye Is Moved by the Six Extraocular Muscles
+Eye Movements Rotate the Eye in the Orbit
+The Six Extraocular Muscles Form Three Agonist–
+Antagonist Pairs
+Movements of the Two Eyes Are Coordinated
+The Extraocular Muscles Are Controlled by 
+Three Cranial Nerves
+Six Neuronal Control Systems Keep the Eyes on Target
+An Active Fixation System Holds the Fovea on a 
+Stationary Target
+The Saccadic System Points the Fovea Toward 
+Objects of Interest
+The Motor Circuits for Saccades Lie in the Brain Stem
+Horizontal Saccades Are Generated in the Pontine 
+Reticular Formation
+Vertical Saccades Are Generated in the Mesencephalic 
+Reticular Formation
+Brain Stem Lesions Result in Characteristic Deficits in 
+Eye Movements
+Saccades Are Controlled by the Cerebral Cortex Through the 
+Superior Colliculus
+The Superior Colliculus Integrates Visual and Motor 
+Information into Oculomotor Signals for the Brain Stem
+The Rostral Superior Colliculus Facilitates Visual Fixation
+The Basal Ganglia and Two Regions of Cerebral Cortex 
+Control the Superior Colliculus
+The Control of Saccades Can Be Modified by Experience
+Some Rapid Gaze Shifts Require Coordinated Head and 
+Eye Movements
+The Smooth-Pursuit System Keeps Moving Targets on the Fovea
+The Vergence System Aligns the Eyes to Look at Targets at 
+Different Depths
+Highlights
+
+Chapter 35 / The Control of Gaze    861
+Figure 35–1  The different actions of eye movements and 
+the muscles that control them.
+A. View of the left eye and the three dimensions of eye 
+movement.
+B. 1. Lateral view of the left eye with the orbital wall cut away. Each 
+rectus muscle inserts in front of the equator of the globe so that 
+contraction rotates the cornea toward the muscle. Conversely, the 
+oblique muscles insert behind the equator, and contraction rotates 
+the cornea away from the insertion. The superior oblique tendon 
+passes through the trochlea, a bony pulley on the nasal side of the 
+orbit, before it inserts on the globe. The levator muscle of the upper 
+eyelid raises the lid. 2. Superior view of the left eye with the roof 
+of the orbit and the levator muscle cut away. The superior rectus 
+passes over the superior oblique and inserts in front of it on the 
+globe.
+around these axes. Horizontal and vertical eye move­
+ments change the line of sight by redirecting the 
+fovea; torsional eye movements rotate the eye around 
+the line of sight but do not change where the eyes are 
+looking.
+Horizontal rotation of the eye away from the nose 
+is called abduction, and rotation toward the nose is 
+adduction (Figure 35–1A). Vertical movements are referred 
+to as elevation (upward rotation) and depression (down­
+ward rotation). Finally, torsional movements include 
+B  Muscles
+1  Lateral view
+A  Eye movements
+2  Superior view
+Trochlea
+Lateral rectus
+Lateral
+rectus
+Medial
+rectus
+Inferior
+oblique
+Superior
+oblique
+Superior
+rectus
+Superior rectus
+Inferior rectus
+Inferior oblique
+Superior oblique
+Levator (cut)
+Levator
+(cut)
+Optic
+nerve
+Abduction
+Adduction
+Depression
+Elevation
+Extorsion
+Intorsion
+intorsion (rotation of the top of the cornea toward the 
+nose) and extorsion (rotation away from the nose).
+Most eye movements are conjugate; that is, both 
+eyes move in the same direction. These eye movements 
+are called version movements. For example, during 
+gaze to the right, the right eye abducts and the left eye 
+adducts. Similarly, if the right eye extorts, the left eye 
+intorts. When you change your gaze from far to near, the 
+eyes move in opposite directions—both eyes adduct. 
+These movements are called vergence movements.
+
+862    Part V / Movement
+Figure 35–2  The effect of orbital position on the action of 
+the superior oblique muscle.
+A. When the eye is adducted (looking toward the nose), con­
+traction of the superior oblique depresses the eye.
+B. When the eye is abducted (looking away from the nose), 
+contraction of the superior oblique intorts the eye.
+The Six Extraocular Muscles Form Three 
+Agonist–Antagonist Pairs
+Each eye is rotated by six extraocular muscles arranged 
+in three agonist–antagonist pairs (Figure 35–1B). The 
+four rectus muscles (lateral, medial, superior, and infe­
+rior) share a common origin, the annulus of Zinn, at 
+the apex of the orbit. They insert on the surface of the 
+eye, or sclera, anterior to the center of the eye, so the 
+superior rectus elevates the eye and the inferior rectus 
+depresses it. The origin of the inferior oblique muscle 
+is on the medial wall of the orbit; the superior oblique 
+muscle’s tendon passes through the trochlea, or pul­
+ley, before inserting on the globe, so that its effective 
+origin is also on the anteromedial wall of the orbit. The 
+oblique muscles insert posterior to the center of the eye, 
+so the superior oblique depresses the eye and the infe­
+rior oblique elevates it.
+Each muscle has a dual insertion. The part of the 
+muscle farthest from the eye inserts on a soft-tissue 
+pulley through which the rest of the muscle passes on 
+its way to the eye. When the extraocular muscles con­
+tract, they not only rotate the eye but also change their 
+pulling directions as a result of these pulleys.
+The actions of the extraocular muscles are deter­
+mined by their geometry and by the position of the 
+eye in the orbit. The medial and lateral recti rotate the 
+eye horizontally; the medial rectus adducts, whereas 
+the lateral rectus abducts. The superior and inferior 
+recti and the obliques rotate the eye both vertically and 
+torsionally. The superior rectus and inferior oblique 
+elevate the eye, and the inferior rectus and superior 
+oblique depress it. The superior rectus and superior 
+oblique intort the eye, whereas the inferior rectus and 
+inferior oblique extort it.
+The superior and inferior recti and the obliques 
+are often called the cyclovertical muscles because 
+they produce both vertical and torsional eye rotation. 
+The relative amounts of each rotation depend on eye 
+position. The superior and inferior recti exert their 
+maximal vertical action when the eye is abducted, 
+that is, when the line of sight is parallel to the mus­
+cles’ pulling directions, while the oblique muscles 
+exert their maximal vertical action when the eye is 
+adducted (Figure 35–2).
+Movements of the Two Eyes Are Coordinated
+Humans and other frontal-eyed animals have binocu­
+lar vision—the fields of vision of the two eyes over­
+lap.

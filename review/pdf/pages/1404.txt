@@ -1,0 +1,107 @@
+Chapter 54 / The Hippocampus and the Neural Basis of Explicit Memory Storage     1359
+Figure 54–11  (Opposite) Stimulating a neuronal assembly 
+associated with a stored memory of fear conditioning elic­
+its fear behavior.  (Panels reproduced or redrawn, with permis­
+sion, from Liu et al. 2012. Copyright © 2012 Springer Nature.)
+A. Experimental protocol. 1. Exposure of a mouse to a new 
+environment increases activity in a group of hippocampal neu­
+rons (cell assembly) that codes for the environment. The activ­
+ity increases intracellular Ca2+, which activates a CaM kinase 
+signaling cascade, resulting in phosphorylation of the transcrip­
+tion factor CREB. Phosphorylated CREB increases expression 
+of immediate early genes, including the c-Fos transcription fac­
+tor. In the c-fos-tTA transgenic mouse line, c-Fos binds to the 
+c-fos promoter of the transgene and thereby initiates expres­
+sion of the transcription factor tTA. The antibiotic doxycycline is 
+fed to mice, which binds to and inhibits tTA, until the day of the 
+experiment. 2. The dentate gyrus of the same transgenic mice 
+was previously injected with an adeno-associated virus that 
+contains a DNA sequence encoding ChR2 fused to the fluores­
+cent marker protein EYFP (ChR2-EYFP). The transcription of this 
+sequence is under control of the TRE promoter, which requires 
+tTA (without doxycycline) for expression. 3. Exposure of the 
+mice to a novel environment (after removing doxycycline from 
+the feed) leads to expression of tTA and subsequent expression 
+of ChR2-EYFP in a subset of active dentate gyrus neurons. 4. 
+The ChR2-EYFP remains expressed for several days in the neu­
+rons, as seen by the EYFP fluorescence signal in dentate gyrus 
+granule cells in a hippocampal slice. (ChR2-EYPF in green, den­
+tate gyrus cell body layer in blue.)
+B. Recall of a fear memory. An optical fiber is implanted 
+above the dentate gyrus. 1. During fear memory encoding, 
+mice were first habituated in one environment while being 
+fed doxycycline (which prevents expression of ChR2-EYFP). 
+The mice were then taken off doxycycline and exposed to a 
+new environment for a few minutes. This turns on gene tran­
+scription in the assembly of neurons that are active in the 
+new environment, leading to prolonged expression of ChR2-
+EYFP in these cells. The mice were then given a series of 
+footshocks while in the new environment to induce fear con­
+ditioning: The mice learn to associate the new environment 
+with a fearful stimulus. The mice were then returned to their 
+cage and put back on doxycycline. 2. During fear memory 
+reactivation 5 days after conditioning, mice show a normal 
+defensive freezing behavior when reintroduced to the envi­
+ronment where they received footshocks (not shown). How­
+ever, when mice are exposed to the environment to which 
+they were initially habituated (no associated foot shock), they 
+normally recognize this as a neutral environment and do not 
+exhibit defensive freezing. However, as the mice explore the 
+neutral environment, delivery of blue light to activate ChR2-
+expressing neurons in the dentate gyrus causes the mice 
+to freeze. This indicates that activation of the ensemble of 
+ChR2-expressing neurons initially activated in the condition­
+ing environment is sufficient to recall the fear memory 
+associated with that environment. The experimental data 
+show the freezing response in the neutral environment is 
+much greater when light pulses are turned on compared 
+to when the light is off (red plot; light delivery indicated in 
+cartoon on top). Delivery of light pulses to an animal that 
+had not undergone fear conditioning does not elicit freezing 
+(blue plot).
+memory requires that patterns of activity be formed 
+within local cell assemblies to avoid mix-up between 
+memories. At the same time, an important psychologi­
+cal feature of hippocampal-dependent memory is that 
+a few cues are usually enough to trigger the recall of 
+a complex memory. How does the hippocampus per­
+form all of these diverse functions? Do its subregions 
+have specialized roles, or is memory a unitary function 
+of the hippocampus? In at least some instances, it has 
+been possible to assign key functions to specific areas 
+of the hippocampus.
+The Dentate Gyrus Is Important for 
+Pattern Separation
+How does the hippocampus store a different pattern 
+of neural activity in response to every experience that 
+needs to be remembered, including patterns that dis­
+tinguish between two closely related environments? 
+Contemporary ideas about how neural circuits accom­
+plish this task, often referred to as pattern separation, 
+dates to the theoretical work of David Marr in the late 
+1960s and early 1970s. In a landmark paper on the cer­
+ebellum, Marr suggested that the extensive divergence 
+of mossy-fiber inputs onto an extraordinarily large 
+number of cerebellar granule cells might allow for pat­
+tern separation in this system.
+This idea of “expansion recoding,” in which dis­
+tinct firing patterns are formed through the projection 
+of a limited number of inputs onto a larger population 
+of synaptic target cells, was later applied by others 
+to the hippocampus. They proposed that hippocam­
+pal pattern separation results from the divergence 
+of entorhinal inputs onto a larger number of granule 
+cells in the dentate gyrus. The findings of subsequent 
+experimental studies are broadly in line with these the­
+oretical suggestions: Neural activity patterns recorded 
+in different environments differ more extensively in 
+the dentate gyrus and CA3 than they do one synapse 
+upstream in the entorhinal cortex. The dentate gyrus 
+is also implicated in pattern separation by the fact 
+that lesions or genetic manipulations targeted to this 
+area impair the ability of rats and mice to discriminate 
+between similar locations and contexts.
+The dentate gyrus is the site of one of the most 
+unexpected findings in neuroscience, the discovery 
+that the birth of new neurons, or neurogenesis, is not 
+limited to early stages of development. New neurons 

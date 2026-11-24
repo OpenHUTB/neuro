@@ -1,0 +1,31 @@
+{"schema_version":"1.0","unit_id":"ch02_s008","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":958,"line_end":958,"original":"性格特质","replacement":"人格特质","category":"term","severity":"minor","rationale":"原文 personality traits；全国科技名词审定委员会《心理学名词》personality=人格、trait=特质，规范译名为“人格特质”。“性格”是日常语，非术语；且本章第 46 行同一英文句（明尼苏达双胞胎研究）作“性格特征”，本节又作“性格特质”，同一概念两译，须统一。","confidence":0.62,"basis":"《心理学名词》personality=人格；本章 46 行同源句；chap0/preface.tex 无该词条"},
+  {"id":"g002","line_start":969,"line_end":969,"original":"诊断范畴","replacement":"诊断类别","category":"term","severity":"minor","rationale":"原文 diagnostic categories，指 DSM 一类的诊断分组；“范畴”在汉语中偏哲学义（category 的哲学译法），医学诊断语境规范作“诊断类别”。同段下行“分类诊断标准”亦属“类别”义，宜统一。","confidence":0.55,"basis":"inferred（英文摘录未覆盖本节正文）；诊断学通行译法"},
+  {"id":"g003","line_start":974,"line_end":974,"original":"更深入的洞察力","replacement":"更深入的洞察","category":"term","severity":"minor","rationale":"原文 deeper insight 指“对问题的深入认识”，是结果而非能力；“洞察力”指人具有的洞察能力，属搭配偏移。本章他处 insight 多作“见解/洞察”（740、784、823、837、987 行），此处宜用术语化名词“洞察”。","confidence":0.55,"basis":"内部一致性；insight 词义区分"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"神经精神疾病","en":"neuropsychiatric disorders","source":"pdf","line_start":955},
+  {"kind":"concept","zh":"双胞胎","en":"twins","source":"pdf","line_start":958},
+  {"kind":"concept","zh":"人格特质","en":"personality traits","source":"pdf","line_start":958},
+  {"kind":"concept","zh":"神经发育","en":"neurodevelopmental","source":"pdf","line_start":960},
+  {"kind":"concept","zh":"遗传风险因素","en":"genetic risk factors","source":"pdf","line_start":965},
+  {"kind":"concept","zh":"诊断类别","en":"diagnostic categories","source":"inferred","line_start":969},
+  {"kind":"concept","zh":"新生突变","en":"de novo mutation","source":"glossary","line_start":975},
+  {"kind":"concept","zh":"限速因子","en":"rate-limiting factor","source":"glossary","line_start":975},
+  {"kind":"concept","zh":"亲子三人组","en":"parent-child trios","source":"glossary","line_start":975},
+  {"kind":"concept","zh":"图雷特综合症","en":"Tourette syndrome","source":"glossary","line_start":975},
+  {"kind":"concept","zh":"强迫症","en":"obsessive-compulsive disorder","source":"glossary","line_start":975},
+  {"kind":"abbrev","zh":"全基因组关联研究（GWAS）","en":"genome-wide association studies (GWAS)","source":"glossary","line_start":976},
+  {"kind":"concept","zh":"重性抑郁","en":"major depression","source":"glossary","line_start":976},
+  {"kind":"concept","zh":"风险等位基因","en":"risk alleles","source":"glossary","line_start":977},
+  {"kind":"style","zh":"专有名词用 \\textit 包裹；不出现英文缩写，概念用中文全称","en":"italics for proper terms; spell out abbreviations","source":"inferred","line_start":975}
+ ],
+ "conflicts":[
+  {"en":"personality traits","variants":["性格特质","性格特征","人格特质"],"proposed_canonical":"人格特质","basis":"《心理学名词》personality=人格、trait=特质；本章 46 行“性格特征”、958 行“性格特质”同指一物，须统一为“人格特质”。46 行不在本单元，未出 patch。"},
+  {"en":"insight","variants":["洞察力","洞察","见解"],"proposed_canonical":"洞察","basis":"本章 insight 译法混乱（740/823/837/987 作“见解”，784 作“洞察”，866/974 作“洞察力”）。“见解”偏“看法”，“洞察力”指能力，指“对机制的认识”时宜作“洞察”。"},
+  {"en":"diagnostic category","variants":["诊断范畴","诊断类别"],"proposed_canonical":"诊断类别","basis":"诊断学语境 category 作“类别”；“范畴”为哲学术语，易生歧义。"},
+  {"en":"psychiatric disorders","variants":["精神疾病","精神障碍"],"proposed_canonical":"精神疾病","basis":"本章 19 处作“精神疾病”、仅第 15 行作“精神障碍”；chap0/preface.tex 术语表 DSM 亦作《精神疾病诊断和统计手册》，以“精神疾病”为准。"},
+  {"en":"syndrome","variants":["综合症","综合征"],"proposed_canonical":"综合症","basis":"CHANGELOG 已定“综合征→综合症”，本章 849、870 行仍作“综合征”，属回退；本单元 975 行作“综合症”，符合决策，不动。"}
+ ],
+ "notes":"本单元术语基本与 chap0/preface.tex 术语表一致：图雷特综合症、强迫症、限速因子、亲子三人组、重性抑郁、新生突变、风险等位基因均逐条核对无误；全基因组关联研究按体例用中文全称、未引入 GWAS 缩写，符合 README“尽量不用英文缩写”。英文摘录仅含目录与章首，故概念英文多标 pdf（目录/章首可见）或 inferred。第 960、966、969–970、973、977、982 行的句子成分与语序问题留待语法 agent；第 974 行行末多余空格未改（非术语问题）。"}

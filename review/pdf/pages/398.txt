@@ -1,0 +1,115 @@
+Chapter 15 / Transmitter Release    353
+Figure 15–15  (Opposite) Diversity of short-term plasticity in 
+the central nervous system.
+A. Excitatory postsynaptic currents (EPSCs) were recorded 
+from a cerebellar Purkinje neuron under voltage clamp in 
+response to repetitive stimulation of either the climbing fiber 
+(CF) or parallel fiber (PF) inputs to the Purkinje cells. In both 
+cases EPSCs were recorded while afferents were stimulated 10 
+times at 50 Hz. Note that the CF EPSC depresses whereas the 
+PF EPSC facilitates during repetitive stimulation. (Reproduced, 
+with permission, from Dittman et al. 2000. Copyright © 2000 
+Society for Neuroscience.)
+B. EPSCs were recorded from hippocampal neurons in culture 
+during stimulation at 20 Hz. EPSC size was normalized by 
+dividing each response by peak amplitude of first EPSC in each 
+individual train. The EPSC depresses in neurons cultured from 
+wild-type mice (WT) whereas the EPSC facilitates in neurons 
+from mice harboring a mutated form of synaptotagmin-1 that 
+reduces its Ca2+ binding affinity (Syt1 mutant, R233Q). (Repro­
+duced, with permission, from Fernandez-Chacon et al. 2001. 
+Copyright © 2001 Springer Nature.)
+C. The action potential recorded at the presynaptic terminals of 
+dentate gyrus granule neurons broadens progressively during a 
+2-s long train of 50 Hz stimulation. This results in enhanced syn­
+aptic transmission from the granule neurons onto their CA3 post­
+synaptic target. The 1st, 25th, 50th, and 100th action potentials 
+are shown. These action potential waveforms were then used as 
+the command waveforms (Vcomm, top) to voltage clamp the 
+presynaptic nerve terminal (“action potential clamp”), eliciting the 
+voltage-gated Ca2+ current (ICa) recorded in the terminal (middle) 
+and the EPSCs in a postsynaptic CA3 neuron (bottom). As the 
+action potential, waveform increases in duration, the duration of 
+ICa increases, increasing the amplitude of the EPSCs. (Adapted, 
+with permission, from Geiger and Jonas, 2000. Copyright © 2000 
+Cell Press.)
+D. Simultaneous extracellular multiunit recordings of action 
+potentials from thalamus and barrel cortex (second and third 
+traces from top) during a train of 4-Hz mechanical stimulation of 
+the primary whisker (top trace). Cortical and thalamic responses 
+both depress during stimulation, although cortical responses 
+depress faster. Intracellular voltage responses of a cortical 
+neuron in a whisker barrel to 4-Hz stimulation of the primary 
+whisker (bottom two traces). The first of the two traces shows 
+responses to successive whisker stimuli in one train. Time scale 
+same as top traces. The bottom trace shows an expanded view 
+of the first four responses to whisker stimulation in three sepa­
+rate trains. Note there is variability from trial to trial in the spiking 
+responses to the second and third stimuli in the train, likely due 
+to the probabilistic nature of transmitter release. (Reproduced 
+from Chung et al. 2002. Copyright © 2002 Cell Press.)
+E. A brief burst of high-frequency stimulation leads to sustained 
+enhancement in transmitter release. The time scale of the experi­
+mental records here has been compressed (each presynaptic and 
+postsynaptic potential appears as a single line indicating its ampli­
+tude). A stable excitatory postsynaptic potential (EPSP) of around 
+1 mV is produced when the presynaptic neuron is stimulated at a 
+relatively low rate of one action potential per second. The presyn­
+aptic neuron is then stimulated for a few seconds at a higher rate 
+of 50 action potentials per second. During this tetanic stimula­
+tion, the EPSP increases in size because of enhanced transmit­
+ter release, a phenomenon known as potentiation. After several 
+seconds of stimulation, the presynaptic neuron is returned to the 
+initial rate of stimulation (one per second). However, the EPSPs 
+remain enhanced for minutes and, in some cells, for several hours. 
+This persistent increase is called posttetanic potentiation.
+dendrites) of another, it decreases the likelihood that the 
+postsynaptic cell will fire; this action is called postsynaptic 
+inhibition. In contrast, when a neuron forms synapses on 
+the axon terminal of another cell, it can reduce the amount 
+of transmitter that will be released by the postsynaptic 
+cell onto a third cell; this action is called presynaptic inhibi­
+tion (Figure 15–16A). Other axo-axonic synaptic actions 
+can increase the amount of transmitter released by the 
+postsynaptic cell; this action is called presynaptic facilita­
+tion (Figure 15–16B). Both presynaptic inhibition and 
+facilitation can occur in response to activation of iono­
+tropic or metabotropic receptors in the membrane of the 
+presynaptic terminals.
+The best-analyzed mechanisms of presynaptic inhi­
+bition and facilitation are found in invertebrate neurons 
+and vertebrate mechanoreceptor neurons (whose axons 
+project to neurons in the spinal cord). Three mecha­
+nisms for presynaptic inhibition have been identified 
+in these cells. One depends on the activation of inhibi­
+tory interneurons that form axo-axonic synapses on 
+the sensory neuron presynaptic terminals, where they 
+activate ionotropic GABAA receptor-channels. Because 
+the Cl− reversal potential in the presynaptic terminals is 
+relatively positive, the increased Cl− conductance result­
+ing from activation of GABAA channels depolarizes the 
+presynaptic terminal. This voltage change, termed the 
+primary afferent depolarization, is thought to inactivate 
+voltage-gated Na+ channels, reducing the amplitude of 
+the presynaptic action potential, which decreases the 
+activation of voltage-gated Ca2+ channels and thereby 
+decreases the amount of transmitter release.
+The other two mechanisms for presynaptic inhibi­
+tion both result from the activation of presynaptic G 
+protein–coupled metabotropic receptors. One type of 
+action results from the modulation of ion channels. 
+As we saw in Chapter 14, the βγ-subunit complex of G 
+proteins can simultaneously close voltage-gated Ca2+ 
+channels and open K+ channels. This decreases the influx 
+of Ca2+ and enhances repolarization of the presynaptic 
+terminal following an action potential, thus diminish­
+ing transmitter release. A second type of G protein–
+dependent action depends on a direct action by the 
+βγ-subunit complex on the release machinery itself, inde­
+pendent of any changes in ion channel activity or Ca2+ 
+influx. This second action is thought to involve a decrease 
+in the Ca2+ sensitivity of the release machinery.
+In contrast, presynaptic facilitation can be caused 
+by enhanced influx of Ca2+. In certain molluscan neu­
+rons, serotonin acts through cAMP-dependent protein 
+phosphorylation to close K+ channels in the presynaptic 

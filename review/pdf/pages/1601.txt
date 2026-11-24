@@ -1,0 +1,100 @@
+1556    Part IX / Diseases of the Nervous System
+expression of the mutant transgene in mouse models 
+of SCA1 and Huntington disease. Many of the genes 
+whose expression is altered are involved in Ca2+ home­
+ostasis, apoptosis, cell-cycle control, DNA repair, syn­
+aptic transmission, and transduction of sensory events 
+into neural signals. In fly models of SCA1, several 
+modifiers of the neurodegenerative phenotype are tran­
+scriptional cofactors. Overproduction of polyglutamine 
+proteins also can reduce levels of histone acetylation in 
+cells, an effect that can be reversed by overproduction 
+of CREB-binding protein. Finally, ataxin-1 is in a native 
+complex with the transcriptional repressor Capicua; 
+thus, some of the gain-of-function effects involve a gain 
+of enhanced Capicua-mediated repression.
+Mitochondrial Dysfunction Exacerbates 
+Neurodegenerative Disease
+Both morphological and functional studies provide 
+evidence of mitochondrial dysfunction in polyglu­
+tamine disorders and Parkinson disease. Lymphoblast 
+mitochondria from patients with Huntington disease 
+as well as brain mitochondria from a transgenic mouse 
+model for Huntington disease have a lower membrane 
+potential and depolarize at lower Ca2+ loads than do 
+control mitochondria.
+Several proteins implicated in Parkinson disease 
+affect mitochondrial function and integrity. For exam­
+ple, studies in Drosophila showed that the loss of PINK1 
+leads to mitochondrial dysfunction, dopaminergic 
+neuron impairment, and motor abnormalities that can 
+be rescued by parkin. These studies led to the finding 
+that PINK1 and parkin regulate mitochondrial turnover 
+in the cell in a process termed mitophagy. Thus, given 
+the functions and interactions of these proteins, mito­
+chondrial dysfunction is likely to be a key contributor 
+to the Parkinson disease phenotype.
+Apoptosis and Caspases Modify the Severity 
+of Neurodegeneration
+Although studies of most neurodegenerative diseases 
+demonstrate that symptoms appear long before detect­
+able cell death, loss of neurons is a hallmark of the end 
+stage of all these disorders. Two major factors are impli­
+cated in the death of neurons: altered Ca2+ homeostasis 
+and decreased induction of neuronal survival factors, 
+such as brain-derived neurotrophic factor in Huntington 
+disease. There is, however, specific evidence that the 
+caspase activity critical for apoptosis is a contributing 
+factor in neurodegenerative diseases. Some of the poly­
+glutamine proteins, such as huntingtin, androgen recep­
+tor, ataxin-3, and atrophin-1, are substrates for caspases 
+in vitro. This raises the possibility that caspase liberates 
+the fragments of these proteins with expanded glu­
+tamine tracts. As noted above, such fragments are even 
+more damaging than the full-length protein.
+Intranuclear huntingtin increases production 
+of caspase-1 in cells; this could lead to apoptosis 
+and caspase-3 activation. Hip-1, a protein that inter­
+acts with huntingtin, forms a complex that activates 
+caspase-8. This process might be enhanced by the glu­
+tamine expansion in huntingtin because Hip-1 binds 
+less avidly to mutant huntingtin than to the wild type 
+protein. In Drosophila, production of the antiapoptotic 
+protein p35 results in partial rescue of the pigment loss 
+induced by mutant ataxin-3.
+In summary, expansions of polyglutamine tracts as 
+well as several missense mutations in proteins implicated 
+in neurodegenerative diseases alter the host protein, 
+leading to its accumulation or abnormal interactions. 
+The neuronal dysfunction results from the downstream 
+effects of such abnormal interactions (Figure 63–6).
+Understanding the Molecular Dynamics 
+of Neurodegenerative Diseases Suggests 
+Approaches to Therapeutic Intervention
+The discovery of the genetic bases and pathogenic 
+mechanisms of various neurodegenerative diseases 
+offers us hope that therapies for these diseases will 
+soon emerge. Dopamine replacement therapy has so 
+far been the only pharmacological option for Parkinson 
+disease, but it is not ideal. Patients tend to develop 
+tolerance and require higher and higher doses of the 
+drugs, which in turn cause a side effect known as 
+levodopa-induced dyskinesias. The uncontrollable 
+movements of dyskinesia soon become as disrup­
+tive as the motor symptoms originally being treated. 
+Advancements in deep brain stimulation are prom­
+ising, but the procedure is invasive and therefore 
+reserved for medication-refractory Parkinson disease.
+Patients with Huntington disease and SCA are 
+worse off. No treatments that slow the progressive 
+loss of motor coordination are currently available. 
+However, several exciting therapeutic approaches that 
+show great promise are under investigation. The most 
+exciting therapeutic advances are those related to gene 
+silencing of pathogenic products, including editing 
+the genome, turning down transcription, or reduc­
+ing expression of the protein. The most promising of 
+these approaches in Huntington disease is the use of 
+antisense oligonucleotides (ASOs). ASOs are small 
+single-stranded molecules designed to bind to comple­
+mentary sequences found within the mRNA product 

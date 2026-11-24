@@ -1,0 +1,39 @@
+428    Part IV / Perception
+20 sec
+10 s
+10 cells
+n = 213
+Temp
+Stroke
+LTMR (stroke with)
+LTMR (stroke with) + temp
+Weak LTMR + temp
+HTMR
+Poymodal nociceptor
+Thermoreceptor
+LTMR (stroke against)
+Temp
+Pull
+Pull
+Stroke
+Against
+With
+Against
+With
+n = 74
+n = 10
+n = 30
+n = 4
+n = 39
+n = 24
+n = 34
+A1
+B1
+B2
+B3
+A2
+A3
+Hair pull
+Hair pull
+Heat (>40°C)
+Heat/hair pull

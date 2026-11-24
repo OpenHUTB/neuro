@@ -1,0 +1,107 @@
+1348    Part VIII / Learning, Memory, Language and Cognition
+Whereas the early phase of LTP is mediated by changes 
+at existing synapses, late LTP is thought to result from 
+the growth of new synaptic connections between pairs 
+of co-activated neurons.
+Although the mechanisms for early LTP in the Schaf­
+fer collateral and mossy fiber pathways are quite differ­
+ent, the mechanisms for late LTP in the two pathways 
+appear similar (Figure 54–3). In both pathways, late LTP 
+recruits the cAMP and PKA signaling pathway to acti­
+vate by phosphorylation the cAMP response element 
+binding protein (CREB) transcription factor, leading to 
+the synthesis of new mRNAs and proteins. Like sensi­
+tization of the gill-withdrawal reflex in Aplysia, which 
+also involves cAMP, PKA, and CREB (Chapter 53), 
+late LTP in the Schaffer collateral pathway is synapse 
+specific. When two independent sets of synapses in the 
+same postsynaptic CA1 neuron are stimulated using 
+two electrodes spaced some distance apart, the appli­
+cation of four trains of tetanic stimulation to one set of 
+synapses induces late LTP only at the activated syn­
+apses; synaptic transmission is not altered at the sec­
+ond set of synapses that were not tetanized.
+How can late LTP achieve synapse specificity 
+given that transcription and most translation occurs 
+in the cell body, such that newly synthesized proteins 
+should be available to all synapses of a cell? To explain 
+synapse specificity, Uwe Frey and Richard Morris pro­
+posed the synaptic capture hypothesis, in which syn­
+apses that are activated during the tetanus are tagged 
+in some way, perhaps by protein phosphorylation, that 
+enables them to make use of (“capture”) the newly 
+synthesized proteins. Frey and Morris tested this idea 
+using the two-pathway protocol described above. 
+They delivered four tetani to induce late LTP at one set 
+of synapses with one electrode and delivered a single 
+tetanus to a second set of synapses with the other elec­
+trode. Although a single tetanus on its own induces 
+only early LTP, it is able to induce late LTP when deliv­
+ered within 2–3 hours of the four tetani from the first 
+electrode. This phenomenon is similar to the synapse-
+specific capture of long-term facilitation at the sensory-
+motor neuron synapses in Aplysia (Chapter 53).
+According to Frey and Morris, the single train of 
+tetanic stimulation, although not sufficient to induce 
+new protein synthesis, is sufficient to tag the activated 
+synapses, allowing them to capture the newly syn­
+thesized proteins produced in response to the prior 
+delivery of the four trains of tetanic stimulation. The 
+increased synaptic plasticity that this tagging mecha­
+nism affords, and its limitation to the period when 
+newly synthesized proteins are around, may explain 
+the recent finding that hippocampal cell assemblies 
+that store memories of events closely spaced in time 
+have a larger number of common neurons than do cell 
+assemblies for events widely separated in time.
+How can a few brief trains of synaptic stimulation 
+produce such long-lasting increases in synaptic trans­
+mission? One mechanism proposed by John Lisman 
+depends on the unique properties of CaMKII. After 
+a brief exposure to Ca2+, CaMKII can be converted to 
+a calcium-independent state through its autophos­
+phorylation at threonine-286 (Thr286). This ability to 
+become persistently active in response to a transient 
+Ca2+ stimulus has led to the suggestion that CaMKII 
+may act as a simple molecular switch that can extend 
+the duration of LTP following its initial activation.
+Studies from Todd Sacktor have suggested that 
+longer-lasting changes that maintain late LTP may 
+depend on an atypical isoform of PKC termed PKMζ 
+(PKM zeta). Most isoforms of PKC contain both a reg­
+ulatory domain and a catalytic domain (Chapter 14). 
+Binding of diacylglycerol, phospholipids, and Ca2+ to 
+the regulatory domain relieves inhibitory domain bind­
+ing to the catalytic domain, allowing PKC to phospho­
+rylate its protein substrates. In contrast, PKMζ lacks a 
+regulatory domain and so is constitutively active.
+Levels of PKMζ in the hippocampus are normally 
+low. Tetanic stimulation that induces LTP leads to an 
+increase in synthesis of PKMζ through enhanced trans­
+lation of its mRNA. Because this mRNA is present in 
+the CA1 neuron dendrites, its translation can rapidly 
+alter synaptic strength. Blockade of PKMζ with a pep­
+tide inhibitor during the tetanic stimulation blocks late 
+LTP but not early LTP. If the blocker is applied several 
+hours after LTP induction, the late LTP that had been 
+established will be reversed. This result indicates that 
+the maintenance of late LTP requires the ongoing activ­
+ity of PKMζ to maintain the increase in AMPA recep­
+tors in the postsynaptic membrane (Figure 54–3). A 
+second atypical PKC isoform may substitute for PKMζ 
+under certain conditions, which may explain the sur­
+prising finding that genetic deletion of PKMζ has little 
+effect on late LTP.
+Constitutively active forms of protein kinases 
+may not be the only mechanism for maintaining 
+long-lasting synaptic changes in the hippocampus. 
+Repeated stimulation may lead to the formation of 
+new synaptic connections, just as long-term facilita­
+tion leads to the formation of new synapses during 
+learning in Aplysia. In addition, long-lasting synaptic 
+changes likely involve epigenetic changes in chroma­
+tin structure. During late LTP, phosphorylated CREB 
+activates gene expression by recruiting the CREB 
+binding protein (CBP), which acts as a histone acet­
+ylase, transferring an acetyl group to specific lysine 
+residues on histone proteins, and thereby producing 

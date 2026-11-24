@@ -1,0 +1,105 @@
+Chapter 58 / Seizures and Epilepsy    1457
+Figure 58–7  A focal onset seizure 
+begins with the loss of the afterhy­
+perpolarization and surround inhibi­
+tion. (Adapted, with permission, from 
+Lothman 1993a.)
+A. With the onset of a seizure (arrow), 
+neurons in the seizure focus depolarize 
+as in the first phase of a paroxysmal 
+depolarizing shift. However, unlike the 
+interictal period, the depolarization 
+persists for seconds or minutes. The 
+γ-aminobutyric acid (GABA)-mediated 
+inhibition fails, whereas excitatory 
+activity in the α-amino-3-hydroxy-
+5-methyl-4-isoxazolepropionic acid 
+(AMPA)- and N-methyl-d-aspartate 
+(NMDA)-type glutamate receptors is 
+functionally enhanced. This activity 
+corresponds to the tonic phase of a 
+secondarily generalized tonic-clonic sei­
+zure. As the GABA-mediated inhibition 
+gradually returns, the neurons in the 
+seizure focus enter a period of oscilla­
+tion corresponding to the clonic phase.
+B. As the surround inhibition breaks 
+down, neurons in the seizure focus 
+become synchronously excited and 
+send trains of action potentials to 
+distant neurons, thus spreading the 
+abnormal activity from the focus. Com­
+pare this pattern of activity in cells a to 
+c with that during the interictal period 
+(Figure 58–6B).
+surround, and the afterhyperpolarization in the neu­
+rons of the original focus gradually disappears. As 
+a result, a nearly continuous high-frequency train of 
+action potentials is generated, and the seizure begins 
+to spread beyond the original focus (Figure 58–7).
+An important factor in the spread of focal onset sei­
+zures appears to be that the intense firing of the pyram­
+idal neurons results in a relative decrease in synaptic 
+transmission from the inhibitory GABAergic interneu­
+rons, although the interneurons remain viable. Whether 
+this decrease results from a presynaptic change in the 
+release of GABA or a postsynaptic change in GABA 
+receptors is still not understood and may not be the 
+same in all cases. Other factors that may contribute to 
+the loss of the inhibitory surround over time include 
+changes in dendritic morphology, the density of recep­
+tors or channels, or a depolarizing shift in EK caused 
+by extracellular K+ ion accumulation. Prolonged firing 
+also transmits action potentials to distant sites in the 
+brain, which in turn may trigger trains of action poten­
+tials in neurons that project back to neurons in the sei­
+zure focus (backpropagation). Reciprocal connections 
+A
+B
+Tonic phase
+Seizure focus
+Distant
+Clonic phase
+0
+–20
+–40
+Vm
+–60
+–80
+AMPA
+GABAA
+gCa
+NMDA
+d
+a
+b
+c
+f
+e
+f
+b
+c
+a
+1 s
+between the neocortex and thalamus may be particu­
+larly important in this regard.
+Despite our understanding of such mechanisms, 
+we still do not know what causes a seizure to occur 
+at any particular moment. The inability to predict 
+when a seizure will occur is perhaps the most debilitat­
+ing aspect of epilepsy. New approaches to this dilemma 
+are discussed in Box 58–2. Some patients learn to rec­
+ognize the triggers most critical for them, such as sleep 
+deprivation or stress, and thus adjust their lifestyle to 
+avoid these circumstances. But in many individuals, 
+seizures do not follow a predictable pattern.
+In a few patients, sensory stimuli such as flashing 
+lights can trigger seizures, suggesting that repeated 
+excitation of some circuits causes a change in excit­
+ability. For example, NMDA-type glutamate recep­
+tor activity and GABAergic inhibition can undergo 
+changes dependent on the frequency of firing of the 
+presynaptic neuron. This provides one possible molec­
+ular mechanism for such changes in network excit­
+ability. On a longer time scale, circadian rhythms and 
+hormonal patterns may also influence the likelihood 

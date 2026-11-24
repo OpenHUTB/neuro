@@ -1,0 +1,71 @@
+Chapter 30 / Principles of Sensorimotor Control    729
+Cost =
+inaccuracy
++ effort
+Motor command
+Noise
+Sensory feedback
+Efference copy
+Task-relevant
+variability
+Task-irrelevant
+variability
+Noise
+Position
+Velocity
+Task
+State estimator
+Position
+Velocity
+Time
+Low
+High
+Feedback gain
+Optimal feedback control law
+Figure 30–11  Optimal feedback control. In order to generate 
+a movement for a given task, such as touching a horizontal bar, 
+the sensorimotor system specifies a cost that is a combination 
+of accuracy (eg, distance of the finger to the bar) and effort. To 
+generate a movement that minimizes this cost, the sensorimo­
+tor system sets up an optimal feedback control rule that speci­
+fies the time-varying gains. These gains specify how the motor 
+command should depend on states such as positional error and 
+hand velocity. The form of this feedback control law assures 
+that the movement is the best it can be in the presence of 
+internal noise and external perturbations. The optimal behavior 
+tends to let variability (blue ellipsoid, showing the possible 
+final locations of the hand) accumulate in dimensions that do 
+not affect task success (task-irrelevant variability), such as along 
+the axis of the bar, while controlling variability that would lead 
+to the hand missing the bar (task-relevant variability). Three 
+paths for reaching from the same starting point are shown; cor­
+rections are made only in the task-relevant dimension.
+Although the short-latency (monosynaptic) stretch 
+reflex responds only to muscle stretch, the long-
+latency response has long been known to respond to 
+task-dependent factors (Chapter 32). Optimal feedback 
+control is important because it combines trajectory 
+generation, noise, and motor cost and provides a clear 
+comparison for the results of experimental work.
+Multiple Processes Contribute to 
+Motor Learning
+Animals have a remarkable capacity for learning new 
+motor skills simply through everyday interaction with 
+their environment. Although evolution can hard wire 
+some innate behaviors, such as the ability of a foal 
+to stand or a spider to spin a web, motor learning is 
+required to adapt to new and varying environments.
+New motor skills cannot be acquired by fixed neural 
+systems. Sensorimotor systems must constantly adapt 
+over a lifetime as body size and proportions change, 
+thereby maintaining an appropriate relationship between 
+motor commands and body mechanics. In addition, 
+learning is the only way to acquire motor skills that are 
+defined by social convention, such as writing or dancing.
+Most forms of motor learning involve procedural 
+or implicit learning, so-called because subjects are gen­
+erally unable to express what it is they have learned. 
+Implicit learning often takes place without consciously 
+thinking about it and can be retained for extended 
+periods of time without practice (Chapter 52). Typical 
+examples of procedural learning are learning to ride a 

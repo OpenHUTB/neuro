@@ -1,0 +1,43 @@
+{"schema_version":"1.0","unit_id":"ch02_s005_ss003","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":695,"line_end":695,"original":"海蜗牛的神经肽激素","replacement":"海兔的神经肽激素",
+   "category":"术语翻译错误","severity":"major","rationale":"Aplysia 全书统一译作“海兔”（preface.tex:545 登记 Aplysia && 海兔；chap11/14/15/16 均作“海兔”），“海蜗牛”为误译且与全书不一致。","confidence":0.9,"basis":"preface.tex:545 + 全书用例（chap14.tex:595、chap16.tex:729）"},
+  {"id":"g002","line_start":720,"line_end":720,"original":"这不会形成配对键","replacement":"这不会形成配对关系",
+   "category":"术语翻译错误","severity":"major","rationale":"pair bond 是“配对关系”，译作“配对键”系误读为化学键；本节 704、705、709、736 行均用“配对关系”。","confidence":0.88,"basis":"本小节内部（704/705/709/736 行）"},
+  {"id":"g003","line_start":729,"line_end":729,"original":"不同物种间加压素受体表达模式","replacement":"不同物种间血管加压素受体表达模式",
+   "category":"术语统一","severity":"minor","rationale":"受体统一用“血管加压素受体”（711、712、719、728 行，preface.tex:7564 登记 vasopressin receptors (V1a) && 血管加压素受体）；“加压素”仅指激素本身（preface.tex:7558）。","confidence":0.7,"basis":"preface.tex:7564 + 本小节 711/712/719/728 行"},
+  {"id":"g004","line_start":732,"line_end":732,"original":"对不同啮齿动物中加压素受体的分析","replacement":"对不同啮齿动物中血管加压素受体的分析",
+   "category":"术语统一","severity":"minor","rationale":"同 g003，受体名应与 711/712/719/728 行的“血管加压素受体”一致。","confidence":0.7,"basis":"preface.tex:7564 + 本小节内部一致性"},
+  {"id":"g005","line_start":733,"line_end":733,"original":"V1a加压素受体表达模式","replacement":"V1a血管加压素受体表达模式",
+   "category":"术语统一","severity":"minor","rationale":"紧邻 732 行的受体名应统一为“血管加压素受体”，保留缩写 V1a（术语表已登记）。","confidence":0.7,"basis":"preface.tex:7564 + glossary_hits V1a"},
+  {"id":"g006","line_start":677,"line_end":677,"original":"细菌食物形成的草坪上","replacement":"细菌食物形成的菌苔上",
+   "category":"术语翻译错误","severity":"minor","rationale":"bacterial lawn 的规范译名是“菌苔”（微生物学），直译“草坪”易致误读；本节讨论线虫在菌苔上取食。","confidence":0.7,"basis":"inferred（领域通行译法；未在术语表登记）"},
+  {"id":"g007","line_start":687,"line_end":687,"original":"单个氨基酸取代来解释","replacement":"单个氨基酸替换来解释",
+   "category":"术语统一","severity":"minor","rationale":"amino acid substitution 在 692 行译作“氨基酸替换”，同节两处需统一；遗传学语境以“替换/置换”为常。","confidence":0.65,"basis":"本小节 692 行内部一致性"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"神经肽受体","en":"neuropeptide receptor (npr)","source":"glossary","line_start":693},
+  {"kind":"concept","zh":"秀丽隐杆线虫","en":"Caenorhabditis elegans","source":"glossary","line_start":672},
+  {"kind":"concept","zh":"催产素","en":"oxytocin (OXY)","source":"glossary","line_start":701},
+  {"kind":"concept","zh":"加压素","en":"vasopressin (VAS)","source":"glossary","line_start":701},
+  {"kind":"concept","zh":"血管加压素受体","en":"vasopressin receptor (V1a)","source":"glossary","line_start":711},
+  {"kind":"abbrev","zh":"V1a","en":"V1a","source":"glossary","line_start":733},
+  {"kind":"concept","zh":"腹侧苍白球","en":"ventral pallidum (VP)","source":"glossary","line_start":712},
+  {"kind":"concept","zh":"外侧隔核","en":"lateral septum (LS)","source":"glossary","line_start":720},
+  {"kind":"concept","zh":"草原田鼠","en":"prairie vole","source":"inferred","line_start":703},
+  {"kind":"concept","zh":"山地田鼠","en":"montane vole","source":"inferred","line_start":710},
+  {"kind":"concept","zh":"配对关系","en":"pair bond","source":"inferred","line_start":704},
+  {"kind":"concept","zh":"一夫一妻制","en":"monogamy","source":"inferred","line_start":709},
+  {"kind":"concept","zh":"菌苔","en":"bacterial lawn","source":"inferred","line_start":677},
+  {"kind":"concept","zh":"株系","en":"strain","source":"inferred","line_start":678},
+  {"kind":"style","zh":"阿拉伯数字加空格（“这 2 种”）","en":"numeral style","source":"inferred","line_start":679}
+ ],
+ "conflicts":[
+  {"en":"vasopressin receptor","variants":["血管加压素受体","加压素受体"],"proposed_canonical":"血管加压素受体","basis":"preface.tex:7564 登记受体为“血管加压素受体”，7558 登记激素为“加压素”；本节 711/712/719/728 与 729/732/733 混用"},
+  {"en":"pair bond","variants":["配对关系","配对键"],"proposed_canonical":"配对关系","basis":"704/705/709/736 行一致作“配对关系”，“配对键”仅 720 行一处，且易误解为化学键"},
+  {"en":"pair bonding / bonding","variants":["配对结合","配对关系"],"proposed_canonical":"配对关系（pair bond）；配对联结（bonding）","basis":"701 行“配对结合”“父母与后代的结合”与 704 行起的“配对关系”指同一 bonding 概念，建议区分 bond/bonding 两个词形"},
+  {"en":"strain","variants":["菌株","株系","株"],"proposed_canonical":"株系","basis":"本节 676/686 行作“菌株”，678/679 行作“株系”，677 行作“实验室株”；但 chap02 全书多以“菌株”对应 strain（336/343/403/496 行），需术语表统一裁定，故暂不提 patch"},
+  {"en":"amino acid substitution","variants":["氨基酸取代","氨基酸替换"],"proposed_canonical":"氨基酸替换","basis":"687 行“取代”与 692 行“替换”同节混用；遗传学语境通行“替换/置换”"},
+  {"en":"Aplysia","variants":["海兔","海蜗牛"],"proposed_canonical":"海兔","basis":"preface.tex:545 及 chap11/14/15/16 均作“海兔”，“海蜗牛”仅 695 行一处"}
+ ],
+ "notes":"672 行“秀丽隐杆线虫这种圆虫”中 roundworm/nematode 通行译名为“线虫”，“圆虫”非规范术语，但属作者释义性表述且与同句“线虫”重复，改动收益不确定，故仅在 conflicts 外备注、不提 patch。687 行为 figure caption 文字，patch 仅改中文用词，保留 \\cite。英文 PDF 摘录不含本节正文，术语英文依据取自术语表/preface 对照表，其余标 inferred。"}

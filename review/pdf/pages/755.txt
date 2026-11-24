@@ -1,0 +1,48 @@
+ball or executing an arpeggio on a piano, occur far too quickly to be 
+shaped by sensory feedback. Instead, centers, such as the cerebel­
+lum, make use of predictive models that simulate the consequences 
+of the outgoing commands and allow very short latency corrections. 
+Motor learning provides one of the most fruitful subjects for studies 
+of neural plasticity. 
+Motor systems are organized in a functional hierarchy, with 
+each level concerned with a different decision. The highest and most 
+abstract level, likely requiring the prefrontal cortex, deals with the 
+purpose of a movement or series of motor actions. The next level, 
+which is concerned with the formation of a motor plan, involves 
+interactions between the posterior parietal and premotor areas of 
+the cerebral cortex. The premotor cortex specifies the spatiotemporal 
+characteristics of a movement based on sensory information from 
+the posterior parietal cortex about the environment and about the 
+position of the body in space. The lowest level of the hierarchy coor­
+dinates the spatiotemporal details of the muscle contractions needed 
+to execute the planned movement. This coordination is executed by 
+the primary motor cortex, brain stem, and spinal cord. This serial 
+view has heuristic value, but evidence suggests that many of these 
+processes can occur in parallel. 
+Some functions of the motor systems and their disturbance by 
+disease have now been described at the level of the biochemistry of 
+specific transmitter systems. In fact, the discovery that neurons in 
+the basal ganglia of parkinsonian patients are deficient in dopamine 
+was the first important clue that neurological disorders in the central 
+nervous system can result from altered chemical transmission. Neu­
+rophysiological studies have provided information as to how such 
+transmitters play a critical role in action selection and the reinforce­
+ment of successful movements.
+Understanding the functional properties of the motor system is 
+not only fundamental in its own right, but it is of further importance 
+in helping us to understand disorders of this system and explore the 
+possibilities for treatment and recovery. As would be expected for 
+such a complex apparatus, the motor system is subject to various 
+malfunctions. Disruptions at different levels in the motor hierarchy 
+produce distinctive symptoms, including the movement-slowing 
+characteristic of disorders of the basal ganglia, such as Parkinson 
+disease, the incoordination seen with cerebellar disease, and the 
+spasticity and weakness typical of spinal cord damage. For this rea­
+son, the neurological examination of a patient inevitably includes 
+tests of reflexes, gait, and dexterity, all of which provide information 
+about the status of the nervous system. In addition to pharmacologi­
+cal therapies, the treatment of motor system disorders has been aug­
+mented by two new approaches. First, focal stimulation of the basal 
+ganglia has been shown to restore motility to certain patients with 
+Parkinson disease; such deep-brain stimulation is also being tested 
+in the context of other neurological and psychiatric conditions. And 

@@ -1,0 +1,53 @@
+210    Part II / Cell and Molecular Biology of Cells of the Nervous System
+References
+Debanne D, Campanac E, Bialowas A, Carlier E, Alcaraz G. 
+2011. Axon physiology. Physiol Rev 91:555–602.
+Ford MC, Alexandrova O, Cossell L, et al. 2015. Tuning of 
+Ranvier node and internode properties in myelinated axons 
+to adjust action potential timing. Nat Commun 6:8073.
+Friedrich T, Tavraz NN, Junghans C. 2016. ATP1A2 mutations 
+in migraine: seeing through the facets of an ion pump onto 
+the neurobiology of disease. Front Physiol 7:239.
+Gadsby DC. 2009. Ion channels versus ion pumps: the 
+principal difference, in principle. Nat Rev Mol Cell Biol 
+10:344–352.
+Goldman DE. 1943. Potential, impedance, and rectification in 
+membranes. J Gen Physiol 27:37–60.
+Hodgkin AL, Katz B. 1949. The effect of sodium ions on the 
+electrical activity of the giant axon of the squid. J Physiol 
+108:37–77.
+Hodgkin AL, Rushton WAH. 1946. The electrical con­
+stants of a crustacean nerve fibre. Proc R Soc Lond Ser B 
+133:444–479.
+Huxley AF, Stämpfli R. 1949. Evidence for saltatory con­
+duction in peripheral myelinated nerve fibres. J Physiol 
+108:315–339.
+Jorgensen PL, Hakansson KO, Karlish SJ. 2003. Structure and 
+mechanism of Na,K-ATPase: functional sites and their 
+interactions. Annu Rev Physiol 65:817–849.
+Kaila K, Price T, Payne J, Puskarjov M, Voipio J. 2014. Cation-
+chloride cotransporters in neuronal development, plastic­
+ity and disease. Nat Rev Neurosci 15:637–654.
+Lytton J. 2007. Na+/Ca2+ exchangers: three mammalian gene 
+families control Ca2+ transport. Biochem J 406:365–382.
+Moore JW, Joyner RW, Brill MH, Waxman SD, Najar-Joa M. 
+1978. Simulations of conduction in uniform myelinated 
+fibers: relative sensitivity to changes in nodal and inter­
+nodal parameters. Biophys J 21:147–160.
+Nernst W. [1888] 1979. Zur Kinetik der in Lösung befindli­
+chen Körper. [On the kinetics of substances in solution.] 
+Z Physik Chem 2:613–622, 634–637. English translation 
+in: GR Kepner (ed). 1979. Cell Membrane Permeability and 
+Transport, pp. 174–183. Stroudsburg, PA: Dowden, 
+Hutchinson & Ross.
+Ren D. 2011. Sodium leak channels in neuronal excitability 
+and rhythmic behaviors. Neuron 72:899–911.
+Seidl AH, Rubel EW, Barría A. 2014. Differential conduction 
+velocity regulation in ipsilateral and contralateral collat­
+erals innervating brainstem coincidence detector neurons. 
+J Neurosci 34:4914–4919.
+Stokes DL, Green NM. 2003. Structure and function of the cal­
+cium pump. Annu Rev Biophys Biomol Struct 32:445–468.
+Toyoshima C, Flemming F. 2013. New crystal structures of 
+PII-type ATPases: excitement continues. Curr Op Struct 
+Biol 23:507–514.

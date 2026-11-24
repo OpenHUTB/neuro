@@ -1,0 +1,53 @@
+{
+ "unit_id": "ch04_s001",
+ "applied": [
+  {
+   "unit_id": "ch04_s001",
+   "line_start": 68,
+   "original": "基于关于来球轨迹和手臂位置的持续感官信息流",
+   "replacement": "基于来球轨迹和手臂位置的持续感觉信息流",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "\"基于\"与\"关于\"连用，两个介词结构套叠，句子读来滞涩；删去\"关于\"即可。同时\"感官信息\"与41行\"感觉信息\"不一致，sensory information 通行译作\"感觉信息\"。",
+   "basis": "介词结构套叠的语病；style_rules 术语一致性；CHANGELOG 中 sensory 类词统一为\"感觉\"",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch04_s001",
+   "line_start": 80,
+   "original": "并可能回忆起学习的动作以正确击球",
+   "replacement": "并可能回忆起学习过的动作以正确击球",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "\"学习的动作\"缺少时态/经历标记，动作是\"学过的\"，补\"过\"后语义完整，与\"回忆起\"搭配自然。",
+   "basis": "动宾\"回忆起……动作\"要求定语表明已习得；汉语经历体标记\"过\"",
+   "confidence": 0.65,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch04_s001",
+   "line_start": 90,
+   "original": "对运动任务的记忆，被称为程序性记忆或内隐记忆，需要对",
+   "replacement": "对运动任务的记忆被称为程序性记忆或内隐记忆，需要对",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "主语\"对运动任务的记忆\"与谓语\"被称为\"之间不应加逗号，此处逗号割裂主谓，属标点误用。",
+   "basis": "GB/T 15834 标点符号用法：主谓之间一般不用逗号",
+   "confidence": 0.85,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch04_s001",
+   "line_start": 91,
+   "original": "以及情绪响应。",
+   "replacement": "以及情绪反应。",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "response 在生理/心理语境通行译作\"反应\"，\"响应\"多用于工程与信号领域；此处指情绪反应，宜改。",
+   "basis": "情绪反应（emotional response）为通行译法",
+   "confidence": 0.7,
+   "agent": "grammar"
+  }
+ ]
+}

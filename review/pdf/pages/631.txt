@@ -1,0 +1,86 @@
+Figure 25–4  A corollary discharge from the motor program 
+for saccades directs a shift in location of the receptive field 
+of frontal eye field neurons prior to the saccade. (Adapted, 
+with permission, from Sommer and Wurtz 2008. Copyright © 
+2008 by Annual Reviews.)
+A. One possible pathway for the corollary discharge originates 
+in saccade-generating neurons in the superior colliculus, passes 
+through the medial dorsal nucleus of the thalamus, and termi­
+nates in the frontal eye field (FEF) in the frontal cortex.
+B. When the medial dorsal nucleus (MD) is inactivated, the 
+response of a frontal eye field neuron to a stimulus probe in 
+the cell’s current receptive field is unaffected (upper records), 
+whereas the response to a stimulus in a future (post-saccade) 
+receptive field is severely impaired (lower records). This 
+result demonstrates that a corollary discharge from the sac­
+cade motor program directs the shift in the neuron’s receptive 
+field properties.
+Figure 25–5  Perceived saccade direction changes with dis­
+ruption of corollary discharge.
+A. At the start of each trial, the monkey fixates a target on a 
+screen (1). When the fixation point is turned off, the monkey 
+makes a saccade to the target; during the saccade, the target 
+is displaced randomly (up to 3°) either to the left or to the 
+right (2). After the saccade to the original target, the monkey 
+receives a reward for manually moving a bar in the direction of 
+the target displacement (3).
+B. Psychometric curves before (black) and after (purple) inac­
+tivation of the medial dorsal nucleus of the thalamus, which 
+contains the relay neurons for the corollary discharge in its 
+pathway between the superior colliculus and the frontal cortex. 
+The curve shows the proportion of forward (in the direction of 
+the saccade) judgments (y-axis) for each target displacement 
+(x-axis). The post-saccadic target location at which the monkey 
+perceived no displacement is defined as the perceptual null 
+location. (Adapted, with permission, from Cavanaugh et al. 2016.)
+100 ms
+B
+A
+Probe onset 
+(during initial ﬁxation)
+Probe onset 
+(just before saccade)
+Saccade 
+initiation
+200
+spikes/s
+Baseline
+MD inactivated
+Superior
+colliculus
+Medial dorsal 
+nucleus of 
+the thalamus
+Inactivation
+Recording
+FEF
+Bar
+1. Fixation
+A  Task for perceived eye direction
+B  Change in perceptual location
+2. Saccade to target; 
+target displaced
+rightward
+3. Monkey turns bar 
+indicating displacement 
+direction
+Saccade
+Target displacement
+(degrees forward)
+Proportion of “forward” reports
+0.00
+0.25
+0.50
+0.75
+1.00
+–3
+–2
+–1
+0
+1
+2
+3
+Fixation
+point
+Displaced target
+Target

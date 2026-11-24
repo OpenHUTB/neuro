@@ -1,0 +1,93 @@
+1012    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+Figure 41–1  (Left) Set points, settling points, and 
+homeostasis.
+A. The set point view was inspired by engineering principles. 
+As with a thermostat, constancy is achieved by providing feed­
+back on the existing level of a parameter, determining how it 
+compares to an idealized set point, and then instituting correc­
+tive measures to return the parameter to the set point. While 
+popular for many years, it has fallen out of favor as years of 
+research have failed to uncover molecular and neural bases for 
+encoding set points and performing error detection.
+B. The settling point model was inspired by observations that 
+many systems achieve constancy in the absence of any feed­
+back or error detection. In this example, the level of outflow 
+of water from a lake is proportional to the depth of the lake. 
+When it rains, the increase or decrease in the level of the lake 
+causes more or less water to flow out of the lake. The level 
+of the lake remains fairly constant without a set point or error 
+detection. A related example is regulation of body weight. 
+Increased food intake leads to increased body weight. As 
+body weight increases, the energy cost of carrying and sus­
+taining that increased weight goes up. Because of this, body 
+weight too should have its settling point. (Reproduced, with 
+permission, from Speakman et al. 2011.)
+C. In this model the concepts of feedback in part A and set­
+tling point in part B are combined. The apparent set point is 
+in fact the settling point, an emergent property of multiple 
+feedback-informed afferent/efferent loops.
+physiological “set points” help control key parameters 
+like body temperature, blood osmolarity, blood pres­
+sure, and body fat content.
+Set point models are appealing because thermo­
+stats are so effective in maintaining room temperature 
+at a targeted set point and, by analogy, physiological 
+variables like body temperature are likewise tightly 
+controlled. In such models, a “set point” exists for a 
+A  Set point model
+B  Settling point model
+C  Combined model: settling point of multiple afferent/efferent loops
+X
+Y
+Set point
+Error
+detector
+Sensor
+Effectors
+Too high
+Too low
++
+–
+Detectors
+1
+2
+3
+4
+Neurons
+Parameters
+Behavioral
+Physiologic 1
+Physiologic 2
+Effectors
+Hypothalamus
+Depth at outﬂow
+Rain
+Parameter
+parameter, 37°C in the case of body temperature, and 
+at any given moment, the real level of the parameter 
+is assessed and compared with the targeted set point 
+through feedback and error detection (Figure 41–1A). 
+Any deviation above or below triggers counteracting 
+corrective responses—if too hot, cutaneous vasodila­
+tation, sweating, and a dip in the pool; if too cold, 
+vasoconstriction, thermogenesis, shivering, and the 
+donning of a sweater. For regulation of body tempera­
+ture, the set point and detection of error were histori­
+cally seen as emergent properties of neurons in the 
+preoptic area of the hypothalamus (POA).
+Over time, the set point model required revision 
+because intensive investigation failed to uncover any 
+molecular or neuronal bases for encoding set points 
+and performing error detection. In addition, “set 
+point–like” regulation can, in principle, be achieved 
+without a set point, feedback, or error detection—the 
+so-called “settling point” model (Figure 41–1B). Con­
+sider the changing level of a lake. When rainfall is 
+excessive, its level rises; the rivers draining the lake 
+rise and their flow increases. The converse is true when 
+rainfall is low. The changing flow of the rivers draining 
+the lake thus maintains its level near a settling point 
+without requiring an idealized set point, feedback, 
+or error detection. While aspects of the settling point 
+model have appeal, it too is incomplete because home­
+ostatic processes clearly receive important feedback 

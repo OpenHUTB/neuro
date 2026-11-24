@@ -1,0 +1,80 @@
+1140    Part VII / Development and the Emergence of Behavior
+Medial ganglionic eminence
+Caudal ganglionic eminence
+Lateral ganglionic eminence
+Cortex
+Striatum
+Hippocampus
+Amygdala
+Cortex
+Striatum
+Hippocampus
+Amygdala
+Globus pallidus
+Striatum
+Olfactory bulb
+Cortex
+Globus
+pallidus
+Striatum
+Cortex
+Striatum
+Striatum
+Figure 46–8  Forebrain interneurons are generated in the 
+ventral telencephalon and migrate tangentially to the cer­
+ebral cortex. Neurons generated in the ganglionic eminences 
+migrate to and settle in many regions of the forebrain, where 
+they differentiate into interneurons. Cortical interneurons 
+arise from medial and caudal ganglionic eminences. Other 
+cells generated in these regions migrate in other directions, 
+populating the hippocampus, striatum, globus pallidus, and 
+amygdala with interneurons. The lateral ganglionic eminence 
+generates cells that migrate to the striatum and the olfactory 
+bulb. Cells migrating to the bulb use neighboring migrating 
+cells as substrates for migration, a process called chain 
+migration. (Adapted, with permission, from Bandler, Mayer, 
+and Fishell 2017. Copyright © 2017 Elsevier Ltd.)
+Nonetheless, it is now clear that cortical neurons orig­
+inate from two sources: excitatory neurons from the 
+cortical ventricular zone and interneurons from the 
+ganglionic eminences.
+Interneurons in other forebrain structures also 
+arise from the ganglionic eminences, as well as a few 
+other subcortical sites such as the preoptic area. Cells 
+migrating caudally from the medial and caudal emi­
+nences populate the hippocampus, while cells migrat­
+ing ventrolaterally from these regions populate the 
+basal ganglia. In contrast, neurons generated in the 
+lateral ganglionic eminence migrate rostrally and con­
+tribute the periglomerular and granule interneurons 
+of the olfactory bulb. In this rostral migratory stream, 
+neurons use neighboring neurons as substrates for 
+migration (chain migration). In the adult brain, neu­
+rons that follow the rostral migratory stream originate 
+instead in the subventricular zone of the striatum.
+Transcription factors control the character of gan­
+glionic eminence neurons. The homeodomain proteins 
+Dlx1 and Dlx2 are expressed by cells in the ganglionic 
+eminences. In mice lacking Dlx1 and Dlx2 activity, the 
+resultant perturbation of neuronal migration leads to 
+a profound reduction in the number of GABAergic 
+interneurons in the cortex. Other transcription factors 
+are responsible for differences among ganglionic emi­
+nences. For example, Nkx2.1 is selectively expressed by 
+cells in the medial ganglionic eminence. In its absence, 
+interneurons generated in this region take on charac­
+teristics of those normally generated in the lateral and 
+caudal ganglionic eminences. Yet other transcription 
+factors specify the distinct characteristics of subpopu­
+lations of neurons within each ganglionic eminence.
+One of the main features that these transcription 
+factors specify is the migratory path that the newborn 
+interneurons take. A host of soluble and cell surface 
+factors produced by cells in and near the ganglionic 
+eminences provide repulsive cues that lead to expul­
+sion of cells from the ventricular zone, so-called moto­
+genic (movement-promoting) cues that speed their 
+migration and attractive cues that direct them to their 
+targets. These factors include slits, semaphorins, and 
+ephrins, all of which we will encounter in Chapter 47 
+as molecules that guide axons to their targets.

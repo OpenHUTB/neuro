@@ -1,0 +1,77 @@
+Chapter 19 / Touch    463
+Figure 19–21  The sensitivity of an S-II neuron to vibratory 
+stimuli is modulated by attention and behavioral condi­
+tions. A monkey was trained to compare two vibratory stimuli 
+applied at a 3-second interval to the fingertips (f1 and f2) and 
+to indicate which had the higher frequency. The plots show the 
+mean firing rates of the neuron during each of the two stimuli. 
+The animal’s decision about which frequency is higher can be 
+predicted from the neural data during each type of trial. The 
+mean firing rates of this neuron are significantly higher at each 
+stimulation frequency when f2 is greater than f1 than when 
+f2 is less than f1. (Adapted, with permission, from Romo et al. 
+2002. Copyright © 2002 Springer Nature.)
+A. Raster plots show the responses of an S-II neuron to various 
+sample stimuli (f1). The vertical tick marks in each row denote 
+action potentials, and individual rows are separate trials of the 
+stimulus pairs. Trials are grouped according to the frequencies 
+tested. The firing rate of the neuron encodes the vibratory fre­
+quency of the sample stimulus; it is higher for low-frequency 
+vibration regardless of the subsequent events. Note that the 
+firing patterns recorded in S-II are not phase-locked to the vibra­
+tory cycle as in S-I (see Figure 19–9B).
+B. Each row in the raster plots illustrates responses to the 
+comparison stimulus (f2) during the same trials shown in A. 
+The neuron’s response to f2 reflects the frequency of both f2 
+and f1. When f2 > f1, the neuron fires at high rates during f2 
+and the animal reports that f2 is the higher frequency. When 
+f2 < f1, the neuron fires at low rates during f2 and the animal 
+reports that f1 is the higher frequency. In this manner, the 
+responses of S-II neurons reflect the animal’s memory of an 
+earlier event.
+14 
+30 
+22 
+Hz
+B  Responses to comparison stimulus (f2)
+22 
+A  Responses to ﬁrst stimulus (f1)
+100
+20
+Impulses/s
+Impulses/s
+10
+20
+30
+100
+20
+10
+20
+30
+Frequency (Hz)
+Frequency (Hz)
+200 ms
+200 ms
+S-II
+14 
+30 
+22 
+Hz
+22 
+f2 > f1
+f2 < f1
+Active Touch Engages Sensorimotor Circuits in the 
+Posterior Parietal Cortex
+Studies in the mid-1970s by Vernon Mountcastle, Juhani 
+Hyvärinen, and others demonstrated that regions of 
+the posterior parietal cortex surrounding the intra­
+parietal sulcus play an important role in the sensory 
+guidance of movement rather than in discriminative 
+touch. These regions include areas 5 and 7 in monkeys 
+and the superior parietal lobule (Brodmann’s areas 5 
+and 7) and inferior parietal cortex (areas 39 and 40) in 
+humans. These and subsequent studies demonstrated 
+that neural activity in the posterior parietal cortex dur­
+ing reaching and grasping coincides with activation 
+of neurons in motor and premotor areas of the fron­
+tal cortex and precedes activity in S-I. Areas 5 and 7 

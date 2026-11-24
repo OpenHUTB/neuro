@@ -1,0 +1,95 @@
+Chapter 41 / The Hypothalamus: Autonomic, Hormonal, and Behavioral Control of Survival     1029
+Table 41–3  Hypothalamic Substances That Release or 
+Inhibit the Release of Anterior Pituitary Hormones
+Hypothalamic substance
+Anterior pituitary hormone
+Releasing:
+ 
+Thyrotropin-releasing 
+hormone (TRH)
+Thyrotropin (TSH), prolactin 
+(PRL)
+Corticotropin-releasing 
+hormone (CRH)
+Adrenocorticotropin 
+(ACTH), β-lipotropin
+Gonadotropin-releasing 
+hormone (GnRH)
+Luteinizing hormone (LH), 
+follicle-stimulating hormone 
+(FSH)
+Growth hormone–releasing 
+hormone (GHRH or GRH)
+Growth hormone (GH)
+Inhibiting:
+ 
+Prolactin release-inhibiting 
+hormone (PIH), dopamine
+Prolactin
+Growth hormone release-
+inhibiting hormone (GIH or 
+GHRIH; somatostatin)
+Growth hormone, 
+thyrotropin
+capillaries, which allow diffusion of the hypophysi­
+otropic factors into the portal circulation. The median 
+eminence capillary loops are the proximal end of the 
+hypophysial portal system of veins that carry the fac­
+tors to the anterior pituitary, where they act on cog­
+nate receptors on the five types of endocrine cells 
+(Figure 41–12 and Table 41–3).
+Dedicated Hypothalamic Systems Control 
+Specific Homeostatic Parameters
+Body Temperature Is Controlled by Neurons in the 
+Median Preoptic Nucleus
+Body Temperature Reflects the Balance Between Heat 
+Production and Loss
+The body generates heat through all of its exothermic 
+biochemical reactions and ion fluxes. These processes 
+can be greatly increased above a baseline level, the rest­
+ing metabolic rate, by exercise and shivering (both of 
+which increase skeletal muscle heat production), by the 
+digestion and assimilation of food (the so-called thermic 
+effect of food), and by sympathetic stimulation of ther­
+mogenic activity in brown adipose tissue (Box 41–1).
+The body loses heat by radiation, convection, con­
+duction (if immersed in cool water), and endothermic 
+evaporation of either sweat from the skin or moisture 
+from the respiratory tract (a process augmented in 
+some species by panting). The defensive reaction to 
+cold, in addition to producing heat, involves sympa­
+thetically mediated cutaneous vasoconstriction and 
+piloerection (goose bumps). By sending less blood to 
+the skin, vasoconstriction conserves core temperature. 
+Piloerection helps insulate the skin by creating a layer 
+of motionless air near the skin’s surface. Conversely, 
+defenses against overheating include inhibition of 
+sympathetic pathways that activate cutaneous vasodi­
+lation and brown adipose tissue. Voluntary behavioral 
+responses like taking a swim or putting on a sweater 
+play a particularly important role in thermoregulation. 
+Brown adipose tissue is a remarkably specialized heat-
+producing tissue that is especially abundant in newborns 
+and small mammals, but is also found in adult humans. 
+It has a rich blood supply for delivery of fuel and oxy­
+gen and for removal of heat and is densely innervated 
+by postganglionic sympathetic nerves. Brown adipo­
+cytes, the producers of heat, are found in concentrated 
+deposits in and around the core and also as isolated cells 
+within larger white adipose tissue depots.
+Sympathetic stimulation of β-adrenergic receptors 
+activates uncoupling protein-1 (UCP1), a mitochon­
+drial proton transport protein that is unique to brown 
+adipocytes. When activated, UCP1 “leaks” protons across 
+the mitochondrial inner membrane into the mitochon­
+drial matrix, down the proton electrochemical gradient. 
+This uncouples mitochondrial respiration from adenosine 
+triphosphate (ADP) availability, greatly increasing fuel oxi­
+dation and, importantly, the production of heat.
+Exercise and shivering, on the other hand, increase 
+heat production by using adenosine triphosphate (ATP) 
+to perform work. The resulting increase in ADP activates 
+proton transport into mitochondria via ATP synthase, 
+which then increases coupled mitochondrial respiration, 
+fuel oxidation, and ultimately the production of heat.
+Box 41–1  Brown Adipose Tissue, Bioenergetics, and Sympathetically Driven Thermogenesis

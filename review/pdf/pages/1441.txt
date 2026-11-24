@@ -1,0 +1,110 @@
+1396    Part VIII / Learning, Memory, Language and Cognition
+Figure 56–2  The discrimination of flutter-vibration fre­
+quency was the first perceptual decision studied in the cen­
+tral nervous system. A 20-Hz vibratory stimulus is applied to 
+the finger on the right hand; following a delay period of several 
+seconds, a second vibratory stimulus is applied. The monkey 
+indicates whether the second vibration (f2) was at a higher or 
+lower frequency than that of the first stimulus (f1) by pushing 
+the left or right button with the other hand. The plots show that 
+the proportion of trials in which the monkey decided that the 
+comparison stimulus was greater than the reference depended 
+on the magnitude and sign of the difference. With larger differ­
+ences, the monkey almost always chose correctly, but when 
+the difference was small, the choices were often incorrect. 
+(Adapted from Romo and Salinas 2001.)
+about whether the stimulus is present or absent but 
+whether the vibration rate is fast or slow. On every trial 
+of the experiment, the monkey experienced a reference 
+frequency, f1, equal to 20 cycles per second (Hz). The 
+pressure cycles are too fast to count; they feel more like 
+a buzzing. The reference was then turned off, and after 
+a few seconds, a second test stimulus, f2, was applied. 
+The frequency of f2 was chosen from a range of values 
+from 10 to 30 Hz. The monkey was rewarded for indi­
+cating whether the test frequency was higher or lower 
+than the f1 reference.
+We can represent the process conceptually using the 
+same type of signal and noise distributions we drew for 
+the detection problem (Figure 56–1D). Here, the “noise-
+only” distribution represents a quantity that is sampled 
+in association with the 20-Hz reference, whereas the red 
+distribution represents a quantity that is sampled in 
+association with a test stimulus with a flutter frequency 
+10
+15
+20
+25
+30
+0
+20
+40
+60
+80
+100
+Frequency of comparison stimulus (Hz)
+Base (f1)
+Comparison (f2)
+Percent
+of choices
+f2 > f1
+500 ms
+500 ms
+f1=20 Hz
+Stimulator
+Push buttons
+Push
+button
+greater than 20 Hz. Mountcastle favored the idea that the 
+brain obtained two samples of evidence—one accompa­
+nying the 20-Hz reference and the second from the test. 
+The decision, higher or lower, could arise by evaluating 
+the inequality—greater than or less than—or, equiva­
+lently, by subtracting the two samples and answering 
+based on the sign of the difference. This was a terrific 
+insight, but the neural recordings were out of step with 
+the theory. Mountcastle’s neural recordings explained 
+the monkey’s ability to detect vibratory stimulation as 
+a function of intensity and frequency (Chapter 17)—a 
+yes/no decision—but they were unable to explain the 
+mechanism for the comparison between the two alter­
+natives, whether f2 is greater or less than f1.
+Two key elements were missing. First, to evaluate f2 
+versus f1, the brain needs a representation of frequency. 
+Mountcastle found neurons in the somatosensory cortex 
+and thalamus with firing rates that were phase-locked 
+to frequencies of the flutter, and they could measure the 
+reliability of this frequency locking, but they did not 
+find neurons that were tuned to particular frequencies 
+less than or greater than 20 Hz. Second, both represen­
+tations need to be available at the same time in order 
+to compare them. However, the neural responses to f1 
+lasted only as long as the flutter vibration. Mountcas­
+tle failed to observe neural responses that conveyed the 
+representation of the reference frequency through the 
+delay period up to the time that the test stimulus was 
+presented. It was therefore impossible to study the neu­
+ral operations corresponding to the decision process, 
+which seemed to require some trace of the reference 
+stimulus during analysis of the test.
+These obstacles were overcome using a simpler 
+task design and a different sensory modality. Inspired 
+by Mountcastle, William Newsome trained monkeys 
+to decide whether a field of dynamic random dots had 
+a tendency to move in one direction or its opposite (eg, 
+left or right). The random dot motion stimulus is con­
+structed such that at one easy extreme all dots share the 
+same direction of motion, say to the right. At the other 
+easy extreme, all dots move to the left, and in between, 
+the direction can be difficult to discern because many 
+dots contribute only noise (Figure 56–3A).
+Unlike the flutter vibration task, where a decision 
+is rendered difficult by making the comparison fre­
+quencies more similar, the two directions of motion 
+remain fixed and opposite for all levels of difficulty. 
+The two directions were rendered less distinct by 
+degrading the signal-to-noise ratio of the random dots. 
+Each random dot appears only briefly, and then either 
+reappears at a random location or at a displacement to 
+support a consistent direction and speed. The probabil­
+ity of the latter (displacement) determines the motion 

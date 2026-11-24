@@ -1,0 +1,80 @@
+554    Part IV / Perception
+Figure 23–9  Border ownership. Cells in area V2 are 
+sensitive to the boundaries of whole objects. Even though 
+the local contrast is the same for the two rectangles within a 
+cell’s receptive field, the cell responds only when the bound­
+ary is part of the full rectangle that lies on the preferred side 
+of the receptive field. (Adapted, with permission, from Zhou, 
+Friedman, and von der Heydt 2000. Copyright © 2000 Society 
+for Neuroscience.)
+cues, such as size, perspective, occlusion, brightness, 
+and movement, is not difficult. Another cue that 
+originates outside the visual system is vergence, the 
+angle between the optical axes of the two eyes for 
+objects at varying distances. Yet another binocular 
+cue, known as DaVinci stereopsis, is the presence of 
+features visible to one eye but occluded in the other 
+eye’s view.
+Neurons in areas V1 and V2 also signal fore­
+ground–background relationships. A cell with its 
+receptive field in the center of a pattern within a 
+larger surface may respond even when the bound­
+ary of that surface is distant from the receptive field. 
+This response helps differentiate the object from its 
+background. In making sense of an image, the brain 
+must identify which edge belongs to which object and 
+differentiate the edge of each object from the back­
+ground. Some cells in area V2 have the property of 
+“border ownership,” firing only when a figure but 
+not the background is to one side of the edge, even 
+when the local edge information is identical in both 
+instances (Figure 23–9).
+Local Movement Cues Define Object Trajectory 
+and Shape
+The primary visual cortex determines the direction of 
+movement of objects. Directional selectivity in neurons 
+likely involves sequential activation of regions on dif­
+ferent sides of the receptive field.
+If an object moving at an appropriate velocity 
+first encounters a region of a neuron’s receptive field 
+with long response latencies and then passes into 
+regions with progressively shorter latencies, signals 
+from throughout the receptive field will arrive at the 
+cell simultaneously and the neuron will fire vigor­
+ously. If the object moves in the opposite direction, 
+signals from the different regions will not summate 
+and the cell may never reach the threshold for firing 
+(Figure 23–10).
+Early in the visual pathways, analysis of the move­
+ment of an object is limited by the size of the recep­
+tive fields of the sensory neurons. Even in the initial 
+cortical areas V1 and V2, the receptive fields of neu­
+rons are small and might encompass only a fraction of 
+an object. Eventually, however, information about the 
+direction and speed of movement of discrete aspects 
+of an object must be integrated into a computation of 
+the movement of a whole object. This problem is more 
+difficult than one might expect.
+If one observes a complex shape moving through 
+a small aperture, the part of the object’s boundary 
+Cell’s 
+receptive
+ﬁeld
+V2 cell response
+“Object” is on right (preferred)
+side of cell’s receptive ﬁeld
+“Object” is on left side 
+of cell’s receptive ﬁeld
+within the aperture appears to move in a direction 
+perpendicular to the boundary’s orientation (Figure 
+23–11A). One cannot detect a line’s true direction of 
+movement if the line’s ends are not visible. The image 
+of a line appears the same if it is moving slowly 
+along an axis perpendicular to its orientation or more 
+quickly along an oblique axis. This is the quandary 
+presented by the receptive field of a V1 neuron. The 
+visual system’s solution is to assume that the move­
+ment of a contour is perpendicular to its orientation. 
+Thus, an object is first presented to the visual system 
+in countless small pieces with boundaries of differ­
+ent orientations, all of which appear to be moving in 

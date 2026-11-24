@@ -1,0 +1,105 @@
+1398    Part VIII / Learning, Memory, Language and Cognition
+and complex cells discovered by Hubel and Wiesel 
+(Chapter 22). These neurons project to a secondary 
+visual cortical area, area MT.1
+Area MT contains a complete map of the contralat­
+eral visual field, and almost all the neurons in area MT 
+are direction selective. Neurons with similar direction 
+preferences cluster together so that MT contains a map 
+of both space and motion direction at each point in the 
+visual field. Their receptive fields are larger than those 
+of V1 neurons, and some manifest properties that are 
+not evident in V1 (eg, pattern motion; Chapter 23), 
+but most respond as if they integrate signals from V1 
+that share the same direction selectivity over a larger 
+patch of the visual field. In Newsome’s experiments, 
+the random dot motion stimulus was contained in a 
+circular aperture that matched the size of an MT neu­
+ron’s receptive field. It was thus possible to measure 
+the response of a neuron perfectly situated to convey 
+evidence to the decision process on single trials.
+It seemed possible that the neurons with receptive 
+fields aligned to the random dot motion stimulus and 
+a firing preference for one or the other direction under 
+consideration might contribute the evidence used to 
+make the decision. Indeed, we can begin to under­
+stand the monkey’s perception of motion by apply­
+ing the same signal-to-noise considerations to the MT 
+neural responses. We consider two types of direction-
+selective neurons (Figure 56–4). One type responds 
+better to rightward motion than to leftward motion, 
+and it yields higher firing rates when the rightward 
+motion is stronger. It also responds above baseline to 
+the 0% coherence stimulus because the random noise 
+contains all motion directions including leftward and 
+rightward, and it yields lower firing rates (compared 
+to 0% coherence) when the leftward motion is stronger 
+(Figure 56–4B). The other type of neuron responds well 
+to leftward motion. It exhibits the same pattern as the 
+right-preferring type, only with the direction prefer­
+ences reversed. The neural responses are noisy, so the 
+firing rates on any trial or in any epoch may be concep­
+tualized as a random draw from one of the distributions 
+in Figure 56–4C. These distributions can be interpreted 
+in two ways. The two curves might represent the possi­
+ble firing rates of a rightward-preferring neuron when 
+weak motion is to the right or left, respectively. They 
+might also represent the possible firing rates of right- 
+and left-preferring neurons, respectively, to the same 
+weak rightward stimulus.
+Because the responses of the two classes of neurons 
+are available at the same time, we are able to character­
+ize the evidence as the difference between the firing 
+rates of the left- and right-preferring neurons. (The 
+brain in fact relies on the difference between the aver­
+ages from many left- and many right-preferring neu­
+rons.) We refer to such a quantity as a decision variable 
+because the decision could be made by applying a cri­
+terion to this difference. Here, the criterion would be at 
+zero. Thus, if the decision variable is positive, answer 
+right; if it is negative, answer left.
+Notice that when the stimulus is purely random 
+(0% coherence), there is no correct answer. The mon­
+key is rewarded randomly by the experimenter on a 
+random half of the trials, and the monkey answers 
+right and left with about equal probability. This is not 
+because the monkey is guessing but because fluctua­
+tion in the random dot motion stimulus and the noisy 
+firing rates of the right- and left-preferring neurons 
+lead to variability in the evidence used to make the 
+decision. This makes sense because the right- and left-
+preferring neurons respond equivalently to this type of 
+stimulus. On some trials, the right-preferring neurons 
+respond more than the left-preferring neurons, and the 
+brain interprets this as evidence for rightward motion. 
+On other trials, the left-preferring neurons respond 
+more and the monkey chooses left.
+Neuroscientists have been able to use a network 
+of small populations of neurons to model the relation 
+between the accuracy of an animal’s choice versus 
+motion strength, known as the psychometric function. 
+The success of such models gives support to the idea 
+that the signal and noise properties of cortical neu­
+rons can explain the fidelity of a perceptual decision, 
+just as Mountcastle had hoped. This achievement was 
+possible because of a clever experimental design that 
+allowed the same neuron to participate in decisions 
+across a wide range of difficulty. But are these neurons 
+actually used to make the decision? Do they actually 
+supply the noisy evidence that the monkey uses to 
+make its decision?
+We now know that they do. Because of the colum­
+nar organization of direction-selective neurons in area 
+MT, it is possible to apply small currents through a 
+microelectrode to excite a cluster of neurons sharing the 
+same receptive field property. Newsome and colleagues 
+placed the electrode in the middle of a cluster of neu­
+rons with receptive fields that were exactly aligned to 
+the random dot motion stimulus. He reasoned that at 
+weak stimulating currents the majority of stimulated 
+1The letters MT stand for middle temporal, a sulcus in the species 
+of New World monkey in which the area was first discovered. This 
+sulcus does not exist in Old World monkeys and humans, but the 
+homologous area does, and it retains its original name. Area MT is 
+sometimes referred to as area V5 (the fifth visual area) in humans. 
+The name is unimportant, but the area is!

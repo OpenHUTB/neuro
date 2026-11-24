@@ -1,0 +1,84 @@
+Chapter 44 / Sleep and Wakefulness    1087
+Figure 44–4  Sleep-promoting pathways.
+A. The components of the ascending arousal system (Figure 
+44–3) receive inhibitory, largely GABAergic inputs from sleep-
+promoting neurons. Neurons in the ventrolateral and median 
+preoptic nuclei (VLPO, MNPO) innervate the entire arousal-
+promoting system, while those in the parafacial zone (PFZ) 
+innervate mainly the parabrachial area. Many of the VLPO 
+neurons also contain galanin (GAL), an inhibitory peptide. 
+Neurons in the lateral hypothalamus (LH) that release melanin-
+concentrating hormone (MCH) may promote REM sleep by 
+inhibiting both nearby orexinergic neurons as well as neurons in 
+the periaqueductal gray matter that prevent REM sleep 
+(see Figure 44–5). (Abbreviations: vPAG, ventral periaqueductal 
+gray; VTA, ventral tegmental area.)
+B. The flip-flop switch relationship of the ventrolateral and 
+median preoptic nuclei and the mutually inhibitory components 
+of the ascending arousal system (LC, locus ceruleus; A1, 
+noradrenergic neurons; DR, dorsal raphe; TMN, tuberomam­
+millary nucleus; PB, parabrachial nucleus). When activated, the 
+sleep-promoting neurons inhibit the components of the ascend­
+ing arousal system. However, the sleep-promoting cell groups 
+are also inhibited by the arousal system. The net effect is that 
+the individual spends most time fully awake or asleep while 
+minimizing time in transitional states.
+Parabrachial
+nucleus
+Laterodorsal
+tegmental nucleus
+Raphe nucleus
+LH
+LH
+Locus ceruleus
+Pedunculopontine
+nucleus
+PFZ
+MNPO, VLPO
+Sleep-promoting system
+Arousal cell groups
+Modulatory cell groups
+Sleep-promoting system
+Ascending arousal system
+Acetylcholine
+Serotonin 
+Dopamine 
+Orexin 
+Norepinephrine 
+Acetylcholine
+GABA 
+GABA 
+Galanin 
+MCH 
+Glutamate
+Glutamate
+Supramammillary
+nucleus
+Glutamate
+Tuberomammillary
+nucleus
+Histamine
+VTA / vPAG 
+Asleep
+Awake
+VLPO, MNPO 
+LC, A1, DR, TMN, PB 
+B
+A
+takes at least 15 to 20 minutes to fall asleep, but a very 
+sleepy person can easily fall asleep within a few 
+minutes in each nap. Another test of sleep pressure is 
+the Psychomotor Vigilance Task. The subject is told to 
+watch a small lamp and press a button as soon as they 
+see the light turned on. The light then turns on at ran­
+dom times over a 5- to 10-minute test period; sleepy 
+subjects are inattentive and intermittently are slow or 
+completely fail to respond to the light stimulus.
+Circadian Rhythms Are Controlled by a Biological 
+Clock in the Suprachiasmatic Nucleus
+Circadian rhythms are roughly 24-hour physiological 
+rhythms that synchronize the internal state of an ani­
+mal with the external daily environment and anticipate 
+various physiologic demands that occur on a daily 
+basis. In humans, circadian wake-promoting signals 
+during the day counterbalance the rising homeostatic 

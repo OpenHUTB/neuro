@@ -1,0 +1,93 @@
+824    Part V / Movement
+receives strong somatic sensory inputs about body pos­
+ture and movement from S-I. Several parietal regions 
+along and within the IPS are major components of the 
+dorsal visual pathway, which processes visuospatial 
+information about objects that guides arm and hand 
+movements while reaching to, grasping, and manip­
+ulating them. The parietal lobe is also reciprocally 
+interconnected with precentral cortical motor areas to 
+provide the precentral cortex with signals for the sen­
+sory guidance of movement and to receive efference 
+copies of motor commands from those same precen­
+tral areas. Finally, human subjects with lesions of the 
+posterior parietal cortex often demonstrate specific 
+impairments in using sensory information to guide 
+motor action (Box 34–1).
+The Parietal Cortex Links Sensory Information to 
+Motor Actions
+We experience the space that surrounds us as a single 
+unified environment within which objects have spe­
+cific locations relative to each other and to ourselves. 
+Classical neurology suggested that the parietal lobe 
+constructed a unified multimodal neural representa­
+tion of the world by integration of inputs from differ­
+ent sensory modalities. This single map of space was 
+assumed to provide all the information necessary both 
+for spatial perception and for the sensory guidance of 
+movement, and so was shared by the different motor 
+circuits that controlled different parts of the body, such 
+as the eyes, arm, and hand.
+However, the idea that the parietal cortex contains 
+a single topographically organized representation of 
+space is incorrect. Instead, the posterior parietal cortex 
+contains several distinct functional areas that work in 
+parallel and receive different combinations of sensory 
+and motor inputs related to the guidance of move­
+ment of different effectors, such as the eyes, arm, and 
+hand. Neurons in these areas are often multimodal, 
+with both visual and somatic sensory receptive fields, 
+and also discharge preferentially prior to and during 
+movements of a specific effector. Each functional area 
+is connected to frontal motor regions involved in con­
+trol of the same effectors. Finally, each region is not 
+topographically organized in the familiar sense of a 
+faithful point-to-point representation of surrounding 
+space, but rather comprises a complex mixture of neu­
+rons with different sensory inputs that may contrib­
+ute to the multisensory integration required to guide 
+motor actions with the environment.
+Body Position and Motion Are Represented in 
+Several Areas of Posterior Parietal Cortex
+The S-I and adjacent superior parietal cortex regions 
+PE, MIP, and PEip are a major source of propriocep­
+tive and tactile sensory information about the position 
+and motion of body parts. Neurons in S-I areas 1 and 2 
+Naturally occurring or experimentally induced lesions 
+have long been used to infer the roles of different neural 
+structures. However, the effects of lesions must always 
+be interpreted with caution. It is often incorrect to con­
+clude that the function perturbed by an insult to a part 
+of the motor system resides uniquely in the damaged 
+structure or that the injured neurons explicitly perform 
+that function. Furthermore, the adverse effects of lesions 
+can be masked or altered by compensatory mechanisms 
+in remaining, intact structures. Nevertheless, lesion 
+experiments have been fundamental in differentiating 
+the functional roles of brain regions.
+Behavioral studies by Goodale, Milner, Rossetti, and 
+others on patients with parietal cortical damage have led 
+to the conclusion that a primary function of the parietal 
+lobe is to extract sensory information about the external 
+world and one’s own body for the planning and guidance 
+of movements. Such studies have shown that patients with 
+lesions of certain parts of the parietal lobe suffer specific 
+deficits in the ability to direct their arm and hand accu­
+rately to the spatial location of objects and to shape the ori­
+entation and grip aperture of the hand prior to grasping it.
+They have also shown a particularly severe deficit 
+in the ability to make rapid adjustments to their ongo­
+ing reach and grasping actions in response to unexpected 
+changes in the location or orientation of the target object. 
+This visual guidance of action is provided by visual sig­
+nals that are routed through the dorsal visual stream and 
+may operate in parallel with and independently of per­
+ceptual processes evoked by the visual inputs that are 
+routed simultaneously through the ventral visual stream 
+in the temporal lobe. For instance, whereas our visual 
+perception of the size and orientation of objects can be 
+deceived by certain perceptual illusions, the motor sys­
+tem often behaves as if it is not fooled and makes accurate 
+movements.
+Box 34–1  Lesion Studies of Posterior Parietal Cortex Lead to Deficits in the Use of Sensory 
+Information to Guide Action

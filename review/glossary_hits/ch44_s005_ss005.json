@@ -1,0 +1,324 @@
+{
+ "unit_id": "ch44_s005_ss005",
+ "entries": [
+  {
+   "en": "genome-wide association studies (GWAS)",
+   "zh": "全基因组关联研究",
+   "abbrev": [
+    "GWAS"
+   ],
+   "source_line": 2655
+  },
+  {
+   "en": "% 深度睡眠的最深阶段，脑电图呈现慢波 stage N3",
+   "zh": "非快速眼动阶段 3",
+   "abbrev": [],
+   "source_line": 6735
+  },
+  {
+   "en": "Balint syndrome",
+   "zh": "巴林特综合症",
+   "abbrev": [],
+   "source_line": 694
+  },
+  {
+   "en": "dysdiadochokinesia",
+   "zh": "轮替运动障碍",
+   "abbrev": [],
+   "source_line": 1966
+  },
+  {
+   "en": "familial advanced sleep-phase syndrome",
+   "zh": "家族性睡眠时相提前综合症",
+   "abbrev": [],
+   "source_line": 2322
+  },
+  {
+   "en": "generalized epilepsy with febrile seizures plus (GEFS+ syndrome)",
+   "zh": "全面性癫痫伴热性惊厥附加综合症",
+   "abbrev": [
+    "GEFS+ syndrome"
+   ],
+   "source_line": 2637
+  },
+  {
+   "en": "likely gene disrupting (LGD)",
+   "zh": "可能的基因破坏",
+   "abbrev": [
+    "LGD"
+   ],
+   "source_line": 3930
+  },
+  {
+   "en": "rapid eye movement (REM)",
+   "zh": "快速眼动",
+   "abbrev": [
+    "REM"
+   ],
+   "source_line": 5946
+  },
+  {
+   "en": "stereotypic",
+   "zh": "模式化的",
+   "abbrev": [],
+   "source_line": 6791
+  },
+  {
+   "en": "alien hand syndrome (AHS)",
+   "zh": "异己手综合症",
+   "abbrev": [
+    "AHS"
+   ],
+   "source_line": 325
+  },
+  {
+   "en": "Angelman Syndrome",
+   "zh": "天使综合症",
+   "abbrev": [],
+   "source_line": 447
+  },
+  {
+   "en": "Asperger syndrome",
+   "zh": "阿斯伯格综合症",
+   "abbrev": [],
+   "source_line": 618
+  },
+  {
+   "en": "Attention deficit hyperactivity disorder (ADHD)",
+   "zh": "注意缺陷多动障碍",
+   "abbrev": [
+    "ADHD"
+   ],
+   "source_line": 630
+  },
+  {
+   "en": "Capgras Sydrome",
+   "zh": "替身综合症",
+   "abbrev": [],
+   "source_line": 991
+  },
+  {
+   "en": "central pattern generators (CPGs)",
+   "zh": "中枢模式发生器",
+   "abbrev": [
+    "CPGs"
+   ],
+   "source_line": 1095
+  },
+  {
+   "en": "Complete androgen insensitivity syndrome (CAIS)",
+   "zh": "完全型雄激素不敏感综合症",
+   "abbrev": [
+    "CAIS"
+   ],
+   "source_line": 1361
+  },
+  {
+   "en": "Dejerine-Roussy syndrome",
+   "zh": "丘脑综合征；德热里纳-鲁西综合症",
+   "abbrev": [],
+   "source_line": 1722
+  },
+  {
+   "en": "DiGeorge syndrome",
+   "zh": "迪格奥尔格综合症",
+   "abbrev": [],
+   "source_line": 1818
+  },
+  {
+   "en": "dopamine transporter (DAT)",
+   "zh": "多巴胺转运蛋白",
+   "abbrev": [
+    "DAT"
+   ],
+   "source_line": 1854
+  },
+  {
+   "en": "Down syndrome",
+   "zh": "唐氏综合症",
+   "abbrev": [],
+   "source_line": 1926
+  },
+  {
+   "en": "fragile X syndrome",
+   "zh": "脆性X综合症",
+   "abbrev": [],
+   "source_line": 2480
+  },
+  {
+   "en": "genome",
+   "zh": "基因组",
+   "abbrev": [],
+   "source_line": 2652
+  },
+  {
+   "en": "Guillain-Barré syndrome",
+   "zh": "古兰-巴雷综合症",
+   "abbrev": [],
+   "source_line": 2892
+  },
+  {
+   "en": "Horner syndrome",
+   "zh": "霍纳综合症",
+   "abbrev": [],
+   "source_line": 3124
+  },
+  {
+   "en": "Hypokalemic periodic paralysis (HypoPP)",
+   "zh": "低钾性周期性麻痹",
+   "abbrev": [
+    "HypoPP"
+   ],
+   "source_line": 3185
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "Klüver-Bucy syndrome",
+   "zh": "克鲁瓦布伊综合症",
+   "abbrev": [],
+   "source_line": 3720
+  },
+  {
+   "en": "Lambert-Eaton syndrome",
+   "zh": "兰伯特-伊顿综合症（肌无力综合症）",
+   "abbrev": [],
+   "source_line": 3741
+  },
+  {
+   "en": "Lambert-Eaton myasthenic syndrome (LEMS)",
+   "zh": "兰伯特-伊顿肌无力综合症",
+   "abbrev": [
+    "LEMS"
+   ],
+   "source_line": 3744
+  },
+  {
+   "en": "left CPG (lF)",
+   "zh": "左中枢模式发生器",
+   "abbrev": [
+    "lF"
+   ],
+   "source_line": 3876
+  },
+  {
+   "en": "McLeod syndrome",
+   "zh": "麦克劳德综合症",
+   "abbrev": [],
+   "source_line": 4177
+  },
+  {
+   "en": "MECP2 duplication syndrome (MDS)",
+   "zh": "甲基-CpG结合蛋白重复综合症",
+   "abbrev": [
+    "MDS"
+   ],
+   "source_line": 4192
+  },
+  {
+   "en": "Period genes (Per)",
+   "zh": "周期基因",
+   "abbrev": [
+    "Per"
+   ],
+   "source_line": 5332
+  },
+  {
+   "en": "phasic dopamine",
+   "zh": "相位性多巴胺",
+   "abbrev": [],
+   "source_line": 5380
+  },
+  {
+   "en": "pyramidal motor system",
+   "zh": "锥体运动系统",
+   "abbrev": [],
+   "source_line": 5895
+  },
+  {
+   "en": "Rett syndrome",
+   "zh": "雷特综合症",
+   "abbrev": [],
+   "source_line": 6100
+  },
+  {
+   "en": "right CPG (rF)",
+   "zh": "右中枢模式发生器",
+   "abbrev": [
+    "rF"
+   ],
+   "source_line": 6160
+  },
+  {
+   "en": "Rigid spine syndrome",
+   "zh": "脊柱强直综合症",
+   "abbrev": [],
+   "source_line": 6178
+  },
+  {
+   "en": "Rubinstein-Taybi syndrome",
+   "zh": "阔拇指综合症, 鲁宾斯坦-泰比综合症",
+   "abbrev": [],
+   "source_line": 6294
+  },
+  {
+   "en": "savant syndrome",
+   "zh": "学者综合症",
+   "abbrev": [],
+   "source_line": 6366
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

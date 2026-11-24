@@ -1,0 +1,115 @@
+930    Part V / Movement
+Boyden ES, Katoh A, Raymond JL. 2004. Cerebellum-dependent 
+learning: the role of multiple plasticity mechanisms. Annu 
+Rev Neurosci 27:581–609.
+Ito M. 1984. The Cerebellum and Neural Control. New York: 
+Raven.
+Raymond JL, Lisberger SG, Mauk MD. 1996. The cerebellum: 
+a neuronal learning machine? Science 272:1126–1131.
+Stoodley CJ, Schmahmann JD. 2010. Evidence for topographic 
+organization in the cerebellum of motor control versus 
+cognitive and affective processing. Cortex 46:831–844.
+References
+Adamaszek M, D’Agata F, Ferrucci R, et al. 2017. Consensus 
+paper: cerebellum and emotion. Cerebellum 16:552–576.
+Adrian ED. 1943. Afferent areas in the cerebellum connected 
+with the limbs. Brain 66:289–315.
+Albus JS. 1971. A theory of cerebellar function. Math Biosci 
+10:25–61.
+Arshavsky YI, Berkenblit MB, Fukson OI, Gelfand IM, 
+Orlovsky GN. 1972. Recordings of neurones of the dor­
+sal spinocerebellar tract during evoked locomotion. Brain 
+Res 43:272–275.
+Arshavsky YI, Berkenblit MB, Fukson OI, Gelfand IM, 
+Orlovsky GN. 1972. Origin of modulation in neurones of 
+the ventral spinocerebellar tract during locomotion. Brain 
+Res 43:276–279.
+Bastian AJ, Martin TA, Keating JG, Thach WT. 1996. Cerebel­
+lar ataxia: abnormal control of interaction torques across 
+multiple joints. J Neurophysiol 176:492–509.
+Bastian AJ, Zackowski KM, Thach WT. 2000. Cerebellar ataxia: 
+torque deficiency or torque mismatch between joints? 
+J Neurophys 83:3019–3030.
+Bhanpuri NH, Okamura AM, Bastian AJ. 2013. Predictive 
+modeling by the cerebellum improves proprioception. 
+J Neurosci 33:14301–14306.
+Brooks VB, Thach WT. 1981. Cerebellar control of posture and 
+movement. In Handbook of Physiology, The Nervous System, 
+Sect. I, Vol. 2, ed. V. B. Brooks, pp. 877–46. Bethesda: Am 
+Physiol Soc.
+Brooks JX, Carriot J, Cullen KE. 2015. Learning to expect the 
+unexpected: rapid updating in primate cerebellum during 
+voluntary self-motion. Nat Neurosci 18:1310–1317.
+Buckner RL, Krienen FM, Castellanos A, Diaz JC, Yeo BT. 
+2011 The organization of the human cerebellum esti­
+mated by intrinsic functional connectivity. J Neurophysiol 
+106:2322–2345.
+Courchesne E, Yeung-Courchesne R, Press GA, Hesselink JR, 
+Jernigan TL. 1988. Hypoplasia of cerebellar vermal lob­
+ules VI and VII in autism. N Engl J Med 318:1349–1354.
+Carey MR, Lisberger SG. 2002. Embarrassed but not 
+depressed: some eye opening lessons for cerebellar learn­
+ing. Neuron 35: 223–226.
+Eccles JC, Ito M, Szentagothai J. 1967. The Cerebellum as a 
+Neuronal Machine. New York: Springer.
+Fiez JA, Petersen SE, Cheney MK, Raichle ME. 1992. Impaired 
+non-motor learning and error detection associated with 
+cerebellar damage. Brain 115:155–178.
+Flament D, Hore J. 1986. Movement and electromyographic 
+disorders associated with cerebellar dysmetria. J Neuro­
+physiol 55:1221–1233.
+Gao Z, van Beugen BJ, De Zeeuw CI. 2012. Distributed syner­
+gistic plasticity and cerebellar learning. Nat Rev Neurosci 
+13:619–635.
+Ghasia FF, Meng H, Angelaki DE. 2008. Neural correlates of for­
+ward and inverse models for eye movements: evidence from 
+three-dimensional kinematics. J Neurosci 28:5082–5087.
+Gilbert PFC, Thach WT. 1977. Purkinje cell activity during 
+motor learning. Brain Res 128:309–328.
+Groenewegen HJ, Voogd J. 1977. The parasagittal zonation 
+within the olivocerebellar projection. I. Climbing fiber 
+distribution in the vermis of cat cerebellum. J Comp Neurol 
+174:417–488.
+Heck DH, Thach WT, Keating JG. 2007. On-beam synchrony 
+in the cerebellum as the mechanism for the timing and 
+coordination of movement. Proc Natl Acad Sci U S A 
+104:7658–7663.
+Hore J, Flament D. 1986. Evidence that a disordered servo-
+like mechanism contributes to tremor in movements dur­
+ing cerebellar dysfunction. J Neurophysiol 56:123–136.
+Ito M, Sakurai M, Tongroach P. 1982. Climbing fibre induced 
+depression of both mossy fibre responsiveness and glu­
+tamate sensitivity of cerebellar Purkinje cells. J Physiol 
+Lond 324:113–134.
+Ivry RB, Keele SW. 1989. Timing functions of the cerebellum. 
+J Cogn Neurosci 1:136–152.
+Jansen J, Brodal A (eds). 1954. Aspects of Cerebellar Anatomy. 
+Oslo: Grundt Tanum.
+Kelly RM, Strick PL. 2003. Cerebellar loops with motor cortex 
+and prefrontal cortex of a nonhuman primate. J Neurosci 
+23:8432–8444.
+Kim SG, Ugurbil K, Strick PL. 1994. Activation of a cerebel­
+lar output nucleus during cognitive processing. Science 
+265:949–951.
+Larsell O, Jansen J. 1972. The Comparative Anatomy and His­
+tology of the Cerebellum: The Human Cerebellum, Cerebellar 
+Connection and Cerebellar Cortex, pp. 111–119. Minneapolis, 
+MN: Univ. of Minnesota Press.
+Lisberger SG. 1988. The neural basis for motor learning in 
+the vestibulo-ocular reflex in monkeys. Trends in Neurosci 
+11:147–152.
+Lisberger SG. 1994. Neural basis for motor learning in the 
+vestibulo-ocular reflex of primates. III. Computational and 
+behavioral analysis of the sites of learning. J Neurophysiol 
+72:974–998.
+Lisberger SG, Fuchs AF. 1978. Role of primate flocculus dur­
+ing rapid behavioral modification of vestibulo-ocular 
+reflex. I. Purkinje cell activity during visually guided hori­
+zontal smooth-pursuit eye movements and passive head 
+rotation. J Neurophysiol 41:733–763.
+Marr D. 1969. A theory of cerebellar cortex. J Physiol 
+202:437–470.
+Martin TA, Keating JG, Goodkin HP, Bastian AJ, Thach 
+WT. 1996. Throwing while looking through prisms. I. 
+Focal olivocerebellar lesions impair adaptation. Brain 
+119:1183–1198.

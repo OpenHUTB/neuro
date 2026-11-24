@@ -1,0 +1,91 @@
+Chapter 44 / Sleep and Wakefulness    1091
+Figure 44–7  Neurons in the suprachiasmatic nucleus pro­
+vide a master clock for wake–sleep. Retinal inputs signaling 
+light activate the suprachiasmatic nucleus (upper figure), 
+which then drives the wake–sleep cycle through a series of 
+relays in the hypothalamus (lower figure). The sagittal section 
+through the hypothalamus shows the suprachiasmatic nucleus 
+projecting to neurons in the ventral subparaventricular zone 
+(vSPZ), which in turn project to the dorsomedial nucleus of 
+the hypothalamus (DMH). The DMH contains glutamatergic 
+neurons that excite orexinergic and glutamatergic neurons 
+in the lateral hypothalamic area (LHA), causing wakefulness. 
+GABAergic neurons in the DMH inhibit the ventrolateral pre­
+optic nucleus (VLPO), turning off the sleep-promoting system. 
+Animals with DMH lesions fail to show circadian rhythms of 
+wake–sleep and sleep about an hour more per day.
+timing system flexibility in meeting the needs of the 
+individual. The suprachiasmatic neurons are GABAergic, 
+and they send the bulk of their output to an adjacent 
+region called the subparaventricular zone. This area in 
+the anterior hypothalamus contains mostly GABAergic 
+neurons that fire in antiphase to the suprachiasmatic 
+nucleus, ie, are most active at night. The targets of the 
+subparaventricular zone largely overlap those of the 
+suprachiasmatic nucleus, including parts of the para­
+ventricular, dorsomedial, ventromedial, and lateral 
+hypothalamus that regulate various physiological and 
+behavioral systems. Presumably, then, the timing of a 
+particular physiological or behavioral function would 
+depend upon the relationships of these two antiphase 
+circadian inputs to their target neurons.
+One crucial target of the subparaventricular zone is 
+the dorsomedial nucleus of the hypothalamus, which 
+regulates a number of circadian behaviors, includ­
+ing the wake–sleep cycle. Lesions of the dorsomedial 
+nucleus severely disrupt circadian rhythms of sleep, 
+feeding, locomotor activity, and corticosteroid secre­
+tion. The dorsomedial nucleus is thought to promote 
+wakefulness via GABAergic projections to the ventro­
+lateral preoptic nucleus and glutamatergic projections 
+to the lateral hypothalamus (Figure 44–7).
+Sleep Loss Impairs Cognition and Memory
+When people are sleepy, they often have impaired vigi­
+lance, working memory, judgement, and insight. Some 
+of the attentional problems may be caused by microsleeps, 
+brief periods of slower cortical activity. For example, sub­
+jects who rarely miss stimuli on the Psychomotor Vigilance 
+Task when well rested may miss over 20% of the visual 
+stimuli when sleepy. In addition to these global lapses in 
+cortical function, sleepiness can also produce local sleep 
+with slow EEG waves in focal cortical areas. Executive 
+function is often the first thing to fail with sleepiness, and 
+sleep-deprived people show reduced metabolism and 
+focal slowing in the frontal cortex in EEGs.
+While sleepiness impairs cognition, sleep itself 
+helps consolidate memories. When subjects are taught 
+a simple motor task, such as pressing buttons in a 
+predetermined sequence, they become more efficient 
+with practice. Robert Stickgold and colleagues found 
+that if the training is in the morning, and the subjects 
+are tested 12 hours later in the evening (without inter­
+vening sleep), they perform at about the same level as 
+when they stopped their training. However, if they are 
+tested the next morning after a night of sleep, they usu­
+ally perform better than on the day of training. Sub­
+jects who are trained in the evening still perform 
+better 12 hours later if they have had a chance to sleep 
+Pituitary
+Wakefulness
+Sleep
+LHA
+DMH
+VLPO
+vSPZ
+Suprachiasmatic
+nucleus
+Input 
+from 
+retina
+Glutamate
+GABA
+Hypothalamus
+Suprachiasmatic
+nucleus
+Retina
+overnight but not if they remained awake. Improve­
+ment of certain types of memory consolidation (eg, 
+memory for a visual perception task) is correlated with 
+the amount of REM sleep, while other types (eg, mem­
+ory for a finger-tapping sequence task) correlate with 
+stage N2 non-REM sleep.

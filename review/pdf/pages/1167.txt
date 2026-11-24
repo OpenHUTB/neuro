@@ -1,0 +1,111 @@
+1122    Part VII / Development and the Emergence of Behavior
+Figure 45–11  The clustered organization of Hox genes is 
+conserved from flies to vertebrates.  The diagram shows the 
+chromosomal arrangement of Hox genes in the mouse and 
+HOM-C genes in Drosophila. Insects have one ancestral Hox 
+gene cluster, whereas higher vertebrates such as birds and 
+mammals have four duplicate Hox gene clusters. The position 
+of a given Hox or HOM-C gene on the chromosomal cluster is 
+typically related to the position on the anteroposterior body axis 
+where the gene is expressed. (Adapted, with permission, from 
+Wolpert et al. 1998. Permission conveyed through Copyright 
+Clearance Center, Inc.)
+A
+P
+lab
+3′
+a1
+a2
+a3
+a4
+a5
+a6
+a7
+a9
+a10
+a11
+a13
+3′
+Drosophila
+Mouse
+5′
+5′
+pb
+(Zen)
+Antennapedia complex
+Hoxa, chromosome 6
+c4
+c5
+c6
+c9
+c10
+c11
+c12
+c13
+Hoxc, chromosome 15
+b1
+b2
+b3
+b4
+b5
+b6
+b7
+b8
+c8
+d3
+d4
+d9
+d10
+d11
+d12
+d13
+Hoxd, chromosome 2 
+d8
+b9
+Hoxb, chromosome 11
+Bithorax complex
+Dfd
+Scr
+Antp
+Ubx
+Abd-A
+Abd-B
+d1
+A
+P
+motor column that innervate the muscles of the fore­
+limb (Figure 45–13A).
+Repressive interactions between Hox proteins 
+expressed by the neurons in different lateral motor 
+columns ensure that neurons that populate different 
+motor pools express distinct profiles of Hox protein 
+expression. These Hox profiles direct the expression 
+of downstream transcription factors as well as the 
+axonal surface receptors that enable motor axons to 
+respond to local cues within the limb that guide them 
+to specific muscle targets. For example, the expression 
+of Hox6 proteins activates a retinoic acid signaling 
+pathway that directs the expression of two homeodo­
+main transcription factors, Is11 and Lhx1. These fac­
+tors in turn assign motor neurons to two divisional 
+classes and determine the pattern of expression of the 
+ephrin receptors that guide motor axons in the limb. 
+The axons of motor neurons in these two divisions 
+project into the ventral and dorsal halves of the limb 
+mesenchyme under the control of ephrin signaling 
+(Figure 45–14).
+Not all motor neuron columns are determined by 
+Hox protein activity, however. The median motor col­
+umn is generated at all segmental levels of the spinal 
+cord in register with axial muscles. Development of 
+median motor column cells is controlled by Wnt4/5 
+signals secreted from the ventral midline of the spi­
+nal cord and by the expression of the homeodomain 
+proteins Lhx3 and Lhx4, which render neurons in this 
+column immune to the segmental patterning actions of 
+Hox proteins.
+Thus, in both the hindbrain and spinal cord, the 
+point-to-point connectivity of motor neurons with 
+specific muscles emerges through tightly orchestrated 
+programs of homeodomain protein expression and 
+activity. In vertebrates, these genes have evolved to 

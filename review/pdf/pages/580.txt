@@ -1,0 +1,122 @@
+Figure 22–13  Spatial contrast sensitivity.
+A. 1. The contrast sensitivity of human subjects was 
+measured using gratings with different spatial frequen­
+cies (see Figure 22–12). At each frequency, the contrast 
+was increased to the threshold for detection, and the 
+inverse of that contrast value was plotted against spatial 
+frequency, as shown here. The curves were obtained at 
+different mean intensities, decreasing by factors of 10 
+from the top to the bottom curve. (Reproduced, with 
+permission, from De Valois, Morgan, and Snodderly 
+1974.) 2. Contrast sensitivity of a P-type ganglion cell in 
+the macaque retina measured at high intensity. At each 
+spatial frequency, the contrast was gradually increased 
+until it produced a detectable change in the neuron’s 
+firing rate. The inverse of that threshold contrast was 
+plotted as in part A-1. The isolated dot at left marks the 
+sensitivity at zero spatial frequency, a spatially uniform 
+field. (Reproduced, with permission, from Derrington and 
+Lennie 1984.)
+B. Stimulation of a center-surround receptive field with 
+sinusoid gratings. The neuron’s sensitivity to light at dif­
+ferent points on the retina is modeled as a “difference-of-
+Gaussians” receptive field, with a narrow positive Gaussian 
+for the excitatory center and a broad negative Gaussian for 
+the inhibitory surround. Multiplying the profile of the grating 
+stimulus (intensity vs position) with the profile of the recep­
+tive field (sensitivity vs position) and integrating over all 
+space calculates the stimulus strength delivered by a partic­
+ular grating. The resulting sensitivity of the receptive field to 
+gratings of different frequency is shown in the plot on the 
+right. At low spatial frequencies, the negative contribution 
+from the surround cancels the contribution from the center, 
+leading to a drop in the difference curve. (Reproduced, with 
+permission, from Enroth-Cugell and Robson 1984.)
+Figure 22–14  Temporal contrast sensitivity. (Repro­
+duced, with permission, from Lee et al. 1990.)
+A. The sensitivity of human subjects to temporal flicker 
+was measured by methods similar to those in Figure 
+22–13A, but the stimulus was a large spot whose intensity 
+varied sinusoidally in time rather than in space. The inverse 
+of the threshold contrast required for detection is plotted 
+against the frequency of the sinusoidal flicker. Sensitivity 
+declines at both high and low frequencies. The mean light 
+level varied, decreasing by factors of 10 from the top to 
+the bottom trace.
+B. The flicker sensitivity of M-type ganglion cells in the 
+macaque retina was measured by the same method applied 
+to human subjects in part A. The detection threshold for the 
+neural response was defined as a variation of 20 spikes per 
+second in the cell’s firing rate in phase with the flicker.
+Contrast sensitivity
+200
+Responsivity
+1.0
+0.1
+0.01
+100
+10
+1
+0.5
+1
+5
+10 20
+50
+Bright
+Dim
+A  Sensitivity of humans and monkeys
+B  Sensitivity of ganglion cell receptive ﬁeld
+1  Human subject
+Low 
+Intermediate
+High 
+Center
+Difference
+(receptive 
+ﬁeld proﬁle)
+Surround
+Spatial 
+frequency
+Spatial frequency (cycle/deg)
+0.01
+0.1
+1.0
+Center
+Low Intermediate High 
+Difference
+Surround
+Contrast sensitivity
+10
+1
+2  Macaque ganglion cell
+20
+10
+1
+0.1
+Spatial frequency (cycle/deg)
+Contrast sensitivity
+100
+10
+1
+Contrast sensitivity
+100
+10
+1
+2000 Td
+2000 Td
+2
+2
+20
+20
+200
+200
+Frequency (Hz)
+1
+10
+Frequency (Hz)
+1
+10
+100
+A  Human subjects
+B  Macaque ganglion cells
+100

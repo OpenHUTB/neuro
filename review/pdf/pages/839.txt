@@ -1,0 +1,58 @@
+794    Part V / Movement
+A  Swimming CPG: Rhythm and left–right coordination circuits
+B  Quadrupedal CPG
+IN
+MN
+Left-side
+muscles
+IN
+V0D
+V0V
+Non-
+V0
+R
+Right-side
+muscles
+CIN
+CIN
+EN
+EN
+MN
+MN
+MN
+MN
+MN
+1  Flexor and extensor coordination
+2  Left–right coordination
+Midline
+fR
+fR
+eR
+eR
+fMN
+fR
+eR
+eMN
+CINs
+Walk
+Trot
+Bound
+V2a-
+Shox2ON
+Shox2/
+Hb9     
+V2a-
+Shox2OFF
+rIa
+V1-V2b
+Flexor
+Extensor
+Right- 
+side
+muscles 
+Left- 
+side
+muscles 
+Dorsal
+Rhythm
+R

@@ -1,0 +1,105 @@
+1428    Part IX / Diseases of the Nervous System
+In the past 10 years, it has also become clear that 
+motor neuron pathophysiology is modulated by the 
+reactions of nonneural cells to degeneration in the motor 
+neuron. Thus, in most cases of ALS, there are varying 
+degrees of proliferation and activation of microglia, 
+astrocytes, and some populations of lymphocytes, which 
+may begin as compensatory responses but can eventu­
+ally adversely affect the injured motor neurons. Genetic 
+studies have underscored the importance of non–cell-
+autonomous factors, such as variants that reduce func­
+tion of the microglial gene TREM-2 and enhance the risk 
+of developing not only ALS but also other neurodegen­
+erative disorders (eg, Alzheimer disease).
+Progressive bulbar palsy is a type of motor neuron 
+disease in which damage is restricted to muscles inner­
+vated by cranial nerves, causing dysarthria (difficulty 
+speaking) and dysphagia (difficulty swallowing). (The 
+term “bulb” is used interchangeably with “pons,” the 
+structure at the base of the brain where motor neurons 
+that innervate the face and swallowing muscles reside, 
+and “palsy” means weakness). If only lower motor 
+neurons are involved, the syndrome is called progres­
+sive spinal muscular atrophy.
+Progressive spinal muscular atrophy is actually a 
+developmental motor neuron disorder characterized 
+by weakness, wasting, loss of reflexes, and fascicula­
+tions. Most cases arise in infancy and are caused by 
+recessively inherited mutations in the gene encoding 
+a protein called survival motor neuron (SMN). Sur­
+vival in these cases is very short, although there are 
+rare cases that begin in late childhood or even early 
+adulthood and are associated with longer survival of 
+many years. The SMN protein is implicated in traffick­
+ing RNA in and out of the nucleus and in the forma­
+tion of complexes that are important in RNA splicing. 
+The SMN locus on chromosome 5 in humans has two 
+almost identical copies of the SMN gene: SMN1 pro­
+duces a full-length SMN protein, while alternative 
+splicing of SMN2 causes omission of the seventh exon 
+in the gene, leading to expression of a small amount 
+of full-length SMN and a shortened SMN. The clinical 
+effect of the loss of full-length SMN from mutations at 
+the main locus can be mitigated to some degree by the 
+shortened SMN protein expressed by the SMN2 gene 
+(Figure 57–4A,B).
+Two treatment strategies have achieved extraordi­
+nary benefits in spinal muscular atrophy. In one, small 
+strings of approximately 20 nucleic acids (antisense 
+oligonucleotides [ASO]s) are administered to alter 
+splicing of the SMN2 gene so that it produces higher 
+levels of the full-length SMN protein (Figure 57-4A). 
+This occurs because the ASO is targeted to bind to the 
+SMN2 RNA and inhibit the action of the RNA binding 
+protein hnRNPA1/A2 that normally leads the splic­
+ing machinery to skip exon 7. By blocking the binding 
+of hnRNPA1/A2, the ASO blocks the inhibitory effect 
+of hnRNPA1/A2 on splicing, promoting expression of 
+full-length SMN protein (Figure 57–4B). It seems likely 
+that ASOs will become powerful therapeutic tools with 
+many applications. In this example, ASO is used to pro­
+mote exon inclusion; as noted below in the discussion 
+on muscle dystrophy, ASO can also be used to promote 
+exon skipping. It can also be used in other paradigms 
+to inhibit or enhance levels of target gene expression.
+The second approach to treating spinal muscular 
+atrophy has been to deliver the missing SMN gene to spi­
+nal motor neurons and muscle using high doses of intra­
+venously infused adeno-associated virus carrying the 
+SMN1 gene. This, too, dramatically augments survival in 
+infantile spinal muscular atrophy (Figure 57–4B).
+ALS and its variants are restricted to motor neu­
+rons; they do not affect sensory neurons or autonomic 
+neurons. The acute viral disease poliomyelitis is also 
+confined to motor neurons. These diseases illustrate 
+the individuality of nerve cells and the principle of 
+selective vulnerability. The basis of this selectivity is, 
+in general, not understood.
+Diseases of Peripheral Nerves Affect Conduction of 
+the Action Potential
+Diseases of peripheral nerves may affect either axons 
+or myelin. Because motor and sensory axons are bun­
+dled together in the same peripheral nerves, disorders 
+of peripheral nerves usually affect both motor and 
+sensory functions. Some patients with peripheral neu­
+ropathy report abnormal, frequently unpleasant, sen­
+sory experiences such as numbness, pins-and-needles 
+prickling, or tingling. When these sensations occur 
+spontaneously without an external sensory stimulus, 
+they are called paresthesias.
+Patients with paresthesias usually have impaired 
+perception of cutaneous sensations (pain and temper­
+ature), often because the small fibers that carry these 
+sensations are selectively affected. This is not always 
+the case, however. Proprioceptive sensations (position 
+and vibration) can be lost without loss of cutaneous 
+sensation. Lack of pain perception may lead to inju­
+ries. The sensory deficits are more prominent distally 
+(called a glove-and-stocking pattern), likely because 
+the distal portions of the nerves are most remote from 
+the cell body and therefore most susceptible to disor­
+ders that interfere with axonal transport of essential 
+metabolites and proteins.
+Peripheral neuropathy is first manifested by weak­
+ness that is usually distal. Tendon reflexes are usually 

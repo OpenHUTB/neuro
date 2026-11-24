@@ -1,0 +1,18 @@
+{"schema_version":"1.0","unit_id":"ch02_s005_ss003","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":670,"line_end":670,"original":"都与动物与其他动物的社会互动有关","replacement":"都与动物和其他动物的社会互动有关","category":"搭配不当","severity":"minor","rationale":"一句中连用两个“与”，第二个“与”兼作介词和连词，造成介宾结构套叠、语义层次不清；改用“和”连接“动物”与“其他动物”，逻辑层次清楚。","confidence":0.75,"basis":"现代汉语介词“与/和”叠用规则"},
+  {"id":"g002","line_start":672,"line_end":672,"original":"在秀丽隐杆线虫这种圆虫中","replacement":"在秀丽隐杆线虫这一线虫物种中","category":"术语翻译错误","severity":"minor","rationale":"roundworm（线虫动物门）通行译名为“线虫”，“圆虫”非规范译名，且与“秀丽隐杆线虫”中的“线虫”自相重复；改为“这一线虫物种”既纠正译名又避免重复。","confidence":0.6,"basis":"nematode/roundworm 通行中文译名"},
+  {"id":"g003","line_start":676,"line_end":676,"original":"不同的野生型菌株在进食行为上","replacement":"不同的野生型株系在进食行为上","category":"术语翻译错误","severity":"minor","rationale":"strain 指线虫的不同遗传品系，应译“株系”；“菌株”专指细菌、真菌等微生物，用于动物不当。","confidence":0.75,"basis":"strain 在遗传学中的通行译法；同段 678 行已用“株系”"},
+  {"id":"g004","line_start":677,"line_end":677,"original":"并且不与彼此互动","replacement":"并且彼此之间没有互动","category":"搭配不当","severity":"minor","rationale":"“与彼此”搭配不合汉语习惯，“与”的宾语不应为反身代词“彼此”；改为“彼此之间没有互动”。","confidence":0.8,"basis":"现代汉语动宾/介宾搭配习惯"},
+  {"id":"g005","line_start":686,"line_end":686,"original":"个体蠕虫在隔离状态下吃草（左）","replacement":"个体蠕虫在隔离状态下单独进食（左）","category":"搭配不当","severity":"minor","rationale":"grazing 在此指线虫在细菌草坪上取食，“吃草”为字面硬译，与线虫取食细菌的事实不符；改为“单独进食”与后文“聚集在一起觅食”对应。","confidence":0.6,"basis":"原文 677 行“细菌食物形成的草坪”语境"},
+  {"id":"g006","line_start":686,"line_end":686,"original":"在一个菌株中","replacement":"在一个株系中","category":"术语翻译错误","severity":"minor","rationale":"同 g003，动物 strain 应作“株系”，“菌株”限用于微生物。","confidence":0.7,"basis":"strain 通行译法"},
+  {"id":"g007","line_start":686,"line_end":686,"original":"而在另一个菌株，个体聚集在一起觅食。","replacement":"而在另一个株系中，个体聚集在一起觅食。","category":"成分残缺","severity":"minor","rationale":"“在另一个菌株”后缺少方位成分“中/里”，介词结构不完整；同时统一为“株系”。","confidence":0.85,"basis":"介词“在……中”结构完整性"},
+  {"id":"g008","line_start":694,"line_end":694,"original":"在协调神经元网络中的行为方面的作用","replacement":"在协调神经元网络行为方面的作用","category":"语序不当","severity":"minor","rationale":"“神经元网络中的行为”中“中”使定语层层嵌套、语义歧义（仿佛“网络中的行为”），神经肽协调的是“神经元网络的行为”，删去“中”即可。","confidence":0.7,"basis":"定语层次与语义搭配"},
+  {"id":"g009","line_start":697,"line_end":697,"original":"对于产生行为和个体间差异的形成","replacement":"对于行为的产生和个体间差异的形成","category":"句式杂糅","severity":"minor","rationale":"“对于产生行为”与“个体间差异的形成”两个结构硬拼，前者缺“的”而后者有，句式不对称、语义不畅；统一为“行为的产生……的形成”。","confidence":0.8,"basis":"并列成分结构对称原则"},
+  {"id":"g010","line_start":709,"line_end":709,"original":"因此被描述为一夫一妻制。","replacement":"因此被描述为一夫一妻制的物种。","category":"成分残缺","severity":"minor","rationale":"“一夫一妻制”是婚配制度，不能直接作动物的表语，缺少中心语“的物种”，造成主宾搭配不当。","confidence":0.75,"basis":"主表搭配"},
+  {"id":"g011","line_start":720,"line_end":720,"original":"这不会形成配对键。","replacement":"这不会形成配对关系。","category":"术语翻译错误","severity":"major","rationale":"pair bond 指配偶间的情感联结，本小节正文一律译“配对关系”；“配对键”是化学键用语，属误译。","confidence":0.85,"basis":"正文 703、704、709 行均作“配对关系”"},
+  {"id":"g012","line_start":727,"line_end":727,"original":"这些研究比对田鼠的研究更容易进行遗传操作","replacement":"因为小鼠比田鼠更容易进行遗传操作","category":"指代不明","severity":"major","rationale":"原句主语为“这些研究”，说“研究更容易进行遗传操作”主谓搭配不当；原文意为小鼠比田鼠更易于遗传操作，改用“小鼠”作主语并加“因为”承接因果。","confidence":0.75,"basis":"反向遗传学中小鼠与田鼠可操作性对比的语义"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"另有 701 行“父母与后代的结合”（parent-offspring bonding）、711/712 行“血管加压素受体”与 701 行“加压素”并存、“配对结合”与“配对关系”并用等译名统一问题，属术语 agent 职责，未提 patch。"}

@@ -1,0 +1,109 @@
+Chapter 32 / Sensory-Motor Integration in the Spinal Cord    775
+Figure 32–10  Co-activation of alpha and gamma motor 
+neurons.
+A. Co-activation of alpha and gamma motor neurons by a 
+cortical motor command allows feedback from muscle spin­
+dles to reinforce activation in the alpha motor neurons. Any 
+disturbance during a movement alters the length of the muscle 
+and thus changes the activity in the sensory fibers from the 
+spindles. The changed spindle input to the alpha motor neuron 
+compensates for the disturbance.
+B. The discharge rate in the Ia sensory fiber from a spindle 
+increases during slow flexion of a finger. This increase depends 
+on alpha-gamma co-activation. If the gamma motor neurons 
+were not active, the spindle would slacken, and its discharge 
+rate would decrease as the muscle shortened. (EMG, elec­
+tromyogram; PPS, pulses/s) (Adapted, with permission, from 
+Vallbo 1981.)
+Spindle
+Muscle
+Alpha
+motor
+neuron
+Gamma
+motor
+neuron
+Load
+B  Spindle activity increases during muscle shortening
+Length
+Force
+0.2 mV
+0
+0
+140°
+135°
+50 pps
+5 s
++
++
++
++
+–
++
++
+EMG
+Finger
+angle
+Ia 
+sensory 
+ﬁber
+Discharge
+rate
+Ia sensory 
+    ﬁber
+A  Alpha-gamma co-activation reinforces alpha motor activity
+Cortical 
+motor 
+command
++
+shortening more slowly, and therefore, the relative ten­
+sion on the intrafusal fibers increases. This information 
+can be used by the nervous system to compensate for 
+irregularities in the movement trajectory by exciting 
+the alpha motor neurons.
+Modulation of Ia inhibitory Interneurons and 
+Renshaw Cells by Descending Inputs Coordinate 
+Muscle Activity at Joints
+Reciprocal innervation is useful not only in stretch 
+reflexes but also in voluntary movements. Relaxation 
+of the antagonist muscle during a movement enhances 
+speed and efficiency because the muscles that act as 
+prime movers are not working against the contraction 
+of opposing muscles.
+The Ia inhibitory interneurons receive inputs from 
+collaterals of the axons of neurons in the motor cor­
+tex that make direct excitatory connections with spinal 
+motor neurons. This organizational feature simplifies 
+the control of voluntary movements, because higher 
+centers do not have to send separate commands to the 
+opposing muscles.
+It is sometimes advantageous to contract both the 
+prime mover and the antagonist at the same time. 
+Such co-contraction has the effect of stiffening the joint 
+and is most useful when precision and joint stabiliza­
+tion are critical. An example of this phenomenon is the 
+co-contraction of flexor and extensor muscles of the 
+elbow immediately before catching a ball. The Ia inhibi­
+tory interneurons receive both excitatory and inhibitory 
+signals from all of the major descending pathways 
+(Figure 32–11A). By changing the balance of excitatory 
+and inhibitory inputs onto these interneurons, supraspi­
+nal centers can modulate reciprocal inhibition of muscles 
+and enable co-contraction, thus controlling the relative 
+amount of joint stiffness to meet the requirements of the 
+motor act.
+The activity of spinal motor neurons is also regu­
+lated by another important class of inhibitory interneu­
+rons, the Renshaw cells. Excited by collaterals of the 
+axons of motor neurons and receiving significant synap­
+tic input from descending pathways, Renshaw cells make 
+inhibitory synaptic connections with several popula­
+tions of motor neurons, including the motor neurons 
+that excite them, as well as Ia inhibitory interneurons 
+(Figure 32–11B). The connections with motor neurons 
+form a negative feedback system that regulates the 
+firing rate of the motor neurons, whereas the connec­
+tions with the Ia inhibitory interneurons regulate the 
+strength of inhibition of antagonistic motor neurons, 
+for instance in relation to co-contraction of antago­
+nists. The distribution of projections from Renshaw 

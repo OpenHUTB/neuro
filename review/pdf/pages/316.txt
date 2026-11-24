@@ -1,0 +1,159 @@
+Chapter 12 / Directly Gated Transmission: The Nerve-Muscle Synapse     271
+receptor-channels because of the increased conduct­
+ance to Na+ and K+ and the large inward driving 
+force on Na+ at the resting potential of −90 mV 
+(Figure 12–14B, time 2). Because charge flows in a 
+closed loop, the inward synaptic current leaves the cell 
+as outward current through two parallel pathways: a 
+pathway for ionic current (Il) through the resting (or 
+leakage) channels and a pathway for capacitive current 
+(Ic) across the lipid bilayer. Thus,
+IEPSP = −(Il +Ic).
+During the earliest phase of the EPSP, the mem­
+brane potential, Vm, is still close to its resting value, 
+El. As a result, the outward driving force on current 
+through the resting channels (Vm − El) is small. There­
+fore, most of the outward current leaves the cell as 
+capacitive current and the membrane depolarizes rap­
+idly (Figure 12–14B, time 2). As the cell depolarizes, the 
+outward driving force on current through the resting 
+channels increases, while the inward driving force on 
+synaptic current through the ACh receptor-channels 
+decreases. Concomitantly, as the concentration of ACh 
+in the synapse decreases, the ACh receptor-channels 
+begin to close, and eventually the inward current 
+through the gated channels is exactly balanced by out­
+ward current through the resting channels (IEPSP = −Il). 
+At this point, no charge flows into or out of the capaci­
+tor (Ic = 0). Because the rate of change of membrane 
+potential is directly proportional to Ic,
+Ic /Cm = ΔVm/Δt,
+the membrane potential will have reached a peak or 
+new steady-state value, ΔVm/Δt = 0 (Figure 12–14B, 
+time 3).
+As the ACh receptor-channels close, IEPSP decreases 
+further. Now IEPSP and Il are no longer in balance and 
+the membrane potential starts to repolarize, because 
+the outward current through leak channels (Il) becomes 
+larger than the inward synaptic current. During most 
+of the declining phase of the synaptic action, the ACh 
+receptor-channels carry no current because they are 
+all closed. Instead, current is conducted through the 
+membrane only as outward current carried by rest­
+ing channels, balanced by inward capacitive current 
+(Figure 12–14B, time 4).
+When the EPSP is at its peak or steady-state value, 
+Ic = 0, and therefore the value of Vm can be easily calcu­
+lated. The inward current through the ACh receptor-
+channels (IEPSP) must be exactly balanced by outward 
+current through the resting channels (Il):
+	
+IEPSP + Il = 0.	
+(12–7)
+The current through the ACh receptor-channels 
+(IEPSP) and resting channels (Il) is given by Ohm’s law:
+IEPSP = gEPSP × (Vm − EEPSP),
+and
+Il = gl × (Vm − El).
+By substituting these two expressions into Equation 
+12–7, we obtain
+gEPSP × (Vm − EEPSP) + gl × (Vm − El) = 0.
+Solving for Vm, we obtain
+	
+=
+×
++
+×
++
+(
+)
+(
+).
+m
+EPSP
+EPSP
+l
+l
+EPSP
+l
+V
+g
+E
+g
+E
+g
+g
+ 	
+(12–8)
+This equation is similar to that used to calculate 
+the resting and action potentials (Chapter 9). Accord­
+ing to Equation 12–8, the peak voltage of the EPSP is 
+a weighted average of the electromotive forces of the 
+two batteries for the ACh receptor-channels and the 
+resting (leakage) channels. The weighting factors are 
+given by the relative magnitude of the two conduct­
+ances. Since gl is a constant, the greater the value of 
+gEPSP (ie, the more ACh channels are open), the more 
+closely Vm will approach the value of EEPSP.
+We can now calculate the peak EPSP for the spe­
+cific case shown in Figure 12–13, where gEPSP = 5 × 10−6 
+S, gl = 1 × 10−6 S, EEPSP = 0 mV, and El = −90 mV. Substi­
+tuting these values into Equation 12–8 yields
+Vm
+6
+6
+[(5
+10
+S)
+(0 mV)]
+[(1
+10
+S)
+(
+90 mV)
+=
+×
+×
++
+×
+× −
+−
+−
+]
+(5
+10
+S)
+(1
+10
+S)
+6
+6
+×
++
+×
+−
+−
+.
+or
+Vm
+6
+6
+(1
+10
+S)
+( 90 mV)
+(6
+10
+S)
+15 mV.
+=
+×
+× −
+×
+= −
+−
+−
+The peak amplitude of the EPSP is then
+ΔVEPSP = Vm − El = −15 mV − (−90 mV) = 75 mV.
+ Gerald D. Fischbach
+ Steven A. Siegelbaum 

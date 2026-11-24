@@ -1,0 +1,101 @@
+310    Part III / Synaptic Transmission
+Hydrolysis of Phospholipids by Phospholipase 
+A2 Liberates Arachidonic Acid to Produce 
+Other Second Messengers
+Phospholipase A2 hydrolyzes phospholipids that are dis­
+tinct from PIP2, cleaving the fatty acyl bond between 
+the 2′ position of the glycerol backbone and arachi­
+donic acid. This releases arachidonic acid, which is then 
+converted through enzymatic action to one of a fam­
+ily of active metabolites called eicosanoids, so called 
+because of their 20 (Greek eicosa) carbon atoms.
+Three types of enzymes metabolize arachidonic 
+acid: (1) cyclooxygenases, which produce prostaglan­
+dins and thromboxanes; (2) several lipoxygenases, 
+which produce a variety of other metabolites; and (3) 
+the cytochrome P450 complex, which oxidizes ara­
+chidonic acid itself as well as cyclooxygenase and 
+lipoxygenase metabolites (Figure 14–6). Synthesis of 
+prostaglandins and thromboxanes in the brain is dra­
+matically increased by nonspecific stimulation such 
+as electroconvulsive shock, trauma, or acute cerebral 
+ischemia (localized absence of blood flow). These 
+metabolites can all be released by the cell that synthe­
+sizes them and thus act as transcellular signals. Many 
+of the actions of prostaglandins are mediated by acting 
+in the plasma membrane on a family of G protein–
+coupled receptors. The members of this receptor fam­
+ily can, in turn, activate or inhibit adenylyl cyclase or 
+activate phospholipase C.
+Endocannabinoids Are Transcellular Messengers 
+That Inhibit Presynaptic Transmitter Release
+In the early 1990s, researchers identified two types 
+of G protein–coupled receptors, CB1 and CB2, which 
+bind with high affinity the active compound in mari­
+juana, Δ9-tetrahydrocannabinol (THC). Both classes of 
+receptors are coupled to Gi and Go types of G proteins. 
+The CB1 receptors are the most abundant type of G 
+protein–coupled receptor in the brain and are found 
+predominantly on axons and presynaptic terminals 
+in both the central and peripheral nervous systems. 
+Activation of these receptors inhibits release of sev­
+eral types of neurotransmitters, including both GABA 
+and glutamate. The CB2 receptors are found mainly 
+on lymphocytes, where they modulate the immune 
+response.
+The identification of the cannabinoid receptors led 
+to the purification of their endogenous ligands, the 
+endocannabinoids. Two major endocannabinoids have 
+been identified; both contain an arachidonic acid moiety 
+and bind to both CB1 and CB2 receptors. Anandamide 
+(Sanskrit ananda, bliss) consists of arachidonic acid 
+coupled to ethanolamine (arachidonyl-ethanolamide); 
+2-arachidonylglycerol (2-AG) consists of arachidonic 
+acid esterified at the 2 position of glycerol. Both are 
+produced by the enzymatic hydrolysis of phospho­
+lipids containing arachidonic acid, a process that is 
+initiated either when certain G protein–coupled recep­
+tors are stimulated or the internal Ca2+ concentration 
+is elevated (Figure 14–6). However, whereas 2-AG is 
+synthesized in nearly all neurons, the sources of anan­
+damide are less well characterized.
+Because the endocannabinoids are lipid metabo­
+lites that can diffuse through the membrane, they 
+function as transcellular signals that act on neighbor­
+ing cells, including presynaptic terminals. Production 
+of these metabolites is often stimulated in postsynap­
+tic neurons by the increase in intracellular Ca2+ that 
+results from postsynaptic excitation. Once produced, 
+the endocannabinoids diffuse through the cell mem­
+brane to nearby presynaptic terminals, where they 
+bind to CB1 receptors and inhibit transmitter release. 
+In this manner, the postsynaptic cell can control activ­
+ity of the presynaptic neuron. There is now intense 
+interest in understanding how the activation of these 
+receptors in the brain leads to the various behavioral 
+effects of marijuana.
+The Gaseous Second Messenger Nitric 
+Oxide Is a Transcellular Signal That 
+Stimulates Cyclic GMP Synthesis
+Nitric oxide (NO) acts as a transcellular messenger in 
+neurons as well as in other cells of the body. The mod­
+ulatory function of NO was discovered through its 
+action as a local hormone released from the endothelial 
+cells of blood vessels, causing relaxation of the smooth 
+muscle of vessel walls. Like the metabolites of arachi­
+donic acid, NO readily passes through cell membranes 
+and can affect nearby cells without acting on a surface 
+receptor. Nitric oxide is a free radical and so is highly 
+reactive and short-lived.
+Nitric oxide produces many of its actions by 
+stimulating the synthesis of guanosine 3′,5′-cyclic 
+monophosphate (cyclic GMP or cGMP), which like 
+cAMP is a cytoplasmic second messenger that acti­
+vates a protein kinase. Specifically, NO activates 
+guanylyl cyclase, the enzyme that converts GTP to 
+cGMP. There are two types of guanylyl cyclase. One 
+is an integral membrane protein with an extracel­
+lular receptor domain and an intracellular catalytic 
+domain that synthesizes cGMP. The other is cyto­
+plasmic (soluble guanylyl cyclase) and is the isoform 
+activated by NO. In some instances, NO is thought 

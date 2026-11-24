@@ -1,0 +1,102 @@
+120    Part I / Overall Perspective
+By definition, resting connectivity cannot be linked to 
+concurrent behavior. Nor is it static, as telling subjects 
+not to do anything does not restrict what they think 
+about. Nevertheless, resting connectivity can be linked 
+to behavior indirectly by examining how it goes awry 
+in disease or disorders and how it relates to cognitive 
+differences between people.
+Functional connectivity can be linked more 
+directly to behavior if it is measured during tasks 
+rather than at rest. One difficulty in interpreting 
+such correlations between regions is that two regions 
+might be correlated during a task not because they 
+are communicating with each other, but because of 
+a third variable. For example, the regions might be 
+responding independently but coincidentally to the 
+same stimulus. Thus, task-based functional connec­
+tivity is typically calculated after removing, or oth­
+erwise accounting for, BOLD responses evoked by 
+stimuli. This approach allows functional connectiv­
+ity to be manipulated experimentally and compared 
+across task conditions. These comparisons provide 
+insight into how the involvement and interaction of 
+brain regions in a network change dynamically to 
+support different behaviors. This has proven useful 
+for understanding cognitive functions such as atten­
+tion, motivation, and memory, which depend on 
+some brain regions modulating others.
+Functional connectivity can also be viewed as a 
+pattern (of correlations rather than activity) and sub­
+mitted to MVPA. Correlation patterns are larger in 
+scale than activity patterns: If there are n voxels in 
+an activity pattern, there are on the order of n2 voxel 
+pairs in a correlation pattern. Thus, it can be helpful to 
+summarize the properties of correlation patterns using 
+graph theory, where individual voxels or regions are 
+treated as the nodes in the graph and the functional 
+connectivity between these nodes determines the edge 
+strengths.
+Functional MRI Studies Have Led to 
+Fundamental Insights
+Functional MRI has changed our understanding of the 
+basic neurobiological building blocks of human behav­
+ior. Combining experimental manipulations and com­
+putational models from cognitive psychology with 
+precise neurobiological measurements has expanded 
+existing theories of the mind and brain and has stimu­
+lated new ideas. Discoveries from fMRI have impacted 
+not just our understanding of behaviors presumed to 
+be uniquely human, but also behaviors that have long 
+been investigated in animals.
+In this section, we review three examples of this 
+progress. The study of face perception reveals how 
+human fMRI studies have inspired research in ani­
+mals. The study of memory illustrates how fMRI has 
+challenged theories from cognitive psychology and 
+systems neuroscience. The study of decision-making 
+shows how animal studies and computational models 
+have advanced fMRI research.
+fMRI Studies in Humans Have Inspired 
+Neurophysiological Studies in Animals
+Our understanding of how the brain perceives faces 
+has grown tremendously over the past two decades 
+(Chapter 24). The advances described below provide 
+an example of how findings from fMRI in humans 
+inspired follow-up studies with neuronal recordings 
+and causal interventions in nonhuman primates. This 
+synergy across species and techniques led to a more 
+complete understanding of the fundamental process 
+by which faces are recognized.
+Some classes of stimuli are more important for 
+survival than others. Does the brain have dedicated 
+machinery for the processing of such stimuli? Faces are 
+an obvious case in humans. The development of fMRI 
+combined with careful and systematic experimental 
+designs led to important insights into how and where 
+faces are processed in the human brain. One region in 
+the fusiform gyrus, often referred to as the fusiform 
+face area (FFA), was found to show robust and selec­
+tive BOLD activity when humans view faces.
+Early fMRI studies that led to this discovery relied 
+on simple designs in which subjects were presented 
+with a series of different types of visual stimuli. To 
+measure the face selectivity of brain areas, the BOLD 
+response to faces was compared with the BOLD 
+responses for the other categories (eg, places, objects). 
+An area of the lateral fusiform gyrus, most reliably in 
+the right hemisphere, was strongly activated by faces. 
+These findings fit with earlier findings of individual 
+neurons in nonhuman primates that respond to faces, 
+but inspired a new wave of animal studies to examine 
+a larger-scale network of brain regions. These newer 
+animal studies, borrowing experimental designs from 
+the human studies, first used fMRI to find orthologs of 
+the FFA. The resulting face patches were then probed 
+invasively with neuronal recording and stimulation. 
+This revealed insights into the distributed neural cir­
+cuitry for face processing in primates.
+In addition to responding selectively to face stimuli, 
+does the FFA contribute to the behavior of face recogni­
+tion? This question has been addressed using stimulus 
+variations that are known to affect face recognition 

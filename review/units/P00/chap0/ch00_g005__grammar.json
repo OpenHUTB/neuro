@@ -1,0 +1,13 @@
+{"schema_version":"1.0","unit_id":"ch00_g005","agent":"grammar","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":390,"line_end":390,"original":"淀粉状蛋白斑","replacement":"淀粉样蛋白斑",
+   "category":"术语翻译错误","severity":"major",
+   "rationale":"amyloid 的通行译法是“淀粉样”（amyloid protein=淀粉样蛋白），本小节第 387 行 Amyloid neuropathy 译“淀粉样神经病变”、第 393 行 amyloid precursor protein 译“淀粉样前体蛋白”，均用“淀粉样”，此处“淀粉状蛋白斑”既不合通行译法，也与同段前后译法不一致。",
+   "confidence":0.82,"basis":"术语表内部同类词条（第 387、393 行）+ amyloid 通行译名"},
+  {"id":"g002","line_start":413,"line_end":413,"original":"大麻素","replacement":"花生四烯乙醇胺",
+   "category":"术语翻译错误","severity":"major",
+   "rationale":"anandamide 是一种具体的内源性大麻素类化合物（N-花生四烯酰乙醇胺），通行译名为“花生四烯乙醇胺”；“大麻素”对应的是上位概念 cannabinoid，用作 anandamide 的对译会使词条所指由单一物质扩大为物质类别。",
+   "confidence":0.62,"basis":"anandamide 的化学命名与内源性大麻素类通行译法"}
+ ],
+ "inventory":[],"conflicts":[],
+ "notes":"第 370 行 amnesia 译“遗忘症”，第 376 行 amnesic patients 译“失忆症患者”，同一词根两种译法，属译名统一问题，未擅自改动，留待术语 agent 裁定。第 396 行英文“Lou Gehrig disease”通常写作“Lou Gehrig's disease”，属英文原文层面，未提出 patch。"}

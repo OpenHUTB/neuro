@@ -1,0 +1,92 @@
+Chapter 15 / Transmitter Release    335
+The mean size of a synaptic response E evoked by an 
+action potential has often been described as the product 
+of the total number of releasable quanta (n), the probabil­
+ity that an individual quantum of transmitter is released 
+(p), and the size of the response to a quantum (a):
+E = n · p · a.
+These parameters are statistical terms, useful for 
+describing the size and variability of the postsynaptic 
+response. At some but not all central synapses, they can 
+also be assigned to biological processes. We begin by 
+focusing on synapses of the kind envisioned by Katz and 
+colleagues, where the interpretation of the parameters 
+is most straightforward. At these synapses, the presyn­
+aptic terminal typically contains multiple active zones, 
+and each active zone releases at most a single vesicle in 
+response to an action potential (univesicular release).
+We then consider another kind of synapse that 
+requires a different interpretation. At these synapses, 
+each active zone can release multiple vesicles in response 
+to a single action potential (multivesicular release), lead­
+ing to very high concentrations of transmitter in the syn­
+aptic cleft that can cause the postsynaptic receptors to 
+become saturated with transmitter.
+Univesicular Release at Multiple Active Zones
+In the simplest case, the parameter a is the response of the 
+postsynaptic membrane to the release of a single vesicle’s 
+contents of transmitter. It is assumed that transmitter is 
+packaged in synaptic vesicles, that release of the contents 
+of a vesicle is a stereotyped, all-or-none event, and that 
+single release events occur in physical isolation from each 
+other. Quantal size depends on the amount of transmitter 
+in a vesicle and on the properties of the postsynaptic cell, 
+such as the membrane resistance and capacitance (which 
+can be independently estimated) and the responsiveness 
+of the postsynaptic membrane to the transmitter sub­
+stance. This can also be measured experimentally by the 
+postsynaptic membrane’s response to the application of a 
+known amount of transmitter.
+The parameter n describes the maximum number of 
+quantal units that can be released in response to a single 
+action potential if the probability p reaches 1.0. At some 
+central synapses, this maximum may be imposed by the 
+number of release sites (active zones) in the terminals of 
+a presynaptic neuron that contact a given postsynaptic 
+neuron. Multiple studies have found that for this kind 
+of connection n corresponds with the number of release 
+sites determined by electron microscopy, as if those sites 
+obeyed a rough rule wherein a presynaptic action poten­
+tial triggers the exocytosis of at most one vesicle per 
+active zone.
+The parameter p represents the likelihood of vesicle 
+release. This likelihood encompasses a series of events 
+necessary for a particular release site to contribute a 
+quantal event: (1) The active zone must be loaded with 
+at least one releasable vesicle (a process referred to as 
+vesicle mobilization); (2) the presynaptic action poten­
+tial must evoke Ca2+ influx in sufficient quantity and 
+proximity to the vesicle; and (3) the Ca2+-sensitive syn­
+aptotagmin and SNARE machinery must cause the vesi­
+cle to fuse and discharge its contents.
+Here, we focus mainly on the determinants of p. We 
+can treat quantal release at a single active zone as a ran­
+dom event with only two possible outcomes in response 
+to an action potential—the quantum of transmitter is or 
+is not released. Because the quantal responses from dif­
+ferent active zones are thought to occur independently 
+of each other in some situations, this is similar to toss­
+ing a set of n coins in the air and counting the number 
+of heads or tails. The equivalent of individual coin flips 
+(Bernoulli trials) are then totaled up in a binomial dis­
+tribution, where p stands for the average probability of 
+success (that is, the probability that any given quantum 
+will be released) and q (equal to 1 − p) stands for the 
+mean probability of failure.
+Both the average probability (p) that an individual 
+quantum will be released and the maximal number (n) 
+Box 15–1  Synaptic Strength Depends on the Probability of Transmitter Release and 
+Other Quantal Parameters
+Quantal transmission has been demonstrated 
+at all chemical synapses so far examined. Neverthe­
+less, the efficacy of transmitter release from a single 
+presynaptic cell onto a single postsynaptic cell varies 
+widely in the nervous system and depends on sev­
+eral factors: (1) the number of individual synapses 
+between a pair of presynaptic and postsynaptic cells 
+(that is, the number of presynaptic boutons that con­
+tact the postsynaptic cell); (2) the number of active 
+zones in an individual synaptic terminal; and (3) the 
+probability that a presynaptic action potential will 
+trigger release of one or more quanta of transmitter 
+(continued)

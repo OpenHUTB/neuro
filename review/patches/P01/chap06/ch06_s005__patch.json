@@ -1,0 +1,109 @@
+{
+ "unit_id": "ch06_s005",
+ "applied": [
+  {
+   "unit_id": "ch06_s005",
+   "line_start": 710,
+   "original": "它允许以相当高的分辨率测量",
+   "replacement": "它使我们能够以相当高的分辨率测量",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "「允许」在此需要宾语（允许某人做某事），原句「它允许以……测量」缺少动作主体，读来不完整。",
+   "basis": "现代汉语动词「允许」的配价要求；英文原句 allow 亦带宾语（allows us to measure）。",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s005",
+   "line_start": 711,
+   "original": "从其他方面来说",
+   "replacement": "在其他方面",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "「从……方面来说」是评说性框架，后接评价判断；此处是「在其他方面（如何如何）」的限定性状语，与「从……来说」框架搭配不合。",
+   "basis": "现代汉语介词框架「从……来说」的用法限制；in other respects 的常规译法为「在其他方面」。",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s005",
+   "line_start": 712,
+   "original": "与动物可用的工具相比",
+   "replacement": "与可用于动物的工具相比，功能性核磁共振成像对神经元活动和回路动力学的测量相对嘈杂、缓慢和间接。\n",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "「动物可用的工具」字面易读作「动物所拥有、可用的工具」，修饰关系颠倒；应为「可用于动物的工具」（tools available for animals）。",
+   "basis": "定语与中心语的语义指向；英文原文 tools available for animals。",
+   "confidence": 0.7,
+   "agent": "grammar",
+   "composed_from": [
+    "功能性核磁共振成像提供相对嘈杂、缓慢和间接的神经元活动和回路动力学测量。",
+    "与动物可用的工具相比"
+   ]
+  },
+  {
+   "unit_id": "ch06_s005",
+   "line_start": 715,
+   "original": "正在努力从技术和生物学上解决这些限制。",
+   "replacement": "人们正在努力从技术和生物学上克服这些限制。",
+   "category": "成分残缺",
+   "severity": "major",
+   "rationale": "原句无主语，属无主句误用（前段主语是「它」，无法承前省略）；同时「解决……限制」动宾搭配不当，宜作「克服……限制」。",
+   "basis": "汉语句子成分完整性要求；「克服限制／突破限制」为常规搭配。",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s005",
+   "line_start": 717,
+   "original": "较小的体素仍然平均分布在数十万个神经元中",
+   "replacement": "较小的体素仍然要对数十万个神经元取平均",
+   "category": "搭配不当",
+   "severity": "major",
+   "rationale": "「体素平均分布在神经元中」误解了 average 的含义：体素是对其内数十万个神经元的信号取平均，而非「平均分布」。原译使句意不成立。",
+   "basis": "fMRI 体素（voxel）的空间平均原理；英文 smaller voxels still average over hundreds of thousands of neurons。",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s005",
+   "line_start": 720,
+   "original": "如何从大脑的生理机制中产生",
+   "replacement": "在生物学方面，我们对血氧水平依赖活动如何从大脑的生理过程中产生有了初步的了解，例如单个神经元活动、群体活动、星形胶质细胞和其他神经胶质细胞的功能、神经调节系统和血管系统的功能。\n",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "「生理机制」是解释性概念，不能说活动「从机制中产生」；产生于的是生理过程（神经元活动、胶质细胞功能、血管反应等），也与后文列举的「过程」呼应。",
+   "basis": "「机制」与「过程」的语义区别；英文 arises from the brain's physiology。",
+   "confidence": 0.6,
+   "agent": "grammar",
+   "composed_from": [
+    "如何从大脑的生理机制中产生",
+    "神经调节系统和血管系统。"
+   ]
+  },
+  {
+   "unit_id": "ch06_s005",
+   "line_start": 721,
+   "original": "为何一致和分歧至关重要",
+   "replacement": "为何一致或分歧至关重要",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "「一致」与「分歧」是互斥的两种情形，用「和」并列不妥，应为选择关系「或」。",
+   "basis": "并列连词的逻辑关系；英文 when and why they agree or disagree。",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s005",
+   "line_start": 723,
+   "original": "但如果高度期望的这种视觉提示没有呈现",
+   "replacement": "但如果这种高度预期的视觉提示没有呈现",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "「高度期望的这种视觉提示」语序混乱，「这种」被挤到修饰语之后；应为「这种＋修饰语＋名词」。同时 expected 作定语宜译「预期的」。",
+   "basis": "汉语定语次序「指示代词—形容词性修饰语—中心语」；英文 a highly expected visual cue。",
+   "confidence": 0.7,
+   "agent": "grammar"
+  }
+ ]
+}

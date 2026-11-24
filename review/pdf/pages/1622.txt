@@ -1,0 +1,94 @@
+Chapter 64 / The Aging Brain    1577
+Figure 64–16  Relationship of biomarker changes to cogni­
+tive and clinical changes in Alzheimer disease (AD). In cogni­
+tively normal people who are going to develop AD dementia, one 
+of the first physical signs is the initiation of Aβ aggregation in the 
+brain in the form of amyloid plaques. While people are still cogni­
+tively normal, amyloid plaques continue to accumulate. At some 
+point, about 5 years before any clear-cut cognitive decline, tau 
+accumulation begins to increase in the neocortex, inflammation 
+and oxidative stress increase, and brain network connections 
+and metabolism begin to decline. Neuronal and synaptic loss and 
+brain atrophy also begin. This period—when the patient remains 
+cognitively normal but AD-type pathology is building up—is 
+termed preclinical AD. Once there is enough neuronal and synap­
+tic dysfunction as well as cell loss, very mild dementia and mild 
+cognitive impairment become detectable. At that time, amyloid 
+deposition has almost reached its peak. As dementia worsens to 
+mild, moderate, and severe stages, neurofibrillary tangles form, 
+and neuronal and synaptic dysfunction, inflammation, cell death, 
+and brain atrophy worsen. (Adapted, with permission, from 
+Perrin, Fagan, and Holtzman 2009.)
+have a treatment that delays the onset or slows the 
+progression of AD, there is hope that we are not too far 
+off from being able to mitigate symptoms. Although 
+there is no definitive proof, there is good evidence that 
+a variety of lifestyle factors decrease risk for AD. These 
+include high levels of education, cognitive stimulation, 
+staying socially engaged, regular exercise, not being 
+overweight, and getting appropriate amounts of sleep. 
+Present-day therapies focus on treating associated 
+symptoms such as depression, agitation, sleep disor­
+ders, hallucinations, and delusions.
+One of the principal therapeutic targets to date 
+has been the cholinergic system in the basal forebrain, 
+a region of the brain that is damaged in AD and that 
+contributes to attention. Acetylcholinesterase inhibi­
+tors increase levels of acetylcholine by inhibiting its 
+breakdown and represent one of the few drug classes 
+approved by the FDA for treatment of AD. Another 
+drug, the N-methyl-d-aspartate (NMDA) receptor 
+antagonist memantine, also improves symptoms in 
+individuals with mild to moderate dementia due to 
+AD. It is believed that memantine’s action modulates 
+glutamate-mediated neurotransmission. Nevertheless, 
+these drugs exert only a modest effect on cognitive 
+functions and the activities of daily living.
+Recent advances in our understanding of the 
+cell-biological basis of AD have produced several 
+promising new therapeutic targets, all of which are 
+being explored intensively. One approach is to develop 
+drugs that reduce or modulate the activity of the β- and 
+γ-secretases that cleave APP to generate Aβ peptides 
+and the associated soluble extracellular and intracellu­
+lar fragments. In fact, decreasing either β- or γ-secretase 
+levels in transgenic mice that overexpress mutant APP 
+decreases Aβ deposition and, in some cases, functional 
+abnormalities.
+Accordingly, pharmaceutical companies have 
+developed drugs that decrease or modulate levels 
+of β- and γ-secretases in humans. An obstacle to this 
+approach is that the secretases also act on substrates 
+other than APP, so decreasing their levels can have 
+deleterious side effects. This is especially true for 
+γ-secretase, whose inhibition has led to toxicity in 
+human trials for AD. There are now several β-secretase 
+inhibitors in clinical trials for AD, and it is likely such 
+drugs will also move into trials for what is called pre­
+clinical AD, when AD pathology is accumulating but 
+there is no sign yet of cognitive decline (Figure 64–16). 
+The goal of this therapy would be to delay or prevent 
+the onset of cognitive decline and dementia.
+Another approach is to decrease levels of Aβ 
+through immunological means. Both immunization 
+with Aβ, which leads to generation of antibodies to 
+Aβ, and passive transfer of Aβ antibodies have been 
+Minimum
+Maximum
+Non-AD
+Preclinical
+AD
+Very mild
+AD
+Mild
+AD
+Severe
+AD
+Moderate
+AD
+Amyloid
+plaques
+Neuroﬁbrillary 
+tangles
+Neuronal
+integrity

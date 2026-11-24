@@ -1,0 +1,67 @@
+39
+Brain–Machine Interfaces
+U
+nderstanding the normal function  of 
+the nervous system is central to understand­
+ing dysfunction caused by disease or injury 
+and designing therapies. Such treatments include 
+pharmacological agents, surgical interventions, and, 
+increasingly, electronic medical devices. These medi­
+cal devices fill an important gap between largely 
+molecularly targeted and systemic medications and 
+largely anatomically targeted and focal surgical 
+lesions.
+In this chapter, we focus on medical devices that 
+measure or alter electrophysiological activity at the 
+level of populations of neurons. These devices are 
+referred to as brain–machine interfaces (BMIs), brain–
+computer interfaces, or neural prostheses. We use the 
+term BMI to refer to all such devices because there 
+is no standard distinction among them. BMIs can 
+be organized into four broad categories: those that 
+restore lost sensory capabilities, those that restore lost 
+motor capabilities, those that regulate pathological 
+neural activity, and those that restore lost brain pro­
+cessing capabilities.
+BMIs can help people perform “activities of daily 
+living,” such as feeding oneself, physically dressing 
+and grooming oneself, maintaining continence, and 
+walking. A type of BMI that we will discuss extensively 
+in this chapter converts electrical activity from neurons 
+in the brain into signals that control prosthetic devices 
+to help people with paralysis. By understanding how 
+neuroscience and neuroengineering work together to 
+create current BMIs, we can more clearly envision how 
+many neurological diseases and injuries can be treated 
+with medical devices.
+BMIs Measure and Modulate Neural Activity to Help Restore 
+Lost Capabilities
+Cochlear Implants and Retinal Prostheses Can Restore 
+Lost Sensory Capabilities
+Motor and Communication BMIs Can Restore Lost 
+Motor Capabilities
+Pathological Neural Activity Can Be Regulated by Deep 
+Brain Stimulation and Antiseizure BMIs
+Replacement Part BMIs Can Restore Lost Brain 
+Processing Capabilities
+Measuring and Modulating Neural Activity Rely on 
+Advanced Neurotechnology
+BMIs Leverage the Activity of Many Neurons to Decode 
+Movements
+Decoding Algorithms Estimate Intended Movements 
+From Neural Activity
+Discrete Decoders Estimate Movement Goals
+Continuous Decoders Estimate Moment-by-Moment 
+Details of Movements
+Increases in Performance and Capabilities of Motor and 
+Communication BMIs Enable Clinical Translation
+Subjects Can Type Messages Using Communication BMIs
+Subjects Can Reach and Grasp Objects Using BMI-
+Directed Prosthetic Arms
+Subjects Can Reach and Grasp Objects Using BMI-
+Directed Stimulation of Paralyzed Arms
+Subjects Can Use Sensory Feedback Delivered by Cortical 
+Stimulation During BMI Control
+BMIs Can Be Used to Advance Basic Neuroscience
+BMIs Raise New Neuroethics Considerations
+Highlights

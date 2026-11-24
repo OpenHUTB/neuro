@@ -1,0 +1,164 @@
+8
+Ion Channels
+ear respond to tiny movements of atomic dimensions. 
+These sensory responses ultimately lead to the firing of 
+an action potential during which the membrane poten­
+tial changes at up to 500 volts per second.
+The rapid changes in membrane potential that 
+underlie signaling throughout the nervous system 
+are mediated by specialized pores or openings in the 
+membrane called ion channels, a class of integral mem­
+brane proteins found in all cells of the body. The ion 
+channels of nerve cells are optimally tuned to respond 
+to specific physical and chemical signals. They are also 
+heterogeneous—in different parts of the nervous sys­
+tem different types of channels carry out specific sign­
+aling tasks.
+Because of their key roles in electrical signaling, 
+malfunctioning of ion channels can cause a wide vari­
+ety of neurological diseases (Chapters 57 and 58). Dis­
+eases caused by ion channel malfunction are not limited 
+to the brain; for example, cystic fibrosis, skeletal mus­
+cle disease, and certain types of cardiac arrhythmia are 
+also caused by ion channel malfunction. Moreover, ion 
+channels are often the site of action of drugs, poisons, 
+or toxins. Thus, ion channels have crucial roles in both 
+the normal physiology and pathophysiology of the 
+nervous system.
+In addition to ion channels, nerve cells contain 
+a second important class of proteins specialized for 
+moving ions across cell membranes, the ion transport­
+ers and pumps. These proteins do not participate in 
+rapid neuronal signaling but rather are important for 
+establishing and maintaining the concentration gra­
+dients of physiologically important ions between the 
+inside and outside of the cell. As we will see in this and 
+Ion Channels Are Proteins That Span the Cell Membrane
+Ion Channels in All Cells Share Several Functional 
+Characteristics
+Currents Through Single Ion Channels Can Be Recorded
+The Flux of Ions Through a Channel Differs From 
+Diffusion in Free Solution
+The Opening and Closing of a Channel Involve 
+Conformational Changes
+The Structure of Ion Channels Is Inferred From Biophysical, 
+Biochemical, and Molecular Biological Studies
+Ion Channels Can Be Grouped Into Gene Families
+X-Ray Crystallographic Analysis of Potassium Channel 
+Structure Provides Insight Into Mechanisms of Channel 
+Permeability and Selectivity
+X-Ray Crystallographic Analysis of Voltage-Gated 
+Potassium Channel Structures Provides Insight Into 
+Mechanisms of Channel Gating
+The Structural Basis of the Selective Permeability of 
+Chloride Channels Reveals a Close Relation Between 
+Channels and Transporters
+Highlights
+S
+ignaling in the brain depends on the ability of 
+nerve cells to respond to very small stimuli with 
+rapid and large changes in the electrical poten­
+tial difference across the cell membrane. In sensory 
+cells, the membrane potential changes in response to 
+minute physical stimuli: Receptors in the eye respond 
+to a single photon of light; olfactory neurons detect a 
+single molecule of odorant; and hair cells in the inner 
+
+166    Part II / Cell and Molecular Biology of Cells of the Nervous System
+the next chapters, ion transporters and pumps differ 
+in important aspects from ion channels, but also share 
+certain common features.
+Ion channels have three important properties: (1) 
+They recognize and select specific ions; (2) they open 
+and close in response to specific electrical, chemical, or 
+mechanical, signals; and (3) they conduct ions across 
+the membrane. The channels in nerve and muscle con­
+duct ions across the cell membrane at extremely rapid 
+rates, thereby providing a large flow of electric charge. 
+Up to 100 million ions can pass through a single 
+channel each second. This current causes the rapid 
+changes in membrane potential required for signaling 
+(Chapter 10). The fast flow of ions through channels is 
+comparable to the turnover rate of the fastest enzymes, 
+catalase and carbonic anhydrase, which are limited 
+by diffusion of substrate. (The turnover rates of most 
+other enzymes are considerably slower, ranging from 
+10 to 1,000 per second.)
+Despite such an extraordinary rate of ion flow, 
+channels are surprisingly selective for the ions they 
+allow to permeate. Each type of channel allows only 
+one or a few types of ions to pass. For example, the 
+negative resting potential of nerve cells is largely 
+determined by a class of K+ channels that are 100-fold 
+more permeable to K+ than to Na+. In contrast, genera­
+tion of the action potential involves a class of Na+ chan­
+nels that are 10- to 20-fold more permeable to Na+ than 
+to K+. Thus, a key to the great versatility of neuronal 
+signaling is the regulated activation of different classes 
+of ion channels, each of which is selective for specific 
+ions.
+Many channels open and close in response to a 
+specific event: Voltage-gated channels are regulated by 
+changes in membrane potential, ligand-gated channels 
+by binding of chemical transmitters, and mechanically 
+gated channels by membrane stretch. Other channels 
+are normally open when the cell is at rest. The ion flux 
+through these “resting” channels largely determines 
+the resting potential.
+The flux of ions through ion channels is passive, 
+requiring no expenditure of metabolic energy by 
+the channels. Ion channels are limited to catalyzing 
+the passive movement of ions down their thermo­
+dynamic concentration and electrical gradients. The 
+direction of this flux is determined not by the channel 
+itself, but rather by the electrostatic and diffusional 
+driving forces across the membrane. For example, 
+Na+ ions flow into a cell through voltage-gated Na+ 
+channels during an action potential because the exter­
+nal Na+ concentration is much greater than the inter­
+nal concentration; the open channels allow Na+ to 
+diffuse into the cell down its concentration gradient. 
+With such passive ion movement, the Na+ concentra­
+tion gradient would eventually dissipate were it not 
+for ion pumps. Different types of ion pumps main­
+tain the concentration gradients for Na+, K+, Ca2+and 
+other ions.
+These pumps differ from ion channels in two 
+important details. First, whereas open ion channels 
+have a continuous water-filled pathway through which 
+ions flow unimpeded from one side of the membrane 
+to the other, each time a pump moves an ion or group 
+of ions across the membrane, it must undergo a series 
+of conformational changes. As a result, the rate of ion 
+flow through pumps is 100 to 100,000 times slower 
+than through channels. Second, pumps that maintain 
+ion gradients use chemical energy, often in the form 
+of adenosine triphosphate (ATP), to transport ions 
+against their electrical and chemical gradients. Such 
+ion movements are termed active transport. The func­
+tion and structure of ion pumps and transporters are 
+considered in detail at the end of this chapter and in 
+Chapter 9.
+In this chapter, we examine six questions: Why 
+do nerve cells have channels? How can channels 
+conduct ions at such high rates and still be selec­
+tive? How are channels gated? How are the proper­
+ties of these channels modified by various intrinsic 
+and extrinsic conditions? How does channel struc­
+ture explain function? Finally, how do ion move­
+ments through channels differ from ion movements 
+through transporters? In succeeding chapters, we 
+consider how resting channels and pumps generate 
+the resting potential (Chapter 9), how voltage-gated 
+channels generate the action potential (Chapter 10), 
+and how ligand-gated channels produce synaptic 
+potentials (Chapters 11, 12, and 13).
+Ion Channels Are Proteins That Span 
+the Cell Membrane
+To appreciate why nerve cells use channels, we need 
+to understand the nature of the plasma membrane 
+and the physical chemistry of ions in solution. The 
+plasma membrane of all cells, including nerve cells, 
+is approximately 6 to 8 nm thick and consists of a 
+mosaic of lipids and proteins. The core of the mem­
+brane is formed by a double layer of phospholipids 

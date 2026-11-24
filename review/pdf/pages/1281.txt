@@ -1,0 +1,66 @@
+50
+Repairing the Damaged Brain
+have been renowned for their ability to localize lesions 
+with great precision but until recently have had little 
+to offer in terms of treatment. This situation is now 
+changing.
+Advances in our understanding of the structure, 
+function, and chemistry of the brain’s neurons, glial 
+cells, and synapses have led to new ideas for treat­
+ment. Many of these are now in clinical trials, and 
+some are already available to patients. Developmental 
+neuroscience is emerging as a major contributor to this 
+sea change for three main reasons. First, efforts to pre­
+serve or replace neurons lost to damage or disease rely 
+on recent advances in our understanding of the mecha­
+nisms that control the generation and death of nerve 
+cells in embryos (Chapters 45 and 46). Second, efforts 
+to improve the regeneration of neural pathways fol­
+lowing injury draw heavily on what we have learned 
+about the growth of axons and the formation of syn­
+apses (Chapters 47 and 48). Third, there is increasing 
+evidence that some devastating brain disorders, such 
+as autism and schizophrenia, are the result of distur­
+bances in the formation of neural circuits in embryonic 
+or early postnatal life. Accordingly, studies of normal 
+development provide an essential foundation for dis­
+covering precisely what has gone wrong in disease.
+In this chapter, we focus on the first two of these 
+issues: how neuroscientists hope to augment the lim­
+ited ability of neurons to recover normal function. We 
+shall begin by describing how axons degenerate fol­
+lowing the separation of the axon and its terminals 
+from the cell body. The regeneration of severed axons 
+is robust in the peripheral nervous system of mam­
+mals and in the central nervous system of lower verte­
+brates, but very poor in the central nervous system of 
+Damage to the Axon Affects Both the Neuron and 
+Neighboring Cells
+Axon Degeneration Is an Active Process
+Axotomy Leads to Reactive Responses in Nearby Cells
+Central Axons Regenerate Poorly After Injury
+Therapeutic Interventions May Promote Regeneration of 
+Injured Central Neurons
+Environmental Factors Support the Regeneration of 
+Injured Axons
+Components of Myelin Inhibit Neurite Outgrowth
+Injury-Induced Scarring Hinders Axonal Regeneration
+An Intrinsic Growth Program Promotes Regeneration
+Formation of New Connections by Intact Axons Can 
+Lead to Recovery of Function Following Injury
+Neurons in the Injured Brain Die but New Ones Can Be Born
+Therapeutic Interventions May Retain or Replace Injured 
+Central Neurons
+Transplantation of Neurons or Their Progenitors Can 
+Replace Lost Neurons
+Stimulation of Neurogenesis in Regions of Injury May 
+Contribute to Restoring Function
+Transplantation of Nonneuronal Cells or Their 
+Progenitors Can Improve Neuronal Function
+Restoration of Function Is the Aim of 
+Regenerative Therapies
+Highlights
+F
+or much of its history, neurology has been a 
+discipline of outstanding diagnostic rigor but lit­
+tle therapeutic efficacy. Simply put, neurologists 

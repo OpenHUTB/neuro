@@ -1,0 +1,87 @@
+Chapter 49 / Experience and the Refinement of Synaptic Connections     1219
+Figure 49–7  Ocular dominance 
+columns can be experimentally 
+induced in a frog by transplanta­
+tion of a third eye. (Adapted, with 
+permission, from Constantine-Paton 
+and Law 1978. Copyright © 1978 
+AAAS.)
+A. Three days before the transplant, 
+the right eye was injected with a 
+radiolabeled amino acid. The autora­
+diograph in a coronal section of the 
+hindbrain shows the entire superficial 
+neuropil of the left optic lobe filled 
+with silver grains, indicating the 
+region occupied by synaptic termi­
+nals from the labeled (contralateral) 
+eye.
+B. Some time after a third eye was 
+transplanted near the normal right 
+eye, the right eye was injected with a 
+radiolabeled amino acid. The autoradio­
+graph shows that the left optic lobe 
+receives inputs from both the labeled 
+eye and the transplanted eye. The 
+normally continuous synaptic zone 
+of the contralateral eye has become 
+divided into alternating dark and light 
+zones that indicate the sites of inputs 
+from each eye.
+A  Inputs are normally segregated in the tectum
+B  Transplanted eye induces ocular dominance columns
+Optic
+tectum
+Transplanted
+eye
+Normal
+eye
+400 µm
+400 µm
+Reorganization of Visual Circuits During a 
+Critical Period Involves Alterations in 
+Synaptic Connections
+The pioneering work of Hubel, Wiesel, and their col­
+leagues showed that early experience is required for 
+the emergence of normal structure and function in the 
+visual cortex. However, the cellular and molecular 
+mechanisms that underlie the critical period remained 
+mysterious. In recent years, many investigators have 
+begun addressing these issues. Much of their work has 
+involved the use of mice, because mice are more ame­
+nable to mechanistic analysis than the cats and mon­
+keys studied by Hubel, Wiesel, and their disciples.
+Cortical Reorganization Depends on Changes in 
+Both Excitation and Inhibition
+Unlike cats and monkeys, most of the mouse visual cor­
+tex receives only contralateral input and its binocular 
+region is not divided into ocular dominance columns. 
+Nonetheless, the small binocular region contains a 
+mixture of monocularly and binocularly driven neu­
+rons, and closure of the contralateral eye during the 
+critical period for ocular dominance markedly shifts 
+the preference of binocular neurons to inputs from the 
+ipsilateral eye (Figure 49–8).
+What converts this early loss of input into a per­
+manent alteration of functional capability? One idea 
+is that thalamic axons carrying information from the 
+deprived eye lose their ability to activate cortical neu­
+rons. However, although a decrease in efficacy of the 
+thalamocortical synapse may contribute to this effect, 
+this is not the whole story. Each thalamic axon carries 
+input from only one eye (Figure 49–2). Because loss 
+of responsiveness to the deprived eye occurs only if 
+the other eye remains active, one might imagine that 
+the earliest changes would occur at the first site where 
+inputs from the two eyes have the opportunity to inter­
+act. Consistent with this idea, the first physiological 
+changes are not observed in layer IV neurons, each of 
+which receives input from only one eye. Rather, they 
+occur in the binocular neurons of layers II/III and V, 
+which receive convergent input from both right eye– 
+and left eye– driven monocular layer IV neurons. This 
+implies that the loss of cortical responsiveness to the 
+deprived eye results from a circuit alteration rather 
+than from a simple loss of input.
+Several possible cellular mechanisms have been 
+proposed to account for these changes in circuitry. 

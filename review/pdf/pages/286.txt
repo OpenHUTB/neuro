@@ -1,0 +1,62 @@
+11
+Overview of Synaptic Transmission
+neuron. Whereas the Purkinje cell of the cerebellum 
+receives up to 100,000 synaptic inputs, the neighboring 
+granule neurons, the most numerous class of neurons 
+in the brain, receive only around four excitatory inputs. 
+Although many of the synaptic connections in the central 
+and peripheral nervous systems are highly specialized, 
+all neurons make use of one of the two basic forms of 
+synaptic transmission: electrical or chemical. Moreover, 
+the strength of both forms of synaptic transmission is 
+not fixed, but can be enhanced or diminished by neu­
+ronal activity. This synaptic plasticity is crucial for mem­
+ory and for other higher brain functions.
+Electrical synapses are employed primarily to send 
+rapid and stereotyped depolarizing signals. In contrast, 
+chemical synapses are capable of more variable signaling 
+and thus can produce more complex interactions. They 
+can produce either excitatory or inhibitory actions in post­
+synaptic cells and initiate changes in the postsynaptic cell 
+that last from milliseconds to hours. Chemical synapses 
+also serve to amplify neuronal signals, so even a small 
+presynaptic nerve terminal can alter the response of large 
+postsynaptic cells. Because chemical synaptic transmis­
+sion is so central to understanding brain and behavior, it 
+is examined in detail in the next four chapters.
+Synapses Are Predominantly Electrical or 
+Chemical
+The term synapse was introduced at the beginning 
+of the 20th century by Charles Sherrington to describe 
+the specialized zone of contact at which one neuron 
+communicates with another. This site had first been 
+Synapses Are Predominantly Electrical or Chemical
+Electrical Synapses Provide Rapid Signal Transmission
+Cells at an Electrical Synapse Are Connected by 
+Gap-Junction Channels
+Electrical Transmission Allows Rapid and Synchronous 
+Firing of Interconnected Cells
+Gap Junctions Have a Role in Glial Function and Disease
+Chemical Synapses Can Amplify Signals
+The Action of a Neurotransmitter Depends on the 
+Properties of the Postsynaptic Receptor
+Activation of Postsynaptic Receptors Gates Ion Channels 
+Either Directly or Indirectly
+Electrical and Chemical Synapses Can Coexist and Interact
+Highlights
+W
+hat gives nerve cells their special ability to 
+communicate with one another rapidly and 
+with such great precision? We have already 
+seen how signals are propagated within a neuron, from 
+its dendrites and cell body to its axonal terminals. With 
+this chapter, we begin to consider the signaling between 
+neurons through the process of synaptic transmission. 
+Synaptic transmission is fundamental to the neural 
+functions we consider in this book, such as perception, 
+voluntary movement, and learning.
+Neurons communicate with one another at a spe­
+cialized site called a synapse. The average neuron forms 
+several thousand synaptic connections and receives 
+a similar number of inputs. However, this number 
+can vary widely depending on the particular type of 

@@ -1,0 +1,86 @@
+176    Part II / Cell and Molecular Biology of Cells of the Nervous System
+sequence of a channel, inferred from its DNA sequence, 
+can be used to create a structural model of the channel 
+protein. Regions of secondary structure—the arrange­
+ment of the amino acid residues into α-helixes and 
+β-sheets—as well as regions that are likely to corre­
+spond to membrane-spanning domains of the channel 
+are then predicted based on the structures of related 
+proteins that have been experimentally determined 
+using electron and X-ray diffraction analysis. This type 
+of analysis has identified, for example, the presence of 
+four hydrophobic regions, each around 20 amino acids 
+in length, in the amino acid sequence of a subunit of 
+the ACh receptor channel. Each of these regions is 
+thought to form an α-helix that spans the membrane 
+(Figure 8–9).
+Comparing the amino acid sequences of the same 
+type of channel from different species provides addi­
+tional insights into channel structure and function. 
+Figure 8–9  The secondary structure of membrane-spanning 
+proteins.
+A. A proposed secondary structure for a subunit of the nicotinic 
+acetylcholine (ACh) receptor channel present in skeletal muscle. 
+Each cylinder (M1–M4) represents a putative membrane-spanning 
+α-helix comprised of approximately 20 hydrophobic amino acid 
+residues. The membrane segments are connected by cytoplas­
+mic or extracellular segments (loops) of hydrophilic residues. 
+The amino terminus (NH2) and carboxyl terminus (COOH) of the 
+protein lie on the extracellular side of the membrane.
+B. The membrane-spanning regions of an ion channel protein 
+can be identified using a hydrophobicity plot. The amino acid 
+sequence of the α-subunit of the nicotinic ACh receptor was 
+inferred from the nucleotide sequence of the cloned recep­
+tor subunit gene. Then a running average of hydrophobicity 
+was plotted for the entire amino acid sequence of the subu­
+nit. Each point in the plot represents an average hydrophobic 
+index of a sequence of 19 amino acids and corresponds to the 
+midpoint of the sequence. Four of the hydrophobic regions 
+(M1–M4) correspond to the membrane-spanning segments. 
+The hydrophobic region at the far left in the plot is the signal 
+sequence, which positions the hydrophilic amino terminus of 
+the protein on the extracellular surface of the cell during protein 
+synthesis. The signal sequence is cleaved from the mature pro­
+tein. (Reproduced, with permission, from Schofield et al. 1987.)
+A
+B
+NH2
+COOH
+M1M2M3M4
+Extracellular 
+side
+Cytoplasmic 
+side
+40
+20
+0
+–20
+0
+M1
+M2
+M3
+M4
+100
+Amino acids
+Hydrophobicity
+200
+400
+300
+Regions that show a high degree of sequence similar­
+ity (that is, have been highly conserved throughout 
+evolution) are likely to be important in determining 
+the structure and function of the channel. Likewise, 
+conserved regions in different but related channels are 
+likely to serve a common biophysical function.
+The functional consequences of changes in a chan­
+nel’s primary amino acid sequence can be explored 
+through a variety of techniques. One particularly ver­
+satile approach is to use genetic engineering to con­
+struct channels with parts that are derived from the 
+genes of different species—so-called chimeric channels. 
+This technique takes advantage of the fact that the same 
+type of channel can have somewhat different proper­
+ties in different species. For example, the bovine ACh 
+receptor channel has a slightly greater single-channel 
+conductance than the ACh receptor channel in electric 
+fish. By comparing the properties of a chimeric channel 

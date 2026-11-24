@@ -1,0 +1,57 @@
+Figure 50–3  A core pathway regulates axon degeneration 
+following axotomy in mice.
+A. Damage to neurites in vitro leads to degeneration of the por­
+tions separated from the cell body. Likewise, axotomy in vivo 
+leads to Wallerian degeneration, as shown by loss of myelin 
+profiles in the cross section. Both in vitro and in vivo axons are 
+spared if the SARM1 gene is deleted. (From Gerdts et al. 2013.)
+B. NMNAT2, closely related to the mutant Wlds protein, is 
+normally present in axons. It can generate nicotinamide 
+adenine dinucleotide (NAD) and inhibit SARM1, which 
+degrades NAD. High NAD levels are required for 
+energy metabolism, keeping adenosine triphosphate (ATP) 
+levels high and calcium levels low in the axon. Following 
+axotomy, NMNAT2 levels decrease rapidly, disinhibiting 
+SARM1. NAD levels fall, ATP is depleted, calcium levels rise, 
+calcium-dependent proteases are activated, and the axon is 
+degraded. Kinases (MAPK) and a ubiquitin ligase (Phr1) regulate 
+the pathway.
+A
+Uninjured
+Injured
+B
+Uninjured
+Injured
+Wild type
+In vitro
+In vivo
+Wild type
+SARM1 KO
+Axonal
+integrity
+Axonal
+transport
+?
+?
+Ca2+ LOW
+ATP HIGH
+NAD
+NMNAT2
+NAM
+SARM1OFF
+PHR1
+MAPK2
+NMN
+Axonal
+degeneration
+Axonal
+damage
+Ca2+ HIGH
+ATP LOW
+NAD
+NMNAT2
+NAM
+SARM1ON
+PHR1
+MAPK2
+NMN

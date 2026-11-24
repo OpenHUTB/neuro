@@ -1,0 +1,35 @@
+{"schema_version":"1.0","unit_id":"ch04_s008_ss001","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":705,"line_end":705,"original":"嗅周皮层","replacement":"鼻周皮层",
+   "category":"term-unification","severity":"major",
+   "rationale":"perirhinal cortex 在本小节图注（714 行）作“鼻周皮层”，此处“嗅周皮层”为同一概念的另一译名；“嗅”对应 olfactory，与 rhinal（鼻侧/鼻周）不符，且 perirhinal 通行译法为“鼻周皮层”，同段内必须统一。",
+   "confidence":0.9,"basis":"本小节 714 行图注“鼻周皮层”；perirhinal = peri- + rhinal（鼻侧沟周），通行译名“鼻周皮层”"},
+  {"id":"g002","line_start":705,"line_end":705,"original":"后岛叶皮层","replacement":"压后皮层",
+   "category":"term-translation","severity":"major",
+   "rationale":"本句与图注列举同一组多感觉区域：图注为“鼻周皮层、海马旁皮层和压后皮层”，且 preface 术语表登记 retrosplenial cortex → 压后皮层；“后岛叶皮层”对应 posterior insular cortex（岛叶），与后置定语“位于扣带回后部”不符，应为 retrosplenial cortex 之误译。",
+   "confidence":0.72,"basis":"本小节 714 行图注；chap0/preface.tex:6094 retrosplenial cortex && 压后皮层"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"海马系统","en":"hippocampal system","source":"pdf","line_start":700},
+  {"kind":"concept","zh":"海马体结构","en":"hippocampal formation","source":"glossary","line_start":713},
+  {"kind":"concept","zh":"多感觉皮层区域","en":"polysensory cortical regions","source":"pdf","line_start":703},
+  {"kind":"concept","zh":"多模态联合区","en":"multimodal association areas","source":"inferred","line_start":714},
+  {"kind":"concept","zh":"内嗅皮层","en":"entorhinal cortex (Ent)","source":"glossary","line_start":706},
+  {"kind":"concept","zh":"嗅周皮层/鼻周皮层","en":"perirhinal cortex","source":"inferred","line_start":705},
+  {"kind":"concept","zh":"海马旁皮层","en":"parahippocampal cortex","source":"inferred","line_start":705},
+  {"kind":"concept","zh":"压后皮层（原文误作后岛叶皮层）","en":"retrosplenial cortex","source":"glossary","line_start":705},
+  {"kind":"concept","zh":"感觉模态","en":"sensory modality","source":"glossary","line_start":703},
+  {"kind":"concept","zh":"内侧颞叶","en":"medial temporal lobe","source":"inferred","line_start":705},
+  {"kind":"concept","zh":"扣带回","en":"cingulate gyrus","source":"inferred","line_start":705},
+  {"kind":"concept","zh":"即时经验","en":"immediate/ongoing experience","source":"inferred","line_start":707},
+  {"kind":"style","zh":"分层（\\textit 强调）","en":"hierarchical","source":"pdf","line_start":702},
+  {"kind":"abbrev","zh":"（本段无英文缩写）","en":"none","source":"inferred","line_start":700},
+  {"kind":"style","zh":"图注内专名用 \\textit 包裹","en":"italicized proper terms in caption","source":"inferred","line_start":714}
+ ],
+ "conflicts":[
+  {"en":"perirhinal cortex","variants":["嗅周皮层","鼻周皮层"],"proposed_canonical":"鼻周皮层",
+   "basis":"同段 705 行与 714 行不一致；perirhinal 中 rhinal 为“鼻侧”，通行译名为“鼻周皮层”，“嗅周”易与 olfactory 混淆"},
+  {"en":"retrosplenial cortex","variants":["后岛叶皮层","压后皮层"],"proposed_canonical":"压后皮层",
+   "basis":"preface 术语表 chap0/preface.tex:6094 定为“压后皮层”，714 行图注亦用“压后皮层”；705 行“后岛叶皮层”与“位于扣带回后部”及图注列举均不吻合"}
+ ],
+ "notes":"本段“多感觉”（polysensory）与“多模态联合区”（multimodal association areas）分别对应不同英文，不构成冲突，建议保持现状；海马系统（hippocampal system）与海马体结构（hippocampal formation）为两个不同概念，均与 preface 一致。"}

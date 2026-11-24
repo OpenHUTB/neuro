@@ -1,0 +1,75 @@
+Figure 30–3  Internal sensorimotor models represent 
+relationships of the body and external world. The 
+inverse model determines the motor commands that will 
+produce a behavioral goal, such as raising the arm while 
+holding a ball. A descending motor command acts on the 
+musculoskeletal system to produce the movement. A 
+copy of the motor command is passed to a forward model 
+that simulates the interaction of the motor system and the 
+world and thus can predict behaviors. If both forward and 
+inverse models are accurate, the output of the forward 
+model (the predicted behavior) will be the same as the 
+input to the inverse model (the desired behavior).
+The utility of numerical models in the physical sci­
+ences has a long history. Numerical models are abstract 
+quantitative representations of complex physical sys­
+tems. Some start with equations and parameters that 
+represent initial conditions and run forward, either in 
+time or space, to generate physical variables at some 
+future state. For example, we can construct a model of 
+the weather that predicts wind speed and temperature 
+2 weeks from now.
+Other models start with a state, a set of physical 
+variables with specific values, and run in the inverse 
+direction to determine what parameters in the system 
+account for that state. When we fit a straight line to a 
+set of data points, we are constructing an inverse model 
+that estimates slope and intercept based on the equa­
+tions of the system being linear. An inverse model thus 
+may allow us to know how to set the parameters of the 
+system to obtain desired outcomes.
+Over the past 50 years, the idea that the nervous sys­
+tem has similar predictive models of the physical world 
+to guide behavior has become a major issue in neuro­
+science. Such a model is termed “internal” because it is 
+instantiated in neural circuits and is therefore inter­
+nal to the central nervous system. The idea originated 
+in Kenneth Craik’s notion of internal models for cogni­
+tive function. In his 1943 book The Nature of Explanation, 
+Craik was perhaps the first to suggest that organisms 
+make use of internal representations of the external 
+world:
+If the organism carries a “small-scale model” of external reality 
+and of its own possible actions within its head, it is able to try 
+out various alternatives, conclude which is the best of them, 
+react to future situations before they arise, use the knowledge 
+of past events in dealing with the present and future, and in 
+every way to react in a much fuller, safer, and more competent 
+manner to the emergencies that face it.
+In this view, an internal model allows an organism 
+to contemplate the consequences of potential actions 
+without actually committing itself to those actions. In 
+the context of sensorimotor control, internal models can 
+answer two fundamental questions. First, how can we 
+generate motor commands that act on our muscles so as 
+to control the behavior of our body? Second, how can we 
+predict the consequences of our own motor commands?
+The central nervous system must exercise both 
+control and prediction to achieve skilled motor perfor­
+mance. Prediction and control are two sides of the same 
+coin, and the two processes map exactly onto forward 
+and inverse models (Figure 30–3). Prediction turns 
+motor commands into expected sensory consequences, 
+whereas control turns desired sensory consequences 
+into motor commands.
+Box 30–1  Internal Models
+Desired
+behavior
+Forward model
+Predicted 
+behavior
+Actual behavior 
+Efference copy
+Motor 
+command
+Inverse model

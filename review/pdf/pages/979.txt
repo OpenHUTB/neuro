@@ -1,0 +1,98 @@
+934    Part V / Movement
+Figure 38–2  The principal input, intrinsic, and 
+output connections of the mammalian basal 
+ganglia.  The main input nuclei are the striatum 
+(STR), subthalamic nucleus (STN), and substantia 
+nigra pars compacta (not shown). They receive 
+input directly from the thalamus, cerebral cortex, 
+and limbic structures (amygdala and hippocampus). 
+The main output nuclei are the substantia nigra 
+pars reticulata (SNr) and internal globus pallidus/
+entopeduncular nucleus (not shown). The external 
+globus pallidus (GP) is classified as an intrinsic 
+nucleus as most of its connections are with other 
+basal ganglia nuclei. Structures are shown on a 
+sagittal schematic of the rodent brain. Red and 
+dark gray arrows denote excitatory and inhibitory 
+connections, respectively.
+The Basal Ganglia Network Consists of Three 
+Principal Input Nuclei, Two Main Output 
+Nuclei, and One Intrinsic Nucleus
+The striatum (a collective term for the caudate nucleus 
+and putamen; see Figure 38–1), subthalamic nucleus, 
+and substantia nigra pars compacta/ventral tegmental 
+area are the three major input nuclei of the basal ganglia, 
+receiving signals directly and indirectly from structures 
+distributed throughout the neuraxis (Figure 38–2).
+The Striatum, Subthalamic Nucleus, and Substantia 
+Nigra Pars Compacta/Ventral Tegmental Area Are the 
+Three Principal Input Nuclei of the Basal Ganglia
+The striatum is the largest nucleus of the basal gan­
+glia. It receives direct input from most regions of the 
+cerebral cortex and limbic structures, including the 
+amygdala and hippocampus. Important input from 
+sensorimotor and motivational regions of the brain 
+stem is relayed indirectly via the thalamus. In rodents, 
+the number of contacts received in the striatum from 
+the cerebral cortex and thalamus are approximately 
+equivalent. Finally, important modulatory input to the 
+striatum comes from the substantia nigra pars com­
+pacta (dopamine), midbrain raphe (serotonin), and 
+pedunculopontine nucleus (acetylcholine).
+The striatum is subdivided functionally on the basis 
+of the organization of input connections, principally the 
+topographically organized afferents from the cerebral 
+cortex. Limbic, associative, and sensorimotor terri­
+tories are generally recognized along a ventromedial-
+dorsolateral continuum. This diversity of input shows 
+that the basal ganglia receive signals from brain regions 
+involved in different motivational, emotional, cognitive, 
+and sensorimotor processes, implying that whatever 
+Cortex
+Tectum
+Thalamus
+Hippocampus
+STR
+GP
+STN
+SNr
+Amygdala
+Reticular
+formation
+the basal ganglia are doing, they are doing it for a wide 
+range of brain processes.
+An additional architectural feature of the striatum 
+suggests that the basal ganglia are performing more or 
+less the same operations on their inputs from function­
+ally diverse afferent structures. Specifically, within each 
+of the striatum’s functional territories, the cellular archi­
+tecture is remarkably similar. In all regions, inhibitory 
+γ-aminobutyric acid (GABA)-ergic medium spiny neu­
+rons are the principal cell type (>90% of all neurons). 
+In addition, in all functionally defined regions, the 
+medium spiny neurons are separated into two popula­
+tions according to the relative expression of neuroactive 
+peptides (substance P and dynorphin versus enkepha­
+lin) or the expression of D1 and D2 dopamine receptors, 
+which are thought to positively and negatively modu­
+late cyclic adenosine monophosphate signaling in these 
+neurons. These populations contribute differentially to 
+different efferent projections of the striatum. In addition 
+to these long-range inhibitory connections to other basal 
+ganglia nuclei, medium spiny neurons also send local 
+collaterals to adjacent cells. Colocalized GABAergic and 
+peptidergic neurotransmission provides local mutu­
+ally inhibitory and excitatory influences. The remain­
+ing 5% to 10% of neurons in the striatum are purely 
+GABAergic and cholinergic interneurons, which can 
+be distinguished according to neurochemical, electro­
+physiological, and in some cases morphological charac­
+teristics. The fact that this local cellular architecture is 
+present in all functional regions suggests that neurons 
+in the striatum are applying the same or similar compu­
+tations on functionally diverse afferent pathways.
+The subthalamic nucleus has traditionally been 
+considered an important internal relay in the “indi­
+rect output pathway” from the striatum to the basal 
+ganglia output nuclei (see below). It is now also recog­
+nized as a second important input nucleus of the basal 

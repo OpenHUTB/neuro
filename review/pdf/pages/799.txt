@@ -1,0 +1,101 @@
+754    Part V / Movement
+Figure 31–14  Muscle torque varies over the range of 
+motion about a joint. A muscle’s torque about a joint is the 
+product of its contractile force (F) and its moment arm relative 
+to the joint (d). The moment arm is the shortest perpendicular 
+distance from the line of pull of the muscle to the center of 
+rotation of the joint. Because the moment arm changes when 
+the joint rotates, muscle torque varies with angular displace­
+ment about the joint. The net torque about a joint, which deter­
+mines the mechanical action, is the difference in the torques 
+exerted by opposing muscles, such as extensors (ext) and flex­
+ors (flex). Similarly, a force applied to the limb (Fload) will exert 
+a torque about the joint that depends on Fload and its distance 
+from the joint (dseg).
+for example, pennation angle ranges from 1° (sarto­
+rius) to 30° (vastus medialis), fiber length ranges from 
+4 mm (soleus) to 40 mm (sartorius), and cross-sectional 
+area ranges from 2 cm2 (sartorius) to 52 cm2 (soleus). 
+In addition, the fact that muscle fiber length is usually 
+less than muscle length indicates that muscle fibers are 
+connected serially within a muscle. Functionally cou­
+pled muscles tend to have complementary combina­
+tions of these properties. For example, the three vasti 
+muscles have similar muscle fiber lengths (10 cm), 
+but they differ in pennation angle (intermedius is the 
+smallest) and cross-sectional area (lateralis is the larg­
+est). A similar relation exists for soleus and the two 
+heads (medial and lateral) of gastrocnemius.
+Movement involves the muscle-controlled rota­
+tion of adjacent body segments, which means that 
+the capacity of a muscle to contribute to a movement 
+also depends on its location relative to the joint that 
+it spans. The rotary force exerted by a muscle about a 
+joint is referred to as muscle torque and is calculated as 
+the product of the muscle force and the moment arm, 
+the shortest perpendicular distance from the line of 
+pull of the muscle to the joint’s center (Figure 31–14).
+The moment arm usually changes as a joint rotates 
+through its range of motion; the amount of change 
+depends on where the muscle is attached to the skeleton 
+Torqueﬂex –
+dext
+dﬂex
+Fext
+Fﬂex
+dseg
+Torquenet = 
+Torqueext = Fext × dext
+Torqueload = Fload × dseg
+Torqueﬂex = Fﬂex × dﬂex
+Fload
+Torqueext
+relative to the joint. If the force exerted by a muscle 
+remains relatively constant throughout the joint’s range 
+of motion, muscle torque varies in direct proportion to 
+the change in the moment arm. For many muscles, the 
+moment arm is maximal in the middle of the range of 
+motion, which usually corresponds to the position of 
+maximal muscle force and hence greatest muscle torque.
+Different Movements Require Different 
+Activation Strategies
+The human body has approximately 600 muscles, each 
+with a distinct torque profile about one or more joints. 
+To perform a desired movement, the nervous system 
+must activate an appropriate combination of muscles 
+with adequate intensity and timing of activity. The 
+activation must be appropriate for the contractile prop­
+erties and musculoskeletal geometry of many muscles, 
+as well as the mechanical interactions between body 
+segments. As a result of these demands, activation 
+strategies differ with the details of the movement.
+Contraction Velocity Can Vary in Magnitude 
+and Direction
+Movement speed depends on the contraction velocity 
+of a muscle. The only ways to vary contraction velocity 
+are to alter either the number of motor units recruited or 
+the rates at which they discharge action potentials. The 
+velocity of a contraction can vary in both magnitude 
+and direction (see Figure 31–11B). To control the veloc­
+ity of a contraction, the nervous system must scale the 
+magnitude of the net muscle torque relative to the load 
+torque (Figure 31–14), which includes both the weight of 
+the body part and any external load acting on the body.
+When muscle torque exceeds load torque, the muscle 
+shortens as it performs a shortening contraction. When 
+muscle torque is less than load torque, the muscle length­
+ens as it performs a lengthening contraction. For the 
+example shown in Figure 31–14, the load is lifted with a 
+shortening contraction of the flexor and lowered with a 
+lengthening contraction of the flexor. Both types of con­
+tractions are common in daily activities.
+Shortening and lengthening contractions are not 
+simply the result of adjusting motor unit activity so 
+that the net muscle torque is greater or less than the 
+load torque. When the task involves lifting a load with 
+a prescribed trajectory, activation of the motor units 
+must be aligned so that the sum of the rise times pro­
+duce the appropriate torque so as to match the desired 
+trajectory while lifting (shortening contractions), 
+whereas while lowering the load (lengthening con­
+tractions), the sum of the decay times must be similarly 

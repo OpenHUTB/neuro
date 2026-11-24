@@ -1,0 +1,91 @@
+Chapter 45 / Patterning the Nervous System    1121
+Figure 45–10  The anteroposterior profile of 
+Hox gene expression determines the subtype 
+of motor neurons in the hindbrain and spinal 
+cord. Different Hox proteins are expressed in 
+discrete but partially overlapping rostrocaudal 
+domains of the hindbrain and spinal cord. The 
+position of Hox genes on the four mammalian 
+chromosomal clusters roughly corresponds to 
+their domain of expression along the anteroposte­
+rior axis of the neural tube.
+   At hindbrain levels, motor neurons sending 
+axons into cranial nerves V (trigeminal), VII (facial), 
+IX (glossopharyngeal), and X (vagus) are depicted. 
+These cranial motor nerves project to peripheral 
+targets in the branchial arches b1–b3. The hind­
+brain rhombomeres (r1–r8) and Hox profiles are 
+shown on the left.
+   At spinal levels, motor neurons that send axons 
+to the forelimb and hind limb are contained within 
+the lateral motor columns (LMC), located at bra­
+chial and lumbar levels of the spinal cord, respec­
+tively. Preganglionic autonomic motor neurons 
+(PGC) destined to innervate sympathetic ganglion 
+targets are generated at thoracic levels. (Adapted, 
+with permission, from Kiecker and Lumsden 
+2005. Copyright © 2005 Springer Nature.)
+r1
+r2
+r3
+r4
+r5
+r6
+r7
+r8
+Anterior
+Forelimb
+Sympathetic
+neurons
+Hind limb
+b1
+Face, cornea, 
+mouth
+N. V
+N. VII
+N. IX
+N. X
+b2
+b3
+Posterior
+Hoxa2
+Hoxb2
+Hoxb1
+Hoxa1
+Hoxb3
+Hoxa3
+Hoxb4
+Hoxa4
+Hoxa6
+Hoxc6
+Hoxa9
+Hoxc9
+Hoxa10
+Hoxd10
+Hoxc4
+Face
+Parotid gland
+Soft palate,
+pharynx
+LMC
+PGC
+LMC
+brachial lateral motor column and the preganglionic 
+motor column. Hox6 proteins specify brachial lat­
+eral motor column identity, whereas Hox9 proteins 
+specify preganglionic motor column identity. Motor 
+neurons at the boundary of the forelimb and thoracic 
+regions acquire an unambiguous columnar identity 
+because the Hox6 and Hox9 proteins are mutually 
+repressive (Figure 45–13A), similar to the transcrip­
+tional cross-repression that occurs in the dorsoventral 
+patterning of the spinal cord.
+Local Signals and Transcriptional Circuits Further 
+Diversify Motor Neuron Subtypes
+How do motor neurons within the lateral motor col­
+umns develop more refined identities, directing their 
+axons to specific limb muscles? Once again, Hox genes 
+control this stage of motor neuron diversification. We 
+illustrate this function of Hox proteins by considering 
+the pathway that generates the distinct divisional and 
+pool identities of neurons within the brachial lateral 

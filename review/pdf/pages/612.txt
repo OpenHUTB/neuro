@@ -1,0 +1,68 @@
+Chapter 24 / High-Level Visual Processing: From Vision to Cognition     567
+Figure 24–3  Neurons in the temporal lobe of humans are 
+involved in object recognition. Damage to the inferior tempo­
+ral cortex impairs the ability to recognize visual objects, a condi­
+tion known as visual agnosia. There are two major categories 
+of visual agnosia: Apperceptive agnosia results from damage to 
+the posterior region, and associative agnosia results from dam­
+age of the anterior region. (Reproduced, with permission, from 
+Farah 1990. © 1990 Massachusetts Institute of Technology.)
+In humans, there are two basic categories of visual 
+agnosia, apperceptive and associative, the description 
+of which led to a two-stage model of object recogni­
+tion in the visual system. With apperceptive agnosia, 
+the ability to match or copy complex visual shapes 
+or objects is impaired (Figure 24–3). This impairment 
+results from disruption of the first stage of object recog­
+nition: integration of visual features into sensory rep­
+resentations of entire objects. With associative agnosia, 
+the ability to match or copy complex objects remains 
+intact, but the ability to identify objects is impaired. 
+This impairment results from disruption of the second 
+stage of object recognition: association of the sensory 
+representation of an object with knowledge of the 
+object’s meaning or function.
+Consistent with this functional hierarchy, apper­
+ceptive agnosia is most common following damage to 
+the posterior inferior temporal cortex, whereas asso­
+ciative agnosia, a higher-order perceptual deficit, is 
+more common following damage to the anterior infe­
+rior temporal cortex. Neurons in the anterior subdivi­
+sion exhibit a variety of memory-related properties not 
+seen in the posterior area.
+More focal lesions within temporal cortex can 
+lead to specific deficits. Damage to a small region of 
+the human temporal lobe results in an inability to 
+Associative agnosia
+Apperceptive agnosia
+Model
+Model
+Patient’s drawing
+Patient’s drawing
+Verbal 
+identiﬁcation
+of object
+Verbal 
+identiﬁcation
+of object
+“Circle”
+“Square”
+“Diamond”
+“Three”
+“Four”
+Ability to copy 
+or match 
+visual stimuli
+Deﬁciency of 
+object perception
+Clinical 
+interpretation
+Cannot interpret, understand, 
+or assign meaning to objects
+Cannot see object parts 
+as a uniﬁed whole
+Sensory representation is created 
+normally but cannot be associated 
+with meaning, function, or utility
+Unable to construct sensory
+representations of visual stimuli

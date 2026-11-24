@@ -1,0 +1,65 @@
+{
+ "unit_id": "ch03_s007",
+ "applied": [
+  {
+   "unit_id": "ch03_s007",
+   "line_start": 709,
+   "original": "2.神经胶质细胞",
+   "replacement": "2. 神经胶质细胞",
+   "category": "错别字",
+   "severity": "minor",
+   "rationale": "序号与正文之间漏空格，与本小节其余各条“1. ”“3. ”等体例不一致。",
+   "basis": "style_rules.md 第二条体例；本节 700、714 行序号写法",
+   "confidence": 0.95,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s007",
+   "line_start": 705,
+   "original": "产生全有或全无电脉冲的阈值机制（即动作电位）可以沿着将神经细胞连接到其突触目标（另一个神经细胞、肌肉或腺体）的轴突再生；",
+   "replacement": "产生全有或全无电脉冲（即动作电位）的阈值机制，这种电脉冲可以沿着将神经细胞连接到其突触目标（另一个神经细胞、肌肉或腺体）的轴突再生；",
+   "category": "句式杂糅",
+   "severity": "major",
+   "rationale": "“阈值机制……可以沿着……轴突再生”把机制与电脉冲两个主语硬拼，能再生的是动作电位而非阈值机制；同时“（即动作电位）”原修饰对象错位。改为让“电脉冲”作“再生”的主语，并把“即动作电位”紧贴“电脉冲”，与并列各项“一种……机制；……机制；能力”的列举句式保持一致。",
+   "basis": "句法分析；上下文并列结构（704、706 行）",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s007",
+   "line_start": 714,
+   "original": "及其连接位置上各不相同",
+   "replacement": "及其连接位置各不相同",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "“及其连接位置上”把“及其连接位置”与“在……上各不相同”两种结构杂糅，删去多余的“上”后主谓搭配完整。",
+   "basis": "句法分析",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s007",
+   "line_start": 723,
+   "original": "放松与拉伸肌肉相对抗的肌肉",
+   "replacement": "放松与受拉伸肌肉相对抗的肌肉",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“拉伸肌肉”缺“受”，字面上成了主动去拉伸肌肉，与牵张反射中“被拉伸的肌肉”原意相反，需补出被动标记。",
+   "basis": "牵张反射机制；上下文“受到刺激时”",
+   "confidence": 0.85,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch03_s007",
+   "line_start": 727,
+   "original": "感知-运动转换",
+   "replacement": "感觉运动转换",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "sensorimotor transformation 的通行译法为“感觉运动转换”，“感知”对应 perception 而非 sensory，且中文行文不宜保留连接号。此处仅作局部修正，全书统一由术语 agent 决定。",
+   "basis": "inferred：neuroscience 通行译法",
+   "confidence": 0.6,
+   "agent": "grammar"
+  }
+ ]
+}

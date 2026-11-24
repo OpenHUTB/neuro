@@ -1,0 +1,87 @@
+462    Part IV / Perception
+Figure 19–20  Responses in S-I and S-II 
+to active touch are more complex than 
+those evoked by passive touch. Cortical 
+regions in the human brain stimulated by 
+passive and active touch are localized using 
+functional magnetic resonance imaging 
+(fMRI). (Adapted, with permission, from 
+Hinkley et al. 2007.)
+A. Axial views of activity along the cen­
+tral sulcus during passive stroking of the 
+right hand with a sponge (right panel) and 
+during active touching of the sponge (left 
+panel). Areas 3b and 1 are activated in the 
+left hemisphere in both conditions. Active 
+touch also engages the primary motor cor­
+tex (M1) in the left hemisphere, the anterior 
+cingulate cortex (ACC), and evokes weak 
+activity in the ipsilateral S-I (right hemi­
+sphere). These sites were confirmed inde­
+pendently using magnetoencephalography 
+in the same subjects.
+B. Axial views of activity along the Sylvian 
+fissure in the same experiment. Bilateral 
+activity occurs in S-II and the parietal ven­
+tral (PV) area during passive stroking and is 
+stronger when the subject actively moves 
+the hand. The parietal rostroventral area 
+(PR) is active only during active touch. Mag­
+netoencephalographic responses in S-II/
+PV and PR occur later than in S-I, reflecting 
+serial processing of touch from S-I to S-II/
+PV and from S-II/PV to PR.
+A  Activity along the central sulcus (S-I)
+B  Activity along the lateral sulcus (S-II)
+Passive touch
+Active touch 
+A
+B
+S-I
+PR
+S-II/PV
+S-II/PV
+S-II/PV
+PR
+PR
+6
+0
+0
+8
+S-I/M1
+ACC
+ACC
+In contrast, S-II neurons respond to the first stimulus with 
+nonperiodic spike trains in which their mean firing rates 
+are directly or inversely correlated with the vibratory fre­
+quency (Figure 19–21A). Their responses to the second 
+stimulus are even more abstract. S-II spike trains combine 
+the frequencies of both stimuli (Figure 19–21B). In other 
+words, S-II responses to vibration depend on the stimulus 
+context: the same vibratory stimulus can evoke different 
+firing rates depending on whether the preceding stimulus 
+is higher or lower in frequency.
+Even more interesting, Romo’s group found that 
+neurons in S-II send copies of the spike trains evoked 
+by the first stimulus to the prefrontal and premotor 
+cortex in order to preserve a memory of that response. 
+Neurons in these frontal cortical areas continue to fire 
+during the delay period after the first stimulus ends. 
+Romo and colleagues proposed that these regions in 
+the frontal lobe send the memory signal back to S-II 
+when the second stimulus occurs, thereby modifying 
+the response of S-II neurons to the direct tactile signals 
+from the hand. In this manner, sensorimotor memories 
+of previous stimuli influence sensory processing in the 
+brain, allowing subjects to make cognitive judgments 
+about newly arriving tactile stimuli.
+S-II is the gateway to the temporal lobe via the 
+insular cortex. Regions of the medial temporal lobe, 
+particularly the hippocampus, are vital to the storage of 
+explicit memory (Chapter 53). We do not store in mem­
+ory every scintilla of tactile information that enters the 
+nervous system, only that which has some behavioral 
+significance. In light of the demonstration that the fir­
+ing patterns of S-II neurons are modified by selective 
+attention, S-II could make the decision whether a par­
+ticular bit of tactile information is remembered.

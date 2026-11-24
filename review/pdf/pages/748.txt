@@ -1,0 +1,68 @@
+Chapter 29 / Smell and Taste: The Chemical Senses    703
+Figure 29–17  The gustatory system. Tastants are detected 
+in taste buds in the oral cavity. Taste buds on the tongue and 
+pharynx are innervated by the peripheral fibers of gustatory 
+sensory neurons, which travel in the glossopharyngeal, chorda 
+tympani and vagus nerves and terminate in the nucleus of the 
+solitary tract in the brain stem. From there, taste information is 
+relayed through the thalamus to the gustatory cortex as well as 
+to the hypothalamus.
+Gustatory cortex
+(anterior insula-
+frontal operculum)
+Tongue
+Pharynx
+Nucleus of the
+solitary tract
+Gustatory
+area
+Nodose
+ganglion
+Petrosal
+ganglion
+N. X
+N. IX
+N. VII
+Geniculate
+ganglion
+Chorda
+tympani
+Glossopharyngeal
+Ventral posterior
+medial nucleus 
+of thalamus
+the local chemical environment prior to ingestion. As 
+in mammals, only a few different types of taste cells 
+detect different tastes. In the Drosophila fly, the different 
+taste cell classes include those that sense sugars, bitter 
+compounds, water, and pheromones. As in mammals, 
+activation of these different taste cells drives differ­
+ent innate behaviors; for example, activation of sugar 
+cells drives food acceptance behavior, whereas activa­
+tion of bitter cells drives food rejection. Thus, the basic 
+organization of taste detection is remarkably similar in 
+insects and mammals, despite divergent evolutionary 
+histories.
+The taste receptors in insects are not related to ver­
+tebrate receptors. Members of the gustatory receptor 
+(GR) gene family participate in the detection of sug­
+ars and bitter compounds. The GRs are membrane-
+spanning receptors that are distantly related to the 
+odorant receptors of the fly. The fly has approximately 
+70 GR genes, a surprisingly large number considering 
+it has approximately 60 olfactory receptor genes. Dif­
+ferent GRs are found in sugar cells versus bitter cells, 
+with many GRs present in a single neuron. In addi­
+tion to GRs, other gene families participate in insect 
+taste, including variants of ionotropic glutamate recep­
+tors and other ion channel classes. Similar to olfactory 
+detection, the gene families involved in taste recog­
+nition differ across phyla, demonstrating that the 
+gene families for chemical recognition have evolved 
+independently.
+Highlights
+  1.  Odor detection in the nose is mediated by a large 
+family of odorant receptors that number approxi­
+mately 350 in humans and 1,000 in mice. These 
+receptors vary in protein sequence, consistent with 
+an ability to detect structurally diverse odorants.

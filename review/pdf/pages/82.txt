@@ -1,0 +1,67 @@
+Figure 2–8  The Cre/loxP system for gene knockout in 
+selective regions.
+A. A line of mice is bred in which the gene encoding the 
+NR1 subunit of the NMDA receptor has been flanked by loxP 
+genetic elements (transgenic mouse line 1). These so-called 
+“floxed NR1” mice are then crossed with a second line of 
+mice in which a transgene coding for Cre recombinase is 
+placed under the control of a transcriptional promoter spe­
+cific to a cell type or a tissue type (transgenic mouse line 2). 
+In this example, the promoter from the CaMKIIa gene is 
+used to drive expression of the Cre gene. In progeny that 
+are homozygous for the floxed gene and that carry the Cre 
+recombinase transgene, the floxed gene will be deleted by 
+Cre-mediated loxP recombination only in cell type(s) in which 
+the promoter driving Cre expression is active.
+B. In situ hybridization is used to detect mRNA for the NR1 
+subunit in hippocampal slices from wild-type and mutant 
+mice that contain two floxed NR1 alleles and express Cre 
+recombinase under the control of the CaMKIIa promoter. 
+In the mutant mice, expression of the mRNA for NR1 (dark 
+staining) is greatly reduced in the CA1 region of the hip­
+pocampus but remains normal in CA3 and the dentate gyrus 
+(DG). (Reproduced, with permission, from Tsien, Huerta, and 
+Tonegawa 1996.)
+A  Regional restriction of gene expression
+B  Action of Cre recombinase is restricted to CA1 region
+CA1
+loxP
+In the CA1 region Cre recombinase 
+removes genes ﬂanked by lox sites
+Progeny
+loxP NR1 subunit loxP
+loxP NR1 subunit loxP
+Transgenic mouse line 1:
+Homozygous for ﬂoxed gene 
+encoding the NR1 subunit of 
+the NMDA glutamate receptors
+Normal
+NMDA 
+receptors
+No NMDA
+receptors
+Recombination does not occur in the 
+cells of the rest of the mouse because 
+Cre recombinase is not expressed
+loxP NR1 subunit
+Wild type
+Mutant
+loxP
+loxP NR1 subunit loxP
+CA1 neuron
+CA3 neuron
+CA3
+CA1
+DG
+Cre
+recombinase
+CaMKII  p
+Transgenic mouse line 2:
+Cre is controlled by the CaMKIIα promoter;
+Cre recombinase is expressed at sufﬁcient
+levels selectively in CA1 cells 
+CA1
+CA3
+CA1
+CA3
+CA3

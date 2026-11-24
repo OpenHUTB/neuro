@@ -1,0 +1,322 @@
+{
+ "unit_id": "ch00_g024",
+ "entries": [
+  {
+   "en": "Emery-Dreifuss muscular dystrophy",
+   "zh": "埃默里-德赖弗斯肌营养不良",
+   "abbrev": [],
+   "source_line": 2103
+  },
+  {
+   "en": "enhanced green fluorescent protein (eGFP)",
+   "zh": "增强型绿色荧光蛋白",
+   "abbrev": [
+    "eGFP"
+   ],
+   "source_line": 2141
+  },
+  {
+   "en": "Epidermolysis bullosa simplex",
+   "zh": "单纯性大疱性表皮松解症",
+   "abbrev": [],
+   "source_line": 2171
+  },
+  {
+   "en": "Ephrin type-B receptor 6 (EphB6)",
+   "zh": "酪氨酸蛋白激酶受体B6",
+   "abbrev": [
+    "EphB6"
+   ],
+   "source_line": 2156
+  },
+  {
+   "en": "Emil du Bois-Reymond",
+   "zh": "埃米尔杜博伊斯-雷蒙德",
+   "abbrev": [],
+   "source_line": 2106
+  },
+  {
+   "en": "epidermal growth factor (EGF)",
+   "zh": "表皮细胞生长因子",
+   "abbrev": [
+    "EGF"
+   ],
+   "source_line": 2168
+  },
+  {
+   "en": "empty spiracles homeobox 2 (Emx2)",
+   "zh": "空通气孔同源物2",
+   "abbrev": [
+    "Emx2"
+   ],
+   "source_line": 2115
+  },
+  {
+   "en": "epithelial sodium channels (ENac)",
+   "zh": "上皮钠离子通道",
+   "abbrev": [
+    "ENac"
+   ],
+   "source_line": 2180
+  },
+  {
+   "en": "enzyme horseradish peroxidase",
+   "zh": "辣根过氧化物酶",
+   "abbrev": [],
+   "source_line": 2153
+  },
+  {
+   "en": "Emil Kraepelin",
+   "zh": "埃米尔克雷佩林",
+   "abbrev": [],
+   "source_line": 2109
+  },
+  {
+   "en": "% endfeet % https://www.bilibili.com/opus/772484829424910341 end-foot",
+   "zh": "终足",
+   "abbrev": [],
+   "source_line": 2132
+  },
+  {
+   "en": "Eric Lenneberg",
+   "zh": "埃里克勒纳伯格",
+   "abbrev": [],
+   "source_line": 2189
+  },
+  {
+   "en": "green fluorescent protein (GFP)",
+   "zh": "绿色荧光蛋白",
+   "abbrev": [
+    "GFP"
+   ],
+   "source_line": 2840
+  },
+  {
+   "en": "Ernst Brücke",
+   "zh": "能斯特布吕克",
+   "abbrev": [],
+   "source_line": 2192
+  },
+  {
+   "en": "fibroblast growth factor (FGF)",
+   "zh": "成纤维细胞生长因子",
+   "abbrev": [
+    "FGF"
+   ],
+   "source_line": 2363
+  },
+  {
+   "en": "Becker muscular dystrophy",
+   "zh": "贝克肌营养不良",
+   "abbrev": [],
+   "source_line": 767
+  },
+  {
+   "en": "Congenital muscular dystrophy",
+   "zh": "先天性肌营养不良",
+   "abbrev": [],
+   "source_line": 1410
+  },
+  {
+   "en": "Endel Tulving",
+   "zh": "安道尔图威",
+   "abbrev": [],
+   "source_line": 2118
+  },
+  {
+   "en": "Engrailed",
+   "zh": "齿状基因片段",
+   "abbrev": [],
+   "source_line": 2135
+  },
+  {
+   "en": "entorhinal cortex (Ent)",
+   "zh": "内嗅皮层",
+   "abbrev": [
+    "Ent"
+   ],
+   "source_line": 2150
+  },
+  {
+   "en": "Ephrins",
+   "zh": "轴突导向因子",
+   "abbrev": [],
+   "source_line": 2159
+  },
+  {
+   "en": "epicritic system",
+   "zh": "精细觉系统",
+   "abbrev": [],
+   "source_line": 2162
+  },
+  {
+   "en": "Eric Gouaux",
+   "zh": "埃里克古奥",
+   "abbrev": [],
+   "source_line": 2186
+  },
+  {
+   "en": "Fukuyama congenital muscular dystrophy",
+   "zh": "福山型先天性肌营养不良",
+   "abbrev": [],
+   "source_line": 2540
+  },
+  {
+   "en": "limb-girdle muscular dystrophy (LGMD)",
+   "zh": "肢带型肌营养不良",
+   "abbrev": [
+    "LGMD"
+   ],
+   "source_line": 3936
+  },
+  {
+   "en": "muscle-specific trk-related receptor with a kringle domain(MuSK)",
+   "zh": "跨膜受体蛋白酪氨酸激酶",
+   "abbrev": [
+    "MuSK"
+   ],
+   "source_line": 4550
+  },
+  {
+   "en": "% tdTomato是tandem dimer Tomato的缩写，是Dr.Roger Tsien的实验室研发出的一种红色荧光蛋白。 % https://www.biomart.cn/webinars/list/2852.htm tdTomato",
+   "zh": "红色荧光蛋白",
+   "abbrev": [],
+   "source_line": 7069
+  },
+  {
+   "en": "dystroglycan",
+   "zh": "肌营养不良蛋白聚糖",
+   "abbrev": [],
+   "source_line": 1981
+  },
+  {
+   "en": "emotional valence",
+   "zh": "情绪效价",
+   "abbrev": [],
+   "source_line": 2112
+  },
+  {
+   "en": "endocytic traffic",
+   "zh": "胞吞运输",
+   "abbrev": [],
+   "source_line": 2121
+  },
+  {
+   "en": "engram",
+   "zh": "记忆的痕迹",
+   "abbrev": [],
+   "source_line": 2138
+  },
+  {
+   "en": "enhancer box (E-box)",
+   "zh": "增强盒",
+   "abbrev": [
+    "E-box"
+   ],
+   "source_line": 2144
+  },
+  {
+   "en": "epidermal cell",
+   "zh": "表皮细胞",
+   "abbrev": [],
+   "source_line": 2165
+  },
+  {
+   "en": "Epimerase",
+   "zh": "差向异构酶",
+   "abbrev": [],
+   "source_line": 2174
+  },
+  {
+   "en": "episodic memory",
+   "zh": "情景记忆",
+   "abbrev": [],
+   "source_line": 2177
+  },
+  {
+   "en": "equivalent genes",
+   "zh": "等价基因",
+   "abbrev": [],
+   "source_line": 2183
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "Glutamate Receptor Interacting Protein (GRIP)",
+   "zh": "谷氨酸受体相互作用蛋白",
+   "abbrev": [
+    "GRIP"
+   ],
+   "source_line": 2762
+  },
+  {
+   "en": "Myotonic dystrophy",
+   "zh": "强直性肌营养不良",
+   "abbrev": [],
+   "source_line": 4598
+  },
+  {
+   "en": "nerve growth factor (NGF)",
+   "zh": "神经生长因子",
+   "abbrev": [
+    "NGF"
+   ],
+   "source_line": 4659
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

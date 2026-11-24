@@ -1,0 +1,103 @@
+1494    Part IX / Diseases of the Nervous System
+is most pronounced in the dorsolateral prefrontal 
+cortex, a brain region critical for working memory 
+and thus cognitive control of thought, emotion, and 
+behavior.
+Loss of gray matter in the superior temporal gyrus, 
+temporal pole, amygdala, and hippocampus in schizo­
+phrenia has also been correlated with impairments in 
+cognition, recognition of emotions in others, and reg­
+ulation of emotion in the affected person. Functional 
+neuroimaging using positron emission tomography 
+and functional MRI (fMRI) has demonstrated that 
+patients’ deficits in performing working memory tasks 
+while being imaged are associated with decrements in 
+the activation of dorsolateral prefrontal cortex, a brain 
+region known to play a critical role in working mem­
+ory (Figure 60–4).
+There is also growing recognition that schizophre­
+nia is characterized by disruptions in connectivity 
+between brain regions (Figure 60–5). Anatomical con­
+nectivity can be measured by diffusion tensor imag­
+ing, which identifies major axon tracts as they course 
+between brain regions. Functional connectivity between 
+brain regions can be estimated physiologically by 
+measuring the degree to which activity patterns in dif­
+ferent brain regions correlate with each other, using 
+such approaches as resting state fMRI and electro­
+physiology. Both imaging and physiological methods 
+reveal that individuals with schizophrenia have defi­
+cits in the connections between brain regions. Weaker 
+connections would likely impair cognition and com­
+plex behaviors.
+Loss of Gray Matter in the Cerebral Cortex Appears 
+to Result From Loss of Synaptic Contacts Rather 
+Than Loss of Cells
+Postmortem studies have examined the cellular abnor­
+malities that underlie the gross anatomical findings 
+and functional deficits in schizophrenia. These studies 
+have revealed that gray matter loss in the prefrontal 
+and temporal cortical regions is not the result of cell 
+death but rather a reduction in dendritic processes. As 
+a consequence, the packing density of cells in the cer­
+ebral cortex increases. More cells per unit volume and 
+less total gray matter contribute to enlargement of the 
+ventricular spaces.
+A reduction in dendrites and dendritic spines on 
+pyramidal neurons, the most common type of excit­
+atory neuron in the neocortex (Figure 60–6), would 
+likely signify a loss of synaptic contacts in affected 
+brain regions in individuals with schizophrenia. The 
+loss of synaptic connections could underlie abnor­
+malities in long-range functional connectivity and 
+failures to recruit prefrontal cortical regions during 
+tasks that require working memory (Figures 60–4 
+and 60–5).
+Abnormalities in Brain Development During 
+Adolescence May Be Responsible for Schizophrenia
+Schizophrenia exhibits a stereotypic onset between 
+late adolescence and early adulthood, with cognitive 
+decline and negative symptoms occurring months or 
+years before the onset of psychosis. This timing sug­
+gests the pathogenesis of schizophrenia might involve 
+abnormalities in the late stages of brain development 
+during adolescence, when cognitive function, emotion 
+regulation, and executive function normally mature.
+Throughout development, neurons elaborate an 
+excessively large number of synaptic connections. Gen­
+erally, synapses are strengthened and preserved when 
+they are utilized, while weak or inefficient synapses 
+are eliminated through a process called pruning. The 
+process of synaptic refinement, which involves both 
+synaptogenesis and pruning, results in neural compu­
+tations that are efficient and adapted to the environ­
+ment. Experience-dependent synaptic refinement was 
+first described in the visual cortex, where pruning of 
+weak connections is necessary for the emergence of 
+binocular vision (see Chapter 49). Synaptogenesis and 
+pruning continue throughout life, making possible 
+new learning and updating of older memories. How­
+ever, superimposed on such local events are significant 
+waves of synaptic pruning that are spatially specific 
+and developmentally timed. The last such wave in 
+human brain maturation occurs during adolescence 
+and early adulthood, with pruning in the temporal and 
+prefrontal association cortex. This late wave of prun­
+ing is followed by myelination of many axons in these 
+areas of cortex.
+In the early 1980s, Irwin Feinberg hypothesized 
+that schizophrenia might result from abnormal and 
+excessive synaptic pruning during adolescence. Post­
+mortem examination of the brains of persons with 
+schizophrenia subsequently demonstrated a reduc­
+tion of dendritic spines, and of synapses, in prefrontal 
+and temporal cortices. Studies in nonhuman primates, 
+taken together with human postmortem and neuro­
+imaging studies, suggest that loss of dendritic arbors 
+does not result from antipsychotic medications taken 
+by many individuals with schizophrenia. The onset 
+of cognitive impairment and negative symptoms dur­
+ing this period is consistent with the idea that synaptic 
+pruning somehow goes haywire, damaging the abil­
+ity of the cerebral cortex to process information. When 
+the overpruning hypothesis was first enunciated in the 

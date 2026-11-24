@@ -1,0 +1,100 @@
+1042    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+by the adrenal cortex, sex steroid secretion by the 
+gonads, lactation, and linear growth.
+10.  Body temperature is detected in multiple sites 
+including the periphery, in and around major 
+organs, and in the brain. Constancy of body 
+temperature is maintained by multiple thermo­
+receptor-afferent/thermoeffector-efferent control 
+loops.
+11.  Some neurons in the lamina terminalis are acti­
+vated by both dehydration and loss of intravas­
+cular volume. Key parameters sensed in these 
+deficiency states include osmolarity and angio­
+tensin II levels, respectively. When these neurons 
+are activated, they cause thirst and release of vas­
+opressin from the posterior pituitary. Vasopressin 
+release is also rapidly regulated in a feedforward 
+fashion by cues that anticipate future distur­
+bances in osmolarity.
+12.  Energy balance involves short-term and long-
+term feedback signals. Short-term signals from 
+the gut mediate satiation, which terminates 
+meals. CCK, released by intestinal endocrine 
+cells, plays a key role in satiation. A key long-
+term signal is leptin, which is secreted by adipo­
+cytes in proportion to the amount of fat stores. 
+When fat stores are low, the consequent low lev­
+els of leptin signal the brain to induce a hunger 
+state and to decrease energy expenditure, result­
+ing in replenished fat stores.
+13.  Leptin is more effective in defending against low 
+fat stores than in resisting obesity.
+14.  POMC-, AgRP-, and MC4R-expressing neurons 
+in the hypothalamus are key nodes in the afferent/
+efferent loop controlling energy balance. Neurons 
+that signal satiety are activated by satiety-promoting 
+POMC neurons and inhibited by hunger-promoting 
+AgRP neurons.
+15.  How specificity for a given goal (eg, food) is 
+retained as neural information flows from the 
+highly specific deficiency-regulated homeo­
+static neurons in the hypothalamus to the “non­
+specific” reward and perception pathways in 
+the accumbens and cortex is one of the great 
+mysteries of motivated behaviors such as hun­
+ger and thirst. Solving this could provide clues 
+for disorders of motivated behavior like drug 
+addiction.
+16.  Leptin regulates hunger and energy expenditure 
+in part by activating POMC neurons and inhib­
+iting AgRP neurons. Hunger-promoting AgRP 
+neurons are also rapidly regulated in a feed­
+forward fashion by cues that anticipate future 
+changes in energy balance.
+17.  Motivational drives such as hunger have been 
+explained by two mechanisms: The deficiency 
+state (starvation) increases the reward value of 
+food, or deficiency generates an aversive state, 
+the resolution of which motivates behavior.
+18.  Sexually dimorphic regions in the hypothalamus 
+control sexual behavior and aggression. Neural 
+activity in the sexually dimorphic preoptic area 
+controls parental behavior. Full actualization of 
+adult sex-specific behaviors also requires adult 
+levels of gonadal steroids.
+ Bradford B. Lowell
+  Larry W. Swanson
+  John P. Horn 
+Selected Reading
+Andermann ML, Lowell BB. 2017. Towards a wiring diagram 
+understanding of appetite control. Neuron 95:757–778.
+Berridge KC. 2004. Motivation concepts in behavioral neuro­
+science. Physiol Behav 81:179–209.
+Bourque CW. 2008. Central mechanisms of osmosensa­
+tion and systemic osmoregulation. Nat Rev Neurosci 
+9:519–531.
+Clarke IJ. 2015. Hypothalamus as an endocrine organ. Compr 
+Physiol 5:217–253.
+Dulac C, O’Connell LA, Wu Z. 2014. Neural control of mater­
+nal and paternal behaviors. Science 345:765–770.
+Guyenet PG. 2006. The sympathetic control of blood pres­
+sure. Nat Rev Neurosci 7:335–346.
+Jænig, W. 2006. The Integrative Action of the Autonomic Nervous 
+System. Cambridge, England: Cambridge Univ. Press.
+Leib DE, Zimmerman CA, Knight ZA. 2016. Thirst. Curr Biol 
+26:R1260–R1265.
+Morrison SF. 2016. Central control of body temperature. 
+F1000Res 5:F1000.
+Morton GJ, Meek TH, Schwartz MW. 2014. Neurobiology 
+of food intake in health and disease. Nat Rev Neurosci 
+15:367–378.
+Romanovsky AA. 2007. Thermoregulation: some concepts 
+have changed. Functional architecture of the thermoregu­
+latory system. Am J Physiol Regul Integr Comp Physiol 
+292:R37–R46.
+Rosenbaum M, Leibel RL. 2014. 20 years of leptin: role of 
+leptin in energy homeostasis in humans. J Endocrinol 
+223:T83–T96.
+Yang CF, Shah NM. 2014. Representing sex in the brain, one 
+module at a time. Neuron 82:261–278.

@@ -1,0 +1,103 @@
+1030    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+They usually begin before the onset of physiologic 
+responses. Like thirst/drinking and hunger/eating, 
+activities generated in response to cold or hot chal­
+lenges are motivated behaviors.
+Body Temperature Is Detected at Multiple Sites
+Core temperature is held relatively constant. At the 
+shell, on the other hand, temperature fluctuates exten­
+sively because the shell is adjacent to the external envi­
+ronment, it has a high surface-to-mass ratio (in the 
+case of limbs favoring heat loss over heat production), 
+and thermal challenges dramatically affect its supply 
+of warm blood (decreased when heat needs to be con­
+served; increased when heat needs to be lost).
+Most primary afferents that detect temperature 
+have their cell bodies in the spinal dorsal root ganglia. 
+Neurons that detect noxious temperatures are part of 
+the pain pathway (Chapter 20). Their function is to 
+limit local tissue damage by promoting withdrawal as 
+opposed to regulating body temperature. Neurons that 
+respond to innocuous temperatures are often called 
+thermoreceptors. Some thermoreceptor neurons have 
+their endings in the skin, just below the epidermis, and 
+these respond to shell temperature. They are predomi­
+nantly, but not entirely, cold-responsive. Other thermo­
+receptor neurons have their endings in and around the 
+large organs and respond to core temperature. They 
+are also largely, but not entirely, cold-responsive. The 
+fibers for the deep-tissue thermoreceptor neurons 
+travel in the splanchnic nerves and, like the thermore­
+ceptor neurons in the shell, have their cell bodies in the 
+dorsal root ganglia. In addition, some also travel in the 
+vagal afferent nerve. Finally, there are warm-sensing 
+neurons in the hypothalamic medial preoptic area.
+The molecular sensors utilized by thermorecep­
+tor neurons for detecting changes in temperature are a 
+subset of excitatory transient receptor potential (TRP) 
+channels. Different TRP channels respond to different 
+ranges of temperatures (Chapter 20). Recent studies 
+have implicated specific TRP channel types in various 
+forms of sensing innocuous temperature in the three 
+sites mentioned above: TRMP8 channels mediate cold-
+sensing by shell thermoreceptor neurons, and TRPM2 
+channels mediate warm-sensing both by somatosen­
+sory thermoreceptor neurons and by neurons in the 
+hypothalamic preoptic area.
+Multiple Thermoreceptor/Thermoeffector Loops 
+Control Temperature
+Involuntary thermal regulation is controlled by a 
+multisensor, multieffector thermoregulatory system. 
+Thermal information from the shell and the viscera 
+ascends via primary afferents whose cell bodies are in 
+the dorsal root ganglia. They project to second-order 
+neurons in the dorsal horn of the spinal cord. These 
+neurons project via the spinothalamic tract to the lat­
+eral parabrachial nucleus where neurons relay cold-
+sensing and warm-sensing information to neurons in 
+the hypothalamic MnPO. Activation of the cold-sensing 
+or warm-sensing afferent pathways induces appro­
+priate physiological responses aimed at increasing or 
+decreasing body temperature.
+The neurons in the MnPO that indirectly respond 
+to cold and warmth send efferent signals via relays 
+through the medial preoptic area, dorsomedial hypo­
+thalamus, and raphe pallidus in the ventral medulla, 
+and from there on to the sympathetic preganglionic 
+neurons in the intermediolateral nucleus of the spi­
+nal cord. These latter neurons excite postganglionic 
+sympathetic neurons that project to blood vessels, 
+sweat glands, and arrector muscles of hair follicles 
+to control cutaneous blood flow, sweating, and pilo­
+erection, respectively, as well as to brown adipose 
+tissue to control thermogenesis. In addition, cold 
+causes shivering when gamma motor neurons in 
+the ventral horn of the spinal cord are activated by 
+excitatory neurons in the raphe pallidus (Chapter 32). 
+The resultant contraction of intrafusal muscle fibers 
+within muscle spindles activates IA afferents from the 
+spindles to alpha motor neurons. This proprioceptive 
+feedback increases activity of alpha motor neurons, as 
+well as their propensity to undergo rhythmic bursts 
+of activity, causing increased muscle tone and frank 
+shivering.
+The neural pathways controlling voluntary ther­
+moregulatory behaviors involve the same thermo­
+receptor pathways. Stimulation of warm-sensitive 
+neurons in and around the MnPO evokes dramatic 
+cold-seeking behavior, decreases heat production, and 
+increases heat loss. The conscious perception of body 
+temperature relies upon the same first-order thermo­
+receptor neurons, but the afferent pathway diverges 
+to activate second-order neurons in the dorsal horn, 
+which project directly or indirectly to neurons in the 
+ventromedial nucleus of the thalamus. These thalamic 
+neurons project to the insular cortex.
+From the above discussion, it is clear that there is 
+neither a set point for body temperature nor a “thermo­
+stat” that maintains it at 37°C. Instead, as mentioned 
+earlier, an apparent set point for body temperature 
+emerges as a settling point controlled by multiple sensory-
+motor feedback loops containing thermoreceptors and 
+thermoeffectors. It is a major achievement of evolution 
+that this multicomponent afferent/efferent system is 

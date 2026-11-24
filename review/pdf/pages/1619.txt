@@ -1,0 +1,73 @@
+1574    Part IX / Diseases of the Nervous System
+Figure 64–13  Formulation of neurofibrillary tangles.
+A. In healthy neurons, tau protein associates with normal 
+microtubules but not as paired helical filaments, and contrib­
+utes to the structural integrity of the neuron.
+B. In a diseased neuron, the tau protein becomes hyperphos­
+phorylated and loses its association with normal microtubules, 
+which begin to disassemble. It then forms paired helical fila­
+ments, which become sequestered in neurofibrillary tangles.
+seen in autopsy. For example, tangles are usually first 
+evident in neurons of the entorhinal cortex and hip­
+pocampus, the likely site of early memory disturbance, 
+before plaques appear in this area (see Figure 64–16).
+For many years, controversy raged between those 
+who believe that Aβ is the main causal agent of AD and 
+those who believe that tau-rich tangles play a major 
+role. These partisans have been called “Baptists” and 
+“Tauists,” respectively. Baptists pointed to the fact 
+that during the development of AD pathology, which 
+begins about 15 years before symptom onset, accumu­
+lation of neocortical Aβ precedes the development of 
+neocortical tau pathology. More recent evidence sug­
+gests, however, that Aβ accumulation appears to some­
+how drive tau aggregation and spreading in the brain. 
+Thus, Aβ aggregation probably instigates the disease 
+and tau aggregation and spreading likely contribute in 
+a major way to neurodegeneration. For example, trans­
+genic mice that express both mutant APP and mutant 
+tau develop much worse tau pathology.
+There appears to be interplay between plaques and 
+tangles. Injection of Aβ42 into specific brain regions 
+of transgenic mice that express a mutant tau protein 
+increases the number of tangles in nearby neurons. 
+Further, a manipulation that reduces the number and 
+size of plaques leads to a decrease in levels of hyper­
+phosphorylated tau. Importantly, recent experiments 
+suggest that Aβ deposition in some way promotes 
+spreading of tau aggregates from one brain region to 
+another, possibly transsynaptically in a prion-like fash­
+ion. The details of this process remain to be worked out 
+and are likely to be extremely important.
+There is now abundant evidence from cell culture 
+and studies in animal models that several proteins that 
+aggregate in neurodegenerative diseases, including tau 
+and synuclein, can spread from cell to cell in a prion-like 
+manner. This is particularly important as a potential dis­
+ease mechanism. For example, if the cell-to-cell spread­
+ing of misfolded proteins occurs in the extracellular 
+space, this process might be interrupted with antibodies 
+directed against the appropriate disease-associated pro­
+tein. In fact, this now serves as the basis of several clini­
+cal trials in humans targeting tau and synuclein.
+Risk Factors for Alzheimer Disease 
+Have Been Identified
+Very few individuals develop AD because they bear 
+autosomal dominant mutant alleles of the APP or pre­
+senilin genes, and these are generally of the early-onset 
+variety. Hardly any cases of late-onset AD are due to 
+mutations in APP or presenilin genes. Can we, then, 
+predict AD in such individuals?
+B  Alzheimer neuron
+A  Healthy neuron
+Microtubule
+Defective 
+microtubule
+Paired helical
+ﬁlaments 
+Microtubule
+Tau protein
+Abnormal tau with
+excess phosphate groups 
+Neuroﬁbrillary 
+tangle

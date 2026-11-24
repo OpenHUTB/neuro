@@ -1,0 +1,105 @@
+Chapter 28 / Auditory Processing by the Central Nervous System    669
+This modular organization of bandwidth selectivity 
+may allow redundant processing of incoming signals 
+through neuronal filters of varying bandwidths as well 
+as center frequencies, which could be useful for the 
+analysis of spectrally complex sounds such as species-
+specific vocalizations, including speech.
+Several other parameters are represented in A1. 
+These include neuronal response latency, loudness, 
+modulation of loudness, and the rate and direction of 
+frequency modulation. Although it remains to be seen 
+how these various maps intersect, this array of param­
+eters clearly endows each neuron and each location 
+in A1 with the ability to represent many independent 
+variables of sound and thus allows for a great diversity 
+of neuronal selectivity.
+As is true for visual and somatosensory areas of 
+the cortex, sensory representation in A1 can change 
+in response to alterations in input pathways. After 
+peripheral hearing loss, tonotopic mapping in A1 can 
+be altered so that neurons that were previously respon­
+sive to sounds within the lost range of hearing will 
+begin to respond to adjacent frequencies. The work of 
+Michael Merzenich and others has shown that behav­
+ioral training of adult animals can also result in large-
+scale reorganization of the auditory cortex, so that the 
+most behaviorally relevant frequencies—those spe­
+cifically associated with attention or reinforcement—
+come to be overrepresented.
+The auditory areas of young animals are particu­
+larly plastic. In rodents, the frequency organization 
+of A1 emerges gradually during development from 
+an early, crude frequency map. Raising animals in 
+acoustic environments in which they are exposed to 
+repeated tone pulses of a particular frequency results 
+in a persistent expansion of cortical areas devoted 
+to that frequency, accompanied by a general dete­
+rioration and broadening of the tonotopic map. This 
+result not only suggests that the development of A1 
+is experience-dependent but also raises the possibil­
+ity that early exposure to abnormal sound environ­
+ments can create long-term disruptions of high-level 
+sensory processing. A greater understanding of how 
+this happens and whether it is also true for human 
+fetuses and infants may provide insights into the 
+origin and remediation of disorders in which central 
+auditory processing is impaired, such as many forms 
+of dyslexia. Moreover, the ability to induce plasticity 
+in the auditory cortex of adults by engaging attention 
+or reward raises new hopes for brain repair even in 
+adulthood.
+The primary auditory area of mammals is sur­
+rounded by multiple distinct regions, some of 
+which are tonotopic. Adjacent tonotopic fields have 
+mirror-image tonotopy: The direction of tonotopy 
+reverses at the boundary between fields. In monkeys, 
+as many as 7 to 10 secondary (belt) areas surround 
+the three or four primary or primary-like (core) areas 
+(see Figure 28–11). The secondary areas receive input 
+from the core areas of the auditory cortex and, in some 
+cases, from thalamic nuclei. Electrophysiological and 
+imaging studies have confirmed that A1 in humans 
+lies on Heschl’s gyrus, in the temporal lobe, medial 
+to the Sylvian fissure. In addition, recent fMRI stud­
+ies have revealed that in humans, just as in monkeys, 
+pure tones activate primarily core areas, whereas the 
+neurons of belt areas prefer complex sounds such as 
+narrowband noise bursts.
+A Second Sound-Localization Pathway From the 
+Inferior Colliculus Involves the Cerebral Cortex in 
+Gaze Control
+Many neurons in the auditory cortex have broad spa­
+tial tuning, but neurons with narrow spatial tuning are 
+also found when studied in awake animals. In mon­
+keys, auditory cortex neurons are tuned to both frontal 
+space and rear space (outside the coverage of vision), 
+as well as the space above and below the horizontal 
+plane. In contrast to the auditory midbrain, however, 
+there is yet no evidence for a spatially organized map 
+of sound in any of the cortical areas sensitive to sound 
+location.
+The sound-localization pathways in the cortex 
+originate in the central nucleus of the inferior collic­
+ulus and ascend through the auditory thalamus and 
+the primary and secondary cortical areas, eventually 
+reaching the frontal eye fields involved in gaze con­
+trol. Eye or head movements can be elicited by stimu­
+lating the frontal eye fields, which connect directly to 
+brain stem tegmentum premotor nuclei that mediate 
+gaze changes as well as to the superior colliculus. But 
+why should there be this second sound-localization 
+pathway connected to gaze control circuitry when the 
+midbrain pathway from location-sensitive neurons in 
+the inferior colliculus to the superior colliculus to gaze 
+control circuitry directly controls orientation move­
+ments of the head, eyes, and ears?
+Behavioral experiments shed light on this ques­
+tion. Although lesions of A1 can result in profound 
+sound-localization deficits, no deficiency is seen when 
+the task is simply to indicate the side of the sound 
+source by pushing a lever. The deficit becomes appar­
+ent only when the animal must approach the location 
+of a brief sound source; that is, when the task is the 
+more complex one of forming an image of the source, 
+remembering it, and moving toward it.

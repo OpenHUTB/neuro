@@ -1,0 +1,98 @@
+1228    Part VII / Development and the Emergence of Behavior
+Figure 49–16  (Right) Reorganization of sensory maps in the 
+optic tectum of owls after systematic displacement of the 
+retinal image.  The retinal image in adolescent owls can be 
+displaced by prism goggles, which shift images from 5° to 30°. 
+(Adapted, with permission, from Knudsen 2002. Copyright © 
+2002 Springer Nature.)
+A. Before application of the prisms, the visual and auditory neu­
+ral maps coincide.
+B. The prism goggles displace the retinal image by 23°. Conse­
+quently, the neural and auditory maps are out of alignment.
+C. The two brain maps are once again congruent 42 days after 
+prism application because the auditory map has shifted to realign 
+with the visual map.
+D. Soon after the prisms are removed, the visual map reverts to 
+its original position, but the auditory map remains in its shifted 
+position.
+with receptive fields centered on a particular location 
+are also tuned to ITDs that correspond to sounds emit­
+ted from that same point in space. The registration is 
+imprecise at early stages but becomes progressively 
+more precise during early adolescence as a conse­
+quence of the animal’s experience.
+Crucial insight into how this registration occurs 
+came from experiments in which prisms were mounted 
+over the eyes of young owls. The prisms shifted the 
+retinal image horizontally so that the visual map in 
+the tectum reflected a world systematically displaced 
+from its “actual” orientation. This change abruptly 
+disrupted the correspondence between visual and 
+auditory receptive fields. Over the next several weeks, 
+however, the ITD to which tectal neurons responded 
+optimally, ie, their auditory receptive field, changed 
+until the visual and auditory maps came back into reg­
+ister (Figure 49–16). Thus, the visual map instructs the 
+auditory map.
+Further experiments showed that this reorganiza­
+tion resulted from rewiring of connections between 
+two deeper auditory nuclei (Figure 49–17). When 
+prism goggles were placed on young owls, changes 
+in ITD tuning were fully adaptive in that the animals 
+compensated completely for the effects of the prisms. 
+In contrast, goggles placed on mature owls (older than 
+7 months of age) had little effect. Thus, reorganization 
+of this auditory projection occurs optimally during a 
+critical juvenile period.
+Different Functions and Brain Regions Have 
+Different Critical Periods of Development
+Not all brain circuits are stabilized at the same time. 
+Even within the visual cortex, the critical periods for 
+organization of inputs differ among layers in both mice 
+10
+–10
++10
+10
+30
+L
+R
+10
+–10
++10
+10
+30
+L
+R
+Auditory stimuli
+Visual stimuli 
+mutations
+Head orientation 
+in response to:
+–5
+10
+–10
++10
+10
+20
+30
+L
+R
+10
+–5
++5
+10
+30
+L
+R
+A  Before prisms
+B  Soon after visual 
+ 
+ﬁeld is displaced 
+ 
+23° rightward 
+C  42 days after 
+ 
+displacement 
+D  Soon after removal
+ 
+of prisms 

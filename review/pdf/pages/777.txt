@@ -1,0 +1,90 @@
+732    Part V / Movement
+Figure 30–13  Learning new coordination patterns in 
+walking.
+A. A subject walks on a split-belt treadmill. When the two belts 
+move at the same speed, subjects have a symmetric gait pat­
+tern with equal step lengths.
+B. In an adaptation study, the speeds of the belts are initially 
+the same, then become split so that the right belt moves faster 
+than the left, and then finally return to the same speed (top). 
+Step length symmetry is initially lost when the belts move at 
+different speeds, causing the subject to limp. Over time, the 
+symmetry is restored and the limping is abolished. When the 
+belts are once again moving at the same speed, an aftereffect 
+is seen (middle).
+  Maurice Smith and colleagues have shown that this type 
+of adaptation is composed of multiple underlying processes 
+that adapt on different timescales (bottom). The change in the 
+step length symmetry is composed of two processes: a fast 
+process (light green line) that adapts quickly but also rapidly 
+forgets what has been learned, and a slow process (dark green 
+line) that learns more slowly but has better retention. These 
+processes both adapt to learn from the error, and the sum of 
+these processes is the final adaptation (blue line). This dual-
+rate learning system gives rise to the typical double exponential 
+learning curves seen in many forms of adaptation in which 
+adaptation is initially fast but tends to slow down as learning 
+proceeds. (Adapted, with permission, from Roemmich, Long, 
+and Bastian 2016.)
+0
+0
+A
+B
+Step length
+asymmetry
+Symmetry
+change
+Baseline
+Adaptation
+Deadaptation
+Belt speed
+Fast belt
+Fast belt
+Step length
+Slow belt
+Slow belt
+200 steps
+that shift visual space, for example, they initially miss 
+when reaching to targets but soon learn to reach cor­
+rectly. After repeated trials, the mere feel of the glasses, 
+without the prisms in place, is sufficient to evoke the 
+adaptive behavior appropriate for the prisms.
+In general, we can quantify performance with 
+two measurements, accuracy and precision. Accuracy 
+is a measure of systematic errors or biases, for exam­
+ple, on average how far a series of thrown darts are 
+away from the target. In contrast, precision is a meas­
+ure of random errors, or statistical variability, in our 
+actions. Both accuracy and precision contribute to 
+performance. In general, accuracy can be improved 
+by adapting or calibrating motor commands so as to 
+reduce systematic errors. Although there is always 
+some variability in movement arising from irreducible 
+sensory and motor noise, the variability, as we have 
+seen, can be reduced through planning so as to have 
+minimal impact on task success. Most motor learning 
+tends to become automatic (ie, implicit) with time, but 
+early learning of some tasks can be aided by explicit 
+learning (ie, strategy), such as a verbal instruction on 
+how best to approach the task.
+Not all sensory modalities are equally important 
+in learning all motor tasks. In learning dynamic tasks, 
+proprioception and tactile input are more important 
+than vision. We normally learn dynamic tasks equally 
+well with or without vision. However, individuals 
+who have lost proprioception and tactile input have 
+particular difficulty controlling the dynamic proper­
+ties of their limbs or learning new dynamic tasks with­
+out vision (Box 30–3).
+Skill Learning Relies on Multiple Processes 
+for Success
+In contrast to error-based learning in which the sensori­
+motor system adapts to a perturbation to return to pre-
+perturbation performance, learning skills such as tying 
+one’s shoelaces, juggling, typing, or playing the piano 
+instead involves improving performance in the absence 
+of a perturbation. Such learning tends to improve the 
+speed–accuracy trade-off. Initially, we may be able to hit 
+the correct keys on a keyboard when paced 1 second apart, 
+but with practice, the same accuracy can be achieved at 
+an increasingly quickening pace.

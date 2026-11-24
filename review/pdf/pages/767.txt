@@ -1,0 +1,70 @@
+722    Part V / Movement
+the command leads to a state estimate that the eye 
+has moved, but with a fixed retinal input (due to the 
+paralysis), the only consistent interpretation is that the 
+world has moved.
+Finally, the best estimate of state is achieved by 
+combining sensory modalities with motor commands. 
+The drawbacks of using only sensory feedback or only 
+motor prediction can be ameliorated by monitoring 
+both and using a forward model to estimate the current 
+state. A neural apparatus that does this is known as 
+an observer model. The major objectives of the observer 
+model are to compensate for sensorimotor delays and 
+Figure 30–5  An observer model.  The model is being used 
+to estimate the finger’s location during movement of the arm. 
+A previous estimate of the distribution of possible finger posi­
+tions (1, blue cloud) is updated (2, yellow cloud) using an 
+efference copy of the motor command and a forward model 
+of the dynamics. The updated distribution of finger positions 
+is larger than that of the previous estimate. The model then 
+uses a forward sensory model to predict the sensory feedback 
+that would occur for these new finger positions, and the error 
+between the predicted and actual sensory feedback is used to 
+correct the estimate of current finger position. This correction 
+changes the sensory error into state errors and also deter­
+mines the relative reliance on the efference copy and sensory 
+feedback.
+   The final estimate of current finger position (3, purple 
+cloud) has less uncertainty. This estimate will become the 
+new previous estimate for subsequent movement as this 
+sequence is repeated many times. Delays in sensory feed­
+back that must be compensated have been omitted from the 
+diagram for clarity.
+Forward
+dynamic
+model
+Forward
+sensory
+model
+Gain
+Predicted
+sensory
+feedback
+Sensory-based
+correction
+Motor command
+efference copy
+Cloud of
+uncertainty
+Sensory
+feedback
+2  Predicted current state
+3  Final state estimate
+1  Previous state estimate
++
++
++
+–
+to reduce uncertainty in the estimate of current state 
+arising from noise in both the sensory and motor sig­
+nals (Figure 30–5). Such a model has been supported by 
+empirical studies of how the nervous system estimates 
+hand position, posture, and head orientation. We will 
+see how such models are used to decode neural signals 
+in brain–machine interfaces (Chapter 39).
+State estimation is not a passive process. Skilled 
+performance requires the effective and efficient gather­
+ing and processing of sensory information relevant to 
+an action. The quality of sensory information depends 
+on our actions because what we see, hear, and touch is 

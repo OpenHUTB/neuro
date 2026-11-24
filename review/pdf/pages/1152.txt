@@ -1,0 +1,65 @@
+45
+Patterning the Nervous System
+Inductive Signals and Transcription Factor Gradients 
+Establish Regional Differentiation
+Afferent Inputs Also Contribute to Regionalization
+Highlights
+A
+ vast array of neurons and glial cells is 
+produced during development of the verte­
+brate nervous system. Different types of neu­
+rons develop in discrete anatomical positions, acquire 
+varied morphological forms, and establish connec­
+tions with specific populations of target cells. Their 
+diversity is far greater than that of cells in any other 
+organ of the body. The retina, for example, has dozens 
+of types of interneurons, and the spinal cord has more 
+than a hundred types of motor neurons. At present, 
+the true number of neuronal types in the mamma­
+lian central nervous system remains unknown, but it 
+is surely more than a thousand. The number of glial 
+types is even less clear; unexpected heterogeneity is 
+being discovered in what was thought, until recently, 
+to be rather homogeneous classes of astrocytes and 
+oligodendrocytes.
+The diversity of neuronal types underlies the 
+impressive computational properties of the mamma­
+lian nervous system. Yet, as we describe in this chapter 
+and those that follow, the developmental principles 
+that drive the differentiation of the nervous system are 
+begged and borrowed from those used to direct the 
+development in other tissues. In one sense, the devel­
+opment of the nervous system merely represents an 
+elaborate example of the basic challenge that pervades 
+The Neural Tube Arises From the Ectoderm
+Secreted Signals Promote Neural Cell Fate
+Development of the Neural Plate Is Induced by Signals 
+From the Organizer Region
+Neural Induction Is Mediated by Peptide Growth Factors 
+and Their Inhibitors
+Rostrocaudal Patterning of the Neural Tube Involves 
+Signaling Gradients and Secondary Organizing Centers
+The Neural Tube Becomes Regionalized Early 
+in Development
+Signals From the Mesoderm and Endoderm Define the 
+Rostrocaudal Pattern of the Neural Plate
+Signals From Organizing Centers Within the Neural Tube 
+Pattern the Forebrain, Midbrain, and Hindbrain
+Repressive Interactions Divide the Hindbrain 
+Into Segments
+Dorsoventral Patterning of the Neural Tube Involves Similar 
+Mechanisms at Different Rostrocaudal Levels
+The Ventral Neural Tube Is Patterned by Sonic Hedgehog 
+Protein Secreted from the Notochord and Floor Plate
+The Dorsal Neural Tube Is Patterned by Bone 
+Morphogenetic Proteins
+Dorsoventral Patterning Mechanisms Are Conserved 
+Along the Rostrocaudal Extent of the Neural Tube
+Local Signals Determine Functional Subclasses 
+of Neurons
+Rostrocaudal Position Is a Major Determinant of Motor 
+Neuron Subtype
+Local Signals and Transcriptional Circuits Further 
+Diversify Motor Neuron Subtypes
+The Developing Forebrain Is Patterned by Intrinsic and 
+Extrinsic Influences

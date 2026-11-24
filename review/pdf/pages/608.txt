@@ -1,0 +1,89 @@
+Chapter 23 / Intermediate-Level Visual Processing and Visual Primitives     563
+substrate for the association field includes a network 
+of long-range horizontal connections formed by the 
+axons of cortical pyramidal cells, which extend for 
+long distances parallel to the cortical surface.
+5.	 Different visual cortical areas contribute to 
+the various global properties, and interactions 
+between areas, including top-down influences, 
+are required for their development. Though there 
+has been considerable emphasis on selectivity for 
+increasing stimulus complexity as one ascends a 
+hierarchy of cortical areas through feedforward 
+connections extending from the primary visual 
+cortex to areas in the temporal (ventral pathway) 
+and parietal (dorsal pathway) cortex, feedback 
+connections are of equal importance.
+6.	 Future studies will elucidate the relative contri­
+butions of intrinsic, feedforward, and feedback 
+cortical connections, and the interactions between 
+them, in cortical processing. Evidence is emerging 
+that rather than having fixed functions, neurons 
+are adaptive processors, taking on different func­
+tional roles under different behavioral contexts. 
+Neurons may mediate this functional diversity by 
+input selection, expressing task-relevant inputs 
+and suppressing task-irrelevant inputs. When 
+operating abnormally, these functional and con­
+nectivity dynamics may account for perceptual 
+and behavioral phenomena associated with disor­
+ders such as autism and schizophrenia.
+ Charles D. Gilbert 
+Selected Reading
+Albright TD, Stoner GR. 2002. Contextual influences on visual 
+processing. Annu Rev Neurosci 25:339–379.
+Gilbert CD, Sigman M. 2007. Brain states: top-down influ­
+ences in sensory processing. Neuron 54:677–696.
+Gilbert CD, Sigman M, Crist R. 2001. The neural basis of 
+perceptual learning. Neuron 31:681–697.
+Li W, Piech V, Gilbert CD. 2004. Perceptual learning and top-
+down influences in primary visual cortex. Nat Neurosci 
+7:651–657.
+Li W, Piech V, Gilbert CD. 2006. Contour saliency in primary 
+visual cortex. Neuron 50:951–962.
+Priebe NJ, Ferster D. 2008. Inhibition, spike threshold, and 
+stimulus selectivity in primary visual cortex. Neuron 
+57:482–497.
+References
+Adelson EH. 1993. Perceptual organization and the judg­
+ment of brightness. Science 262:2042–2044.
+Bakin JS, Nakayama K, Gilbert CD. 2000. Visual responses 
+in monkey areas V1 and V2 to three-dimensional surface 
+configurations. J Neurosci 20:8188–8198.
+Crist RE, Li W, Gilbert CD. 2001. Learning to see: experi­
+ence and attention in primary visual cortex. Nat Neurosci 
+4:519–525.
+Cumming BG, DeAngelis GC. 2001. The physiology of stere­
+opsis. Annu Rev Neurosci 24:203–238.
+Ferster D, Miller KD. 2000. Neural mechanisms of orienta­
+tion selectivity in the visual cortex. Annu Rev Neurosci 
+23:441–471.
+He ZJ, Nakayama K. 1994. Apparent motion determined by 
+surface layout not by disparity or three-dimensional dis­
+tance. Nature 367:173–175.
+Hubel DH, Wiesel TN. 1968. Receptive fields and func­
+tional architecture of monkey striate cortex. J Physiol 
+195:215–243.
+Li W, Gilbert CD. 2002. Global contour saliency and local 
+colinear interations. J Neurophysiol 88:2846–2856.
+Li W, Piech V, Gilbert CD. 2008. Learning to link visual 
+contours. Neuron 57:442–451.
+Movshon JA, Adelson EH, Gizzi MS, Newsome WT. 1985. 
+The analysis of moving visual patterns. In: C Chagas, R 
+Gattass, CG Gross (eds). Study Group on Pattern Recognition 
+Mechanisms, pp. 67–86. Vatican City: Pontifica Academia 
+Scientiarum.
+Nakayama K. 1996. Binocular visual surface perception. Proc 
+Natl Acad Sci U S A 93:634–639.
+Nakayama K, Joseph JS. 2000. Attention, pattern recognition 
+and popout in visual search. In: R Parasuraman (ed). The 
+Attentive Brain. Cambridge, MA: MIT Press.
+Poggio GE. 1995. Mechanisms of stereopsis in monkey visual 
+cortex. Cereb Cortex 5:193–204.
+Purves D, Lotto RB, Nundy S. 2002. Why we see what we do. 
+Am Sci 90:236–243.
+Wang Q, Cavanagh P, Green M. 1994. Familiarity and pop-out 
+in visual search. Percept Psychophys 56:495–500.
+Zhou H, Friedman HS, von der Heydt R. 2000. Coding of 
+border ownership in monkey visual cortex. J Neurosci 
+20:6594–6611.

@@ -1,0 +1,29 @@
+{"schema_version":"1.0","unit_id":"ch05_s002_ss001","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":251,"line_end":251,"original":"腹侧流视觉区域","replacement":"腹侧视觉通路区域","category":"术语统一","severity":"minor","rationale":"pathway/stream 在 chap0/preface.tex 中英对照表统一译作“通路”（what/who pathway/stream→内容通路、where/how pathway/stream→空间通路），本小节同段也多次用“通路”（line 251“灵长类视觉系统通路”、line 276“目标识别通路”），唯此处按英文直译作“腹侧流”，属同一概念两种译名。改为“腹侧视觉通路区域”与全书 4 处“腹侧视觉通路”用法一致，且不改变原句指代（腹侧通路中的 V1、V2、V4）。","confidence":0.6,"basis":"chap0/preface.tex:7811、7817（pathway/stream && 通路）；chap05.tex:276“目标识别通路”；全书“腹侧视觉通路”4 处"},
+  {"id":"g002","line_start":274,"line_end":274,"original":"物体识别任务","replacement":"目标识别任务","category":"术语统一","severity":"minor","rationale":"object recognition 在本小节内出现两种译名：标题（line 238）与 line 276“目标识别通路”作“目标识别”，唯 line 274 作“物体识别”。CHANGELOG 已定“对象识别→目标识别”，此处“物体识别”为同一英文概念的另一变体，宜与标题统一为“目标识别任务”。","confidence":0.6,"basis":"style_rules.md 第三节 CHANGELOG“对象识别→目标识别”；chap05.tex:238、276；chap05.tex:241“复杂物体”指物理对象，不属此条"},
+  {"id":"g003","line_start":264,"line_end":264,"original":"视野映射","replacement":"视网膜映射","category":"术语统一","severity":"minor","rationale":"本句定义的正是 retinotopic map（感受野排列与视网膜像的拓扑对应），chap0/preface.tex 中英对照表登记为“视网膜映射”，全书该译法 30 处；而“视野映射”8 处多用于 visual field map 的图注（chap21/35/56），概念不同。按 style_rules“名词译法以对照表为准”统一为“视网膜映射”。","confidence":0.55,"basis":"chap0/preface.tex:6085“retinotopic map && 视网膜映射”；全书“视网膜映射”30 处、“视野映射”8 处（多为 visual field map 图注）"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"前馈表示","en":"feed-forward representations","source":"pdf","line_start":238},
+  {"kind":"concept","zh":"层次结构","en":"hierarchy","source":"pdf","line_start":238},
+  {"kind":"concept","zh":"目标识别","en":"object recognition","source":"pdf","line_start":238},
+  {"kind":"concept","zh":"视网膜神经节细胞","en":"retinal ganglion cell (RGC)","source":"glossary","line_start":251},
+  {"kind":"concept","zh":"外侧膝状体核","en":"lateral geniculate nucleus (LGN)","source":"glossary","line_start":251},
+  {"kind":"concept","zh":"初级/二级/四级视觉皮层","en":"V1 / V2 / V4","source":"glossary","line_start":251},
+  {"kind":"concept","zh":"下颞皮层","en":"inferotemporal cortex","source":"glossary","line_start":251},
+  {"kind":"concept","zh":"腹侧流（建议：腹侧视觉通路）","en":"ventral stream","source":"inferred","line_start":251},
+  {"kind":"concept","zh":"感受野","en":"receptive field (RF)","source":"glossary","line_start":261},
+  {"kind":"concept","zh":"视野映射（建议：视网膜映射）","en":"retinotopic map","source":"glossary","line_start":264},
+  {"kind":"concept","zh":"选择性","en":"selectivity","source":"inferred","line_start":252},
+  {"kind":"concept","zh":"机器学习网络","en":"machine learning network","source":"inferred","line_start":249},
+  {"kind":"concept","zh":"视图相关因素","en":"view-related factors","source":"inferred","line_start":273},
+  {"kind":"style","zh":"专有名词用 \\textit{} 包裹（脑区、细胞类型）","en":"italicized proper terms","source":"glossary","line_start":251},
+  {"kind":"style","zh":"图引用体例“如图~\\ref{fig:5_4}~所示”","en":"figure cross-reference style","source":"inferred","line_start":240}
+ ],
+ "conflicts":[
+  {"en":"ventral stream","variants":["腹侧流","腹侧通路","腹侧视觉通路"],"proposed_canonical":"腹侧视觉通路","basis":"preface 对照表 pathway/stream→通路；本小节 line 276 及全书“腹侧通路/腹侧视觉通路”为主流；但 chap17 通篇用“腹侧流”（5 处），属全书层面待批量统一，本单元先就 line 251 就地修正"},
+  {"en":"object recognition","variants":["目标识别","物体识别","对象识别"],"proposed_canonical":"目标识别","basis":"CHANGELOG 已定“对象识别→目标识别”，本小节标题与 line 276 均用“目标识别”；chap17/21/23 仍有“物体识别”约 20 处，需后续全书同步"},
+  {"en":"retinotopic map","variants":["视网膜映射","视野映射"],"proposed_canonical":"视网膜映射","basis":"chap0/preface.tex:6085 登记为“视网膜映射”，全书 30 处；但“视野映射”在 chap21/35/56 的图注中指 visual field map，语义不同，不宜一律替换"}
+ ],
+ "notes":"1) 英文摘录 ch05_en_excerpt.txt 仅含目录标题（:44–45“Visual Processing and Object Recognition Depend on a Hierarchy of Feed-Forward Representations”），无正文，故多数英文原文标 inferred，未臆造。2) 未统一“机器学习网络”（3 处）与“人工神经网络”（line 243）、“人工机器视觉网络”（line 273）：三者可能分别对应 machine learning network 与 artificial machine-vision network，英文无法核实，故不合并。3) line 270“角度姿势”疑为 angle/pose 的合译（或漏“或”），属语法/搭配问题，留给语法 agent。4) line 254“堆叠子层”表达生硬，同属语法问题。5) 图注 line 251–252 中“初级视觉皮层/二级视觉皮层/四级视觉皮层”“下颞皮层”“外侧膝状体核”与对照表及 CHANGELOG（下颞）一致，无需改动。6) g003 若不被采纳，建议至少在冲突清单中登记，待全书统一时一并处理。"}

@@ -1,0 +1,48 @@
+They act by binding to receptors on the differentiating cells and gen­
+erating signals that regulate the activity of the cell-autonomous tran­
+scriptional programs. The interaction of these intrinsic and extrinsic 
+factors is critical for the proper differentiation of each nerve cell.
+A second epoch encompasses the steps by which neurons wire up: 
+the migration of their somata to appropriate places, the guidance of 
+axons to their targets, and the formation of synaptic connections. The 
+complexity of the wiring problem is staggering—axons of many neu­
+ronal types must navigate, often over long distances, and then choose 
+among a hundred or more potential synaptic partners. Nonetheless, 
+progress has been encouraging. A major factor has been the ability to 
+address the problem through the analysis of simple and genetically 
+accessible organisms such as the fruit fly Drosophila and the nematode 
+worm Caenorhabditis elegans. It turns out that many of the key mol­
+ecules that control the formation of the nervous system are conserved 
+in organisms separated by millions of years of evolution. Thus, despite 
+the great diversity of animal forms, the developmental programs that 
+govern body plan and neural connectivity are conserved throughout 
+phylogeny. 
+In the third epoch, the genetically determined patterns of con­
+nectivity (the hardware) are molded by activity and experience (the 
+software). Unfortunately for investigators, these steps in mammals 
+are shared to a very limited degree with invertebrates and lower 
+vertebrates. A newly hatched bird or fly is not remarkably different 
+in its behavioral repertoire from its adult self, but no one could say 
+that about a person. This is largely because our nervous system is 
+something of a rough draft at birth. The hardwired circuits that lay 
+out its basic plan are modified over a prolonged postnatal period by 
+experience, acting via neural activity. In this way, the experience of 
+each individual can leave indelible imprints on his or her nervous 
+system and the cognitive abilities of the brain can be enhanced by 
+learning. These processes act in all mammals, and neuroscientists 
+now use mice to probe the mechanisms that underlie them—but 
+they are especially prominent and prolonged in humans. It may be 
+that the prolonged period during which experience can sculpt the 
+human nervous system is the most important single factor in making 
+its capabilities unique among all species. 
+As our understanding of development increases, it is increas­
+ingly informing neurology and psychiatry. Many genes that regulate 
+the first two epochs have now been implicated as susceptibility fac­
+tors for, or even causes of, some neurodegenerative and behavioral 
+disorders. Thus, studies of neural development are beginning to pro­
+vide insights into the etiology of neurological diseases and to sug­
+gest rational strategies for restoring neural connections and function 
+after disease or traumatic injury. More recently, as we learn about the 
+cellular and molecular changes that underlie experience-dependent 
+remodeling, we can hope to understand how, for example, the plas­
+ticity that is so evident during early life can be recruited in adults to 

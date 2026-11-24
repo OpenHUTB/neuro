@@ -1,0 +1,68 @@
+1346    Part VIII / Learning, Memory, Language and Cognition
+Figure 54–4  Adding α-amino-3-hydroxy-5-methyl-4-
+isoxazolepropionic acid (AMPA) receptors to silent syn­
+apses during long-term potentiation (LTP).
+A. Intracellular recordings are obtained from a pair of hippocam­
+pal pyramidal neurons. An action potential (AP) is triggered 
+in neuron a by a depolarizing current pulse, and the resultant 
+excitatory postsynaptic current (EPSC) produced in neuron b is 
+recorded under voltage-clamp conditions.
+B. Before induction of LTP, there is no EPSC in cell b 
+(top traces) in response to an action potential in cell a (bottom 
+traces) when the membrane potential of neuron b is at its 
+resting value of −65 mV (1). However, when neuron 
+b is depolarized by the voltage clamp to +30 mV, the 
+N-methyl-d-aspartate (NMDA) receptors are activated and slow 
+EPSCs characteristic of these receptors are observed (2). LTP 
+is then induced by pairing action potentials in neuron a with 
+postsynaptic depolarization in neuron b to relieve the Mg2+ 
+block of the NMDA receptors. After this pairing, fast EPSCs 
+initiated by activation of AMPA receptors are seen in cell b (3). 
+(Reproduced, with permission, from Montgomery, Pavlidis, and 
+Madison 2001. Copyright © 2001 Cell Press.)
+C. Mechanism of the unsilencing of silent synapses. Prior to 
+LTP, the dendritic spine contacted by a presynaptic CA3 neuron 
+contains only NMDA receptors. Following induction of LTP, 
+intracellular vesicles containing AMPA receptors fuse with the 
+plasma membrane at the synapse, adding AMPA receptors to 
+the membrane.
+1  Before LTP (–65 mV)
+2  Before LTP (+30 mV)
+3  After LTP (–65 mV)
+Stimulate AP in cell a
+Record EPSC in cell b
+20 pA
+20 mV
+10 ms
+20 pA
+20 mV
+10 ms
+NMDA 
+receptor
+AMPA 
+receptor
+Pairing
+Silent synapse
+Unsilenced synapse
+Before LTP
+After LTP
+A
+C
+B
+NMDA receptor EPSC
+AMPA receptor EPSC
+20 pA
+30 mV
+10 ms
+a
+b
+negative resting potential, and these EPSPs are medi­
+ated by AMPA receptors. The simplest interpretation of 
+this result is that LTP somehow recruits new functional 
+AMPA receptors to the silent synapse membrane, a 
+process Roberto Malinow refers to as “AMPAfication.”
+How does the induction of LTP increase the 
+response of AMPA receptors? The strong synaptic 
+stimulation used to induce LTP triggers glutamate 
+release at both silent and nonsilent synapses on the 
+same postsynaptic neuron. This leads to the opening 

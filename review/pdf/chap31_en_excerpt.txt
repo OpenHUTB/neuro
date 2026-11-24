@@ -1,0 +1,234 @@
+31
+The Motor Unit and Muscle Action
+activate the muscles that provide the forces needed to 
+move in a particular way. This is not a simple task. Not 
+only must the nervous system decide which muscles to 
+activate, how much to activate them, and the sequence 
+in which they must be activated in order to move one 
+part of the body, but it must also control the influence 
+of the resultant muscle forces on other body parts and 
+maintain the required posture.
+This chapter examines how the nervous system 
+controls muscle force and how the force exerted by a 
+limb depends on muscle structure. We also describe 
+how muscle activation changes to perform different 
+types of movement.
+The Motor Unit Is the Elementary Unit of 
+Motor Control
+A Motor Unit Consists of a Motor Neuron and 
+Multiple Muscle Fibers
+The nervous system controls muscle force with signals 
+sent from motor neurons in the spinal cord or brain 
+stem to the muscle fibers. A motor neuron and the 
+muscle fibers it innervates are known as a motor unit, 
+the basic functional unit by which the nervous system 
+controls movement, a concept proposed by Charles 
+Sherrington in 1925.
+A typical muscle is controlled by a few hun­
+dred motor neurons whose cell bodies are clustered 
+in a motor nucleus in the spinal cord or brain stem. 
+The axon of each motor neuron exits the spinal cord 
+through the ventral root or through a cranial nerve in 
+the brain stem and runs in a peripheral nerve to the 
+The Motor Unit Is the Elementary Unit of Motor Control
+A Motor Unit Consists of a Motor Neuron and Multiple 
+Muscle Fibers
+The Properties of Motor Units Vary
+Physical Activity Can Alter Motor Unit Properties
+Muscle Force Is Controlled by the Recruitment and 
+Discharge Rate of Motor Units
+The Input–Output Properties of Motor Neurons Are 
+Modified by Input From the Brain Stem
+Muscle Force Depends on the Structure of Muscle
+The Sarcomere Is the Basic Organizational Unit of 
+Contractile Proteins
+Noncontractile Elements Provide Essential 
+Structural Support
+Contractile Force Depends on Muscle Fiber Activation, 
+Length, and Velocity
+Muscle Torque Depends on Musculoskeletal Geometry
+Different Movements Require Different Activation Strategies
+Contraction Velocity Can Vary in Magnitude 
+and Direction
+Movements Involve the Coordination of Many Muscles
+Muscle Work Depends on the Pattern of Activation
+Highlights
+A
+ny action—ascending a flight of stairs, typing 
+on a keyboard, even holding a pose—requires
+ coordinating the movement of body parts. This 
+is accomplished by the interaction of the nervous sys­
+tem with muscle. The role of the nervous system is to 
+
+738    Part V / Movement
+Figure 31–1  A typical muscle consists of many thousands 
+of muscle fibers working in parallel and organized into a 
+smaller number of motor units. A motor unit comprises a 
+motor neuron and the muscle fibers it innervates, illustrated 
+here by motor neuron A1. The motor neurons innervating one 
+muscle are usually clustered into an elongated motor nucleus 
+that may extend over one to four segments within the ventral 
+spinal cord. The axons from a motor nucleus exit the spinal 
+cord in several ventral roots and peripheral nerves but are 
+collected into one nerve bundle near the target muscle. In 
+the figure, motor nucleus A includes all those motor neurons 
+innervating muscle A; likewise, motor nucleus B includes all 
+the motor neurons that innervate muscle B. The extensively 
+branched dendrites of each motor neuron (not shown in the 
+figure) tend to intermingle with those of motor neurons from 
+other nuclei.
+muscle. When the axon reaches the muscle, it branches 
+and innervates from a few to several thousand muscle 
+fibers (Figure 31–1).
+Once synaptic input depolarizes the membrane 
+potential of a motor neuron above threshold, the neu­
+ron generates an action potential that is propagated 
+along the axon to its terminals in the muscle. The 
+action potential releases acetylcholine at the neuro­
+muscular synapse, triggering an action potential at the 
+sarcolemma of the muscle fiber (Chapter 12). A mus­
+cle fiber has electrical properties similar to those of a 
+large-diameter, unmyelinated axon, and thus, action 
+Ventral root
+Motor
+nucleus B
+Motor
+neuron A1
+Motor
+nucleus A
+Muscle A
+Muscle B
+Muscle
+ﬁbers
+Aponeurosis
+Tendon
+potentials propagate along the sarcolemma, although 
+more slowly due to the higher capacitance of the fiber 
+resulting from the transverse tubules (see Figure 31–9). 
+Because the action potentials in all the muscle fibers 
+of a motor unit occur at approximately the same time, 
+they contribute to extracellular currents that sum to 
+generate a field potential near the active muscle fibers.
+Most muscle contractions involve the activation of 
+many motor units, whose currents sum to produce sig­
+nals (compound action potentials) that can be detected by 
+electromyography. The electromyogram (EMG) is typi­
+cally large and can be easily recorded with electrodes 
+
+Chapter 31 / The Motor Unit and Muscle Action    739
+Table 31–1  Innervation Numbers in Human Skeletal Muscles
+Muscle
+Alpha 
+motor 
+axons
+Muscle 
+fibers
+Average 
+innervation 
+number
+Biceps brachii
+774
+580,000
+750
+Brachioradialis
+333
+129,200
+410
+Cricothyroid
+112
+18,550
+155
+Gastrocnemius (medial)
+579
+1,042,000
+1,800
+Interossei dorsales (1)
+119
+40,500
+340
+Lumbricales (1)
+96
+10,269
+107
+Masseter
+1,452
+929,000
+640
+Opponens pollicis
+133
+79,000
+595
+Platysma
+1,096
+27,100
+25
+Posterior cricoarytenoid
+140
+16,200
+116
+Rectus lateralis
+4,150
+22,000
+5
+Temporalis
+1,331
+1,247,000
+936
+Tensor tympani
+146
+1,100
+8
+Tibialis anterior
+445
+272,850
+613
+Transverse arytenoid
+139
+34,470
+247
+Source: Adapted, with permission, from Enoka 2015. © Human 
+Kinetics, Inc.
+placed on the skin over the muscle. The timing and 
+amplitude of EMG activity, therefore, reflect the acti­
+vation of muscle fibers by the motor neurons. EMG 
+signals are useful for studying the neural control of 
+movement and for diagnosing pathology (Chapter 57).
+Each fiber in most mature vertebrate muscles is 
+innervated by a single motor neuron. The number of 
+muscle fibers innervated by one motor neuron, the 
+innervation number, varies across muscles. In human 
+skeletal muscles, the innervation number ranges from 
+average values of 5 for an eye muscle to 1,800 for a 
+leg muscle (Table 31–1). Because innervation number 
+denotes the number of muscle fibers within a motor 
+unit, differences in innervation number determine the 
+differences in increments in force produced by activa­
+tion of different motor units in the same muscle. Thus, 
+the innervation number also indicates the fineness of 
+control of the muscle at low forces; the smaller the 
+innervation number, the finer the control achieved by 
+varying the number of activated motor units.
+The differences in innervation numbers between 
+motor units in the same muscle can be substantial. For 
+example, motor units of the first dorsal interosseous 
+muscle of the hand have innervation numbers ranging 
+from approximately 21 to 1,770. The strongest motor 
+unit in the hand’s first dorsal interosseous muscle can 
+exert approximately the same force as the average 
+motor unit in the leg’s medial gastrocnemius muscle 
+due to different ranges of innervation numbers in the 
+two muscles.
+The muscle fibers of a single motor unit are dis­
+tributed throughout the muscle and intermingle with 
+fibers innervated by other motor neurons. The muscle 
+fibers innervated by a single motor unit can be distrib­
+uted across 8% to 75% of the volume in a limb muscle, 
+with 2 to 5 muscle fibers belonging to the same motor 
+unit among 100 muscle fibers. Therefore, the muscle 
+fibers in a cross-section through the middle of an entire 
+muscle are associated with 20 to 50 different motor 
+units. This distribution and even the number of motor 
+units change with age and with some neuromuscular 
+disorders (Chapter 57). For example, muscle fibers that 
+lose their innervation after the death of a motor neuron 
+can be reinnervated by collate

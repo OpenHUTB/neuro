@@ -1,0 +1,105 @@
+Chapter 15 / Transmitter Release    347
+After fusion, the SNARE complex must be disas­
+sembled for efficient vesicle recycling to occur. Roth­
+man discovered that a cytoplasmic ATPase called NSF 
+(N-ethylmaleimide-sensitive fusion protein) binds to 
+SNARE complexes via an adaptor protein called SNAP 
+(soluble NSF-attachment protein, not related to the 
+SNARE protein SNAP-25). NSF and SNAP use the energy 
+of ATP hydrolysis to dissociate SNARE complexes, thereby 
+regenerating free SNARE (Figure 15–12A). SNAREs and 
+NSF also participate in the cycling of postsynaptic AMPA-
+type glutamate receptors in dendritic spines.
+Calcium Binding to Synaptotagmin Triggers 
+Transmitter Release
+Because fusion of synaptic vesicles with the plasma 
+membrane must occur within a fraction of a millisec­
+ond, it is thought that most proteins responsible for 
+fusion are assembled prior to Ca2+ influx. According to 
+this view, once Ca2+ enters the presynaptic terminal, it 
+binds a Ca2+ sensor on the vesicle, triggering immedi­
+ate fusion of the membranes.
+Members of a family of closely related proteins, 
+the synaptotagmins, have been identified as the major 
+Ca2+ sensors that trigger fusion of synaptic vesicles. 
+Synaptotagmins are membrane proteins with a single 
+N-terminal transmembrane region that anchors them 
+to the synaptic vesicle (Figure 15–13A,B). The cytoplas­
+mic region of each synaptotagmin protein is largely 
+composed of two domains, the C2 domains, which are 
+a common protein motif homologous to the Ca2+ and 
+phospholipid-binding C2 domain of protein kinase C. 
+The finding that the C2 domains bind not only Ca2+ but 
+also phospholipids is consistent with their importance 
+in Ca2+-dependent exocytosis. Synaptotagmin-1, -2, 
+and -9 have been identified as Ca2+ sensors for fast and 
+synchronous vesicle fusion. Each exhibits distinct Ca2+ 
+binding affinities and kinetics, endowing different syn­
+apses with distinct release properties on the basis of the 
+particular synaptotagmin isoform that is expressed. In 
+contrast, synaptotagmin-7 mediates a slower form of 
+Ca2+-triggered exocytosis that is important for synap­
+tic transmission during prolonged periods of activity 
+periods of repeated firing of action potential. All of 
+these synaptotagmins also function as Ca2+ sensors in 
+other forms of exocytosis, such as exocytosis in endo­
+crine cells and the insertion of AMPA-type glutamate 
+receptors into the postsynaptic cell membrane from 
+a pool of intracellular vesicles during NMDA-receptor-
+dependent long-term potentiation.
+Studies with mutant mice in which synaptotagmin-1 
+is deleted or in which its Ca2+ affinity is altered through 
+genetic engineering provide important evidence that 
+synaptotagmin is the physiological Ca2+ sensor. When 
+the affinity of synaptotagmin for Ca2+ is decreased 
+two-fold, the Ca2+ required for transmitter release is 
+changed by the same amount. When synaptotagmin-1 
+is deleted in mice, flies, or worms, an action potential 
+is no longer able to trigger fast synchronous release. 
+However, Ca2+ is still capable of stimulating a slower form 
+of transmitter release referred to as asynchronous release 
+(Figure 15–13A), mediated by synaptotagmin-7. Thus, 
+nearly all Ca2+-triggered neurotransmitter release 
+depends on the synaptotagmins.
+How does Ca2+ binding to synaptotagmin trigger 
+vesicle fusion? The two C2 domains bind a total of 
+five Ca2+ ions, the same minimal number of Ca2+ ions 
+required to trigger release of a quantum of transmit­
+ter (Figure 15–13B). However, as multiple synaptotag­
+mins may be engaged to trigger release, more than five 
+bound Ca2+ ions may be distributed among the multi­
+ple synaptotagmin molecules on a single vesicle.
+The binding of the Ca2+ ions to synaptotagmin 
+is thought to act as a switch, promoting the interac­
+tion of the C2 domains with phospholipids. The C2 
+domains of synaptotagmin also interact with SNARE 
+proteins and complexin. Crystal structures of synap­
+totagmin reveal a conserved primary interface with 
+the associated SNARE complex. In addition, a second 
+molecule of synaptotagmin forms a tripartite interac­
+tion with the same SNARE complex and complexin. 
+Brunger and colleagues found that both the primary 
+SNARE complex/synaptotagmin interface and the tri­
+partite SNARE complex/synaptotagmin/complexin 
+interface are essential for fast Ca2+-triggered fusion. 
+These findings have led to the hypothesis that: (1) 
+at rest, synaptotagmin of primed vesicles exists in a 
+complex with partially pre-zippered SNARE proteins 
+and complexin; (2) upon action potential–triggered 
+Ca2+ influx, Ca2+ binds to synaptotagmin. This trig­
+gers an interaction between synaptotagmin and the 
+plasma membrane that causes the complex to rotate 
+en bloc, which induces complexin to partly dissociate 
+from the SNARE complex; (3) this rotation causes a 
+dimpling of the plasma membrane, rearrangement of 
+its cytoplasm-facing lipids, and ultimately the fusion 
+of plasma and vesicle membranes (Figure 15–13C). In 
+this way, the energy of the favorable interaction of syn­
+aptotagmin, Ca2+, and the membrane can be harnessed 
+to both relieve the complexin-mediated lock on fusion 
+and promote the energetically unfavorable merging of 
+a vesicle membrane with the plasma membrane.
+The Fusion Machinery Is Embedded in a Conserved 
+Protein Scaffold at the Active Zone
+As we have seen, a defining feature of fast synaptic 
+transmission is that neurotransmitters are released by 

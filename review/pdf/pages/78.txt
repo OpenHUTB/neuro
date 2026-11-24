@@ -1,0 +1,96 @@
+Chapter 2 / Genes and Behavior    33
+Although DNA replication generally is carried out with 
+high fidelity, spontaneous errors called mutations do 
+occur. Mutations can result from damage to the purine 
+and pyrimidine bases in DNA, mistakes during the 
+DNA replication process, and recombinations that occur 
+during meiosis.
+Changes in a single DNA base (also called a point 
+mutation) within a coding region fall into five general 
+categories:
+1.	 A silent mutation changes a base but does not result 
+in an obvious change in the encoded protein.
+2.	 A missense mutation is a point mutation that results 
+in one amino acid in a protein being substituted for 
+another; increasingly these are being categorized 
+using both informatics and empirical evidence into 
+at least two subclasses: mutations that are damag­
+ing to protein function and those that may be func­
+tionally neutral.
+3.	 A nonsense mutation, where a codon (a triplet of 
+nucleotides) within the coding region specifying 
+a specific amino acid is replaced by a stop codon, 
+resulting in a shortened (truncated) protein product.
+4.	 A canonical splice site mutation changes a nucleotide 
+that specifies the exon/intron boundary.
+5.	 A frameshift mutation, in which small insertions or 
+deletions of nucleotides change the reading frame, 
+leading to the production of a truncated or abnor­
+mal protein.
+In the current literature, mutations falling into the 
+latter four categories (including damaging missense 
+mutations) are often referred to as likely gene disrupting 
+(LGD) mutations.
+The frequency of mutations greatly increases when 
+the organism is exposed to chemical mutagens or ion­
+izing radiation during experimental genetic studies. 
+Chemical mutagens tend to induce point mutations 
+involving changes in a single DNA base pair or the dele­
+tion of a few base pairs. Ionizing radiation can induce 
+large insertions, deletions, or translocations.
+In humans, point mutations occur at a low sponta­
+neous rate in oocytes and sperm, leading to mutations 
+present in the child but not in either parent, called 
+de novo mutations. Each generation, between 70 and 
+90 single base changes are introduced into the entire 
+genome (approximately 3 billion base pairs), of which 
+one, on average, will cause a missense or nonsense 
+mutation in a protein-coding gene. The number of de 
+novo point mutations is increased in the children of 
+older fathers, whereas the frequency of larger chromo­
+some abnormalities is increased in the children of older 
+mothers.
+With the sequencing of the human genome in 2001 
+and increasingly high-resolution methods to detect 
+genetic variation, it is also now clear that point muta­
+tions are not the only differences in sequence between 
+humans. Certain sequences may be missing or repeated 
+several times on a chromosome, and thus can have 
+different numbers of copies in different individuals. 
+When such variations encompass more than 1000 base 
+pairs, they are called copy number variations (CNVs). 
+Changes in more than a single base and less than 1000 
+base pairs are referred to as insertion/deletions (indels).
+The contribution of any genetic variation to a disease 
+or syndrome may be referred to as simple (or Mendelian) 
+or complex. In general, a simple or Mendelian mutation is 
+one that is sufficient to confer a phenotype without addi­
+tional genetic risks. This does not imply that everyone 
+with the mutation will show exactly the same phenotype. 
+However, there is typically a highly reliable relation­
+ship between a specific disease allele and a phenotype, 
+one that approaches a one-to-one relationship (as seen in 
+sickle cell anemia or Huntington disease).
+In contrast, a complex genetic disorder is one in 
+which genetic risk factors change the probability of a 
+disease but are not fully causal. This genetic contribution 
+may involve rare mutations, common polymorphisms, or 
+both, and is typically quite heterogeneous, with multiple 
+different genes and alleles having the capacity to increase 
+risk or play a protective role. Most complex disorders also 
+involve a contribution from the environment.
+Box 2–1  Mutation: The Origin of Genetic Diversity
+animals, such as worms, flies, mice, and humans, typi­
+cally encode thousands of transmembrane receptors, 
+many more than are present in unicellular organisms. 
+These transmembrane receptors are used in cell-to-cell 
+communication in development, in signaling between 
+neurons, and as sensors of environmental stimuli. The 
+genome of a multicellular animal also encodes 1,000 or 
+more different DNA-binding proteins that regulate the 
+expression of other genes.
+Many of the transmembrane receptors and DNA-
+binding proteins in humans are related to specific 
+orthologous genes in other vertebrates and inverte­
+brates. By enumerating the shared genetic heritage 
+of the animals, we can infer that the basic molecular 

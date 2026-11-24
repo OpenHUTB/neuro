@@ -1,0 +1,140 @@
+232    Part II / Cell and Molecular Biology of Cells of the Nervous System
+B  Delayed ﬁring
+–55 mV
+50 mV
+50 ms
+1 s
+5 nA
+0.5 nA
+20
+mV
+–75 mV
+Delay
+Vm
+Vm
+Vm
+IK,A
+IKv1
+Istim
+IKv1
+ICa
+Ih
+ICa
+ICa
+Istim
+Istim
+IK,A
+Istim
+1
+2
+1
+2
+A  Adaptation
+D  Bursting neuron
+E  Suprachiasmatic nucleus pacemaking
+    neuron
++100 nM α-Dendrotoxin
+Control
+C  Potential-dependent
+ 
+excitability
+20
+mV
+20
+mV
+200 ms
+500 ms
+–60 mV
+0.3 nA
+200 ms
+1
+2
+Plateau
+potential
+Voltage-dependent
+Na+ current
+Na+ leak current
+Vm (mV)
+–80
+–60
+–40
+–20
+0
+20
+I (pA)
+–10
+–8
+–6
+–4
+–2
+0
+Figure 10–15  Regulation of firing pattern by a variety of 
+voltage-gated channels.
+A. Activation of Kv1 channels normally prevents firing of a sec­
+ond action potential by increasing spike threshold in a mouse 
+dorsal root ganglion neuron (1). Blocking Kv1 channels with 
+the snake toxin α-dendrotoxin changes the firing pattern from 
+strong adaptation to maintained repetitive firing in response to 
+a steady stimulating current (Istim) (2). (Data from Pin Liu.)
+B. Injection of a depolarizing current pulse (Istim) into a neuron in 
+the nucleus tractus solitarius normally triggers an immediate train 
+of action potentials (1). If the cell is first held at a hyperpolarized 
+membrane potential, the spike train is delayed (2). The delay is 
+caused when A-type K+ channels are activated by the depolarizing 
+current pulse. The channels generate a transient outward K+ cur­
+rent, IK,A, that briefly slows the approach of Vm to threshold. These 
+channels typically are inactivated at the resting potential (–55 mV), 
+but steady hyperpolarization removes the inactivation. (Adapted 
+with permission, from Dekin and Getting 1987.)
+C. A small depolarizing current pulse injected into a thalamic 
+neuron at rest generates a subthreshold depolarization (1). If 
+the membrane potential is held at a hyperpolarized level, the 
+same current pulse triggers a burst of action potentials (2). 
+The effectiveness of the current pulse is enhanced because 
+the hyperpolarization causes a type of voltage-gated Ca2+ chan­
+nel to recover from inactivation. Depolarizing inward current 
+through these Ca2+ channels (ICa) generates a plateau potential 
+of about 20 mV that triggers a burst of action potentials. The 
+dashed line indicates the level of the normal resting poten­
+tial. (Adapted with permission, from Llinás and Jahnsen 1982.)
+   The data in parts B and C demonstrate that steady hyper­
+polarization, such as might be produced by inhibitory synaptic 
+input to a neuron, can profoundly affect the spike train pattern 
+of a neuron. This effect varies greatly among cell types and 
+depends on the presence or absence of particular types of 
+voltage-gated Ca2+ and K+ channels.
+D. In the absence of synaptic input, thalamocortical relay neu­
+rons can fire spontaneously in brief bursts of action potentials. 
+These bursts are produced by current through two types of 
+voltage-gated ion channels. The gradual depolarization that 
+leads to a burst is driven by inward current (Ih) through HCN 
+channels, which open in response to hyperpolarization. The 
+burst is triggered by an inward Ca2+ current through voltage-
+gated Cav3 channels, which are activated at relatively low 
+levels of depolarization. This Ca2+ influx generates sufficient 
+depolarization to reach threshold and drive a brief burst of Na+-
+dependent action potentials. The strong depolarization during 
+the burst causes the HCN channels to close and inactivates the 
+Ca2+ channels, allowing hyperpolarization to develop between 
+bursts of firing. This hyperpolarization then opens the HCN 
+channels, initiating the next cycle in the rhythm. (Adapted, with 
+permission, from McCormick and Huguenard 1992.)
+E. Neurons from the suprachiasmatic nucleus of the hypothal­
+amus generate spontaneous pacemaker potentials. Following 
+an action potential, the neuron spontaneously depolarizes, 
+first slowly and then more rapidly, resulting in another action 
+potential. The depolarization is driven by two inward Na+ 
+currents during the interspike interval. One is “persistent 
+Na+ current,” which flows through voltage-dependent sodium 
+channels sensitive to block by tetrodotoxin, probably the same 
+population of channels that underlie the much larger sodium 
+current during the upstroke of the action potential. The sec­
+ond current flows through non–voltage-activated sodium leak 
+nonselective (NALCN) channels, which provide a steady con­
+ductance pathway for Na+ and K+ ions. At negative voltages, 
+Na+ driving force is large and K+ driving force is small, so the 
+leak current is carried predominantly by Na+ ions. This inward 
+current depolarizes the neuron to the point at which voltage-
+dependent persistent Na+ current becomes dominant (around 
+–60 mV). (Adapted, with permission, from Jackson et al. 2004. 
+Copyright © 2004 Society for Neuroscience.)

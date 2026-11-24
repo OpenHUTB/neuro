@@ -1,0 +1,137 @@
+334    Part III / Synaptic Transmission
+be the ones immediately available for release (some­
+times referred to as the readily releasable pool). At the 
+neuromuscular junction, the active zones are linear 
+structures (see Figure 15–4), whereas in central syn­
+apses, they are disc-shaped structures approximately 
+0.1 μm2 in area with dense projections pointing into 
+the cytoplasm. Active zones are generally found in 
+precise apposition to the postsynaptic membrane 
+patches that contain the neurotransmitter receptors 
+(see Figure 13–2). Thus, presynaptic and postsyn­
+aptic specializations are functionally and morpho­
+logically attuned to each other, sometimes precisely 
+aligned in structural “nanocolumns.” As we shall 
+learn later, several key active zone proteins involved 
+in transmitter release have now been identified and 
+characterized.
+Figure 15–6  Neurotransmitter is released in fixed incre­
+ments. Each increment or quantum of transmitter produces 
+a unit end-plate potential of fixed amplitude. The amplitude 
+of the response evoked by nerve stimulation is thus equal to 
+the amplitude of the unit end-plate potential multiplied by the 
+number of quanta of transmitter released.
+A. Intracellular recordings from a muscle fiber at the end-plate 
+show the change in postsynaptic potential when eight consecu­
+tive stimuli of the same size are applied to the motor nerve. To 
+reduce transmitter release and to keep the end-plate potentials 
+small, the tissue is bathed in a Ca2+-deficient (and magnesium-
+rich) solution. The postsynaptic responses to the nerve stimu­
+lus vary. Two of the eight presynaptic stimuli elicit no EPSP 
+(failures), two produce unit potentials, and the others produce 
+EPSPs that are approximately two to four times the amplitude 
+of the unit potential. Note that the spontaneous miniature 
+end-plate potentials (S), which occur at random intervals in the 
+traces, are the same size as the unit potential. (Adapted, with 
+permission, from Liley 1956.)
+B. After many end-plate potentials are recorded, the number 
+of responses with a given amplitude is plotted as a function of 
+this amplitude in the histogram shown here. The distribution 
+of responses falls into a number of peaks. The first peak, at 0 
+mV, represents failures. The first peak of responses, at 0.4 mV, 
+represents the unit potential, the smallest elicited response. 
+The unit response has the same amplitude as the spontaneous 
+miniature end-plate potentials (inset), indicating that the unit 
+response is caused by the release of a single quantum of transmit­
+ter. The other peaks in the histogram are integral multiples of the 
+amplitude of the unit potential; that is, responses are composed of 
+two, three, four, or more quantal events.
+    The number of responses under each peak divided by the 
+total number of events in the entire histogram is the probability 
+that a single presynaptic action potential triggers the release 
+of the number of quanta that comprise the peak. For example, 
+if there are 30 events in the peak corresponding to the release 
+of two quanta out of a total of 100 events recorded, the prob­
+ability that a presynaptic action potential releases exactly two 
+quanta is 30/100 or 0.3. This probability follows a Poisson 
+distribution (red curve). This theoretical distribution is com­
+posed of the sum of several Gaussian functions. The spread 
+of the unit peak (standard deviation of the Gaussian function) 
+reflects the fact that the amount of transmitter in a quantum, 
+and hence the amplitude of the quantal postsynaptic response, 
+varies randomly about a mean value. The successive Gaussian 
+peaks widen progressively because the variability (or variance) 
+associated with each quantal event increases linearly with the 
+number of quanta per event. The distribution of amplitudes of 
+the spontaneous miniature potentials (inset) is fit by a Gaussian 
+curve whose width is identical to that of the Gaussian curve for 
+the unit synaptic responses. (Adapted, with permission, from 
+Boyd and Martin 1956.)
+Response
+Quadruple
+Failure
+Unit
+Double
+Unit
+Failure
+Double
+Double
+S
+S
+8
+7
+6
+5
+4
+3
+2
+1
+A
+S
+S
+S
+Stimulus
+10 ms
+2 mV
+0
+10
+20
+30
+40
+0
+0.2
+0.4
+0.6
+0.8
+Amplitude of spontaneous
+miniature end-plate potentials (mV)
+Number of observations
+14
+16
+18
+20
+0
+2
+4
+6
+8
+10
+12
+Number of observations
+4
+6
+5
+0.4
+0.8
+1.2
+1.6
+2.0
+2.4
+2.8
+Amplitude of end-plate potentials (mV)
+Failure
+Unit
+Double
+Triple
+B
+0

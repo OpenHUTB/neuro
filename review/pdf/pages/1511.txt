@@ -1,0 +1,105 @@
+1466    Part IX / Diseases of the Nervous System
+activation of the “stress” response of the sympathetic 
+nervous system. The increased systemic blood pressure 
+and serum glucose initially compensate for increased 
+metabolic demand, but these homeostatic mechanisms 
+fail during prolonged seizures. The resulting systemic 
+metabolic derangements, including hypoxia, hypoten­
+sion, hypoglycemia, and acidemia, lead to a reduction 
+in high-energy phosphates (ATP and phosphocreatine) 
+in the brain and thus can be devastating to brain tissue.
+Systemic complications such as cardiac arrhyth­
+mias, pulmonary edema, hyperthermia, and muscle 
+breakdown can also occur. The occurrence of repeated 
+generalized seizures without return to full conscious­
+ness between seizures, called status epilepticus, is 
+a true medical emergency. This condition requires 
+aggressive seizure management and general medi­
+cal support because 30 or more minutes of continu­
+ous convulsive seizures leads to brain injury or even 
+death. Status epilepticus can involve nonconvulsive 
+seizures for which the metabolic consequences are 
+much less severe.
+In addition to the dangers of status epilepticus, 
+patients with poorly controlled seizures are also at risk 
+for sudden death (sudden unexpected death in epi­
+lepsy [SUDEP]), the leading cause of death in patients 
+with uncontrolled seizures. The underlying mecha­
+nisms for SUDEP are not completely understood, but 
+recent studies by Richard Bagnall and colleagues as 
+well as others suggest that cases of SUDEP have clini­
+cally relevant mutations in the genes implicated in 
+cardiac arrhythmia and epilepsy. Such data support an 
+association between SUDEP and cardiac arrhythmias 
+or interruption of brain stem circuits involved in res­
+piratory control. This topic is appropriately the focus 
+of intense current investigation.
+Excitotoxicity Underlies Seizure-Related 
+Brain Damage
+Repeated seizures can damage the brain independently 
+of cardiopulmonary or systemic metabolic changes, 
+suggesting that local factors in the brain can result in 
+neuronal death. The immature brain appears particu­
+larly vulnerable to such damage, perhaps because of 
+greater electrotonic coupling between neurons in the 
+developing brain, less effective potassium buffering by 
+immature glia, and decreased glucose transport across 
+the blood–brain barrier.
+In 1880, Wilhelm Sommer first noted the vulner­
+ability of the hippocampus to such insults, with pref­
+erential loss of the pyramidal neurons in the CA1 and 
+CA3 regions. This pattern has been duplicated in exper­
+imental animals by electrical stimulation of afferents to 
+the hippocampus or by injection of excitatory amino 
+acid analogs such as kainic acid. Interestingly, kainic 
+acid causes local damage at the site of injection and 
+also at the site of termination of afferents originating at 
+the injection site.
+These observations suggest that release of the 
+excitatory transmitter glutamate during excessive 
+stimulation such as a seizure can itself cause neuronal 
+damage, a condition termed excitotoxicity. Because it 
+has been difficult to detect increases in extracellular 
+glutamate during status epilepticus, it appears that 
+excitotoxicity results more from excessive stimulation 
+of glutamate receptors than from tonic increases in 
+extracellular glutamate. The histological appearance 
+of acute excitotoxicity includes massive swelling of 
+cell bodies and dendrites, the predominant locations 
+of glutamate receptors and excitatory synapses.
+Although the cellular and molecular mechanisms 
+of excitotoxicity are still not fully understood, several 
+features are clear. Overactivation of glutamate recep­
+tors leads to an excessive increase in intracellular Ca2+ 
+that can activate a self-destructive cellular cascade 
+involving calcium-dependent enzymes, such as phos­
+phatases, proteases, and lipases. Lipid peroxidation 
+can also cause production of free radicals that damage 
+vital cellular proteins and lead to cell death. The role 
+of mitochondria in Ca2+ homeostasis and in control of 
+free radicals may also be important. The pattern of cell 
+death was first thought to reflect necrosis due to the 
+autolysis of critical cellular proteins. However, the acti­
+vation of “death genes,” characteristic of programmed 
+cell death (apoptosis), may also be involved.
+Seizure-related brain damage or excitotoxicity can 
+be specific to certain types of cells in particular brain 
+regions, perhaps due to protective factors, such as 
+calcium-binding proteins in some cells and sensitizing 
+factors, such as the expression of calcium-permeable 
+glutamate receptors in other cells. For example, exci­
+totoxicity induced in vitro by excessive activation of 
+AMPA-type glutamate receptors preferentially affects 
+interneurons that express AMPA-type receptors that 
+have high Ca2+ permeability, providing a possible 
+mechanism for their selective vulnerability.
+Several outbreaks of “amnestic” shellfish poison­
+ing provide a vivid example of the consequences of 
+overactivation of glutamate receptors. Domoic acid, a 
+glutamate analog not present in the brain, is a natural 
+product of certain species of marine algae that flour­
+ish during appropriate ocean conditions. Domoic acid 
+can be concentrated by filter feeders such as shell­
+fish. Ingestion of domoic-contaminated shellfish spo­
+radically causes outbreaks of neurological damage, 
+including severe seizures and memory loss (amnesia). 

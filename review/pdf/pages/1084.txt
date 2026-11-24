@@ -1,0 +1,91 @@
+Chapter 41 / The Hypothalamus: Autonomic, Hormonal, and Behavioral Control of Survival     1039
+Figure 41–15  Two theories of how fasting promotes eating.
+A. Incentive motivation. Food is inherently rewarding, and 
+different foods have different reward values (lettuce–low, ice 
+cream–high). Through learned associations, cues that predict 
+food become rewarding. The fed (sated) versus fasted state 
+sets the gain determining how rewarding food and food cues 
+are. Fasting greatly increases while the sated state decreases 
+reward value.
+B. Drive reduction. The feeling of hunger is aversive. Eating 
+reduces this aversive state. Consistent with this theory, experi­
+mental stimulation of hunger-promoting agouti-related peptide 
+(AgRP) neurons is aversive, while stimulation of satiety-promoting 
+paraventricular nucleus of the hypothalamus melanocortin-4 
+receptors (MC4R) neurons (which are downstream of the AgRP 
+and proopiomelanocortin [POMC] neurons) in an otherwise 
+hungry mouse creates a pleasant feeling.
+A  Incentive motivation
+B  Drive reduction
+Fasting
+AgRP
+neurons
+POMC
+neurons
+AgRP
+neurons
+POMC
+neurons
+Hunger
+Hunger
+External Stimuli
+Food
+(unconditioned stimuli)
+The brain
+Reward value?
+Motivational
+state
+(hunger)
+Cues predictive of food
+(conditioned stimuli)
+Fasted
+Sated
+Behavior
+Eating
+Seeking food 
+Seeking food 
+Eating
+The body
+Caloric deﬁciency
+Reward value
+(signals from the 
+body adjust gain)
+AgRP neurons
+Aversive
++
++
+–
++
+Rewarding
+increased AgRP neuron activity), they engaged in behav­
+iors that in the earlier conditioning had lowered AgRP 
+neuron activity—in short, they acted as if motivated to 
+turn off the AgRP neuron–induced aversive state. Similar 
+results were obtained with thirst neurons in the SFO.
+In further support of this view, optogenetic acti­
+vation of downstream PVH-MC4R satiety neurons 
+in calorically deprived mice, but not in sated mice, is 
+emotionally positive (ie, the mice like it). Thus, caus­
+ing satiety when otherwise hungry is pleasant. In total, 
+these findings provide strong evidence for the view that 
+homeostatic deficiency is unpleasant, that the aversive 
+state is caused by activation of deficiency-responsive 
+homeostatic neurons, and that when afflicted by the 
+deficiency-induced aversive state animals engage in 
+behaviors that they associate with relief.
+This model provides an explanation for why diet­
+ing is so difficult. It generates an aversive, unpleasant 
+state that can only be relieved by eating. Finally, the 
+rapid reduction in AgRP neuron activity in response 
+to sensory cues that predict food, and the alleviation 
+of the aversive state that this should cause, could func­
+tion as a rewarding “teaching signal” that motivates 
+pursuit of the goal (food).
+Sexually Dimorphic Regions in the 
+Hypothalamus Control Sex, Aggression, and 
+Parenting
+Now we turn to behaviors that are not homeostatic, 
+but are controlled by the hypothalamus, involve inte­
+gration between sensory cues and signals from the 
+body (ie, gonadal steroids), and are critical for survival 
+of the species.

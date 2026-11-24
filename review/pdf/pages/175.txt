@@ -1,0 +1,10 @@
+Preceding Page
+Crystal structure of the MthK Ca2+-regulated K+ channel from the archaeon Methano­
+bacterium thermoautotrophicum, a thermophilic microbe. The view is from the extra­
+cellular side of the channel in the Ca2+-bound open state. MthK consists of two major 
+functional domains. An integral membrane protein forms an aqueous pore (blue), which 
+selects and conducts K+ ions, and has a gate that switches between open and closed 
+conformations; an intracellular Ca2+-binding gating ring (gray) controls the gate. When it 
+binds Ca2+, the resulting conformational change is mechanically transmitted to the pore, 
+causing it to switch to the open state. (Used with permission of Kenton Swartz, based 
+on PDB code 1LNQ, from Jian Y, Lee A, Chen J, et al. 2002. Nature 417:523–526.)

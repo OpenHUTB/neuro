@@ -1,0 +1,68 @@
+Chapter 18 / Receptors of the Somatosensory System    413
+Figure 18–4  Conduction velocities of peripheral nerves are 
+measured clinically from compound action potentials. Elec­
+trical stimulation of a peripheral nerve at varying intensities 
+activates different types of nerve fibers. The action potentials of 
+all the nerves stimulated by a particular amount of current are 
+summed to create the compound action potential. The distinct 
+conduction velocities of different classes of sensory and motor 
+axons produce multiple peaks. (Adapted from Erlanger and 
+Gasser 1938.)
+Weak nerve shock
+Medium nerve shock
+Strong nerve shock
+Barely 
+perceptible
+Tingling
+Pricking 
+pain
+Aα
+Aα
+Aα
+Aβ
+Aβ
+Aδ
+Stimulus
+intensity
+Sensation 
+evoked
+Nerve 
+response
+Very strong nerve shock
+A ﬁbers
+C ﬁbers
+Pricking pain 
+followed by
+burning pain
+Aα Aβ
+Aδ
+the internal resistance to current flow along the axon is 
+low, and the nodes of Ranvier are widely spaced along 
+its length (Chapter 9). The conduction velocity of large 
+myelinated fibers (in meters per second) is approxi­
+mately six times the axon diameter (in micrometers), 
+whereas thinly myelinated fibers conduct at five times 
+the axon diameter. For unmyelinated fibers, the factor 
+for converting axon diameter to conduction velocity is 
+1.5 to 2.5.
+Following the stimulus artifact, the earliest neu­
+ral signal recorded in the compound action potential 
+occurs in fibers with conduction velocities greater than 
+90 m/s. Called the Aα wave (Figure 18–4), this signal 
+reflects the action potentials generated in group I fibers 
+and in motor neurons innervating skeletal muscle. 
+The sensation is barely perceived by the subject in the 
+region innervated.
+As more large fibers are recruited, a second signal, 
+the Aβ wave, appears. This component corresponds 
+to group II fibers in skin or muscle nerves that inner­
+vate mechanoreceptors mediating touch and proprio­
+ception and becomes larger as the shock intensity is 
+increased. At higher voltages, when axons in the 
+smaller Aδ range are recruited, the stimulus becomes 
+painful, resembling an electric shock produced by static 
+electricity. Voltages sufficient to activate unmyelinated 
+C fibers evoke sensations of burning pain. As we shall 
+learn later in this chapter, some Aδ and C fibers also 
+respond to light touch on hairy skin, but such gentle 
+tactile stimuli are masked by concurrent activation of 

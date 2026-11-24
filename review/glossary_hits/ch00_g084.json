@@ -1,0 +1,356 @@
+{
+ "unit_id": "ch00_g084",
+ "entries": [
+  {
+   "en": "ventral lateral aspect of the ventromedial hypothalamic nucleus (vlVMH)",
+   "zh": "下丘脑腹内侧核的腹侧侧面",
+   "abbrev": [
+    "vlVMH"
+   ],
+   "source_line": 7573
+  },
+  {
+   "en": "ventrolateral component of the ventromedial hypothalamus (VMHvl)",
+   "zh": "下丘脑腹内侧的腹外侧部分",
+   "abbrev": [
+    "VMHvl"
+   ],
+   "source_line": 7619
+  },
+  {
+   "en": "ventral spinocerebellar tract (VSCT)",
+   "zh": "腹侧脊髓小脑束神经元",
+   "abbrev": [
+    "VSCT"
+   ],
+   "source_line": 7606
+  },
+  {
+   "en": "ventrolateral prefrontal cortex (VLPFC, F47)",
+   "zh": "腹外侧前额叶皮层",
+   "abbrev": [
+    "VLPFC, F47"
+   ],
+   "source_line": 7628
+  },
+  {
+   "en": "substantia nigra and ventral tegmental area of the midbrain (SN/VTA)",
+   "zh": "黑质/中脑腹侧被盖区",
+   "abbrev": [
+    "SN/VTA"
+   ],
+   "source_line": 6876
+  },
+  {
+   "en": "Ventral Nucleus of the Trapezoid Body(MNTB)",
+   "zh": "斜方体腹侧核",
+   "abbrev": [
+    "MNTB"
+   ],
+   "source_line": 7579
+  },
+  {
+   "en": "ventrolateral preoptic nuclei (VLPO, VLPFC, F47)",
+   "zh": "腹外侧视前核",
+   "abbrev": [
+    "VLPO, VLPFC, F47"
+   ],
+   "source_line": 7634
+  },
+  {
+   "en": "Medial Nucleus of the Trapezoid Body (MNTB)",
+   "zh": "斜方体内侧核",
+   "abbrev": [
+    "MNTB"
+   ],
+   "source_line": 4229
+  },
+  {
+   "en": "ventral premotor cortex (PMv)",
+   "zh": "腹侧前运动皮层",
+   "abbrev": [
+    "PMv"
+   ],
+   "source_line": 7603
+  },
+  {
+   "en": "ventrolateral preoptic neuron",
+   "zh": "腹外侧视前神经元",
+   "abbrev": [],
+   "source_line": 7631
+  },
+  {
+   "en": "medial prefrontal cortex",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [],
+   "source_line": 4232
+  },
+  {
+   "en": "vasopressin receptors (V1a)",
+   "zh": "血管加压素受体",
+   "abbrev": [
+    "V1a"
+   ],
+   "source_line": 7564
+  },
+  {
+   "en": "ventral intraparietal area (VIP)",
+   "zh": "顶内沟腹侧区",
+   "abbrev": [
+    "VIP"
+   ],
+   "source_line": 7576
+  },
+  {
+   "en": "Ventral posterior medial nucleus of thalamus",
+   "zh": "丘脑腹后核",
+   "abbrev": [],
+   "source_line": 7594
+  },
+  {
+   "en": "ventral premammillary nucleus (PMV)",
+   "zh": "腹侧乳头体核",
+   "abbrev": [
+    "PMV"
+   ],
+   "source_line": 7600
+  },
+  {
+   "en": "ventral subparaventricular zone (vSPZ)",
+   "zh": "腹侧脑室下区",
+   "abbrev": [
+    "vSPZ"
+   ],
+   "source_line": 7609
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  },
+  {
+   "en": "dorsomedial prefrontal cortex (DMPFC)",
+   "zh": "背内侧前额叶皮层",
+   "abbrev": [
+    "DMPFC"
+   ],
+   "source_line": 1897
+  },
+  {
+   "en": "medial frontal cortex (mF10)",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [
+    "mF10"
+   ],
+   "source_line": 4204
+  },
+  {
+   "en": "medial nucleus of the dorsolateral thalamus (DLM)",
+   "zh": "丘脑背外侧内侧核",
+   "abbrev": [
+    "DLM"
+   ],
+   "source_line": 4226
+  },
+  {
+   "en": "velocardiofacial syndrome (VCFS)",
+   "zh": "腭心面综合症",
+   "abbrev": [
+    "VCFS"
+   ],
+   "source_line": 7567
+  },
+  {
+   "en": "ventral posterior lateral nucleus",
+   "zh": "腹后外侧核",
+   "abbrev": [],
+   "source_line": 7588
+  },
+  {
+   "en": "% 中脑 ventral tegmental area (VTA)",
+   "zh": "腹侧被盖区",
+   "abbrev": [
+    "VTA"
+   ],
+   "source_line": 7613
+  },
+  {
+   "en": "ventromedial hypothalamus (VMH)",
+   "zh": "腹内侧下丘脑",
+   "abbrev": [
+    "VMH"
+   ],
+   "source_line": 7641
+  },
+  {
+   "en": "dorsal premotor cortex (PMd)",
+   "zh": "背侧前运动皮层",
+   "abbrev": [
+    "PMd"
+   ],
+   "source_line": 1879
+  },
+  {
+   "en": "dorsomedial nucleus of the hypothalamus (DMH)",
+   "zh": "下丘脑背内侧核",
+   "abbrev": [
+    "DMH"
+   ],
+   "source_line": 1900
+  },
+  {
+   "en": "inferior posterior regions of prefrontal cortex (IPPFC)",
+   "zh": "后下部前额叶皮层",
+   "abbrev": [
+    "IPPFC"
+   ],
+   "source_line": 3269
+  },
+  {
+   "en": "lateral hypothalamic area (LHA)",
+   "zh": "下丘脑外侧区",
+   "abbrev": [
+    "LHA"
+   ],
+   "source_line": 3792
+  },
+  {
+   "en": "Vasopressin receptor 2 (V2R)",
+   "zh": "血管加压素受体 2",
+   "abbrev": [
+    "V2R"
+   ],
+   "source_line": 7561
+  },
+  {
+   "en": "ventral posterior lateral (VPL)",
+   "zh": "腹后外侧",
+   "abbrev": [
+    "VPL"
+   ],
+   "source_line": 7585
+  },
+  {
+   "en": "ventral posterior medial (VPM)",
+   "zh": "腹后内侧",
+   "abbrev": [
+    "VPM"
+   ],
+   "source_line": 7591
+  },
+  {
+   "en": "% 腹侧视丘 Ventrolateral thalamus",
+   "zh": "丘脑腹外侧核",
+   "abbrev": [],
+   "source_line": 7638
+  },
+  {
+   "en": "Vernier task",
+   "zh": "装游标的任务",
+   "abbrev": [],
+   "source_line": 7650
+  },
+  {
+   "en": "Vernon Mountcastle",
+   "zh": "弗农芒卡斯尔",
+   "abbrev": [],
+   "source_line": 7653
+  },
+  {
+   "en": "lateral hypothalamus (LH)",
+   "zh": "外侧下丘脑",
+   "abbrev": [
+    "LH"
+   ],
+   "source_line": 3795
+  },
+  {
+   "en": "lateral intraparietal area, ventral portion (LIPv)",
+   "zh": "侧顶叶腹侧部",
+   "abbrev": [
+    "LIPv"
+   ],
+   "source_line": 3804
+  },
+  {
+   "en": "lateral hypothalamus (LH)",
+   "zh": "外侧下丘脑",
+   "abbrev": [
+    "LH"
+   ],
+   "source_line": 3810
+  },
+  {
+   "en": "medial preoptic nucleus",
+   "zh": "视前内侧核",
+   "abbrev": [],
+   "source_line": 4235
+  },
+  {
+   "en": "paraventricular nucleus of the hypothalamus (PVH)",
+   "zh": "下丘脑室旁核",
+   "abbrev": [
+    "PVH"
+   ],
+   "source_line": 5155
+  },
+  {
+   "en": "premotor cortex",
+   "zh": "前运动皮层",
+   "abbrev": [],
+   "source_line": 5537
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

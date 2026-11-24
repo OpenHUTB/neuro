@@ -1,0 +1,62 @@
+828    Part V / Movement
+Figure 34–6  Some neurons in the parietal cortex of the 
+monkey have receptive fields that dynamically expand 
+once a tool is grasped. (Adapted from Maravita and Iriki, 2004.
+Copyright © 2003 Published by Elsevier Ltd.)
+A. The orange area on the hand (left) indicates the somatosen­
+sory receptive field for a neuron. The purple area (middle) 
+indicates the neuron’s visual receptive field (vRF) region around 
+the hand. The vRF is anchored to the hand and changes spatial 
+location whenever the monkey moves its arm. The vRF expands 
+when the monkey grasps a rake after it has learned how to use 
+the rake to reach for objects in the workspace (right).
+B. A single neuron that has a shoulder-centered bimodal 
+somatosensory (orange) and visual (purple) receptive field is 
+illustrated. The vRF for this neuron (middle) is larger than the 
+one shown in part A, possibly reflecting the potential work­
+space related to whole-arm function. The vRF also expands 
+to incorporate the extended workspace permitted by use of a 
+rake (right ).
+A
+B
+Somatosensory
+receptive ﬁeld
+Somatosensory
+receptive ﬁeld
+Visual receptive ﬁeld before tool use
+Visual receptive ﬁeld before tool use
+Visual receptive ﬁeld after tool use
+Visual receptive ﬁeld after tool use
+state estimation will depend on the origin of its pre­
+movement activity. If it is mainly generated within the 
+parietal cortex itself, this will strongly implicate the 
+parietal cortex in the planning of intended movements. 
+In contrast, if it is primarily driven by an efference 
+copy relayed from precentral motor areas, this would 
+strongly implicate the parietal circuits in state estima­
+tion, including predicting how the arm should move in 
+response to the motor command.
+Premotor Cortex Supports Motor Selection 
+and Planning
+As outlined at the beginning of this chapter, a decision 
+to act in a particular way in a given situation is shaped 
+by many factors, including sensory information about 
+objects, events, and opportunities for action from the 
+environment, body position and motion, internal moti­
+vational states, prior experiences, reward preferences, 
+and learned arbitrary rules and strategies linking 
+sensory inputs to motor actions. There can be many 
+reasons why you want to drink some coffee, and that 
+desire can be fulfilled by actions ranging from simply 
+reaching out to your full coffee cup to making coffee at 
+home or going to a café.
+Frontal premotor cortical regions just rostral to M1 
+play an important role in early movement planning or 
+task-selection processes. Many neurons in those areas, 
+such as the PMd neurons shown in Figure 34–4, gen­
+erate activity during instructed-delay tasks that reflect 
+the motor intentions of the monkey and even the fac­
+tors that influenced those action choices. The different 
+premotor cortical regions are presumed to make dif­
+ferent but overlapping contributions to motor selec­
+tion and planning. For instance, the lateral premotor 

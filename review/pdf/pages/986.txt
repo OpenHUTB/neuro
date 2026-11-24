@@ -1,0 +1,100 @@
+Chapter 38 / The Basal Ganglia    941
+that is shared by all vertebrate species. Bearing in mind 
+that a function emerges from specific patterns of sig­
+nals being processed in specific neural networks, the 
+conservation of basal ganglia architecture across verte­
+brate species places an additional important constraint 
+on their overall function. Whatever computational 
+problems the basal ganglia evolved to solve in evolu­
+tionarily ancient species, the same problems are likely 
+to have remained unchanged and to confront all verte­
+brate species, including humans.
+Thus far, we have identified features of basal gan­
+glia morphology, connectional architecture, signal pro­
+cessing, and evolution that provide potential insights 
+as to the role of the basal ganglia in overall brain func­
+tion. Thus, proposed functions must be consistent with 
+the predominant looped architecture that connects 
+external structures with the basal ganglia and with an 
+internal circuitry that is shared across the limbic, asso­
+ciative, and sensorimotor territories of the basal gan­
+glia nuclei, and they must be shared by all vertebrate 
+species. With these constraints in mind, we now con­
+sider functional properties that could be supported by 
+the basal ganglia.
+Action Selection Is a Recurring Theme in Basal 
+Ganglia Research
+Despite numerous suggestions that the basal ganglia 
+are involved in a wide range of functions, including 
+perception, learning, memory, attention, many aspects 
+of motor function, and even analgesia and seizure sup­
+pression, evidence is accumulating that these nuclei 
+have an underlying role in a variety of selection pro­
+cesses. Thus, throughout the prodigious literature on 
+the basal ganglia there are recurring references to the 
+involvement of these nuclei in the essential brain func­
+tions of action selection and reinforcement learning. In 
+this and the next section we will evaluate the extent 
+to which these core processes are consistent with the 
+functional constraints identified above.
+All Vertebrates Face the Challenge of Choosing One 
+Behavior From Several Competing Options
+Vertebrates are multifunctional organisms: They have 
+to maintain energy and fluid balances, defend against 
+harm, and engage in reproductive activities. Differ­
+ent areas of the brain operate in parallel to deliver 
+these essential functions but must share limited 
+motor resources. Sherrington’s “final common motor 
+path” means it is impossible to talk and drink at the 
+same time. Thus, a fundamental selection problem, 
+continually faced by all vertebrates, is determining 
+which functional system should be allowed to direct 
+behavioral output at any point in time. This is a prob­
+lem that has not changed materially over the course 
+of 500 million years of evolutionary history. What has 
+changed over this time are the behavioral options that 
+have evolved in different species to implement the core 
+functions of survival and reproduction. Consequently, 
+there has to be a system in the vertebrate brain that 
+can adjudicate between the motivational systems that 
+simultaneously compete for behavioral expression.
+A similar selection problem also arises within 
+vertebrate multimodal sensory systems. The visual, 
+auditory, olfactory, and tactile systems are continually 
+faced with multiple external stimuli, each one of which 
+could drive a movement incompatible with one speci­
+fied by others (eg, orienting/approach, avoidance/
+escape). It is therefore imperative to select a stimu­
+lus that will become the focus of attention and direct 
+movement. The problem is which stimulus should 
+be given access to the motor systems at any one time. 
+Selective attention provides an effective solution to 
+this problem, making it an essential feature of verte­
+brate brain function.
+In summary, despite great evolutionary changes 
+in the range, power, and sophistication of the sensory, 
+motivational, cognitive, and motor systems that com­
+pete for behavioral expression in different species, 
+the fundamental computational problems of selection 
+have remained unaltered. And, if the basal ganglia 
+provide a generic solution to the problems of selection, 
+a high degree of structural and functional conservation 
+within vertebrate brain evolution would be expected.
+Selection Is Required for Motivational, Affective, 
+Cognitive, and Sensorimotor Processing
+In his Principles of Psychology (1890), William James 
+observed, “Selection is the very keel on which our men­
+tal ship is built.” In this statement, he is telling us that 
+the neural systems of motivation, emotion, cognition, 
+perception, and motor performance, at some stage, 
+need to consult a mechanism that can select between 
+parallel processed but incompatible options (Figure 
+38–7). It is therefore significant that intrinsic circuits in 
+the basal ganglia nuclei are similar across the limbic, 
+associative, and sensorimotor territories.
+Such repetition within the basal ganglia circuitry 
+suggests that the same or similar computational pro­
+cesses are applied to inputs from very different func­
+tional origins. This duplicated circuitry would therefore 
+be in a position to resolve competitions between 
+high-level motivational goals in the limbic territories; 

@@ -1,0 +1,107 @@
+Chapter 16 / Neurotransmitters    363
+expressed. Thus, neurons that release norepinephrine 
+do not express the methyltransferase, and neurons that 
+release dopamine do not express the transferase or 
+dopamine β-hydroxylase. Some neurons that express 
+tyrosine hydroxylase, and thus produce dopamine, 
+do not express the vesicular monoamine transporter 
+(VMAT), the transporter that accumulates dopamine 
+in synaptic vesicles, and thus do not appear to release 
+dopamine as a transmitter.
+Of the four major dopaminergic nerve tracts, three 
+arise in the midbrain (Chapters 40 and 43). Dopamin­
+ergic neurons in the substantia nigra that project to the 
+striatum are important for the control of movement 
+and are affected in Parkinson disease and other disor­
+ders of movement, but projections to the associative 
+striatum have also been implicated more recently in 
+dopamine dysfunction in schizophrenia. The mesolim­
+bic and mesocortical tracts are critical for affect, emo­
+tion, attention, and motivation and are implicated in 
+drug addiction and schizophrenia. A fourth dopamin­
+ergic tract, the tuberoinfundibular pathway, originates 
+in the arcuate nucleus of the hypothalamus and pro­
+jects to the pituitary gland, where it regulates secretion 
+of hormones (Chapter 41).
+The synthesis of biogenic amines is highly regulated 
+and can be rapidly increased. As a result, the amounts of 
+transmitter available for release can keep up with wide 
+variations in neuronal activity. Mechanisms for regu­
+lating both the synthesis of catecholamine transmitters 
+and the production of enzymes in the step-wise catecho­
+lamine pathway are discussed in Box 16–1.
+Trace amines, naturally occurring catecholamine 
+derivatives, may also serve as transmitters. In inverte­
+brates, the tyrosine derivatives tyramine and octopa­
+mine (so called because it was originally identified in 
+the octopus salivary gland) play key roles in numerous 
+physiological processes including behavioral regula­
+tion. Trace amine receptors also have been identified 
+in mammals, where their functional role is still being 
+characterized. In particular, trace amine-associated 
+receptor 1 (TAAR1) has been shown to modulate 
+aspects of biogenic amine neurotransmission as well 
+as to play a role in the immune system.
+Serotonin
+Serotonin (5-hydroxytryptamine or 5-HT) and the 
+essential amino acid tryptophan from which it is 
+derived belong to a group of aromatic compounds 
+called indoles, with a five-member ring contain­
+ing nitrogen joined to a benzene ring. Two enzymes 
+are needed to synthesize serotonin: tryptophan (Trp) 
+hydroxylase (step 1 below), an oxidase similar to 
+tyrosine hydroxylase, and aromatic amino acid decar­
+boxylase, also called 5-hydroxytryptophan (5-HTP) 
+decarboxylase (step 2 below):
+Try
+CH2
+CH2
+HO
+(1)
+Serotonin
+NH2
+5-HTP
+(2)
+N
+H
+As with the catecholamines, the limiting reaction 
+in serotonin synthesis is catalyzed by the first enzyme 
+in the pathway, tryptophan hydroxylase. Tryptophan 
+hydroxylase is similar to tyrosine hydroxylase not only 
+in catalytic mechanism but also in amino acid sequence. 
+The two enzymes are thought to stem from a common 
+ancestral protein by gene duplication because the two 
+hydroxylases are encoded by genes close together 
+on the same chromosome (tryptophan hydroxylase, 
+11p15.3-p14; tyrosine hydroxylase, 11p15.5). The sec­
+ond enzyme in the pathway, 5-hydroxytryptophan 
+decarboxylase, is identical to l-DOPA decarboxylase. 
+Enzymes with similar activity, l-aromatic amino acid 
+decarboxylases, are present in nonnervous tissues as well.
+The cell bodies of serotonergic neurons are found 
+in and around the midline raphe nuclei of the brain 
+stem and are involved in regulating affect, attention, 
+and other cognitive functions (Chapter 40). These cells, 
+like the noradrenergic cells in the locus coeruleus, 
+project widely throughout the brain and spinal cord. 
+Serotonin and the catecholamines norepinephrine 
+and dopamine are implicated in depression, a major 
+mood disorder. Antidepressant medications inhibit 
+the uptake of serotonin, norepinephrine, and dopa­
+mine, thereby increasing the magnitude and duration 
+of the action of these transmitters, which in turn leads 
+to altered cell signaling and adaptations (Chapter 61).
+Histamine
+Histamine, derived from the essential amino acid histi­
+dine by decarboxylation, contains a characteristic five-
+member ring with two nitrogen atoms. It has long been 
+recognized as an autacoid, active when released from 
+mast cells in the inflammatory reaction and in the con­
+trol of vasculature, smooth muscle, and exocrine glands 
+(eg, secretion of highly acidic gastric juice). Histamine 
+is a transmitter in both invertebrates and vertebrates. It 
+is concentrated in the hypothalamus, one of the brain 
+centers for regulating the secretion of hormones 
+(Chapter 41). The decarboxylase catalyzing its synthe­
+sis (step 1 below), although not extensively analyzed, 
+appears to be characteristic of histaminergic neurons.

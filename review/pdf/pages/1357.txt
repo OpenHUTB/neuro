@@ -1,0 +1,66 @@
+53
+Cellular Mechanisms of Implicit Memory Storage 
+and the Biological Basis of Individuality
+disturbances of behavior. Behavior is also shaped by 
+experience. How does experience act on the neural 
+circuits of the brain to change behavior? How is new 
+information acquired by the brain, and once acquired, 
+how is it stored, retrieved, and remembered?
+In the previous chapter, we saw that memory is 
+not a single process but has at least two major forms. 
+Implicit memory operates unconsciously and automat­
+ically, as in the memory for conditioned responses, hab­
+its, and perceptual and motor skills, whereas explicit 
+memory operates consciously, as in the memory for 
+people, places, and objects. The circuitry for long-term 
+memory storage differs between explicit and implicit 
+memory. Long-term storage of explicit memory begins 
+in the hippocampus and the medial temporal lobe of 
+the neocortex, whereas long-term storage of different 
+types of implicit memory requires a family of neural 
+structures: the neocortex for priming, the striatum for 
+skills and habits, the amygdala for Pavlovian threat 
+conditioning (also known as fear conditioning), the 
+cerebellum for learned motor skills, and certain reflex 
+pathways for nonassociative learning such as habitua­
+tion and sensitization (Figure 53–1).
+Over time, explicit memories are transferred to differ­
+ent regions of the neocortex. In addition, many cogni­
+tive, motor, and perceptual skills that we initially store 
+as explicit memory ultimately become so ingrained 
+with practice that they become stored as implicit 
+memory. The transference from explicit to implicit mem­
+ory and the difference between them is dramatically 
+demonstrated in the case of the English musician and 
+conductor Clive Waring, who in 1985 sustained a viral 
+infection of his brain (herpes encephalitis) that affected 
+Storage of Implicit Memory Involves Changes in the 
+Effectiveness of Synaptic Transmission
+Habituation Results From Presynaptic Depression of 
+Synaptic Transmission
+Sensitization Involves Presynaptic Facilitation of 
+Synaptic Transmission
+Classical Threat Conditioning Involves Facilitation of 
+Synaptic Transmission
+Long-Term Storage of Implicit Memory Involves Synaptic 
+Changes Mediated by the cAMP-PKA-CREB Pathway
+Cyclic AMP Signaling Has a Role in Long-Term 
+Sensitization
+The Role of Noncoding RNAs in the Regulation of 
+Transcription
+Long-Term Synaptic Facilitation Is Synapse Specific
+Maintaining Long-Term Synaptic Facilitation Requires a 
+Prion-Like Protein Regulator of Local Protein Synthesis
+Memory Stored in a Sensory-Motor Synapse Becomes 
+Destabilized Following Retrieval but Can Be Restabilized
+Classical Threat Conditioning of Defensive Responses in 
+Flies Also Uses the cAMP-PKA-CREB Pathway
+Memory of Threat Learning in Mammals Involves 
+the Amygdala
+Learning-Induced Changes in the Structure of the Brain 
+Contribute to the Biological Basis of Individuality
+Highlights
+T
+hroughout this book we have emphasized that 
+all behavior is a function of the brain and that 
+malfunctions of the brain produce characteristic 

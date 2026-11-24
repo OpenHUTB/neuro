@@ -1,0 +1,338 @@
+{
+ "unit_id": "ch00_g060",
+ "entries": [
+  {
+   "en": "piezo type mechanosensitive ion channel component 1, Piezo1",
+   "zh": "压电型机械敏感离子通道组件1",
+   "abbrev": [],
+   "source_line": 5455
+  },
+  {
+   "en": "Phosphatase and tensin homolog (PTEN)",
+   "zh": "蛋白酪氨酸磷酸酶基因",
+   "abbrev": [
+    "PTEN"
+   ],
+   "source_line": 5407
+  },
+  {
+   "en": "phosphate-activated glutaminase (PAG)",
+   "zh": "磷酸激活的谷氨酰胺酶",
+   "abbrev": [
+    "PAG"
+   ],
+   "source_line": 5410
+  },
+  {
+   "en": "PTEN-induced putative kinase 1 (PINK1)",
+   "zh": "蛋白酪氨酸磷酸酶基因诱导假定激酶1",
+   "abbrev": [
+    "PINK1"
+   ],
+   "source_line": 5570
+  },
+  {
+   "en": "phencyclidine (angel dust, PCP)",
+   "zh": "苯环利定, 天使尘",
+   "abbrev": [
+    "angel dust, PCP"
+   ],
+   "source_line": 5383
+  },
+  {
+   "en": "phosphatidylinositol 4,5-bisphosphate ( PIP_2 )",
+   "zh": "磷脂酰肌醇-4,5-二磷酸",
+   "abbrev": [
+    " PIP_2 "
+   ],
+   "source_line": 5416
+  },
+  {
+   "en": "phosphatidylinositol-3 kinase (PI3-K)",
+   "zh": "磷酸肌醇3-激酶",
+   "abbrev": [
+    "PI3-K"
+   ],
+   "source_line": 5419
+  },
+  {
+   "en": "phosphoprotein phosphatase 1 (PP1)",
+   "zh": "磷蛋白磷酸酶1",
+   "abbrev": [
+    "PP1"
+   ],
+   "source_line": 5434
+  },
+  {
+   "en": "Pierre Fourneret",
+   "zh": "皮埃尔富尔纳雷",
+   "abbrev": [],
+   "source_line": 5452
+  },
+  {
+   "en": "Paul Pierre Broca",
+   "zh": "皮埃尔保尔布洛卡",
+   "abbrev": [],
+   "source_line": 5259
+  },
+  {
+   "en": "phasic dopamine",
+   "zh": "相位性多巴胺",
+   "abbrev": [],
+   "source_line": 5380
+  },
+  {
+   "en": "Phenylketonuria (PKU)",
+   "zh": "苯丙酮尿（苯丙酮尿症）",
+   "abbrev": [
+    "PKU"
+   ],
+   "source_line": 5392
+  },
+  {
+   "en": "phosphoinositide3-kinase (PI3K)",
+   "zh": "磷酸肌醇3-激酶",
+   "abbrev": [
+    "PI3K"
+   ],
+   "source_line": 5422
+  },
+  {
+   "en": "Pierre Broca",
+   "zh": "皮埃尔布洛卡",
+   "abbrev": [],
+   "source_line": 5446
+  },
+  {
+   "en": "Pierre Flourens",
+   "zh": "皮埃尔弗卢龙",
+   "abbrev": [],
+   "source_line": 5449
+  },
+  {
+   "en": "muscle-specific trk-related receptor with a kringle domain(MuSK)",
+   "zh": "跨膜受体蛋白酪氨酸激酶",
+   "abbrev": [
+    "MuSK"
+   ],
+   "source_line": 4550
+  },
+  {
+   "en": "Peucetian women",
+   "zh": "佩塞特妇女",
+   "abbrev": [],
+   "source_line": 5377
+  },
+  {
+   "en": "Philip Bard",
+   "zh": "菲利普巴德",
+   "abbrev": [],
+   "source_line": 5398
+  },
+  {
+   "en": "Phineas Gage",
+   "zh": "菲尼斯盖奇",
+   "abbrev": [],
+   "source_line": 5401
+  },
+  {
+   "en": "Pial surface",
+   "zh": "软脑膜表面",
+   "abbrev": [],
+   "source_line": 5443
+  },
+  {
+   "en": "pku",
+   "zh": "苯丙酮尿症基因",
+   "abbrev": [],
+   "source_line": 5479
+  },
+  {
+   "en": "hyperpolarization-activated cyclic nucleotide-gated channel (HCN)",
+   "zh": "超极化激活环核苷酸门控阳离子通道",
+   "abbrev": [
+    "HCN"
+   ],
+   "source_line": 3169
+  },
+  {
+   "en": "petrous temporal bone",
+   "zh": "颞骨岩",
+   "abbrev": [],
+   "source_line": 5374
+  },
+  {
+   "en": "Phenylalanine (Phe)",
+   "zh": "苯丙氨酸",
+   "abbrev": [
+    "Phe"
+   ],
+   "source_line": 5389
+  },
+  {
+   "en": "Phonetic unit",
+   "zh": "语音单位",
+   "abbrev": [],
+   "source_line": 5404
+  },
+  {
+   "en": "phosphatidylinositol (PI)",
+   "zh": "磷脂酰肌醇",
+   "abbrev": [
+    "PI"
+   ],
+   "source_line": 5413
+  },
+  {
+   "en": "Ping Mamiya",
+   "zh": "平玛米亚",
+   "abbrev": [],
+   "source_line": 5461
+  },
+  {
+   "en": "Receptor tyrosine kinase",
+   "zh": "受体酪氨酸激酶",
+   "abbrev": [],
+   "source_line": 6000
+  },
+  {
+   "en": "% TMC1和TMC2主要定位在耳蜗的毛细胞的立体纤毛的顶端，参与机械转导过程。 transmembrane channel-like proteins 1 and 2 (TMC1/2)",
+   "zh": "跨膜离子通道样蛋白1/2",
+   "abbrev": [
+    "TMC1/2"
+   ],
+   "source_line": 7357
+  },
+  {
+   "en": "tyrosine kinase (Trk)",
+   "zh": "酪氨酸激酶",
+   "abbrev": [
+    "Trk"
+   ],
+   "source_line": 7400
+  },
+  {
+   "en": "% 最早由法国神经学家皮埃尔·弗劳伦斯（Pierre Flourens）提出，认为运动和感觉功能并不是简单地定位于特定的脑区，相反，这些功能也分布于脑的其余部分。对脑部造成的创伤或损毁似乎同等地影响着所有的高级功能。 % https://book.douban.com/people/savigny1779/annotation/3171969/ aggregate field theory",
+   "zh": "整合场理论",
+   "abbrev": [],
+   "source_line": 258
+  },
+  {
+   "en": "cGMP-dependent protein kinase (PKG)",
+   "zh": "环磷酸腺苷依赖蛋白激酶",
+   "abbrev": [
+    "PKG"
+   ],
+   "source_line": 1151
+  },
+  {
+   "en": "creatine phosphokinase (CPK)",
+   "zh": "肌酸磷酸激酶",
+   "abbrev": [
+    "CPK"
+   ],
+   "source_line": 1526
+  },
+  {
+   "en": "cyclic nucleotide–gated channel",
+   "zh": "环核苷酸门控离子通道",
+   "abbrev": [],
+   "source_line": 1578
+  },
+  {
+   "en": "dopamine transporter (DAT)",
+   "zh": "多巴胺转运蛋白",
+   "abbrev": [
+    "DAT"
+   ],
+   "source_line": 1854
+  },
+  {
+   "en": "Ephrin type-B receptor 6 (EphB6)",
+   "zh": "酪氨酸蛋白激酶受体B6",
+   "abbrev": [
+    "EphB6"
+   ],
+   "source_line": 2156
+  },
+  {
+   "en": "guanylate kinase associated protein (GK-associated protein)",
+   "zh": "鸟苷酸激酶相关蛋白",
+   "abbrev": [],
+   "source_line": 2886
+  },
+  {
+   "en": "llarge conductance voltage-and calcium-activated K+ (BK channels)",
+   "zh": "大电导钙激活钾离子通道",
+   "abbrev": [
+    "BK channels"
+   ],
+   "source_line": 3768
+  },
+  {
+   "en": "pentameric ligand-gated ion channels (pLGIC)",
+   "zh": "五聚体配体门控离子通道",
+   "abbrev": [
+    "pLGIC"
+   ],
+   "source_line": 5293
+  },
+  {
+   "en": "phospholipase A_2 (PLA_2)",
+   "zh": "磷脂酶A_2",
+   "abbrev": [
+    "PLA_2"
+   ],
+   "source_line": 5425
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

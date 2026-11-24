@@ -1,0 +1,103 @@
+68    Part I / Overall Perspective
+the intensity of sensation or speed of movement is the 
+frequency of the action potentials. Likewise, the dura­
+tion of a sensation or movement is determined by the 
+period over which action potentials are generated.
+In addition to the frequency of the action potentials, 
+the pattern of action potentials also conveys important 
+information. For example, some neurons are spon­
+taneously active in the absence of stimulation. Some 
+spontaneously active nerve cells (beating neurons) fire 
+action potentials regularly; others (bursting neurons) 
+fire in brief bursts of action potentials. These diverse 
+cells respond differently to the same excitatory synaptic 
+input. An excitatory synaptic potential may initiate one 
+or more action potentials in a cell that is not spontane­
+ously active, whereas that same input to spontaneously 
+active cells will simply increase the existing rate of firing.
+An even more dramatic difference is seen when 
+the input signal is inhibitory. Inhibitory inputs have 
+little information value in a silent cell. By contrast, in 
+spontaneously active cells, inhibition can have a pow­
+erful sculpting role. By establishing periods of silence 
+in otherwise ongoing activity, inhibition can produce a 
+complex pattern of alternating firing and silence where 
+none existed. Such subtle differences in firing patterns 
+may have important functional consequences for the 
+information transfer between neurons. Mathemati­
+cal modelers of neuronal networks have attempted 
+to delineate neural codes in which information is also 
+carried by the fine-grained pattern of firing—the exact 
+timing of each action potential.
+If signals are stereotyped and reflect only the most 
+elementary properties of the stimulus, how can they 
+carry the rich variety of information needed for complex 
+behavior? How is a message that carries visual informa­
+tion about a bee distinguished from one that carries pain 
+information about the bee’s sting, and how are these 
+sensory signals distinguished from motor signals for 
+voluntary movement? The answer is simple and yet is 
+one of the most important organizational principles of 
+the nervous system: Interconnected neurons form ana­
+tomically and functionally distinct pathways—labeled 
+lines—and it is these pathways of connected neurons, 
+these labeled lines, not individual neurons, that convey 
+information. The neural pathways activated by receptor 
+cells in the retina that respond to light are completely 
+distinct from the pathways activated by sensory cells in 
+the skin that respond to touch.
+The Output Component Releases Neurotransmitter
+When an action potential reaches a neuron’s terminal, 
+it stimulates the release of chemical substances from 
+the cell. These substances, called neurotransmitters, can be 
+small organic molecules, such as l-glutamate and ace­
+tylcholine, or peptides like substance P or LHRH (lute­
+inizing hormone–releasing hormone).
+Neurotransmitter molecules are held in subcellu­
+lar organelles called synaptic vesicles, which accumulate 
+in the terminals of the axon at specialized release sites 
+called active zones. To eject their transmitter substance 
+into the synaptic cleft, the vesicles move up to and fuse 
+with the neuron’s plasma membrane, then burst open 
+to release the transmitter into the synaptic cleft (the 
+extracellular space between the pre- and postsynaptic 
+cell) by a process known as exocytosis. The molecular 
+machinery of neurotransmitter release is described in 
+Chapters 14 and 15.
+The released neurotransmitter molecules are 
+the neuron’s output signal. The output signal is 
+thus graded according to the amount of transmit­
+ter released, which is determined by the number and 
+frequency of the action potentials that reach the pre­
+synaptic terminals (Figure 3–9C,D). After release, the 
+transmitter molecules diffuse across the synaptic cleft 
+and bind to receptors on the postsynaptic neuron. This 
+binding causes the postsynaptic cell to generate a syn­
+aptic potential. Whether the synaptic potential has an 
+excitatory or inhibitory effect depends on the type of 
+receptor in the postsynaptic cell, not on the particular 
+chemical neurotransmitter. The same transmitter sub­
+stance can have different effects at different receptors.
+The Transformation of the Neural Signal From 
+Sensory to Motor Is Illustrated by the 
+Stretch-Reflex Pathway
+As we have seen, the properties of a signal are trans­
+formed as the signal moves from one component of a 
+neuron to another or between neurons. In the stretch 
+reflex, when a muscle is stretched, the amplitude and 
+duration of the stimulus are reflected in the amplitude 
+and duration of the receptor potential generated in the 
+sensory neuron (Figure 3–10A). If the receptor poten­
+tial exceeds the threshold for an action potential in 
+that cell, the graded signal is transformed at the trig­
+ger zone into an action potential. Although individual 
+action potentials are all-or-none signals, the more the 
+receptor potential exceeds threshold, the greater the 
+depolarization and consequently the greater the fre­
+quency of action potentials in the axon. The duration 
+of the input signal also determines the duration of the 
+train of action potentials.
+The information encoded by the frequency and 
+duration of firing is faithfully conveyed along the 
+axon to its terminals, where the firing of action poten­
+tials determines the amount of transmitter released. 

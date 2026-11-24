@@ -1,0 +1,211 @@
+44
+Sleep and Wakefulness
+Sleep Has Many Functions
+Highlights
+S
+leep is a remarkable state. It consumes fully a 
+third of our lives—approximately 25 years in the 
+average lifetime—yet we know little about what 
+happens in the brain during this daily excursion. Per­
+haps even more surprising, the exact functions of sleep 
+and of dreaming, one of the more noteworthy compo­
+nents of sleep, are still unknown.
+Although the psychological content of dreams 
+has been a rich subject of speculation from Plato and 
+Aristotle to Sigmund Freud, we still do not understand 
+whether dreams carry deep personal meaning, as 
+Freud hypothesized, or represent the brain “throwing 
+out its trash,” the bits and pieces of daily experience 
+that are not worth retaining, as Francis Crick specu­
+lated. One function of sleep may be to allow synap­
+tic remodeling and consolidation of memory traces 
+reflecting the day’s experiences, but the role of dream­
+ing in this process remains a subject of intense debate.
+When studying sleep and wakefulness, research­
+ers typically use a polysomnogram, which consists of 
+three physiological measures: brain activity measured 
+by an electroencephalogram (EEG) (see Figure 58–1), 
+eye movements recorded by an electro-oculogram 
+(EOG), and muscle tone measured by an electromyo­
+gram (EMG) (Figure 44–1B). In clinical polysomno­
+grams, respiration is also measured, as breathing 
+during sleep is disrupted in many patients with sleep 
+disorders.
+Sleep Consists of Alternating Periods of REM Sleep 
+and Non-REM Sleep
+The Ascending Arousal System Promotes Wakefulness
+The Ascending Arousal System in the Brain Stem and 
+Hypothalamus Innervates the Forebrain
+Damage to the Ascending Arousal System 
+Causes Coma
+Circuits Composed of Mutually Inhibitory Neurons 
+Control Transitions From Wake to Sleep and From 
+Non-REM to REM Sleep
+Sleep Is Regulated by Homeostatic and Circadian Drives
+The Homeostatic Pressure for Sleep Depends on 
+Humoral Factors
+Circadian Rhythms Are Controlled by a Biological Clock 
+in the Suprachiasmatic Nucleus
+Circadian Control of Sleep Depends on 
+Hypothalamic Relays
+Sleep Loss Impairs Cognition and Memory
+Sleep Changes With Age
+Disruptions in Sleep Circuitry Contribute to 
+Many Sleep Disorders
+Insomnia May Be Caused by Incomplete Inhibition of the 
+Arousal System
+Sleep Apnea Fragments Sleep and Impairs Cognition
+Narcolepsy Is Caused by a Loss of Orexinergic Neurons
+REM Sleep Behavior Disorder Is Caused by Failure of 
+REM Sleep Paralysis Circuits
+Restless Legs Syndrome and Periodic Limb Movement 
+Disorder Disrupt Sleep
+Non-REM Parasomnias Include Sleepwalking, Sleep 
+Talking, and Night Terrors
+
+Chapter 44 / Sleep and Wakefulness    1081
+Figure 44–1  Electrophysiological pat­
+terns of wakefulness and sleep.
+A. A hypnogram or graph showing the 
+progression of sleep stages over a typical 
+night in a healthy young person. Periods 
+of rapid eye movement (REM) sleep alter­
+nate with non-REM sleep about every 90 
+minutes. An individual typically progresses 
+from the awake state into light non-REM 
+sleep (N1) then progressively deeper non-
+REM sleep (N2, N3), then back to lighter 
+non-REM sleep before the first period 
+of REM sleep occurs (light blue bars). 
+As the night progresses, the individual 
+spends less time in the deepest stage of 
+non-REM sleep, and the duration of REM 
+sleep periods increases.
+B. The records show the components of 
+the polysomnogram used to distinguish 
+sleep stages. The electro-oculogram (EOG) 
+records eye movements from electrodes 
+on either side of the eyes. The electroen­
+cephalogram (EEG) records cortical field 
+potentials from the scalp; the electromyo­
+gram (EMG) records muscle fiber firing 
+through the skin. During the awake state, 
+the EOG shows voluntary eye move­
+ments, the EEG shows fast low-amplitude 
+activity, and the EMG shows variable mus­
+cle tone. Stage N1 sleep is characterized 
+by a slight slowing of EEG frequencies 
+and slow roving eye movements, with less 
+EMG activity; stage N2 is characterized by 
+bursts of 12- to 14-Hz activity called sleep 
+spindles and high-voltage slow waves 
+called K-complexes; stage N3 is domi­
+nated by high-voltage slow waves. During 
+REM sleep, the EEG is similar to that of 
+the awake state. Rapid eye movements 
+can be seen on the EOG, but the EMG is 
+so silent that contamination by tiny elec­
+trocardiogram signals can sometimes be 
+seen (as in the illustrated case).
+A  Hypnogram
+B  Components of the polysomnogram
+REM
+REM
+REM
+REM
+REM
+N1
+Awake
+REM
+N2
+N3
+N1
+Awake
+REM
+N2
+N3
+1
+0
+2
+3
+4
+5
+6
+7
+8
+Time (hours)
+Eye movement
+Spindle
+K complex
+Eye movement
+(EOG) 
+Muscle ﬁber activity
+(EMG)
+Brain activity
+(EEG)
+Slow wave
+During wakefulness, the EEG is characterized by 
+mainly high-frequency, low-voltage activity, indica­
+tive of the unique activity of individual cortical neu­
+rons; the EOG shows frequent eye movements; and the 
+EMG shows moderate and variable muscle tone. Dur­
+ing quiet wakefulness, with eyes closed, rhythmic EEG 
+waves in the alpha range (8–13 Hz) are common, par­
+ticularly over the occipital region. For most of the sleep 
+period, the EEG shows slower activity, but periodically 
+during the night, there are shifts into a sleep state with 
+a faster, lower-voltage EEG, loss of muscle tone, and 
+rapid eye movements called rapid eye movement 
+(REM) sleep. The entire period of slow EEG activity, 
+from light drowsiness to deep sleep, is referred to as 
+non-REM sleep and is divided into three stages, N1 to 
+N3 (Figure 44–1).
+Sleep Consists of Alternating Periods of REM 
+Sleep and Non-REM Sleep
+As an individual becomes drowsy and transitions into 
+light non-REM sleep (stage N1), the EEG slows and 
+shows waves in the theta range (4−7 Hz) (Figure 44–1B). 
+
+1082    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+Consciousness begins to fade during stage N1, but the 
+individual may still be awakened by minimal stimula­
+tion. Stage N2 often contains some slow EEG activity 
+in the theta and delta range (0.5−4 Hz) as well as sleep 
+spindles, 10- to 16-Hz waxing and waning EEG oscil­
+lations lasting 1 to 2 seconds, typically with a gradual 
+onset and offset so the EEG waves resemble an old-
+fashioned spindle tapered at both ends. The EEG also 
+may show large, single slow waves called K-complexes 
+(Figure 44–1B). During stage N3, the EEG shows abun­
+dant, very slow EEG delta activity. During stages N2 
+and N3, people are generally unconscious of the world 
+around them as the slow cortical activity disrupts 
+information processing. Across all stages of non-REM 
+sleep, eye movements are absent, muscle tone is low, 
+breathing is slow and regular, and body temperature 
+falls.
+Slow EEG activity and sleep spindles arise, respec­
+tively, from cortico-cortical and cortico-thalamic elec­
+trophysiological interactions. During non-REM sleep, 
+the membrane potential of cortical pyramidal neurons 
+fluctuates between Up states (when they are depolarized 
+and fire) and Down states (when they are hyperpolarized 
+and silent). These slow oscillations in membrane poten­
+tial, which occur even in an isolated cortical slab, corre­
+late with slow waves in the EEG. During stage N2 sleep, 
+spindles arise from an interaction of neurons in the 
+reticular nucleus of the thalamus and thalamocortical 
+relay neurons. Thalamocortical neurons are generally 
+hyperpolarized and inactive during non-REM sleep, 
+but inhibition from the reticular thalamic neurons can 
+result in the opening of low-threshold Ca2+ channels, 
+which drive a burst of Na+ spikes in the thalamocorti­
+cal neurons. The thalamocortical neurons then excite 
+and recruit more reticular neurons, initiating the next 
+cycle of the sleep spindle. This pattern of inhibition and 
+excitation repeats about every 100 ms, and after several 
+cycles, the spindle activity wanes as the reticular neu­
+rons become less responsive (Figure 44–2).
+After about 90 minutes of sleep, people usually 
+enter the stage known as REM sleep, a period in which 
+dreams

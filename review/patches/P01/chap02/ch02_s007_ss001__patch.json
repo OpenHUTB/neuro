@@ -1,0 +1,150 @@
+{
+ "unit_id": "ch02_s007_ss001",
+ "applied": [
+  {
+   "unit_id": "ch02_s007_ss001",
+   "line_start": 856,
+   "original": "男性明显占优势",
+   "replacement": "男性患者明显占多数，平均而言，受影响的男孩人数是女孩的 3 倍。\n",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“占优势”用于比较双方优劣，不能表示患病人数的性别分布；此处指男性患者居多。",
+   "basis": "汉语搭配习惯；上文“受影响的男孩是女孩的 3 倍”",
+   "confidence": 0.6,
+   "agent": "grammar",
+   "composed_from": [
+    "受影响的男孩是女孩的 3 倍",
+    "男性明显占优势"
+   ]
+  },
+  {
+   "unit_id": "ch02_s007_ss001",
+   "line_start": 857,
+   "original": "临床症状，在生命的前3年出现",
+   "replacement": "临床症状在生命的前3年出现",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "主语与谓语之间误加逗号，割裂句子成分。",
+   "basis": "style_rules §一.7；汉语句读规则",
+   "confidence": 0.85,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch02_s007_ss001",
+   "line_start": 866,
+   "original": "人类行为 (语言、复杂智力和人际互动) 提供了洞察力",
+   "replacement": "人类行为（语言、复杂智力和人际互动）提供了洞察力",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "中文正文夹注应使用全角括号且不留空格，此处用半角括号加空格，与本小节其他处（如 877、884 行全角括号）不一致。",
+   "basis": "style_rules §一.7 中英文标点混用",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch02_s007_ss001",
+   "line_start": 870,
+   "original": "首次发现也表明",
+   "replacement": "虽然孤独症谱系障碍的综合症形式只占所有病例的一小部分，但在更常见的所谓“特发性”或“非综合症”形式的障碍中，最初的发现也表明罕见突变扮演了重要角色，这些突变具有重大的生物学效应。\n",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "“首次发现”作名词指“第一次发现这一事件”，与“也表明”搭配生硬；原意为“最初的（那些）发现也表明”。",
+   "basis": "汉语名词性短语习惯",
+   "confidence": 0.6,
+   "agent": "grammar",
+   "composed_from": [
+    "首次发现也表明",
+    "综合征形式",
+    "非综合征"
+   ]
+  },
+  {
+   "unit_id": "ch02_s007_ss001",
+   "line_start": 871,
+   "original": "突变， 一种",
+   "replacement": "突变，一种",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "全角逗号后多出一个半角空格。",
+   "basis": "style_rules §一.7；排版体例",
+   "confidence": 0.9,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch02_s007_ss001",
+   "line_start": 889,
+   "original": "测序技术的发展，最初集中在",
+   "replacement": "测序技术的发展最初集中在",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "主语“测序技术的发展”与谓语“集中在”之间误加逗号。",
+   "basis": "style_rules §一.7；汉语句读规则",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch02_s007_ss001",
+   "line_start": 892,
+   "original": "最高度置信",
+   "replacement": "最高置信度",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "“最高度置信”语序不合汉语，“达到……置信度”才是常用搭配。",
+   "basis": "“达到最高置信度”为统计学通行表述",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch02_s007_ss001",
+   "line_start": 893,
+   "original": "在统计学上显著过量",
+   "replacement": "在统计学上显著富集",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "overrepresented 在基因富集分析中通译“富集”，“过量”指数量过多，不表示统计上的过度代表。",
+   "basis": "生物信息学通行译法；不涉及全书统一",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch02_s007_ss001",
+   "line_start": 894,
+   "original": "的目标。",
+   "replacement": "此外，编码\\textit{核糖核酸}的风险基因数量超过预期，这些\\textit{核糖核酸}是脆性 X 智力迟钝蛋白和/或在早期大脑发育中活跃蛋白质的靶标。\n",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "target（分子靶点）应译“靶标/靶点”，“目标”指目的，与 RNA-蛋白结合关系不符。",
+   "basis": "分子生物学通行译法；不涉及全书统一",
+   "confidence": 0.7,
+   "agent": "grammar",
+   "composed_from": [
+    "脆性 X 智力低下蛋白",
+    "的目标。"
+   ]
+  },
+  {
+   "unit_id": "ch02_s007_ss001",
+   "line_start": 872,
+   "original": "携带有NLGN4X的功能丧失突变",
+   "replacement": "携带有神经连接蛋白4X的功能丧失突变",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同一基因在 871 行已译作“神经连接蛋白4X”（preface.tex:4686 neuroligin 4X (NLGN4X) && 神经连接蛋白4X），紧邻行改用裸缩写 NLGN4X；README 体例要求尽量不用英文缩写、使用中文全称。",
+   "basis": "preface.tex:4686 + 本书体例（README 241–249 行）+ 本节 871 行",
+   "confidence": 0.75,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch02_s007_ss001",
+   "line_start": 883,
+   "original": "这些CNVs",
+   "replacement": "这些拷贝数变异",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "copy number variation 全书及本节 876–878、884、888 行均作“拷贝数变异”（preface.tex:1452 登记 CNV && 拷贝数变异）；README 体例要求尽量不用英文缩写，此处裸用复数缩写 CNVs 与全节体例不符。",
+   "basis": "preface.tex:1452 + 本节 876/877/878/884/888 行",
+   "confidence": 0.85,
+   "agent": "terms"
+  }
+ ]
+}

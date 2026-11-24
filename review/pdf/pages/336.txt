@@ -1,0 +1,100 @@
+Chapter 13 / Synaptic Integration in the Central Nervous System     291
+more profoundly than opening Cl− channels (assum­
+ing a similar-size synaptic conductance), generating a 
+more “subtractive” inhibition. GABAB responses turn 
+on more slowly and persist for a longer time compared 
+with GABAA responses.
+Paradoxically, under some conditions, the activa­
+tion of GABAA receptors in brain cells can cause exci­
+tation. This is because the influx of Cl− after intense 
+periods of stimulation can be so great that the intracel­
+lular Cl− concentration increases substantially. It may 
+even double. As a result, the Cl− equilibrium potential 
+may become more positive than the resting potential. 
+Under these conditions, the opening of Cl− channels 
+leads to Cl− efflux and depolarization of the neuron. 
+Such depolarizing Cl− responses occur normally in 
+many neurons in newborn animals, where the intracel­
+lular Cl− concentration tends to be high even at rest. 
+This is because the K+-Cl− cotransporter responsible for 
+maintaining low intracellular Cl− is expressed at low 
+levels during early development (Chapter 9). Depo­
+larizing Cl− responses may also occur in the distal 
+dendrites of more mature neurons and perhaps also 
+at their axon initial segment. Such excitatory GABAA 
+receptor actions in adults may contribute to epileptic 
+discharges in which large, synchronized, and depolar­
+izing GABA responses are observed.
+Some Synaptic Actions in the Central 
+Nervous System Depend on Other 
+Types of Ionotropic Receptors
+A minority of fast excitatory synaptic actions in the 
+brain are mediated by the neurotransmitter serotonin 
+(5-HT) acting at the 5-HT3 class of ionotropic receptor-
+channels. These pentameric receptors, which are made 
+up of subunits with four transmembrane segments, 
+are structurally similar to nicotinic ACh receptors. Like 
+the ACh receptor-channels, 5-HT3 receptor-channels are 
+permeable to monovalent cations and have a reversal 
+potential near 0 mV.
+Ionotropic receptors for adenosine triphosphate 
+(ATP) serve an excitatory function at other selected 
+synapses and constitute a third family of transmitter-
+gated ion channels. These so-called purinergic recep­
+tors (named for the purine ring in adenosine) occur 
+on smooth muscle cells innervated by sympathetic 
+neurons of the autonomic ganglia as well as on cer­
+tain central and peripheral neurons. At these synapses, 
+ATP activates an ion channel that is permeable to both 
+monovalent cations and Ca2+, with a reversal potential 
+near 0 mV. Several genes coding for this family of iono­
+tropic ATP receptors (termed the P2X receptors) have 
+been identified. The amino acid sequence and subu­
+nit structure of these ATP receptors are different from 
+the other two ligand-gated channel families. An X-ray 
+crystal structure of the P2X receptor reveals that it has 
+an exceedingly simple organization in which three 
+subunits, each containing only two transmembrane 
+segments, surround a central pore (Figure 13–4C).
+Excitatory and Inhibitory Synaptic Actions Are 
+Integrated by Neurons Into a Single Output
+Each neuron in the central nervous system is con­
+stantly bombarded by an array of synaptic inputs 
+from many other neurons. A single motor neuron, for 
+example, may be the target of as many as 10,000 differ­
+ent presynaptic terminals. Some are excitatory, others 
+inhibitory; some are strong, others weak. Some inputs 
+contact the motor cell on the tips of its apical dendrites, 
+others on proximal dendrites, some on the dendritic 
+shaft, others on the soma. The different inputs can rein­
+force or cancel one another. How does a given neuron 
+integrate these signals into a coherent output?
+As we saw earlier, the synaptic potentials pro­
+duced by a single presynaptic neuron typically are 
+not large enough to depolarize a postsynaptic cell to 
+the threshold for an action potential. The EPSPs pro­
+duced in a motor neuron by most stretch-sensitive 
+afferent neurons are only 0.2 to 0.4 mV in amplitude. If 
+the EPSPs generated in a single motor neuron were to 
+sum linearly, at least 25 afferent neurons would have to 
+fire together and release transmitter to depolarize the 
+trigger zone by the 10 mV required to reach threshold. 
+But at the same time the postsynaptic cell is receiving 
+excitatory inputs, it may also be receiving inhibitory 
+inputs that prevent the firing of action potentials by 
+either a subtractive or shunting effect.
+The net effect of the inputs at any individual 
+excitatory or inhibitory synapse will therefore depend 
+on several factors: the location, size, and shape of the 
+synapse; the proximity and relative strength of other 
+synergistic or antagonistic synapses; and the rest­
+ing potential of the cell. And, in addition, all of this 
+is exquisitely dependent on the timing of the excita­
+tory and inhibitory input. Inputs are coordinated in 
+the postsynaptic neuron by a process called neuronal 
+integration. This cellular process reflects the task that 
+confronts the nervous system as a whole. A cell at any 
+given moment has two options: to fire or not to fire 
+an action potential. Charles Sherrington described 
+the brain’s ability to choose between competing alter­
+natives as the integrative action of the nervous system. 

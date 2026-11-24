@@ -1,0 +1,17 @@
+{
+ "unit_id": "ch00_g004",
+ "applied": [
+  {
+   "unit_id": "ch00_g004",
+   "line_start": 276,
+   "original": "聚集蛋白",
+   "replacement": "集聚蛋白",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "agrin 的中文规范名为“集聚蛋白”。chap48 全章约 25 处使用“集聚蛋白”（如 464、465、471、474、477、482、488、493、496、497 行），术语表与 chap48 仅 3 处（463、472、512）作“聚集蛋白”；且“聚集蛋白”易与另一种细胞外基质蛋白聚糖 aggrecan（聚集蛋白聚糖）混淆。术语表为全书名词权威，应改为多数且更准确的“集聚蛋白”，由后续全局 pass 清理 chap48 的 3 处孤例。",
+   "basis": "chap48 内部多数用例 + 神经生物学通行译名（agrin=集聚蛋白；aggrecan=聚集蛋白聚糖）",
+   "confidence": 0.82,
+   "agent": "terms"
+  }
+ ]
+}

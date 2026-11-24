@@ -1,0 +1,39 @@
+Chapter 22 / Low-Level Visual Processing: The Retina    533
+Figure 22–11  Responses of ganglion cells in the cat retina 
+to moving objects.
+A. The firing rate of an ON ganglion cell in response to a vari­
+ety of bars (white or black, various widths) moving across the 
+retina. Each bar moves at 10° per second; 1° corresponds to 
+180 μm on the retina. In response to the white bar, the firing 
+rate first decreases as the bar passes over the receptive-field 
+surround (1), increases as the bar enters the center (2), and 
+decreases again as the bar passes through the surround on 
+the opposite side (3). The dark bar elicits responses of the 
+opposite sign. Because ganglion cells similar to this one are 
+distributed throughout the retina, one can also interpret this 
+curve as an instantaneous snapshot of activity in a population 
+of ganglion cells, where the horizontal axis represents loca­
+tion on the retina. In effect, this activity profile is the neural 
+representation of the moving bar transmitted to the brain. A 
+complementary population of OFF ganglion cells (not shown 
+here) conveys another neural activity profile in parallel. In this 
+way, both bright and dark edges can be signaled by a sharp 
+increase in firing.
+B. A simple model of retinal processing that incorporates 
+center-surround antagonism and a transient temporal filter is 
+used to predict ganglion-cell firing rates. The predictions match 
+the essential features of the responses in part A. (Reproduced, 
+with permission, from Rodieck 1965. Copyright © 1965 
+Elsevier Ltd.)
+50 spikes/s
+1 s
+2°
+5°
+0.5°
+2
+1
+3
+White bar
+Black bar
+A  ON cell response
+B  Model prediction

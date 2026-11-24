@@ -1,0 +1,96 @@
+Chapter 41 / The Hypothalamus: Autonomic, Hormonal, and Behavioral Control of Survival     1015
+Modality-Specific Hypothalamic Neurons Link 
+Interoceptive Sensory Feedback With Outputs 
+That Control Adaptive Behaviors and 
+Physiological Responses
+General principles of hypothalamic function have 
+emerged over several decades. Neurons in the periph­
+ery and brain respond when parameters under homeo­
+static control are disturbed. Such neurons can respond 
+directly to the stimulus or indirectly to changes in 
+hormones and other factors that track the regulated 
+parameter. This sensory information is then relayed 
+to functionally appropriate regulatory neurons in a 
+particular site (or sites) within the hypothalamus. 
+Once the information is integrated by hypothalamic 
+neurons, the results are then conveyed downstream 
+to motor circuits that control specific behaviors and 
+physiological responses. The result is a coordinated 
+corrective response (eg, warmth-seeking plus heat pro­
+duction and retention, thirst plus water retention by the 
+kidney, or hunger plus decreased energy expenditure).
+Our understanding of the functions of hypo­
+thalamic neurons has been refined recently using 
+optogenetic and chemogenetic techniques in active 
+animals. By selectively activating subsets of hypo­
+thalamic neurons, one can evoke specific behaviors 
+and physiological responses, even when the need is 
+totally absent. Key regulatory neurons for body tem­
+perature are located in the median preoptic nucleus 
+(MnPO). Water balance is regulated by neurons in 
+three sites—the MnPO, the vascular organ of the 
+lamina terminalis (OVLT), and the subfornical organ 
+(SFO)—and energy balance by neurons in the arcuate 
+nucleus (Figure 41–2A).
+Modality-Specific Hypothalamic Neurons Also 
+Receive Descending Feedforward Input Regarding 
+Anticipated Homeostatic Challenges
+In addition to input from sensory signals that provide 
+important feedback regarding the status of the body, 
+key regulatory neurons in the hypothalamus receive 
+“top-down” feedforward inputs from neurons that 
+anticipate future homeostatic challenges. For exam­
+ple, when food-deprived animals detect cues that 
+predict the availability of food, there is a rapid drop 
+in the firing of hunger-promoting neurons in the 
+arcuate nucleus even before food is ingested. Such 
+top-down feedforward control prepares the body 
+for anticipated homeostatic challenges. In addition, 
+such rapid regulation, by countering an aversive 
+state represented by high activity in deficiency-
+driven neurons, could be important for motivating 
+deficiency-based behaviors such as thirst and hun­
+ger (discussed below).
+Next, we examine two effectors arms of the hypo­
+thalamus—the autonomic motor system and the neu­
+roendocrine system.
+The Autonomic System Links the Brain to 
+Physiological Responses
+Although the autonomic motor system implements 
+many of the physiological responses initiated by the 
+hypothalamus, the autonomic system is also regulated 
+by circuits in the brain stem and spinal cord (Chapter 40). 
+As a consequence, autonomic functions vary in their 
+dependence on the hypothalamus. For example, mictu­
+rition is largely independent of the hypothalamus, while 
+blood pressure regulation depends heavily on circuits in 
+the brain stem but can also be modulated by the hypo­
+thalamus. In contrast, thermogenesis by brown adipose 
+tissue is largely subservient to the hypothalamus.
+Visceral Motor Neurons in the Autonomic System 
+Are Organized Into Ganglia
+Unlike the somatic motor system, in which motor neu­
+rons are located in the ventral spinal cord and brain 
+stem, the cell bodies of autonomic motor neurons are 
+found in enlargements of peripheral nerves called 
+ganglia.1 The autonomic motor neurons innervate 
+secretory epithelial cells in glands, smooth and cardiac 
+muscle, and adipose tissue.
+Efforts to understand the principles of organiza­
+tion of autonomic ganglia began in 1880 in England 
+with the work of Walter Gaskell and were later contin­
+ued by John N. Langley. They stimulated autonomic 
+nerves and observed the responses of end organs (eg, 
+vasoconstriction, piloerection, sweating, pupillary 
+constriction). They used nicotine to block signals from 
+individual ganglia to test interactions between ganglia. 
+Langley proposed that specific chemical substances 
+must be released by preganglionic neurons of the auto­
+nomic ganglia and that these substances act by bind­
+ing to receptors on the postganglionic neurons, which 
+target the end organs. These ideas set the stage for the 
+later investigations of chemical synaptic transmission. 
+1The peripheral nerves also have sensory ganglia, located on the dor­
+sal roots of the spinal cord and on five of the cranial nerves: trigemi­
+nal (V), facial (VII), vestibulocochlear (VIII), glossopharyngeal (IX), 
+and vagus (X) (Chapter 40).

@@ -1,0 +1,103 @@
+1246    Part VII / Development and the Emergence of Behavior
+exploring whether interference with that shared path­
+way might neutralize the impact of many inhibitors in 
+one fell swoop.
+Injury-Induced Scarring Hinders Axonal 
+Regeneration
+Myelin debris is not the only source of growth-inhibiting 
+material in the injured brain or spinal cord. As noted 
+earlier, astrocytes become activated and proliferate fol­
+lowing injury, acquiring features of reactive astrocytes 
+that generate scar tissue at sites of injury. Scarring is 
+an adaptive response that helps to limit the size of the 
+injury, reestablish the blood-brain barrier, and reduce 
+inflammation.
+But the scar itself hinders regeneration in two 
+ways: through mechanical interference with axon 
+growth and through growth-inhibiting effects of pro­
+teins produced by cells within the scar. Chief among 
+these inhibitors are a class of chondroitin sulfate pro­
+teoglycans (CSPG) that are produced in abundance by 
+reactive astrocytes and directly inhibit axon extension 
+by interaction with tyrosine phosphatase receptors on 
+axons (Figure 50–8). Attention has therefore focused 
+on ways of dissolving the glial scar by infusion of an 
+enzyme called chondroitinase, which breaks down the 
+sugar chains on CSPG. This treatment promotes axon 
+regeneration and functional recovery in animals. Drugs 
+that reduce inflammation and decrease scarring, nota­
+bly prednisolone, are also beneficial if administered 
+shortly after injury, before the scar forms.
+An Intrinsic Growth Program Promotes 
+Regeneration
+So far, we have emphasized differences between the 
+local environments of peripheral and central axons. 
+However, environmental differences cannot com­
+pletely account for the poor regeneration of central 
+axons. Even though they can regenerate in peripheral 
+nerves, central axons grow much less well than periph­
+eral axons when navigating the same path. Thus, adult 
+central axons may be less capable than peripheral 
+axons of regeneration.
+In support of this idea, experiments in tissue cul­
+ture have shown that the growth potential of central 
+neurons decreases with age, whereas mature periph­
+eral neurons extend axons robustly in a favorable envi­
+ronment. One potential explanation for this difference 
+is variation in the expression of proteins thought to 
+be critical for optimal axon elongation. One example 
+is the 43 kDa growth-associated protein, or GAP-43. 
+This protein is expressed at high levels in embryonic 
+central and peripheral neurons. In peripheral neurons, 
+the level remains high in maturity and increases even 
+more following axotomy, whereas in central neurons, 
+its expression decreases as development proceeds. 
+Transcription factors required to coordinate axonal 
+growth programs are also expressed at high levels 
+during development, and then are downregulated in 
+maturity.
+Is this reduced ability of central axons to regener­
+ate reversible? Hope is provided by two sets of stud­
+ies. One involves what has been called a “conditioning 
+lesion.” Recall that primary sensory neurons in dorsal 
+root ganglia have a bifurcated axon, with a peripheral 
+branch that extends to skin, muscle, or other targets, 
+and a central branch that enters the spinal cord. The 
+peripheral branch regenerates well following injury, 
+whereas the central branch regenerates poorly. How­
+ever, the central branch will regenerate successfully if 
+the peripheral branch is damaged several days before 
+the central branch is damaged (Figure 50–9). Some­
+how, prior injury or conditioning lesion activates an 
+axonal growth program.
+One component of the growth program respon­
+sible for regeneration of the central branch appears 
+to be cyclic adenosine monophosphate (cAMP). This 
+second-messenger molecule activates enzymes that in 
+turn promote neurite outgrowth. Levels of cAMP are 
+high when neurons initially form circuits; they decline 
+postnatally in central but not peripheral neurons. In 
+some instances, increased supplies of cAMP or pro­
+teins normally activated by cAMP can promote regen­
+eration of central axons following injury. Accordingly, 
+drugs that increase cAMP levels or activate targets of 
+cAMP are being actively considered as therapeutic 
+agents to be administered following spinal cord injury.
+A second group of investigations has manipulated 
+developmentally regulated intrinsic factors to restore 
+regenerative ability in adults. For example, injury 
+sometimes leads to formation of cytokines such as cili­
+ary neurotrophic factors (CNTFs) that promote growth 
+by activating a signaling pathway involving molecules 
+called JAK and STAT that travel to the nucleus and 
+regulate a growth program. In adults, however, the 
+pathway is inhibited by a protein called suppressor of 
+cytokine signaling 3 (SOCS3). Deletion of the SOCS3 
+gene in mice relieves the inhibition and augments the 
+ability of cytokines to promote regeneration of injured 
+axons (Figure 50–10A).
+Similarly, a signaling pathway involving the kinase 
+mammalian target or rapamycin (mTOR) regulates 
+energy metabolism, promoting an anabolic growth-
+promoting state required for axon regeneration. How­
+ever, mTOR is downregulated as central neurons 

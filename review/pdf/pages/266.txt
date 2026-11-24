@@ -1,0 +1,95 @@
+Chapter 10 / Propagated Signaling: The Action Potential    221
+would produce an outward movement of charge that 
+should precede the opening of the channel. Upon 
+membrane repolarization the charge would move in 
+the opposite direction, closing the channel. Because 
+the mobile charge movement is confined to the mem­
+brane, it is a type of capacitive current. This gating 
+charge movement was predicted to generate a small 
+outward current (or gating current), which was later 
+confirmed when the membrane current was examined 
+using very sensitive techniques. Blocking the inward 
+ionic current with tetrodotoxin revealed a small out­
+ward capacitive current during the time the channels 
+were activating (Figure 10–10A). In later experiments, 
+this gating current (Ig) was progressively reduced by 
+mutating the positively charged lysine and arginine 
+residues in the four S4 transmembrane regions of the 
+Na+ channel to neutral residues. Thus, the gating cur­
+rent is produced by outward movement of the posi­
+tively charged residues in the S4 regions through the 
+membrane electric field (Chapter 8). Voltage-gated K+ 
+and Ca2+ channels also generate gating currents during 
+channel opening.
+Figure 10–8  The refractory 
+period is associated with 
+recovery of the sodium chan­
+nels from inactivation. Left: 
+The voltage response of a 
+mouse dorsal root ganglion 
+neuron to two current pulses 
+(bottom traces). The first trig­
+gers an action potential; the 
+second triggers a variable volt­
+age response depending on 
+the delay between the current 
+pulses. Right: Sodium currents 
+recorded under voltage clamp 
+in the same cell evoked by two 
+depolarizing voltage pulses sep­
+arated by the intervals indicated 
+in the records on the left. In this 
+neuron, the refractory period 
+corresponds to the time needed 
+for recovery of about 20% of 
+the sodium channels. (Data 
+from Pin Liu and Bruce Bean.)
+Vm
+(mV)
+INa
+Time
+Time
+–80
+–10 mV
+–75 mV
+8 ms
+8 ms
+12 ms
+12 ms
+40 ms
+40 ms
+3 nA
+0.5 nA
+–40
+0
+40
+–80
+–40
+0
+40
+–80
+–40
+0
+40
+Recent experiments have shown that the four S4 
+transmembrane regions of the Na+ channel move with 
+different time courses. Movement of the S4 regions of 
+the first three domains (DI, DII, DIII) occurs first and 
+is associated with channel activation. Movement of 
+the S4 region of domain IV occurs more slowly and is 
+associated with inactivation. Inactivation of Na+ chan­
+nels likely involves a series of conformational changes 
+whereby outward movement of the S4 region of domain 
+IV enables binding of the cytoplasmic linker connecting 
+domains III and IV to a binding site near the intracellular 
+ends of the pore-forming S6 helices, stabilizing a noncon­
+ducting inactivated state of the pore (Figure 10–10B,C).
+Control of channel activation by gating charges 
+results in a characteristic feature of voltage-dependent 
+channels: The conductance change occurs over a rela­
+tively narrow range of Vm with a saturating value 
+for larger depolarizations. When peak INa is meas­
+ured over a wide range of Vm and then converted to 
+a conductance, as illustrated in Figure 10–6, the volt­
+age dependence of peak conductance has a sigmoid 
+shape (Figure 10–11). Activation of voltage-dependent 

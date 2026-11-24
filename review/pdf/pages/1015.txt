@@ -1,0 +1,104 @@
+970    Part V / Movement
+A recent study explored what types of activity 
+patterns are easier and more difficult for the brain to 
+generate. They found that it was easier for subjects to 
+learn new associations between existing activity pat­
+terns and cursor movements than to generate novel 
+activity patterns. This finding has implications for 
+our ability to learn everyday skills. A second class of 
+studies involves asking how the activity of neurons 
+that directly control movement differ from those that 
+do not directly control movement. In a BMI, one can 
+choose to use only a subset of the recorded neurons 
+(the output neurons) for controlling movements. At 
+the same time, other neurons (the nonoutput neurons) 
+can be passively monitored without being used for 
+controlling movements. Comparing the activity of out­
+put and nonoutput neurons can provide insight into 
+how a network of neurons internally processes infor­
+mation and relays only some of that information to 
+other networks.
+Using this paradigm, a recent study recorded 
+neural activity simultaneously in the primary cortex 
+and striatum and designated a subset of the M1 neu­
+rons as the output neurons for controlling the BMI. 
+They found that, during BMI learning, M1 neurons 
+that were most relevant for behavior (the output 
+neurons) preferentially increased their coordination 
+with the striatum, which is known to play an impor­
+tant role during natural behavior (Chapter 38). 
+Identifying output versus nonoutput neurons in 
+a study using arm or eye movements would be 
+challenging.
+BMIs Raise New Neuroethics Considerations
+A growing number of biomedical ethics considerations 
+centered on the brain have arisen from the dramatic 
+expansion in our understanding of neuroscience and 
+our capabilities with neurotechnology. These advances 
+are driven by society’s curiosity about the function­
+ing of the brain, the least-well understood organ in 
+the body, as well as the desire to address the massive 
+unmet need of those suffering from neurological dis­
+ease and injury. The use of BMIs raises new ethical 
+questions for four principal reasons.
+First, recording high-fidelity signals (ie, spike 
+trains) involves risk, including the risks associated 
+with initial implantation of the electrodes as well 
+as possible biological (immunological or infectious) 
+responses during the lifetime of the electrodes and the 
+associated implanted electronics. Electrodes implanted 
+for long periods currently have functional lifetimes on 
+the order of many months to a few years, during which 
+time glial scar tissue can form around the electrodes 
+and electrode materials can fail. Efforts to increase the 
+functional lifetime of electrodes range from nanoscale 
+flexible electrodes made with new materials to mitigat­
+ing immunological responses, as is done with cardiac 
+stents.
+For these reasons, patients considering receiving 
+implanted recording technologies will need to evalu­
+ate the risks and benefits of a BMI, as is the case for 
+all medical interventions. It is important for patients to 
+have options, as each person has personal preferences 
+involving willingness to undergo surgery, desire for 
+functional restoration and outcome, and cosmesis—be 
+it while deliberating cancer treatment or BMI treat­
+ment. BMIs based on different neural sensors (Figure 
+39–2) have different risks and benefits.
+Second, because BMIs can read out movement 
+information from the brain at fine temporal resolu­
+tion, it seems plausible that they will be able to read 
+out more personal and private types of information as 
+well. Future neuroethics questions that may arise as 
+the technology becomes more sophisticated include 
+whether it is acceptable, even with patient consent, 
+to read out memories that may otherwise be lost to 
+Alzheimer disease; promote long-term memory con­
+solidation by recording fleeting short-term memories 
+and playing them back directly into the brain; read 
+out subconscious fears or emotional states to assist 
+desensitization psychotherapy; or read out potential 
+intended movements, including speech, that would 
+not naturally be enacted.
+Third, intracortical write-in BMIs, similar to DBS 
+systems currently used to reduce tremor, may one day 
+evoke naturalistic spatial-temporal activity patterns 
+across large populations of neurons. In the extreme 
+it may not be possible for a person to distinguish 
+self-produced and volitional neural activity patterns 
+from artificial or surrogate patterns. Although there 
+are numerous therapeutic and beneficial reasons for 
+embracing this technology, such as reducing tremor 
+or averting an epileptic seizure, more dubious uses 
+can be envisioned such as commandeering a person’s 
+motor, sensory, decision making, or emotional valence 
+circuits.
+Finally, ethical questions also involve the limits 
+within which BMIs should operate. Current BMIs 
+focus on restoring lost function, but it is possible for 
+BMIs to be made to enhance function beyond natu­
+ral levels. This is as familiar as prescribing a pair 
+of glasses that confer better than normal vision, or 
+overprescribing a pain medication, which can cause 
+euphoria that is often addictive. Should BMIs be 
+allowed, if and when it becomes technically possible, 

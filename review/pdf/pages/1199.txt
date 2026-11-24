@@ -1,0 +1,107 @@
+1154    Part VII / Development and the Emergence of Behavior
+12.  Trophic factors play a crucial role in determining 
+which neurons within a population live or die. 
+They control survival by holding the cell death 
+program in check. In some cases, neurons appear 
+to compete for a limited supply of neurotrophic 
+factors; the cell death program is activated in 
+those that lose the competition.
+13.  Multiple trophic factors are produced in the 
+body, with each controlling the fate of only some 
+neuronal types. The best-studied, called neu­
+rotrophins (nerve growth factor, brain-derived 
+neurotrophic factor, neurotrophin-3, and neuro­
+trophin-4), bind to and activate kinases called Trk 
+receptors.
+ Joshua R. Sanes
+  Thomas M. Jessell 
+Selected Reading
+Di Lullo E, Kriegstein AR. 2017. The use of brain organoids 
+to investigate neural development and disease. Nat Rev 
+Neurosci 18:573–584.
+Gleeson JG, Walsh CA. 2000. Neuronal migration disorders: 
+from genetic diseases to developmental mechanisms. 
+Trends Neurosci 23:352–359.
+Lodato S, Arlotta P. 2015. Generating neuronal diversity in 
+the mammalian cerebral cortex. Annu Rev Cell Dev Biol 
+31:699–720.
+Spitzer NC. 2017. Neurotransmitter switching in the devel­
+oping and adult brain. Annu Rev Neurosci 40:1–19.
+Wamsley B, Fishell G. 2017. Genetic and activity-dependent 
+mechanisms underlying interneuron diversity. Nat Rev 
+Neurosci 18:299–309.
+Wilsch-Bräuninger M, Florio M, Huttner WB. 2016. Neocor­
+tex expansion in development and evolution—from cell 
+biology to single genes. Curr Opin Neurobiol 39:122–132.
+References
+Anderson DJ. 1997. Cellular and molecular biology of neural 
+crest cell lineage determination. Trends Genet 13:276–280.
+Bandler RC, Mayer C, Fishell G. 2017. Cortical interneuron 
+specification: the juncture of genes, time and geometry. 
+Curr Opin Neurobiol 42:17–24.
+Bershteyn M, Nowakowski TJ, Pollen AA, et al. 2017. Human 
+iPSC-derived cerebral organoids model cellular features 
+of lissencephaly and reveal prolonged mitosis of outer 
+radial glia. Cell Stem Cell 20:435–449. 
+Costa RO, Perestrelo T, Almeida RD. 2018. PROneurotro­
+phins and CONSequences. Mol Neurobiol 55:2934–2951.
+Detwiler SR. 1936. Neuroembryology: An Experimental Study. 
+New York: Macmillan.
+Doupe AJ, Landis SC, Patterson PH. 1985. Environmental 
+influences in the development of neural crest derivatives: 
+glucocorticoids, growth factors, and chromaffin cell plas­
+ticity. J Neurosci 5:2119–2142.
+Duband JL. 2006. Neural crest delamination and migration: 
+integrating regulations of cell interactions, locomotion, 
+survival and fate. Adv Exp Med Biol 589:45–77.
+Florio M, Borrell V, Huttner WB. 2017. Human-specific 
+genomic signatures of neocortical expansion. Curr Opin 
+Neurobiol 42:33–44. 
+Furshpan EJ, Potter DD, Landis SC. 1982. On the transmitter 
+repertoire of sympathetic neurons in culture. Harvey Lect 
+76:149–191.
+Giandomenico SL, Lancaster MA. 2017. Probing human brain 
+evolution and development in organoids. Curr Opin Cell 
+Biol 44:36–43.
+Gray GE, Sanes JR. 1992. Lineage of radial glia in the chicken 
+optic tectum. Development 114:271–283.
+Guo J, Anton ES. 2014. Decision making during interneuron 
+migration in the developing cerebral cortex. Trends Cell 
+Biol 24:342–351.
+Hamburger V. 1975. Cell death in the development of the lat­
+eral motor column of the chick embryo. J Comp Neurol 
+160:535–546.
+Hamburger V, Levi-Montalcini R. 1949. Proliferation differ­
+entiation and degeneration in the spinal ganglia of the 
+chick embryo under normal and experimental conditions. 
+J Exp Zool 111:457–501.
+Hoshino M. 2006. Molecular machinery governing GABAergic 
+neuron specification in the cerebellum. Cerebellum 5: 
+193–198.
+Howard MJ. 2005. Mechanisms and perspectives on differen­
+tiation of autonomic neurons. Dev Biol 277:271–286.
+Jesenberger V, Jentsch S. 2002. Deadly encounter: ubiquitin 
+meets apoptosis. Nat Rev Mol Cell Biol 3:112–121. 
+Lancaster MA, Renner M, Martin CA, et al. 2013. Cerebral 
+organoids model human brain development and micro­
+cephaly. Nature 501:373–379.
+Landis SC. 1980. Developmental changes in the neurotrans­
+mitter properties of dissociated sympathetic neurons: a 
+cytochemical study of the effects of medium. Dev Biol 
+77:349–361.
+Le Douarin NM. 1998. Cell line segregation during periph­
+eral nervous system ontogeny. Science 231:1515–1522.
+Nowakowski 
+TJ, 
+Pollen 
+AA, 
+Sandoval-Espinosa 
+C, 
+Kriegstein AR. 2016. Transformation of the radial glia 
+scaffold demarcates two stages of human cerebral cortex 
+development. Neuron 91:1219–1227.
+Olson EC, Walsh CA. 2002. Smooth, rough and upside-
+down neocortical development. Curr Opin Genet Dev 
+12:320–327.
+Oppenheim RW. 1981. Neuronal cell death and some related 
+regressive phenomena during neurogenesis: a selective 

@@ -1,0 +1,51 @@
+394    Part IV / Perception
+Ultraviolet
+Infrared
+Rod
+498 nm
+Green cone
+533 nm
+Red cone
+564 nm
+Blue cone
+437 nm
+Relative absorbance
+Wavelength (nm)
+A
+B
+Red cone
+activation
+Green cone
+activation
+Yellow 
+Blue cone
+activation
+400
+450
+500
+550
+600
+650
+700
+Figure 17–5  Human perception of colors results from the 
+simultaneous activation of three different classes of photo­
+receptors in the retina.
+A. The visible spectrum of light spans wavelengths of 390 to 
+670 nm. Individual photoreceptors are sensitive to a broad 
+range of wavelengths, but each is most responsive to light 
+in a particular spectral band. Thus, cone cells are classified 
+as red, green, or blue type photoreceptors. Changes in the 
+relative activation of each of the three cone types account 
+for the perception of specific colors. (Adapted from Dowling 
+1987.)
+B. The neural coding of color and brightness in the retina can be 
+portrayed as a three-dimensional vector in which the strength 
+of activation of each cone type is plotted along one of the three 
+axes. Each point in the vector space represents a unique pattern 
+of activation of the three cone types. Direction in the vector indi­
+cates the relative activity of each cone type and the color seen. 
+In the example shown here, strong activation of red cones along 
+with moderate stimulation of green cones and weak activation 
+of blue cones produces the perception of yellow. The length of 
+the vector from the origin to the point represents the intensity or 
+brightness of light in that region of the retina.

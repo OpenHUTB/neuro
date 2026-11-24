@@ -1,0 +1,65 @@
+13
+Synaptic Integration in the Central 
+Nervous System
+Subclasses of GABAergic Neurons Target 
+Distinct Regions of Their Postsynaptic Target 
+Neurons to Produce Inhibitory Actions With 
+Different Functions
+Dendrites Are Electrically Excitable Structures That Can 
+Amplify Synaptic Input
+Highlights
+L
+ike synaptic transmission  at the neuromus­
+cular junction, most rapid signaling between 
+neurons in the central nervous system involves 
+ionotropic receptors in the postsynaptic membrane. 
+Thus, many principles that apply to the synaptic con­
+nection between the motor neuron and skeletal muscle 
+fiber at the neuromuscular junction also apply in the 
+central nervous system. Nevertheless, synaptic trans­
+mission between central neurons is more complex for 
+several reasons.
+First, although most muscle fibers are typi­
+cally innervated by only one motor neuron, a central 
+nerve cell (such as pyramidal neurons in the neocor­
+tex) receives connections from thousands of neurons. 
+Second, muscle fibers receive only excitatory inputs, 
+whereas central neurons receive both excitatory and 
+inhibitory inputs. Third, all synaptic actions on mus­
+cle fibers are mediated by one neurotransmitter, ace­
+tylcholine (ACh), which activates only one type of 
+receptor (the ionotropic nicotinic ACh receptor). A 
+single central neuron, however, can respond to many 
+different types of inputs, each mediated by a distinct 
+transmitter that activates a specific type of receptor. 
+Central Neurons Receive Excitatory and Inhibitory Inputs
+Excitatory and Inhibitory Synapses Have Distinctive 
+Ultrastructures and Target Different Neuronal Regions
+Excitatory Synaptic Transmission Is Mediated by Ionotropic 
+Glutamate Receptor-Channels Permeable to Cations
+The Ionotropic Glutamate Receptors Are Encoded by a 
+Large Gene Family
+Glutamate Receptors Are Constructed From a Set of 
+Structural Modules
+NMDA and AMPA Receptors Are Organized by a 
+Network of Proteins at the Postsynaptic Density
+NMDA Receptors Have Unique Biophysical and 
+Pharmacological Properties
+The Properties of the NMDA Receptor Underlie 
+Long-Term Synaptic Plasticity
+NMDA Receptors Contribute to Neuropsychiatric Disease
+Fast Inhibitory Synaptic Actions Are Mediated by Ionotropic 
+GABA and Glycine Receptor-Channels Permeable to 
+Chloride
+Ionotropic Glutamate, GABA, and Glycine Receptors Are 
+Transmembrane Proteins Encoded by Two Distinct Gene 
+Families
+Chloride Currents Through GABAA and Glycine 
+Receptor-Channels Normally Inhibit the Postsynaptic 
+Cell
+Some Synaptic Actions in the Central Nervous System 
+Depend on Other Types of Ionotropic Receptors
+Excitatory and Inhibitory Synaptic Actions Are Integrated by 
+Neurons Into a Single Output
+Synaptic Inputs Are Integrated at the Axon Initial 
+Segment

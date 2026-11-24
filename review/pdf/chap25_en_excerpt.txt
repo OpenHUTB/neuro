@@ -1,0 +1,176 @@
+25
+Visual Processing for Attention and Action
+from information conveyed in several discrete neural 
+pathways from the eyes. When we look at a painting, 
+for example, we explore it with a series of quick eye 
+movements (saccades) that redirect the fovea to differ­
+ent objects of interest in the visual field. The brain must 
+take into account these eye movements in the course of 
+producing an interpretable visual image from the light 
+stimuli in the retina.
+As each saccade brings a new object onto the fovea, 
+the image of the entire visual world shifts on the fovea. 
+These shifts occur several times per second, such that 
+after several minutes the record of movement is a jum­
+ble (Figure 25–1). With such constant movement, visual 
+images should resemble an amateur video in which the 
+image jerks around because the camera operator is not 
+skilled at holding the camera steady. In fact, however, 
+our vision is so stable that we are ordinarily unaware 
+of the visual effects of saccades. This is so because the 
+brain makes continual adjustments to the images fall­
+ing on the retina after each saccade.
+A simple laboratory experiment, shown in Figure 
+25–2, illustrates the biological challenge to the brain.
+Motor Commands for Saccades Are Copied 
+to the Visual System
+The first insight into the brain mechanisms underlying 
+visual stability came from an observation by Hermann 
+von Helmholtz in the 19th century. He saw a patient 
+who could not move his eye horizontally toward his 
+ear because of a paralysis of the lateral rectus muscle. 
+Whenever the patient attempted to look toward his 
+ear, the entire visual world jumped in the opposite 
+direction and then returned to the center of gaze.
+The Brain Compensates for Eye Movements to Create a Stable 
+Representation of the Visual World
+Motor Commands for Saccades Are Copied to the 
+Visual System
+Oculomotor Proprioception Can Contribute to Spatially 
+Accurate Perception and Behavior
+Visual Scrutiny Is Driven by Attention and Arousal Circuits
+The Parietal Cortex Provides Visual Information to the 
+Motor System
+Highlights
+T
+he human brain has an amazing  ability to 
+direct action to objects in the visual world—a 
+baby reaching for an object, a tennis player hit­
+ting a ball, an artist looking at a model. This ability 
+requires that the visual system solve three problems: 
+making a spatially accurate analysis of the visual 
+world, choosing the object of interest from the welter 
+of stimuli in the visual world, and transferring infor­
+mation on the location and details of the object to the 
+motor system.
+The Brain Compensates for Eye Movements 
+to Create a Stable Representation of the 
+Visual World
+Although the visual system produces vivid represen­
+tations of our visual world, as described in preceding 
+chapters, a visual image is not like an instantaneous 
+photographic record but is dynamically constructed 
+
+Chapter 25 / Visual Processing for Attention and Action    583
+Figure 25–1  Eye movements during vision. A subject 
+viewed this painting (An Unexpected Visitor by llya Repin) 
+for several minutes, making saccades to selected fixation 
+points, primarily to faces. Lines indicate saccades, and spots 
+indicate points of fixation. (Reproduced, with permission, 
+from Yarbus 1967).
+Helmholtz postulated that a copy of the motor 
+command for each saccade was fed to the visual sys­
+tem so that the representation of the visual world 
+could be adjusted to compensate for eye movement. 
+This adjustment would lead to a stable image of the 
+visual world. In the 19th century, Helmholtz called 
+such a copy a “sense of effort,” and in the 20th century, 
+it was named an efference copy or corollary discharge.
+The corollary discharge solves the problem of the 
+double-step saccade. In order for a corollary discharge 
+to affect visual perception across eye movements, motor 
+information has to affect the activity of visual neurons. 
+This is precisely what happens to neurons in the pari­
+etal cortex, frontal eye field, prestriate visual cortex, 
+and superior colliculus when a monkey makes a sac­
+cade. Each saccade can be considered a vector with two 
+dimensions—direction and amplitude. Although the 
+retinal image is different after each saccade, the brain 
+can use the vector of each saccade to reconstruct the 
+whole visual scene from the sequence of retinal images.
+The corollary discharge can be seen at the level 
+of a single cell. Physiological studies in the Rhesus 
+monkey, an animal whose oculomotor and visual sys­
+tems resemble those of humans, have illuminated the 
+
+584    Part IV / Perception
+Figure 25–2  The double-step task illustrates how the brain 
+stabilizes images during saccades.
+A. A subject starts by looking at a fixation point (FP) that disap­
+pears, after which two saccade targets A and B appear and disap­
+pear sequentially before the subject can make the saccade. The 
+first saccade (to target A) is simple. The retinal vector (FP→A) and 
+the saccade vectors are the same. After the first saccade, the 
+subject is looking at A. The retinal vector is A→B′, but the mon­
+key must make a saccade whose vector is A→B. The brain must 
+adjust the retinal vector to compensate for the first saccade.
+B. Timing. The upper records show when the targets appear 
+(colored bars). (Abbreviations: H, horizontal; V, vertical.)
+A  Task geometry
+B  Task timing
+200 ms
+Saccade
+to A
+Saccade
+to B
+A
+A
+B
+B
+B′
+FP
+FP
+H
+V
+Eye 
+movement
+Target 
+appearance
+problem. Every time a monkey makes a saccade, a 
+stimulus currently not in the receptive field of a neu­
+ron in the lateral intraparietal area, and therefore inca­
+pable of exciting the neuron, will excite the neuron if 
+the impending saccade will bring the stimulus into the 
+receptive field, even before the saccade occurs (Figure 
+25–3). Thus, a corollary discharge of the impending 
+saccade affects the visual responsiveness of the pari­
+etal neuron.
+This transient remapping of the receptive field 
+explains how subjects can perform the double-step task. 
+Consider the diagram in Figure 25–2A. The task begins 
+with the monkey directing gaze to the fixation point 
+(FP). After the monkey makes the first saccade, the reti­
+nal vector A→B′ is no longer useful for making the A→B 
+saccade. However, the FP→A saccade remaps the activ­
+ity of the cell describing the vector A→B, so it responds 
+to the target at the retinal location of B, which was not 
+in its receptive field when the monkey was looking at 
+FP. Remapping is found in a number of cortical and 
+subcortical areas, including lateral intraparietal area, 
+frontal eye field, medial intraparietal area, intermediate 
+layers of the superior colliculus, and prestriate areas V4, 
+V3a, and V2. As we shall see, remapping facilitates both 
+visual perception around the time of a saccade and the 
+accuracy of visually guided movement.
+The first question this raises is: How does the brain 
+obtain the vector of the saccade that it feeds back to 
+the visual system? We know from decades of research 
+that the motor command for the vector is represented 
+in the superior colliculus on the roof of the midbrain 
+(Chapter 35). Each neuron in the superior colliculus 
+is tuned to saccades of a given vector, such that the 
+neurons collectively provide a map of the vectors of 
+all possible saccades. Inactivation of the superior col­
+liculus affects the monkey’s ability to make saccades. 
+Electrical stimulation of the superior colliculus evokes 
+saccades of the vector described by the neurons at 
+the stimulation site. But this provides the vectors that 
+actually drive the eye, not the vectors that inform per­
+ception about the vector of the saccade. How does the 
+vector information used to move the eye become avail­
+able to brain processes that do not move the eye but do 
+require information about how it moved?
+Since the vectors for moving the eye have been 
+identified in the superior colliculus, it is reasonable to 
+expect that this also might be the source of a corollary 
+discharge

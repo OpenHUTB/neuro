@@ -1,0 +1,85 @@
+110    Part I / Overall Perspective
+Highlights
+1.	 Neural coding describes how stimulus features 
+or intended actions are represented by neuronal 
+activity. Decoding refers to the inverse process 
+through which neural activity is interpreted to 
+reveal the encoded signals. Mathematical decod­
+ing of neural responses can be used to interpret 
+computations being performed by neural circuits 
+and to drive prosthetic devices.
+2.	 Neural circuits are highly interconnected, but 
+a few basic motifs are used to characterize their 
+functions and modes of operation. Feedforward 
+circuits process information to extract structure 
+and meaning from a sensory stream. Recurrent 
+circuits can perform temporal processing and gen­
+erate dynamic activity to drive motor responses.
+3.	 Most neurons receive a finely tuned balance of 
+excitatory and inhibitory inputs. Small changes in 
+this balance in response to a sensory stimulus can 
+evoke an action potential output.
+4.	 Levels of neural activity must often be maintained 
+for many seconds. Networks of recurrent excita­
+tion provide one mechanism to produce long-
+lasting changes in neural output.
+5.	 Synaptic plasticity supports longer-lasting changes 
+in neural circuits that underlie learning and mem­
+ory. Hebbian plasticity can extract interesting sig­
+nals from a complex set of inputs without the need 
+for supervision (a “teacher”). Synaptic plasticity 
+in the cerebellar cortex is driven by error signals 
+(a form of supervision) and is used to tune motor 
+responses and learn timing relationships.
+Larry F. Abbott
+ Attila Losonczy 
+Nathaniel B. Sawtell 
+Selected Reading
+Abbott LF. 2008. Theoretical neuroscience rising. Neuron 
+60:489–495.
+Dayan P, Abbott LF. 2001. Theoretical Neuroscience: Compu­
+tational and Mathematical Modeling of Neural Systems. 
+Cambridge, MA: MIT Press.
+Hebb DO. 1949. The Organization of Behavior: A Neuropsycho­
+logical Theory. New York: Wiley.
+LeCunn Y, Bengio Y, Hinton G. 2015. Deep learning. Nature 
+521:436–444.
+Marr D. 1969. A theory of cerebellar cortex. J Physiol 
+202:437–470.
+References
+Buzsaki G. 2015. Hippocampal sharp wave-ripple: a cog­
+nitive biomarker for episodic memory and planning. 
+Hippocampus 25:1073–1188.
+Buzsaki G, Horváth Z, Urioste R, Hetke J, Wise K. 1992. 
+High-frequency network oscillation in the hippocampus. 
+Science 256:1025–1027.
+Diba K, Buzsaki G. 2007. Forward and reverse hippocam­
+pal place-cell sequences during ripples. Nat Neurosci 
+10:1241–1242.
+Fusi S, Miller EK, Rigotti M. 2016. Why neurons mix: high 
+dimensionality for higher cognition. Curr Opin Neurobiol 
+37:66–74.
+Litwin-Kumar A, Harris KD, Axel R, Sompolinsky H, Abbott 
+LF. 2017. Optimal degrees of synaptic connectivity. 
+Neuron 93:1153–1164.
+Medina JF, Mauk MD. 2000. Computer simulation of cerebel­
+lar information processing. Nat Neurosci 3:1205–1211.
+Miri A, Daie K, Arrenberg AB, Baier H, Aksay E, Tank DW. 
+2011. Spatial gradients and multidimensional dynamics 
+in a neural integrator circuit. Nat Neurosci 14:1150–1159.
+Oja E. 1982. A simplified neuron model as a principal compo­
+nent analyzer. J Math Biol 15:267–273.
+O’Keefe J, Dostrovky J. 1971. The hippocampus as a spa­
+tial map. Preliminary evidence from unit activity in the 
+freely-moving rat. Brain Res 34:171–175.
+Schrimpf M, Kubilius J, Hong H, et al. 2018. Brain-Score: 
+which artificial neural network for object recognition is 
+most brain-like? bioRxiv doi:10.1101/407007.
+Tolman EC. 1948. Cognitive maps in rats and men. Psychol 
+Rev 55:189–208.
+Wilson MA, McNaughton BL. 1994. Reactivation of hip­
+pocampal ensemble memories during sleep. Science 
+265:676–679.
+Yamins DLK, DiCarlo JJ. 2016. Using goal-driven deep learn­
+ing models to understand sensory cortex. Nat Neurosci 
+19:356–365.

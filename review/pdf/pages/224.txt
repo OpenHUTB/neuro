@@ -1,0 +1,132 @@
+Chapter 8 / Ion Channels    179
+TRP channels also contain six transmembrane seg­
+ments, but are in most cases gated by intracellular 
+or intramembrane ligands. TRP channels are impor­
+tant for Ca2+ metabolism in all cells, visual signaling 
+in insects, and pain, heat, and cold sensation in the 
+nervous system of higher animals (Chapter 18). TRP 
+channels have been implicated in osmoreception and 
+certain taste sensations in mammals.
+A number of other families of channels have been 
+identified, structurally unrelated to those considered 
+earlier. These include CLC Cl− channels that help set 
+the resting potential of skeletal muscle cells and certain 
+neurons, nonspecific cation-permeable Piezo channels 
+that are activated by mechanical stimuli (Chapter 18), 
+Na+ channels that are activated by H+ ions released 
+during inflammation, and ligand-gated cation chan­
+nels that are activated by ATP, which functions as a 
+neurotransmitter at certain excitatory synapses. With 
+the completion of the human genome project, it is 
+likely that nearly all of the major classes of ion channel 
+genes have now been identified.
+Figure 8–11  Four related families of 
+ion channels with P-regions.
+A. Voltage-gated K+ channels are com­
+posed of four subunits, each of which 
+corresponds to one repeated domain 
+of voltage-gated Na+ or Ca2+ channels, 
+with six transmembrane segments 
+and a pore-forming P-region (see 
+Figure 8–10C).
+B. Inward-rectifying K+ channels are 
+composed of four subunits, each of 
+which has only two transmembrane 
+segments connected by a P-region.
+C. The K2P K+ channels are composed 
+of subunits that contain two repeats 
+similar to the inward-rectifying K+ chan­
+nel subunit, with each repeat contain­
+ing a P-region. Two of these subunits 
+combine to form a channel with four 
+P-regions.
+D. Glutamate receptors constitute a 
+distinct family of tetrameric channels 
+with P-regions. Their pore regions are 
+nonselectively permeable to cations. In 
+these receptors, the amino terminus is 
+extracellular and the P-region enters and 
+exits the cytoplasmic side of the mem­
+brane. The distantly related bacterial 
+GluR0 K+-permeable glutamate recep­
+tor has four subunits, which contain 
+two transmembrane segments (left); in 
+higher organisms, the subunits contain 
+three (right).
+N
+N
+P
+C
+A  Voltage-gated K+ channel 
+Extracellular
+side
+Cytoplasmic
+side
+S
+3
+S
+4
+S
+5
+S
+6
+S
+1
+S
+2
+N
+C
+N
+C
+N
+C
+P
+C
+B  Inward-rectifying K+ channel 
+Extracellular
+side
+Cytoplasmic
+side
+N
+C
+N
+C
+N
+C
+N
+C
+P
+P
+C  K+ channel subunit with two P-regions
+Extracellular
+side
+Cytoplasmic
+side
+D  Glutamate-gated channel subunits
+N
+C
+C
+N
+P
+P
+The diversity of ion channels is even greater than 
+the large number of ion channel genes. Because most 
+channels in a subfamily are composed of multiple 
+subunits, each type of which may be encoded by a 
+family of closely related genes, combinatorial permu­
+tations of these subunits can generate a diverse array 
+of heteromultimeric channels with different functional 
+properties. Additional diversity can be produced by 
+posttranscriptional and posttranslational modifica­
+tions. These subtle variations in structure and func­
+tion presumably allow channels to perform highly 
+specific functions. As with enzyme isoforms, variants 
+of a channel with slightly different properties may be 
+expressed at distinct stages of development, in differ­
+ent cell types throughout the brain, and even in different 
+regions within a cell. Changes in neuronal activity can 
+also lead to changes in ion channel expression patterns 
+(Chapter 10).
+Biochemical, biophysical, and molecular biological 
+approaches have been important in defining structure–
+function relationships among the large variety of ion 

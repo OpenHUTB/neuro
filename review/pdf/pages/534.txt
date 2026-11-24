@@ -1,0 +1,90 @@
+Chapter 20 / Pain    489
+medulla thus inhibits the firing of many classes of dor­
+sal horn neurons, including projection neurons of the 
+major ascending pathways that convey afferent nocic­
+eptive signals to the brain.
+A second major monoaminergic descending sys­
+tem can also suppress the activity of nociceptive neu­
+rons in the dorsal horn. This noradrenergic system 
+Figure 20–17  Descending monoaminergic pathways regu­
+late nociceptive relay neurons in the spinal cord. A seroton­
+ergic pathway arises in the nucleus raphe magnus and projects 
+through the dorsolateral funiculus to the dorsal horn of the 
+spinal cord. A noradrenergic system arises in the locus ceruleus 
+and other nuclei in the pons and medulla. (See Figure 40–11A 
+for the locations and projections of monoaminergic neurons.) 
+In the spinal cord, these descending pathways inhibit nocicep­
+tive projection neurons through direct connections as well as 
+through interneurons in the superficial layers of the dorsal horn. 
+Both the serotonergic nucleus raphe magnus and noradrener­
+gic nuclei receive input from neurons in the periaqueductal gray 
+region. Sites of opioid peptide expression and actions of exog­
+enously administered opioids are shown.
+Nucleus
+raphe magnus
+Serotonergic
+pathway
+Locus
+ceruleus
+Periaqueductal
+gray matter
+Site of opiate-
+induced analgesia
+Site of analgesia 
+blockade
+(using naloxone)
+Noradrenergic
+pathway
+Midbrain
+Pons
+Medulla
+Spinal
+cord
+originates in the locus ceruleus and other nuclei of the 
+medulla and pons (Figure 20–17). Through direct and 
+indirect synaptic actions, these projections inhibit neu­
+rons in laminae I and V of the dorsal horn.
+Opioid Peptides Contribute to Endogenous 
+Pain Control
+Since discovery of the opium poppy by the Sumerians 
+in 3300 BC, the plant’s active ingredients, opiates such 
+as morphine and codeine, have been recognized as 
+powerful analgesic agents. Over the past two decades, 
+we have begun to understand many of the molecular 
+mechanisms and neural circuits through which opi­
+ates exert their analgesic actions. In addition, we have 
+come to realize that the neural networks involved in 
+stimulation-produced and opiate-induced analgesia 
+are intimately related.
+Two key discoveries led to these advances. The 
+first was the recognition that morphine and other opi­
+ates interact with specific receptors on neurons in the 
+spinal cord and brain. The second was the isolation 
+of endogenous neuropeptides with opiate-like activi­
+ties at these receptors. The observation that the opiate 
+antagonist, naloxone, blocks stimulation-produced 
+analgesia provided the first clue that the brain contains 
+endogenous opioids.
+Endogenous Opioid Peptides and Their Receptors 
+Are Distributed in Pain-Modulatory Systems
+Opioid receptors fall into four major classes: mu (μ), 
+delta (δ), kappa (κ), and orphanin FQ. The genes 
+encoding each of these receptor types constitute a sub­
+family of G protein–coupled receptors. The μ receptors 
+are particularly diverse; numerous μ receptor isoforms 
+have been identified, many with different patterns of 
+expression. This finding has prompted a search for 
+analgesic drugs that target specific isoforms.
+The opioid receptors were originally defined on 
+the basis of the binding affinity of different agonist 
+compounds. Morphine and other opioid alkaloids are 
+potent agonists at μ receptors, and there is a tight cor­
+relation between the potency of an analgesic and its 
+affinity of binding to μ receptors. Mice in which the 
+gene for the μ receptor has been inactivated are insen­
+sitive to morphine and other opiate agonists. Many 
+opiate antagonist drugs, such as naloxone, also bind to 
+the μ receptor and compete with morphine for receptor 
+occupancy without activating receptor signaling.
+The μ receptors are highly concentrated in the 
+superficial dorsal horn of the spinal cord, the ventral 

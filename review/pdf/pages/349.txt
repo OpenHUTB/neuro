@@ -1,0 +1,80 @@
+Gs protein
+βγ
+αs
+Transmitter
+Extracellular side
+Adenylyl cyclase
+A  The cAMP cycle
+B  Activation of protein kinase A
+Cytoplasmic side
+Receptor
+GDP
+Pi
+ATP
+cAMP
+P
+P
+P
+GTP
+P
+P
+P
+P
+P
+P
+P
+cAMP
+cAMP
+AMP
+Phosphodiesterase
+Regulatory
+subunit
+PKA
+Bound cAMP
+Active
+catalytic
+subunit
+Inactive
+catalytic
+subunit
++ATP
+Protein
+(inactive)
+Protein-P
+(active)
+Pi
+Cellular
+response
+Protein
+phosphatases
+P
+Figure 14–2  Activation of G protein–coupled receptors 
+stimulates cyclic adenosine monophosphate (cAMP) pro­
+duction and protein kinase A. (Adapted from Alberts et al. 
+1994.)
+A. The binding of a transmitter to certain receptors activates 
+the stimulatory G protein (Gs), consisting of αs-, β-, and 
+γ-subunits. When activated, the αs-subunit exchanges its bound 
+guanosine diphosphate (GDP) for guanosine triphosphate 
+(GTP), causing αs to dissociate from the βγ complex. Next, αs 
+associates with an intracellular domain of adenylyl cyclase, 
+thereby stimulating the enzyme to produce cAMP from adeno­
+sine triphosphate (ATP). The hydrolysis of GTP to GDP and 
+inorganic phosphate (Pi) leads to dissociation of αs from the 
+cyclase and its reassociation with the βγ complex. The cyclase 
+then stops producing the second messenger. As transmitter 
+dissociates from the receptor, the three subunits of the G pro­
+tein reassociate, and the guanine nucleotide-binding site on the 
+α-subunit is occupied by GDP.
+B. Four cAMP molecules bind to the two regulatory subunits 
+of protein kinase A (PKA), liberating the two catalytic subu­
+nits, which are then free to phosphorylate specific substrate 
+proteins on certain serine or threonine residues, thereby regu­
+lating protein function to produce a given cellular response. 
+Two kinds of enzymes regulate this pathway. Phosphodies­
+terases convert cAMP to adenosine monophosphate (which 
+is inactive), and protein phosphatases remove phosphate 
+groups (P) from the substrate proteins, releasing inorganic 
+phosphate, Pi. Phosphatase activity is, in turn, decreased by 
+the protein inhibitor-1 (not shown), when it is phosphorylated 
+by PKA.

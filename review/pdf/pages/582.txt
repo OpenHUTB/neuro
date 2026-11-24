@@ -1,0 +1,94 @@
+Chapter 22 / Low-Level Visual Processing: The Retina    537
+Figure 22–15  Bipolar cells in the macaque retina.  The cells 
+are arranged according to the depth of their terminal arbors in 
+the inner plexiform layer. The horizontal line dividing the distal 
+(upper) and proximal (lower) levels of this layer represents 
+the border between the axonal terminals of OFF and ON type 
+cells. Terminals in the upper half are presumed to be those of 
+OFF cells, and those in the lower half ON cells. Cell types are 
+diffuse bipolar cells (DB), ON and OFF midget bipolars (IMB, 
+FMB), S-cone ON bipolar (BB), and rod bipolar (RB). (Repro­
+duced, with permission, from Boycott and Wässle 1999.)
+OFF cells
+ON cells
+Outer 
+plexiform 
+layer
+Inner 
+nuclear 
+layer
+Inner 
+plexiform 
+layer
+Ganglion 
+cell layer
+DB 5 
+IMB 
+DB 6
+BB
+RB
+DB 1 
+FMB 
+DB 2
+DB 3
+DB 4 
+excitatory signals from bipolar cells at glutamatergic 
+synapses. Some amacrine cells feed back directly to the 
+presynaptic bipolar cell at a reciprocal inhibitory synapse. 
+Some amacrine cells are electrically coupled to others 
+of the same type, forming an electrical network much 
+like that of the horizontal cells.
+Through this inhibitory network, a bipolar cell ter­
+minal can receive inhibition from distant bipolar cells, 
+in a manner closely analogous to the lateral inhibition of 
+photoreceptor terminals (see Figure 22–3A). Amacrine 
+cells also inhibit retinal ganglion cells directly. These 
+lateral inhibitory connections contribute substantially 
+to the antagonistic receptive field component of retinal 
+ganglion cells.
+Temporal Filtering Occurs in Synapses and 
+Feedback Circuits
+For many ganglion cells, a step change in light inten­
+sity produces a transient response, an initial peak in 
+firing that declines to a smaller steady rate (see Figure 
+22–10). Part of this sensitivity originates in the negative-
+feedback circuits involving horizontal and amacrine 
+cells. For example, a sudden decrease in light intensity 
+depolarizes the cone terminal, which excites the hori­
+zontal cell, which in turn repolarizes the cone terminal 
+(see Figure 22–3A). Because this feedback loop involves 
+a brief delay, the voltage response of the cone peaks 
+abruptly and then settles to a smaller steady level. Simi­
+lar processing occurs at the reciprocal synapses between 
+bipolar and amacrine cells in the inner retina.
+In both cases, the delayed-inhibition circuit favors 
+rapidly changing inputs over slowly changing inputs. 
+The effects of this filtering, which can be observed 
+in visual perception, are most pronounced for large 
+stimuli that drive the horizontal and amacrine cell net­
+works most effectively. For example, a large spot can 
+be seen easily when it flickers at a rate of 10 Hz but not 
+at a low rate (see Figure 22–14).
+In addition to these circuit properties, certain cel­
+lular processes contribute to shaping the temporal 
+response. For example, the AMPA-kainate type of 
+glutamate receptor undergoes strong desensitization. 
+A step increase in the concentration of glutamate at 
+the dendrite of a bipolar or ganglion cell leads to an 
+immediate opening of additional glutamate receptors. 
+As these receptors desensitize, the postsynaptic con­
+ductance decreases again. The effect is to render a step 
+response more transient.
+Retinal circuits seem to go to great lengths to speed 
+up their responses and emphasize temporal changes. 
+One likely reason is that the very first cell in the reti­
+nal circuit, the photoreceptor, is exceptionally slow 
+(see Figure 22–7C). Following a flash of light, a cone 
+takes about 40 ms to reach the peak response, an intol­
+erable delay for proper visual function. Through the 
+various filtering mechanisms in retinal circuitry, sub­
+sequent neurons respond most vigorously during the 
+rising phase of the cone’s response. Indeed, some gan­
+glion cells have a response peak only 20 ms after the 
+flash. Temporal processing in the retina clearly helps 
+to reduce visual reaction times, a life-extending trait as 

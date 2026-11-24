@@ -1,0 +1,105 @@
+Chapter 42 / Emotion    1053
+humans, many animals also rely on innate (uncondi­
+tioned) signals in the detection of threats, mates, food, 
+and so forth. For example, rodents exhibit freezing and 
+other defensive behaviors when fox urine is detected. 
+Recent studies have made considerable progress in 
+uncovering the circuits underlying this innate fear.
+In mammals, sensory signals of unconditioned 
+threats involving predator or conspecific odors are trans­
+mitted from the vomeronasal component of the olfac­
+tory system (Chapter 29) to the medial amygdala. This 
+stands in contrast to auditory and visual threats, which 
+as noted above are processed via the lateral amygdala. 
+Outputs of the medial amygdala reach the ventrome­
+dial hypothalamus, which connects with the premam­
+millary hypothalamic nucleus. In contrast to learned 
+fear, which depends on the ventral periaqueductal gray 
+region, unconditioned fear responses depend on inputs 
+from the hypothalamus to the dorsal periaqueductal 
+gray region. There are other subcortical systems special­
+ized for processing specific innate threats; for instance, 
+the mouse superior colliculus is involved in detecting 
+aerial predators, such as a hawk flying overhead.
+It is difficult to study unconditioned emotional 
+responses in humans because the possibility of learning 
+begins right at birth and cannot be experimentally con­
+trolled, and because there appear to be large individual 
+differences. For instance, it is thought that threat-related 
+stimuli such as snakes and spiders may be innately fear-
+inducing stimuli for those people with phobias toward 
+these animals but not for people who keep them as pets. 
+These large individual differences, and the relative roles 
+of innate and learned fear, are important topics for under­
+standing psychiatric illnesses such as anxiety disorders.
+The Amygdala Is Important for Fear in Humans
+The basic findings from animal studies regarding the role 
+of the amygdala in emotion have been confirmed in stud­
+ies of humans. Patients with damage to the amygdala fail 
+to show fear conditioning when presented with a neutral 
+CS paired with a US (electric shock or loud noise). In nor­
+mal human subjects, activity in the amygdala increases 
+during CS–US pairing, as measured with fMRI.
+Studies of rare human patients with bilateral 
+amygdala lesions have led to the surprising finding 
+of a dissociation in fear reactions to exteroceptive and 
+interoceptive stimuli (Figure 42–6). Not only do such 
+patients fail to show any autonomic fear reactions to 
+exteroceptive stimuli, to either the CS or the US, but 
+they also appear to lack any conscious experience of 
+fear, as evidenced either from behavioral observation 
+or through subjective verbal report on a questionnaire. 
+In one study, such a patient was confronted with snakes 
+and spiders in an exotic pet store, with monsters in a 
+haunted house, and with autobiographical recollec­
+tions of highly traumatic personal events (eg, being 
+threatened with death by another person). In none of 
+these instances was there any evidence of fear, and the 
+patient reported feeling no fear at all (even though the 
+patient was able to feel other emotions). These findings 
+argue that the amygdala is necessary for the induction 
+and experience of fear in humans.
+By striking contrast, the very same patients with 
+amygdala lesions report intense panic when they are 
+made to feel as though they are suffocating (an intero­
+ceptive fear cue, achieved by inhaling carbon dioxide, 
+which lowers blood pH). The dissociation of fear reac­
+tions to exteroceptive and interoceptive stimuli sup­
+ports the idea that there are multiple fear systems in the 
+human brain and that the amygdala cannot be the only 
+structure essential for all forms of fear. Ongoing work is 
+providing more insight, such as mapping out the specific 
+amygdala nuclei that are damaged in these patients and 
+which nuclei are responsible for what types of deficits. 
+This level of resolution is standard in animal studies of 
+the amygdala but has been difficult to achieve in humans, 
+since the amygdala lesions cannot be made experimen­
+tally but instead must rely on rare patients that reflect 
+accidents of nature. Equally important, there are theoret­
+ical frameworks for how to subdivide the different types 
+of fear. For example, fear can be mapped onto a dimen­
+sion of threat imminence, which may cover a range from 
+threats that are very far away (perhaps evoking mild 
+anxiety, and engaging monitoring and attention), to 
+threats that are more proximal (evoking fear, and engag­
+ing responses such as freezing), to threats that are about 
+to cause death (evoking panic, and engaging defensive 
+behaviors). Eventually, we will need to have a more fine-
+grained mapping between brain systems and varieties of 
+emotion that incorporates all of these details.
+Certain forms of fear learning are relatively unique 
+to humans. For example, simply telling a human subject 
+that the CS may be followed by a shock is enough to 
+allow the CS to elicit fear responses. The CS elicits char­
+acteristic autonomic responses even though it was never 
+associated with the delivery of the shock. Humans can 
+also be conditioned by allowing them to observe some­
+one else being conditioned—the observer learns to fear 
+the CS even though the CS or US was never directly pre­
+sented to the observing subject. Some other animals also 
+are able to learn fear through such observational learn­
+ing, although this seems to be more rare than is the case 
+in humans. One form of learning that is ubiquitous in 
+humans appears to be unique to our species: active ped­
+agogy, whereby another person teaches somebody that 
+a stimulus is dangerous. While learning what to avoid 

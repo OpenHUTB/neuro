@@ -1,0 +1,39 @@
+{"schema_version":"1.0","unit_id":"ch06_s002","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":269,"line_end":269,"original":"功能磁共振成像","replacement":"功能性核磁共振成像","category":"term","severity":"major","rationale":"同一概念 fMRI 在本章术语表与全章主体（102 处）均作“功能性核磁共振成像”，此处“功能磁共振成像”为异译，需统一。","confidence":0.92,"basis":"glossary: functional magnetic resonance imaging (fMRI) = 功能性核磁共振成像；全章计数 102 对 11"},
+  {"id":"g002","line_start":271,"line_end":271,"original":"功能磁共振成像","replacement":"功能性核磁共振成像","category":"term","severity":"major","rationale":"同 g001，fMRI 在本句改用“功能磁共振成像”，与本节标题及术语表不一致。","confidence":0.92,"basis":"glossary: 功能性核磁共振成像；同节行 238、251 均用全称"},
+  {"id":"g003","line_start":271,"line_end":271,"original":"每次治疗","replacement":"每次会话","category":"term","severity":"major","rationale":"session 指一次实验/扫描时段，译为“治疗”是把 treatment 与 session 混淆的误译；同节行 248、251 已统一作“会话”。","confidence":0.88,"basis":"inferred（同节 248/251 '此类会话'/'每个…会话'；treatment 才作“治疗”）"},
+  {"id":"g004","line_start":272,"line_end":272,"original":"功能磁共振成像","replacement":"功能性核磁共振成像","category":"term","severity":"major","rationale":"同 g001，同段第三处异译，统一为术语表译名。","confidence":0.92,"basis":"glossary: functional magnetic resonance imaging (fMRI)"},
+  {"id":"g005","line_start":266,"line_end":266,"original":"分析管道","replacement":"分析流程","category":"term","severity":"minor","rationale":"pipeline 在数据分析语境指处理流程，通行译名为“流程/流水线”；“管道”指物理管路，属直译误用。","confidence":0.78,"basis":"inferred（软件与数据分析 pipeline 的通行译法）"},
+  {"id":"g006","line_start":297,"line_end":297,"original":"回归变量","replacement":"回归量","category":"term","severity":"major","rationale":"regressor 在本章其余 5 处及紧邻的行 298 均作“回归量”，本行“回归变量”为同概念异译，且“回归变量”易与一般自变量混淆。","confidence":0.85,"basis":"inferred（同节行 298 '每个回归量'；本章 368/371/372/373 均用“回归量”）"},
+  {"id":"g007","line_start":301,"line_end":301,"original":"多变量模式分析","replacement":"多元模式分析","category":"term","severity":"major","rationale":"MVPA 在术语表登记为“多元模式分析”，本章其余 6 处（含行 306、477）均用“多元”，此行为唯一“多变量”写法。","confidence":0.9,"basis":"glossary: multivariate pattern analysis (MVPA) = 多元模式分析"},
+  {"id":"g008","line_start":311,"line_end":311,"original":"功能连通性","replacement":"功能连接","category":"term","severity":"major","rationale":"functional connectivity 在术语表及本章其他 8 处均作“功能连接”，本节两处“功能连通性”为孤立异译。","confidence":0.9,"basis":"glossary: functional connectivity = 功能连接；本章 455/458/461/468/471/472/477/480"},
+  {"id":"g009","line_start":313,"line_end":313,"original":"基准状态","replacement":"基线状态","category":"term","severity":"major","rationale":"baseline state 的规范译名为“基线状态”；本章已统一使用“基线状态”，本处为残留旧译。","confidence":0.88,"basis":"inferred（本章基线状态为通行写法；同章 s001 审阅已确立该规范）"},
+  {"id":"g010","line_start":314,"line_end":314,"original":"功能连通性","replacement":"功能连接","category":"term","severity":"major","rationale":"同 g008，与行 311 及本章其余 8 处统一为“功能连接”。","confidence":0.9,"basis":"glossary: functional connectivity = 功能连接"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"功能性核磁共振成像","en":"functional magnetic resonance imaging (fMRI)","source":"glossary","line_start":238},
+  {"kind":"concept","zh":"血氧水平依赖","en":"blood oxygen level dependent (BOLD)","source":"glossary","line_start":251},
+  {"kind":"concept","zh":"感兴趣区域","en":"region of interest (ROI)","source":"glossary","line_start":290},
+  {"kind":"concept","zh":"运行","en":"run","source":"inferred","line_start":241},
+  {"kind":"concept","zh":"试验","en":"trial","source":"inferred","line_start":242},
+  {"kind":"concept","zh":"抖动间隔","en":"jittered interval","source":"inferred","line_start":247},
+  {"kind":"concept","zh":"减法设计","en":"subtractive design","source":"inferred","line_start":246},
+  {"kind":"concept","zh":"预处理","en":"preprocessing","source":"inferred","line_start":254},
+  {"kind":"concept","zh":"分析流程","en":"analysis pipeline","source":"inferred","line_start":266},
+  {"kind":"concept","zh":"单变量激活分析","en":"univariate activation analysis","source":"inferred","line_start":296},
+  {"kind":"concept","zh":"回归量","en":"regressor","source":"inferred","line_start":297},
+  {"kind":"concept","zh":"多元模式分析","en":"multivariate pattern analysis (MVPA)","source":"glossary","line_start":301},
+  {"kind":"concept","zh":"模式分类","en":"pattern classification","source":"inferred","line_start":306},
+  {"kind":"concept","zh":"功能连接","en":"functional connectivity","source":"glossary","line_start":311},
+  {"kind":"concept","zh":"基线状态","en":"baseline state","source":"inferred","line_start":313}
+ ],
+ "conflicts":[
+  {"en":"functional magnetic resonance imaging (fMRI)","variants":["功能性核磁共振成像","功能磁共振成像"],"proposed_canonical":"功能性核磁共振成像","basis":"术语表登记名；全章 102 处对该段 3 处，标题亦用全称"},
+  {"en":"regressor","variants":["回归变量","回归量"],"proposed_canonical":"回归量","basis":"本章其余 5 处及紧邻行 298 均作“回归量”，且“回归变量”与一般自变量易混"},
+  {"en":"multivariate pattern analysis (MVPA)","variants":["多变量模式分析","多元模式分析"],"proposed_canonical":"多元模式分析","basis":"术语表登记名；本章 6 处均用“多元”"},
+  {"en":"functional connectivity","variants":["功能连通性","功能连接"],"proposed_canonical":"功能连接","basis":"术语表登记名；本章其余 8 处均作“功能连接”"},
+  {"en":"baseline state","variants":["基准状态","基线状态"],"proposed_canonical":"基线状态","basis":"fMRI 规范术语；本章统一用“基线状态”"},
+  {"en":"session","variants":["会话","治疗"],"proposed_canonical":"会话","basis":"行 271“每次治疗”系误将 session 当作 treatment；同节 248、251 已用“会话”"}
+ ],
+ "notes":"未改动任何 .tex。以下项目经核对为全章一致或以现有译法可接受，故未提 patch：run 一律译“运行”（本章 7 处）；registration/alignment 一律译“对齐/注册”（本章 10 处，无“配准”）；box 引用作“文本框”（本章 2 处）；hemodynamic 一律作“血液动力学”（本章 5 处，通行作“血流动力学”，但改动涉及本章外多节，留待全局统一）；“会话”“抖动”“减法设计”“单变量激活分析”“模式分类”“种子体素”均无内部异译。行 240“编程到…脚本中”、行 243“倾听”、行 248“总之，此类会话”等属语法/表达问题，交给语法 agent。"}

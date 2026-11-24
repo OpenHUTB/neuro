@@ -1,0 +1,104 @@
+1450    Part IX / Diseases of the Nervous System
+underlying etiology of the seizures, the age of onset, 
+or family history—are ignored in the classification scheme 
+for seizures in Table 58–1. The classification of the epi­
+lepsies evolved primarily based on clinical observa­
+tion rather than a precise cellular, molecular, or genetic 
+understanding of the disorder. The factors influencing 
+seizure type and severity can often be recognized as 
+patterns of signs and symptoms, referred to as epilepsy 
+syndromes. Such factors include the age of seizure onset, 
+whether the seizures are inherited, and certain pat­
+terns on the EEG. The recognition of these syndromes 
+has played a role in the recent discovery of single gene 
+mutations as a cause of seizure disorders.
+The primary variables in the classification of the 
+epilepsies are whether or not a focal brain abnormality 
+can be identified (localization-related versus general­
+ized epilepsies) and whether there is an identifiable 
+cause (symptomatic) or not (unknown, often called idi­
+opathic). The great majority of adult-onset epilepsies 
+are classified as symptomatic localization-related epi­
+lepsies. This category includes such causes as trauma, 
+stroke, tumors, and infections. A large number of indi­
+viduals have adult-onset epilepsies without a clearly 
+defined cause.
+Unfortunately, despite the usefulness of this clas­
+sification scheme, many epilepsy syndromes do not fit 
+neatly. One expects (and hopes) that this classification 
+will be greatly refined as criteria include the underly­
+ing etiologies rather than just clinical phenotype.
+The Electroencephalogram Represents the 
+Collective Activity of Cortical Neurons
+Because neurons are excitable cells, it should not be 
+surprising that seizures result directly or indirectly 
+from a change in the excitability of single neurons or 
+groups of neurons. This view dominated early experi­
+mental studies of seizures. To study such effects, elec­
+trical recordings of brain activity can be made with 
+intracellular or extracellular electrodes. Extracellular 
+electrodes sense action potentials in nearby neurons 
+and can detect the synchronized activity of ensembles 
+of cells called field potentials.
+At the slow time resolution of extracellular record­
+ing (hundreds of milliseconds to seconds), field poten­
+tials can appear as single transient changes called 
+spikes. These spikes reflect action potentials in many 
+neurons and should not be confused with spikes in 
+recordings of single neurons, which are individual 
+action potentials that last only 1 or 2 ms. The EEG thus 
+represents a set of field potentials as recorded by multi­
+ple electrodes on the surface of the scalp (Figure 58–1).
+Because the electrical activity originates in neurons 
+in the underlying brain tissue, the waveform recorded 
+by the surface electrode depends on the orientation 
+and distance of the electrical source with respect to 
+the electrode. The EEG signal is inevitably distorted 
+by the filtering and attenuation caused by intervening 
+layers of tissue and bone that act in the same way as 
+resistors and capacitors in an electric circuit. Thus, the 
+amplitude of EEG signals (measured in microvolts) is 
+much smaller than the voltage changes in a single neu­
+ron (millivolts). High-frequency activity in single cells, 
+such as action potentials, is filtered out by the EEG sig­
+nal, which primarily reflects slower voltage changes 
+across the cell membrane, such as synaptic potentials.
+Although the EEG signal is a measure of the 
+extracellular current caused by the summated electri­
+cal activity of many neurons, not all cells contribute 
+equally to the EEG. The surface EEG reflects predomi­
+nately the activity of cortical neurons in close proxim­
+ity to each of the set of EEG electrodes on the scalp. 
+Thus, deep structures such as the base of a cortical 
+gyrus, mesial walls of the major lobes, hippocampus, 
+thalamus, or brain stem do not contribute directly to 
+the surface EEG. The contributions of individual nerve 
+cells to the EEG are discussed in Box 58–1.
+The surface EEG shows patterns of activity—
+characterized by the frequency and amplitude of the 
+electrical activity—that correlate with various stages 
+of sleep and wakefulness (Chapter 44) and with some 
+pathophysiological processes such as seizures. The 
+normal human EEG shows activity over the range of 
+1 to 30 Hz with amplitudes in the range of 20 to 100 μV. 
+The observed frequencies have been divided into sev­
+eral groups: alpha (8–13 Hz), beta (13–30 Hz), delta 
+(0.5–4 Hz), and theta (4–7 Hz).
+Alpha waves of moderate amplitude are typical of 
+relaxed wakefulness and are most prominent over pari­
+etal and occipital sites. During intense mental activity, 
+beta waves of lower amplitude are more prominent in 
+frontal areas and over other regions. Alerting relaxed 
+subjects by asking them to open their eyes results in so-
+called desynchronization of the EEG with a reduction 
+in alpha activity and an increase in beta activity (Figure 
+58–1B). Theta and delta waves are normal during drows­
+iness and early slow-wave sleep; if they are present dur­
+ing wakefulness, it is a sign of brain dysfunction.
+As neuronal ensembles become synchronized, as 
+when a subject relaxes or becomes drowsy, the sum­
+mated currents become larger and can be seen as 
+abrupt changes from the baseline activity. Such “par­
+oxysmal” activity can be normal, eg, the episodes of 
+high-amplitude activity (1–2 seconds, 7–15 Hz) that 
+occur during sleep (sleep spindles). However, a sharp 

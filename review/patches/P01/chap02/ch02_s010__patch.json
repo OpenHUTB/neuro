@@ -1,0 +1,53 @@
+{
+ "unit_id": "ch02_s010",
+ "applied": [
+  {
+   "unit_id": "ch02_s010",
+   "line_start": 1018,
+   "original": "例如由于单核苷酸多态性",
+   "replacement": "例如，由于单核苷酸多态性",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "句首插入语“例如”后缺少逗号，与后文“由于……”连读，读者容易误判修饰范围。",
+   "basis": "style_rules.md 一.7；汉语插入语后宜用逗号",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch02_s010",
+   "line_start": 1069,
+   "original": "\\textit{单倍型}",
+   "replacement": "\\textit{单倍型}。",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "术语表各条目的词头行均以句号收尾（如 1016、1022、1026 行），唯本条遗漏句号，体例不一致。",
+   "basis": "style_rules.md 一.7；本小节条目体例对照",
+   "confidence": 0.9,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch02_s010",
+   "line_start": 1080,
+   "original": "在核糖核酸产物形成之前由核糖核酸剪接而成",
+   "replacement": "在核糖核酸产物形成之前通过核糖核酸剪接被去除",
+   "category": "搭配不当",
+   "severity": "major",
+   "rationale": "“由……剪接而成”意为“被剪接生成”，与主语“内含子”的实际关系相反：内含子是被剪接去除的对象，不是剪接产物。",
+   "basis": "style_rules.md 一.3；内含子的定义（被移除的间隔序列）",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch02_s010",
+   "line_start": 1115,
+   "original": "由基因组编码的完整蛋白质组",
+   "replacement": "由基因组编码的完整蛋白质集合",
+   "category": "搭配不当",
+   "severity": "major",
+   "rationale": "以“蛋白质组”释“蛋白质组”，属同语反复式循环定义，未提供任何信息；“完整蛋白质集合”才是被定义项的内容。",
+   "basis": "style_rules.md 一.3；术语表不应循环定义",
+   "confidence": 0.8,
+   "agent": "grammar"
+  }
+ ]
+}

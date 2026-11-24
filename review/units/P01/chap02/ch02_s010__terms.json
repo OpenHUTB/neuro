@@ -1,0 +1,28 @@
+{"schema_version":"1.0","unit_id":"ch02_s010","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":1124,"line_end":1124,"original":"限制性内切酶","replacement":"限制性核酸内切酶","category":"term","severity":"major","rationale":"同一词条内先行术语为“限制性核酸内切酶”（1123 行），释文中却简作“限制性内切酶”，同概念两译名；且“限制性内切酶”并非“限制性核酸内切酶”的规范简称，宜统一为词条名。","confidence":0.95,"basis":"glossary（restriction endonuclease=限制性核酸内切酶，source_line 6073）；小节内 1123/1124 行对照"},
+  {"id":"g002","line_start":1115,"line_end":1115,"original":"完整蛋白质组","replacement":"完整蛋白质集合","category":"term","severity":"minor","rationale":"词条“蛋白质组”的释义却用“完整蛋白质组”自身作定义项，构成循环定义；原文为 the complete set of proteins encoded by the genome，指基因组编码的全部蛋白质的集合，宜作“完整蛋白质集合”。","confidence":0.78,"basis":"inferred（英文摘录未收术语表；proteome 通用定义：一个基因组编码的全部蛋白质）"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"等位基因","en":"alleles","source":"glossary","line_start":1016},
+  {"kind":"concept","zh":"着丝粒","en":"centromere","source":"inferred","line_start":1022},
+  {"kind":"concept","zh":"互补脱氧核糖核酸（cDNA）","en":"complementary DNA (cDNA)","source":"glossary","line_start":1030},
+  {"kind":"concept","zh":"拷贝数变异（CNV）","en":"copy number variation (CNV)","source":"glossary","line_start":1041},
+  {"kind":"concept","zh":"规律成簇的间隔短回文重复（CRISPR）","en":"Clustered Regularly Interspaced Short Palindromic Repeats (CRISPR)","source":"glossary","line_start":1046},
+  {"kind":"concept","zh":"常染色质／异染色质","en":"euchromatin / heterochromatin","source":"glossary","line_start":1051},
+  {"kind":"concept","zh":"单倍型","en":"haplotype","source":"inferred","line_start":1069},
+  {"kind":"concept","zh":"外显子／内含子","en":"exon / intron","source":"inferred","line_start":1077},
+  {"kind":"concept","zh":"长臂／短臂","en":"long arm / short arm (q / p arm)","source":"inferred","line_start":1083},
+  {"kind":"concept","zh":"信使核糖核酸（mRNA）","en":"messenger RNA (mRNA)","source":"glossary","line_start":1088},
+  {"kind":"concept","zh":"表现型","en":"phenotype","source":"glossary","line_start":1100},
+  {"kind":"concept","zh":"蛋白质组","en":"proteome","source":"inferred","line_start":1114},
+  {"kind":"concept","zh":"限制性核酸内切酶","en":"restriction endonuclease","source":"glossary","line_start":1123},
+  {"kind":"concept","zh":"核糖核酸干扰（RNAi）","en":"RNA interference (RNAi)","source":"glossary","line_start":1127},
+  {"kind":"style","zh":"词条体例：\\textit{术语}＋句号＋逐句定义，不附英文与缩写","en":"glossary entry style","source":"inferred","line_start":1014}
+ ],
+ "conflicts":[
+  {"en":"restriction endonuclease","variants":["限制性核酸内切酶","限制性内切酶"],"proposed_canonical":"限制性核酸内切酶","basis":"术语表与 preface 对照表均作“限制性核酸内切酶”；同一词条内两译名并存属体例不一，第 1124 行应改用全称。"},
+  {"en":"phenotype","variants":["表现型","表型"],"proposed_canonical":"表现型","basis":"preface.tex:2658 作“基因型-表现型”，本章 31 处一律用“表现型”，本节 1100 行同；改为“表型”需全书统一，不在本单元改动。"},
+  {"en":"Clustered Regularly Interspaced Short Palindromic Repeats (CRISPR)","variants":["规律成簇的间隔短回文重复","成簇规律间隔短回文重复"],"proposed_canonical":"规律成簇的间隔短回文重复","basis":"preface.tex:1307 与本章 391、1046 行已统一为“规律成簇的间隔短回文重复”；“成簇规律间隔短回文重复”为学界另一常见译名，若改动须全书同步，故本节仅登记不改。"}
+ ],
+ "notes":"本单元为术语表，全部词条均为中文全称、无缩写与符号，符合 README“尽量不用英文缩写”的体例。未改动“表现型”（以 preface 对照表为准）与 CRISPR 译名（已在 391、1046、preface 1307 统一）。第 1069 行“\\textit{单倍型}”后缺句号、第 1083 行“长臂和短臂”未加 \\textit{}、第 1037 行“在碱基”含两个零宽字符，均属标点/字符/体例问题而非术语问题，留待相应 agent；第 1080 行“由核糖核酸剪接而成”语义不顺亦留待语法 agent。英文依据：术语表命中者标 glossary，其余按通用英文名标 inferred。"}

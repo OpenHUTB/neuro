@@ -1,0 +1,82 @@
+1218    Part VII / Development and the Emergence of Behavior
+in slightly different parts of the visual field. As a result, 
+cortical cells became monocular, driven by input from 
+one eye or the other but not both (Figure 49–6). Con­
+versely, cortical neurons remained binocularly respon­
+sive following binocular visual deprivation, leading to 
+a decrease but not an imbalance in activity arising from 
+the two eyes. These findings suggested to Hubel and 
+Wiesel that disruption of the synchrony of inputs led 
+to competition rather than cooperation, so that cortical 
+cells came to be dominated by one eye, presumably the 
+one that had dominated at the outset.
+These physiological studies led investigators to 
+test whether pharmacological blockade of electrical 
+activity in retinal ganglion cells could affect neural 
+connectivity in the visual system. Activity was blocked 
+by injecting both eyes with tetrodotoxin, a toxin that 
+selectively blocks voltage-sensitive Na+ channels. Sig­
+nals from the two eyes were generated separately by 
+direct electric stimulation of the bilateral optic nerves. 
+In kittens, ocular dominance columns are not estab­
+lished if activity in retinal ganglion neurons is blocked 
+before the critical period of development. When the 
+two optic nerves were stimulated synchronously, ocu­
+lar dominance columns still failed to form. Only when 
+the optic nerves were stimulated asynchronously were 
+ocular dominance columns established.
+If the development of ocular dominance columns 
+indeed depends on competition between fibers from 
+the two eyes, might it be possible to induce the forma­
+tion of columns where they normally are not present, 
+simply by establishing competition between two sets 
+of axons? This radical possibility was tested in frogs, 
+where retinal ganglion neurons from each eye project 
+only to the contralateral side of the brain. In normal 
+frogs, afferent fibers from the two eyes do not compete 
+for the same cells, so there is no columnar segregation 
+of afferent inputs. To generate competition, a third eye 
+was transplanted early in larval development into a 
+region of the frog’s head near one of the normal eyes. 
+The retinal ganglion neurons of the extra eye extended 
+axons to the contralateral optic tectum. Remarkably, 
+axon terminals from the transplanted and normal eyes 
+segregated, generating a pattern of alternating col­
+umns (Figure 49–7).
+This finding provided dramatic support for the 
+idea that competition between afferent axons for the 
+same population of target neurons drives their seg­
+regation into distinct target territories. The colum­
+nar segregation of retinal inputs in the frog brain is 
+dependent on synaptic activity, presumably at the syn­
+apses between retinal axons and tectal neurons. Thus, 
+neural activity has powerful roles in fine-tuning visual 
+circuits.
+60
+40
+20
+160
+80
+Number of cells
+Normal 
+Strabismic 
+Contralateral
+Ipsilateral
+Contralateral
+Ipsilateral
+A  Alignment of eyes
+B  Ocular dominance columns
+C  Ocular dominance preference of V1 cells
+Figure 49–6  Inducing strabismus in kittens impairs the for­
+mation of binocular response regions in the primary visual 
+cortex.
+A. The eyes of strabismic cats are misaligned. (Photos [left] 
+Steve Richardson/Alamy Stock Photo and [right] reproduced 
+with permission from Van Sluyters and Levitt 1980.)
+B. In strabismic animals, left and right eye domains are more 
+sharply defined, an indication of the paucity of binocular 
+regions. (Reproduced, with permission, from Löwel 1994. 
+Copyright © 1994 Society for Neuroscience.)
+C. Strabismic animals have fewer binocularly tuned neurons in 
+the visual cortex. (Reproduced, with permission, from Hubel 
+and Wiesel 1965.)

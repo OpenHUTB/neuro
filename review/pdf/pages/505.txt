@@ -1,0 +1,103 @@
+460    Part IV / Perception
+several competing responses is transmitted, permit­
+ting a winner-take-all strategy. These circuits prevent 
+blurring of tactile details such as texture when large 
+populations of touch neurons are stimulated. In addi­
+tion, higher centers in the brain use inhibitory circuits 
+to focus attention on relevant information from the 
+hand when it is used in skilled tasks, by suppressing 
+unwanted, distracting inputs.
+The size and position of receptive fields on the skin 
+are not fixed permanently but can be modified by expe­
+rience or injury to sensory nerves (Chapter 53). Cortical 
+receptive fields appear to be formed during develop­
+ment and maintained by simultaneous activation of 
+the input pathways. If a peripheral nerve is injured or 
+transected, its cortical projection targets acquire new 
+receptive fields from less effective sensory inputs that 
+are normally suppressed by inhibitory networks, or 
+from newly developed connections from neighboring 
+skin areas that retain innervation. Likewise, extensive 
+stimulation of afferent pathways through repeated 
+practice may strengthen synaptic inputs, improving 
+perception and thereby performance.
+Touch Information Becomes Increasingly 
+Abstract in Successive Central Synapses
+Somatosensory information is conveyed in parallel 
+from the four areas of S-I to higher centers in the 
+cortex, such as the secondary somatosensory cortex 
+(S-II), the posterior parietal cortex, and the primary 
+motor cortex (Figure 19–17C). As information flows 
+toward higher-order cortical areas, specific com­
+binations of stimulus patterns are needed to excite 
+individual neurons.
+Signals from neighboring neurons are combined 
+in higher cortical areas to discern global properties of 
+objects such as their orientation on the hand, or the 
+direction of motion (Figure 19–19). In general, corti­
+cal neurons in higher cortical areas are concerned with 
+sensory features that are independent of the stimu­
+lus position in their receptive field, abstracting object 
+properties common to a particular class of stimuli.
+A cortical neuron is able to detect the orientation 
+of an edge or the direction of motion because of the 
+spatial arrangement of the presynaptic receptive fields. 
+The receptive fields of the excitatory presynaptic neu­
+rons are typically aligned along a common axis that 
+generates the preferred orientation of the postsynaptic 
+neuron. In addition, the receptive fields of inhibitory 
+presynaptic neurons at one side of the excitatory fields 
+reinforce the orientation and direction selectivity of 
+postsynaptic neurons (Figure 19–18B).
+Cognitive Touch Is Mediated by Neurons in the 
+Secondary Somatosensory Cortex
+An S-I neuron’s response to touch depends primarily 
+on input from within the neuron’s receptive field. This 
+feedforward pathway is often described as a bottom-up 
+process because the receptors in the periphery are the 
+principal source of excitation of S-I cortical neurons.
+Higher-order somatosensory areas not only receive 
+information from peripheral receptors but are also 
+strongly influenced by top-down cognitive processes, 
+such as goal-setting and attentional modulation. Data 
+obtained from a variety of studies—single-neuron stud­
+ies in monkeys, neuroimaging studies in humans, and 
+clinical observations of patients with lesions in higher-
+order somatosensory areas—suggest that the ventral and 
+dorsal regions of the parietal lobe serve complementary 
+functions in the touch system similar to the “what” and 
+“where” pathways of the visual system (see Figure 17–13).
+S-II is located on the upper bank and adjacent pari­
+etal operculum of the lateral sulcus in both humans 
+and monkeys (Figures 19–12B and 19–20B). Like S-I, 
+the S-II cortex contains four distinct anatomical sub­
+regions with separate maps of the body. The central 
+zone—consisting of S-II proper and the adjacent pari­
+etal ventral area—receives its major input from areas 
+3b and 1, largely tactile information from the hand and 
+face. A more rostral region, the parietal rostroventral 
+area, receives information from area 3a about active 
+hand movements as well as tactile information from 
+areas 3b and 1 (Figure 19–20). The most caudal soma­
+tosensory region of the lateral sulcus extends onto the 
+parietal operculum (Figure 19–12A). This region abuts 
+the posterior parietal cortex and plays a role in inte­
+grating somatosensory and visual properties of objects.
+Physiological studies indicate that S-II plays key 
+roles in tactile recognition of objects placed in the hand 
+(stereognosis), distinguishing spatial features, such as 
+shape and texture, and temporal properties, such as 
+vibratory frequency. The receptive fields of neurons in 
+S-II are larger than those in S-I, covering the entire sur­
+face of the hand, and are often bilateral, representing 
+symmetric, mirror-image locations on the contralateral 
+and ipsilateral hands. Such large receptive fields enable 
+us to sense the shape of an entire large object grasped 
+in one hand, allowing us to integrate the overall con­
+tours of a tool as it contacts the palm and different fin­
+gers. Bilateral receptive fields enable us to perceive still 
+larger objects with two hands, such as a watermelon or 
+basketball, sharing the load between them.
+The large receptive fields of S-II neurons also 
+influence their physiological responses to motion and 
+vibration. S-II neurons do not represent vibration as 

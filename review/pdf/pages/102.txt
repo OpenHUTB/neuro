@@ -1,0 +1,72 @@
+Chapter 3 / Nerve Cells, Neural Circuitry, and Behavior    57
+Figure 3–1  (Right) The structure of a neuron. Most neurons 
+in the vertebrate nervous system have several main features in 
+common. The cell body contains the nucleus, the storehouse 
+of genetic information, and gives rise to two types of cell 
+processes: axons and dendrites. Axons are the transmitting 
+element of neurons; they vary greatly in length, some extend­
+ing more than 1 m within the body. Most axons in the central 
+nervous system are very thin (between 0.2 μm and 20 μm in 
+diameter) compared with the diameter of the cell body (50 μm 
+or more). Many axons are insulated by a sheath of fatty myelin 
+that is regularly interrupted at gaps called the nodes of Ranvier. 
+The action potential, the cell’s conducting signal, is initiated 
+at the initial segment of the axon and propagates to the 
+synapse, the site at which signals flow from one neuron to 
+another. Branches of the axon of the presynaptic neuron trans­
+mit signals to the postsynaptic cell. The branches of a single 
+axon may form synapses with as many as 1,000 postsynaptic 
+neurons. The apical and basal dendrites together with the cell 
+body are the input elements of the neuron, receiving signals 
+from other neurons.
+The parts of this book are organized around these 
+five major topics. In this chapter, we introduce these 
+topics in turn in an overview of the neural control of 
+behavior. We first consider the structure and function 
+of neurons and the glial cells that surround and support 
+them. We then examine how individual cells organize 
+and transmit signals and how signaling between a few 
+interconnected nerve cells produces a simple behav­
+ior, the knee-jerk reflex. We then extend these ideas to 
+more complex behaviors, mediated by more complex 
+and malleable circuits.
+The Nervous System Has Two Classes of Cells
+There are two main classes of cells in the nervous sys­
+tem: nerve cells, or neurons, and glial cells, or glia.
+Nerve Cells Are the Signaling Units of the 
+Nervous System
+A typical neuron has four morphologically defined 
+regions: (1) the cell body, (2) dendrites, (3) an axon, 
+and (4) presynaptic terminals (Figure 3–1). As we shall 
+see, each region has a distinct role in generating signals 
+and communicating with other nerve cells.
+The cell body or soma is the metabolic center of the 
+cell. It includes the nucleus, which contains the genes 
+of the cell, and the endoplasmic reticulum, an exten­
+sion of the nucleus where the cell’s proteins are syn­
+thesized. The cell body usually gives rise to two kinds 
+of processes: several short dendrites and one long, tubu­
+lar axon. Dendrites branch out in tree-like fashion and 
+are the main apparatus for receiving incoming signals 
+Apical dendrites
+Basal
+dendrites
+Axon
+(initial
+segment)
+Axon
+hillock
+Node of Ranvier
+Nucleus
+Cell body
+Axon
+Postsynaptic
+dendrite
+Synapse
+Presynaptic
+terminal
+Presynaptic 
+cell
+Postsynaptic 
+cells
+Myelin sheath

@@ -1,0 +1,104 @@
+1096    Part VI / The Biology of Emotion, Motivation, and Homeostasis
+the slow EEG delta waves typical of stage N3 sleep 
+even as the child walks, dresses, or eats. Over time, 
+the EEG changes to the pattern typical of wakefulness 
+and eventually the individual wakes up. Sleepwalkers 
+or talkers often have no memory of these events, so 
+that reports from the family are necessary to make the 
+diagnosis. Bed-wetting (enuresis) may also occur dur­
+ing deep non-REM sleep in some children.
+Night terrors also occur in stage N3 sleep and are 
+common in children age 2 to 5. The child often sits up 
+and cries as if in great fear, sometimes with dilated 
+pupils and a fast heart rate. During the episode, the 
+child is inconsolable; attempts to calm or wake the 
+child may only cause the screams and fearful behavior 
+to worsen. Like sleep walking, but in contrast to ordi­
+nary nightmares, the child usually does not remem­
+ber the night terror, and the events are typically much 
+more difficult for the parent than the child.
+The underlying cause of non-REM parasomnias 
+is unknown. They are usually managed by ensuring 
+adequate sleep to reduce pressure for deep non-REM 
+sleep, reducing stress, and treating underlying sleep 
+disorders such as sleep apnea that might trigger arous­
+als from sleep. Fluid restriction in the evening may 
+help with enuresis. Most children outgrow non-REM 
+parasomnias as their N3 sleep decreases in late ado­
+lescence. Drugs that reduce the amount of N3 sleep, 
+such as tricyclic antidepressants, are sometimes used 
+as well. As with REM sleep behavior disorder, people 
+can be seriously hurt sleepwalking if they fall down 
+stairs or trip over furniture, and it is important to make 
+the bedroom layout safe. The amount of time spent in 
+stage N3 sleep is high in individuals with high homeo­
+static sleep pressure, so getting adequate sleep is also 
+helpful.
+Sleep Has Many Functions
+Although there has been remarkable progress in our 
+understanding of the brain circuitry that regulates 
+sleep and wakefulness, we still understand relatively 
+little about the actual functions of sleep. For an activ­
+ity that occupies one-third of the life of humans, and 
+much more in some other species, we have very little 
+understanding of sleep’s purposes. Allan Rechtschaffen, 
+who first systematized the stages of sleep (and was an 
+author of this chapter in earlier editions of this book), 
+once said that if sleep did not have a vital function 
+it would be the biggest mistake that evolution ever 
+made. He found that rats would die of overwhelm­
+ing infection and hypothermia if chronically deprived 
+of sleep. However, the methods for keeping animals 
+continuously awake were stressful, and it is unclear 
+whether the consequences observed were due to loss 
+of sleep or continuous stress. Indeed, it is not clear if 
+prolonged sleep loss and stress can be dissociated.
+One proposed function of sleep suggests that a 
+period of brain inactivity is needed to permit metabolic 
+recovery of the brain. The role of adenosine as a sleep-
+promoting humoral factor is based on the rundown 
+of adenosine triphosphate (ATP) stores to adenosine 
+during the awake period. Another idea is that sleep 
+may permit the body to reconstitute injured tissue and 
+replenish energy stores, but there is little evidence that 
+sleep deprivation impairs any of these processes.
+A recent hypothesis has been raised by the obser­
+vation that during sleep the extracellular space in the 
+brain expands, thus permitting the cerebrospinal fluid 
+to “clean out” undesirable molecules that should not be 
+allowed to build up extracellularly. The waking brain 
+has very little extracellular space, largely due to ion 
+fluxes to and from neurons during synaptic communi­
+cation. These fluxes establish an osmotic gradient that 
+drives most fluid in the brain into cells. During sleep, 
+neurons and glia may shrink as that fluid moves back 
+into the extracellular space. Among the molecules that 
+may be washed out from the extracellular space during 
+sleep are beta-amyloid peptides. In mice engineered 
+to produce high levels of human beta-amyloid, sleep 
+deprivation reduces the clearance of beta-amyloid 
+from the extracellular space in the brain, thus acceler­
+ating its deposition in the plaques that are characteris­
+tic of Alzheimer disease (Chapter 64). Because buildup 
+of beta-amyloid peptide in the brain is thought to be 
+an early step in Alzheimer disease, work is now under­
+way to determine whether poor sleep may predispose 
+people to this disease.
+In addition to these biochemical functions, sleep 
+also promotes memory formation. As described earlier, 
+the synaptic homeostasis model suggests that synapses 
+are rebalanced during sleep, although it is not clear 
+why this process would require sleep. A more basic 
+need may be to provide a time for synapses to con­
+solidate new memory traces. During the waking state, 
+experience can modify synaptic strength on the fly by 
+such processes as protein phosphorylation, insertion 
+of premade receptors into the postsynaptic membrane, 
+or translation of mRNA in the dendrites into new pro­
+tein. But some portion of the synaptic remodeling that 
+underlies memory formation requires nuclear-dependent 
+transcription of new mRNA. Because synaptic sites 
+on dendrites may be a millimeter from the nucleus or 
+even more in some neurons, time is required for mes­
+senger molecules that are produced at the synapse to 
+reach the nucleus and alter transcription and then for 

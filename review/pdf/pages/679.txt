@@ -1,0 +1,79 @@
+634    Part IV / Perception
+Figure 27–5  The left and right horizontal semi­
+circular canals work together to signal head 
+movement. Because of inertia, rotation of the head 
+in a counterclockwise direction causes endolymph 
+to move clockwise with respect to the canals. This 
+deflects the stereocilia in the left canal in the excita­
+tory direction, thereby exciting the afferent fibers on 
+this side. In the right canal, the afferent fibers are 
+hyperpolarized so that firing decreases.
+semicircular canals on each side of the head lie roughly 
+orthogonal to each other (Figure 27–4). When the head 
+moves toward the receptor hair cells (eg, leftward 
+head turns for the left horizontal semicircular canal), 
+the stereocilia are bent toward the tall kinocilium, thus 
+exciting (depolarizing) the cell. Head motion in the 
+opposite direction causes bending away from the kino­
+cilum and toward the smallest stereocilia, thus closing 
+the channels and inhibiting (hyperpolarizing) the cell.
+The left and right ear semicircular canals have 
+opposite polarity; thus, when you turn your head to 
+the left, the receptors in the left horizontal semicircular 
+canal will be excited (increased firing rate), whereas 
+right horizontal canal receptors will be inhibited 
+(decreased firing rate; Figure 27–5). The same relation­
+ship is true for the vertical semicircular canals. The 
+canal planes are also roughly aligned to the pulling 
+planes of specific eye muscles. The pair of horizontal 
+canals lies in the pulling plane of the lateral and medial 
+rectus muscles. The left anterior and right posterior 
+canal pair lie in the pulling plane of the left superior 
+Left
+Axis of
+hair cells
+Fluid
+motion
+in canals
+Afferent 
+ﬁbers of
+nerve VIII
+Increase
+in ﬁring
+Right
+Axis of
+hair cells
+Horizontal
+canals
+Decrease
+in ﬁring
+Ampulla
+Tu
+rni
+ng
+ m
+oti
+on
+ of
+ h
+ea
+d 
+and inferior rectus and right superior and inferior 
+oblique muscles. The right anterior and left posterior 
+pair occupies the pulling plane of the left superior and 
+inferior oblique and right superior and inferior rectus 
+muscles.
+The Otolith Organs Sense Linear Accelerations
+The vestibular system must compensate not only for 
+head rotations but also for linear motion. The two oto­
+lith organs, the utricle and saccule, detect linear motion 
+as well as the static orientation of the head relative to 
+gravity, which is itself a linear acceleration. Each organ 
+consists of a sac of membranous labyrinth approxi­
+mately 3 mm in the longest dimension. The hair cells 
+of each organ are arranged in a roughly elliptical patch 
+called the macula. The human utricle contains approxi­
+mately 30,000 hair cells, whereas the saccule contains 
+some 16,000.
+The hair bundles of the otolithic hair cells extend 
+into a gelatinous sheet, the otolithic membrane, which 

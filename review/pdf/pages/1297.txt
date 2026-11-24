@@ -1,0 +1,54 @@
+1252    Part VII / Development and the Emergence of Behavior
+Figure 50–14  Loss of dopaminergic (DA) neurons in 
+Parkinson disease can be treated by grafting embryonic 
+cells into the putamen.
+A. In the healthy brain, dopaminergic projections from the sub­
+stantia nigra (SN) innervate the putamen, which in turn activates 
+neurons in the globus pallidus (GP). Pallidal outputs to the brain 
+and spinal cord facilitate movement. The image below shows 
+melanin-rich dopaminergic neurons in human substantia nigra.
+B. In Parkinson disease, the loss of dopaminergic neurons in 
+the substantia nigra deprives the putamen–globus pallidus 
+pathways of their drive. The image beneath the diagram shows 
+the virtual absence of melanin-rich dopaminergic neurons in the 
+substantia nigra of an individual with Parkinson disease.
+C. Direct injection of embryonic dopaminergic neurons into the 
+putamen reactivates the globus pallidus output pathways. The 
+image below shows tyrosine hydroxylase expression in the cell 
+bodies and axons of embryonic mesencephalic dopaminergic 
+neurons grafted into the putamen of a human patient. (Image 
+reproduced, with permission, from Kordower and 
+Sortwell 2000. Copyright © 2000. Published by Elsevier B.V.)
+One is to replace dopaminergic cells that die in 
+Parkinson disease. When transplanted into the stria­
+tum, these neurons release dopamine onto their tar­
+gets without the need to grow long axons or form 
+elaborate synapses (Figure 50–14). Another is to 
+transplant immature inhibitory interneurons from 
+the ganglionic eminences in which they are pro­
+duced (Chapter 46) to the cortex, where they mature 
+and form synapses. By enhancing inhibition, these 
+neurons attenuate the manifestations of disorders in 
+which insufficient inhibitory drive plays a role, such 
+as epilepsy and anxiety.
+Unfortunately, application of these methods to 
+human patients has been fraught with difficulties. One 
+is the difficulty of obtaining and growing develop­
+ing neurons in sufficient numbers and with sufficient 
+purity. Second, it has been challenging to modify neu­
+rons by introducing new genes so as to improve their 
+chances of functioning in a new environment. Third, in 
+many cases, the grafted neurons are already too mature 
+A  Normal
+Spinal
+cord
+GP
+Putamen
+B  Parkinson disease
+C  Recovery 
+SN
+GP
+Putamen
+SN
+Injection of
+DA neurons

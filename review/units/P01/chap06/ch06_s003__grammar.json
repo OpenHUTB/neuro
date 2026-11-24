@@ -1,0 +1,6 @@
+{"schema_version":"1.0","unit_id":"ch06_s003","agent":"grammar","status":"ok",
+ "patches":[{"id":"g001","line_start":487,"line_end":487,"original":"扩展了现有的大脑和大脑理论","replacement":"扩展了现有的大脑理论","category":"搭配不当","severity":"minor","rationale":"“大脑和大脑理论”并列了“大脑”与“大脑理论”，前者并非可被“扩展”的对象，字面读作“扩大了大脑”，属动宾搭配不当且语义重复。删去多余的“和大脑”后，宾语中心语为“理论”，与“扩展”搭配成立，也贴合原文“theories of the brain”之意。","confidence":0.6,"basis":"汉语动宾搭配习惯；上下文语义（被扩展的是理论而非器官）"},
+  {"id":"g002","line_start":488,"line_end":488,"original":"被认为是人类特有行为","replacement":"被认为是人类特有的行为","category":"成分残缺","severity":"minor","rationale":"“被认为是人类特有行为”中“人类特有”直接修饰“行为”缺少结构助词，读来像把“人类特有行为”当作一个专名；补出“的”后定语与中心语关系明确，句子成分完整。","confidence":0.65,"basis":"现代汉语定语标记“的”的使用规范"}],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"第486行“基本神经生物学构建模块”修饰语序略生硬，第484行标题“带来了基本的见解”搭配可再斟酌，均未达可确定修改的标准，故未出 patch。"}

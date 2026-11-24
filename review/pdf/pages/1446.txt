@@ -1,0 +1,101 @@
+Chapter 56 / Decision-Making and Consciousness    1401
+decision-making, and it is also the factor that relates 
+decision-making to higher cognitive function.
+Accumulation of Evidence to a Threshold 
+Explains the Speed Versus Accuracy Trade-Off
+The decision rule considered so far is appropriate if the 
+brain received only a brief snapshot of the motion, say 
+for a tenth of a second. However, decision-making nor­
+mally takes some time, so that when the viewing dura­
+tion is longer, decisions tend to be more accurate. In 
+fact, the strength of motion that is required to support 
+75% accuracy, termed the sensory threshold, decreases 
+as a function of viewing duration. With more time, 
+the decision-maker can achieve this level of accuracy 
+with a weaker motion strength. Put another way, the 
+sensitivity to weak motion improves as a function of 
+viewing duration, t. Indeed, the sensitivity improves 
+as a function of the square root of time ( t), which is 
+the rate of improvement in the signal-to-noise ratio 
+that one obtains by accumulating or averaging. The 
+suggestion then is that the difference in firing rates of 
+left- and right-preferring direction-selective neurons 
+supplies the momentary evidence to another process 
+that accumulates this noisy evidence as a function of 
+time—in this case, two processes that accumulate evi­
+dence for left and right, respectively.
+The accumulation of noisy evidence follows a path 
+comprising random steps in both the positive and neg­
+ative direction on top of a constant bias determined by 
+the coherence and direction of the moving dots. This is 
+termed a biased random walk or drift plus diffusion pro­
+cess (Figure 56–6). Because evidence for left is evidence 
+against right (and vice versa), the two random walks 
+are anticorrelated, albeit imperfectly so. The accumula­
+tions evolve with time and continue to do so until the 
+stimulus is turned off or until one of the accumulations 
+reaches an upper stopping bound, which determines 
+the answer, left or right. Even the 0% coherence (pure 
+noise) stimulus will reach a stopping bound eventu­
+ally, but it is equally likely that the left or right accumu­
+lation will do so. When the random dot motion favors 
+one direction, it is more likely that the corresponding 
+accumulation determines the choice, and increasingly 
+so with stronger motion. Such accumulations of noisy 
+evidence are dynamic versions of the decision variable. 
+The decision rule remains similar: Choose right if there 
+is more evidence for right than left, and vice versa. The 
+stopping bounds also explain another important fea­
+ture of the decision—the time it takes to make it.
+This simple idea thus explains the observed trade-
+off between the speed and accuracy of a decision. It 
+specifies the exact relationship between the probability 
+that each motion strength will lead to a correct choice 
+and the amount of time that is taken, on average, to 
+respond, termed the reaction time (Figure 56–6C). If the 
+stopping bounds are close to the starting point of the 
+accumulation, the decision will be based on very little 
+evidence—fast but error prone. If the stopping bounds 
+are further from the starting point, more accumulated 
+evidence is needed to stop—slower but more likely to 
+be correct. If the flow of information is cut off before 
+either bound has been reached, the decision-maker 
+may feel she has not yet reached an answer, but may 
+nonetheless answer based on the accumulation that is 
+closer to its stopping bound. This mechanism, termed 
+bounded evidence accumulation, explains the effect of task 
+difficulty on choice accuracy and the associated reac­
+tion times on a variety of perceptual tasks. It explains 
+the degree of confidence that a decision-maker has in 
+a decision and why such confidence depends on both 
+the amount of evidence and deliberation time. It also 
+explains the rate of improvement in accuracy when 
+the experimenter controls viewing duration by t, men­
+tioned above, and it explains why this improvement 
+saturates with longer viewing durations. The brain 
+stops acquiring additional evidence when the accumu­
+lated evidence reaches a stopping bound.
+Neurons in the Parietal and Prefrontal Association 
+Cortex Represent a Decision Variable
+Neurons in several parts of the brain, including the 
+parietal and prefrontal cortices, change their firing rates 
+to represent the accumulation of evidence—in the case 
+of visual motion from area MT—bearing on the direc­
+tion decision. The neurons that represent the accumu­
+lation differ from sensory neurons in two important 
+ways. First, they can continue to respond for several 
+seconds after a sensory stimulus has come and gone. 
+Moreover, they seem to be capable of holding a firing 
+rate at one level and then increasing or decreasing that 
+level when new information arrives. This is exactly the 
+type of feature one would like to see in a neuron that 
+represents the accumulation of evidence. Second, such 
+neurons tend to be associated with circuits that control 
+the behavioral response that the monkey has learned 
+to use to communicate its decision. Such neurons were 
+first identified for their capacity to maintain persistent 
+activity in the absence of a sensory stimulus or ongo­
+ing action. They were therefore thought to play a role 
+in working (short-term) memory, planning an action, 
+or maintaining attention at a location in the visual field 
+(Figure 56–7).

@@ -1,0 +1,76 @@
+Chapter 32 / Sensory-Motor Integration in the Spinal Cord    763
+Figure 32–1  Spinal reflexes involve coordinated 
+contractions of numerous muscles in the limbs.
+A. In monosynaptic pathways, Ia sensory axons from 
+muscle spindles make excitatory connections on two 
+sets of motor neurons: alpha motor neurons that 
+innervate the same (homonymous) muscle from which 
+they arise and motor neurons that innervate synergist 
+muscles. They also act through interneurons to inhibit 
+the motor neurons that innervate antagonist muscles. 
+When a muscle is stretched by a tendon tap with a 
+reflex hammer, the firing rate in the sensory fiber from 
+the spindle increases. This leads to contraction of the 
+same muscle and its synergists and relaxation of the 
+antagonist. The reflex therefore tends to counteract 
+the stretch, enhancing the spring-like properties of the 
+muscles.
+   The records on the right demonstrate the reflex nature 
+of contractions produced by muscle stretch in a decer­
+ebrate cat. When an extensor muscle is stretched, it 
+normally produces a large force, but it produces a very 
+small force (dashed line) after the sensory afferents in the 
+dorsal roots have been severed. (Adapted, with 
+permission, from Liddell and Sherrington 1924.)
+B. In polysynaptic pathways, one excitatory pathway 
+activates motor neurons that innervate ipsilateral 
+flexor muscles, which withdraw the limb from noxious 
+stimuli, while another pathway simultaneously excites 
+motor neurons that innervate contralateral extensor 
+muscles, providing support during withdrawal of the 
+limb. Inhibitory interneurons ensure that the motor 
+neurons supplying antagonist muscles are inactive 
+during the reflex response. (Adapted, with permission, 
+from Schmidt 1983.)
+0
+1
+1
+Dorsal roots 
+intact
+Dorsal 
+roots cut
+Time (s)
+Force (kg)
+Muscle
+ length
+2
+5
+A  Monosynaptic pathways (stretch reﬂex)
+Ia inhibitory
+interneuron
+Alpha motor
+neuron
+Antagonist
+Synergist
+Homonymous muscle
+Spindle
+Ia afferent
+ﬁber
+Cutaneous afferent
+ﬁber from nociceptor (Aδ)
+B  Polysynaptic pathways (ﬂexion reﬂex)
+Extensor
+muscle
+Extensor
+muscle
+Flexor
+muscle
+Stimulated leg
+withdraws
+Opposite leg
+supports
+Inhibitory 
+interneuron
+Activated  
+motor
+neurons

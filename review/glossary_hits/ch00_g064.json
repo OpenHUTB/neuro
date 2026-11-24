@@ -1,0 +1,339 @@
+{
+ "unit_id": "ch00_g064",
+ "entries": [
+  {
+   "en": "protein-Omannosyl -, 2-N-acetylglucosaminyl transferase (POMGnT1)",
+   "zh": "N-乙酰氨基葡萄糖-甘露糖转移酶1",
+   "abbrev": [
+    "POMGnT1"
+   ],
+   "source_line": 5799
+  },
+  {
+   "en": "Prolactin release-inhibiting hormone (PIH)",
+   "zh": "催乳素分泌抑制因子",
+   "abbrev": [
+    "PIH"
+   ],
+   "source_line": 5742
+  },
+  {
+   "en": "protein-O-mannosyl transferase 1 (POMT1)",
+   "zh": "蛋白O-甘露糖基转移酶1",
+   "abbrev": [
+    "POMT1"
+   ],
+   "source_line": 5796
+  },
+  {
+   "en": "proximal myotonic dystrophy",
+   "zh": "近端肌强直性肌病",
+   "abbrev": [],
+   "source_line": 5817
+  },
+  {
+   "en": "Projection interneuron",
+   "zh": "投射中间神经元",
+   "abbrev": [],
+   "source_line": 5757
+  },
+  {
+   "en": "proximal phalanges",
+   "zh": "近端指骨 proximity && 邻近性 pruritogens && 致痒素",
+   "abbrev": [],
+   "source_line": 5831
+  },
+  {
+   "en": "protein kinase B (PKA, Akt)",
+   "zh": "蛋白激酶B",
+   "abbrev": [
+    "PKA, Akt"
+   ],
+   "source_line": 5787
+  },
+  {
+   "en": "glial cell line–derived neurotrophic factor (GDNF)",
+   "zh": "胶质细胞源性神经营养因子",
+   "abbrev": [
+    "GDNF"
+   ],
+   "source_line": 2723
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "Myotonic dystrophy",
+   "zh": "强直性肌营养不良",
+   "abbrev": [],
+   "source_line": 4598
+  },
+  {
+   "en": "proopiomelanocortin (POMC)",
+   "zh": "前阿黑皮素",
+   "abbrev": [
+    "POMC"
+   ],
+   "source_line": 5763
+  },
+  {
+   "en": "protein kinase A (PKA)",
+   "zh": "蛋白激酶A",
+   "abbrev": [
+    "PKA"
+   ],
+   "source_line": 5784
+  },
+  {
+   "en": "protein kinase C (PKC)",
+   "zh": "蛋白激酶C",
+   "abbrev": [
+    "PKC"
+   ],
+   "source_line": 5790
+  },
+  {
+   "en": "protein kinase M (PKM)",
+   "zh": "蛋白激酶M",
+   "abbrev": [
+    "PKM"
+   ],
+   "source_line": 5793
+  },
+  {
+   "en": "proteolipid protein (PLP)",
+   "zh": "蛋白脂蛋白",
+   "abbrev": [
+    "PLP"
+   ],
+   "source_line": 5805
+  },
+  {
+   "en": "protocadherin (Pcdh)",
+   "zh": "原钙粘蛋白",
+   "abbrev": [
+    "Pcdh"
+   ],
+   "source_line": 5811
+  },
+  {
+   "en": "protopathic system",
+   "zh": "粗感觉系统",
+   "abbrev": [],
+   "source_line": 5814
+  },
+  {
+   "en": "Calcium-calmodulin (CaM)-dependent protein kinase II (CaMKII)",
+   "zh": "钙/钙调蛋白依赖性蛋白激酶 2",
+   "abbrev": [
+    "CaM",
+    "CaMKII"
+   ],
+   "source_line": 955
+  },
+  {
+   "en": "cGMP-dependent protein kinase (PKG)",
+   "zh": "环磷酸腺苷依赖蛋白激酶",
+   "abbrev": [
+    "PKG"
+   ],
+   "source_line": 1151
+  },
+  {
+   "en": "mitogen-activated protein kinase (MAP kinase, MAPK)",
+   "zh": "有丝分裂原活化蛋白激酶",
+   "abbrev": [
+    "MAP kinase, MAPK"
+   ],
+   "source_line": 4436
+  },
+  {
+   "en": "prodynorphin (PDYN)",
+   "zh": "前强啡肽",
+   "abbrev": [
+    "PDYN"
+   ],
+   "source_line": 5745
+  },
+  {
+   "en": "proenkephalin (PENK)",
+   "zh": "前脑啡肽",
+   "abbrev": [
+    "PENK"
+   ],
+   "source_line": 5748
+  },
+  {
+   "en": "proneurotrophins",
+   "zh": "神经营养素",
+   "abbrev": [],
+   "source_line": 5760
+  },
+  {
+   "en": "proprioceptors",
+   "zh": "本体感受器",
+   "abbrev": [],
+   "source_line": 5772
+  },
+  {
+   "en": "prosopagnosia",
+   "zh": "面孔失认症",
+   "abbrev": [],
+   "source_line": 5781
+  },
+  {
+   "en": "pro-opiomelanocortin (POMC)",
+   "zh": "前阿黑皮素",
+   "abbrev": [
+    "POMC"
+   ],
+   "source_line": 5843
+  },
+  {
+   "en": "brain derived neurotrophic factor (BDNF)",
+   "zh": "脑源性神经营养因子",
+   "abbrev": [
+    "BDNF"
+   ],
+   "source_line": 878
+  },
+  {
+   "en": "casein-1 kinase epsilon or delta",
+   "zh": "酪蛋白-1激酶或",
+   "abbrev": [],
+   "source_line": 1018
+  },
+  {
+   "en": "ciliary neurotrophic factor (CNTF)",
+   "zh": "睫状神经营养因子",
+   "abbrev": [
+    "CNTF"
+   ],
+   "source_line": 1274
+  },
+  {
+   "en": "commissural interneurons (CIN)",
+   "zh": "连合中间神经元",
+   "abbrev": [
+    "CIN"
+   ],
+   "source_line": 1338
+  },
+  {
+   "en": "% 结膜细胞？ % https://mp.weixin.qq.com/s?__biz=MzI2ODcxMzIzMg==&mid=2247493433&idx=1&sn=474b194be6c318343874056a203c05e0&chksm=eae9cb46dd9e4250fb6d2ae524a50bdc28d9601352a5f16e21d03ae5a1996d6da4b3af9f1412&scene=27 conjunctive cell",
+   "zh": "联合细胞",
+   "abbrev": [],
+   "source_line": 1425
+  },
+  {
+   "en": "dystroglycan",
+   "zh": "肌营养不良蛋白聚糖",
+   "abbrev": [],
+   "source_line": 1981
+  },
+  {
+   "en": "excitatory interneurons (EN)",
+   "zh": "兴奋性中间神经元",
+   "abbrev": [
+    "EN"
+   ],
+   "source_line": 2228
+  },
+  {
+   "en": "% https://en.wiktionary.org/wiki/glycipan % 蛋白聚糖的一种形式 glycipan",
+   "zh": "一种蛋白聚糖",
+   "abbrev": [],
+   "source_line": 2788
+  },
+  {
+   "en": "guanylate kinase associated protein (GK-associated protein)",
+   "zh": "鸟苷酸激酶相关蛋白",
+   "abbrev": [],
+   "source_line": 2886
+  },
+  {
+   "en": "long-range projection neuron",
+   "zh": "长程投射神经元",
+   "abbrev": [],
+   "source_line": 3981
+  },
+  {
+   "en": "Myotonin kinase",
+   "zh": "肌強直蛋白激酶",
+   "abbrev": [],
+   "source_line": 4601
+  },
+  {
+   "en": "Neuroendocrine cell",
+   "zh": "神经内分泌细胞",
+   "abbrev": [],
+   "source_line": 4733
+  },
+  {
+   "en": "Neuronal cell adhesion molecule (NrCAM)",
+   "zh": "神经元细胞粘附分子",
+   "abbrev": [
+    "NrCAM"
+   ],
+   "source_line": 4745
+  },
+  {
+   "en": "prokaryote",
+   "zh": "原核生物",
+   "abbrev": [],
+   "source_line": 5739
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

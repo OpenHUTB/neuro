@@ -1,0 +1,102 @@
+948    Part V / Movement
+critical selection threshold (Figure 38–9B). However, a 
+further important point when thinking about selection 
+malfunctions is to appreciate that output inhibition 
+and disinhibition are likely to be continuously variable 
+rather than discrete on/off states. In that case, the dif­
+ference between the disinhibited and inhibited channels 
+would determine how “hard” or “soft” the selection is. 
+When the difference is large (Figure 38–9D), competing 
+options are likely to find the current selection is resist­
+ant to interruption—a larger than normal input salience 
+would be required to cause the system to switch selec­
+tions. Conversely, when the difference is small (Figure 
+38–9C), it would be comparatively easy for a competing 
+option to initiate a selection switch.
+Support for these ideas comes from behavioral 
+observations showing that at the beginning of task 
+learning there is frequently easy switching between 
+strategies. However, as the task becomes well learned, 
+the system becomes increasingly resistant to alterna­
+tive strategies. Appreciation of the concepts of hard 
+and soft selection could therefore play an important 
+role when thinking about how a selection mechanism 
+might become dysfunctional in the context of basal 
+ganglia diseases.
+Parkinson Disease Can Be Viewed in Part as a 
+Failure to Select Sensorimotor Options
+The cardinal symptoms of Parkinson disease are akine­
+sia (difficulties in initiating movement), bradykinesia 
+(initiated movements are slow), and rigidity (stiffness 
+and resistance to passive movement). Tremor is often 
+but not always present. The principal neurological 
+deficit responsible for the motor symptoms of Parkin­
+son disease is thought to be the progressive degenera­
+tion of dopaminergic neurotransmission in the basal 
+ganglia.
+A consequence of this loss of dopamine is increased 
+tonic and oscillatory activity in the recordings from 
+basal ganglia output nuclei. Since the output of the 
+basal ganglia is GABAergic and inhibitory, in Par­
+kinson disease, targeted structures are receiving high 
+and uneven levels of inhibitory input. This condition 
+impairs the normal selective (disinhibitory) function 
+of the basal ganglia; movements are difficult to select 
+and, when possible, are slow to execute.
+Parkinson disease is, however, more nuanced than 
+this. Over much of this progressive condition, the loss of 
+dopaminergic transmission differentially affects the sen­
+sorimotor territories of the basal ganglia, leaving the lim­
+bic and associative territories comparatively unaffected. 
+As discussed in the section on goal-directed and habitual 
+control, the sensorimotor territories of the basal ganglia 
+play an essential role in selecting habitual actions. Per­
+haps, therefore, it is not surprising that many of the 
+motor features of Parkinson disease can be interpreted 
+in terms of a loss of automatic habits. While patients 
+can do things, they are trapped in the slower, serial, and 
+voluntary mode of goal-directed control. In the future, 
+it will be interesting to see if subtle losses of habitual 
+control can be detected before clinical symptoms appear, 
+thereby acting as an early marker for the condition.
+Huntington Disease May Reflect a Functional 
+Imbalance Between the Direct and 
+Indirect Pathways
+Huntington disease is a genetically transmitted disor­
+der, the initial symptoms of which are subtle changes 
+in mood, personality, cognition, and physical skills. 
+The abnormal movements are characterized by jerky, 
+random, and uncontrollable movements called chorea. 
+The disease is associated with neuronal degeneration. 
+Damage in the early stage is most evident in the stri­
+atal medium spiny neurons, but later spreads to other 
+regions of the nervous system.
+Observations that neuronal degeneration is evi­
+dent in limbic, associative, and sensorimotor terri­
+tories of the striatum would explain why the disease 
+is characterized by disturbances of affect, cognition, 
+and sensorimotor function. Also noteworthy is that 
+the most vulnerable neurons are those in the striatum 
+that project to the external globus pallidus (the indirect 
+pathway) rather than the neurons that project directly 
+to the basal ganglia output nuclei. At the level of the 
+output nuclei, this disturbance would tip the balance 
+in favor of the striatal projection responsible for disin­
+hibition. Consequently, the symptoms of Huntington 
+disease could reflect interference with expression of the 
+selected affective, cognitive, and sensorimotor behav­
+iors by competitors not being sufficiently suppressed.
+Schizophrenia May Be Associated With a General 
+Failure to Suppress Nonselected Options
+Schizophrenic psychosis is a condition in which there 
+are also disturbances of affect, cognition, and sensori­
+motor function. Typical symptoms include delusions 
+(false beliefs not based in reality), hallucinations (hear­
+ing or seeing things that do not exist), disorganized 
+thinking (inferred from disorganized speech), and 
+abnormal motor behavior (unpredictable agitation, 
+stereotypy, and failure to concentrate on the matter in 
+hand). The disease is progressive, and in later stages, 
+negative symptoms characterized by flattened affect, 
+social withdrawal, absence of thought, and reduced 
+motor behavior become evident (Chapter 60).

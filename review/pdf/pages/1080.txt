@@ -1,0 +1,105 @@
+Chapter 41 / The Hypothalamus: Autonomic, Hormonal, and Behavioral Control of Survival     1035
+Circulating amylin increases within minutes following 
+a meal, decreasing subsequent food intake.
+Ghrelin is released by endocrine cells in the stom­
+ach. Unlike the factors described above, its secretion 
+is high before eating and falls during the meal. It may 
+play a role in meal initiation. Indeed, ghrelin is the 
+only known systemic factor that increases hunger and 
+thus eating. It excites neurons in a number of sites, 
+including agouti-related peptide neurons in the arcu­
+ate nucleus (see below). The physiological significance 
+of ghrelin is unclear because deletion of its gene does 
+not appear to affect hunger.
+Blood Glucose and Insulin Affect Appetite.  Glucose is 
+sensed by neurons in the periphery, hindbrain, and 
+hypothalamus. Although glucose sensing does not 
+appear to play a role in the day-to-day regulation of 
+energy balance, the detection of and response to danger­
+ously low blood glucose levels (glucopenia) is an impor­
+tant function of the brain. Two adaptive responses are 
+initiated: (1) intense glucoprivic hunger, due at least 
+in part to indirect activation of agouti-related peptide 
+neurons, and (2) secretion of glucagon, epinephrine, 
+and corticosteroids, which stimulate hepatic glucose 
+production. The hormonal responses are caused by 
+increases in sympathetic outflow as well as activation 
+of the CRH pathway associated with stress (Chapter 
+61). Amino acids also can be sensed and, consequently, 
+regulate energy balance and dietary choice—the latter 
+to ensure ingestion of sufficient quantity and quality 
+of protein.
+Insulin, on the other hand, is thought to signal an 
+increase in fat stores. Insulin’s primary function is to 
+control blood glucose, the stimulus for its secretion. 
+Insulin lowers blood glucose by driving it into mus­
+cle and fat cells and by decreasing its production by 
+the liver. As fat stores increase, its ability to do this 
+is decreased (a phenomenon called insulin resist­
+ance). Thus, higher fat stores increase basal and meal-
+stimulated insulin secretion in an effort to overcome 
+resistance and normalize glucose. The fat store–mediated 
+increase in insulin levels inhibits neurons in the hypo­
+thalamus, especially the arcuate nucleus, which is 
+thought to decrease hunger.
+The Fat Cell Hormone Leptin Signals the Brain About Fat 
+Stores and Affects Hunger and Energy Expenditure.  In 
+1949, scientists at the Jackson Laboratory in Maine 
+noted the appearance of “some very plump young 
+mice.” This obesity was due to a genetic mutation, 
+which they named obese (ob). Sixteen years later, they 
+identified another obesity mutation, diabetes (db). The 
+extreme obesity of ob/ob and db/db mice results from 
+intense hyperphagia and reduced brown fat thermo­
+genesis. Based on a series of parabiosis experiments, 
+Douglas Coleman proposed that ob/ob mice lack a 
+circulating satiety factor and that db/db mice lack its 
+receptor.
+In a tour-de-force positional cloning effort led by 
+Jeffrey Friedman and Rudolph Leibel, the ob gene was 
+localized on a small region on chromosome 6. Fried­
+man and his lab then homed in on and identified the 
+ob gene. Renamed the leptin gene, it encodes leptin, a 
+167-amino acid protein secreted by adipocytes in pro­
+portion to the size of fat stores. Treating ob/ob mice with 
+leptin cures their obesity. The db gene was identified a 
+few years later, and as predicted by Coleman, it turned 
+out to encode leptin’s receptor and was found to be 
+expressed by neurons in the hypothalamus. It is an 
+interleukin-6–type class I cytokine receptor that pro­
+duces its antiobesity effects by activating the JAK2/
+STAT3 signaling pathway.
+Much has been learned subsequently about leptin. 
+First, humans with a genetic deficiency of leptin or its 
+receptor, like the mutant mice, are massively obese; 
+hence, leptin’s function is highly conserved, and such 
+mutations are extremely rare. Second, humans with 
+common forms of obesity have very high circulating 
+levels of leptin, a by-product of their increased fat stores. 
+This finding initially led to the view, later questioned, 
+that “garden variety” obesity is caused by resistance 
+to leptin action. Third, starvation, which reduces fat 
+stores, drastically decreases leptin levels. This reduc­
+tion is of interest because fasting causes many adaptive 
+responses that are also seen in mice and humans that 
+lack leptin: hunger, low energy expenditure, decreased 
+fertility, and other altered neuroendocrine responses. 
+Indeed, restoration of normal leptin levels in fasted 
+individuals reverses or ameliorates many of fasting’s 
+effects. Thus, leptin’s primary function is to signal, 
+when its levels are low, that fat stores are inadequate.
+These low leptin levels then bring about key adap­
+tive responses such as increased hunger, decreased 
+sympathetically mediated thermogenesis (to conserve 
+limited fuel stores), decreased fertility (to prevent 
+pregnancy when its demands cannot be met), and oth­
+ers. According to this view, leptin’s dynamic range for 
+signaling extends from the very low levels seen with 
+fasting, signaling that fat stores are too low, to the lev­
+els found in well-fed, nonobese individuals, signaling 
+that fat stores are sufficient. Levels above this may 
+produce some effect to restrain obesity, but this effect, 
+if present, is remarkably weak. Thus, the defense of 
+energy balance is asymmetric—strong against low 
+stores, weak against high stores. A corollary of this is 
+that obese individuals do not have leptin resistance; 

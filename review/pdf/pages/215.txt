@@ -1,0 +1,73 @@
+170    Part II / Cell and Molecular Biology of Cells of the Nervous System
+Figure 8–2  Patch-clamp setup and recording.
+A. A pipette containing a low concentration of acetylcholine 
+(ACh) in saline solution is used to record current through 
+ACh receptor channels in skeletal muscle. (Adapted from 
+Alberts et al. 1994.)
+B. Patch-clamp recording of the current through a single 
+ACh receptor channel as the channel switches between 
+closed and open states. (Reproduced, with permission, 
+from B. Sakmann.)
+The patch-clamp technique was developed in 1976 by 
+Erwin Neher and Bert Sakmann to record current from 
+single ion channels. It is a refinement of the original volt­
+age clamp technique (see Box 10–1).
+A small fire-polished glass micropipette with a tip 
+diameter of approximately 1 μm is pressed against the 
+membrane of a skeletal muscle fiber. A metal electrode 
+in contact with the electrolyte in the micropipette con­
+nects the pipette to a special electrical circuit that meas­
+ures the current through channels in the membrane 
+under the pipette tip (Figure 8–2A).
+In 1980, Neher discovered that applying a small 
+amount of suction to the patch pipette greatly increased 
+the tightness of the seal between the pipette and the 
+membrane. The result was a seal with extremely high 
+resistance between the inside and the outside of the 
+pipette. The seal lowered the electronic noise and 
+extended the usefulness of the patch-clamp technique 
+to the whole range of ion channels. Since this discovery, 
+the patch-clamp technique has been used to study all the 
+major classes of ion channels in a variety of neurons and 
+other cells (Figure 8–2B).
+Christopher Miller independently developed 
+a method for incorporating ion channels from 
+biological membranes into artificial lipid bilayers. He 
+first homogenized the membranes in a blender; using 
+centrifugation of the homogenate, he then separated 
+out a fraction composed only of membrane vesicles. 
+He studied the functional components of these vesi­
+cles using a technique developed by Paul Mueller and 
+Donald Rudin in the 1960s. They discovered how to 
+create an artificial lipid bilayer by painting a thin drop 
+of phospholipid over a hole in a nonconducting bar­
+rier separating two salt solutions. Miller found that 
+under appropriate ionic conditions his membrane 
+vesicles fused with the planar phospholipid mem­
+brane, incorporating any ion channel in the vesicle 
+into the planar membrane.
+This technique has two experimental advantages. 
+First, it allows recording from ion channels in regions 
+of cells that are inaccessible to patch clamp; for exam­
+ple, Miller has successfully studied a K+ channel isolated 
+from the internal membrane of skeletal muscle (the sar­
+coplasmic reticulum). Second, it allows researchers to 
+study how the composition of the membrane lipids 
+influences channel function.
+Box 8–1  Recording Current in Single Ion Channels: The Patch Clamp
+Muscle cell
+Acetylcholine
+Cell membrane
+Tight
+seal
+Acetylcholine
+receptor
+channels
+Glass
+micropipette
+20 ms
+2 pA
+Closed
+Open
+A
+B

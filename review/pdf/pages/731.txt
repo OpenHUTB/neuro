@@ -1,0 +1,84 @@
+686    Part IV / Perception
+Figure 29–4  Each odorant is recognized by a unique com­
+bination of receptors. A single odorant receptor can recognize 
+multiple odorants, but different odorants are detected, and thus 
+encoded, by different combinations of receptors. This combinato­
+rial coding explains how mammals can distinguish odorants with 
+similar chemical structures as having different scents. The data 
+in the figure were obtained by testing mouse olfactory sensory 
+neurons with different odorants and then determining the odor­
+ant receptor gene expressed by each responsive neuron. The 
+perceived qualities of these odorants in humans shown on the 
+right illustrate how highly related odorants can have different 
+scents. (Adapted, with permission, from Malnic et al. 1999.)
+Odorants
+Odorant receptors
+Odors
+Rancid, sour, goat-like
+Sweet, herbal, woody
+Rancid, sour, sweaty
+Violet, sweet, woody
+Sweet, orange, rose
+Rancid, sour, repulsive
+Waxy, cheese, nut-like
+Fresh, rose, oily ﬂoral
+O
+OH
+O
+OH
+OH
+O
+OH
+OH
+OH
+O
+OH
+OH
+The combinatorial coding of odorants greatly 
+expands the discriminatory power of the olfactory sys­
+tem. If each odorant were detected by only three dif­
+ferent receptors, this strategy could in theory generate 
+millions of different combinatorial receptor codes—
+and an equivalently vast number of different signaling 
+patterns sent from the nose to the brain. Interestingly, 
+even odorants with nearly identical structures are rec­
+ognized by different combinations of receptors (Figure 
+29–4). The fact that highly related odorants have dif­
+ferent combinatorial receptor codes explains why a 
+slight change in the chemical structure of an odorant 
+can alter its perceived odor. In some cases, the result 
+is dramatic, for example, changing the perception of a 
+chemical from rose to sour.
+A change in concentration of an odorant can also 
+change the perceived odor. For example, a low con­
+centration of thioterpineol smells like tropical fruit, 
+whereas a higher concentration smells like grapefruit 
+and an even higher concentration smells putrid. As 
+the concentration of an odorant is increased, addi­
+tional receptors with lower affinity for the odorant are 
+recruited into the response and thus change the com­
+binatorial receptor code, providing an explanation for 
+the effects of odorant concentration on perception.
+Olfactory Information Is Transformed Along 
+the Pathway to the Brain
+Odorants Are Encoded in the Nose by 
+Dispersed Neurons
+How are signals from a large array of different odor­
+ant receptors organized in the nervous system to 
+generate diverse odor perceptions? This question 
+has been investigated in rodents. Studies in mice 
+have revealed that olfactory information undergoes 
+a series of transformations as it travels from the 
+olfactory epithelium to the olfactory bulb and then 
+to the olfactory cortex.
+The olfactory epithelium has a series of spatial 
+zones that express different olfactory receptors. Each 
+receptor type is expressed in approximately 5,000 
+neurons that are confined to one zone (Figure 29–5). 
+(Recall that each neuron expresses only one odorant 
+receptor gene.) Neurons with the same receptor are 
+randomly scattered within a zone so neurons with dif­
+ferent receptors are interspersed. All zones contain a 
+variety of receptors, and a specific odorant may be rec­
+ognized by receptors in different zones. Thus, despite 
+a rough organization of odorant receptors into spatial 

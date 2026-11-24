@@ -1,0 +1,104 @@
+Chapter 42 / Emotion    1059
+For these reasons, they sometimes attempt to return to 
+their work and social activities after their initial recov­
+ery from brain damage. Only when they start to inter­
+act with others are their defects noticed.
+In the prefrontal cortex, the ventromedial sector is 
+particularly important for such interactions. In most 
+patients with impaired social emotions, this sector is 
+damaged bilaterally, although damage restricted to the 
+right side can be sufficient to cause impairments. The 
+critical region encompasses Brodmann’s areas 12, 11, 
+10, 25, and 32, which receive extensive projections from 
+the dorsolateral and dorsomedial sectors of the pre­
+frontal cortex. Some of these areas project extensively 
+to subcortical areas related to emotions: the amygdala, 
+the hypothalamus, and the periaqueductal gray region 
+in the brain stem.
+Interestingly, when asked about punishment, 
+reward, or responsibility, adult patients with damage 
+to the ventromedial prefrontal cortex often respond 
+as if they still have the basic knowledge of the rules, 
+but their actions indicate that they fail to use them 
+in real-life situations. This dissociation suggests that 
+their behavioral defects are not caused by a loss of 
+factual knowledge but rather by impairment of the 
+brain’s assignment of motivational value to factors 
+that normally exert control over behavior. In some 
+respects, this dissociation is similar to the dissociation 
+between explicit and implicit emotional learning vis-
+à-vis the hippocampus and the amygdala. An inter­
+esting hypothesis arising from these dissociations is 
+that one might find greater deficits following lesions 
+to emotion-related structures, like the amygdala or 
+ventromedial prefrontal cortex, in other species, or in 
+children, in whom explicit behavioral control has not 
+yet evolved or developed to the degree that it has in 
+adults. There is some support for this idea: Lesions to 
+these structures early in life can result in more severe 
+deficits in emotional and social behaviors than if the 
+lesions are sustained in adulthood (a pattern opposite 
+to that of most other lesions, which show better recov­
+ery of function the earlier the onset). These findings 
+also suggest hypotheses for neural dysfunction that 
+may contribute to the emotional difficulties seen in 
+developmental psychiatric disorders, such as autism.
+The above lesion studies have been complemented 
+by controlled experimental studies using fMRI, which 
+provide further insight into mechanisms. Functional 
+imaging of value-based decision making in healthy 
+human subjects shows that the ventromedial prefron­
+tal cortex is activated during the period before making 
+a choice. That same region is activated also just by the 
+administration of punishment and reward, supporting 
+the notion that the emotional significance of anticipated 
+punishments and rewards is computed as part of the 
+mechanism that guides this kind of decision making. 
+Punishment and reward are frequently featured in 
+experiments involving economic and moral decisions, 
+and such decision making prominently involves many 
+of the same structures that are also involved in pro­
+cessing emotions.
+The prefrontal cortex, especially areas in the ven­
+tromedial sector, operates in parallel with the amyg­
+dala. During an emotional response, ventromedial 
+areas govern the attention accorded to certain stimuli, 
+influence the content retrieved from memory, and help 
+shape mental plans for responding to the triggering 
+stimulus. By influencing attention, both the amygdala 
+and the ventromedial prefrontal cortex are also likely 
+to alter cognitive processes, for example, by speeding 
+up or slowing down the flow of sensory representa­
+tions (Chapter 17).
+Functional Neuroimaging Is Contributing to 
+Our Understanding of Emotion in Humans
+Neuroimaging studies of emotions typically use fMRI. 
+These studies have contributed to our understanding 
+of emotion in three important ways. First, they have 
+begun to dissociate and experimentally manipulate 
+specific aspects of emotion, such as feelings, value, 
+or concepts of emotions. These studies are beginning 
+to show how all these different aspects can be coordi­
+nated by activity in different brain regions.
+Second, fMRI studies on emotion have been accu­
+mulating at an ever-increasing pace, and much of the 
+data from such studies are now widely available. This 
+provides the opportunity for meta-analyses of many 
+studies, avoiding the limitations that may be inherent 
+in any one study in isolation. For instance, some meta-
+analyses have confirmed the role of the ventromedial 
+prefrontal cortex in representing value for many differ­
+ent kinds of stimuli, including food and money. Other 
+meta-analyses have suggested that specific basic emo­
+tions (eg, fear, anger, or happiness) activate a widely 
+distributed and overlapping set of brain regions, con­
+firming the view that no brain structure is responsible 
+for a single emotion.
+Finally, fMRI studies have begun to use novel 
+methods in their analyses. For example, the pattern of 
+activation seen across many voxels in a brain region, 
+rather than the mean level of activation in that region, 
+is used to train powerful machine-learning algorithms 
+to classify emotion states. This approach is demon­
+strating that it is possible to decode specific emotion 
+states from distributed patterns of brain activation.

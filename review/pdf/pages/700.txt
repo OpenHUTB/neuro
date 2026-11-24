@@ -1,0 +1,104 @@
+Chapter 28 / Auditory Processing by the Central Nervous System    655
+The Cochlear Nerve Delivers Acoustic Information 
+in Parallel Pathways to the Tonotopically Organized 
+Cochlear Nuclei
+The afferent nerve fibers from cochlear ganglion cells 
+are bundled in the cochlear or auditory component of 
+the vestibulocochlear nerve (cranial nerve VIII) and 
+terminate exclusively in the cochlear nuclei. The coch­
+lear nerve in mammals contains two groups of fibers: a 
+large number (95%) of myelinated fibers that receives 
+input from inner hair cells and a small number (5%) 
+of unmyelinated fibers that receive input from outer 
+hair cells.
+The larger, more numerous, myelinated fibers 
+are much better understood than the unmyelinated 
+fibers. Each type detects energy over a narrow range 
+of frequencies; the tonotopic array of cochlear nerve 
+fibers thus carries detailed information about how 
+the frequency content of sounds varies from moment 
+to moment. The unmyelinated fibers terminate both 
+on the large neurons in the ventral cochlear nuclei 
+and also on the small granule cells that surround the 
+ventral cochlear nuclei. Because it is difficult to record 
+from these tiny fibers, the information they convey to 
+the brain is not well understood. The unmyelinated 
+fibers integrate information from a relatively wide 
+region of the cochlea but are not responsive to sound. 
+It has been suggested that these fibers respond to coch­
+lear damage and contribute to hyperacusis—pain after 
+exposure to loud sounds that damages the cochlea.
+Two features of the cochlear nuclei are important. 
+First, these nuclei are organized tonotopically. Fib­
+ers that carry information from the apical end of the 
+cochlea, which detects low frequencies, terminate ven­
+trally in the ventral and dorsal cochlear nuclei; those 
+that carry information from the basal end of the coch­
+lea, which detects high frequencies, terminate dor­
+sally (Figure 28–3). Second, each cochlear nerve fiber 
+innervates several different areas within the cochlear 
+nuclei, contacting various types of neurons that have 
+distinct projection patterns to higher auditory centers. 
+As a result, the auditory pathway comprises at least 
+four parallel ascending pathways that simultaneously 
+extract different acoustic information from the signals 
+carried by cochlear nerve fibers. Parallel circuits are a 
+general feature of vertebrate sensory systems.
+The Ventral Cochlear Nucleus Extracts Temporal 
+and Spectral Information About Sounds
+The principal cells of the unlayered ventral coch­
+lear nucleus sharpen temporal and spectral informa­
+tion and convey it to higher centers of the auditory 
+pathway. Three types of neurons are intermingled 
+and form separate pathways through the brain stem 
+(Figure 28–4).
+Bushy cells project bilaterally to the superior oli­
+vary complex. This pathway has two parts. One 
+courses through the medial superior olive and com­
+pares the time of arrival of sounds at the two ears; the 
+other travels through the medial nucleus of the trape­
+zoid body and the lateral superior olive and compares 
+interaural intensity. Large spherical bushy cells sense 
+low frequencies and project bilaterally to the medial 
+superior olive, forming a circuit that detects interaural 
+time delay and contributes to the localization of low-
+frequency sounds in the horizontal plane. The small 
+spherical bushy cells and globular bushy cells sense 
+higher frequencies. Small spherical bushy cells excite 
+the lateral superior olive ipsilaterally. The globular 
+bushy cells, through calyceal endings, excite neurons 
+in the contralateral medial nucleus of the trapezoid 
+body that in turn inhibit principal cells of the lateral 
+superior olive. Neurons in the lateral superior olive 
+integrate the ipsilateral excitation and contralateral 
+inhibition to measure interaural intensity and to local­
+ize sources of high-frequency sounds in the horizontal 
+plane (see Figure 28–6).
+Stellate cells terminate widely. They excite neurons 
+in the ipsilateral dorsal cochlear nucleus, the medial 
+olivocochlear efferent neurons in the ventral nucleus 
+of the trapezoid body, the periolivary nuclei in the 
+vicinity of the ipsilateral lateral superior olive, and the 
+contralateral ventral nucleus of the lateral lemniscus, 
+inferior colliculus, and thalamus. The tonotopic array 
+of stellate cells encodes the spectrum of sounds.
+Octopus cells excite targets in the contralateral 
+paraolivary nucleus and terminate in large excitatory 
+calyceal endings on neurons of the ventral nucleus of 
+the lateral lemniscus, which in turn provide sharply 
+timed glycinergic inhibition to the inferior colliculus. 
+Octopus cells detect onsets of sounds that allow ani­
+mals to detect brief gaps. They mark the spectral com­
+ponents that come from one source that necessarily 
+start together.
+The differences in the integrative tasks performed 
+by these pathways through the ventral cochlear 
+nucleus are reflected in cell morphology. The shapes of 
+their dendrites reflect the way they collect information 
+from cochlear nerve fibers. The dendrites of the sharply 
+tuned bushy and stellate cells receive input from rela­
+tively few cochlear nerve fibers, whereas those of the 
+broadly tuned octopus cells, in contrast, lie perpen­
+dicular to the path of cochlear nerve fibers, poised to 
+receive input from many cochlear nerve fibers. Many 
+of the inputs to bushy cells are from unusually large 

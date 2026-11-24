@@ -1,0 +1,101 @@
+{
+ "unit_id": "ch00_g002",
+ "applied": [
+  {
+   "unit_id": "ch00_g002",
+   "line_start": 133,
+   "original": "视副核",
+   "replacement": "副视核",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "accessory optic nuclei 的通行译名为“副视核”（accessory=副，optic=视），现译“视副核”语序颠倒，与同段落 line 136 的 accessory optic system 属同一术语族，应保持构词顺序一致。",
+   "basis": "术语学通行译法（accessory optic nuclei → 副视核）；同表 line 136 同一英文词根对照",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch00_g002",
+   "line_start": 136,
+   "original": "辅助光学系统",
+   "replacement": "副视系统",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "accessory optic system（AOS）指中脑接受视网膜投射的副视系统，accessory 在此为解剖学“副”而非“辅助”，optic 为“视”而非“光学”；“辅助光学系统”会被误读为光学仪器部件，且与 line 133 accessory optic nuclei 的译法体系脱节。",
+   "basis": "神经解剖学通行译名（副视系统/副视束）；本条为局部修正，不涉及全书统一",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch00_g002",
+   "line_start": 160,
+   "original": "肌动蛋白",
+   "replacement": "肌动蛋白、辅肌动蛋白",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "该行英文并列 actin 与 actinin 两个不同蛋白，中文仅给出“肌动蛋白”，actinin 应为“辅肌动蛋白”（α-actinin 即 α-辅肌动蛋白），现译文使两个英文条目共用一名，属漏译与误译。",
+   "basis": "细胞生物学通行译名 actin=肌动蛋白、actinin=辅肌动蛋白",
+   "confidence": 0.65,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch00_g002",
+   "line_start": 101,
+   "original": "外旋神经",
+   "replacement": "展神经",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "abducens nerve 为第 VI 脑神经，通行为「展神经（外展神经）」；abducens 源自 abducere（拉向外），指支配外直肌使眼球外展，与「旋转（rotation）」无关，原译「外旋神经」把外展误作外旋，属概念性误译。",
+   "basis": "术语学：abducens nerve=展神经；人卫版《系统解剖学》第 VI 脑神经命名",
+   "confidence": 0.9,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch00_g002",
+   "line_start": 104,
+   "original": "外旋神经核",
+   "replacement": "展神经核",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "abducens nucleus 应与 abducens nerve 同族译名一致，统一为「展神经核」；「外旋神经核」同属外旋/外展混淆。",
+   "basis": "同表 line 101 abducens nerve 应译「展神经」，核团随之",
+   "confidence": 0.88,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch00_g002",
+   "line_start": 107,
+   "original": "外旋运动神经元",
+   "replacement": "展神经运动神经元",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "abducens motor neurons 指展神经核内支配外直肌的运动神经元，随 abducens 统一为「展神经运动神经元」。",
+   "basis": "同表 line 101/104 abducens 族统一译名",
+   "confidence": 0.85,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch00_g002",
+   "line_start": 140,
+   "original": "眼调焦",
+   "replacement": "眼调节",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "accommodation 在视觉生理中通行为「（眼）调节」，指通过改变晶状体曲率使近物成像于视网膜；「调焦」是 camera focusing 的直译，非生理学规范术语，且与正文其他处「调节」不一致。",
+   "basis": "生理学通行译名 accommodation=调节（眼调节）；本行上方注释「通过改变晶状体的形状而使光线聚焦」即调节定义",
+   "confidence": 0.85,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch00_g002",
+   "line_start": 179,
+   "original": "参与者-评论家",
+   "replacement": "演员-评论家",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "actor-critic 是强化学习标准架构，通行中文译名为「演员-评论家」（亦作「行动者-评论家」）；「参与者」丢失 actor（执行动作者）的语义，与 critic 的评价值功能对照不明。",
+   "basis": "强化学习术语 actor-critic=演员-评论家；actor 与 critic 为角色对照",
+   "confidence": 0.8,
+   "agent": "terms"
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+Chapter 54 / The Hippocampus and the Neural Basis of Explicit Memory Storage     1361
+Different place cells have different place fields, 
+and collectively, they provide a map of the environ­
+ment, in the sense that the combination of currently 
+active cells is sufficient to read out precisely where the 
+animal is in the environment. A place-cell map is not 
+egocentric in its organization, like the neural maps for 
+touch or vision on the surface of the cerebral cortex. 
+Rather, it is allocentric (or geocentric); it is fixed with 
+respect to a point in the outside world. Based on these 
+properties, John O’Keefe and Lynn Nadel suggested in 
+1978 that place cells are part of the cognitive map that 
+Tolman had in mind. The discovery of place cells pro­
+vided the first evidence for an internal representation 
+of the environment that allows an animal to navigate 
+purposefully around the world.
+Entorhinal Cortex Neurons Provide a Distinct 
+Representation of Space
+How is the hippocampal spatial map formed? What type 
+of spatial information is carried by afferent connections 
+from the entorhinal cortex to the hippocampal place 
+cells? In 2005, a surprising discovery was made about 
+the spatial representation formed by certain neurons 
+in the medial entorhinal cortex, whose axons provide a 
+major part of the perforant pathway input to the hip­
+pocampus. These neurons represent space in a manner 
+very different from the hippocampal place cells. Instead 
+of firing when the animal is in a unique location, like the 
+place cells, these entorhinal neurons, termed grid cells, 
+fire whenever the animal is at any of several regularly 
+spaced positions forming a hexagonal grid-like array 
+(Figure 54–12C). When the animal moves about in the 
+environment, different grid cells become activated, such 
+that the activity in the entire population of grid cells 
+always represents the animal’s current position.
+The grid allows the animal to locate itself within 
+a Cartesian-like external coordinate system that is 
+independent of context, landmarks, or specific mark­
+ings. A grid cell’s firing pattern is expressed in all 
+environments that an animal visits, including during 
+complete darkness. The independence of grid-cell fir­
+ing from visual input implies that intrinsic networks, 
+as well as self-motion cues, may serve as sources of 
+information to ensure that grid cells are activated sys­
+tematically throughout the environment. The gridded 
+spatial information conveyed by the entorhinal inputs 
+is then transformed within the hippocampus into 
+unique spatial locations represented by the firing of 
+ensembles of place cells, but how this transformation 
+occurs remains to be determined. Since grid cells were 
+discovered in the medial entorhinal cortex of rats in 
+2005, they have been identified in mice, bats, monkeys, 
+and humans. Recordings from flying bats have shown 
+that grid cells and place cells represent locations in 
+three-dimensional space, suggesting the generality of 
+the cortico-hippocampal spatial navigation system. 
+Finally, it has been proposed that grid cells in primates 
+may encode positions in multiple sensory coordinate 
+systems, including eye fixation coordinates.
+Grid cells display a characteristic relation between 
+their firing fields and anatomical organization (Figure 
+54–13). The x,y coordinates of a cell’s grid fields—often 
+called the phase of the grid—differ among cells at the 
+same location of the medial entorhinal cortex. The x,y 
+coordinates of two neighboring cells are often as differ­
+ent as those of widely separated grid cells. In contrast, 
+the size of the individual grid fields and the spacing 
+between them generally increase topographically from 
+the dorsal to the ventral part of the medial entorhinal 
+cortex, expanding from a typical grid spacing of 30 to 
+40 cm at the dorsal pole to several meters in some cells 
+at the ventral pole (Figure 54–13A). The expansion is 
+not linear but step-like, suggesting that the grid-cell 
+network is modular.
+Interestingly, a gradual expansion is seen also in 
+the size of the place fields of hippocampal place cells 
+along the dorsal to ventral axis of the hippocampus 
+(Figure 54–13B). This is consistent with the known 
+pattern of synaptic connectivity: Dorsal entorhinal 
+cortex innervates dorsal hippocampus, whereas ven­
+tral entorhinal cortex innervates ventral hippocampus. 
+The finding that place fields are larger in the ventral 
+hippocampus is in accord with results suggesting that 
+the dorsal hippocampus is more important for spatial 
+memory, whereas the ventral hippocampus is more 
+important for nonspatial memory, including social 
+memory and emotional behavior.
+Grid cells are not the only medial entorhinal cells 
+with projections to the hippocampus. Others include 
+head direction cells, which respond primarily to the direc­
+tion that the animal is facing (Figure 54–14A). Such cells 
+were originally discovered in the presubiculum, another 
+region of the parahippocampal cortex, but they exist also 
+in the medial entorhinal cortex. Many entorhinal head 
+direction cells also have grid-like firing properties. Like 
+grid cells, such head direction cells are active when an 
+animal traverses the vertices of a triangular grid in a two-
+dimensional environment. However, within each grid 
+field, these cells fire only if the animal is facing a certain 
+direction. Head direction cells and conjunctive grid and 
+head direction cells are thought to provide directional 
+information to the entorhinal spatial map.
+Intermingled among grid cells and head direction 
+cells is yet another type of spatially modulated cell, the 
+border cell (Figure 54–14B). The firing rate of a border 

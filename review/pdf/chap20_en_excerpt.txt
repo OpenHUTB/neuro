@@ -1,0 +1,199 @@
+20
+Pain
+distinctive of all the sensory modalities. As with the 
+other somatosensory modalities—touch, pressure, and 
+position sense—pain serves an important protective 
+function, alerting us to injuries that require evasion or 
+treatment. In children born with insensitivity to pain, 
+severe injuries often go unnoticed and can lead to per­
+manent tissue damage. Yet pain is unlike other soma­
+tosensory modalities, or vision, hearing, and smell, in 
+that it has an urgent and primitive quality, possessing 
+a powerful emotional component.
+The perception of pain is subjective and is influ­
+enced by many factors. An identical sensory stimulus 
+can elicit quite distinct responses in the same indi­
+vidual under different conditions. Many wounded 
+soldiers, for example, do not feel pain until they have 
+been removed from the battlefield; injured athletes are 
+often not aware of pain until a game is over. Simply 
+put, there are no purely “painful” stimuli, sensory 
+stimuli that invariably elicit the perception of pain in 
+all individuals. The variability of the perception of 
+pain is yet another example of a principle that we have 
+encountered in earlier chapters: Pain is not the direct 
+expression of a sensory event but rather the product of 
+elaborate processing in the brain of a variety of neural 
+signals.
+When pain is experienced, it can be acute, persis­
+tent, or, in extreme cases, chronic. Persistent pain char­
+acterizes many clinical conditions and is usually the 
+reason that patients seek medical attention. In contrast, 
+chronic pain appears to have no useful purpose; it only 
+makes patients miserable. Pain’s highly individual and 
+subjective nature is one of the factors that make it so 
+difficult to define objectively and to treat clinically.
+Noxious Insults Activate Thermal, Mechanical, and 
+Polymodal Nociceptors
+Signals From Nociceptors Are Conveyed to Neurons in the 
+Dorsal Horn of the Spinal Cord
+Hyperalgesia Has Both Peripheral and Central Origins
+Four Major Ascending Pathways Convey Nociceptive 
+Information From the Spinal Cord to the Brain
+Several Thalamic Nuclei Relay Nociceptive Information to 
+the Cerebral Cortex
+The Perception of Pain Arises From and Can Be Controlled 
+by Cortical Mechanisms
+Anterior Cingulate and Insular Cortex Are Associated 
+With the Perception of Pain
+Pain Perception Is Regulated by a Balance of Activity in 
+Nociceptive and Nonnociceptive Afferent Fibers
+Electrical Stimulation of the Brain Produces Analgesia
+Opioid Peptides Contribute to Endogenous Pain Control
+Endogenous Opioid Peptides and Their Receptors Are 
+Distributed in Pain-Modulatory Systems
+Morphine Controls Pain by Activating Opioid Receptors
+Tolerance to and Dependence on Opioids Are Distinct 
+Phenomena
+Highlights
+A
+ccording to the international associa­
+tion for the Study of Pain, pain is an unpleas­
+ant sensation and emotional experience 
+associated with actual or potential tissue damage, or 
+described in terms of such damage. Pricking, burn­
+ing, aching, stinging, and soreness are among the most 
+
+Chapter 20 / Pain    471
+Figure 20–1  Propagation of action potentials in different 
+classes of nociceptive fibers.
+A. The speed at which action potentials are conducted is a 
+function of each fiber’s cross-sectional diameter. Wave peaks in 
+the figure are labeled alphabetically in order of latency. The first 
+peak and its subdivisions are the summed electrical activity of 
+myelinated A fibers. A delayed (slowly conducting) deflection 
+represents the summed action potentials of unmyelinated C 
+fibers. The compound action potential of the A fibers is shown 
+on a faster time-base to depict the summation of the action 
+potentials of several fibers. (Adapted, with permission, from 
+Perl 2007. Copyright © 2007 Springer Nature.)
+B. First and second pain are carried by A delta and C fibers, 
+respectively. (Adapted, with permission, from Fields 1987.)
+In this chapter, we discuss the neural processes 
+that underlie the perception of pain in normal individ­
+uals and explain the origins of some of the abnormal 
+pain states that are encountered clinically.
+Noxious Insults Activate Thermal, Mechanical, 
+and Polymodal Nociceptors
+Many organs in the periphery, including skin and sub­
+cutaneous structures such as joints and muscles, pos­
+sess specialized sensory receptors that are activated by 
+noxious insults. Unlike the specialized somatosensory 
+receptors for light touch and pressure, most of these 
+nociceptors are simply the free nerve endings of pri­
+mary sensory neurons. There are three main classes of 
+B  First and second pain
+A  Compound action potential
+0
+1
+2
+3
+4
+5
+6
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+Time (ms)
+Amplitude (mV)
+Aα, Aβ
+Aδ
+C
+Aα, Aβ
+Aδ
+0
+0.4
+0.8
+1.2
+1.6
+2.0
+2.4
+2.8
+Time (ms)
+First pain
+Second pain
+Pain intensity
+Time
+Thinly myelinated
+(Aδ ﬁber)
+Unmyelinated
+(C ﬁber)
+nociceptors—thermal, mechanical, and polymodal—
+as well as a more enigmatic fourth class, termed silent 
+nociceptors.
+Thermal nociceptors are activated by extremes in tem­
+perature, typically greater than 45°C (115°F) or less than 
+5°C (41°F). They include the peripheral endings of small-
+diameter, thinly myelinated Aδ axons that conduct action 
+potentials at speeds of 5 to 30 m/s and unmyelinated 
+C-fiber axons that conduct at speeds less than 1.0 m/s 
+(Figure 20–1A). Mechanical nociceptors are activated opti­
+mally by intense pressure applied to the skin; they too 
+are the endings of thinly myelinated Aδ axons. Polymodal 
+nociceptors can be activated by high-intensity mechani­
+cal, chemical, or thermal (both hot and cold) stimuli. This 
+class of nociceptors consists predominantly of unmyeli­
+nated C fibers (Figure 20–1A).
+
+472    Part IV / Perception
+These three classes of nociceptors are widely 
+distributed in skin and deep tissues and are often 
+co-activated. When a hammer hits your thumb, you 
+initially feel a sharp pain (“first pain”) followed by a 
+more prolonged aching and sometimes burning pain 
+(“second pain”) (Figure 20–1B). The fast sharp pain is 
+transmitted by Aδ fibers that carry information from 
+damaged thermal and mechanical nociceptors. The 
+slow dull pain is transmitted by C fibers that convey 
+signals from polymodal nociceptors.
+Silent nociceptors are found in the viscera. This class 
+of receptors is not normally activated by noxious stim­
+ulation; instead, inflammation and various chemical 
+agents dramatically reduce their firing threshold. Their 
+activation is thought to contribute to the emergence of 
+secondary hyperalgesia and central sensitization, two 
+prominent features of chronic pain.
+Noxious stimuli depolarize the bare nerve endings 
+of afferent axons and generate action potentials that 
+are propagated centrally. How is this achieved? The 
+membrane of the nociceptor contains receptors that 
+convert the thermal, mechanical, or chemical energy of 
+noxious stimuli into a depolarizing electrical potential. 
+One such protein is a member of a large family of so-
+called transient receptor potential (TRP) ion channels. 
+This receptor-channel, TRPV1, is expressed selectively 
+by nociceptive neurons and mediates the pain-
+producing actions of capsaicin, the active ingredient of 
+hot peppers and many other pungent chemicals. The 
+TRPV1 channel is also activated by noxious thermal 
+stimuli, with a threshold for activation around 45°C, 
+the temperature that provokes heat pain. Importantly, 
+TRPV1-mediated membrane currents are enhanced 
+by a reduction in pH, a characteristic of the chemical 
+milieu of inflammation.
+Other receptor-channels of the TRP channel fam­
+ily are expressed by nociceptors and underlie the per­
+ception of a wide range of temperatures, from cold to 
+intense heat. Of particular interest is TRPM8, a menthol-
+responsive and cold-sensing channel that likely medi­
+ates the extreme cold hypersensitivity produced by 
+many chemotherapeutic drugs (such as oxaliplatin). 
+TRPA1 responds to a variety of irritants, from mustard 
+oil to garlic and even air pollutants (Figure 

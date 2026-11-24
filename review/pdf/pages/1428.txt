@@ -1,0 +1,58 @@
+Chapter 55 / Language    1383
+Figure 55–5  Brain activation for Chinese and Thai lexical 
+tones revealed by functional magnetic resonance imag­
+ing. Language stimuli were composed of Chinese syllables 
+superimposed with either Thai tones (CT) or Chinese tones (CC). 
+Both native Chinese and native Thai speakers demonstrated a 
+left hemisphere (LH) dominance when listening to their native 
+tones. In the Chinese speakers, activation of the left hemisphere 
+was stronger for Chinese tones, whereas in the Thai speak­
+ers, activation was stronger for Thai tones. Overlap for the two 
+groups occurs in the left planum temporale and the ventral pre­
+central gyrus. In the left planum temporale (green crosshairs), 
+a double dissociation was found between tonal processing and 
+language experience (bar charts). The right hemisphere (RH) did 
+not show these effects. (Top left, coronal section; top right, sagit­
+tal section; bottom left, axial section.) (Abbreviation: ROI, region 
+of interest.) (Adapted, with permission, from Xu et al. 2006. 
+Copyright © 2005 Wiley-Liss, Inc.)
+patient to connect the stored sensory pattern associated 
+with the word “cup” to the motor plans required to hit 
+that auditory target. With Broca’s aphasia, the sensory-
+motor integration necessary for fluent speech produc­
+tion is damaged. Thus, speech is labored and slow, 
+articulation is impaired, and the melodic intonation 
+of normal speech is lacking (Table 55–2). Yet patients 
+sometimes have considerable success at verbal com­
+munication because their selection of certain types of 
+words, especially nouns, is often correct. By contrast, 
+verbs and grammatical words such as prepositions 
+and conjunctions are poorly selected or can be missing 
+altogether. Another major sign of Broca’s aphasia is a 
+defect in the ability to repeat complex sentences.
+Because most patients with Broca’s aphasia give 
+the impression of understanding conversational 
+speech, the condition was initially thought to be a 
+deficit of production only. But Broca’s aphasics have 
+difficulty comprehending sentences with meanings 
+that depend mostly on grammar. Broca’s aphasics can 
+understand The apple that the girl ate was green, but have 
+trouble understanding The girl that the boy is chasing is 
+tall. This is because they can understand the first sen­
+tence without recourse to grammatical rules—girls eat 
+apples but apples do not eat girls; apples can be green 
+but girls cannot. However, they have difficulty with 
+the second sentence because both girls and boys can 
+be tall, and either can chase the other. To understand 
+ROI mean (z-score)
+0.0
+0.4
+0.8
+1.2
+1.6
+Stimulus (tones)
+Chinese speaker (CC > CT; p < 0.025)
+Thai speaker (CT > CC; p < 0.025)
+Overlap (p < 0.025)
+Chinese
+Thai

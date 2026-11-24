@@ -1,0 +1,54 @@
+    331
+Table 15–1  Voltage-Gated Ca2+ Channels of Neurons
+Channel
+Former 
+name
+Ca2+ channel 
+type
+Tissue
+Blocker
+Voltage 
+dependence1
+Function
+CaV1.1−1.4
+α1C,D,F,S
+L
+Muscle, neurons
+Dihydropyridines
+HVA
+Contraction, slow 
+and some limited 
+fast release
+CaV2.1
+α1A
+P/Q
+Neurons
+ω-Agatoxin 
+(spider venom)
+HVA
+Fast release +++
+CaV2.2
+α1B
+N
+Neurons
+ω-Conotoxin 
+(cone snail venom)
+HVA
+Fast release ++
+CaV2.3
+α1E
+R
+Neurons
+SNX-482 
+(tarantula venom)
+HVA
+Fast release +
+CaV3.1–3.3
+α1G,H,I
+T
+Muscle, neurons
+Mibefradil (limited 
+selectivity)
+LVA
+Pacemaker firing
+1HVA, high voltage activated; LVA, low voltage activated.

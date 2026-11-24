@@ -1,0 +1,31 @@
+Chapter 25 / Visual Processing for Attention and Action    583
+Figure 25–1  Eye movements during vision. A subject 
+viewed this painting (An Unexpected Visitor by llya Repin) 
+for several minutes, making saccades to selected fixation 
+points, primarily to faces. Lines indicate saccades, and spots 
+indicate points of fixation. (Reproduced, with permission, 
+from Yarbus 1967).
+Helmholtz postulated that a copy of the motor 
+command for each saccade was fed to the visual sys­
+tem so that the representation of the visual world 
+could be adjusted to compensate for eye movement. 
+This adjustment would lead to a stable image of the 
+visual world. In the 19th century, Helmholtz called 
+such a copy a “sense of effort,” and in the 20th century, 
+it was named an efference copy or corollary discharge.
+The corollary discharge solves the problem of the 
+double-step saccade. In order for a corollary discharge 
+to affect visual perception across eye movements, motor 
+information has to affect the activity of visual neurons. 
+This is precisely what happens to neurons in the pari­
+etal cortex, frontal eye field, prestriate visual cortex, 
+and superior colliculus when a monkey makes a sac­
+cade. Each saccade can be considered a vector with two 
+dimensions—direction and amplitude. Although the 
+retinal image is different after each saccade, the brain 
+can use the vector of each saccade to reconstruct the 
+whole visual scene from the sequence of retinal images.
+The corollary discharge can be seen at the level 
+of a single cell. Physiological studies in the Rhesus 
+monkey, an animal whose oculomotor and visual sys­
+tems resemble those of humans, have illuminated the 

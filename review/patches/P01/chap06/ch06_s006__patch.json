@@ -1,0 +1,69 @@
+{
+ "unit_id": "ch06_s006",
+ "applied": [
+  {
+   "unit_id": "ch06_s006",
+   "line_start": 747,
+   "original": "导致了",
+   "replacement": "带来了",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“导致”多用于消极结果（导致失败/导致疾病），与“基本见解”这一积极宾语搭配不合汉语习惯；此处对应英文 has led to fundamental insights，宜用“带来了”。",
+   "basis": "现代汉语动词与宾语的褒贬/语义搭配习惯",
+   "confidence": 0.92,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s006",
+   "line_start": 757,
+   "original": "因为它参与了健康和疾病中的各种心理过程",
+   "replacement": "因为大脑参与了健康和疾病中的各种心理过程",
+   "category": "指代不明",
+   "severity": "minor",
+   "rationale": "前句主语是“功能性核磁共振成像”，若“它”承前指代，则成像技术“参与心理过程”不合逻辑；真正参与心理过程的是人类大脑，故补出主语以消除歧义。",
+   "basis": "上下文逻辑主语；英文原意 the brain engages a variety of mental processes",
+   "confidence": 0.85,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s006",
+   "line_start": 753,
+   "original": "而是该区域是否与该行为有关",
+   "replacement": "而只能推断该区域是否与该行为有关",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "“不支持推断A，而是B”把“不是……而是……”与“不支持……只能……”两种句式硬拼，后一小句缺谓语，读来不完整；补出“只能推断”使并列结构完整。",
+   "basis": "“不是……而是……”句式要求前后项词性/结构一致",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s006",
+   "line_start": 740,
+   "original": "结合起来，",
+   "replacement": "将这两者结合起来，",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“结合起来”前无所结合的对象，动作的受事缺失；补出“这两者”指代上句的磁共振物理学与神经血管耦合生物学，语义完整。",
+   "basis": "上句“2 个主要概念”为逻辑宾语",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch06_s006",
+   "line_start": 748,
+   "original": "一些突出的例子是了解人脑如何处理面孔",
+   "replacement": "一些突出的例子包括了解人脑如何处理面孔，如何存储和检索记忆，以及我们如何从试错中学习。\n",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“例子是了解……”以判断句形式连接“例子”与动宾短语，搭配生硬；原文为 examples include，用“包括”更合汉语表述。",
+   "basis": "“例子包括……”为常见列举句式",
+   "confidence": 0.68,
+   "agent": "grammar",
+   "composed_from": [
+    "一些突出的例子是了解人脑如何处理面孔",
+    "从反复试验中学习"
+   ]
+  }
+ ]
+}

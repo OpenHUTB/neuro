@@ -1,0 +1,111 @@
+Chapter 35 / The Control of Gaze    869
+Figure 35–8  The brain stem motor circuit for horizon­
+tal saccades.
+A. Eye velocity component. Long-lead burst neurons relay 
+signals from higher centers to the excitatory burst neu­
+rons. The eye velocity component arises from excitatory 
+burst neurons in the paramedian pontine reticular forma­
+tion that synapse on motor neurons and interneurons 
+in the abducens nucleus. The abducens motor neurons 
+project to the ipsilateral lateral rectus muscles, while 
+the interneurons project to the contralateral medial rec­
+tus motor neurons by axons that cross the midline and 
+ascend in the medial longitudinal fasciculus. Excitatory 
+burst neurons also drive ipsilateral inhibitory burst neu­
+rons that inhibit contralateral abducens motor neurons 
+and excitatory burst neurons.
+   Eye position component. This component arises from a 
+neural integrator comprising neurons distributed through­
+out the medial vestibular nuclei and nucleus prepositus 
+hypoglossi on both sides of the brain stem. These neurons 
+receive velocity signals from excitatory burst neurons and 
+integrate this velocity signal to a position signal. The posi­
+tion signal excites the ipsilateral abducens neurons and 
+inhibits the contralateral abducens neurons. (Gray neurons 
+are inhibitory; all other neurons are excitatory. The vertical 
+dashed line indicates the midline of the brain stem.)
+B. Different neurons provide different information for a hori­
+zontal saccade. The motor neuron provides both position 
+and velocity signals. The tonic neuron (nucleus prepositus 
+hypoglossi) signals only eye position. The excitatory burst 
+neuron (paramedian pontine reticular formation) signals only 
+eye velocity. The omnipause neuron discharges at a high 
+rate except immediately before, during, and just after the 
+saccade.
+Lateral
+rectus
+Medial
+rectus
+Abducens
+nerve
+Oculomotor
+nerve
+Oculomotor
+nucleus
+Medial rectus
+motor neuron
+Excitatory
+burst
+neuron
+A
+Long-lead
+burst neuron
+Omnipause
+neuron
+Nucleus of the dorsal raphe
+Paramedian pontine
+reticular formation
+Inhibitory
+burst neuron
+Medial
+vestibular
+nucleus
+Nucleus
+prepositus
+hypoglossi
+Interneuron
+Motor
+neuron
+Medial longitudinal
+fasciculus
+10°
+50 ms
+Motor
+neuron
+Eye
+position
+B
+Tonic
+neuron
+Burst
+neuron
+Omnipause
+neuron
+Eye 
+position
+signal
+Eye 
+velocity
+signal
+Tonic 
+neuron
+Abducens
+nucleus
+Long-lead burst neurons drive the medium-lead burst 
+cells and receive excitatory input from higher cent­
+ers. Inhibitory burst neurons suppress the activity 
+of contralateral abducens neurons and contralateral 
+excitatory burst neurons and are themselves excited by 
+medium-lead burst neurons.
+A second class of pontine cells, omnipause neurons, 
+fires continuously except around the time of a saccade; 
+firing ceases shortly before and during all saccades 
+(Figure 35–8B). Omnipause neurons are located in 
+the nucleus of the dorsal raphe in the midline (Figure 
+35–8A). They are GABAergic (γ-aminobutyric acid) 
+inhibitory neurons that project to contralateral pontine 
+and mesencephalic burst neurons. Electrical stimula­
+tion of omnipause neurons arrests a saccade, which 
+resumes when the stimulation stops. Making a saccade 
+requires simultaneous excitation of burst neurons and 
+inhibition of omnipause cells; this provides the system 

@@ -1,0 +1,72 @@
+0
+–20
+–40
+–60
+–80
+Vm
+Cortical neuron
+A  Spike and wave activity in typical absence seizure 
+C  Synchrony of neuronal activity in primary generalized (spike-wave) seizure
+0
+–20
+–40
+–60
+–80
+Vm
+Thalamic neuron
+T(Ca) current
+1 s
+GABA
+gK
+AMPA
+1 s
+50 µV
+B  Thalamocortical projections
+Cortex
+Layer IV 
+Layer V
+Thalamus
++
++
++
++
+–
+–
+–
+–
+Reticular
+thalamic
+nucleus
+Thalamic
+relay
+nucleus
+Figure 58–11  Generalized onset seizures have distinctive 
+electroencephalogram (EEG) and single-neuron patterns.
+A. This EEG from a 12-year-old patient with typical absence 
+(petit mal) seizures shows the sudden onset of synchronous 
+spikes at a frequency of 3 per second and wave activity lasting 
+approximately 14 seconds. The seizure clinically manifested as 
+a staring spell with occasional eye blinks. Unlike a focal onset 
+seizure, there is no buildup of activity preceding the seizure and 
+the electrical activity returns abruptly to the normal background 
+level following the seizure. The discontinuity in the trace is due 
+to removal of a 3-second period of recording. (Reproduced, 
+with permission, from Lothman and Collins 1990.)
+B. Thalamocortical connections that participate in the genera­
+tion of sleep spindles (Chapter 44) are thought to be essential 
+for the generation of generalized onset seizures. Pyramidal 
+cells in the cortex are reciprocally connected by excitatory 
+synapses with thalamic relay neurons. GABAergic inhibitory 
+interneurons in the reticular thalamic nucleus are excited by 
+pyramidal cells in the cortex and by thalamic relay neurons and 
+inhibit the thalamic relay cells. The interneurons are also recip­
+rocally connected.
+C. Neuronal activity of cortical and thalamic neurons becomes 
+synchronized during a generalized onset seizure. The depolari­
+zation is dependent on conductances in α-amino-3-hydroxy-
+5-methyl-4-isoxazolepropionic acid (AMPA)-type glutamate 
+receptor-channels and T-type voltage-gated Ca2+ channels. The 
+repolarization is due to γ-aminobutyric acid (GABA)-mediated 
+inhibition as well as voltage- and calcium-dependent K+ con­
+ductances (gK). (Adapted, with permission, from Lothman 
+1993a.)

@@ -1,0 +1,10 @@
+{"schema_version":"1.0","unit_id":"ch02_s005","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":311,"line_end":311,"original":"通过经典和反向遗传学的基因操作是在实验动物中进行的，而不是在人类身上进行的。","replacement":"经典和反向遗传学的基因操作是在实验动物身上进行的，而不是在人类身上进行的。","category":"句式杂糅","severity":"major","rationale":"句首介词“通过”使整句失去应有的主语，形成介词结构直接充当判断句主语的杂糅句式；同时“在实验动物中进行”与后半句“在人类身上进行”搭配不对称，宜统一为“在实验动物身上进行”。","confidence":0.8,"basis":"现代汉语语法：介词短语不能作判断句主语；“在……身上进行”与“在……中进行”应保持一致。"},
+  {"id":"g002","line_start":307,"line_end":307,"original":"并研究这些基因被改变的动物","replacement":"并研究该基因被改变的动物","category":"指代不明","severity":"minor","rationale":"前文为“一个特定的……基因”（单数），此处“这些基因”在数与指代对象上均与前文不符，改为“该基因”以明确回指。","confidence":0.7,"basis":"前句“一个特定的……基因”为单数指称，代词须与之数、指一致。"},
+  {"id":"g003","line_start":299,"line_end":299,"original":"提供对人类中这些关系的深刻见解","replacement":"提供关于人类中这些关系的深刻见解","category":"搭配不当","severity":"minor","rationale":"“提供对……的见解”动宾搭配不合汉语习惯，宜用“提供关于……的见解”。","confidence":0.6,"basis":"汉语惯用搭配：“提供关于……的见解/认识”。"},
+  {"id":"g004","line_start":307,"line_end":307,"original":"针对一个特定的感兴趣的基因进行改变","replacement":"针对一个感兴趣的特定基因进行改变","category":"语序不当","severity":"minor","rationale":"两个“的”字定语连用（“特定的感兴趣的”）定语次序不顺，宜将表性质的“特定”紧贴中心语。","confidence":0.55,"basis":"汉语多层定语次序：限制性/性状定语靠近中心语。"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"本节正文未发现错别字与标点误用；“表现型/基因型”等术语译名是否统一（表型/基因型）留待术语 agent 裁定，此处不作改动。"}

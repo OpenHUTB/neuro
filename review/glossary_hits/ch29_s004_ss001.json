@@ -1,0 +1,330 @@
+{
+ "unit_id": "ch29_s004_ss001",
+ "entries": [
+  {
+   "en": "mammalian target of rapamycin (mTOR)",
+   "zh": "哺乳动物雷帕霉素靶蛋白",
+   "abbrev": [
+    "mTOR"
+   ],
+   "source_line": 4086
+  },
+  {
+   "en": "mammalian target of rapamycin complex 1 (mTORC1)",
+   "zh": "哺乳动物雷帕霉素靶蛋白复合体1",
+   "abbrev": [
+    "mTORC1"
+   ],
+   "source_line": 4089
+  },
+  {
+   "en": "% 神经突触前膜胞内蛋白13 mammalian uncoordinated-13 (Munc13)",
+   "zh": "哺乳动物非协调蛋白13",
+   "abbrev": [
+    "Munc13"
+   ],
+   "source_line": 4093
+  },
+  {
+   "en": "a disintegrin and metalloproteinase (ADAM)",
+   "zh": "一种去整合蛋白和金属蛋白酶",
+   "abbrev": [
+    "ADAM"
+   ],
+   "source_line": 79
+  },
+  {
+   "en": "genetically encoded voltage indicators (GEVIs)",
+   "zh": "基因编码的电压指示剂",
+   "abbrev": [
+    "GEVIs"
+   ],
+   "source_line": 2643
+  },
+  {
+   "en": "protopathic system",
+   "zh": "粗感觉系统",
+   "abbrev": [],
+   "source_line": 5814
+  },
+  {
+   "en": "% 蛋白质分子的化学构成单位，由一个核心碳原子、一个氨基基团、一个羧基基团和一个可变的R基团组成 amino acid",
+   "zh": "氨基酸",
+   "abbrev": [],
+   "source_line": 356
+  },
+  {
+   "en": "attractant response",
+   "zh": "引诱响应",
+   "abbrev": [],
+   "source_line": 633
+  },
+  {
+   "en": "central chemoreceptor",
+   "zh": "中枢化学感受器",
+   "abbrev": [],
+   "source_line": 1077
+  },
+  {
+   "en": "Chemoattractant",
+   "zh": "化学引诱物",
+   "abbrev": [],
+   "source_line": 1208
+  },
+  {
+   "en": "cyclic amino acids tyrosine",
+   "zh": "环状氨基酸酪氨酸",
+   "abbrev": [],
+   "source_line": 1571
+  },
+  {
+   "en": "dynactin",
+   "zh": "动力肌动蛋白",
+   "abbrev": [],
+   "source_line": 1948
+  },
+  {
+   "en": "Dynactin subunit 1",
+   "zh": "动力肌动蛋白亚单位1",
+   "abbrev": [],
+   "source_line": 1951
+  },
+  {
+   "en": "dynamical systems",
+   "zh": "动力系统",
+   "abbrev": [],
+   "source_line": 1954
+  },
+  {
+   "en": "dynein",
+   "zh": "动力蛋白",
+   "abbrev": [],
+   "source_line": 1957
+  },
+  {
+   "en": "dystroglycan",
+   "zh": "肌营养不良蛋白聚糖",
+   "abbrev": [],
+   "source_line": 1981
+  },
+  {
+   "en": "epicritic system",
+   "zh": "精细觉系统",
+   "abbrev": [],
+   "source_line": 2162
+  },
+  {
+   "en": "GABA transporter (GAT)",
+   "zh": "-氨基丁酸转运蛋白",
+   "abbrev": [
+    "GAT"
+   ],
+   "source_line": 2589
+  },
+  {
+   "en": "glial-fibrillary acidic protein (GFAP)",
+   "zh": "胶质纤维酸性蛋白",
+   "abbrev": [
+    "GFAP"
+   ],
+   "source_line": 2729
+  },
+  {
+   "en": "% https://en.wiktionary.org/wiki/glycipan % 蛋白聚糖的一种形式 glycipan",
+   "zh": "一种蛋白聚糖",
+   "abbrev": [],
+   "source_line": 2788
+  },
+  {
+   "en": "implicit memory",
+   "zh": "内隐记忆 % 相对 pulse(脉冲强调‌节律性、周期性、信号形式‌) 更强调强调‌突发性、短暂性、驱动力 impulses per second (ips) && 每秒冲激数",
+   "abbrev": [],
+   "source_line": 3227
+  },
+  {
+   "en": "Kinesin motor",
+   "zh": "驱动蛋白",
+   "abbrev": [],
+   "source_line": 3702
+  },
+  {
+   "en": "neurotrophins (NT)",
+   "zh": "神经营养物质",
+   "abbrev": [
+    "NT"
+   ],
+   "source_line": 4698
+  },
+  {
+   "en": "Odorant",
+   "zh": "气味剂",
+   "abbrev": [],
+   "source_line": 4920
+  },
+  {
+   "en": "olfactory marker protein",
+   "zh": "嗅觉标记蛋白",
+   "abbrev": [],
+   "source_line": 4944
+  },
+  {
+   "en": "percentage of maximum score possible (POMP)",
+   "zh": "可能的最大分数百分比",
+   "abbrev": [
+    "POMP"
+   ],
+   "source_line": 5305
+  },
+  {
+   "en": "Pittsburgh compound B",
+   "zh": "匹兹堡化合物B",
+   "abbrev": [],
+   "source_line": 5470
+  },
+  {
+   "en": "primary somatosensory cortex (S-I, S1)",
+   "zh": "初级躯体感觉皮层",
+   "abbrev": [
+    "S-I, S1"
+   ],
+   "source_line": 5717
+  },
+  {
+   "en": "proprioception",
+   "zh": "本体感觉",
+   "abbrev": [],
+   "source_line": 5769
+  },
+  {
+   "en": "proteome",
+   "zh": "蛋白质组",
+   "abbrev": [],
+   "source_line": 5808
+  },
+  {
+   "en": "responsive neurostimulation system (RNS)",
+   "zh": "响应神经刺激系统",
+   "abbrev": [
+    "RNS"
+   ],
+   "source_line": 6063
+  },
+  {
+   "en": "secondary somatosensory cortex (S-II, S2)",
+   "zh": "次级躯体感觉皮层",
+   "abbrev": [
+    "S-II, S2"
+   ],
+   "source_line": 6398
+  },
+  {
+   "en": "system A transporter (SAT)",
+   "zh": "系统A转运蛋白",
+   "abbrev": [
+    "SAT"
+   ],
+   "source_line": 6767
+  },
+  {
+   "en": "superior temporal polysensory area (STP)",
+   "zh": "上颞多感觉区",
+   "abbrev": [
+    "STP"
+   ],
+   "source_line": 6946
+  },
+  {
+   "en": "2-amino-5-phosphonovaleric acid (APV)",
+   "zh": "2-氨基-5-膦酰基缬草酸",
+   "abbrev": [
+    "APV"
+   ],
+   "source_line": 33
+  },
+  {
+   "en": "8-hydroxy-diprolamino-tetraline (8-OHDPAT)",
+   "zh": "8-羟基-二丙醇氨基-四氢萘",
+   "abbrev": [
+    "8-OHDPAT"
+   ],
+   "source_line": 63
+  },
+  {
+   "en": "% 阿尔茨海默病 -amino-3-hydroxy-5- methyl-4-isoxazolepropionic acid (AMPA)",
+   "zh": "-氨基-3-羟基-5-甲基-4-异恶唑丙酸 (AMPA)",
+   "abbrev": [
+    "AMPA"
+   ],
+   "source_line": 67
+  },
+  {
+   "en": "-aminobutyric acid (GABA)",
+   "zh": "-氨基丁酸",
+   "abbrev": [
+    "GABA"
+   ],
+   "source_line": 73
+  },
+  {
+   "en": "GABAB",
+   "zh": "-氨基丁酸B型",
+   "abbrev": [],
+   "source_line": 76
+  },
+  {
+   "en": "A kinase attachment proteins",
+   "zh": "A型激酶锚定蛋白",
+   "abbrev": [],
+   "source_line": 82
+  }
+ ],
+ "changelog_terms": [
+  "神经元柱",
+  "神经元列",
+  "综合症",
+  "综合征",
+  "下颞",
+  "颞下",
+  "训练",
+  "培训",
+  "二维视图",
+  "二维观点",
+  "辨别",
+  "歧视",
+  "激活率",
+  "发射频率",
+  "区域",
+  "领域",
+  "面部识别块",
+  "面部斑块",
+  "视觉",
+  "视力",
+  "记录",
+  "录音",
+  "细胞",
+  "单元格",
+  "显著",
+  "显着",
+  "群体",
+  "群",
+  "种群",
+  "目标识别",
+  "对象识别",
+  "低层",
+  "低级",
+  "中层",
+  "中级",
+  "高层",
+  "高级",
+  "记忆",
+  "内存",
+  "知觉恒常性",
+  "感知恒定",
+  "下行",
+  "下降",
+  "投射",
+  "投影",
+  "回路",
+  "电路"
+ ]
+}

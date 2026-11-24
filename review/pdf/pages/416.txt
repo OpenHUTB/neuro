@@ -1,0 +1,108 @@
+Chapter 16 / Neurotransmitters    371
+the neuromuscular junction. CGRP activates adeny­
+lyl cyclase, raising cyclic adenosine monophosphate 
+(cAMP) levels and cAMP-dependent protein phospho­
+rylation in the target muscles (Chapter 14). Increased 
+protein phosphorylation results in an increase in the 
+force of contraction. Another example is the co-release of 
+glutamate and dynorphin in neurons of the hippocam­
+pus, where glutamate is excitatory and dynorphin 
+inhibitory. Because postsynaptic target cells have recep­
+tors for both chemical messengers, all of these examples 
+of co-release are also examples of cotransmission.
+As already described, the dense-core vesicles that 
+release peptides differ from the small clear vesicles that 
+release only small-molecule transmitters. The peptide-
+containing vesicles may or may not contain small-
+molecule transmitter, but both types of vesicles contain 
+ATP. As a result, ATP is released by exocytosis of both 
+large dense-core vesicles and synaptic vesicles. Moreo­
+ver, it appears that ATP may be stored and released in 
+a number of distinct ways: (1) ATP is co-stored and co-
+released with transmitters, (2) ATP release is simultane­
+ous but independent of transmitter release, and (3) ATP 
+is released alone. Co-release of ATP (which after release 
+can be degraded to adenosine) may be an important 
+illustration that coexistence and co-release do not nec­
+essarily signify cotransmission. ATP, like many other 
+substances, can be released from neurons but still not 
+be involved in signaling if there are no receptors nearby.
+As mentioned earlier, one criterion for judging 
+whether a particular substance is used as a transmitter 
+is that the substance is present in high concentrations 
+in a neuron. Identification of transmitters in specific 
+neurons has been important in understanding synap­
+tic transmission, and a variety of histochemical meth­
+ods are used to detect chemical messengers in neurons 
+(Box 16–2).
+The 
+glutamate 
+synaptic 
+vesicle 
+transporters 
+VGLUT2 and VGLUT3 are expressed in neurons that 
+release other classes of neurotransmitter, particu­
+larly cholinergic, serotonergic, and catecholaminergic 
+neurons. An interesting example of co-release of two 
+small-molecule transmitters is that of glutamate and 
+dopamine by neurons projecting to the ventral striatum, 
+cortex, and elsewhere. This co-release may have impor­
+tant implications for modulation of motivated behaviors 
+and for establishing the patterns of axonal projections. 
+In some cases, glutamate is released together with dopa­
+mine in response to different patterns of dopaminergic 
+neuron firing. While there is a controversy regarding 
+whether the same synaptic vesicles can accumulate 
+both neurotransmitters, in isolated synaptic vesicles, 
+glutamate uptake enhances vesicular monoamine stor­
+age by increasing the pH gradient that drives vesicular 
+monoamine transport, providing a presynaptic mecha­
+nism to regulate quantal size.
+Removal of Transmitter From the Synaptic 
+Cleft Terminates Synaptic Transmission
+Timely removal of transmitters from the synaptic cleft 
+is critical to synaptic transmission. If transmitter mol­
+ecules released in one synaptic action were allowed 
+to remain in the cleft after release, this would impede 
+the normal spatial and temporal dynamics of signal­
+ing, initially boosting the signal but preventing new 
+signals from getting through. The synapse would ulti­
+mately become refractory, mainly because of receptor 
+desensitization resulting from continued exposure to 
+transmitter.
+Transmitter substances are removed from the cleft 
+by three mechanisms: diffusion, enzymatic degrada­
+tion, and reuptake. Diffusion removes some fraction 
+of all chemical messengers, but in brain regions with 
+very high innervation and thus a high requirement 
+for neurotransmitter release, diffusion can play a rela­
+tively small role in tapering signaling. In contrast, in 
+regions of low innervation, diffusion is a major means 
+by which signaling is decreased.
+At cholinergic synapses, the dominant means of 
+clearing ACh is enzymatic degradation of the transmit­
+ter by acetylcholinesterase. At the neuromuscular junc­
+tion, the active zone of the presynaptic nerve terminal 
+is situated just above the junctional folds of the muscle 
+membrane. The ACh receptors are located at the sur­
+face of the muscle facing the release sites and do not 
+extend deep into the folds (see Figure 12–1), whereas 
+acetylcholinesterase is anchored to the basement mem­
+brane within the folds. This anatomical arrangement of 
+transmitter, receptor, and degradative enzyme serves 
+two functions.
+First, on release, ACh reacts with its receptor; after 
+dissociation from the receptor, the ACh diffuses into 
+the cleft and is hydrolyzed to choline and acetate by 
+acetylcholinesterase. As a result, the transmitter mol­
+ecules are used only once. Thus, one function of the 
+esterase is to punctuate the synaptic message. Sec­
+ond, the choline that otherwise might be lost by dif­
+fusion away from the synaptic cleft is recaptured. 
+Once hydrolyzed by the esterase, the choline lingers 
+in the reservoir provided by the junctional folds and 
+is taken back up into cholinergic nerve endings by a 
+high-affinity choline transporter. (Unlike the biogenic 
+amines, there is no uptake mechanism for ACh itself 
+at the plasma membrane.) In addition to acetylcho­
+linesterase, ACh is also degraded by another esterase, 

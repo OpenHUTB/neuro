@@ -1,0 +1,108 @@
+Chapter 53 / Cellular Mechanisms of Implicit Memory Storage and the Biological Basis of Individuality    1323
+promoter, and it functions as an acetyltransferase, add­
+ing acetyl groups to certain lysine residues on its sub­
+strate proteins. One of the most important substrates 
+of CBP are DNA-binding histone proteins, which are 
+components of nucleosomes, the fundamental building 
+blocks of chromatin. The histones contain a series of 
+positively charged basic residues that strongly interact 
+with the negatively charged phosphates of DNA. This 
+interaction causes DNA to become tightly wrapped 
+around the nucleosomes, much like string is wrapped 
+around a spool, thereby preventing necessary tran­
+scription factors from accessing their gene targets.
+The binding of CBP to CREB-1 leads to histone 
+acetylation, which causes a number of important struc­
+tural and functional changes at the level of the nucleo­
+some. For example, acetylation neutralizes the positive 
+charge of lysine residues in the histone tail domains, 
+decreasing the affinity of histones for DNA. Also, spe­
+cific classes of transcriptional activators can bind to 
+acetylated histones and facilitate the repositioning of 
+nucleosomes at the promoter region. Together, these 
+and other types of chromatin modifications serve 
+to regulate the accessibility of chromatin to the tran­
+scriptional machinery, and thus enhance the ability of 
+a gene to be transcribed. This type of modification of 
+DNA structure is termed epigenetic regulation. As we 
+will see in Chapter 54, a mutation in the gene encoding 
+CBP underlies Rubinstein-Taybi syndrome, a disorder 
+associated with mental retardation.
+The turning on of transcription by PKA also 
+depends on its ability to indirectly activate the MAPK 
+pathway (Chapter 14). MAPK phosphorylates the tran­
+scription factor CREB-2, relieving its inhibitory action 
+on transcription (Figure 53–6B). The combined effects 
+of CREB-1 activation and relief of CREB-2 repression 
+induce a cascade of new gene expression important for 
+learning and memory (Figure 53–7).
+The presence of both a repressor (CREB-2) and an 
+activator (CREB-1) of transcription at the first step in 
+long-term facilitation suggests that the threshold for 
+long-term memory storage can be regulated. Indeed, 
+we see in everyday life that the ease with which short-
+term memory is transferred into long-term memory 
+varies greatly with attention, mood, and social context.
+The Role of Noncoding RNAs in the 
+Regulation of Transcription
+There are other targets of transcription and chromatin 
+regulation in memory consolidation and reconsolida­
+tion besides messenger RNAs. Of particular interest 
+are noncoding RNAs such as microRNAs (miRNAs), 
+PIWI-interacting RNAs (piRNAs), and long noncoding 
+RNAs. These are also targeted to specific genetic sites, 
+and their expression in turn regulates transcriptional 
+and posttranscriptional mechanisms.
+Studies in Aplysia show that miRNAs and piRNAs 
+are both regulated by neuronal activity and contrib­
+ute to long-term facilitation. MicroRNAs are a class of 
+conserved noncoding RNAs, 20 to 23 nucleotides in 
+length, that contribute to transcriptional and posttran­
+scriptional regulation of gene expression through a 
+specific set of RNA–protein machinery. In Aplysia, the 
+most abundant and conserved brain species of these 
+miRNAs are present in sensory neurons, where one of 
+them—miRNA-124—normally constrains serotonin-
+induced synaptic facilitation by inhibiting the transla­
+tion of CREB-1 mRNA, suppressing levels of CREB-1 
+protein. Serotonin inhibits the synthesis of miRNA-124, 
+thereby leading to the disinhibition of the translation 
+of CREB-1 mRNA, enabling the initiation of CREB-1–
+mediated transcription. The piRNAs are 28 to 32 nucleo­
+tides in length, slightly longer than miRNAs, and bind 
+to a protein called Piwi. Individual piRNAs promote 
+the methylation of specific DNA sequences, thereby 
+silencing the genes, providing another example of epi­
+genetic regulation. One piRNA, piRNA-F, increases 
+in response to serotonin, which leads to the methyla­
+tion of the promoter of CREB-2, reducing CREB-2 gene 
+transcription.
+Thus, we see here an example of integrative action 
+at the transcriptional level. Serotonin regulates both 
+piRNA and microRNA in a coordinated fashion: 
+Serotonin rapidly decreases levels of miRNA-124 and 
+facilitates the activation of CREB-1, which begins the 
+process of memory consolidation. After a delay, sero­
+tonin also increases levels of piRNA-F, resulting in the 
+methylation and silencing of the promoter of the tran­
+scription repressor CREB-2. The decrease in CREB-2 
+increases the duration of action of CREB-1, thereby 
+consolidating a stable form of long-term memory in 
+the sensory neuron (Figure 53–8).
+Two of the genes expressed in the wake of CREB-1 
+activation and the consequential alteration in chroma­
+tin structure are important in the early development 
+of long-term facilitation. One is a gene for ubiquitin 
+carboxyterminal hydrolase, the other a gene for a tran­
+scription factor, CAAT box enhancer binding protein 
+(C/EBP), a component of a gene cascade necessary for 
+synthesizing proteins needed for the growth of new 
+synaptic connections (Figures 53–6 and 53–7).
+The 
+hydrolase 
+facilitates 
+ubiquitin-mediated 
+protein degradation (Chapter 7) and helps enhance 
+activation of PKA. PKA is made up of four subunits; 
+two regulatory subunits inhibit two catalytic subunits 
+(Chapter 14). With long-term training and the 

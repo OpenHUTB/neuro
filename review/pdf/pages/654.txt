@@ -1,0 +1,105 @@
+Chapter 26 / Auditory Processing by the Cochlea    609
+endolymph is relatively poor in Ca2+, a small fraction 
+of the transduction current is carried by this ion. Flu­
+orescent indicators indicate that Ca2+ entry, and thus 
+mechanoelectrical transduction, occurs precisely at 
+the stereociliary tips of a deflected hair bundle. Single-
+channel recordings, together with the observation that 
+the magnitude of the transduction current is roughly 
+proportional to the number of functional stereocilia 
+remaining in a microdissected bundle, indicate that 
+there are probably only two active transduction chan­
+nels per stereocilium.
+The large diameter and poor selectivity of the 
+pore permit transduction channels to be blocked by 
+aminoglycoside antibiotics such as streptomycin, gen­
+tamicin, and tobramycin. When used in large doses to 
+counter bacterial infections, these drugs have a toxic 
+effect on hair cells; the antibiotics damage hair bun­
+dles and eventually kill hair cells. These drugs pass 
+through transduction channels at a low rate and thus 
+cause long-term toxic effects by interfering with pro­
+tein synthesis on the mitochondrial ribosomes, which 
+resemble bacterial ribosomes. Consistent with this 
+hypothesis, human sensitivity to aminoglycosides is 
+maternally inherited, as are the mitochondria, and in 
+many instances reflects a single base change in the 12S 
+ribosomal RNA gene of the mitochondrion.
+Mechanical Force Directly Opens 
+Transduction Channels
+The mechanism for gating of transduction channels in 
+hair cells differs fundamentally from the mechanisms 
+used for electrical signals in neurons such as the action 
+potential or postsynaptic potential. Many ion channels 
+respond to changes in membrane potential or to spe­
+cific ligands (Chapters 8, 10, and 12–14). In contrast, 
+two lines of evidence suggest that the mechanoelectri­
+cal transduction channels in the hair cell are activated 
+by mechanical strain.
+First, a bundle is stiffer along its axis of mechani­
+cal sensitivity than at a right angle. This observation 
+suggests that a portion of the work done in deflecting a 
+bundle goes into elastic elements, termed gating springs, 
+which pull on the molecular gates of the transduction 
+channels. Because the gating springs contribute over 
+half of a hair bundle’s stiffness, the transduction chan­
+nels efficiently capture the energy supplied when a 
+bundle is deflected. In addition, the mechanical prop­
+erties of a hair bundle vary during channel gating: 
+When channels open or close, stiffness decreases and 
+friction increases. Both phenomena are expected if the 
+channels are gated directly through a mechanical link­
+age to the hair bundle.
+A second indication that transduction channels 
+are directly controlled by gating springs is the rapidity 
+with which hair cells respond. The response latency is 
+so brief, only a few microseconds, that gating is more 
+likely to be direct than to involve a second messenger 
+(Chapter 14). Moreover, the electrical responses of hair 
+cells to a series of step stimuli of increasing magnitude 
+become both larger and faster. This behavior favors a 
+kinetic scheme in which mechanical force controls the 
+rate constant for channel gating.
+The tip link is a probable component of the gating 
+spring. A tip link is a fine molecular braid joining the 
+distal end of one stereocilium to the side of the long­
+est adjacent process (Figure 26–8A). Deflection of a 
+hair bundle toward its tall edge tenses the tip link and 
+promotes channel opening; movement in the opposite 
+direction slackens the link and allows the associated 
+channels to close (Figure 26–8B).
+Three experimental results suggest that the tip links 
+are components of the gating springs. First, tip links are 
+universal features of hair bundles and are situated at 
+the site of transduction. The transduction channels 
+are indeed located at the stereociliary tips, thus near 
+the lower insertion point of the tip link. Second, the 
+orientation of the links is consistent with the vectorial 
+sensitivity of transduction. The links invariably inter­
+connect stereocilia in a direction parallel with the hair 
+bundle’s axis of mechanosensitivity. Finally, when tip 
+links are disrupted by exposing hair cells to Ca2+ chela­
+tors, transduction vanishes. As the tip links regenerate 
+over the course of approximately 12 hours, a hair cell 
+regains mechanosensitivity. It remains unclear whether 
+the elasticity of gating springs resides primarily in the 
+tip links or in the structures at their two insertions.
+In the mammalian cochlea, hair bundles are 
+deflected through their linkage to the tectorial mem­
+brane. When the basilar membrane oscillates up 
+and down in response to a sound, the organ of Corti 
+and the overlying tectorial membrane move with it. 
+Because the basilar and tectorial membranes pivot 
+about different lines of insertion, however, their up-
+and-down motion is accompanied by a back-and-
+forth shearing motion between the upper surface of 
+the organ of Corti and the lower surface of the tecto­
+rial membrane. This is the motion that is detected by 
+hair cells (Figure 26–9).
+The hair bundles of outer hair cells, whose tips are 
+firmly attached to the tectorial membrane, are directly 
+deflected by this movement. The hair bundles of inner 
+hair cells, which do not contact the tectorial membrane, 
+are deflected by movement of the liquid beneath the 
+membrane. This mode of stimulation affords some 
+mechanical magnification of the signals reaching hair 

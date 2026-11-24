@@ -1,0 +1,100 @@
+Chapter 38 / The Basal Ganglia    935
+ganglia. Topographically organized inputs derive not 
+only from large parts of frontal cortex, but also from 
+various thalamic and brain stem structures. The sub­
+thalamic nucleus is the only component of the basal 
+ganglia that has excitatory (glutamatergic) output con­
+nections. These project to both output nuclei and to the 
+intrinsic external globus pallidus.
+The substantia nigra pars compacta/ventral teg­
+mental area contain an important population of dopa­
+minergic neurons. These neurons represent the third 
+major input station of the basal ganglia and give rise to 
+the nigrostriatal and mesolimbic/mesocortical dopa­
+mine projections. They receive significant afferent con­
+nections from other basal ganglia nuclei (the striatum, 
+globus pallidus, and subthalamus), but also from many 
+structures in the brain stem (eg, superior colliculus, 
+rostromedial tegmental region, raphe nuclei, pedun­
+culopontine nucleus, and parabrachial area). Other 
+afferent connections are from the frontal cortex and the 
+amygdala. This pattern of connectivity is important 
+because it suggests the most important direct influence 
+over the dopaminergic neurons arises from evolution­
+arily ancient parts of the brain (see below).
+Individual dopaminergic neurons have highly 
+branching axons that project into extensive regions of 
+not only the other basal ganglia nuclei but also exter­
+nal structures (eg, frontal cortex, septal area, amygdala, 
+habenula). This suggests that their important modula­
+tory signals are widely broadcast throughout targeted 
+structures. The highest concentration of dopaminergic 
+terminals is found in the striatum, where synaptic and 
+nonsynaptic contacts are formed with both medium 
+spiny cells and interneurons. The existence of nonsyn­
+aptic contacts gives rise to what has been called volume 
+transmission. This occurs when neurotransmitters dif­
+fuse through the brain’s extracellular fluid from release 
+points that may be remote from targeted cells. Conse­
+quently, volume transmission typically has a longer 
+time course than synaptic neurotransmission. Deploy­
+ment of volume transmission in targeted structures is 
+further evidence for the idea that the effects of dopamine 
+in targeted structures are widely broadcast and spatially 
+imprecise. Variable proportions of GABAergic neurons 
+(substantia nigra and the ventral tegmental area) and 
+glutamatergic neurons (ventral tegmental area) contrib­
+ute to local processing in these structures.
+The Substantia Nigra Pars Reticulata and the 
+Internal Globus Pallidus Are the Two Principal 
+Output Nuclei of the Basal Ganglia
+The internal globus pallidus/entopeduncular nucleus 
+is one of the two principal output nuclei. It receives 
+inputs from other basal ganglia nuclei and projects 
+to external targets in the thalamus and brain stem. 
+GABAergic input from the striatum and external 
+globus pallidus are inhibitory, while input from the 
+subthalamic nucleus is glutamatergic and excitatory. 
+Neurons of the internal globus pallidus are themselves 
+GABAergic and have high levels of tonic activity. 
+Under normal circumstances, this imposes powerful 
+inhibitory effects on targets in the thalamus, lateral 
+habenula, and brain stem.
+The substantia nigra pars reticulata is the second 
+principal output nucleus. It also receives afferents from 
+other basal ganglia nuclei and provides efferent con­
+nections to the thalamus and brain stem. Inhibitory 
+(GABAergic) inputs come from the striatum and globus 
+pallidus (external) and excitatory input from the sub­
+thalamus. Pars reticulata neurons are also GABAergic 
+and impose strong inhibitory control over parts of the 
+thalamus and brain stem, including the superior colli­
+culus, pedunculopontine nucleus, and parts of the mid­
+brain and medullary reticular formation.
+The External Globus Pallidus Is Mostly an Intrinsic 
+Structure of the Basal Ganglia
+Most connections of the globus pallidus are with other 
+basal ganglia nuclei, including inhibitory (GABAergic) 
+input from the striatum and excitatory (glutamatergic) 
+input from the subthalamus, and the globus pallidus 
+provides inhibitory efferent connections to all the basal 
+ganglia’s input and output nuclei. This pattern of con­
+nections suggests that that the external globus palli­
+dus is an essential regulator of internal basal ganglia 
+activity.
+Having described the core components of the basal 
+ganglia, we will now consider in more detail how they 
+are connected, first with each other and then with 
+external structures in the brain.
+The Internal Circuitry of the Basal Ganglia 
+Regulates How the Components Interact
+The Traditional Model of the Basal Ganglia 
+Emphasizes Direct and Indirect Pathways
+An influential interpretation of the intrinsic circuitry 
+of the basal ganglia was proposed in the late 1980s by 
+Roger Albin and colleagues (Figure 38–3A). In their 
+scheme, signals originating in the cerebral cortex are 
+distributed to two populations of medium spiny out­
+put neurons in the striatum.
+Neurons containing substance P and a preponder­
+ance of D1 dopamine receptors make direct inhibitory 

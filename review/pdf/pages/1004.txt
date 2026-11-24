@@ -1,0 +1,86 @@
+Figure 39–3  Movement encoding uses the activity of 
+individual neurons averaged across experimental trials, 
+whereas movement decoding uses the activity of many 
+neurons on individual experimental trials.
+A. Activity of one neuron recorded in the dorsal premotor 
+cortex of a monkey preparing and executing leftward arm 
+movements (left) and rightward arm movements (right). Char­
+acterizing the movement encoding of a neuron involves deter­
+mining how the activity of the neuron on repeated leftward 
+or rightward movements (each row of spike trains) relates to 
+aspects of arm movement. Below is the spike histogram for 
+this neuron for leftward and rightward movements, obtained 
+by averaging neural activity across trials. This neuron shows a 
+greater level of preparation activity for leftward movements and 
+a greater level of execution activity for rightward movements. 
+Many neurons in the dorsal premotor cortex and primary motor 
+cortex show movement-related activity in both the preparation 
+and execution epochs like the neuron shown.
+B. Neural activity for many neurons recorded in the dorsal 
+premotor cortex for one leftward movement (left) and one 
+rightward movement (right). The spike trains for neuron 1 corre­
+spond to those shown in part A. Spike counts are taken during 
+the preparation epoch, typically in a large time bin of 100 ms or 
+longer to estimate movement goal. In contrast, spike counts 
+are taken during the execution epoch typically in many smaller 
+time bins, each lasting tens of milliseconds. Using such short 
+time bins provides the temporal resolution needed to estimate 
+the moment-by-moment details of the movement.
+C. Neural decoding involves extracting movement information 
+from many neurons on a single experimental trial. In the sub­
+ject’s workspace, there are eight possible targets (circles). Dis­
+crete decoding (see Figure 39–5) extracts the target location; 
+the estimated target is filled in with gray. In contrast, continu­
+ous decoding (see Figure 39–6) extracts the moment-by-
+moment details of the movement; the orange dot represents 
+the estimated position at one moment in time.
+Neuron 1
+Neuron 2
+Neuron 10
+Neuron 3
+A  Single neuron, multiple trials
+B  Multiple neurons, single trial
+C  Neural decoding
+Trial 1
+Trial 11
+200 ms
+200 ms
+200 ms
+t=1 t=2
+t=1 t=2
+200 ms
+25 spikes/s
+Trial 1
+Preparation
+Execution
+Preparation
+Execution
+Preparation
+Execution
+Preparation
+Execution
+Trial 2
+Trial 10
+Trial 11
+Dorsal
+premotor
+cortex
+Dorsal
+premotor
+cortex
+Trial 12
+Trial 20
+Neuron 1
+Neuron 2
+Neuron 10
+t=1
+t=2
+Continuous decoding
+Discrete decoding
+t=1t=2
+Continuous decoding
+Discrete decoding
+Trial 3
+Trial 13
+Neuron 3
+Spike histogram

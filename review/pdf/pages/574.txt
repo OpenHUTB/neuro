@@ -1,0 +1,95 @@
+Chapter 22 / Low-Level Visual Processing: The Retina    529
+Figure 22–9  Absorption spectrum of rhodopsin.  The 
+absorption spectrum of human rhodopsin measured in a 
+cuvette is compared with the spectral sensitivity of human 
+observers to very dim light flashes. The psychophysical 
+data have been corrected for absorption by the ocular 
+media. (Reproduced, with permission, from Wald and 
+Brown 1956. Copyright © 1956 Springer Nature.)
+step of phototransduction. Metarhodopsin II is unsta­
+ble and splits within minutes, yielding opsin and free 
+all-trans retinal. The all-trans retinal is then trans­
+ported from rods to pigment epithelial cells, where it 
+is reduced to all-trans retinol (vitamin A), the precur­
+sor of 11-cis retinal, which is subsequently transported 
+back to rods.
+All-trans retinal is thus a crucial compound in the 
+visual system. Its precursors, such as vitamin A, can­
+not be synthesized by humans and so must be a regu­
+lar part of the diet. Deficiencies of vitamin A can lead 
+to night blindness and, if untreated, to deterioration of 
+receptor outer segments and eventually to blindness.
+Each type of cone in the human retina produces a var­
+iant of the opsin protein. These three cone pigments are 
+distinguished by their absorption spectrum, the depend­
+ence on wavelength of the efficiency of light absorption 
+(see Figure 22–6). The spectrum is determined by the 
+protein sequence through the interaction between reti­
+nal and certain amino acid side chains near the binding 
+pocket. Red light excites L cones more than the M cones, 
+whereas green light excites the M cones more. Therefore, 
+the relative degree of excitation in these cone types con­
+tains information about the spectrum of the light, inde­
+pendent of its intensity. The brain’s comparison of signals 
+from different cone types is the basis for color vision.
+In night vision, only the rods are active, so all 
+functional photoreceptors have the same absorption 
+spectrum. A green light consequently has exactly the 
+same effect on the visual system as a red light of a 
+greater intensity. Because a single-photoreceptor sys­
+tem cannot distinguish the spectrum of a light from its 
+intensity, “at night all cats are gray.” By comparing the 
+sensitivity of a rod to different wavelengths of light, 
+one obtains the absorption spectrum of rhodopsin. It is 
+Rhodopsin absorption 
+spectrum
+Human dim-light
+spectral sensitivity
+Wavelength (nm)
+1.0
+0.8
+0.6
+0.4
+0.2
+0.0
+400
+450
+500
+550
+600
+650
+700
+Sensitivity
+a remarkable fact that one can measure this molecu­
+lar property accurately just by asking human sub­
+jects about the appearance of various colored lights 
+(Figure 22–9). The quantitative study of perception, 
+or psychophysics, provides similar insights into other 
+mechanisms of brain processing (Chapter 17).
+Excited Rhodopsin Activates a Phosphodiesterase 
+Through the G Protein Transducin
+Activated rhodopsin in the form of metarhodopsin II 
+diffuses within the disc membrane where it encounters 
+transducin, a member of the G protein family (Chapter 14). 
+As is the case for other G proteins, the inactive form of 
+transducin binds a molecule of guanosine diphosphate 
+(GDP). Interaction with metarhodopsin II promotes the 
+exchange of GDP for guanosine triphosphate (GTP). 
+This leads to dissociation of transducin’s subunits into 
+an active α-subunit carrying the GTP (Tα-GTP) and the 
+β- and γ-subunits (Tβγ). Metarhodopsin II can activate 
+hundreds of additional transducin molecules, thus sig­
+nificantly amplifying the cell’s response.
+The active transducin subunit Tα-GTP forms a 
+complex with a cyclic nucleotide phosphodiesterase, 
+another protein associated with the disc membrane. 
+This interaction greatly increases the rate at which the 
+enzyme hydrolyzes cGMP to 5′-GMP. Each phosphodi­
+esterase molecule can hydrolyze more than 1,000 mol­
+ecules of cGMP per second, thus increasing the degree 
+of amplification.
+The concentration of cGMP controls the activity of 
+the cGMP-gated channels in the plasma membrane of 
+the outer segment. In darkness, when the cGMP con­
+centration is high, a sizeable Na+ influx through the 
+open channels maintains the cell at a depolarized level 

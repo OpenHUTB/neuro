@@ -1,0 +1,108 @@
+272    Part III / Synaptic Transmission
+Selected Reading
+Fatt P, Katz B. 1951. An analysis of the end-plate poten­
+tial recorded with an intracellular electrode. J Physiol 
+115:320–370.
+Heuser JE, Reese TS. 1977. Structure of the synapse. In: ER 
+Kandel (ed). Handbook of Physiology: A Critical, Comprehen­
+sive Presentation of Physiological Knowledge and Concepts, 
+Sect. 1 The Nervous System, Vol. 1 Cellular Biology of Neurons, 
+Part 1, pp. 261–294. Bethesda, MD: American Physiologi­
+cal Society.
+Hille B. 2001. Ion Channels of Excitable Membranes, 3rd ed., pp. 
+169–199. Sunderland, MA: Sinauer.
+Imoto K, Busch C, Sakmann B, et al. 1988. Rings of negatively 
+charged amino acids determine the acetylcholine receptor-
+channel conductance. Nature 335:645–648.
+Karlin A. 2002. Emerging structure of the nicotinic acetylcho­
+line receptors. Nat Rev Neurosci 3:102–114.
+Neher E, Sakmann B. 1976. Single-channel currents recorded 
+from membrane of denervated frog muscle fibres. Nature 
+260:799–802.
+Nemecz Á, Prevost MS, Menny A, Corringer PJ. 2016. Emerg­
+ing molecular mechanisms of signal transduction in pen­
+tameric ligand-gated ion channels. Neuron 90:452–470.
+References
+Akabas MH, Kaufmann C, Archdeacon P, Karlin A. 1994. 
+Identification of acetylcholine receptor-channel lining res­
+idues in the entire M2 segment of the α-subunit. Neuron 
+13:919–927.
+Alberts B, Bray D, Lewis J, Raff M, Roberts K, Watson JD. 
+1989. Molecular Biology of the Cell, 2nd ed. New York: 
+Garland.
+Brejc K, van Dijk WJ, Klaassen RV, et al. 2001. Crystal struc­
+ture of an ACh-binding protein reveals the ligand-binding 
+domain of nicotinic receptors. Nature 411:269–276.
+Charnet P, Labarca C, Leonard RJ, et al. 1990. An open chan­
+nel blocker interacts with adjacent turns of α-helices in the 
+nicotinic acetylcholine receptor. Neuron 4:87–95.
+Claudio T, Ballivet M, Patrick J, Heinemann S. 1983. Nucleo­
+tide and deduced amino acid sequences of Torpedo californica 
+acetylcholine receptor γ-subunit. Proc Natl Acad Sci U S A 
+80:1111–1115.
+Colquhoun D. 1981. How fast do drugs work? Trends Phar­
+macol Sci 2:212–217.
+Dwyer TM, Adams DJ, Hille B. 1980. The permeability of the 
+endplate channel to organic cations in frog muscle. J Gen 
+Physiol 75:469–492.
+Fertuck HC, Salpeter MM. 1974. Localization of acetylcholine 
+receptor by 125 I-labeled α-bungarotoxin binding at mouse 
+motor endplates. Proc Natl Acad Sci U S A 71:1376–1378.
+Heuser JE, Salpeter SR. 1979. Organization of acetylcholine 
+receptors in quick-frozen, deep-etched, and rotary-replicated 
+Torpedo postsynaptic membrane. J Cell Biol 82:150–173.
+Ko C-P. 1984. Regeneration of the active zone at the frog neu­
+romuscular junction. J Cell Biol 98:1685–1695.
+Kuffler SW, Nicholls JG, Martin AR. 1984. From Neuron to 
+Brain: A Cellular Approach to the Function of the Nervous 
+System, 2nd ed. Sunderland, MA: Sinauer.
+McMahan UJ, Kuffler SW. 1971. Visual identification of syn­
+aptic boutons on living ganglion cells and of varicosities 
+in postganglionic axons in the heart of the frog. Proc R Soc 
+Lond B Biol Sci 177:485–508.
+Miles FA. 1969. Excitable Cells. London: Heinemann.
+Miyazawa A, Fujiyoshi Y, Unwin N. 2003. Structure and gat­
+ing mechanism of the acetylcholine receptor pore. Nature 
+424:949–955.
+Morales-Perez CL, Noviello CM, Hibbs RE. 2016. X-ray 
+structure of the human α4β2 nicotinic receptor. Nature 
+538:411–415.
+Noda M, Furutani Y, Takahashi H, et al. 1983. Cloning and 
+sequence analysis of calf cDNA and human genomic 
+DNA encoding α-subunit precursor of muscle acetylcho­
+line receptor. Nature 305:818–823.
+Noda M, Takahashi H, Tanabe T, et al. 1983. Structural homol­
+ogy of Torpedo californica acetylcholine receptor subunits. 
+Nature 302:528–532.
+Palay SL. 1958. The morphology of synapses in the central 
+nervous system. Exp Cell Res 5:275–293. Suppl.
+Revah F, Galzi J-L, Giraudat J, Haumont PY, Lederer F, 
+Changeux J-P. 1990. The noncompetitive blocker [3H] 
+chlorpromazine labels three amino acids of the acetylcho­
+line receptor gamma subunit: implications for the alpha-
+helical organization of regions MII and for the structure 
+of the ion channel. Proc Natl Acad Sci U S A 87:4675–4679.
+Salpeter MM (ed). 1987. The Vertebrate Neuromuscular Junction, 
+pp. 1–54. New York: Liss.
+Takeuchi A. 1977. Junctional transmission. I. Postsynaptic 
+mechanisms. In: ER Kandel (ed). Handbook of Physiology: 
+A Critical, Comprehensive Presentation of Physiological 
+Knowledge and Concepts, Sect. 1 The Nervous System, Vol. 1 
+Cellular Biology of Neurons, Part 1, pp. 295–327. Bethesda, 
+MD: American Physiological Society.
+Verrall S, Hall ZW. 1992. The N-terminal domains of acetyl­
+choline receptor subunits contain recognition signals for 
+the initial steps of receptor assembly. Cell 68:23–31.
+Villarroel A, Herlitze S, Koenen M, Sakmann B. 1991. Location 
+of a threonine residue in the alpha-subunit M2 transmem­
+brane segment that determines the ion flow through the 
+acetylcholine receptor-channel. Proc R Soc Lond B Biol Sci 
+243:69–74.
+Walsh J. 1773. Of the electric property of the torpedo. Phil 
+Trans 63(1773):480.
+Zeng H, Moise L, Grant MA, Hawrot E. 2001. The solu­
+tion structure of the complex formed between alpha-
+bungarotoxin and an 18-mer cognate peptide derived 
+from the alpha 1 subunit of the nicotinic acetylcholine 
+receptor from Torpedo californica. J Biol Chem 276: 
+22930–22940.

@@ -1,0 +1,104 @@
+Chapter 55 / Language    1371
+brain imaging techniques, such as diffusion tensor 
+imaging (DTI), tractography, and quantitative magnetic 
+resonance imaging (qMRI), have revealed a network of 
+connections that link specialized language areas in the 
+brain. These discoveries are taking us beyond previous, 
+simpler views of the neural underpinnings of language 
+processing and production that assumed involvement of 
+only a few specific brain areas and connections.
+Second, behavioral and brain studies of language 
+acquisition show that infants begin to learn language 
+earlier than previously thought, and in ways that had 
+not been previously envisioned. Well before children 
+produce their first words, they learn the sound pat­
+terns underlying the phonetic units, words, and phrase 
+structure of the language they hear. Listening to lan­
+guage alters the infant brain early in development, and 
+early language learning affects the brain for life.
+Taken together, these advances are shaping a new 
+view of the functional anatomy of language in the brain 
+as a complex and dynamic network in the adult brain, 
+one in which multiple, spatially distributed brain sys­
+tems cooperate functionally via long-distance neural 
+fascicles (axon fiber bundles). This mature network 
+arises from the considerable brain structure and func­
+tion in place at birth and develops in conjunction with 
+powerful innate learning mechanisms responsive to lin­
+guistic experience. This new view of language encom­
+passes not only its development and mature state, but 
+also its dissolution when brain damage leads to aphasia.
+Humans are not the only species to communicate. 
+Passerine birds attract mates with songs, bees code 
+the distance and direction to nectar by dancing, and 
+monkeys signal a desire for sexual contact or fear at the 
+approach of an enemy with coos and grunts. With lan­
+guage, we accomplish all of the above and more. We 
+use language to provide information and express our 
+emotions, to comment on the past and future, and to 
+create fiction and poetry. Using sounds that have only 
+an arbitrary association with the meanings they con­
+vey, we talk about anything and everything. No ani­
+mal has a communication system that parallels human 
+language either in form or in function. Language is the 
+defining characteristic of humans, and living without it 
+creates a totally different world, as patients with apha­
+sia following a stroke experience so heartbreakingly.
+Language Has Many Structural Levels: 
+Phonemes, Morphemes, Words, and Sentences
+What distinguishes language from other forms of com­
+munication? The key feature is a finite set of distinctive 
+speech sounds or phonemes that can be combined with 
+infinite possibilities. Phonemes are the building blocks 
+of units of significance called morphemes. Each lan­
+guage has a distinctive set of phonemes and rules for 
+combining them into morphemes and words. Words 
+can be combined according to the rules of syntax into 
+an infinite number of sentences.
+Understanding language presents an interesting 
+set of puzzles, ones that challenge supercomputers. 
+The advent of virtual personal assistants such as Siri 
+and Alexa, based on machine-learning algorithms, has 
+allowed electronic devices to respond to select kinds of 
+human utterances. However, we are still not convers­
+ing with computers. Fundamental advances will need 
+to be made before humans can expect to have a conver­
+sation with a machine that resembles a conversation 
+you can have with any 3-year-old. Machine-learning 
+solutions do not accomplish their limited responses by 
+mimicking human brain systems used for language, 
+nor do they learn in the ways that human infants learn. 
+Comparing machine-learning approaches (artificial 
+intelligence) and human approaches is of theoretical 
+and practical interest (Chapter 39) and is a hot topic for 
+future research.
+Language presents such a complex puzzle because 
+it involves many functionally interconnected levels, 
+starting at the most basic level with the sounds that 
+distinguish words. For example, in English, the sounds 
+/r/ and /1/ differentiate the words rock and lock. In 
+Japanese, however, this sound change does not dis­
+tinguish words because the /r/ and /l/ sounds are 
+used interchangeably. Similarly, Spanish speakers dis­
+tinguish between the words pano and bano, whereas 
+English speakers treat the /p/ and /b/ sounds at the 
+beginning of these words as the same sounds. Given 
+that many languages use identical sounds but group 
+them differently, children must discover how sounds 
+are grouped to make meaningful distinctions in their 
+language.
+Phonetic units are subphonemic. As we have illus­
+trated above with /r/ and /l/, these two sounds are 
+both phonetic units, but their phonemic status differs 
+in English and Japanese. In English, the two are phone­
+mically distinct, meaning that they change the mean­
+ing of a word. In Japanese, /r/ and /l/ belong to the 
+same phonemic category and are not distinct. Phonetic 
+units are distinguished by subtle acoustic variations 
+caused by the shape of the vocal tract called formant 
+frequencies (Figure 55–1). The patterns and timing of 
+formant frequencies distinguish words that differ in 
+only one phonetic unit, such as the words pat and bat. 
+In normal speech, formant changes occur very rapidly, 
+on the order of milliseconds. The auditory system has 
+to track these rapid changes in order for an individual 

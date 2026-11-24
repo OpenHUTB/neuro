@@ -1,0 +1,80 @@
+608    Part IV / Perception
+Figure 26–7  (Left) Mechanical sensitivity of a hair cell.
+A. A recording electrode is inserted into a frog hair cell.
+B. A probe attached to the bulbous tip of the stereocilium is 
+moved by a piezoelectric stimulator, deflecting the elastic hair 
+bundle from its resting position. The actual deflections are gen­
+erally only one-tenth as large as those portrayed.
+C. When the top of a hair bundle is displaced back and forth 
+(upper trace), the opening and closing of mechanically sensi­
+tive ion channels produce an oscillatory receptor potential 
+(lower trace) that—as here—may saturate in both the depolar­
+izing and the hyperpolarizing directions.
+D. The relation between hair-bundle deflection (abscissa) and 
+receptor potential (ordinate) is sigmoidal. The entire operating 
+range is only approximately 100 nm, less than the diameter 
+of an individual stereocilium. At rest, the hair bundle operates 
+within the steep region of the sigmoid, which ensures signifi­
+cant receptor potentials in response to weak stimuli.
+Kinocilium
+Rootlet
+Force
++200 nm
++200 nm
+–200 nm
+–200 nm
+–57 mV
+–40 mV
+–60 mV
+–40 mV
+–60 mV
+Force
+Tip link
+Lateral contact
+A
+B
+C
+D
+Basal link
+Stereocilium
+the cell. Hair cells respond most to stimuli parallel to 
+the hair bundle’s axis of morphological mirror sym­
+metry: Stimuli at right angles to the axis produce little 
+change from the resting potential. An oblique stimulus 
+elicits a response proportional to its vectorial projec­
+tion along the axis of sensitivity.
+A hair cell’s receptor potential is graded. As the 
+stimulus amplitude increases, the receptor potential 
+grows progressively larger up to the point of satura­
+tion. The receptor potential of an inner hair cell can be 
+as great as 25 mV in peak-to-peak magnitude. The rela­
+tion between a bundle’s deflection and the resulting 
+electrical response is sigmoidal (Figure 26–7D). A dis­
+placement of only ±100 nm represents approximately 
+90% of the response range. During normal stimulation, 
+a hair bundle moves through an angle of ±1° or so, that 
+is, by much less than the diameter of one stereocilium.
+When observed in vitro, a hair bundle exhibits 
+Brownian motion of approximately ±3 nm, whereas 
+the threshold of hearing corresponds to basilar-
+membrane movements of as little as ±0.3 nm. There 
+are at least three mechanisms that explain how the 
+hair bundle may respond to motion smaller than its 
+own noise. First, because the cochlear partition does 
+not move as a rigid body, the movement of the hair 
+bundle is larger than that of the basilar membrane. 
+Second, frequency-selective amplification of low stim­
+uli actively pulls the signal out of the noise. Finally, 
+mechanical coupling to a group of neighbors results in 
+synchronization that effectively reduces noise. At hear­
+ing threshold, a stimulus evokes a receptor potential 
+near 100 μV in amplitude.
+The ion channels in hair cells that mediate mecha­
+noelectrical transduction are relatively nonselective, 
+cation-passing pores with a conductance near 100 pS. 
+From the known size of small organic cations and 
+fluorescent molecules that can traverse the channel, 
+the transduction channel’s pore must be about 1.3 nm 
+in diameter. Most of the transduction current is car­
+ried by K+, the cation with the highest concentration 
+in the endolymph bathing the hair bundle. Although 

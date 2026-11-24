@@ -1,0 +1,236 @@
+\section{神经元的功能特性可以表示为等效回路}
+
+\textit{戈德曼方程}的实用性是有限的，因为它不能用于确定膜电位如何随时间或神经元内的距离变化以响应局部渗透性变化。
+也不方便确定单个 \ce{Na+}、\ce{K+} 和 \ce{Cl-} 电流的大小。
+可以使用源自回路理论的简单数学模型获得此信息。
+该模型称为等效回路，通过由导体或电阻器、细胞和电容器组成的回路表示神经元的所有重要电气特性。
+等效回路为我们提供了直观的理解以及离子运动引起的电流如何在神经细胞中产生电信号的定量描述。
+
+
+开发等效回路的第一步是将膜的离散物理特性与其电特性联系起来。
+脂质双层赋予膜电容，即非导体（绝缘体）分离膜两侧电荷的能力。
+膜的非导电磷脂双分子层将细胞质和细胞外液分开，两者都是高度导电的环境。
+细胞膜（电容器）内外表面的电荷分离导致跨膜的电位差。
+电容器两端的电位差或电压为：
+\begin{equation}
+	V = Q/C,
+\end{equation}
+其中，$Q$ 是电容器每一侧的净过量正电荷或负电荷，$C$ 是电容。
+
+
+电容以法拉（F）为单位测量，电荷以库仑测量（其中 96,500 库仑的一价离子相当于 1 摩尔该离子）。
+1 法拉电容器上 1 库仑的电荷分离会产生 1 伏特的电位差。
+神经细胞的典型膜电容值约为 1 微法拉/平方厘米膜面积。
+需要很少的电荷就可以在这种电容上产生显著的电位差。 
+例如，直径为50 微米、静息电位为 −60 毫伏的球形细胞体的膜隔开的正负电荷过剩为29 $\times$ 106个离子。
+尽管这个数字看起来很大，但它仅代表细胞质内溶液中正电荷或负电荷总数的一小部分（1/200,000）。
+大部分细胞质和大部分细胞外液是电中性的。
+
+
+该膜是一个漏电电容器，因为它布满了可以传导电荷的离子通道。
+离子通道赋予膜电导和产生电位差的能力。
+脂质双层本身实际上具有 0 电导或无穷大电阻。
+然而，由于离子通道具有高导电性，它们为离子穿过膜提供了有限电阻的通路。
+因为神经元包含许多类型的通道，对不同的离子具有选择性，我们必须分别考虑每一类离子通道。
+
+
+如图~\ref{fig:9_6}A~所示，在等效回路中，我们可以将每个 \ce{K+} 通道表示为具有单通道电导 $\gamma_K$ 的电阻器或离子电流导体（记住，电导 = 1/电阻）。 
+如果没有 \ce{K+} 浓度梯度，通过单个 \ce{K+} 通道的电流将由欧姆定律给出：$i_K = \gamma_K \times V_m$。
+然而，通常存在 \ce{K+} 浓度梯度，因此也存在驱动 \ce{K+} 跨膜的化学力，在等效回路中由细胞表示（电位源称为\textit{电动势}，由化学势差产生的电动势称为蓄电池）。
+如图~\ref{fig:9_6}~所示，该细胞的电动势由 $E_\text{K}$ 给出，即 \ce{K+} 的能斯特电位。
+
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.5\linewidth]{chap09/fig_9_6}
+	\caption{化学力和电力有助于电流通过离子通道。
+		A. \ce{K+} 的浓度梯度会产生电动势，其值等于 $E_\text{K}$，即 \ce{K+} 的能斯特电位。
+		这可以用细胞来表示。
+		在该回路中，细胞$E_\text{K}$与导体$\gamma_K$串联，代表\ce{K+}通道的电导。
+		B. 在电驱动力和化学驱动力同时存在的情况下，\ce{K+} 通道的电流-电压关系。
+		电流为 0 时的膜电位等于 \ce{K+} 能斯特电位。}
+	\label{fig:9_6}
+\end{figure}
+
+
+% In the absence of voltage
+在跨膜电压不存在的情况下，正常的 \ce{K+} 浓度梯度会导致向外的 \ce{K+} 电流。
+根据我们对电流的约定，正电荷跨膜向外移动对应于正电流。
+根据\textit{能斯特方程}，当带正电的离子（例如 \ce{K+}）的浓度梯度向外（即细胞内的 \ce{K+} 浓度高于细胞外）时，该离子的平衡电位为负。
+因此，仅由于其浓度梯度而流动的 \ce{K+} 电流由 $i_k = -\gamma_K \times E_\text{K}$ 给出（负号是必需的，因为负平衡电位在 0 毫伏时产生正电流）。
+
+
+% Finally, for a real neuron that 
+最后，对于同时具有膜电位和 \ce{K+} 浓度梯度的真实神经元，净 \ce{K+} 电流由电驱动力和化学驱动力引起的电流之和给出：
+\begin{equation}
+	i_K = (\gamma_K \times V_m) - 
+		(\gamma_K \times E_\text{K}) =
+		\gamma_K \times (V_m - E_\text{K}).
+\end{equation}
+
+
+% The factor
+因子（$V_m - E_\text{K}$）称为电化学驱动力。
+它决定了离子电流的方向和（连同电导）它的大小。
+该方程式是欧姆定律的一种修改形式，它考虑了这样一个事实，即通过膜的离子电流不仅取决于跨膜电压，还取决于离子浓度梯度。
+
+
+% A cell membrane has many
+细胞膜有许多静止的 \ce{K+} 通道，所有这些通道都可以组合成一个由与细胞串联的导体组成的等效回路元件。
+在这个等效回路中，所有 \ce{K+} 通道的总电导（$g_\text{K}$），即细胞膜在静息状态下的 \ce{K+} 电导，等于静息 \ce{K+} 通道数（$N_\text{K}$）乘以个体的电导 \ce{K+}通道（$\gamma_K$）：
+\begin{equation}
+	g_\text{K} = N_\text{K} \times \gamma_K.
+\end{equation}
+
+
+% Because the battery in this
+由于此等效回路中的细胞仅取决于 \ce{K+} 的浓度梯度，而与 \ce{K+} 通道的数量无关，因此其值为 \ce{K+} 的平衡电位 $E_\text{K}$。
+
+
+% Like the population of resting
+与静息 \ce{K+} 通道群一样，所有静息 \ce{Na+} 通道都可以由与单个细胞串联的单个导体表示，静息 \ce{Cl-} 通道也是如此。
+如图~\ref{fig:9_7}~所示，由于 \ce{K+}、\ce{Na+} 和 \ce{Cl-} 通道占静止细胞中通过细胞膜的大部分被动离子电流，我们可以通过将这 3 种通路合并到神经元的简单等效回路中来计算静息电位。
+
+
+% To complete this circuit
+为了完成这个回路，我们首先将代表每种类型通道的元素与代表细胞外液和细胞质的元素连接起来。
+细胞外液和细胞质都是良导体（与细胞膜相比），因为它们具有相对较大的横截面积和许多可携带电荷的离子。
+在神经元的一个小区域中，细胞外和细胞质电阻可以近似为短路，即 0 电阻导体。
+膜电容（$C_m$）由脂质双层的绝缘特性及其面积决定。
+
+
+% Finally, the equivalent circuit
+最后，可以通过结合由 \ce{Na+}-\ce{K+} 泵驱动的活性离子通量来完成等效回路，该泵每泵入 2 个 \ce{K+}，就会从细胞中挤出 3 个 \ce{Na+}。
+如图~\ref{fig:9_7}~所示，这种生电\textit{三磷酸腺苷}依赖泵，可以保持充电的离子细胞，在等效回路中用电流发生器的符号表示。
+文本框~\ref{box:9_2}~说明了使用等效回路定量分析神经元特性，其中等效回路用于计算静息电位。
+
+
+\begin{proposition}[利用等效回路模型计算静息膜电位] \label{box:9_2}
+	
+	\quad \quad 如图~\ref{fig:9_8}~所示，静息膜的等效回路模型可用于计算静息电位。
+	为了简化计算，我们忽略了\ce{Na+}-\ce{K+}泵的产电影响，因为它很小。
+	我们也忽略了膜电容，因为$V_m$不变，所以电容上的电荷也没有变化。
+	
+	\quad \quad 由于~\ce{K+} 的静息通道比~\ce{Na+} 的静息通道多，因此\ce{K+}的膜电导远大于~\ce{Na+}的膜电导。
+	在图~\ref{fig:9_8}的等效回路中，$ g_\text{K} $ ($ 10\times 10^{-6} S $) 比$ g_\text{Na} $（$ 10 \times 10^{-6} S $）高20倍。
+	对于大多数神经细胞，$ g_\text{Cl} $的值范围为$ g_\text{K} $的 1/4 到一半。
+	在这个例子中，$ g_\text{Cl} $等于 $ 4.0 \times 10^{-6} S $。
+	给定这些值以及$E_\text{K}$，$E_\text{Cl}$和$ E_\text{Na} $的值，我们可以如下计算$V_m$。
+	
+	\quad \quad 由于膜电位是恒定的，因此通过 3 组离子通道没有净电流：
+	\begin{equation}\label{eq:9_three_sets}
+		I_\text{K} + I_\text{Cl} + I_\text{Na} = 0.
+	\end{equation}
+	
+	\quad \quad 我们可以很容易地分 2 步计算每个电流。
+	首先，我们将回路每个分支上的单独电位差相加。
+	例如，在\ce{K+}分支中，总电位差是细胞$E_\text{K}$和欧姆定律给出的跨越$ g_\text{K} $的压降之和（$ V_m = I_\text{K} / g_\text{K} $）：
+	\begin{equation}\label{eq:9_voltage_drop}
+		V_m = E_\text{K} + I_\text{K} / g_\text{K}
+	\end{equation}
+	
+	\quad \quad 同样，对于~\ce{Na+}和~\ce{Cl-}电导分支：
+	\begin{equation}\label{eq:9_Na_conductance}
+		V_m = E_\text{Cl} + I_\text{Cl} / g_\text{Cl}
+	\end{equation}
+	\begin{equation}\label{eq:9_Cl_conductance}
+		V_m = E_\text{Cl} + I_\text{Na} / g_\text{Na}
+	\end{equation}
+	
+	\quad \quad 接下来，我们重新排列并求解每个分支中的离子电流$ I $：
+	\begin{equation}\label{eq:9_ionic_current_Na}
+		I_\text{Na} = g_\text{Na} \times (V_m - E_\text{Na})
+	\end{equation}
+	\begin{equation}\label{eq:9_ionic_current_K}
+		I_\text{K} = g_\text{K} \times (V_m - E_k)
+	\end{equation}
+	\begin{equation}\label{eq:9_ionic_current_Cl}
+		I_\text{Cl} = g_\text{Cl} \times (V_m - E_\text{Cl}).
+	\end{equation}
+	
+	\quad \quad 这些方程类似于方程~\ref{eq:9_Nernst_Equation}，其中通过单个离子通道的净电流来自各个驱动力产生的电流。
+	如这些方程所示，通过每个电导分支的离子电流等于该分支的电导乘以净电化学驱动力。
+	因此，对于\ce{K+}电流，电导与开放\ce{K+}通道的数量成正比，驱动力等于$V_m$和$E_\text{K}$之间的差值。
+	如果$V_m$比$E_\text{K}$（−75 毫伏）更正，则驱动力为正，电流为向外；
+	如果$V_m$比$E_\text{K}$更负，则驱动力为负，电流向内。
+	
+	% Similar equations are
+	\quad \quad 在本书中，类似的方程被用于各种情况，以将特定离子电流的大小与其膜电导和驱动力联系起来。
+	
+	% As we saw in
+	\quad \quad 正如我们在等式~\ref{eq:9_three_sets}~中所看到的，$ I_\text{Na} + I_\text{K} + I_\text{Cl} = 0 $。
+	如果我们现在用等式~\ref{eq:9_ionic_current_Na}、\ref{eq:9_ionic_current_K}、\ref{eq:9_ionic_current_Cl}代替等式~\ref{eq:9_three_sets}~中的$ I_\text{Na} $、$ I_\text{K} $ 和 $ I_\text{Cl} $，乘以并重新排列，我们得到以下表达式：
+	\begin{equation}\label{eq:9_rearrange_three}
+		V_m \times (g_\text{Na} + g_\text{K} + G_{Cl}) = 
+		(E_\text{Na} \times g_{Na+}) + (E_\text{K} \times g_\text{K}) + (E_\text{Cl} \times g_\text{Cl}).
+	\end{equation}
+	
+	\quad \quad 求解$V_m$，我们得到了静息膜电位的方程，该方程用膜电导$ g $和细胞$ E $表示：
+	\begin{equation}\label{eq:9_resting_membrance_potential}
+		V_m = 
+		\frac{
+			(E_\text{Na} \times g_\text{Na}) + 
+			(E_\text{K} \times g_\text{K}) + 
+			(E_\text{Cl} \times g_\text{Cl})
+		}
+		{
+			g_\text{Na} + g_{K} + g_\text{Cl}
+		}.
+	\end{equation}
+	
+	\quad \quad 如图~\ref{fig:9_8}~所示，从这个方程中，使用等效回路中的值，我们计算出$V_m$=−70 毫伏。
+	
+	\quad \quad 等式~\ref{eq:9_resting_membrance_potential}~表明$V_m$接近电导较大的离子细胞的值。
+	这个原理可以通过考虑动作电位期间发生的事情来说明。
+	在动作电位的峰值，$ g_\text{K} $和$ g_\text{Cl} $与静息值基本不变，但$ g_\text{Na} $增加了500倍。
+	$ g_\text{Na} $的这种增加是由电压门控~\ce{Na+}通道的开放引起的。
+	在图~\ref{fig:9_8}~中的等效回路中，增加500倍将使$ g_\text{Na} $从 $ 0.5\times 10^{-6} S$变为 $ 250 \times 10^{-6} S $。
+	
+	\quad \quad 如果我们将$ g_\text{Na} $的这个新值替换为等式~\ref{eq:9_resting_membrance_potential}并求解$V_{m'}$，则得到+48 毫伏。
+	在动作电位的峰值处，$V_m$比$E_\text{K}$更接近$ E_\text{Na} $，因为$ g_\text{Na} $现在比$ g_\text{K} $大25倍，比$ g_\text{Cl} $大62.5倍，因此在确定$V_m$时，\ce{Na+}细胞比\ce{K+}和\ce{Cl-}细胞重要得多。
+	
+	\quad \quad 方程~\ref{eq:9_resting_membrance_potential}~类似于\textit{戈德曼方程}，因为每个离子细胞对$V_m$的贡献与该特定离子的膜电导成比例加权。
+	在极限范围内，如果一个离子的电导远大于其他离子的电导，则$V_m$接近该离子的能斯特势值。
+	
+	\quad \quad 如图~\ref{fig:9_9}~所示，通过将所有有助于静息电位的静息通道的电导集中为单个电导$ g_r $，并用单个细胞$ E_r $替换每个电导通道的细胞，可以进一步简化等效回路，其值由等式~\ref{eq:9_resting_membrance_potential}~给出。
+	这里的下标$ r $代表静息通道通路。
+	由于静息通道为离子在膜上的稳定泄漏提供了途径，因此它们有时被称为泄漏通道（第~\ref{chap:chap10}~章）。
+	当我们在后面的章节中考虑通过电压门控和配体门控通道的电流对膜电压的影响时，这种静息途径的巩固将证明是有用的。
+	
+\end{proposition}
+
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.57\linewidth]{chap09/fig_9_7}
+	\caption{静息神经元中被动电流和主动电流的等效回路。
+		由符号 $ g_\text{K} $ 表示的总 \ce{K+} 电导是 $ \gamma_K \times N $（静息膜中开放的 \ce{K+} 通道总数）的乘积。
+		\ce{Na+} 和 \ce{Cl-} 通道的总电导以类似的方式确定。
+		在稳态条件下，被动 \ce{Na+} 和 \ce{K+} 电流由 \ce{Na-}和\ce{K+} 泵驱动的主动 \ce{Na+} 和 \ce{K+} 通量（$I_\text{Na}'$ 和 $I_\text{K}'$）平衡。
+		活性 \ce{Na+} 通量（$I_\text{Na}'$）活性 \ce{K+} 通量 $I_\text{K}'$ 高 50\%，因为 \ce{Na+}-\ce{K+} 泵每向细胞输送 2 个 \ce{K+}，就会输送 3 个 \ce{Na+}。
+		因此，要使细胞保持稳定状态，$I_\text{Na}$ 必须比 $ I_\text{K} $ 大 50\%（箭头大小与电流大小成正比）。
+		没有电流通过 \ce{Cl-} 通道，因为在此示例中 $ V_m $ 处于 $ E_\text{Cl} $，即 \ce{Cl-} 平衡电位。
+	}
+	\label{fig:9_7}
+\end{figure}
+
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.73\linewidth]{chap09/fig_9_8}
+	\caption{用于计算静息膜电位的等效回路。
+		在本例中，假设~\ce{Cl-}~协同转运蛋白将细胞内~\ce{Cl-}~维持在相对较低的值。
+		因此，\ce{Cl-}~平衡电位比静息电位更负。}
+	\label{fig:9_8}
+\end{figure}
+
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.5\linewidth]{chap09/fig_9_9}
+	\caption{\ce{Na+}、\ce{K+}和\ce{Cl-}静息通道可以简化为单个电导和细胞。
+		如图~\ref{fig:9_8}~所示，对于静息膜的等效回路模型，总膜电导（$ g_r $）由\ce{Na+}、\ce{K+}和\ce{Cl-}电导之和计算，静息电位细胞（$ E_r $）的值由方程~\ref{eq:9_resting_membrance_potential}~计算。}
+	\label{fig:9_9}
+\end{figure}
+
+

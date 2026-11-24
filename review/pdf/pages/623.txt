@@ -1,0 +1,103 @@
+578    Part IV / Perception
+Figure 24–12  Object recognition is linked to associative 
+memory. Monkeys learned associations between pairs of 
+visual stimuli while activity was recorded from a neuron in the 
+inferior temporal cortex. (Reproduced, with permission, from 
+Messinger et al. 2001. © 2001 National Academy of Sciences.)
+A. Behavioral performance on a paired-association task is plot­
+ted for each quartile of a single training session (572 trials). 
+The animal was presented with four novel stimuli (A, B, C, D) 
+and was required to learn two paired associations (A–B, C–D). 
+As expected, performance began at chance (50% correct) and 
+gradually climbed as the animal learned the associations.
+B. Mean firing rates of an inferior temporal neuron recorded 
+during the behavioral task described in part A. Each trace 
+represents the firing rate during presentation of one of the four 
+stimuli (A, B, C, or D). The responses to all stimuli were of 
+similar magnitude at the outset. As the paired associations 
+were learned, the neuronal responses to the paired stimuli 
+A and B began to cluster at a different level from responses 
+to the paired stimuli C and D. The neuron’s activity thus corre­
+sponded to the learned associations between the two pairs.
+20
+15
+10
+5
+0
+Neuronal activity (spikes/s)
+0
+572
+D
+C
+A
+B
+Trial number
+Percent correct
+60
+50
+Chance
+40
+30
+1st
+2nd
+3rd
+Quartile
+4th
+A  Animals learn to associate pairs of stimuli
+B  After training neurons respond similarly to paired stimuli
+essential both for the acquisition of associative visual 
+memories and for the functional plasticity of the infe­
+rior temporal cortex. In fact, work by Yasushi Miyashita 
+and colleagues showed that the aforementioned pair-
+association neurons are much more prevalent in per­
+irhinal cortex than in anterior inferior temporal cortex. 
+Thus, although learning changes the stimulus selectiv­
+ity of neurons in both areas, the association between 
+visually associated pairs grows stronger from inferior 
+temporal to perirhinal cortex (Figure 24–2C). The hip­
+pocampus and medial temporal lobe may facilitate the 
+reorganization of local neuronal circuitry in the inferior 
+temporal cortex necessary to store associative visual 
+memories. The reorganization itself may be a form of 
+Hebbian plasticity (Chapter 49) initiated by the tempo­
+ral coincidence of the associated visual stimuli.
+Associative Recall of Visual Memories 
+Depends on Top-Down Activation of the 
+Cortical Neurons That Process Visual Stimuli
+One of the most intriguing features of high-level visual 
+processing is the fact that the detection of an image in 
+one’s visual field and the recall of the same image are 
+subjectively similar. The former depends on the bottom-
+up flow of visual information and is what we tradi­
+tionally regard as vision. The latter, by contrast, is a 
+product of top-down information flow. This distinc­
+tion is anatomically accurate but obscures the fact that 
+under normal conditions afferent and descending sig­
+nals collaborate to yield visual experience.
+The study of associative visual memory has pro­
+vided valuable insights into the cellular mechanisms 
+underlying visual recall. As we have seen, visual asso­
+ciative memories are stored in the visual cortex through 
+changes in the functional connectivity between neu­
+rons that independently represent the associated 
+stimuli. The practical consequence of this change is 
+that a neuron that responded only to stimulus A prior 
+to learning will respond to both A and B after these 
+stimuli have been associated (Figure 24–13). Activa­
+tion of an A-responsive neuron by stimulus B can be 
+viewed as the neuronal correlate of top-down recall of 
+stimulus A.
+Neurons in the inferior temporal cortex exhibit pre­
+cisely this behavior. The activity correlated with cued 
+recall is nearly identical to the bottom-up activation by 
+the stimulus. These neurophysiological findings are 
+supported by a number of brain imaging studies that 
+have identified selective activity in the visual cortex 
+during cued and spontaneous recall of objects.
+Although learned associations between images 
+are likely to be stored through circuit changes in the 
+inferior temporal cortex, activation of these circuits for 
+conscious recall depends on input from the prefrontal 
+cortex. The afferent signal for one of a pair of images 
+might be received by the inferior temporal cortex and 
+relayed to prefrontal cortex, where the information 

@@ -1,0 +1,73 @@
+140    Part II / Cell and Molecular Biology of Cells of the Nervous System
+Figure 7–6  Atlas of fibrillary structures.
+A. Microtubules, the largest-diameter fibers (25 nm), are helical 
+cylinders composed of 13 protofilaments, each 5 nm in width. 
+Each protofilament is made up of a column of alternating α- and 
+β-tubulin subunits; each subunit has a molecular weight of 
+approximately 50,000 Da. Adjacent subunits bind to each other 
+along the longitudinal protofilaments and laterally between 
+subunits of adjacent protofilaments.
+    A tubulin molecule is a heterodimer consisting of one α- and 
+one β-tubulin subunit. 1. View of a microtubule. The arrows indi­
+cate the direction of the right-handed helix. 2. A side view of a 
+microtubule shows the alternating α- and β-subunits.
+B. Neurofilaments are built with fibers that twist around each 
+other to produce coils of increasing thickness. The thinnest 
+units are monomers that form coiled-coil heterodimers. These 
+dimers form a tetrameric complex that becomes the proto­
+filament. Two protofilaments become a protofibril, and three 
+protofibrils are helically twisted to form the 10-nm diameter 
+neurofilament. (Adapted, with permission, from Bershadsky 
+and Vasiliev 1988.)
+C. Microfilaments, the smallest-diameter fibers (approximately 
+7 nm), are composed of two strands of polymerized globular 
+actin (G-actin) monomers arranged in a helix. At least six differ­
+ent (but closely related) actins are found in mammals; each 
+variant is encoded by a separate gene. Microfilaments are 
+polar structures because the globular monomers are 
+asymmetric.
+B  Neuroﬁlament
+C  Microﬁlament
+Monomers
+Coiled-coil
+dimers
+Tetrameric
+complex
+(protoﬁlament)
+Protoﬁlament
+Protoﬁbril
+Filament
+50 nm
+2 nm
+A  Microtubule
+1
+2
+10 nm
+Protoﬁlament
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+1
+2
+3
+5.5 nm
+35.5 nm
+time, approximately half of the total actin in a cell can 
+exist as unpolymerized monomers. The state of actin is 
+controlled by binding proteins, which facilitate assem­
+bly and limit polymer length by capping the rapidly 
+growing end of the filament or by severing it. Other 
+binding proteins crosslink or bundle actin filaments. 
+The dynamic state of microtubules and microfilaments 
+permits a mature neuron to retract old axons and den­
+drites and extend new ones. This structural plasticity 
+is thought to be a major factor in changes of synaptic 
+connections and efficacy and, therefore, cellular mech­
+anisms of long-term memory and learning.

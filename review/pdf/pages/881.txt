@@ -1,0 +1,123 @@
+836    Part V / Movement
+Figure 34–11  Premotor cortex neurons in the monkey 
+choose particular voluntary behaviors based on decisional 
+rules. (Reproduced, with permission, from Wallis and Miller 2003.)
+A. A monkey must make a decision about whether to release 
+a lever or keep holding it based on two prior decisions: a per­
+ceptual choice, whether a test image is the same as or differ­
+ent from a sample image presented earlier, and a behavioral 
+choice, whether the current rule is to release the lever when 
+the test image is the same as the sample (match rule) or when 
+it is different (nonmatch rule). The monkey is informed of the 
+behavioral rule that applies in each trial by a rule cue, such as an 
+auditory tone or juice drops, which is presented for 100 ms at 
+the same time as the onset of the sample image at the start of 
+the trial.
+B. A neuron in the dorsal premotor cortex has a higher discharge 
+rate whenever the nonmatch rule is in effect during the delay 
+between the presentation of the first and second images. The 
+responses to two different sample images (upper and lower 
+plots) were recorded from the same cell, indicating that the rule-
+dependent activity is not altered by changing the images. Nor, 
+as shown by the pairs of curves associated with each rule, does 
+activity depend on the type of rule cue (auditory tone or juice 
+drops). (Tone cue trials: orange and blue curves; juice cue trials: 
+red and black curves). Other dorsal premotor cortex cells (not 
+shown) respond preferentially to the match rule over the non­
+match rule. The differential activity of the neuron up to presenta­
+tion of the test image reflects the rule that will guide the animal’s 
+motor response to the test image, not the physical properties of 
+the visual stimuli or the motor response.
+A  Delayed match-to-sample task
+B  Premotor neurons show rule-dependent activity
++
+Match 
+rule
+Nonmatch
+rule
+Match
+rule 
+Nonmatch
+rule
+Sample image
+Delay 
+Test image 1
+Delay
+Test image 2
+40
+20
+0
+40
+20
+0
+Firing rate (Hz)
+0
+800
+2300
+Response time (ms)
++
++
++
++
++
+Nonmatch 
+(hold)
+Nonmatch 
+(release)
+Nonmatch 
+(release)
+Match 
+(hold)
+ Match
+(release)
+Match
+(release)
+Match
+rule
+Nonmatch
+rule
+Match
+rule
+Nonmatch
+rule
+Rule for 
+release
+Sample image A
+Sample image B
+Delay 
+Rule 
+cue
+Test 
+image 1
+Sample 
+image
+presented; (4) compare f2 to the memory trace of f1; 
+(5) decide whether the frequency of f2 is higher or 
+lower than that of f1; and finally, (6) use that decision 
+to choose the appropriate movement of the other hand. 
+Everything prior to the last step would appear to fall 
+entirely within the domain of sensory discriminative 
+processing.
+While the monkeys performed the task, neurons 
+in the primary (S-I) and secondary (S-II) somatosen­
+sory cortices encoded the frequencies of the stimuli 
+while they were presented. During the interval 
+between f1 and f2, there was no sustained activity in 
+S-I representing the memorized f1 and only a tran­
+sient representation in S-II, which vanished before f2 
+was presented.
+Strikingly, however, the activity of many neurons 
+in the prefrontal cortex, SMC, and PMv scaled with 
+the frequencies of f1 and f2 while they were being 
+delivered. Furthermore, some prefrontal and premo­
+tor neurons showed sustained activity proportional to 
+the frequency of f1 during the delay period between f1 
+and f2. Most remarkably, many neurons in those areas, 
+especially in PMv, encoded the difference in frequency 
+between f2 and f1 independently of their actual fre­
+quencies when f2 was delivered (Figure 34–13). This 
+centrally generated signal is appropriate to mediate 
+the perceptual discrimination that determines which 
+button to push. Neurons that encoded the f2–f1 differ­
+ence were absent in S-I and were far more common in 
+SMC and PMv than in S-II.

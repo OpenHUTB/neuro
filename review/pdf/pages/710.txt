@@ -1,0 +1,100 @@
+Chapter 28 / Auditory Processing by the Central Nervous System    665
+The inferior colliculus is not only a convergence 
+point but also a branch point for ascending or outflow 
+pathways. Neurons of the central nucleus project to the 
+external cortex of the inferior colliculus and also to the 
+thalamus and the nucleus of the brachium of the infe­
+rior colliculus, both of which then project to the supe­
+rior colliculus (or the optic tectum in birds).
+Sound Location Information From the Inferior 
+Colliculus Creates a Spatial Map of Sound in the 
+Superior Colliculus
+The inferior colliculus is not only a convergence point 
+but also a branch point for ascending or outflow path­
+ways. Central nucleus neurons project to the thalamus 
+and also to the external cortex of the inferior colliculus 
+and the nucleus of the brachium of the inferior collicu­
+lus, both of which then project to the superior collicu­
+lus (or the optic tectum in birds).
+The superior colliculus is critical for reflexive 
+orienting movements of the head and eyes to acous­
+tic and visual cues in space. By the time the binaural 
+sound cues and the monaural spectral cues that under­
+lie mammalian sound localization reach the superior 
+colliculus, they have been merged to create a spatial 
+map of sound in which neurons are unambiguously 
+tuned to specific sound directions. This convergence 
+is critical since binaural differences in level and timing 
+alone cannot unambiguously code for a single position 
+in space. The spectral cues that provide information 
+about vertical location must be taken into account, as 
+different locations in the vertical plane can give rise 
+to identical interaural differences in time or intensity. 
+Such unambiguous spatial mapping occurs both in 
+birds and in some mammals (Figure 28–8). In ferrets 
+and guinea pigs, it occurs in the external cortex and 
+the nucleus of the brachium of the inferior colliculus.
+Within the superior colliculus, the auditory map 
+is aligned with maps of visual space and the body 
+surface. Unlike the visual and somatosensory spatial 
+maps, the auditory spatial map does not reflect the 
+peripheral receptor surface; instead, it is computed 
+from a combination of cues that identify the specific 
+position of a sound source in space.
+Auditory, visual, and somatosensory neurons in 
+the superior colliculus all converge on output pathways 
+in the same structure that controls orienting move­
+ments of the eyes, head, and external ears. The motor 
+circuits of the superior colliculus are mapped with 
+respect to motor targets in space and are aligned with 
+the sensory maps. Such sensory-motor correspond­
+ence facilitates the sensory guiding of movements.
+The Inferior Colliculus Transmits Auditory 
+Information to the Cerebral Cortex
+Auditory information ascends from the inferior collic­
+ulus to the medial geniculate body of the thalamus and 
+from there to the auditory cortex. The pathways from 
+the inferior colliculus include a lemniscal or core path­
+way and extralemniscal or belt pathways. Descend­
+ing projections from the auditory cortex to the medial 
+geniculate body are prominent both anatomically and 
+functionally.
+Stimulus Selectivity Progressively Increases Along 
+the Ascending Pathway
+A marked feature of auditory neurons at structures 
+along the ascending pathway is their progressively 
+increased stimulus selectivity. An auditory nerve fiber 
+is primarily selective to one stimulus dimension, the 
+frequency of a pure tone. The stimulus selectivity of 
+neurons in the central auditory system may be mul­
+tidimensional, such as frequency, spectral bandwidth, 
+sound intensity, modulation frequency, and spatial 
+location. In this multidimensional acoustic space, neu­
+rons become more selective at successive auditory 
+areas along the ascending pathway.
+Many neurons in the auditory cortex (especially 
+those in upper cortical layers) are highly selective to 
+acoustic stimuli, such that the preferred (nearly opti­
+mal) stimulus of a neuron occupies only a small region 
+of its receptive field in the multidimensional acoustic 
+space. The region of the preferred stimulus becomes 
+increasingly smaller at structures along the path to the 
+auditory cortex (Figure 28–9A). Pure tones and broad­
+band noises are two extreme cases of a wide range of 
+acoustic stimuli that could preferentially drive audi­
+tory cortex neurons. The majority of neurons in the 
+auditory cortex are preferentially driven by stimuli 
+with greater spectral and temporal complexity than 
+pure tones and broadband noises.
+The increased stimulus selectivity is also accom­
+panied by changes in a neuron’s firing pattern. When 
+neurons are driven by their preferred stimuli, they 
+respond not only with higher firing rates but also with 
+sustained firing throughout the stimulus duration 
+(Figure 28–9B). The receptive field of a cortical neuron 
+contains a “sustained firing region” (corresponding to 
+preferred stimuli) within a larger “onset firing region” 
+(corresponding to nonpreferred stimuli). This explains 
+why it is common for experimenters to observe onset 
+(phasic) responses in auditory cortex when a continu­
+ous sound is played.

@@ -1,0 +1,62 @@
+Chapter 39 / Brain–Machine Interfaces    969
+Figure 39–11  A motor brain–machine interface (BMI) can 
+control the muscles of a paralyzed arm using a continuous 
+decoder and functional electrical stimulation. Neural activity 
+recorded in the motor cortex is decoded into command signals 
+that control the stimulation of deltoid, pectoralis major, biceps, 
+triceps, forearm, and hand muscles. This enables cortical con­
+trol of whole-arm movements and grasping. Muscle stimulation 
+is performed through percutaneous intramuscular fine-wire 
+electrodes. (Adapted, with permission, from Ajiboye et al. 2017. 
+Copyright © 2017 Elsevier Ltd.)
+To illustrate this point, consider the output interface of 
+the brain for controlling arm movements. Thousands 
+of neurons from the motor cortex and other brain areas 
+send signals down the spinal cord and to the arm, where 
+they activate muscles that move the arm. Understand­
+ing how the brain controls arm movement is challeng­
+ing because one can typically record from only a small 
+fraction of the output neurons that send signals down 
+the spinal cord, the relationship between the activity of 
+the output neurons and arm movements is unknown, 
+and the arm has nonlinear dynamics that are difficult 
+to measure. Furthermore, it is usually difficult to deter­
+mine which recorded neurons are output neurons.
+One way to ease this difficulty is to use a BMI. 
+Because of the way a BMI is constructed, only those 
+neurons that are recorded can directly affect the move­
+ment of the cursor or robotic limb. Neurons through­
+out the brain are still involved, but they can influence 
+the cursor movements only indirectly through the 
+recorded neurons. Thus, in contrast to arm and eye 
+movement studies, one can record from the entire set 
+of output neurons in a BMI, and BMI-directed move­
+ments can be causally attributed to specific changes in 
+the activity of the recorded neurons. Furthermore, the 
+mapping between the activity of the recorded neurons 
+and cursor movement is defined by the experimenter, 
+so it is fully known. This mapping can be defined to be 
+simple and can be easily altered by the experimenter 
+during an experiment. In essence, a BMI defines a 
+simplified sensorimotor loop, whose components are 
+more concretely defined and more easily manipulated 
+than for arm or eye movements.
+These advantages of BMIs allow for studies of 
+brain function that are currently difficult to perform 
+using arm or eye movements. For example, one class 
+of studies involves using BMIs to study how the brain 
+learns. The BMI mapping defines which population 
+activity patterns will allow the subject to successfully 
+move the BMI-directed cursor to hit visual targets. By 
+defining the BMI mapping appropriately, the experi­
+menter can challenge the subject’s brain to produce 
+novel neural activity patterns.
+Motor cortex
+Electrode
+Percutaneous
+lead connector
+Electrode array
+Decoding
+algorithm
+External
+stimulator

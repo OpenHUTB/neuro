@@ -1,0 +1,96 @@
+Chapter 11 / Overview of Synaptic Transmission    251
+the production of second messengers, small freely 
+diffusible intracellular metabolites such as cAMP or 
+diacylglycerol. Many of these second messengers acti­
+vate protein kinases, enzymes that phosphorylate differ­
+ent substrate proteins. In many instances, the protein 
+kinases directly phosphorylate ion channels, includ­
+ing gap-junction channels and ionotropic receptors, 
+modulating their opening or closing (Figure 11–9B). 
+The actions of metabotropic receptors are examined in 
+detail in Chapter 14.
+Ionotropic and metabotropic receptors have differ­
+ent functions. The ionotropic receptors produce rela­
+tively fast synaptic actions lasting only milliseconds. 
+These are commonly found at synapses in neural cir­
+cuits that mediate rapid behaviors, such as the stretch 
+receptor reflex. The metabotropic receptors produce 
+slower synaptic actions, lasting hundreds of millisec­
+onds to minutes. These slower actions can modulate a 
+behavior by altering the excitability of neurons and the 
+A  Direct gating
+B  Indirect gating 
+Extracellular
+side
+Transmitter
+Transmitter
+Effector
+function
+Channel
+Receptor
+Pore
+Cytoplasmic
+side
+NH2
+COOH
+Gate
+G protein
+Receptor
+cAMP
+GTP
+Adenylyl
+cyclase
+NH2
+COOH
+Extracellular side
+Cytoplasmic side
+Pore
+Channel
+Gate
+PKA
+Effector
+function
+α
+γ
+α
+δ
+β
+P
+P
+P
+P
+Figure 11–9  Neurotransmitters open postsynaptic ion chan­
+nels either directly or indirectly.
+A. A receptor that directly opens ion channels is an integral part 
+of the macromolecule that also forms the channel. Many such 
+ligand-gated channels are composed of five subunits, each of 
+which is thought to contain four membrane-spanning α-helical 
+regions.
+B. A receptor that indirectly opens an ion channel is a distinct 
+macromolecule separate from the channel it regulates. In one 
+large family of such receptors, the receptors are composed 
+of a single subunit with seven membrane-spanning α-helical 
+regions that bind the ligand within the plane of the mem­
+brane. These receptors activate a guanosine triphosphate 
+(GTP)–binding protein (G protein), which in turn activates a 
+second-messenger cascade that modulates channel activity. In 
+the cascade illustrated here, the G protein stimulates adenylyl 
+cyclase, which converts adenosine triphosphate (ATP) to cyclic 
+adenosine monophosphate (cAMP). The cAMP activates the 
+cAMP-dependent protein kinase (PKA), which phosphorylates 
+the channel (P), leading to a change in opening.
+strength of the synaptic connections in the neural cir­
+cuit that mediates the behavior. Such modulatory syn­
+aptic actions often act as crucial reinforcing pathways 
+in the process of learning.
+Electrical and Chemical Synapses 
+Can Coexist and Interact
+As we now realize, both Henry Dale and John Eccles 
+were correct about the existence of chemical and elec­
+trical synapses, respectively. Furthermore, we now 
+know that both forms of synaptic transmission can coex­
+ist in the same neuron and that electrical and chemical 
+synapses can modify each other’s efficacy. For exam­
+ple, during development, many neurons are initially 
+connected by electrical synapses, whose presence helps 
+in the formation of chemical synapses. As chemical 

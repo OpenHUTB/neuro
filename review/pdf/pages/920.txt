@@ -1,0 +1,107 @@
+Chapter 35 / The Control of Gaze    875
+and prestriate cortex, tend to see and describe only 
+one object at a time in their visual environment. These 
+patients make few saccades, as if they are unable to 
+shift the focus of their attention from the fovea, and 
+can therefore describe only a foveal target. Even after 
+these patients have recovered from most of their defi­
+cits, their saccades are delayed and inaccurate.
+Compared to the neurons in the parietal cortex, 
+neurons in the frontal eye field are more closely associ­
+ated with saccades. Three different types of neurons in 
+the frontal eye field discharge before saccades.
+Visual neurons respond to visual stimuli, and half of 
+these neurons respond more vigorously to stimuli that 
+are the targets of saccades (Figure 35–13A). Activity in 
+these cells is not enhanced when an animal responds to 
+the stimulus without making a saccade to it. Likewise, 
+these cells are not activated before saccades that are 
+made without visual targets; monkeys can be trained 
+to make saccades of a specific direction and amplitude 
+in total darkness.
+Movement-related neurons fire before and during 
+saccades to their movement fields. Unlike the movement-
+related cells in the superior colliculus, which fire before 
+all saccades, movement-related neurons of the frontal 
+eye field fire only before saccades that are relevant to 
+the monkey’s behavior (Figure 35–13B). These neu­
+rons, especially those whose receptive fields lie in the 
+visual periphery, project more strongly to the superior 
+colliculus than do the visual neurons.
+Visuomovement neurons have both visual and 
+movement-related activity and discharge most strongly 
+before visually guided saccades. Electrical stimulation 
+of the frontal eye field evokes saccades to the move­
+ment fields of the stimulated cells. Bilateral stimula­
+tion of the frontal eye field evokes vertical saccades.
+Movement-related neurons in frontal eye field 
+control the superior colliculus through two pathways. 
+They excite the superior colliculus directly and they 
+release it from the inhibitory influence of the substan­
+tia nigra by exciting the caudate nucleus, which in turn 
+inhibits the nigra (Figure 35–9A). The frontal eye field 
+also projects to the pontine and mesencephalic reticu­
+lar formations, although not directly to the burst cells.
+Two other cortical regions besides LIP that have 
+inputs to the frontal eye field are thought to be impor­
+tant in the cognitive aspects of saccades. The sup­
+plementary eye field at the most rostral part of the 
+supplementary motor area contains neurons that 
+encode spatial information other than the direction of 
+the desired eye movement. For example, a neuron in 
+the left supplementary eye field that ordinarily fires 
+before rightward eye movements will fire before a left­
+ward saccade if that saccade is to the right side of the 
+target. The dorsolateral prefrontal cortex has neurons 
+that discharge when a monkey makes a saccade to a 
+remembered target. The activity commences with the 
+appearance of the stimulus and continues throughout 
+the interval during which the monkey must remember 
+the location of the target.
+We can now understand the effects of lesions of 
+these regions on the generation of saccades. Lesions of 
+the superior colliculus in monkeys produce only tran­
+sient damage to the saccade system because the projec­
+tion from the frontal eye field to the brain stem remains 
+intact. Animals can likewise recover from cortical 
+lesions if the superior colliculus is intact. However, 
+when both the frontal eye field and the colliculus are 
+damaged, the ability to make saccades is permanently 
+compromised. The predominant effect of a parietal 
+lesion is an attentional deficit. After recovery, however, 
+the system can function normally because the frontal 
+eye field signals are sufficient to suppress the substan­
+tia nigra and stimulate the colliculus.
+Damage to the frontal eye field alone causes more 
+subtle deficits. Lesions of the frontal eye field in mon­
+keys cause transient contralateral neglect and paresis 
+of contraversive gaze, which recover rapidly. The latter 
+deficit may reflect the loss of frontal eye field control of 
+the substantia nigra; this loss of control means that the 
+constant inhibitory input from the substantia nigra to the 
+colliculus does not get suppressed, and the colliculus is 
+unable to generate any saccades. Eventually the system 
+adapts, and the colliculus responds to the remaining pari­
+etal signal. After recovery, the animals have no trouble 
+producing saccades to targets in the visual field but have 
+great difficulty with memory-guided saccades. Bilateral 
+lesions of both the frontal eye fields and the superior col­
+liculus render monkeys unable to make saccades at all.
+Humans with lesions of the frontal cortex have diffi­
+culty suppressing unwanted saccades to attended stim­
+uli. This is easily shown by asking subjects to make an 
+eye movement away from a stimulus, the “anti-saccades 
+task.” For example, if a stimulus appears on the left, the 
+subject should make a saccade of the same size to the 
+right. To do this, the subject must attend to the stimulus, 
+without turning the eyes toward it, and use its location 
+to calculate the desired saccade to the opposite direc­
+tion. Patients with frontal lesions have great difficulty 
+suppressing the unwanted saccade to the stimulus.
+As we have seen, neurons in the lateral intrapari­
+etal area of monkeys are active when the animal attends 
+to a visual stimulus whether or not the animal makes 
+a saccade to the stimulus. In the absence of frontal eye 
+field signals, this undifferentiated signal is the only one 
+to reach the superior colliculus. In humans, the fail­
+ure to suppress a saccade is therefore to be expected 

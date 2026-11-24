@@ -1,0 +1,53 @@
+Chapter 39 / Brain–Machine Interfaces    973
+Koralek AC, Costa RM, Carmena JM. 2013. Temporally pre­
+cise cell-specific coherence develops in corticostriatal net­
+works during learning. Neuron 79:865–872.
+McFarland DJ, Sarnacki WA, Wolpaw JR. 2010. Electroen­
+cephalographic (EEG) control of three-dimensional move­
+ment. J Neural Eng 7:036007.
+Moritz CT, Perlmutter SI, Fetz EE. 2008. Direct control of par­
+alysed muscles by cortical neurons. Nature 456:639–642.
+Musallam S, Corneil BD, Greger B, Scherberger H, Andersen 
+RA. 2004. Cognitive control signals for neural prosthetics. 
+Science 305:258–262.
+O’Doherty JE, Lebedev MA, Ifft PJ, et al. 2011. Active tactile 
+exploration using a brain-machine-brain interface. Nature 
+479:228–231.
+Pandarinath C, Nuyujukian P, Blabe CH, et al. 2017. High 
+performance communication by people with paralysis 
+using an intracortical brain-computer interface. eLife 
+6:e18554.
+Sadtler PT, Quick KM, Golub MD, et al. 2014. Neural con­
+straints on learning. Nature 512:423–426.
+Santhanam G, Ryu SI, Yu BM, Afshar A, Shenoy KV. 2006. 
+A high-performance brain-computer interface. Nature 
+442:195–198.
+Schalk G, Miller KJ, Anderson NR, et al. 2008. Two-dimensional 
+movement control using electrocorticographic signals in 
+humans. J Neural Eng 5:75–84.
+Serruya MD, Hatsopoulos NG, Paninski L, Fellows MR, 
+Donoghue JP. 2002. Instant neural control of a movement 
+signal. Nature 416:141–142.
+Shenoy KV, Meeker D, Cao S, et al. 2003. Neural prosthetic 
+control signals from plan activity. Neuroreport 14:591–596.
+Stavisky SD, Willett FR, Wilson GH, Murphy BA, Rezaii P, 
+Avansino DT, et al. 2019. Neural ensemble dynamics in 
+dorsal motor cortex during speech in people with paraly­
+sis. eLife;8:e46015.
+Suminski AJ, Tkach DC, Fagg AH, Hatsopoulos NG. 2010. 
+Incorporating feedback from multiple sensory modali­
+ties enhances brain-machine interface control. J Neurosci 
+30:16777–16787.
+Taylor DM, Tillery SIH, Schwartz AB. 2002. Direct cortical con­
+trol of 3d neuroprosthetic devices. Science 296:1829–1832.
+Velliste M, Perel S, Spalding MC, Whitford AS, Schwartz AB. 
+2008. Cortical control of a prosthetic arm for self-feeding. 
+Nature 453:1098–1101.
+Wessberg J, Stambaugh CR, Kralik JD, et al. 2000. Real-time 
+prediction of hand trajectory by ensembles of cortical neu­
+rons in primates. Nature 408:361–365.
+Wodlinger B, Downey JE, Tyler-Kabara EC, Schwartz AB, 
+Boninger ML, Collinger JL. 2015. Ten-dimensional anthro­
+pomorphic arm control in a human brain-machine inter­
+face: difficulties, solutions, and limitations. J Neural Eng 
+12:016011.

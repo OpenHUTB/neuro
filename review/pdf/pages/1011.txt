@@ -1,0 +1,138 @@
+966    Part V / Movement
+Figure 39–8  A communication brain–machine interface (BMI) 
+can control a computer cursor using a continuous decoder 
+based on neural activity during the execution epoch.
+A. Comparison of cursor control by a monkey using its arm, 
+a standard decoder that estimates velocity (BMI with Kalman 
+filter decoding movement velocity [V-KF]), and a feedback 
+intention-trained decoder (BMI with recalibrated feedback 
+intention-trained Kalman filter [ReFIT-KF]). Traces show cursor 
+movements to and from targets alternating in the sequence 
+indicated by the numbers shown. Traces are continuous for the 
+duration of all reaches. (Adapted, with permission, from 
+Gilja et al. 2012.)
+B. Time required to move the cursor between the central 
+location and a peripheral location on successful trials (mean ± 
+standard error of the mean). (Adapted, with permission, from 
+Gilja et al. 2012.)
+C. Pilot clinical trial participant T6 (53-year-old female with amyo­
+trophic later sclerosis [ALS]) using a BMI to type the answer to a 
+question. (Adapted, with permission, from Pandarinath et al. 2017.)
+D. Performance in a typing task for three clinical trial partici­
+pants. Performance can be sustained across days or even years 
+after array implantation. (Adapted, with permission, from 
+Pandarinath et al. 2017.)
+A
+C
+B
+Arm
+V-KF
+ReFIT-KF
+Arm
+5
+1
+5
+7
+4
+2
+6
+8
+3
+1
+7
+6
+8
+4
+2
+3
+V-KF
+ReFIT-KF
+Electrode array
+Neural
+signals
+Continuous
+and discrete
+decoders
+Cursor
+velocity +
+click state
+Monitor
+Q
+K
+C
+G
+V
+J
+DEL
+DEL
+S
+I
+N
+D
+J
+W
+T
+H
+E
+A
+M
+Z
+B
+F
+Y
+P
+U
+O
+R
+L
+X
+How did you encourage your sons to practice music?
+When they started their_
+1
+0
+2
+Time to target (s)
+D
+570
+572
+577
+Days since implant
+Subject T6 (with ALS)
+588
+591
+20
+30
+40
+0
+10
+50
+Correct characters per min
+68
+70
+Days since implant
+Subject T5 (with spinal cord injury)
+20
+30
+40
+0
+10
+50
+539
+548
+Days since implant
+Subject T7 (with ALS)
+20
+30
+40
+0
+10
+50
+5
+1
+4
+7
+2
+8
+3
+6
+5 cm

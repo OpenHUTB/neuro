@@ -1,0 +1,102 @@
+112    Part I / Overall Perspective
+and how they provide insight into human behavior and 
+thought. We then turn to a more conceptual overview 
+of what has been learned from fMRI, using examples 
+from the fields of perception, memory, and decision- 
+making. Finally, we consider the strengths and limi­
+tations of fMRI and discuss what kinds of inferences 
+about brain and behavior it can support.
+Although the focus of this chapter is on imaging 
+and behavior in the healthy brain, fMRI also has the 
+potential to change the way we diagnose and treat 
+psychiatric and neurological disorders. Virtually all 
+such disorders (eg, autism, schizophrenia, depression, 
+eating disorders) involve changes in large-scale circuit 
+dynamics, in addition to the disruption of particular 
+brain regions and cell types. Basic research into how 
+healthy brain circuits mediate mental processes and 
+behavior, combined with the ability to measure activ­
+ity in these same circuits in clinical populations, holds 
+tremendous promise for understanding disease and 
+dysfunctional behavior.
+Functional MRI Experiments Measure 
+Neurovascular Activity
+fMRI experiments enable investigators to track brain 
+function based on changes in local blood oxygen levels 
+that occur in response to neural activity. Like all forms 
+of magnetic resonance imaging (MRI), fMRI requires 
+both highly specialized equipment and sophisticated 
+computer programs. In this section, we first consider 
+the basic principles of how MRI can be used to image 
+brain structure and then explain how fMRI extends 
+this capability to image brain activity.
+At the core of every MRI machine is a powerful 
+magnet. The strength of the magnetic field is quanti­
+fied in Tesla (T) units, and most modern MRI machines 
+are 3T. The use of higher field strengths, such as 7T, 
+offers some advantages, including the possibility of 
+higher-resolution imaging of cortical layers. Such 
+machines are not yet widespread, and layer-specific 
+imaging is in its infancy, so we focus on the capabilities 
+and configuration of 3T machines.
+The outside of an MRI machine looks like a tunnel, 
+known as the “bore” of the magnet. Subjects lie on a 
+bed with their head in a helmet-like head coil, which 
+receives signals from the brain. Visual stimuli are typi­
+cally viewed through a mirror on the head coil angled 
+toward a screen at the back of the bore. Auditory 
+stimuli are presented through headphones. Behavior 
+is typically measured in terms of manual responses 
+with a button box and/or eye movements with an eye 
+tracker. This apparatus constrains which experimental 
+tasks are possible. However, fMRI is flexible in other 
+ways, including that it can be performed and repeated 
+without harm in many different types of subjects, from 
+children to the elderly, whether healthy or suffering 
+from a disorder.
+What does fMRI measure? There are two fun­
+damental concepts that we will discuss in turn, first 
+magnetic resonance and then neurovascular coupling 
+(Figure 6–1).
+fMRI Depends on the Physics 
+of Magnetic Resonance
+In general, MRI exploits the magnetic properties of 
+hydrogen atoms, the dominant source of protons in the 
+body, specifically the way each atom’s proton interacts 
+with a strong magnetic field. A key property of protons 
+is that they intrinsically rotate around an axis. This 
+spin gives protons angular momentum and a magnetic 
+dipole along the axis, their own north and south poles. 
+Under normal circumstances, the directions of these 
+dipoles are random for different protons. When placed 
+in a strong external magnetic field, however, a subset 
+of the protons (how many is proportional to the field 
+strength) align with the direction of this field, which 
+extends from foot to head when lying in an MRI bore.
+An important step toward measuring a signal 
+from protons is to push them out of alignment with 
+this main field. To understand why, it is helpful to 
+think about a familiar object, the gyroscope. If a still 
+gyroscope is tipped out of vertical balance, it will just 
+fall over. However, if you spin the gyroscope before 
+tipping it, inertial forces will prevent it from falling 
+over. The axis around which the gyroscope is spin­
+ning will itself begin to rotate around the vertical axis. 
+This precession occurs because gravity exerts a verti­
+cal torque on the tilted gyroscope, pulling its center of 
+mass down so that it pivots around its bottom point 
+and traces out a circle in the transverse plane (looking 
+from above). Something similar happens to a proton 
+that is tilted with respect to the strong magnetic field: 
+The field applies a torque and the orientation of the 
+rotational axis precesses around the field direction. 
+The speed of precession, or the resonant frequency, is 
+determined by the Larmor equation, according to the 
+field strength and a gyromagnetic ratio specific to each 
+type of atom. In the case of a 3T magnet and hydrogen 
+atoms, this speed is in the radiofrequency (RF) range.
+But how do protons get tipped out of alignment 
+in the first place to enable precession? The answer 
+depends upon the same principle of torque. A second, 
+weaker magnetic field is applied in a perpendicular 
+direction (eg, front to back of the head), introducing 

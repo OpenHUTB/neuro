@@ -1,0 +1,88 @@
+248    Part III / Synaptic Transmission
+firing together. Gap junctions are also important in 
+the mammalian brain, where the synchronous firing 
+of electrically coupled inhibitory interneurons gener­
+ates synchronous 40- to 100-Hz (gamma) oscillations 
+in large populations of cells.
+In addition to providing speed or synchrony in 
+neuronal signaling, electrical synapses also can trans­
+mit metabolic signals between cells. Because of their 
+large-diameter pore, gap-junction channels conduct a 
+variety of inorganic cations and anions, including the 
+second messenger Ca2+, and even conduct moderate-
+sized organic compounds (<1 kDa molecular weight) such 
+as the second messengers inositol 1,4,5-trisphosphate 
+(IP3), cyclic adenosine monophosphate (cAMP), and 
+even small peptides.
+Gap Junctions Have a Role in Glial 
+Function and Disease
+Gap junctions are formed between glial cells as well 
+as between neurons. In glia, the gap junctions medi­
+ate both intercellular and intracellular signaling. In 
+the brain, individual astrocytes are connected to each 
+other through gap junctions forming a glial cell net­
+work. Electrical stimulation of neuronal pathways in 
+brain slices can release neurotransmitters that trigger 
+a rise in intracellular Ca2+ in certain astrocytes. This 
+produces a wave of Ca2+ that propagates from astro­
+cyte to astrocyte at a rate of approximately 1–20  μm/s, 
+about a million-fold slower than the propagation of an 
+action potential (10–100 m/s). Although the precise 
+function of the waves is unknown, their existence 
+suggests that glia may play an active role in intercellular 
+signaling in the brain.
+Gap-junction channels also enhance communi­
+cation within certain glial cells, such as the Schwann 
+cells that produce the myelin sheath of axons in the 
+peripheral nervous system. Successive layers of mye­
+lin formed by a single Schwann cell are connected by 
+gap junctions. These gap junctions may help to hold 
+the layers of myelin together and promote the passage 
+of small metabolites and ions across the many layers 
+of myelin. The importance of the Schwann cell gap-
+junction channels is underscored by certain genetic 
+diseases. For example, the X chromosome–linked form 
+of Charcot-Marie-Tooth disease, a demyelinating dis­
+order, is caused by single mutations that disrupt the 
+function of connexin 32, the gene expressed in Schwann 
+cells. Inherited mutations that prevent the function of a 
+connexin in the cochlea (connexin 26), which normally 
+forms gap-junction channels that are important for 
+fluid secretion in the inner ear, underlie up to half of 
+all instances of congenital deafness.
+Chemical Synapses Can Amplify Signals
+In contrast to electrical synapses, at chemical synapses, 
+there is no structural continuity between presynap­
+tic and postsynaptic neurons. In fact, the separation 
+between the two cells at a chemical synapse, the syn­
+aptic cleft, is usually slightly wider (20–40 nm) than 
+the nonsynaptic intercellular space (20 nm). Chemi­
+cal synaptic transmission depends on a neurotrans­
+mitter, a chemical substance that diffuses across the 
+synaptic cleft and binds to and activates receptors in 
+the membrane of the target cell. At most chemical syn­
+apses, transmitter is released from specialized swell­
+ings of the presynaptic axon—synaptic boutons—that 
+typically contain 100 to 200 synaptic vesicles, each of 
+which is filled with several thousand molecules of 
+neurotransmitter (Figure 11–7).
+The synaptic vesicles are clustered at specialized 
+regions of the synaptic bouton called active zones. Dur­
+ing a presynaptic action potential, voltage-gated Ca2+ 
+channels at the active zone open, allowing Ca2+ to 
+enter the presynaptic terminal. The rise in intracellular 
+Ca2+concentration triggers a biochemical reaction that 
+causes the vesicles to fuse with the presynaptic mem­
+brane and release neurotransmitter into the synaptic 
+cleft, a process termed exocytosis. The transmitter mol­
+ecules then diffuse across the synaptic cleft and bind 
+Figure 11–7  The fine structure of a presynaptic terminal.  
+This electron micrograph shows an axon terminal in the 
+cerebellum. The large dark structures are mitochondria. The 
+many small round bodies are vesicles that contain neurotrans­
+mitter. The fuzzy dark thickenings along the presynaptic mem­
+brane (arrows) are the active zones, specialized areas that are 
+thought to be docking and release sites for synaptic vesicles. 
+The synaptic cleft is the space separating the pre- and post­
+synaptic cell membranes. (Reproduced, with permission, from 
+Heuser and Reese 1977.)
