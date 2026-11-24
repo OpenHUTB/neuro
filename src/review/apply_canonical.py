@@ -184,8 +184,47 @@ def main() -> int:
         print(f"  #{a['n']:02d} {a['alias']} -> {a['canonical']}  ({a['edits']} 处)")
 
     if not args.dry_run:
-        (AUDIT / "canonical_apply.json").write_text(
-            json.dumps(summary, ensure_ascii=False, indent=1), encoding="utf-8")
+        # Merge into the cumulative record instead of overwriting it: a --only run
+        # must not erase the verdicts recorded by earlier runs.
+        store = AUDIT / "canonical_apply.json"
+        merged = {"applied": [], "skipped": [], "changed_files": {}}
+        if store.exists():
+            try:
+                prev = json.loads(store.read_text(encoding="utf-8"))
+                merged["applied"] = {a["n"]: a for a in prev.get("applied", [])}
+                merged["skipped"] = {s["n"]: s for s in prev.get("skipped", [])}
+                merged["changed_files"] = dict(prev.get("changed_files", {}))
+            except (json.JSONDecodeError, KeyError):
+                pass
+        if isinstance(merged["applied"], list):
+            merged["applied"] = {}
+        if isinstance(merged["skipped"], list):
+            merged["skipped"] = {}
+        for a in summary["applied"]:
+            merged["applied"][a["n"]] = a
+        # Recompute the skipped table from the verdict ledger so that a --only run
+        # still documents every decision it did not execute.
+        applied_ns = set(merged["applied"])
+        recomputed: dict[int, dict] = {}
+        for idx, dec in enumerate(decisions, start=1):
+            if idx in applied_ns:
+                continue
+            verdict, reason = VERDICTS.get(idx, ("skip_meta", "no verdict recorded"))
+            if verdict.startswith("apply"):
+                verdict = "skip_absent"
+                reason = reason + "（正文已无该别体，无需改动）"
+            recomputed[idx] = {"n": idx, "en": dec["en"], "verdict": verdict,
+                               "reason": reason}
+        merged["skipped"] = recomputed
+        for f, n in summary["changed_files"].items():
+            merged["changed_files"][f] = merged["changed_files"].get(f, 0) + n
+        out = {
+            "applied": [merged["applied"][k] for k in sorted(merged["applied"])],
+            "skipped": [merged["skipped"][k] for k in sorted(merged["skipped"])],
+            "changed_files": merged["changed_files"],
+        }
+        summary = out
+        store.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
         rows = ["# 全书术语统一执行日志", "",
                 "由 `src/review/apply_canonical.py` 生成。glossary（`chap0/preface.tex`）作为术语权威，"
                 "本脚本不改写它。", "",
