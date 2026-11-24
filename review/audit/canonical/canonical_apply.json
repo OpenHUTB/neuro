@@ -1,490 +1,216 @@
 {
  "applied": [
   {
-   "n": 6,
-   "en": "charles sherrington",
-   "alias": "谢林顿",
-   "canonical": "查尔斯·谢灵顿",
-   "verdict": "apply_first_mention",
-   "edits": 13,
+   "n": 11,
+   "en": "firing rate",
+   "alias": "放电率",
+   "canonical": "激活率",
+   "verdict": "apply",
+   "edits": 124,
    "files": {
     "chap03\\chap03.tex": [
-     499
+     643,
+     644,
+     644,
+     645,
+     648,
+     649,
+     650,
+     651,
+     670
     ],
-    "chap11\\chap11.tex": [
-     83
+    "chap05\\chap05.tex": [
+     366,
+     407,
+     407
     ],
-    "chap13\\chap13.tex": [
-     713
+    "chap10\\chap10.tex": [
+     872,
+     936
     ],
-    "chap15\\chap15.tex": [
-     208
-    ],
-    "chap18\\chap18.tex": [
-     4
-    ],
-    "chap21\\chap21.tex": [
-     368
-    ],
-    "chap25\\chap25.tex": [
-     213
-    ],
-    "chap30\\chap30.tex": [
-     21
-    ],
-    "chap31\\chap31.tex": [
-     20
-    ],
-    "chap32\\chap32.tex": [
-     8
-    ],
-    "chap38\\chap38.tex": [
-     367
-    ],
-    "chap53\\chap53.tex": [
-     62
-    ],
-    "chap57\\chap57.tex": [
-     76
-    ]
-   }
-  },
-  {
-   "n": 7,
-   "en": "conductive component",
-   "alias": "导电成分",
-   "canonical": "传导组件",
-   "verdict": "apply",
-   "edits": 2,
-   "files": {
-    "chap03\\chap03.tex": [
-     512,
-     611
-    ]
-   }
-  },
-  {
-   "n": 8,
-   "en": "connectional specificity",
-   "alias": "突触连接特异性",
-   "canonical": "连接特异性",
-   "verdict": "apply",
-   "edits": 2,
-   "files": {
-    "chap01\\chap01.tex": [
-     51
-    ],
-    "chap48\\chap48.tex": [
-     70
-    ]
-   }
-  },
-  {
-   "n": 15,
-   "en": "glial cell",
-   "alias": "神经胶质细胞",
-   "canonical": "胶质细胞",
-   "verdict": "apply",
-   "edits": 130,
-   "files": {
-    "chap02\\chap02.tex": [
-     6
-    ],
-    "chap03\\chap03.tex": [
-     32,
-     709
-    ],
-    "chap06\\chap06.tex": [
-     720
-    ],
-    "chap07\\chap07.tex": [
-     29,
-     30,
-     30,
-     31,
-     32,
-     35,
-     85,
-     86,
-     86,
-     102,
-     112,
-     308,
-     337,
-     759,
-     760,
-     761,
-     786,
-     794,
-     817,
-     989,
-     1040,
-     1093,
-     1161,
-     1165,
-     1171
-    ],
-    "chap09\\chap09.tex": [
-     148,
-     151,
-     152,
-     174,
-     223,
-     441
-    ],
-    "chap11\\chap11.tex": [
-     337,
-     343
-    ],
-    "chap12\\chap12.tex": [
-     557
-    ],
-    "chap15\\chap15.tex": [
-     504
-    ],
-    "chap16\\chap16.tex": [
-     336,
-     401,
-     410,
-     411,
-     417,
-     869,
-     952
-    ],
-    "chap29\\chap29.tex": [
-     22
-    ],
-    "chap43\\chap43.tex": [
-     363,
-     501,
-     501
-    ],
-    "chap44\\chap44.tex": [
-     674
-    ],
-    "chap45\\chap45.tex": [
-     74,
-     414,
-     454,
-     455,
-     781
-    ],
-    "chap46\\chap46.tex": [
-     5,
-     6,
-     10,
-     33,
-     38,
-     58,
-     77,
-     78,
-     79,
-     90,
-     90,
-     96,
-     98,
-     100,
-     100,
-     101,
-     105,
-     107,
-     152,
-     153,
-     154,
-     154,
-     156,
-     164,
-     188,
-     189,
-     213,
-     234,
-     243,
-     245,
-     247,
-     253,
-     259,
-     260,
-     269,
-     272,
-     280,
-     359,
-     447,
-     447,
-     447,
-     448,
-     448,
-     448,
-     458,
-     459,
-     476,
-     713,
-     810,
-     810,
-     820,
-     830,
-     837
-    ],
-    "chap47\\chap47.tex": [
-     493,
-     494
-    ],
-    "chap48\\chap48.tex": [
-     5,
-     822,
-     825,
-     826,
-     826,
-     870,
-     926
-    ],
-    "chap50\\chap50.tex": [
-     8,
-     60,
-     136,
-     153,
-     159,
-     507,
-     544,
-     546,
-     546,
-     618
-    ],
-    "chap58\\chap58.tex": [
-     723
-    ],
-    "chap64\\chap64.tex": [
-     301
-    ]
-   }
-  },
-  {
-   "n": 22,
-   "en": "node of ranvier",
-   "alias": "朗飞节点",
-   "canonical": "郎飞结",
-   "verdict": "apply",
-   "edits": 1,
-   "files": {
-    "chap57\\chap57.tex": [
-     505
-    ]
-   }
-  },
-  {
-   "n": 25,
-   "en": "primary somatosensory cortex",
-   "alias": "初级躯体感觉皮层",
-   "canonical": "初级体感皮层",
-   "verdict": "apply",
-   "edits": 56,
-   "files": {
-    "chap01\\chap01.tex": [
-     371
-    ],
-    "chap04\\chap04.tex": [
-     522,
-     534
-    ],
-    "chap19\\chap19.tex": [
-     467,
-     468,
-     470,
-     472,
-     579,
-     596,
-     598,
-     604,
-     605,
-     670,
-     671,
-     674,
-     676,
-     684,
-     701,
-     783,
-     787,
-     790,
-     803,
-     818,
-     824,
-     839,
-     868,
-     899,
-     900,
-     908,
-     918,
-     922,
-     927,
-     927,
-     933,
-     939,
-     945,
-     949,
-     969,
-     996,
-     998,
-     1004,
-     1013,
-     1057,
-     1077
-    ],
-    "chap34\\chap34.tex": [
-     159,
-     168,
-     194,
-     287,
-     330,
-     331,
-     775,
-     776,
-     783,
-     1300
-    ],
-    "chap42\\chap42.tex": [
-     683
-    ],
-    "chap53\\chap53.tex": [
-     844
-    ]
-   }
-  },
-  {
-   "n": 27,
-   "en": "somatosensory system",
-   "alias": "体感系统",
-   "canonical": "躯体感觉系统",
-   "verdict": "apply",
-   "edits": 16,
-   "files": {
-    "chap04\\chap04.tex": [
-     97,
-     106,
-     215,
-     581
+    "chap14\\chap14.tex": [
+     582,
+     583
     ],
     "chap17\\chap17.tex": [
-     56
+     296,
+     301,
+     534,
+     538,
+     554,
+     562,
+     628,
+     629
     ],
     "chap18\\chap18.tex": [
-     1,
-     3,
-     4,
-     51,
-     71,
-     253,
-     942
+     430,
+     478,
+     532,
+     622,
+     686,
+     793
     ],
     "chap19\\chap19.tex": [
-     441
+     350,
+     944,
+     950,
+     954,
+     962,
+     964,
+     968
     ],
-    "chap29\\chap29.tex": [
-     551,
-     811
+    "chap21\\chap21.tex": [
+     688,
+     730,
+     735
     ],
-    "chap56\\chap56.tex": [
-     822
-    ]
-   }
-  },
-  {
-   "n": 28,
-   "en": "stretch receptor",
-   "alias": "牵张受体",
-   "canonical": "牵张感受器",
-   "verdict": "apply",
-   "edits": 14,
-   "files": {
-    "chap03\\chap03.tex": [
-     644,
-     665
+    "chap22\\chap22.tex": [
+     371,
+     414,
+     418,
+     446,
+     916,
+     940
     ],
-    "chap04\\chap04.tex": [
-     41,
-     201
+    "chap24\\chap24.tex": [
+     503
     ],
-    "chap11\\chap11.tex": [
-     488
+    "chap26\\chap26.tex": [
+     963,
+     966,
+     984
     ],
-    "chap13\\chap13.tex": [
-     27,
-     35,
-     51,
-     63,
-     119
+    "chap27\\chap27.tex": [
+     94,
+     95,
+     153,
+     183,
+     183,
+     327,
+     328,
+     328
     ],
-    "chap18\\chap18.tex": [
-     546
+    "chap31\\chap31.tex": [
+     192,
+     222,
+     281,
+     282,
+     288,
+     289,
+     292,
+     293,
+     307,
+     310,
+     327,
+     327,
+     329,
+     333,
+     831,
+     832
     ],
     "chap32\\chap32.tex": [
-     713
+     253,
+     384,
+     385,
+     509,
+     509,
+     510,
+     521,
+     523,
+     575,
+     584
+    ],
+    "chap34\\chap34.tex": [
+     364,
+     718,
+     1067,
+     1097,
+     1385
+    ],
+    "chap35\\chap35.tex": [
+     244,
+     364,
+     368
+    ],
+    "chap36\\chap36.tex": [
+     572
+    ],
+    "chap38\\chap38.tex": [
+     303
+    ],
+    "chap39\\chap39.tex": [
+     335,
+     336
     ],
     "chap40\\chap40.tex": [
-     627
+     650,
+     891,
+     892
     ],
     "chap41\\chap41.tex": [
-     517
-    ]
-   }
-  },
-  {
-   "n": 29,
-   "en": "subiculum",
-   "alias": "下托",
-   "canonical": "海马下托",
-   "verdict": "apply_context",
-   "edits": 4,
-   "files": {
-    "chap04\\chap04.tex": [
-     727,
-     747,
-     748
+     1279
+    ],
+    "chap43\\chap43.tex": [
+     164,
+     181
+    ],
+    "chap52\\chap52.tex": [
+     156
     ],
     "chap54\\chap54.tex": [
-     51
+     740,
+     848
+    ],
+    "chap56\\chap56.tex": [
+     75,
+     200,
+     270,
+     288,
+     291,
+     298,
+     373,
+     387,
+     439,
+     454,
+     485,
+     499,
+     508,
+     509,
+     543,
+     627,
+     682,
+     1056,
+     1061
     ]
    }
   }
  ],
  "skipped": [],
  "changed_files": {
-  "chap03\\chap03.tex": 7,
-  "chap11\\chap11.tex": 4,
-  "chap13\\chap13.tex": 6,
-  "chap15\\chap15.tex": 2,
-  "chap18\\chap18.tex": 9,
-  "chap21\\chap21.tex": 1,
-  "chap25\\chap25.tex": 1,
-  "chap30\\chap30.tex": 1,
-  "chap31\\chap31.tex": 1,
-  "chap32\\chap32.tex": 2,
+  "chap03\\chap03.tex": 9,
+  "chap05\\chap05.tex": 3,
+  "chap10\\chap10.tex": 2,
+  "chap14\\chap14.tex": 2,
+  "chap17\\chap17.tex": 8,
+  "chap18\\chap18.tex": 6,
+  "chap19\\chap19.tex": 7,
+  "chap21\\chap21.tex": 3,
+  "chap22\\chap22.tex": 6,
+  "chap24\\chap24.tex": 1,
+  "chap26\\chap26.tex": 3,
+  "chap27\\chap27.tex": 8,
+  "chap31\\chap31.tex": 16,
+  "chap32\\chap32.tex": 10,
+  "chap34\\chap34.tex": 5,
+  "chap35\\chap35.tex": 3,
+  "chap36\\chap36.tex": 1,
   "chap38\\chap38.tex": 1,
-  "chap53\\chap53.tex": 2,
-  "chap57\\chap57.tex": 2,
-  "chap01\\chap01.tex": 2,
-  "chap48\\chap48.tex": 8,
-  "chap02\\chap02.tex": 1,
-  "chap06\\chap06.tex": 1,
-  "chap07\\chap07.tex": 25,
-  "chap09\\chap09.tex": 6,
-  "chap12\\chap12.tex": 1,
-  "chap16\\chap16.tex": 7,
-  "chap29\\chap29.tex": 3,
-  "chap43\\chap43.tex": 3,
-  "chap44\\chap44.tex": 1,
-  "chap45\\chap45.tex": 5,
-  "chap46\\chap46.tex": 53,
-  "chap47\\chap47.tex": 2,
-  "chap50\\chap50.tex": 10,
-  "chap58\\chap58.tex": 1,
-  "chap64\\chap64.tex": 1,
-  "chap04\\chap04.tex": 11,
-  "chap19\\chap19.tex": 42,
-  "chap34\\chap34.tex": 10,
-  "chap42\\chap42.tex": 1,
-  "chap17\\chap17.tex": 1,
-  "chap56\\chap56.tex": 1,
-  "chap40\\chap40.tex": 1,
+  "chap39\\chap39.tex": 2,
+  "chap40\\chap40.tex": 3,
   "chap41\\chap41.tex": 1,
-  "chap54\\chap54.tex": 1
+  "chap43\\chap43.tex": 2,
+  "chap52\\chap52.tex": 1,
+  "chap54\\chap54.tex": 2,
+  "chap56\\chap56.tex": 19
  }
 }
