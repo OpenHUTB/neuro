@@ -1,0 +1,955 @@
+{
+ "schema_version": "1.0",
+ "unit_id": "ch20_all",
+ "agent": "terms",
+ "status": "flagged",
+ "patches": [
+  {
+   "id": "g001",
+   "line_start": 40,
+   "line_end": 40,
+   "original": "小直径的外围末端",
+   "replacement": "小直径的外周末端",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "本章其余各处均作“外周”（如“外周组织”“外周末端”），仅此处用“外围”；peripheral 统一为“外周”。",
+   "confidence": 0.85,
+   "basis": "本章内部体例；style_rules.md 第五节术语统一"
+  },
+  {
+   "id": "g002",
+   "line_start": 112,
+   "line_end": 112,
+   "original": "PTX3",
+   "replacement": "P2X3",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "ATP 门控的离子型嘌呤能受体为 P2X3，PTX3 是无关的蛋白名（正五聚蛋白 3），属符号误写。",
+   "confidence": 0.88,
+   "basis": "离子型嘌呤能受体命名 P2X1–P2X7；本章上下文“由三磷酸腺苷激活”"
+  },
+  {
+   "id": "g003",
+   "line_start": 144,
+   "line_end": 144,
+   "original": "\\textit{非甾体类抗炎药}",
+   "replacement": "\\textit{非甾体抗炎药}",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同章第 154、817、818 行均作“非甾体抗炎药”，仅此处多一“类”字；NSAID 统一为“非甾体抗炎药”。",
+   "confidence": 0.85,
+   "basis": "本章内部一致性；glossary_hits_ch/ch20_all.json 无“类”形式"
+  },
+  {
+   "id": "g004",
+   "line_start": 148,
+   "line_end": 148,
+   "original": "复杂的局部疼痛综合症",
+   "replacement": "复杂性区域疼痛综合症",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "complex regional pain syndrome 的通行译名为“复杂性区域疼痛综合征/综合症”，非“复杂的局部疼痛”。按 CHANGELOG 决策保留“综合症”。",
+   "confidence": 0.72,
+   "basis": "complex regional pain syndrome 标准译名；CHANGELOG“综合征→综合症”"
+  },
+  {
+   "id": "g005",
+   "line_start": 212,
+   "line_end": 212,
+   "original": "聚合为称为",
+   "replacement": "汇聚为称为",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "convergence 在术语表定为“汇聚”，同章第 226、557、558 行亦用“汇聚”，此处“聚合”应统一。",
+   "confidence": 0.82,
+   "basis": "preface.tex:1455 convergence→汇聚"
+  },
+  {
+   "id": "g006",
+   "line_start": 236,
+   "line_end": 236,
+   "original": "椎板 VII 中的神经元",
+   "replacement": "VII 层中的神经元",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "lamina 在脊髓语境指 Rexed 层，术语表作“薄层”，本章正文多作“VII 层”；“椎板”是椎骨结构，易混淆。",
+   "confidence": 0.85,
+   "basis": "preface.tex:3750 lamina→薄层；preface.tex:6109 Rexed's laminae→雷克塞德板层"
+  },
+  {
+   "id": "g007",
+   "line_start": 293,
+   "line_end": 293,
+   "original": "致敏作用由聚集",
+   "replacement": "敏化作用由聚集",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "sensitization 本章主流译法为“敏化”（中枢敏化、外周敏化），此处“致敏”应统一。",
+   "confidence": 0.75,
+   "basis": "本章第 70、382、390 行“中枢敏化”"
+  },
+  {
+   "id": "g008",
+   "line_start": 294,
+   "line_end": 294,
+   "original": "5\\textit{-羟色氨}",
+   "replacement": "5\\textit{-羟色胺}",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "serotonin 规范名为 5-羟色胺；“5-羟色氨”为同音误写，且同章第 613、616 行已用“5-羟色胺”。",
+   "confidence": 0.9,
+   "basis": "本章第 613 行“5-羟色胺能通路”"
+  },
+  {
+   "id": "g009",
+   "line_start": 301,
+   "line_end": 301,
+   "original": "5\\textit{-羟色氨}",
+   "replacement": "5\\textit{-羟色胺}",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "同上，5-羟色胺统一写法。",
+   "confidence": 0.9,
+   "basis": "本章第 613、616 行"
+  },
+  {
+   "id": "g010",
+   "line_start": 305,
+   "line_end": 305,
+   "original": "最活跃的止痛剂之一",
+   "replacement": "最活跃的致痛物质之一",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "缓激肽是致痛/致敏物质，不是止痛剂；原译把 algogenic substance 误作 analgesic，语义相反。",
+   "confidence": 0.75,
+   "basis": "上下文“直接激活 Aδ 和 C 伤害受体并增加前列腺素合成”"
+  },
+  {
+   "id": "g011",
+   "line_start": 313,
+   "line_end": 313,
+   "original": "发热（发热）、发红（红肿）和肿胀（肿块）",
+   "replacement": "发热（热）、发红（红）和肿胀（肿）",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "炎症四联征 calor/rubor/tumor 的括注应为“热、红、肿”；原译括注重复且“肿块”把 tumor（肿胀）误作肿瘤/肿块。",
+   "confidence": 0.62,
+   "basis": "炎症 cardinal signs: calor, rubor, tumor"
+  },
+  {
+   "id": "g012",
+   "line_start": 327,
+   "line_end": 327,
+   "original": "P物质还产生血浆外渗",
+   "replacement": "\\textit{肽物质}还产生血浆外渗",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同图注前后均作“\\textit{肽物质}”，仅此句作“P物质”；按术语表 substance P→P 物质（肽物质），章内统一为“肽物质”。",
+   "confidence": 0.85,
+   "basis": "preface.tex:6870 substance P→P 物质（肽物质）；本行上文"
+  },
+  {
+   "id": "g013",
+   "line_start": 385,
+   "line_end": 385,
+   "original": "背角神经元的致敏还涉及",
+   "replacement": "背角神经元的敏化还涉及",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "与本章“中枢敏化”术语统一。",
+   "confidence": 0.75,
+   "basis": "本章第 382、390 行"
+  },
+  {
+   "id": "g014",
+   "line_start": 395,
+   "line_end": 395,
+   "original": "中枢致敏过程中",
+   "replacement": "中枢敏化过程中",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "central sensitization 全章主要作“中枢敏化”，仅 395、404 行作“中枢致敏”，应统一。",
+   "confidence": 0.82,
+   "basis": "本章第 70、281、382、390 行"
+  },
+  {
+   "id": "g015",
+   "line_start": 396,
+   "line_end": 396,
+   "original": "机械异常性疼痛",
+   "replacement": "机械性异常性疼痛",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "下一行及第 408 行均作“机械性异常性疼痛”，此处缺“性”，体例统一。",
+   "confidence": 0.78,
+   "basis": "本章第 397、408 行"
+  },
+  {
+   "id": "g016",
+   "line_start": 404,
+   "line_end": 404,
+   "original": "多种背角中枢致敏机制",
+   "replacement": "多种背角中枢敏化机制",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "与“中枢敏化”统一。",
+   "confidence": 0.82,
+   "basis": "本章第 70、382、390 行"
+  },
+  {
+   "id": "g017",
+   "line_start": 408,
+   "line_end": 408,
+   "original": "机械超敏响应/异常性疼痛",
+   "replacement": "机械性痛觉过敏/异常性疼痛",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "hyperalgesia 本章统一作“痛觉过敏”，“超敏响应”为随文直译，且与第 821 行术语不一致。",
+   "confidence": 0.68,
+   "basis": "本章第 70、133、821 行“痛觉过敏”"
+  },
+  {
+   "id": "g018",
+   "line_start": 453,
+   "line_end": 453,
+   "original": "包含椎板 VII 和 VIII 中投射神经元",
+   "replacement": "包含 VII 和 VIII 层中投射神经元",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "同第 236 行，lamina 应为“层”而非“椎板”。",
+   "confidence": 0.85,
+   "basis": "preface.tex:3750 lamina→薄层；本章“VII 层”体例"
+  },
+  {
+   "id": "g019",
+   "line_start": 558,
+   "line_end": 558,
+   "original": "汇聚到脊柱投射神经元上",
+   "replacement": "汇聚到脊髓投射神经元上",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "此处指脊髓（spinal）投射神经元，非脊柱（vertebral column）；“脊柱”为解剖部位误译。",
+   "confidence": 0.88,
+   "basis": "本章第 557 行“脊髓背角的许多投射神经元”"
+  },
+  {
+   "id": "g020",
+   "line_start": 563,
+   "line_end": 563,
+   "original": "第一个可能会聚点",
+   "replacement": "第一个可能汇聚点",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "convergence 术语表作“汇聚”，此处“会聚”应统一；第 212、226 行亦见此概念。",
+   "confidence": 0.78,
+   "basis": "preface.tex:1455 convergence→汇聚"
+  },
+  {
+   "id": "g021",
+   "line_start": 572,
+   "line_end": 572,
+   "original": "（Aa）",
+   "replacement": "（A$ \\beta $）",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "图注讨论非伤害性大纤维，应为 Aβ；原文“Aa”系符号误写（Aα 为运动/本体感觉纤维，与图注语境不符）。",
+   "confidence": 0.8,
+   "basis": "本章第 188、393、575 行均作 A$\\beta$ 纤维"
+  },
+  {
+   "id": "g022",
+   "line_start": 580,
+   "line_end": 580,
+   "original": "不同感觉方式的融合概念",
+   "replacement": "不同感觉方式的汇聚概念",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "此处 convergence 指不同感觉传入的汇聚，第 581 行同段亦应作“汇聚”。",
+   "confidence": 0.7,
+   "basis": "preface.tex:1455 convergence→汇聚"
+  },
+  {
+   "id": "g023",
+   "line_start": 581,
+   "line_end": 581,
+   "original": "脊柱或脊柱上部位",
+   "replacement": "脊髓或脊髓上部位",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "supraspinal 指脊髓以上，非“脊柱上”；同段“脊髓上中继中心”已正确。",
+   "confidence": 0.9,
+   "basis": "本章第 564 行“脊髓上中继中心”"
+  },
+  {
+   "id": "g024",
+   "line_start": 581,
+   "line_end": 581,
+   "original": "高阈值和低阈值输入的融合",
+   "replacement": "高阈值和低阈值输入的汇聚",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "与第 580 行统一为“汇聚”，对应 convergence。",
+   "confidence": 0.7,
+   "basis": "preface.tex:1455 convergence→汇聚"
+  },
+  {
+   "id": "g025",
+   "line_start": 586,
+   "line_end": 586,
+   "original": "放置在外围位置",
+   "replacement": "放置在外周位置",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "peripheral 本章统一作“外周”，此句“外围”应改。",
+   "confidence": 0.85,
+   "basis": "本章第 34、316、607 行"
+  },
+  {
+   "id": "g026",
+   "line_start": 604,
+   "line_end": 604,
+   "original": "5\\textit{-羟色氨能神经元}",
+   "replacement": "5\\textit{-羟色胺能神经元}",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "5-羟色胺规范写法，且同章第 613、616 行已用“5-羟色胺”。",
+   "confidence": 0.9,
+   "basis": "本章第 613 行"
+  },
+  {
+   "id": "g027",
+   "line_start": 604,
+   "line_end": 604,
+   "original": "延髓前腹侧神经元",
+   "replacement": "延髓头端腹内侧神经元",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "rostral ventromedial medulla（RVM）规范译名为“延髓头端腹内侧”，非“延髓前腹侧”。",
+   "confidence": 0.75,
+   "basis": "RVM 标准解剖名；本章第 709 行“延髓头端腹侧”"
+  },
+  {
+   "id": "g028",
+   "line_start": 606,
+   "line_end": 606,
+   "original": "刺激延髓前腹侧会抑制",
+   "replacement": "刺激延髓头端腹内侧会抑制",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "与第 604、709 行统一为 RVM 规范译名。",
+   "confidence": 0.75,
+   "basis": "RVM 标准解剖名"
+  },
+  {
+   "id": "g029",
+   "line_start": 617,
+   "line_end": 617,
+   "original": "阿片样肽表达",
+   "replacement": "阿片肽表达",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同章第 628、662、684 行均作“阿片肽”，“阿片样肽”应统一。",
+   "confidence": 0.72,
+   "basis": "本章第 662 行“内源性阿片肽”"
+  },
+  {
+   "id": "g030",
+   "line_start": 644,
+   "line_end": 644,
+   "original": "$ \\kappa $和\\textit{孤啡肽",
+   "replacement": "$ \\kappa $和\\textit{孤儿受体",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "阿片受体的第 4 类为孤儿受体（ORL1），孤啡肽是其内源性配体而非受体；此处把肽名当受体名，概念错误。",
+   "confidence": 0.8,
+   "basis": "表 20-1 第 678 行“孤儿受体”；orphanin FQ/ORL1 命名"
+  },
+  {
+   "id": "g031",
+   "line_start": 688,
+   "line_end": 688,
+   "original": "促肾上腺皮层激素",
+   "replacement": "促肾上腺皮质激素",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "ACTH 规范名为“促肾上腺皮质激素”，“促肾上腺皮层激素”为误写，且同段第 687 行已正确。",
+   "confidence": 0.92,
+   "basis": "本章第 687 行“促肾上腺皮质激素”"
+  },
+  {
+   "id": "g032",
+   "line_start": 697,
+   "line_end": 697,
+   "original": "亮氨酸-脑啡肽（L）",
+   "replacement": "亮氨酸脑啡肽（L）",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "表 20-1 及本章均作“亮氨酸脑啡肽”，此处多连字符，体例不一。",
+   "confidence": 0.8,
+   "basis": "本章表 20-1 第 675 行"
+  },
+  {
+   "id": "g033",
+   "line_start": 699,
+   "line_end": 699,
+   "original": "前炔诺啡前体",
+   "replacement": "前强啡肽前体",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "prodynorphin 术语表作“前强啡肽”，“前炔诺啡”既非该词译名也非本章用词，属明显误译/误字。",
+   "confidence": 0.92,
+   "basis": "preface.tex:5745 prodynorphin→前强啡肽；本章第 676 行"
+  },
+  {
+   "id": "g034",
+   "line_start": 700,
+   "line_end": 700,
+   "original": "也称为伤害肽",
+   "replacement": "也称为痛敏肽",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "nociceptin/orphanin FQ 的别名为“痛敏肽”，不是“伤害肽”（与“伤害感受”混淆）。",
+   "confidence": 0.72,
+   "basis": "glossary Orphanin FQ→孤啡肽；nociceptin 别名痛敏肽"
+  },
+  {
+   "id": "g035",
+   "line_start": 709,
+   "line_end": 709,
+   "original": "延髓头端腹侧",
+   "replacement": "延髓头端腹内侧",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "RVM 规范译名含“内侧”，与第 604、606 行统一。",
+   "confidence": 0.78,
+   "basis": "RVM 标准解剖名"
+  },
+  {
+   "id": "g036",
+   "line_start": 741,
+   "line_end": 741,
+   "original": "5-羟色氨能",
+   "replacement": "5-羟色胺能",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "同章第 613、616 行作“5-羟色胺能”，此处“氨”为同音误写。",
+   "confidence": 0.9,
+   "basis": "本章第 613 行"
+  },
+  {
+   "id": "g037",
+   "line_start": 751,
+   "line_end": 751,
+   "original": "阿片类药物（阿片类药物和阿片类肽）",
+   "replacement": "阿片类药物（阿片生物碱和阿片肽）",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "括注以“阿片类药物”解释自身，语义循环；原文区分 opiate drugs（阿片生物碱）与 opioid peptides（阿片肽）。",
+   "confidence": 0.66,
+   "basis": "opiates vs opioid peptides 定义；本章第 630 行"
+  },
+  {
+   "id": "g038",
+   "line_start": 762,
+   "line_end": 762,
+   "original": "吗啡的脊柱给药",
+   "replacement": "吗啡的脊髓给药",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "此处指鞘内/脊髓给药（spinal administration），非脊柱；本章“脊髓给药”见第 760 行。",
+   "confidence": 0.9,
+   "basis": "本章第 760、763 行“脊髓给药”“鞘内注射”"
+  },
+  {
+   "id": "g039",
+   "line_start": 782,
+   "line_end": 782,
+   "original": "抵消了阿片剂的作用",
+   "replacement": "抵消了阿片类药物的作用",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "本章统一用“阿片类药物”，“阿片剂”不规范且仅 782、851 行出现。",
+   "confidence": 0.82,
+   "basis": "本章第 630、718、751 行"
+  },
+  {
+   "id": "g040",
+   "line_start": 851,
+   "line_end": 851,
+   "original": "更高剂量的阿片剂",
+   "replacement": "更高剂量的阿片类药物",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同上，统一为“阿片类药物”。",
+   "confidence": 0.82,
+   "basis": "本章第 630、718、751 行"
+  }
+ ],
+ "inventory": [
+  {
+   "kind": "concept",
+   "zh": "疼痛",
+   "en": "pain",
+   "source": "pdf",
+   "line_start": 3
+  },
+  {
+   "kind": "concept",
+   "zh": "伤害感受器",
+   "en": "nociceptor",
+   "source": "pdf",
+   "line_start": 35
+  },
+  {
+   "kind": "concept",
+   "zh": "温度性伤害感受器",
+   "en": "thermal nociceptor",
+   "source": "pdf",
+   "line_start": 39
+  },
+  {
+   "kind": "concept",
+   "zh": "机械性伤害感受器",
+   "en": "mechanical nociceptor",
+   "source": "pdf",
+   "line_start": 41
+  },
+  {
+   "kind": "concept",
+   "zh": "多觉型伤害性感受器",
+   "en": "polymodal nociceptor",
+   "source": "pdf",
+   "line_start": 43
+  },
+  {
+   "kind": "concept",
+   "zh": "寂静性伤害性感受器",
+   "en": "silent nociceptor",
+   "source": "pdf",
+   "line_start": 67
+  },
+  {
+   "kind": "abbrev",
+   "zh": "瞬时受体电位",
+   "en": "transient receptor potential (TRP)",
+   "source": "glossary",
+   "line_start": 76
+  },
+  {
+   "kind": "concept",
+   "zh": "瞬时受体电位香草醛受体1",
+   "en": "TRPV1",
+   "source": "glossary",
+   "line_start": 77
+  },
+  {
+   "kind": "concept",
+   "zh": "瞬时受体电位M8",
+   "en": "TRPM8",
+   "source": "pdf",
+   "line_start": 83
+  },
+  {
+   "kind": "concept",
+   "zh": "瞬时受体电位锚定蛋白1",
+   "en": "TRPA1",
+   "source": "pdf",
+   "line_start": 84
+  },
+  {
+   "kind": "abbrev",
+   "zh": "降钙素基因相关肽",
+   "en": "calcitonin gene-related peptide (CGRP)",
+   "source": "glossary",
+   "line_start": 244
+  },
+  {
+   "kind": "concept",
+   "zh": "P物质（肽物质）",
+   "en": "substance P",
+   "source": "glossary",
+   "line_start": 244
+  },
+  {
+   "kind": "abbrev",
+   "zh": "γ-氨基丁酸",
+   "en": "γ-aminobutyric acid (GABA)",
+   "source": "glossary",
+   "line_start": 157
+  },
+  {
+   "kind": "abbrev",
+   "zh": "动作电位",
+   "en": "action potential (AP)",
+   "source": "glossary",
+   "line_start": 40
+  },
+  {
+   "kind": "symbol",
+   "zh": "Aδ 纤维",
+   "en": "A delta fiber",
+   "source": "pdf",
+   "line_start": 40
+  },
+  {
+   "kind": "symbol",
+   "zh": "Aβ 纤维",
+   "en": "A beta fiber",
+   "source": "pdf",
+   "line_start": 188
+  },
+  {
+   "kind": "symbol",
+   "zh": "C 纤维",
+   "en": "C fiber",
+   "source": "pdf",
+   "line_start": 40
+  },
+  {
+   "kind": "concept",
+   "zh": "背角",
+   "en": "dorsal horn",
+   "source": "pdf",
+   "line_start": 178
+  },
+  {
+   "kind": "concept",
+   "zh": "薄层",
+   "en": "lamina",
+   "source": "glossary",
+   "line_start": 179
+  },
+  {
+   "kind": "concept",
+   "zh": "宽动态范围神经元",
+   "en": "wide-dynamic-range neuron",
+   "source": "inferred",
+   "line_start": 200
+  },
+  {
+   "kind": "concept",
+   "zh": "中枢敏化",
+   "en": "central sensitization",
+   "source": "pdf",
+   "line_start": 70
+  },
+  {
+   "kind": "concept",
+   "zh": "痛觉过敏",
+   "en": "hyperalgesia",
+   "source": "pdf",
+   "line_start": 70
+  },
+  {
+   "kind": "concept",
+   "zh": "异常性疼痛",
+   "en": "allodynia",
+   "source": "inferred",
+   "line_start": 133
+  },
+  {
+   "kind": "concept",
+   "zh": "神经源性炎症",
+   "en": "neurogenic inflammation",
+   "source": "inferred",
+   "line_start": 316
+  },
+  {
+   "kind": "abbrev",
+   "zh": "神经生长因子",
+   "en": "nerve growth factor (NGF)",
+   "source": "glossary",
+   "line_start": 340
+  },
+  {
+   "kind": "abbrev",
+   "zh": "脑源性神经营养因子",
+   "en": "brain-derived neurotrophic factor (BDNF)",
+   "source": "inferred",
+   "line_start": 340
+  },
+  {
+   "kind": "abbrev",
+   "zh": "环氧化酶",
+   "en": "cyclooxygenase (COX)",
+   "source": "glossary",
+   "line_start": 307
+  },
+  {
+   "kind": "concept",
+   "zh": "前列腺素",
+   "en": "prostaglandin",
+   "source": "glossary",
+   "line_start": 307
+  },
+  {
+   "kind": "concept",
+   "zh": "脊髓丘脑束",
+   "en": "spinothalamic tract",
+   "source": "inferred",
+   "line_start": 418
+  },
+  {
+   "kind": "concept",
+   "zh": "臂旁核",
+   "en": "parabrachial nucleus",
+   "source": "inferred",
+   "line_start": 460
+  },
+  {
+   "kind": "abbrev",
+   "zh": "中脑导水管周围灰质",
+   "en": "periaqueductal gray matter (PAG)",
+   "source": "glossary",
+   "line_start": 595
+  },
+  {
+   "kind": "concept",
+   "zh": "中缝大核",
+   "en": "nucleus raphe magnus",
+   "source": "glossary",
+   "line_start": 604
+  },
+  {
+   "kind": "abbrev",
+   "zh": "延髓头端腹内侧",
+   "en": "rostral ventromedial medulla (RVM)",
+   "source": "inferred",
+   "line_start": 604
+  },
+  {
+   "kind": "concept",
+   "zh": "蓝斑",
+   "en": "locus coeruleus",
+   "source": "inferred",
+   "line_start": 614
+  },
+  {
+   "kind": "concept",
+   "zh": "阿片肽",
+   "en": "opioid peptide",
+   "source": "inferred",
+   "line_start": 662
+  },
+  {
+   "kind": "symbol",
+   "zh": "μ/δ/κ 阿片受体",
+   "en": "mu/delta/kappa opioid receptor",
+   "source": "inferred",
+   "line_start": 644
+  },
+  {
+   "kind": "concept",
+   "zh": "耐受性与依赖",
+   "en": "tolerance and dependence",
+   "source": "inferred",
+   "line_start": 778
+  },
+  {
+   "kind": "style",
+   "zh": "每句一行",
+   "en": "one sentence per line",
+   "source": "inferred",
+   "line_start": 3
+  },
+  {
+   "kind": "style",
+   "zh": "专有名词用斜体",
+   "en": "italicized proper nouns",
+   "source": "inferred",
+   "line_start": 511
+  },
+  {
+   "kind": "style",
+   "zh": "缩写首次出现给中文全称",
+   "en": "Chinese full term at first use of an abbreviation",
+   "source": "inferred",
+   "line_start": 76
+  }
+ ],
+ "conflicts": [
+  {
+   "en": "nociceptor",
+   "variants": [
+    "伤害受体",
+    "伤害性受体",
+    "伤害感受器",
+    "伤害性感受器"
+   ],
+   "proposed_canonical": "伤害感受器",
+   "basis": "preface.tex:4183 mechanical nociceptor→机械性伤害感受器；5588 polymodal→多觉型伤害性感受器；6569 silent→寂静性伤害性感受器；7165 thermal→温度性伤害性感受器。“受体”专指 receptor，nociceptor 是感受器。"
+  },
+  {
+   "en": "polymodal nociceptor",
+   "variants": [
+    "多模态伤害受体",
+    "多觉伤害性受体",
+    "多觉型伤害性感受器"
+   ],
+   "proposed_canonical": "多觉型伤害性感受器",
+   "basis": "preface.tex:5588"
+  },
+  {
+   "en": "lamina",
+   "variants": [
+    "薄层",
+    "层",
+    "椎板"
+   ],
+   "proposed_canonical": "薄层",
+   "basis": "preface.tex:3750 lamina→薄层；preface.tex:6109 Rexed's laminae→雷克塞德板层。“椎板”指椎骨板，非脊髓灰质层。"
+  },
+  {
+   "en": "convergence",
+   "variants": [
+    "汇聚",
+    "聚合",
+    "会聚",
+    "融合"
+   ],
+   "proposed_canonical": "汇聚",
+   "basis": "preface.tex:1455 convergence→汇聚；本章图 20-4  caption 亦用“汇聚”。"
+  },
+  {
+   "en": "sensitization",
+   "variants": [
+    "敏化",
+    "致敏"
+   ],
+   "proposed_canonical": "敏化",
+   "basis": "本章“中枢敏化”“外周敏化”为主流（第 70、281、382、390、395 行），仅 293、385、404 行作“致敏”。"
+  },
+  {
+   "en": "supraspinal",
+   "variants": [
+    "脊髓上",
+    "脊柱上"
+   ],
+   "proposed_canonical": "脊髓上",
+   "basis": "supraspinal 指脊髓以上水平；第 564 行已作“脊髓上中继中心”。"
+  },
+  {
+   "en": "serotonin / 5-HT",
+   "variants": [
+    "5-羟色胺",
+    "5-羟色氨"
+   ],
+   "proposed_canonical": "5-羟色胺",
+   "basis": "规范药理学名；本章 613、616 行已用“5-羟色胺”。"
+  },
+  {
+   "en": "hyperalgesia",
+   "variants": [
+    "痛觉过敏",
+    "疼痛超敏响应",
+    "机械超敏响应"
+   ],
+   "proposed_canonical": "痛觉过敏",
+   "basis": "本章主用“痛觉过敏”（第 70、133、138、286、821 行）；term 表亦无“超敏响应”。"
+  },
+  {
+   "en": "opioid drug",
+   "variants": [
+    "阿片类药物",
+    "阿片剂"
+   ],
+   "proposed_canonical": "阿片类药物",
+   "basis": "本章 630、718、751、778 行均作“阿片类药物”；“阿片剂”不规范。"
+  },
+  {
+   "en": "opioid peptide",
+   "variants": [
+    "阿片肽",
+    "阿片样肽",
+    "阿片类肽"
+   ],
+   "proposed_canonical": "阿片肽",
+   "basis": "本章 628、662、684、708 行均作“阿片肽”。"
+  },
+  {
+   "en": "peripheral",
+   "variants": [
+    "外周",
+    "外围"
+   ],
+   "proposed_canonical": "外周",
+   "basis": "本章绝大多数作“外周”；“外围”仅 40、586 行。"
+  },
+  {
+   "en": "NSAID",
+   "variants": [
+    "非甾体抗炎药",
+    "非甾体类抗炎药"
+   ],
+   "proposed_canonical": "非甾体抗炎药",
+   "basis": "本章 154、817、818 行；英文 nonsteroidal anti-inflammatory drug 无“类”。"
+  },
+  {
+   "en": "anterior cingulate cortex (ACC)",
+   "variants": [
+    "前扣带皮层",
+    "前扣带回",
+    "前扣带回皮层"
+   ],
+   "proposed_canonical": "前扣带皮层",
+   "basis": "preface.tex:482 anterior cingulate cortex→前扣带皮层；本章 448、501、520、545 行混用。"
+  },
+  {
+   "en": "vasodilation",
+   "variants": [
+    "血管扩张",
+    "血管舒张"
+   ],
+   "proposed_canonical": "血管扩张",
+   "basis": "vasodilation 指血管口径扩大；本章 317、327、808 行作“扩张”，315、334、335 行作“舒张”。"
+  },
+  {
+   "en": "orphanin FQ / nociceptin",
+   "variants": [
+    "孤啡肽",
+    "伤害肽",
+    "痛敏肽"
+   ],
+   "proposed_canonical": "孤啡肽（痛敏肽）",
+   "basis": "glossary Orphanin FQ→孤啡肽；nociceptin 别名“痛敏肽”，“伤害肽”系误译。"
+  },
+  {
+   "en": "substance P",
+   "variants": [
+    "肽物质",
+    "P物质"
+   ],
+   "proposed_canonical": "P 物质（肽物质）",
+   "basis": "preface.tex:6870 substance P→P 物质（肽物质）；两种写法均登记，但同一图注内应统一。"
+  },
+  {
+   "en": "rostral ventromedial medulla (RVM)",
+   "variants": [
+    "延髓前腹侧",
+    "延髓头端腹侧",
+    "延髓头端腹内侧"
+   ],
+   "proposed_canonical": "延髓头端腹内侧",
+   "basis": "RVM 标准解剖名；本章 604、606、709 行三种写法混用。"
+  },
+  {
+   "en": "complex regional pain syndrome (CRPS)",
+   "variants": [
+    "复杂的局部疼痛综合症",
+    "复杂性区域疼痛综合症"
+   ],
+   "proposed_canonical": "复杂性区域疼痛综合症",
+   "basis": "CRPS 通行译名；CHANGELOG 规定“综合征→综合症”。"
+  },
+  {
+   "en": "neurotrophin",
+   "variants": [
+    "神经营养因子",
+    "神经营养素"
+   ],
+   "proposed_canonical": "神经营养因子",
+   "basis": "preface.tex:4698 neurotrophins→神经营养因子；本章 339、350 行作“神经营养素”，建议统一（本次未改动，因 preface 亦用“神经营养素前体”）。"
+  }
+ ],
+ "notes": "本章 nociceptor 系统性误译为“伤害受体”（约 60 处），与术语表“伤害感受器”冲突；因单条 patch 只能覆盖一行、总数限制 40 条，未做全章替换，建议单列专项批量处理。其余 patch 集中于概念反转、符号误写、解剖部位误译与同章高频异形词。"
+}

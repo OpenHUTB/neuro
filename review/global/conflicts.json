@@ -1264,5 +1264,1013 @@
     "basis": "英文原文 depression；本章内部用法"
    }
   ]
+ },
+ {
+  "unit_id": "ch16_all",
+  "line_start": 84,
+  "candidates": [
+   {
+    "original": "和5\\textit{-羟色氨}作为递质",
+    "replacement": "和5\\textit{-羟色胺}作为递质",
+    "agent": "grammar",
+    "basis": "药理学通用名称"
+   },
+   {
+    "original": "5\\textit{-羟色氨}",
+    "replacement": "5\\textit{-羟色胺}",
+    "agent": "terms",
+    "basis": "化学命名通例；本章 L297、L878 已用“5-羟色胺”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch16_all",
+  "line_start": 173,
+  "candidates": [
+   {
+    "original": "\\text{l-巴胺}",
+    "replacement": "\\text{l-多巴}",
+    "agent": "grammar",
+    "basis": "上下文与化学式"
+   },
+   {
+    "original": "l-巴胺",
+    "replacement": "l-多巴",
+    "agent": "terms",
+    "basis": "同段 L169、L178 均作“l-多巴”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch16_all",
+  "line_start": 297,
+  "candidates": [
+   {
+    "original": "5-羟色胺（5\\textit{-羟基色氨酸}）及其衍生的必需氨基酸色氨酸",
+    "replacement": "5-羟色胺（5-HT）及其前体必需氨基酸色氨酸",
+    "agent": "grammar",
+    "basis": "生物化学通行译法"
+   },
+   {
+    "original": "5-羟色胺（5\\textit{-羟基色氨酸}）",
+    "replacement": "血清素（5\\textit{-羟色胺}）",
+    "agent": "terms",
+    "basis": "英文 PDF 摘录及药理学通例；5-HTP 与 5-HT 为不同物质"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch16_all",
+  "line_start": 662,
+  "candidates": [
+   {
+    "original": "包括\\textit{肽物质}和脑啡肽",
+    "replacement": "包括\\textit{P 物质}和脑啡肽",
+    "agent": "grammar",
+    "basis": "神经科学通行译法"
+   },
+   {
+    "original": "\\textit{肽物质}",
+    "replacement": "\\textit{P物质}",
+    "agent": "terms",
+    "basis": "神经肽命名通例；英文 PDF 表 16-3 substance P"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch16_all",
+  "line_start": 902,
+  "candidates": [
+   {
+    "original": "（同步输运）",
+    "replacement": "（同向转运）",
+    "agent": "grammar",
+    "basis": "上下文一致"
+   },
+   {
+    "original": "同步输运",
+    "replacement": "同向转运",
+    "agent": "terms",
+    "basis": "本章 L870“同向转运机制”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch16_all",
+  "line_start": 929,
+  "candidates": [
+   {
+    "original": "往往在突触前部位沿轴突静脉曲张",
+    "replacement": "往往位于沿轴突分布的曲张体处",
+    "agent": "grammar",
+    "basis": "style_rules.md 第2类"
+   },
+   {
+    "original": "轴突静脉曲张",
+    "replacement": "轴突曲张体",
+    "agent": "terms",
+    "basis": "神经解剖学通行译法"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch16_all",
+  "line_start": 946,
+  "candidates": [
+   {
+    "original": "终止递质动作的精确机制是突触传输中的一个关键步骤",
+    "replacement": "终止递质作用的精确机制是突触传递中的一个关键步骤",
+    "agent": "grammar",
+    "basis": "上下文一致"
+   },
+   {
+    "original": "突触传输",
+    "replacement": "突触传递",
+    "agent": "terms",
+    "basis": "本章通篇“突触传递”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch17_all",
+  "line_start": 302,
+  "candidates": [
+   {
+    "original": "神经测量功能",
+    "replacement": "神经测量函数",
+    "agent": "grammar",
+    "basis": "心理物理学通行译法"
+   },
+   {
+    "original": "神经测量功能将神经辨别力",
+    "replacement": "神经测量函数将神经辨别力",
+    "agent": "terms",
+    "basis": "上下文; 学科通行译法"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch17_all",
+  "line_start": 308,
+  "candidates": [
+   {
+    "original": "1 表示特异性",
+    "replacement": "1 减特异性",
+    "agent": "grammar",
+    "basis": "信号检测理论定义"
+   },
+   {
+    "original": "（1 表示特异性，或",
+    "replacement": "（1 减去特异性，或",
+    "agent": "terms",
+    "basis": "上下文; 信号检测理论定义"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch17_all",
+  "line_start": 831,
+  "candidates": [
+   {
+    "original": "它才会触发，触发是为了响应特定的刺激模式而不是其他模式",
+    "replacement": "它才会放电，放电是为了响应特定的刺激模式而不是其他模式",
+    "agent": "grammar",
+    "basis": "神经生理通行译法"
+   },
+   {
+    "original": "它才会触发，触发是为了响应特定的刺激模式",
+    "replacement": "它才会放电，放电是为了响应特定的刺激模式",
+    "agent": "terms",
+    "basis": "本章内部; 学科通行译法"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch17_all",
+  "line_start": 866,
+  "candidates": [
+   {
+    "original": "（也称为显性记忆）",
+    "replacement": "（也称为外显记忆）",
+    "agent": "grammar",
+    "basis": "记忆心理学通行译名"
+   },
+   {
+    "original": "也称为显性记忆",
+    "replacement": "也称为陈述性记忆",
+    "agent": "terms",
+    "basis": "学科通行译法; 上下文"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch17_all",
+  "line_start": 867,
+  "candidates": [
+   {
+    "original": "（也称为隐性记忆）",
+    "replacement": "（也称为内隐记忆）",
+    "agent": "grammar",
+    "basis": "记忆心理学通行译名"
+   },
+   {
+    "original": "也称为隐性记忆",
+    "replacement": "也称为内隐记忆",
+    "agent": "terms",
+    "basis": "学科通行译法; 上下文"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch18_all",
+  "line_start": 26,
+  "candidates": [
+   {
+    "original": "中间受体主要是通过血气和酸碱值等指标监测器官功能的化学受体",
+    "replacement": "内感受器主要是通过血气和酸碱值等指标监测器官功能的化学受体",
+    "agent": "grammar",
+    "basis": "上下文（第 24–26 行内感受定义）"
+   },
+   {
+    "original": "中间受体主要是",
+    "replacement": "内感受器主要是",
+    "agent": "terms",
+    "basis": "PDF: Interoceptors are primarily chemoreceptors..."
+   }
+  ]
+ },
+ {
+  "unit_id": "ch18_all",
+  "line_start": 410,
+  "candidates": [
+   {
+    "original": "整个触控圆顶的共聚焦",
+    "replacement": "整个触摸圆顶的共聚焦",
+    "agent": "grammar",
+    "basis": "同章术语前后对照（第 397、407 行）"
+   },
+   {
+    "original": "触控圆顶",
+    "replacement": "触摸圆顶",
+    "agent": "terms",
+    "basis": "本章内部一致性"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch18_all",
+  "line_start": 533,
+  "candidates": [
+   {
+    "original": "因此，纺锤体传入纤维",
+    "replacement": "因此，肌梭传入纤维",
+    "agent": "grammar",
+    "basis": "神经生理学通行译法"
+   },
+   {
+    "original": "纺锤体传入纤维",
+    "replacement": "肌梭传入纤维",
+    "agent": "terms",
+    "basis": "glossary: muscle spindle → 肌梭；本章第 532 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch18_all",
+  "line_start": 834,
+  "candidates": [
+   {
+    "original": "三叉神经、面部神经、舌咽神经",
+    "replacement": "三叉神经、面神经、舌咽神经",
+    "agent": "grammar",
+    "basis": "同章第 836 行与解剖学命名"
+   },
+   {
+    "original": "面部神经",
+    "replacement": "面神经",
+    "agent": "terms",
+    "basis": "本章第 836 行；解剖学通译"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch18_all",
+  "line_start": 855,
+  "candidates": [
+   {
+    "original": "的\\textit{视分支}（I）、\\textit{上颌分支}（II）和下\\textit{下颌分支}（III）分支支配",
+    "replacement": "的\\textit{眼分支}（I）、\\textit{上颌分支}（II）和\\textit{下颌分支}（III）支配",
+    "agent": "grammar",
+    "basis": "三叉神经解剖命名"
+   },
+   {
+    "original": "\\textit{视分支}",
+    "replacement": "\\textit{眼分支}",
+    "agent": "terms",
+    "basis": "三叉神经三大分支：眼支、上颌支、下颌支"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch18_all",
+  "line_start": 893,
+  "candidates": [
+   {
+    "original": "释放\\textit{肽物质}或",
+    "replacement": "释放\\textit{P物质}或",
+    "agent": "grammar",
+    "basis": "神经科学通行译名"
+   },
+   {
+    "original": "\\textit{肽物质}",
+    "replacement": "\\textit{P物质}",
+    "agent": "terms",
+    "basis": "通行译名 substance P=P物质"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch18_all",
+  "line_start": 901,
+  "candidates": [
+   {
+    "original": "这些局部脊柱网络",
+    "replacement": "这些局部脊髓网络",
+    "agent": "grammar",
+    "basis": "解剖学用词"
+   },
+   {
+    "original": "局部脊柱网络",
+    "replacement": "局部脊髓网络",
+    "agent": "terms",
+    "basis": "英文 local spinal networks；上下文为背角回路"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch18_all",
+  "line_start": 906,
+  "candidates": [
+   {
+    "original": "皮节之间的脊柱内回路补充",
+    "replacement": "皮节之间的脊髓内回路补充",
+    "agent": "grammar",
+    "basis": "上下文（脊髓回路）"
+   },
+   {
+    "original": "脊柱内回路",
+    "replacement": "脊髓内回路",
+    "agent": "terms",
+    "basis": "英文 intraspinal；上下文为脊髓内协调回路"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch18_all",
+  "line_start": 950,
+  "candidates": [
+   {
+    "original": "由肌内纺锤体受体发出信号",
+    "replacement": "由肌梭受体发出信号",
+    "agent": "grammar",
+    "basis": "同章第 527、533 行"
+   },
+   {
+    "original": "肌内纺锤体受体",
+    "replacement": "肌内肌梭受体",
+    "agent": "terms",
+    "basis": "glossary: muscle spindle → 肌梭"
+   },
+   {
+    "original": "高尔基肌腱器官",
+    "replacement": "高尔基腱器官",
+    "agent": "terms",
+    "basis": "本章第 304、922 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch19_all",
+  "line_start": 74,
+  "candidates": [
+   {
+    "original": "中央背角的内部神经元",
+    "replacement": "中央背角的中间神经元",
+    "agent": "grammar",
+    "basis": "本节第695行作“中间神经元”"
+   },
+   {
+    "original": "位于中央背角的内部神经元，这些内部神经元从皮肤",
+    "replacement": "位于内侧背角的中间神经元，这些中间神经元从皮肤",
+    "agent": "terms",
+    "basis": "pdf 摘录第 154–155 行 medial dorsal horn / interneurons"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch19_all",
+  "line_start": 566,
+  "candidates": [
+   {
+    "original": "主要体感皮层投射通路",
+    "replacement": "初级体感皮层投射通路",
+    "agent": "grammar",
+    "basis": "全章作“初级体感皮层”"
+   },
+   {
+    "original": "主要体感皮层",
+    "replacement": "初级体感皮层",
+    "agent": "terms",
+    "basis": "preface.tex:5549 primary somatosensory cortex = 初级体感皮层"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch19_all",
+  "line_start": 586,
+  "candidates": [
+   {
+    "original": "顶叶海马后回的",
+    "replacement": "顶叶中央后回的",
+    "agent": "grammar",
+    "basis": "本章第597行作“中央后回”"
+   },
+   {
+    "original": "顶叶海马后回",
+    "replacement": "顶叶中央后回",
+    "agent": "terms",
+    "basis": "本章 597、604 行\"中央后回\"；pdf 章节结构"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch19_all",
+  "line_start": 630,
+  "candidates": [
+   {
+    "original": "神经原迁移路径",
+    "replacement": "神经元迁移路径",
+    "agent": "grammar",
+    "basis": "常用术语用字"
+   },
+   {
+    "original": "神经原迁移",
+    "replacement": "神经元迁移",
+    "agent": "terms",
+    "basis": "本章通篇\"神经元\""
+   }
+  ]
+ },
+ {
+  "unit_id": "ch19_all",
+  "line_start": 728,
+  "candidates": [
+   {
+    "original": "4 个在\\textit{次级体感皮层}中",
+    "replacement": "4 个在\\textit{次级躯体感觉皮层}中",
+    "agent": "grammar",
+    "basis": "本章第897行"
+   },
+   {
+    "original": "\\textit{次级体感皮层}",
+    "replacement": "\\textit{次级躯体感觉皮层}",
+    "agent": "terms",
+    "basis": "glossary_hits ch19_all: secondary somatosensory cortex = 次级躯体感觉皮层"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch19_all",
+  "line_start": 782,
+  "candidates": [
+   {
+    "original": "拓扑模式中的振颤",
+    "replacement": "拓扑模式中的触须",
+    "agent": "grammar",
+    "basis": "图注上下文与本章“触须”"
+   },
+   {
+    "original": "代表了拓扑模式中的振颤",
+    "replacement": "以拓扑模式表征触须",
+    "agent": "terms",
+    "basis": "本章 754、760 行\"触须\"；桶状皮层定义"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch19_all",
+  "line_start": 783,
+  "candidates": [
+   {
+    "original": "筒状皮层是啮齿类动物",
+    "replacement": "桶状皮层是啮齿类动物",
+    "agent": "grammar",
+    "basis": "本章第782、746行"
+   },
+   {
+    "original": "筒状皮层是",
+    "replacement": "桶状皮层是",
+    "agent": "terms",
+    "basis": "preface.tex:707 Barrel cortex = 桶状皮层"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch19_all",
+  "line_start": 892,
+  "candidates": [
+   {
+    "original": "生成后突触神经元的",
+    "replacement": "生成突触后神经元的",
+    "agent": "grammar",
+    "basis": "神经科学通行译法"
+   },
+   {
+    "original": "生成后突触神经元",
+    "replacement": "生成突触后神经元",
+    "agent": "terms",
+    "basis": "本章 841 行\"突触后细胞\""
+   }
+  ]
+ },
+ {
+  "unit_id": "ch19_all",
+  "line_start": 900,
+  "candidates": [
+   {
+    "original": "因为外围的受体是",
+    "replacement": "因为外周的受体是",
+    "agent": "grammar",
+    "basis": "本章第810行"
+   },
+   {
+    "original": "外围的受体",
+    "replacement": "外周的受体",
+    "agent": "terms",
+    "basis": "本章 810、903 行\"外周\""
+   }
+  ]
+ },
+ {
+  "unit_id": "ch20_all",
+  "line_start": 112,
+  "candidates": [
+   {
+    "original": "离子型嘌呤能受体 PTX3",
+    "replacement": "离子型嘌呤能受体 P2X3",
+    "agent": "grammar",
+    "basis": "嘌呤能受体命名 P2X3；style_rules.md 一.8"
+   },
+   {
+    "original": "PTX3",
+    "replacement": "P2X3",
+    "agent": "terms",
+    "basis": "离子型嘌呤能受体命名 P2X1–P2X7；本章上下文“由三磷酸腺苷激活”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch20_all",
+  "line_start": 212,
+  "candidates": [
+   {
+    "original": "躯体和内脏伤害性输入对单个薄层 V 神经元的聚合",
+    "replacement": "躯体和内脏伤害性输入对单个薄层 V 神经元的汇聚",
+    "agent": "grammar",
+    "basis": "style_rules.md 一.8；本章 225 行“汇聚”"
+   },
+   {
+    "original": "聚合为称为",
+    "replacement": "汇聚为称为",
+    "agent": "terms",
+    "basis": "preface.tex:1455 convergence→汇聚"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch20_all",
+  "line_start": 236,
+  "candidates": [
+   {
+    "original": "椎板 VII 中的神经元通常对身体任一侧的刺激作出响应",
+    "replacement": "薄层 VII 中的神经元通常对身体任一侧的刺激作出响应",
+    "agent": "grammar",
+    "basis": "style_rules.md 一.8；本章 203、205 行“薄层”"
+   },
+   {
+    "original": "椎板 VII 中的神经元",
+    "replacement": "VII 层中的神经元",
+    "agent": "terms",
+    "basis": "preface.tex:3750 lamina→薄层；preface.tex:6109 Rexed's laminae→雷克塞德板层"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch20_all",
+  "line_start": 305,
+  "candidates": [
+   {
+    "original": "缓激肽是最活跃的止痛剂之一",
+    "replacement": "缓激肽是最活跃的致痛物质之一",
+    "agent": "grammar",
+    "basis": "药理学常识 bradykinin 为 algogenic agent；style_rules.md 一.8"
+   },
+   {
+    "original": "最活跃的止痛剂之一",
+    "replacement": "最活跃的致痛物质之一",
+    "agent": "terms",
+    "basis": "上下文“直接激活 Aδ 和 C 伤害受体并增加前列腺素合成”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch20_all",
+  "line_start": 313,
+  "candidates": [
+   {
+    "original": "包括发热（发热）、发红（红肿）和肿胀（肿块）",
+    "replacement": "包括发热、发红和肿胀",
+    "agent": "grammar",
+    "basis": "炎症四联征 calor/rubor/tumor；style_rules.md 一.3、一.7"
+   },
+   {
+    "original": "发热（发热）、发红（红肿）和肿胀（肿块）",
+    "replacement": "发热（热）、发红（红）和肿胀（肿）",
+    "agent": "terms",
+    "basis": "炎症 cardinal signs: calor, rubor, tumor"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch20_all",
+  "line_start": 395,
+  "candidates": [
+   {
+    "original": "最近的研究还表明神经损伤诱导的小胶质细胞激活以及随之而来的中枢致敏过程中$\\gamma$-氨基丁酸能抑制的减少。",
+    "replacement": "最近的研究还表明，神经损伤诱导的小胶质细胞激活以及随之而来的中枢致敏过程伴随着$\\gamma$-氨基丁酸能抑制的减少。",
+    "agent": "grammar",
+    "basis": "style_rules.md 一.2"
+   },
+   {
+    "original": "中枢致敏过程中",
+    "replacement": "中枢敏化过程中",
+    "agent": "terms",
+    "basis": "本章第 70、281、382、390 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch20_all",
+  "line_start": 453,
+  "candidates": [
+   {
+    "original": "脊髓网状束包含椎板 VII 和 VIII 中投射神经元的轴突。",
+    "replacement": "脊髓网状束包含薄层 VII 和 VIII 中投射神经元的轴突。",
+    "agent": "grammar",
+    "basis": "style_rules.md 一.8；本章 203、205、236 行"
+   },
+   {
+    "original": "包含椎板 VII 和 VIII 中投射神经元",
+    "replacement": "包含 VII 和 VIII 层中投射神经元",
+    "agent": "terms",
+    "basis": "preface.tex:3750 lamina→薄层；本章“VII 层”体例"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch20_all",
+  "line_start": 558,
+  "candidates": [
+   {
+    "original": "将感觉输入汇聚到脊柱投射神经元上调节疼痛处理的概念",
+    "replacement": "将感觉输入汇聚到脊髓投射神经元上调节疼痛处理的概念",
+    "agent": "grammar",
+    "basis": "style_rules.md 一.1；解剖学 spine vs spinal cord"
+   },
+   {
+    "original": "汇聚到脊柱投射神经元上",
+    "replacement": "汇聚到脊髓投射神经元上",
+    "agent": "terms",
+    "basis": "本章第 557 行“脊髓背角的许多投射神经元”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch20_all",
+  "line_start": 572,
+  "candidates": [
+   {
+    "original": "非伤害性（Aa）感觉神经元",
+    "replacement": "非伤害性（A$\\beta$）感觉神经元",
+    "agent": "grammar",
+    "basis": "style_rules.md 一.1；本章其余处作 A$ \\beta $"
+   },
+   {
+    "original": "（Aa）",
+    "replacement": "（A$ \\beta $）",
+    "agent": "terms",
+    "basis": "本章第 188、393、575 行均作 A$\\beta$ 纤维"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch20_all",
+  "line_start": 581,
+  "candidates": [
+   {
+    "original": "脊柱或脊柱上部位的高阈值和低阈值输入的融合",
+    "replacement": "脊髓或脊髓上部位的高阈值和低阈值输入的汇聚",
+    "agent": "grammar",
+    "basis": "style_rules.md 一.1；本章 557 行“脊髓上”"
+   },
+   {
+    "original": "脊柱或脊柱上部位",
+    "replacement": "脊髓或脊髓上部位",
+    "agent": "terms",
+    "basis": "本章第 564 行“脊髓上中继中心”"
+   },
+   {
+    "original": "高阈值和低阈值输入的融合",
+    "replacement": "高阈值和低阈值输入的汇聚",
+    "agent": "terms",
+    "basis": "preface.tex:1455 convergence→汇聚"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch20_all",
+  "line_start": 586,
+  "candidates": [
+   {
+    "original": "放置在外围位置的刺激电极",
+    "replacement": "放置在外周位置的刺激电极",
+    "agent": "grammar",
+    "basis": "style_rules.md 一.1、一.8"
+   },
+   {
+    "original": "放置在外围位置",
+    "replacement": "放置在外周位置",
+    "agent": "terms",
+    "basis": "本章第 34、316、607 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch20_all",
+  "line_start": 699,
+  "candidates": [
+   {
+    "original": "前炔诺啡前体可以产生强啡肽（D）",
+    "replacement": "前强啡肽前体可以产生强啡肽（D）",
+    "agent": "grammar",
+    "basis": "style_rules.md 一.1；本章 676 行“前强啡肽”"
+   },
+   {
+    "original": "前炔诺啡前体",
+    "replacement": "前强啡肽前体",
+    "agent": "terms",
+    "basis": "preface.tex:5745 prodynorphin→前强啡肽；本章第 676 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch20_all",
+  "line_start": 741,
+  "candidates": [
+   {
+    "original": "\\textit{5-羟色氨能}神经元",
+    "replacement": "\\textit{5-羟色胺能}神经元",
+    "agent": "grammar",
+    "basis": "style_rules.md 一.1；本章 613 行"
+   },
+   {
+    "original": "5-羟色氨能",
+    "replacement": "5-羟色胺能",
+    "agent": "terms",
+    "basis": "本章第 613 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch20_all",
+  "line_start": 762,
+  "candidates": [
+   {
+    "original": "吗啡的脊柱给药现在常用于治疗术后疼痛",
+    "replacement": "吗啡的脊髓给药现在常用于治疗术后疼痛",
+    "agent": "grammar",
+    "basis": "style_rules.md 一.1；本章 761、763 行"
+   },
+   {
+    "original": "吗啡的脊柱给药",
+    "replacement": "吗啡的脊髓给药",
+    "agent": "terms",
+    "basis": "本章第 760、763 行“脊髓给药”“鞘内注射”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch21_all",
+  "line_start": 48,
+  "candidates": [
+   {
+    "original": "\\textit{马克斯$\\cdot$韦特海默}，\\textit{库尔特$\\cdot$考夫卡}详细发展和\\textit{沃尔夫冈$\\cdot$苛勒}（他创立了格式塔心理学学院）。",
+    "replacement": "\\textit{马克斯$\\cdot$韦特海默}、\\textit{库尔特$\\cdot$考夫卡}和\\textit{沃尔夫冈$\\cdot$苛勒}（后者创立了格式塔心理学派）详细发展。",
+    "agent": "grammar",
+    "basis": "并列成分标点规范；gestalt psychology 学派通称。"
+   },
+   {
+    "original": "格式塔心理学学院",
+    "replacement": "格式塔心理学派",
+    "agent": "terms",
+    "basis": "pdf: chap21_en_excerpt.txt L93"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch21_all",
+  "line_start": 182,
+  "candidates": [
+   {
+    "original": "距状沟（5）上岸的病变会导致下象限的部分缺陷，而下岸（6）的病变会导致上象限的部分缺陷",
+    "replacement": "距状沟上唇（5）的病变会导致下象限的部分缺陷，而下唇（6）的病变会导致上象限的部分缺陷",
+    "agent": "grammar",
+    "basis": "神经解剖学：距状沟上唇/下唇（upper/lower lip of calcarine sulcus）。"
+   },
+   {
+    "original": "（5）上岸的病变",
+    "replacement": "（5）上唇的病变",
+    "agent": "terms",
+    "basis": "inferred"
+   },
+   {
+    "original": "下岸（6）的病变",
+    "replacement": "下唇（6）的病变",
+    "agent": "terms",
+    "basis": "inferred"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch21_all",
+  "line_start": 224,
+  "candidates": [
+   {
+    "original": "而\\textit{粒状}神经元投射到上皮层的“斑块”",
+    "replacement": "而\\textit{粒状}神经元投射到浅层的“斑块”",
+    "agent": "grammar",
+    "basis": "皮层分层语境中 superficial layers 译“浅层”。"
+   },
+   {
+    "original": "投射到上皮层的",
+    "replacement": "投射到浅层的",
+    "agent": "terms",
+    "basis": "inferred"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch21_all",
+  "line_start": 257,
+  "candidates": [
+   {
+    "original": "保留来自视网膜的输入空间排列称为视网膜局部，视野的神经图被描述为视网膜局部或具有视网膜局部参考系。",
+    "replacement": "保留来自视网膜的输入空间排列称为视网膜拓扑，视野的神经图被描述为视网膜拓扑或具有视网膜拓扑参考系。",
+    "agent": "grammar",
+    "basis": "retinotopic 通行译法为“视网膜拓扑的”。"
+   },
+   {
+    "original": "称为视网膜局部，",
+    "replacement": "称为视网膜拓扑，",
+    "agent": "terms",
+    "basis": "inferred"
+   },
+   {
+    "original": "被描述为视网膜局部或具有视网膜局部参考系",
+    "replacement": "被描述为视网膜拓扑或具有视网膜拓扑参考系",
+    "agent": "terms",
+    "basis": "inferred"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch21_all",
+  "line_start": 267,
+  "candidates": [
+   {
+    "original": "\\textit{垂直经线}",
+    "replacement": "\\textit{垂直子午线}",
+    "agent": "grammar",
+    "basis": "vertical meridian 在本章已译“垂直子午线”。"
+   },
+   {
+    "original": "垂直经线",
+    "replacement": "垂直子午线",
+    "agent": "terms",
+    "basis": "本章 L266"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch21_all",
+  "line_start": 302,
+  "candidates": [
+   {
+    "original": "这些边界在枕骨极汇聚",
+    "replacement": "这些边界在枕极汇聚",
+    "agent": "terms",
+    "basis": "inferred"
+   },
+   {
+    "original": "这些视网膜专题区域",
+    "replacement": "这些视网膜拓扑区域",
+    "agent": "grammar",
+    "basis": "retinotopic areas 应译“视网膜拓扑区域”。"
+   },
+   {
+    "original": "视网膜专题区域",
+    "replacement": "视网膜拓扑区域",
+    "agent": "terms",
+    "basis": "inferred"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch21_all",
+  "line_start": 305,
+  "candidates": [
+   {
+    "original": "外侧枕骨复合体（LO2，pLOC）",
+    "replacement": "外侧枕叶复合体（LO2，pLOC）",
+    "agent": "grammar",
+    "basis": "lateral occipital cortex 译“外侧枕叶皮层”。"
+   },
+   {
+    "original": "\\textit{纹外体区域}",
+    "replacement": "\\textit{纹状体外身体区}",
+    "agent": "grammar",
+    "basis": "extrastriate body area (EBA) 通译“纹状体外身体区”。"
+   },
+   {
+    "original": "外侧枕骨复合体",
+    "replacement": "外侧枕叶复合体",
+    "agent": "terms",
+    "basis": "inferred"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch21_all",
+  "line_start": 348,
+  "candidates": [
+   {
+    "original": "因此视觉主题组织成为描绘区域边界的可靠基础",
+    "replacement": "因此视网膜拓扑组织不再成为描绘区域边界的可靠基础",
+    "agent": "grammar",
+    "basis": "上下句因果关系：映射不精确→不能作为可靠依据。"
+   },
+   {
+    "original": "因此视觉主题组织成为",
+    "replacement": "因此视觉拓扑组织成为",
+    "agent": "terms",
+    "basis": "本章 L780"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch21_all",
+  "line_start": 410,
+  "candidates": [
+   {
+    "original": "环绕声有相反的响应。",
+    "replacement": "周围区域具有相反的响应。",
+    "agent": "grammar",
+    "basis": "surround 在感受野语境中指“周边/周围区域”。"
+   },
+   {
+    "original": "环绕声有相反的响应",
+    "replacement": "环绕区有相反的响应",
+    "agent": "terms",
+    "basis": "inferred"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch21_all",
+  "line_start": 724,
+  "candidates": [
+   {
+    "original": "合奏中的每个成员都可以参与由不同目标激活的不同合奏。",
+    "replacement": "集合中的每个成员都可以参与由不同目标激活的不同集合。",
+    "agent": "grammar",
+    "basis": "neuronal ensemble 通译“神经元集合”。"
+   },
+   {
+    "original": "合奏中的每个成员都可以参与由不同目标激活的不同合奏",
+    "replacement": "集合中的每个成员都可以参与由不同目标激活的不同集合",
+    "agent": "terms",
+    "basis": "本章 L734"
+   }
+  ]
  }
 ]

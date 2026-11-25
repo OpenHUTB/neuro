@@ -1,17 +1,14 @@
-{"unit_id": "ch11_all", "reason": "protected", "line_start": 8, "original": "这些神经元是从加利福尼亚海螺中分离出来的"}
-{"unit_id": "ch11_all", "reason": "protected", "line_start": 8, "original": "加利福尼亚海螺"}
-{"unit_id": "ch11_all", "reason": "protected", "line_start": 473, "original": "\\textit{蛋白激酶}A"}
-{"unit_id": "ch12_all", "reason": "protected", "line_start": 413, "original": "终板电位通常足够大以打开足够数量的电压门控 \\ce{Na+} 通道以超过动作电位的阈值"}
-{"unit_id": "ch12_all", "reason": "protected", "line_start": 478, "original": "这种变化打开了 \\ce{K+} 和 \\ce{Na+} 沿其电化学梯度向下流动的孔隙，使 \\ce{K+} 和~\\ce{Na+}顺着其电化学梯度流动。"}
-{"unit_id": "ch13_all", "reason": "protected", "line_start": 592, "original": "内向（负）电流在膜电位与反转电位相反（对应于 \\ce{Cl-} 的流出）处流动，而向外（正）电流在膜电位与反转电位正相关（对应于 \\ce{Cl-} 的流入）处流动"}
-{"unit_id": "ch13_all", "reason": "protected", "line_start": 877, "original": "单个体动作电位"}
-{"unit_id": "ch13_all", "reason": "protected", "line_start": 801, "original": "神经肽$\\gamma$"}
-{"unit_id": "ch14_all", "reason": "protected", "line_start": 132, "original": "催化结构域磷酸化丝氨酸或苏氨酸残基上的蛋白质。"}
-{"unit_id": "ch14_all", "reason": "protected", "line_start": 460, "original": "B. 在突触后末梢"}
-{"unit_id": "ch14_all", "reason": "protected", "line_start": 645, "original": "突触动作被延长"}
-{"unit_id": "ch14_all", "reason": "protected", "line_start": 717, "original": "表示当前增加"}
-{"unit_id": "ch14_all", "reason": "protected", "line_start": 717, "original": "表示当前减少"}
-{"unit_id": "ch14_all", "reason": "protected", "line_start": 277, "original": "\\textit{磷酸肌醇3-激酶}"}
-{"unit_id": "ch14_all", "reason": "protected", "line_start": 352, "original": "称为\\textit{大麻素}（花生四烯基乙醇酰胺）"}
-{"unit_id": "ch15_all", "reason": "protected", "line_start": 673, "original": "（右侧的痕迹）"}
-{"unit_id": "ch15_all", "reason": "protected", "line_start": 1075, "original": "称为突触前促进"}
+{"unit_id": "ch17_all", "reason": "protected", "line_start": 541, "original": "与其刺激的物理强度之间的关系"}
+{"unit_id": "ch17_all", "reason": "protected", "line_start": 541, "original": "感觉神经元放电频率"}
+{"unit_id": "ch18_all", "reason": "protected", "line_start": 129, "original": "脊髓背角版板 III 至 V 层中地中央突起"}
+{"unit_id": "ch19_all", "reason": "protected", "line_start": 686, "original": "特别是 I 层。\\cite{felleman1991distributed}。"}
+{"unit_id": "ch19_all", "reason": "protected", "line_start": 794, "original": "与面部振动的空间排列"}
+{"unit_id": "ch19_all", "reason": "protected", "line_start": 886, "original": "不区分尺骨与桡骨"}
+{"unit_id": "ch19_all", "reason": "protected", "line_start": 794, "original": "皮层中管状体的拓扑排列与面部振动的空间排列"}
+{"unit_id": "ch20_all", "reason": "protected", "line_start": 268, "original": "致密核心囊泡还储\\textit{降钙素基因相关肽}"}
+{"unit_id": "ch20_all", "reason": "protected", "line_start": 353, "original": "并且它从脊髓中的感觉末梢释放"}
+{"unit_id": "ch20_all", "reason": "protected", "line_start": 448, "original": "这些神经元依次靶向边缘前脑区域（包括岛叶和前扣带皮层），它们处理疼痛体验的情绪特征。"}
+{"unit_id": "ch20_all", "reason": "protected", "line_start": 617, "original": "阿片样肽表达"}
+{"unit_id": "ch21_all", "reason": "protected", "line_start": 183, "original": "由于中央凹的表现范围和半球垂直子午线的重复表现"}
+{"unit_id": "ch21_all", "reason": "protected", "line_start": 249, "original": "丘投射到\\textit{脑桥旁正中网状结构}"}
+{"unit_id": "ch21_all", "reason": "protected", "line_start": 183, "original": "中央凹的表现范围和半球垂直子午线的重复表现"}

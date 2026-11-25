@@ -1,0 +1,14 @@
+{
+ "timestamp": "2026-11-25T16:18:12",
+ "part": "P04",
+ "dry_run": false,
+ "batch": "ch-b4",
+ "stats": {
+  "patches_proposed": 533,
+  "conflicts": 47,
+  "units_applied": 5,
+  "patches_applied": 377,
+  "missing_result": 16
+ },
+ "inventory_items": 186
+}
