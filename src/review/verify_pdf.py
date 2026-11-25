@@ -69,7 +69,7 @@ def main() -> int:
         t = doc[i].get_text()
         if "fig:61_7" in t or "??" in t:
             hits.append(i + 1)
-        if "抗抑郁药在5-羟色氨能" in t:
+        if "图 61.6.3" in t:
             samples.append(i + 1)
     print(f"'??' / raw-label pages : {hits if hits else 'none'}")
     print(f"fig 61_7 caption page  : {samples[:3] if samples else 'NOT FOUND'}")
