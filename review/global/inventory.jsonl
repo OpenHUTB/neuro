@@ -4633,3 +4633,236 @@
 {"unit_id": "ch21_all", "kind": "concept", "zh": "祖母细胞", "en": "grandmother cell", "source": "inferred", "line_start": 719}
 {"unit_id": "ch21_all", "kind": "concept", "zh": "激活率", "en": "firing rate", "source": "glossary", "line_start": 630}
 {"unit_id": "ch21_all", "kind": "style", "zh": "计量单位与数字（微米、度、百分比）", "en": "units and numerals", "source": "inferred", "line_start": 499}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "光转导", "en": "phototransduction", "source": "pdf", "line_start": 42}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "光受体", "en": "photoreceptor", "source": "pdf", "line_start": 21}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "视杆细胞", "en": "rod cell", "source": "glossary", "line_start": 138}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "视锥细胞", "en": "cone cell", "source": "glossary", "line_start": 138}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "外段", "en": "outer segment", "source": "inferred", "line_start": 120}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "内段", "en": "inner segment", "source": "inferred", "line_start": 121}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "视紫红质", "en": "rhodopsin (R)", "source": "glossary", "line_start": 210}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "视黄醛", "en": "retinal", "source": "glossary", "line_start": 212}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "变视紫红质 II", "en": "metarhodopsin II", "source": "inferred", "line_start": 236}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "转导蛋白", "en": "transducin (T)", "source": "glossary", "line_start": 190}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "磷酸二酯酶", "en": "phosphodiesterase (PDE)", "source": "glossary", "line_start": 188}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "鸟苷酸环化酶", "en": "guanylate cyclase (GC)", "source": "glossary", "line_start": 188}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "环磷酸鸟苷", "en": "cyclic GMP (cGMP)", "source": "inferred", "line_start": 171}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "三磷酸鸟苷", "en": "guanosine triphosphate (GTP)", "source": "inferred", "line_start": 188}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "二磷酸鸟苷", "en": "guanosine diphosphate (GDP)", "source": "glossary", "line_start": 287}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "抑制蛋白", "en": "arrestin", "source": "glossary", "line_start": 309}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "恢复素", "en": "recoverin", "source": "inferred", "line_start": 325}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "钙调蛋白", "en": "calmodulin (CaM)", "source": "glossary", "line_start": 327}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "感受野", "en": "receptive field (RF)", "source": "glossary", "line_start": 397}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "给光细胞", "en": "ON cell", "source": "pdf", "line_start": 364}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "撤光细胞", "en": "OFF cell", "source": "glossary", "line_start": 365}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "侧抑制", "en": "lateral inhibition", "source": "glossary", "line_start": 594}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "双极细胞", "en": "bipolar cell", "source": "pdf", "line_start": 43}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "水平细胞", "en": "horizontal cell", "source": "pdf", "line_start": 45}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "无长突细胞", "en": "amacrine cell", "source": "pdf", "line_start": 45}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "视网膜神经节细胞", "en": "retinal ganglion cell (RGC)", "source": "glossary", "line_start": 43}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "外侧膝状体核", "en": "lateral geniculate nucleus (LGN)", "source": "glossary", "line_start": 518}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "上丘", "en": "superior colliculus (SC)", "source": "glossary", "line_start": 519}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "顶盖前区", "en": "pretectum", "source": "glossary", "line_start": 520}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "侏儒双极细胞", "en": "midget bipolar cell", "source": "glossary", "line_start": 571}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "弥散双极细胞", "en": "diffuse bipolar cell (DB)", "source": "glossary", "line_start": 558}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "视杆双极细胞", "en": "rod bipolar cell (RB)", "source": "glossary", "line_start": 775}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "二色视者", "en": "dichromat", "source": "inferred", "line_start": 707}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "韦伯定律", "en": "Weber's law", "source": "glossary", "line_start": 863}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "光适应", "en": "light adaptation", "source": "inferred", "line_start": 825}
+{"unit_id": "ch22_all", "kind": "concept", "zh": "反射率", "en": "reflectance", "source": "inferred", "line_start": 793}
+{"unit_id": "ch22_all", "kind": "abbrev", "zh": "环磷酸鸟苷", "en": "cGMP", "source": "inferred", "line_start": 171}
+{"unit_id": "ch22_all", "kind": "abbrev", "zh": "视网膜神经节细胞", "en": "RGC", "source": "glossary", "line_start": 43}
+{"unit_id": "ch22_all", "kind": "abbrev", "zh": "外侧膝状体核", "en": "LGN", "source": "glossary", "line_start": 518}
+{"unit_id": "ch22_all", "kind": "symbol", "zh": "强度", "en": "intensity (I)", "source": "glossary", "line_start": 794}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "中层视觉处理", "en": "intermediate-level visual processing", "source": "pdf", "line_start": 11}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "视觉元素", "en": "visual primitives", "source": "glossary", "line_start": 1}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "轮廓整合", "en": "contour integration", "source": "pdf", "line_start": 6}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "表面分割", "en": "surface segmentation", "source": "pdf", "line_start": 58}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "感受野", "en": "receptive field (RF)", "source": "glossary", "line_start": 45}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "方向选择性", "en": "orientation selectivity", "source": "pdf", "line_start": 81}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "简单细胞", "en": "simple cell", "source": "pdf", "line_start": 106}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "复杂细胞", "en": "complex cell", "source": "pdf", "line_start": 126}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "给光子域", "en": "ON subregion", "source": "inferred", "line_start": 106}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "撤光子域", "en": "OFF subregion", "source": "inferred", "line_start": 120}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "末端抑制", "en": "end-stopped inhibition", "source": "inferred", "line_start": 152}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "关联场", "en": "association field", "source": "inferred", "line_start": 201}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "良好连续", "en": "good continuation", "source": "pdf", "line_start": 170}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "格式塔", "en": "Gestalt", "source": "pdf", "line_start": 170}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "双眼视差", "en": "binocular disparity", "source": "pdf", "line_start": 220}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "眼优势", "en": "ocular dominance", "source": "pdf", "line_start": 215}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "边界所有权", "en": "border ownership", "source": "pdf", "line_start": 289}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "孔径问题", "en": "aperture problem", "source": "pdf", "line_start": 342}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "理发杆错觉", "en": "barber pole illusion", "source": "pdf", "line_start": 342}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "颜色恒常性", "en": "color constancy", "source": "pdf", "line_start": 54}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "感知填充", "en": "perceptual fill-in", "source": "pdf", "line_start": 424}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "感知学习", "en": "perceptual learning", "source": "pdf", "line_start": 484}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "三线平分任务", "en": "three-line bisection task", "source": "glossary", "line_start": 522}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "游标任务", "en": "Vernier task", "source": "glossary", "line_start": 529}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "变化盲", "en": "change blindness", "source": "glossary", "line_start": 598}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "视觉搜索", "en": "visual search", "source": "inferred", "line_start": 556}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "场景分割", "en": "scene segmentation", "source": "pdf", "line_start": 361}
+{"unit_id": "ch23_all", "kind": "concept", "zh": "立体视觉", "en": "stereopsis", "source": "pdf", "line_start": 228}
+{"unit_id": "ch23_all", "kind": "abbrev", "zh": "初级视觉皮层（V1）", "en": "primary visual cortex (V1)", "source": "glossary", "line_start": 4}
+{"unit_id": "ch23_all", "kind": "abbrev", "zh": "二级视觉皮层（V2）", "en": "secondary visual cortex (V2)", "source": "glossary", "line_start": 60}
+{"unit_id": "ch23_all", "kind": "abbrev", "zh": "四级视觉皮层（V4）", "en": "fourth visual area (V4)", "source": "glossary", "line_start": 60}
+{"unit_id": "ch23_all", "kind": "abbrev", "zh": "五级视觉皮层／颞中区（MT）", "en": "fifth visual area / middle temporal area (MT)", "source": "pdf", "line_start": 60}
+{"unit_id": "ch23_all", "kind": "abbrev", "zh": "外侧膝状核（LGN）", "en": "lateral geniculate nucleus (LGN)", "source": "pdf", "line_start": 84}
+{"unit_id": "ch23_all", "kind": "symbol", "zh": "皮层分层标记", "en": "layer IVC beta / layer IIIB", "source": "pdf", "line_start": 100}
+{"unit_id": "ch23_all", "kind": "style", "zh": "阿拉伯数字用法", "en": "2 个步骤", "source": "inferred", "line_start": 9}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "高层视觉处理", "en": "high-level visual processing", "source": "pdf", "line_start": 5}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "目标识别", "en": "object recognition", "source": "pdf", "line_start": 11}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "下颞皮层", "en": "inferior temporal cortex", "source": "glossary", "line_start": 36}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "腹侧流", "en": "ventral stream", "source": "pdf", "line_start": 47}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "背侧流", "en": "dorsal stream", "source": "pdf", "line_start": 47}
+{"unit_id": "ch24_all", "kind": "abbrev", "zh": "初级视觉皮层（V1）", "en": "primary visual cortex (V1)", "source": "glossary", "line_start": 48}
+{"unit_id": "ch24_all", "kind": "abbrev", "zh": "二级视觉皮层（V2）", "en": "V2", "source": "glossary", "line_start": 48}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "外侧膝状核", "en": "lateral geniculate nucleus", "source": "pdf", "line_start": 46}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "视觉失认症", "en": "visual agnosia", "source": "pdf", "line_start": 76}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "统觉性失认症", "en": "apperceptive agnosia", "source": "glossary", "line_start": 80}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "联想性失认症", "en": "associative agnosia", "source": "inferred", "line_start": 96}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "面孔失认症", "en": "prosopagnosia", "source": "glossary", "line_start": 101}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "面部识别块", "en": "face patch", "source": "inferred", "line_start": 176}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "颞上沟", "en": "superior temporal sulcus", "source": "pdf", "line_start": 191}
+{"unit_id": "ch24_all", "kind": "abbrev", "zh": "功能性核磁共振成像（fMRI）", "en": "functional magnetic resonance imaging (fMRI)", "source": "glossary", "line_start": 168}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "知觉恒常性", "en": "perceptual constancy", "source": "glossary", "line_start": 223}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "大小恒常性", "en": "size constancy", "source": "glossary", "line_start": 227}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "位置恒常性", "en": "position constancy", "source": "inferred", "line_start": 234}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "形式线索不变性", "en": "form-cue invariance", "source": "glossary", "line_start": 236}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "视角不变性", "en": "viewpoint invariance", "source": "glossary", "line_start": 260}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "分类感知", "en": "categorical perception", "source": "inferred", "line_start": 295}
+{"unit_id": "ch24_all", "kind": "abbrev", "zh": "背外侧前额叶皮层（DLPFC）", "en": "dorsolateral prefrontal cortex (DLPFC)", "source": "glossary", "line_start": 309}
+{"unit_id": "ch24_all", "kind": "abbrev", "zh": "延迟样本匹配（DMS）", "en": "delayed-match-to-sample (DMS)", "source": "glossary", "line_start": 408}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "配对偶联任务", "en": "paired-association task", "source": "glossary", "line_start": 443}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "延迟响应任务", "en": "delayed response task", "source": "inferred", "line_start": 395}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "工作记忆", "en": "working memory", "source": "pdf", "line_start": 390}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "长期记忆", "en": "long-term memory", "source": "pdf", "line_start": 392}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "激活率", "en": "firing rate", "source": "glossary", "line_start": 376}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "神经元柱", "en": "column", "source": "inferred", "line_start": 145}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "自上而下 / 自下而上", "en": "top-down / bottom-up", "source": "pdf", "line_start": 526}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "嗅周皮层", "en": "perirhinal cortex", "source": "pdf", "line_start": 515}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "海马旁皮层", "en": "parahippocampal cortex", "source": "pdf", "line_start": 515}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "内嗅皮层", "en": "entorhinal cortex", "source": "glossary", "line_start": 206}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "海马体结构", "en": "hippocampal formation", "source": "glossary", "line_start": 206}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "杏仁核", "en": "amygdala", "source": "glossary", "line_start": 211}
+{"unit_id": "ch24_all", "kind": "concept", "zh": "情绪效价", "en": "emotional valence", "source": "pdf", "line_start": 211}
+{"unit_id": "ch24_all", "kind": "abbrev", "zh": "上颞多感觉区（STP）", "en": "superior temporal polysensory area (STP)", "source": "glossary", "line_start": 212}
+{"unit_id": "ch24_all", "kind": "style", "zh": "刺激时间直方图", "en": "peristimulus time histogram", "source": "glossary", "line_start": 135}
+{"unit_id": "ch24_all", "kind": "style", "zh": "视觉经验（斜体）", "en": "visual experience", "source": "glossary", "line_start": 13}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "眼跳", "en": "saccade", "source": "glossary", "line_start": 12}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "伴随发送", "en": "corollary discharge", "source": "glossary", "line_start": 62}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "传出副本", "en": "efference copy", "source": "pdf", "line_start": 62}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "双步任务", "en": "double-step task", "source": "pdf", "line_start": 39}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "感受野", "en": "receptive field (RF)", "source": "glossary", "line_start": 74}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "当前感受野", "en": "current receptive field (CRF)", "source": "glossary", "line_start": 82}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "未来感受野", "en": "future receptive field (FRF)", "source": "glossary", "line_start": 84}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "重新映射", "en": "remapping", "source": "pdf", "line_start": 92}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "增益场", "en": "gain field", "source": "glossary", "line_start": 214}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "本体感觉", "en": "proprioception", "source": "glossary", "line_start": 189}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "本体感受器", "en": "proprioceptor", "source": "glossary", "line_start": 241}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "眼跳抑制", "en": "saccadic suppression", "source": "inferred", "line_start": 197}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "视觉掩蔽", "en": "visual masking", "source": "inferred", "line_start": 202}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "变化盲", "en": "change blindness", "source": "glossary", "line_start": 272}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "空间注意力", "en": "spatial attention", "source": "inferred", "line_start": 288}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "特征注意力", "en": "feature attention", "source": "inferred", "line_start": 289}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "优先级映射", "en": "priority map", "source": "glossary", "line_start": 328}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "忽视", "en": "neglect", "source": "inferred", "line_start": 304}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "心理测量曲线", "en": "psychometric curve", "source": "inferred", "line_start": 162}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "感知零点", "en": "perceptual null point", "source": "glossary", "line_start": 156}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "响应时间", "en": "reaction time", "source": "glossary", "line_start": 292}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "双模态神经元", "en": "bimodal neuron", "source": "glossary", "line_start": 430}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "前纹状皮层", "en": "prestriate visual cortex", "source": "pdf", "line_start": 67}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "纹状皮层", "en": "striate cortex", "source": "inferred", "line_start": 306}
+{"unit_id": "ch25_all", "kind": "concept", "zh": "半视野", "en": "visual hemifield", "source": "inferred", "line_start": 303}
+{"unit_id": "ch25_all", "kind": "abbrev", "zh": "侧顶叶（顶内沟外侧区）", "en": "lateral intraparietal area (LIP)", "source": "glossary", "line_start": 74}
+{"unit_id": "ch25_all", "kind": "abbrev", "zh": "额叶视区", "en": "frontal eye field (FEF)", "source": "glossary", "line_start": 67}
+{"unit_id": "ch25_all", "kind": "abbrev", "zh": "上丘", "en": "superior colliculus (SC)", "source": "glossary", "line_start": 67}
+{"unit_id": "ch25_all", "kind": "abbrev", "zh": "顶内沟", "en": "intraparietal sulcus (IPS)", "source": "glossary", "line_start": 458}
+{"unit_id": "ch25_all", "kind": "abbrev", "zh": "前顶叶", "en": "anterior intraparietal area (AIP)", "source": "glossary", "line_start": 458}
+{"unit_id": "ch25_all", "kind": "abbrev", "zh": "内顶叶内区", "en": "medial intraparietal area (MIP)", "source": "glossary", "line_start": 97}
+{"unit_id": "ch25_all", "kind": "abbrev", "zh": "顶内沟腹侧区", "en": "ventral intraparietal area (VIP)", "source": "glossary", "line_start": 458}
+{"unit_id": "ch25_all", "kind": "abbrev", "zh": "后顶叶皮层", "en": "posterior parietal cortex (PPC)", "source": "glossary", "line_start": 412}
+{"unit_id": "ch25_all", "kind": "abbrev", "zh": "辅助运动皮层", "en": "supplementary motor cortex (SMC)", "source": "glossary", "line_start": 440}
+{"unit_id": "ch25_all", "kind": "abbrev", "zh": "前运动皮层", "en": "premotor cortex", "source": "glossary", "line_start": 440}
+{"unit_id": "ch25_all", "kind": "abbrev", "zh": "丘脑内侧背核", "en": "mediodorsal nucleus (MD)", "source": "inferred", "line_start": 120}
+{"unit_id": "ch25_all", "kind": "abbrev", "zh": "中继神经元", "en": "relay neuron", "source": "glossary", "line_start": 154}
+{"unit_id": "ch25_all", "kind": "symbol", "zh": "睁眼/注视图示中的角度符号（°）", "en": "degree of visual angle", "source": "inferred", "line_start": 152}
+{"unit_id": "ch25_all", "kind": "symbol", "zh": "视网膜向量（如 A→B′）", "en": "retinal vector", "source": "pdf", "line_start": 42}
+{"unit_id": "ch25_all", "kind": "style", "zh": "术语用斜体 \\textit{}（眼跳、伴随发送、侧顶叶等）", "en": "italicized technical terms", "source": "inferred", "line_start": 12}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "毛细胞", "en": "hair cell", "source": "glossary", "line_start": 8}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "柯蒂氏器", "en": "Corti's organ", "source": "glossary", "line_start": 251}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "前庭阶", "en": "scala vestibuli", "source": "glossary", "line_start": 64}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "鼓阶", "en": "scala tympani", "source": "glossary", "line_start": 66}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "中阶", "en": "scala media", "source": "pdf", "line_start": 87}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "蜗孔", "en": "helicotrema", "source": "pdf", "line_start": 134}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "卵圆窗", "en": "oval window", "source": "pdf", "line_start": 122}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "圆窗", "en": "round window", "source": "glossary", "line_start": 67}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "耳蜗隔板", "en": "cochlear partition", "source": "pdf", "line_start": 68}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "基底膜", "en": "basilar membrane", "source": "inferred", "line_start": 89}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "盖膜", "en": "tectorial membrane", "source": "inferred", "line_start": 265}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "发状纤维束", "en": "hair bundle", "source": "inferred", "line_start": 295}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "静纤毛", "en": "stereocilium", "source": "inferred", "line_start": 296}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "动纤毛", "en": "kinocilium", "source": "glossary", "line_start": 328}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "尖端连接", "en": "tip link", "source": "inferred", "line_start": 420}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "机械电转导", "en": "mechanoelectrical transduction", "source": "glossary", "line_start": 249}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "受体电位", "en": "receptor potential", "source": "glossary", "line_start": 339}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "调谐曲线", "en": "tuning curve", "source": "inferred", "line_start": 563}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "特征频率", "en": "characteristic frequency", "source": "inferred", "line_start": 558}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "音调拓扑", "en": "tonotopic", "source": "inferred", "line_start": 236}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "内毛细胞", "en": "inner hair cell", "source": "inferred", "line_start": 260}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "外毛细胞", "en": "outer hair cell", "source": "inferred", "line_start": 260}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "耳声发射", "en": "otoacoustic emissions", "source": "glossary", "line_start": 685}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "快蛋白", "en": "prestin", "source": "glossary", "line_start": 728}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "电动力", "en": "electromotility", "source": "inferred", "line_start": 712}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "畸变产物", "en": "distortion product", "source": "inferred", "line_start": 750}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "霍普夫分岔", "en": "Hopf bifurcation", "source": "inferred", "line_start": 770}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "临界振荡器", "en": "critical oscillator", "source": "inferred", "line_start": 770}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "规范形", "en": "normal form", "source": "inferred", "line_start": 796}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "螺旋神经节", "en": "spiral ganglion", "source": "inferred", "line_start": 910}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "带状突触", "en": "ribbon synapse", "source": "inferred", "line_start": 874}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "感音神经性聋", "en": "sensorineural hearing loss", "source": "glossary", "line_start": 1029}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "传导性听力损失", "en": "conductive hearing loss", "source": "inferred", "line_start": 170}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "人工耳蜗", "en": "cochlear implant", "source": "inferred", "line_start": 1046}
+{"unit_id": "ch26_all", "kind": "concept", "zh": "耳鸣", "en": "tinnitus", "source": "glossary", "line_start": 1080}
+{"unit_id": "ch26_all", "kind": "abbrev", "zh": "第 8 对脑神经", "en": "cranial nerve VIII", "source": "inferred", "line_start": 253}
+{"unit_id": "ch26_all", "kind": "symbol", "zh": "特征频率 $f_C$", "en": "characteristic frequency (f_C)", "source": "inferred", "line_start": 783}
+{"unit_id": "ch26_all", "kind": "symbol", "zh": "临界控制参数 $C_C$", "en": "critical control parameter (C_C)", "source": "inferred", "line_start": 779}
+{"unit_id": "ch26_all", "kind": "style", "zh": "数值写法：1 万 6 千 / 16,000", "en": "16,000 hair cells", "source": "inferred", "line_start": 12}
+{"unit_id": "ch26_all", "kind": "style", "zh": "专有名词用 \\textit 包裹", "en": "proper nouns in italics", "source": "inferred", "line_start": 32}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "前庭系统", "en": "vestibular system", "source": "pdf", "line_start": 5}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "重力-惯性加速度", "en": "gravitoinertial acceleration (GIA)", "source": "glossary", "line_start": 10}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "前庭迷路", "en": "vestibular labyrinth", "source": "pdf", "line_start": 19}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "骨迷路", "en": "bony labyrinth", "source": "pdf", "line_start": 20}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "膜迷路", "en": "membranous labyrinth", "source": "pdf", "line_start": 21}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "内淋巴", "en": "endolymph", "source": "pdf", "line_start": 32}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "外淋巴", "en": "perilymph", "source": "pdf", "line_start": 32}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "毛细胞", "en": "hair cell", "source": "glossary", "line_start": 76}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "静纤毛", "en": "stereocilium", "source": "pdf", "line_start": 77}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "动纤毛", "en": "kinocilium", "source": "glossary", "line_start": 78}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "发状纤维束", "en": "hair bundle", "source": "inferred", "line_start": 80}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "半规管", "en": "semicircular canal", "source": "pdf", "line_start": 118}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "壶腹", "en": "ampulla", "source": "pdf", "line_start": 122}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "壶腹帽", "en": "cupula", "source": "pdf", "line_start": 132}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "壶腹嵴", "en": "crista ampullaris", "source": "inferred", "line_start": 123}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "椭圆囊", "en": "utricle", "source": "glossary", "line_start": 206}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "球囊", "en": "saccule", "source": "glossary", "line_start": 206}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "耳石", "en": "otolith", "source": "pdf", "line_start": 213}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "黄斑", "en": "macula", "source": "pdf", "line_start": 208}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "纹状体（斑）", "en": "striola", "source": "inferred", "line_start": 224}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "前庭核", "en": "vestibular nuclei", "source": "glossary", "line_start": 259}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "前庭神经下核", "en": "descending vestibular nucleus", "source": "glossary", "line_start": 269}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "前庭-眼动反射", "en": "vestibulo-ocular reflex (VOR)", "source": "glossary", "line_start": 336}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "前庭脊髓束", "en": "vestibulospinal tract (VST)", "source": "glossary", "line_start": 289}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "神经积分器", "en": "neural integrator", "source": "pdf", "line_start": 291}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "间位核（卡哈尔）", "en": "interstitial nucleus of Cajal (iC)", "source": "glossary", "line_start": 279}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "眼球震颤", "en": "nystagmus", "source": "glossary", "line_start": 457}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "眼跳", "en": "saccade", "source": "glossary", "line_start": 450}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "攀缘纤维", "en": "climbing fiber", "source": "inferred", "line_start": 585}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "浦肯野细胞", "en": "Purkinje cell", "source": "glossary", "line_start": 585}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "绒球", "en": "flocculus", "source": "inferred", "line_start": 593}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "位置细胞", "en": "place cell", "source": "glossary", "line_start": 687}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "头部朝向细胞", "en": "head direction cell", "source": "glossary", "line_start": 688}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "网格细胞", "en": "grid cell", "source": "glossary", "line_start": 689}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "顶-岛前庭皮层", "en": "parieto-insular vestibular cortex (PIVC)", "source": "glossary", "line_start": 658}
+{"unit_id": "ch27_all", "kind": "concept", "zh": "冷热试验", "en": "caloric test", "source": "pdf", "line_start": 739}
+{"unit_id": "ch27_all", "kind": "abbrev", "zh": "GIA", "en": "gravitoinertial acceleration", "source": "glossary", "line_start": 10}
+{"unit_id": "ch27_all", "kind": "symbol", "zh": "θ 振荡", "en": "theta oscillation", "source": "inferred", "line_start": 703}
+{"unit_id": "ch27_all", "kind": "style", "zh": "每句一行、数字用阿拉伯数字", "en": "one sentence per line; Arabic numerals", "source": "inferred", "line_start": 3}
