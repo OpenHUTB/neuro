@@ -1,0 +1,947 @@
+{
+ "schema_version": "1.0",
+ "unit_id": "ch51_all",
+ "agent": "terms",
+ "status": "ok",
+ "patches": [
+  {
+   "line_start": 43,
+   "line_end": 43,
+   "original": "性别是一个生物学术语，而社会性别包含",
+   "replacement": "性是一个生物学术语，而性别包含",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "英文原文为“Whereas sex is a biological term, gender encompasses ...”（摘录 103–105 行），sex 对应“性”、gender 对应“性别”；译文将二者对调，而后文“性别角色”“性别认同”均以“性别”对应 gender，此处必须改回。",
+   "confidence": 0.85,
+   "basis": "pdf: chap51_en_excerpt.txt 103–105",
+   "id": "g001"
+  },
+  {
+   "line_start": 121,
+   "line_end": 121,
+   "original": "勒管抑制物的缺失",
+   "replacement": "副中肾管抑制物的缺失",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "Müllerian inhibiting substance 在术语表登记为“副中肾管抑制物”；“勒管”系漏译“副中肾管”，与同段 119–120 行“副中肾管抑制物”不一致。",
+   "confidence": 0.9,
+   "basis": "glossary: preface.tex 4556",
+   "id": "g002"
+  },
+  {
+   "line_start": 528,
+   "line_end": 528,
+   "original": "是性别歧视和指导",
+   "replacement": "是性别辨别和指导",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "此处 sex discrimination 指辨别配偶性别，非“性别歧视”；CHANGELOG 已确立“歧视→辨别”，同节 540 行为同一表述。",
+   "confidence": 0.85,
+   "basis": "CHANGELOG: 歧视→辨别",
+   "id": "g003"
+  },
+  {
+   "line_start": 540,
+   "line_end": 540,
+   "original": "被用来歧视性伴侣",
+   "replacement": "被用来辨别性伴侣",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "discriminate 在此为“辨别”，与 CHANGELOG“歧视→辨别”决策及 528 行一致。",
+   "confidence": 0.85,
+   "basis": "CHANGELOG: 歧视→辨别",
+   "id": "g004"
+  },
+  {
+   "line_start": 558,
+   "line_end": 558,
+   "original": "护理啮齿动物是好母亲",
+   "replacement": "哺乳的啮齿动物是好母亲",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "Nursing rodents 指处于哺乳期的啮齿动物；“护理啮齿动物”主谓错位，且与本节母性行为/哺乳主题不符。",
+   "confidence": 0.72,
+   "basis": "pdf 语境 + 本章 maternal behavior 段落",
+   "id": "g005"
+  },
+  {
+   "line_start": 591,
+   "line_end": 591,
+   "original": "受体的糖皮层激素协调",
+   "replacement": "受体的糖皮质激素协调",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "glucocorticoid 规范译名为“糖皮质激素”，同句前半已作“糖皮质激素受体”，“糖皮层激素”为错译。",
+   "confidence": 0.9,
+   "basis": "glossary: 糖皮质激素受体 (GR)",
+   "id": "g006"
+  },
+  {
+   "line_start": 592,
+   "line_end": 592,
+   "original": "导致糖皮层激素受体基因",
+   "replacement": "导致糖皮质激素受体基因",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "同上，“糖皮层激素”应统一为“糖皮质激素”，与 572、577 行一致。",
+   "confidence": 0.9,
+   "basis": "glossary: 糖皮质激素受体 (GR)",
+   "id": "g007"
+  },
+  {
+   "line_start": 593,
+   "line_end": 593,
+   "original": "调节糖皮层激素受体基因",
+   "replacement": "调节糖皮质激素受体基因",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "同上，“糖皮层激素”应统一为“糖皮质激素”，与本节其他处一致。",
+   "confidence": 0.9,
+   "basis": "glossary: 糖皮质激素受体 (GR)",
+   "id": "g008"
+  },
+  {
+   "line_start": 606,
+   "line_end": 606,
+   "original": "受哺乳控制，哺乳提供了一种感觉刺激",
+   "replacement": "受吸吮控制，吸吮提供了一种感觉刺激",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "suckling 指吸吮，是催产素释放的感觉刺激来源；“哺乳”对应 nursing/lactation，此处混淆了刺激来源。",
+   "confidence": 0.75,
+   "basis": "pdf 语境：oxytocin release 段落",
+   "id": "g009"
+  },
+  {
+   "line_start": 638,
+   "line_end": 638,
+   "original": "如球海绵体神经元脊髓核所讨论的",
+   "replacement": "如球海绵体肌脊髓核所讨论的",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "SNB 在术语表登记为“球海绵体肌脊髓核”，本章 352–420 行均用此名；“球海绵体神经元脊髓核”语序错误。",
+   "confidence": 0.85,
+   "basis": "glossary: 球海绵体肌脊髓核 (SNB)",
+   "id": "g010"
+  },
+  {
+   "line_start": 791,
+   "line_end": 791,
+   "original": "使用主要的嗅觉上皮细胞和球。",
+   "replacement": "使用主嗅上皮和主嗅球。",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "main olfactory epithelium / main olfactory bulb 术语表分别为“主嗅上皮”“主嗅球”；“主要的嗅觉上皮细胞和球”为逐词硬译，且丢失“主”的解剖学含义。",
+   "confidence": 0.82,
+   "basis": "glossary: 主嗅上皮 (MOE) 4071；主嗅球 (MOB) 4068",
+   "id": "g011"
+  },
+  {
+   "line_start": 375,
+   "line_end": 375,
+   "original": "细胞核的运动神经元在出生时",
+   "replacement": "该核团的运动神经元在出生时",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "此处 nucleus 指脊髓核团（SNB），非细胞核；“细胞核的运动神经元”易误读为细胞核内的运动神经元。",
+   "confidence": 0.7,
+   "basis": "本章 fig:51_7 图注语境：brain nucleus 与 cell nucleus 区分",
+   "id": "g012"
+  },
+  {
+   "line_start": 702,
+   "line_end": 702,
+   "original": "\\textit{奥奴弗罗维奇核}",
+   "replacement": "\\textit{奥努夫罗维奇核}",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "Onuf's nucleus 术语表作“奥努夫罗维奇核”，本章此处“奥奴”为错字性变体。",
+   "confidence": 0.85,
+   "basis": "glossary: preface.tex 4978",
+   "id": "g013"
+  },
+  {
+   "line_start": 26,
+   "line_end": 26,
+   "original": "荷尔蒙调节特别复杂",
+   "replacement": "激素调节特别复杂",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "本章“激素”为绝对多数用法（数十处），“荷尔蒙”仅 8 处，属同一概念多译名，统一为“激素”。",
+   "confidence": 0.7,
+   "basis": "全章统计：荷尔蒙 8 处 vs 激素 数十处",
+   "id": "g014"
+  },
+  {
+   "line_start": 157,
+   "line_end": 157,
+   "original": "女性荷尔蒙\\textit{黄体酮}是男性荷尔蒙\\textit{睾酮}的前体，而睾酮是女性荷尔蒙",
+   "replacement": "女性激素\\textit{黄体酮}是男性激素\\textit{睾酮}的前体，而睾酮是女性激素",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "本句三处“荷尔蒙”统一为“激素”，与本章主流译名一致；保留全部 \\textit 命令与激素名。",
+   "confidence": 0.7,
+   "basis": "全章统计：荷尔蒙仅 8 处",
+   "id": "g015"
+  },
+  {
+   "line_start": 511,
+   "line_end": 511,
+   "original": "信息素和荷尔蒙控制",
+   "replacement": "信息素和激素控制",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "图注“荷尔蒙”统一为“激素”，与正文及图注其他处一致。",
+   "confidence": 0.7,
+   "basis": "全章统计：荷尔蒙仅 8 处",
+   "id": "g016"
+  },
+  {
+   "line_start": 644,
+   "line_end": 644,
+   "original": "发情周期的荷尔蒙变化",
+   "replacement": "发情周期的激素变化",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "“荷尔蒙变化”统一为“激素变化”，与本章主流译名一致。",
+   "confidence": 0.7,
+   "basis": "全章统计：荷尔蒙仅 8 处",
+   "id": "g017"
+  },
+  {
+   "line_start": 736,
+   "line_end": 736,
+   "original": "源于荷尔蒙作用或经验",
+   "replacement": "源于激素作用或经验",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "小节标题中“荷尔蒙”统一为“激素”；preface.tex 3121 行“hormonal action 荷尔蒙作用”为孤立例外，建议同步修订对照表。",
+   "confidence": 0.65,
+   "basis": "全章统计 + preface.tex 3121 例外说明",
+   "id": "g018"
+  },
+  {
+   "line_start": 739,
+   "line_end": 739,
+   "original": "因荷尔蒙的组织效应",
+   "replacement": "因激素的组织效应",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "“荷尔蒙的组织效应”统一为“激素的组织效应”，与 110 行“组织作用”术语体系一致。",
+   "confidence": 0.7,
+   "basis": "全章统计：荷尔蒙仅 8 处",
+   "id": "g019"
+  },
+  {
+   "line_start": 779,
+   "line_end": 779,
+   "original": "适合女性的荷尔蒙",
+   "replacement": "适合女性的激素",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "“荷尔蒙”统一为“激素”，与 264 行“补充适合女性的激素”完全对应。",
+   "confidence": 0.75,
+   "basis": "本章 264 行同一表述作“激素”",
+   "id": "g020"
+  },
+  {
+   "line_start": 837,
+   "line_end": 837,
+   "original": "荷尔蒙的影响也被认为",
+   "replacement": "激素的影响也被认为",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "“荷尔蒙的影响”统一为“激素的影响”，与同段“性二态性”表述一致。",
+   "confidence": 0.7,
+   "basis": "全章统计：荷尔蒙仅 8 处",
+   "id": "g021"
+  },
+  {
+   "line_start": 232,
+   "line_end": 232,
+   "original": "结合比睾丸激素的结合",
+   "replacement": "结合比睾酮的结合",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "testosterone 本章主流译名为“睾酮”（数十处），“睾丸激素”为同义变体，统一为“睾酮”。",
+   "confidence": 0.8,
+   "basis": "全章统计：睾丸激素 7 处",
+   "id": "g022"
+  },
+  {
+   "line_start": 397,
+   "line_end": 397,
+   "original": "或者睾丸激素是否作用于肌肉",
+   "replacement": "或者睾酮是否作用于肌肉",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同上，统一为“睾酮”。",
+   "confidence": 0.8,
+   "basis": "全章统计：睾丸激素 7 处",
+   "id": "g023"
+  },
+  {
+   "line_start": 421,
+   "line_end": 421,
+   "original": "阉割后发生的睾丸激素流失",
+   "replacement": "阉割后发生的睾酮流失",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同上，统一为“睾酮”；本段前后均用“睾酮”。",
+   "confidence": 0.8,
+   "basis": "全章统计：睾丸激素 7 处",
+   "id": "g024"
+  },
+  {
+   "line_start": 652,
+   "line_end": 652,
+   "original": "提供睾丸激素，以模仿成年雄性睾丸激素水平",
+   "replacement": "提供睾酮，以模仿成年雄性睾酮水平",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同句两处“睾丸激素”统一为“睾酮”，与 653 行“围产期睾酮”一致。",
+   "confidence": 0.8,
+   "basis": "全章统计：睾丸激素 7 处",
+   "id": "g025"
+  },
+  {
+   "line_start": 783,
+   "line_end": 783,
+   "original": "作用于大脑的睾丸激素的影响",
+   "replacement": "作用于大脑的睾酮的影响",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "统一为“睾酮”，与同段 771–774 行“睾酮”一致。",
+   "confidence": 0.8,
+   "basis": "全章统计：睾丸激素 7 处",
+   "id": "g026"
+  },
+  {
+   "line_start": 852,
+   "line_end": 852,
+   "original": "（睾丸激素和雌激素以及",
+   "replacement": "（睾酮和雌激素以及",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "要点部分“睾丸激素”统一为“睾酮”，与同段“雌激素”“黄体酮”并列术语体系一致。",
+   "confidence": 0.8,
+   "basis": "全章统计：睾丸激素 7 处",
+   "id": "g027"
+  },
+  {
+   "line_start": 858,
+   "line_end": 858,
+   "original": "短暂的睾丸激素激增",
+   "replacement": "短暂的睾酮激增",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "要点部分“睾丸激素激增”统一为“睾酮激增”。",
+   "confidence": 0.8,
+   "basis": "全章统计：睾丸激素 7 处",
+   "id": "g028"
+  },
+  {
+   "line_start": 150,
+   "line_end": 150,
+   "original": "\\textit{雌性激素}",
+   "replacement": "\\textit{雌激素}",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "estrogen 本章主流译名为“雌激素”（157、159、161 行等），“雌性激素”为变体；保留 \\textit。",
+   "confidence": 0.75,
+   "basis": "全章统计：雌性激素 3 处",
+   "id": "g029"
+  },
+  {
+   "line_start": 171,
+   "line_end": 171,
+   "original": "转化为雌性激素",
+   "replacement": "转化为雌激素",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "图注“雌性激素”统一为“雌激素”。",
+   "confidence": 0.75,
+   "basis": "全章统计：雌性激素 3 处",
+   "id": "g030"
+  },
+  {
+   "line_start": 175,
+   "line_end": 175,
+   "original": "显示雌性激素与",
+   "replacement": "显示雌激素与",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "图注“雌性激素”统一为“雌激素”，与 176 行“雌激素结合”一致。",
+   "confidence": 0.75,
+   "basis": "全章统计：雌性激素 3 处",
+   "id": "g031"
+  },
+  {
+   "line_start": 211,
+   "line_end": 211,
+   "original": "睾酮和相关雄性激素",
+   "replacement": "睾酮和相关雄激素",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "androgens 术语表作“雄激素”，本章 213、231 行亦作“雄激素”，“雄性激素”为变体。",
+   "confidence": 0.8,
+   "basis": "glossary: preface.tex 432 androgens→雄激素",
+   "id": "g032"
+  },
+  {
+   "line_start": 44,
+   "line_end": 44,
+   "original": "以性别二态的方式",
+   "replacement": "以性二态的方式",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "sexually dimorphic 术语表作“性二态”（性二态行为），本章 806、882 行等混用“性别二态”，统一为“性二态”。",
+   "confidence": 0.75,
+   "basis": "glossary: preface.tex 1842 sexually dimorphic behavior→性二态行为",
+   "id": "g033"
+  },
+  {
+   "line_start": 451,
+   "line_end": 451,
+   "original": "歌曲回路中两性异态的发育",
+   "replacement": "歌曲回路中性二态的发育",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "“两性异态”与全章“性二态”同指 sexually dimorphic，统一为“性二态”。",
+   "confidence": 0.8,
+   "basis": "glossary: preface.tex 1842",
+   "id": "g034"
+  },
+  {
+   "line_start": 806,
+   "line_end": 806,
+   "original": "一些性别二态模式",
+   "replacement": "一些性二态模式",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "图注“性别二态模式”统一为“性二态模式”。",
+   "confidence": 0.75,
+   "basis": "glossary: preface.tex 1842",
+   "id": "g035"
+  },
+  {
+   "line_start": 878,
+   "line_end": 878,
+   "original": "调节两性异态的社会行为",
+   "replacement": "调节性二态的社会行为",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "要点“两性异态”统一为“性二态”，与 877、879 行及章题一致。",
+   "confidence": 0.8,
+   "basis": "glossary: preface.tex 1842",
+   "id": "g036"
+  },
+  {
+   "line_start": 882,
+   "line_end": 882,
+   "original": "这种性别二态的神经元群体",
+   "replacement": "这种性二态的神经元群体",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "要点“性别二态”统一为“性二态”。",
+   "confidence": 0.75,
+   "basis": "glossary: preface.tex 1842",
+   "id": "g037"
+  },
+  {
+   "line_start": 292,
+   "line_end": 292,
+   "original": "无果（fru）基因",
+   "replacement": "无效（fru）基因",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "fruitless 术语表作“无效基因”；本章 280、294–297 行均作“无效基因”，292、315 行“无果”为另一译名，须统一。",
+   "confidence": 0.75,
+   "basis": "glossary: preface.tex 2537 fruitless (Fru)→无效基因",
+   "id": "g038"
+  },
+  {
+   "line_start": 315,
+   "line_end": 315,
+   "original": "和无果（fru）",
+   "replacement": "和无效（fru）",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "同上，果蝇性别决定框内“无果（fru）”统一为“无效（fru）”。",
+   "confidence": 0.75,
+   "basis": "glossary: preface.tex 2537",
+   "id": "g039"
+  },
+  {
+   "line_start": 762,
+   "line_end": 762,
+   "original": "5$\\alpha$-还原酶缺乏症",
+   "replacement": "5$\\alpha$-还原酶 II 缺乏症",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同章 219、222、771、773、783 行均作“5α-还原酶 II 缺乏症”，此处漏“II”；表格中“5α-还原酶2”因 tabular 内部不可改，一并应统一为 II 型。",
+   "confidence": 0.8,
+   "basis": "本章内部一致 + tab:51_1",
+   "id": "g040"
+  }
+ ],
+ "inventory": [
+  {
+   "kind": "concept",
+   "zh": "性",
+   "en": "sex",
+   "source": "pdf",
+   "line_start": 36
+  },
+  {
+   "kind": "concept",
+   "zh": "性别",
+   "en": "gender",
+   "source": "pdf",
+   "line_start": 36
+  },
+  {
+   "kind": "concept",
+   "zh": "染色体性别",
+   "en": "chromosomal sex",
+   "source": "glossary",
+   "line_start": 40
+  },
+  {
+   "kind": "concept",
+   "zh": "性腺性别",
+   "en": "gonadal sex",
+   "source": "pdf",
+   "line_start": 39
+  },
+  {
+   "kind": "concept",
+   "zh": "解剖性别",
+   "en": "anatomical sex",
+   "source": "pdf",
+   "line_start": 38
+  },
+  {
+   "kind": "concept",
+   "zh": "性别认同",
+   "en": "gender identity",
+   "source": "pdf",
+   "line_start": 46
+  },
+  {
+   "kind": "concept",
+   "zh": "性取向",
+   "en": "sexual orientation",
+   "source": "pdf",
+   "line_start": 47
+  },
+  {
+   "kind": "concept",
+   "zh": "性别角色",
+   "en": "gender role",
+   "source": "pdf",
+   "line_start": 44
+  },
+  {
+   "kind": "abbrev",
+   "zh": "Y染色体性别决定区 (SRY)",
+   "en": "sex-determining region on Y (SRY)",
+   "source": "glossary",
+   "line_start": 75
+  },
+  {
+   "kind": "concept",
+   "zh": "性二态行为",
+   "en": "sexually dimorphic behavior",
+   "source": "glossary",
+   "line_start": 30
+  },
+  {
+   "kind": "concept",
+   "zh": "组织作用",
+   "en": "organizing action",
+   "source": "pdf",
+   "line_start": 110
+  },
+  {
+   "kind": "concept",
+   "zh": "雄激素",
+   "en": "androgens",
+   "source": "glossary",
+   "line_start": 140
+  },
+  {
+   "kind": "concept",
+   "zh": "雌激素",
+   "en": "estrogens",
+   "source": "pdf",
+   "line_start": 140
+  },
+  {
+   "kind": "concept",
+   "zh": "睾酮",
+   "en": "testosterone",
+   "source": "pdf",
+   "line_start": 141
+  },
+  {
+   "kind": "concept",
+   "zh": "5α-二氢睾酮",
+   "en": "5α-dihydrotestosterone (DHT)",
+   "source": "glossary",
+   "line_start": 151
+  },
+  {
+   "kind": "concept",
+   "zh": "黄体酮",
+   "en": "progesterone",
+   "source": "inferred",
+   "line_start": 141
+  },
+  {
+   "kind": "concept",
+   "zh": "芳香酶",
+   "en": "aromatase",
+   "source": "inferred",
+   "line_start": 159
+  },
+  {
+   "kind": "concept",
+   "zh": "副中肾管",
+   "en": "Müllerian duct",
+   "source": "glossary",
+   "line_start": 117
+  },
+  {
+   "kind": "concept",
+   "zh": "中肾管",
+   "en": "Wolffian duct",
+   "source": "glossary",
+   "line_start": 116
+  },
+  {
+   "kind": "concept",
+   "zh": "副中肾管抑制物",
+   "en": "Müllerian inhibiting substance (MIS)",
+   "source": "glossary",
+   "line_start": 119
+  },
+  {
+   "kind": "abbrev",
+   "zh": "先天性肾上腺皮质增生症 (CAH)",
+   "en": "congenital adrenal hyperplasia (CAH)",
+   "source": "glossary",
+   "line_start": 211
+  },
+  {
+   "kind": "abbrev",
+   "zh": "雄激素不敏感综合症 (AIS)",
+   "en": "androgen insensitivity syndrome (AIS)",
+   "source": "glossary",
+   "line_start": 226
+  },
+  {
+   "kind": "abbrev",
+   "zh": "球海绵体肌脊髓核 (SNB)",
+   "en": "spinal nucleus of the bulbocavernosus (SNB)",
+   "source": "glossary",
+   "line_start": 352
+  },
+  {
+   "kind": "concept",
+   "zh": "球海绵体肌",
+   "en": "bulbocavernosus muscle",
+   "source": "glossary",
+   "line_start": 353
+  },
+  {
+   "kind": "abbrev",
+   "zh": "终纹床核 (BNST)",
+   "en": "bed nucleus of the stria terminalis (BNST)",
+   "source": "glossary",
+   "line_start": 467
+  },
+  {
+   "kind": "abbrev",
+   "zh": "视前区性二态核团 (SDN-POA)",
+   "en": "sexually dimorphic nucleus of the preoptic area (SDN-POA)",
+   "source": "glossary",
+   "line_start": 473
+  },
+  {
+   "kind": "abbrev",
+   "zh": "高级发声中枢 (HVC)",
+   "en": "high vocal center (HVC)",
+   "source": "glossary",
+   "line_start": 443
+  },
+  {
+   "kind": "abbrev",
+   "zh": "古纹状体强健核 (RA)",
+   "en": "robust nucleus of the archistriatum (RA)",
+   "source": "glossary",
+   "line_start": 443
+  },
+  {
+   "kind": "abbrev",
+   "zh": "无效基因 (fru)",
+   "en": "fruitless (fru)",
+   "source": "glossary",
+   "line_start": 280
+  },
+  {
+   "kind": "concept",
+   "zh": "信息素",
+   "en": "pheromone",
+   "source": "glossary",
+   "line_start": 498
+  },
+  {
+   "kind": "abbrev",
+   "zh": "主嗅上皮 (MOE)",
+   "en": "main olfactory epithelium (MOE)",
+   "source": "glossary",
+   "line_start": 502
+  },
+  {
+   "kind": "abbrev",
+   "zh": "犁鼻器 (VNO)",
+   "en": "vomeronasal organ (VNO)",
+   "source": "glossary",
+   "line_start": 502
+  },
+  {
+   "kind": "abbrev",
+   "zh": "下丘脑前间质核 (INAH)",
+   "en": "interstitial nucleus of the anterior hypothalamus (INAH)",
+   "source": "glossary",
+   "line_start": 704
+  },
+  {
+   "kind": "concept",
+   "zh": "奥努夫罗维奇核",
+   "en": "Onuf's nucleus",
+   "source": "glossary",
+   "line_start": 702
+  },
+  {
+   "kind": "concept",
+   "zh": "催产素",
+   "en": "oxytocin",
+   "source": "glossary",
+   "line_start": 602
+  },
+  {
+   "kind": "abbrev",
+   "zh": "糖皮质激素受体 (GR)",
+   "en": "glucocorticoid receptor (GR)",
+   "source": "glossary",
+   "line_start": 572
+  },
+  {
+   "kind": "style",
+   "zh": "磁共振成像",
+   "en": "magnetic resonance imaging (MRI)",
+   "source": "inferred",
+   "line_start": 718
+  },
+  {
+   "kind": "style",
+   "zh": "正电子发射断层成像",
+   "en": "positron emission tomography (PET)",
+   "source": "inferred",
+   "line_start": 797
+  }
+ ],
+ "conflicts": [
+  {
+   "en": "hormone / hormonal",
+   "variants": [
+    "激素",
+    "荷尔蒙"
+   ],
+   "proposed_canonical": "激素",
+   "basis": "本章“激素”为绝对多数（数十处），仅 8 处作“荷尔蒙”；preface.tex 3121“hormonal action 荷尔蒙作用”为孤立例外，建议同步修订"
+  },
+  {
+   "en": "testosterone",
+   "variants": [
+    "睾酮",
+    "睾丸激素"
+   ],
+   "proposed_canonical": "睾酮",
+   "basis": "本章 7 处“睾丸激素”，其余（含要点）均作“睾酮”"
+  },
+  {
+   "en": "estrogen",
+   "variants": [
+    "雌激素",
+    "雌性激素"
+   ],
+   "proposed_canonical": "雌激素",
+   "basis": "3 处“雌性激素”，其余均作“雌激素”"
+  },
+  {
+   "en": "androgen",
+   "variants": [
+    "雄激素",
+    "雄性激素"
+   ],
+   "proposed_canonical": "雄激素",
+   "basis": "preface.tex 432 androgens→雄激素；本章仅 211 行作“雄性激素”"
+  },
+  {
+   "en": "progesterone",
+   "variants": [
+    "黄体酮",
+    "孕酮",
+    "孕激素"
+   ],
+   "proposed_canonical": "黄体酮",
+   "basis": "本章 140/141/157/852 行作“黄体酮”，227 行“孕酮”，142 行“孕激素”"
+  },
+  {
+   "en": "sexually dimorphic / sexual dimorphism",
+   "variants": [
+    "性二态",
+    "两性异态",
+    "性别二态",
+    "双态"
+   ],
+   "proposed_canonical": "性二态",
+   "basis": "preface.tex 1842 sexually dimorphic behavior→性二态行为；451/878 行“两性异态”，44/806/882 行“性别二态”，624 行“双态回路”"
+  },
+  {
+   "en": "fruitless (fru)",
+   "variants": [
+    "无效基因",
+    "无果",
+    "无果基因"
+   ],
+   "proposed_canonical": "无效基因",
+   "basis": "preface.tex 2537 fruitless (Fru)→无效基因；292/315 行为“无果”"
+  },
+  {
+   "en": "mouse",
+   "variants": [
+    "小鼠",
+    "老鼠"
+   ],
+   "proposed_canonical": "小鼠",
+   "basis": "548/667/679/789 行作“老鼠”，其余及实验动物体例均作“小鼠”"
+  },
+  {
+   "en": "spinal nucleus of the bulbocavernosus (SNB)",
+   "variants": [
+    "球海绵体肌脊髓核",
+    "球海绵体神经元脊髓核"
+   ],
+   "proposed_canonical": "球海绵体肌脊髓核",
+   "basis": "preface.tex 6700；638 行语序错误"
+  },
+  {
+   "en": "sexually dimorphic nucleus of the preoptic area (SDN-POA)",
+   "variants": [
+    "视前区性二态核团",
+    "性二态性视前区",
+    "视前区的性二态核",
+    "SDNPOA"
+   ],
+   "proposed_canonical": "视前区性二态核团",
+   "basis": "preface.tex 6513；175/473/638/704 行四处不同写法，704 行还夹用未登记缩写 SDNPOA"
+  },
+  {
+   "en": "Onuf's nucleus",
+   "variants": [
+    "奥努夫罗维奇核",
+    "奥奴弗罗维奇核"
+   ],
+   "proposed_canonical": "奥努夫罗维奇核",
+   "basis": "preface.tex 4978"
+  },
+  {
+   "en": "vasopressin",
+   "variants": [
+    "加压素",
+    "后叶加压素"
+   ],
+   "proposed_canonical": "加压素",
+   "basis": "preface.tex 7558；609 行“后叶加压素”，747 行“加压素”"
+  },
+  {
+   "en": "magnetic resonance imaging (MRI)",
+   "variants": [
+    "磁共振成像",
+    "核磁共振成像"
+   ],
+   "proposed_canonical": "磁共振成像",
+   "basis": "718 行“核磁共振成像”，728 行“磁共振成像”；技术名以“磁共振成像”为规范"
+  },
+  {
+   "en": "positron emission tomography (PET)",
+   "variants": [
+    "正电子发射断层成像",
+    "正电子发射断层扫描成像"
+   ],
+   "proposed_canonical": "正电子发射断层成像",
+   "basis": "797 行与 807 行同一技术两种写法"
+  },
+  {
+   "en": "5α-reductase type II",
+   "variants": [
+    "5α-还原酶 II",
+    "5α-还原酶2",
+    "5α-还原酶"
+   ],
+   "proposed_canonical": "5α-还原酶 II",
+   "basis": "219/222/771/773/783 行作 II，194 行（表格内）作“2”，762 行漏“II”"
+  },
+  {
+   "en": "levator ani",
+   "variants": [
+    "肛提肌",
+    "提肛肌"
+   ],
+   "proposed_canonical": "肛提肌",
+   "basis": "360/366 行“肛提肌”，365/412 行“提肛肌”；规范解剖名为“肛提肌”"
+  },
+  {
+   "en": "Müllerian inhibiting substance",
+   "variants": [
+    "副中肾管抑制物",
+    "勒管抑制物"
+   ],
+   "proposed_canonical": "副中肾管抑制物",
+   "basis": "preface.tex 4556；121 行漏译“副中肾管”"
+  },
+  {
+   "en": "main olfactory epithelium / main olfactory bulb",
+   "variants": [
+    "主嗅上皮/主嗅球",
+    "主要的嗅觉上皮细胞和球"
+   ],
+   "proposed_canonical": "主嗅上皮/主嗅球",
+   "basis": "preface.tex 4071/4068；791 行逐词硬译"
+  },
+  {
+   "en": "nucleus (brain nucleus)",
+   "variants": [
+    "核团",
+    "细胞核"
+   ],
+   "proposed_canonical": "核团（脑/脊髓核）",
+   "basis": "375/444/458 行把 brain nucleus 译作“细胞核”，与 cell nucleus 混同"
+  },
+  {
+   "en": "male-to-female transsexual",
+   "variants": [
+    "男变女变性者",
+    "变性人",
+    "女性变性男性"
+   ],
+   "proposed_canonical": "男变女变性者",
+   "basis": "820 行“男变女变性者/女变性者”，829 行“男变女的变性人”，830 行“女性变性男性”"
+  }
+ ],
+ "notes": "仅做术语与体例层面的统一，未改动任何 \\ref \\label \\cite \\href \\footnote 命令；受 40 条 patch 上限约束，以下项目只记入 conflicts 未改：老鼠→小鼠、提肛肌→肛提肌、后叶加压素→加压素、核磁共振成像→磁共振成像、正电子发射断层扫描成像→正电子发射断层成像、fruM/FruM 大小写（324/325 行）、双能性腺→双潜能性腺（848 行）、双态回路→性二态回路（624 行）、视前区性二态核团（175/638/704 行）、变性人表述（820/829/830 行）；194 行“5α-还原酶2”位于 tabular 内部，按规则不可改。preface.tex 3121“荷尔蒙作用”为本章“激素”统一后的唯一冲突条目，建议另行修订对照表。"
+}

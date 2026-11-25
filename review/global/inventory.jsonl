@@ -5514,3 +5514,265 @@
 {"unit_id": "ch44_all", "kind": "concept", "zh": "不宁腿综合症", "en": "restless legs syndrome", "source": "inferred", "line_start": 610}
 {"unit_id": "ch44_all", "kind": "concept", "zh": "睡眠呼吸暂停", "en": "sleep apnea", "source": "glossary", "line_start": 505}
 {"unit_id": "ch44_all", "kind": "concept", "zh": "β-淀粉样蛋白", "en": "amyloid-β", "source": "inferred", "line_start": 675}
+{"unit_id": "ch45_all", "kind": "concept", "zh": "神经诱导", "en": "neural induction", "source": "glossary", "line_start": 212}
+{"unit_id": "ch45_all", "kind": "concept", "zh": "组织区", "en": "organizer region", "source": "glossary", "line_start": 157}
+{"unit_id": "ch45_all", "kind": "concept", "zh": "组织者", "en": "organizer", "source": "glossary", "line_start": 199}
+{"unit_id": "ch45_all", "kind": "concept", "zh": "峡部组织者", "en": "isthmic organizer", "source": "glossary", "line_start": 331}
+{"unit_id": "ch45_all", "kind": "concept", "zh": "底板", "en": "floor plate", "source": "glossary", "line_start": 454}
+{"unit_id": "ch45_all", "kind": "concept", "zh": "顶板", "en": "roof plate", "source": "pdf", "line_start": 455}
+{"unit_id": "ch45_all", "kind": "concept", "zh": "神经板", "en": "neural plate", "source": "pdf", "line_start": 121}
+{"unit_id": "ch45_all", "kind": "concept", "zh": "神经管", "en": "neural tube", "source": "pdf", "line_start": 126}
+{"unit_id": "ch45_all", "kind": "concept", "zh": "神经嵴", "en": "neural crest", "source": "pdf", "line_start": 128}
+{"unit_id": "ch45_all", "kind": "concept", "zh": "菱脑节", "en": "rhombomere", "source": "glossary", "line_start": 375}
+{"unit_id": "ch45_all", "kind": "concept", "zh": "前脑节", "en": "prosomere", "source": "inferred", "line_start": 729}
+{"unit_id": "ch45_all", "kind": "concept", "zh": "表皮细胞", "en": "epidermal cell", "source": "glossary", "line_start": 136}
+{"unit_id": "ch45_all", "kind": "concept", "zh": "形态发生素", "en": "morphogen", "source": "pdf", "line_start": 472}
+{"unit_id": "ch45_all", "kind": "concept", "zh": "同源异型基因", "en": "Hox genes", "source": "glossary", "line_start": 605}
+{"unit_id": "ch45_all", "kind": "concept", "zh": "同源异型蛋白", "en": "HOX protein", "source": "glossary", "line_start": 593}
+{"unit_id": "ch45_all", "kind": "concept", "zh": "同源域", "en": "homeodomain", "source": "inferred", "line_start": 337}
+{"unit_id": "ch45_all", "kind": "concept", "zh": "运动池", "en": "motor pool", "source": "inferred", "line_start": 658}
+{"unit_id": "ch45_all", "kind": "concept", "zh": "皮层桶", "en": "barrel", "source": "pdf", "line_start": 781}
+{"unit_id": "ch45_all", "kind": "concept", "zh": "桶状结构", "en": "barrel field", "source": "inferred", "line_start": 798}
+{"unit_id": "ch45_all", "kind": "abbrev", "zh": "骨形态发生蛋白（BMP）", "en": "bone morphogenetic protein (BMP)", "source": "glossary", "line_start": 228}
+{"unit_id": "ch45_all", "kind": "abbrev", "zh": "成纤维细胞生长因子（FGF）", "en": "fibroblast growth factor (FGF)", "source": "glossary", "line_start": 239}
+{"unit_id": "ch45_all", "kind": "abbrev", "zh": "音猬蛋白（Shh）", "en": "Sonic hedgehog protein (Shh)", "source": "glossary", "line_start": 465}
+{"unit_id": "ch45_all", "kind": "abbrev", "zh": "无翅型乳腺瘤病毒整合位点家族（Wnt）", "en": "wingless-type MMTV integration site family (Wnt)", "source": "glossary", "line_start": 298}
+{"unit_id": "ch45_all", "kind": "abbrev", "zh": "转化生长因子β（TGF-β）", "en": "transforming growth factor β (TGF-β)", "source": "pdf", "line_start": 228}
+{"unit_id": "ch45_all", "kind": "abbrev", "zh": "脱氧核糖核酸（DNA）", "en": "deoxyribonucleic acid (DNA)", "source": "glossary", "line_start": 32}
+{"unit_id": "ch45_all", "kind": "abbrev", "zh": "核糖核酸干扰（RNAi）", "en": "RNA interference (RNAi)", "source": "glossary", "line_start": 682}
+{"unit_id": "ch45_all", "kind": "abbrev", "zh": "中枢神经系统（CNS）", "en": "central nervous system (CNS)", "source": "glossary", "line_start": 122}
+{"unit_id": "ch45_all", "kind": "abbrev", "zh": "外侧运动柱（LMC）", "en": "lateral motor column (LMC)", "source": "glossary", "line_start": 599}
+{"unit_id": "ch45_all", "kind": "abbrev", "zh": "限制性间脑区（ZLI）", "en": "zona limitans intrathalamica (ZLI)", "source": "glossary", "line_start": 355}
+{"unit_id": "ch45_all", "kind": "abbrev", "zh": "尺侧腕屈肌（FCU）", "en": "flexor carpi ulnaris (FCU)", "source": "glossary", "line_start": 677}
+{"unit_id": "ch45_all", "kind": "symbol", "zh": "Otx2 / Gbx2", "en": "Otx2 / Gbx2", "source": "pdf", "line_start": 318}
+{"unit_id": "ch45_all", "kind": "symbol", "zh": "配对盒基因6（Pax6）/ 空通气孔同源物2（Emx2）", "en": "Pax6 / Emx2", "source": "glossary", "line_start": 747}
+{"unit_id": "ch45_all", "kind": "symbol", "zh": "Nkx2.2 / Nkx6.1 / Dbx1 / Irx3", "en": "Nkx2.2 / Nkx6.1 / Dbx1 / Irx3", "source": "pdf", "line_start": 482}
+{"unit_id": "ch45_all", "kind": "symbol", "zh": "EphA4 / ephrinB3", "en": "EphA4 / ephrinB3", "source": "pdf", "line_start": 402}
+{"unit_id": "ch45_all", "kind": "symbol", "zh": "Isl1 / Lhx1", "en": "Isl1 / Lhx1", "source": "pdf", "line_start": 698}
+{"unit_id": "ch45_all", "kind": "symbol", "zh": "V0–V3 / D1–D6", "en": "V0–V3 / D1–D6", "source": "pdf", "line_start": 445}
+{"unit_id": "ch45_all", "kind": "symbol", "zh": "r1–r8", "en": "r1–r8", "source": "pdf", "line_start": 598}
+{"unit_id": "ch45_all", "kind": "style", "zh": "5-羟色胺（5-HT）", "en": "5-hydroxytryptamine (serotonin)", "source": "inferred", "line_start": 321}
+{"unit_id": "ch45_all", "kind": "style", "zh": "头尾轴/背腹轴", "en": "rostrocaudal / dorsoventral axis", "source": "pdf", "line_start": 253}
+{"unit_id": "ch45_all", "kind": "style", "zh": "初级听觉皮层（A1）/ 初级视觉皮层（V1）", "en": "primary auditory cortex (A1) / primary visual cortex (V1)", "source": "glossary", "line_start": 814}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "神经祖细胞", "en": "neural progenitor cell", "source": "glossary", "line_start": 36}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "放射状胶质细胞", "en": "radial glial cell", "source": "pdf", "line_start": 75}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "对称细胞分裂", "en": "symmetric cell division", "source": "pdf", "line_start": 43}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "不对称细胞分裂", "en": "asymmetric cell division", "source": "pdf", "line_start": 45}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "Delta-Notch 信号", "en": "Delta-Notch signaling", "source": "pdf", "line_start": 105}
+{"unit_id": "ch46_all", "kind": "abbrev", "zh": "碱性螺旋环螺旋（bHLH）", "en": "basic helix-loop-helix (bHLH)", "source": "glossary", "line_start": 122}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "神经发生", "en": "neurogenesis", "source": "pdf", "line_start": 11}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "脑室区", "en": "ventricular zone (VZ)", "source": "glossary", "line_start": 76}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "室下区", "en": "subventricular zone (SVZ)", "source": "glossary", "line_start": 199}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "皮层板", "en": "cortical plate (CP)", "source": "glossary", "line_start": 201}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "前皮层板", "en": "preplate", "source": "glossary", "line_start": 200}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "边缘区", "en": "marginal zone (MZ)", "source": "glossary", "line_start": 202}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "中间区", "en": "intermediate zone (IZ)", "source": "glossary", "line_start": 200}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "亚板", "en": "subplate (SP)", "source": "glossary", "line_start": 214}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "径向迁移", "en": "radial migration", "source": "inferred", "line_start": 233}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "切向迁移", "en": "tangential migration", "source": "inferred", "line_start": 235}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "链迁移", "en": "chain migration", "source": "pdf", "line_start": 319}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "自由迁移", "en": "free migration", "source": "pdf", "line_start": 359}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "神经节隆起", "en": "ganglionic eminence", "source": "glossary", "line_start": 308}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "神经嵴", "en": "neural crest", "source": "glossary", "line_start": 356}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "体节", "en": "somite", "source": "inferred", "line_start": 391}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "上皮-间充质转化", "en": "epithelial-mesenchymal transition", "source": "pdf", "line_start": 381}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "类器官", "en": "organoid", "source": "inferred", "line_start": 471}
+{"unit_id": "ch46_all", "kind": "abbrev", "zh": "诱导性多能干细胞（iPSC）", "en": "induced pluripotent stem cell (iPSC)", "source": "glossary", "line_start": 474}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "神经递质表现型", "en": "neurotransmitter phenotype", "source": "pdf", "line_start": 488}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "神经营养因子", "en": "neurotrophic factor", "source": "glossary", "line_start": 573}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "神经营养蛋白", "en": "neurotrophin", "source": "glossary", "line_start": 640}
+{"unit_id": "ch46_all", "kind": "abbrev", "zh": "神经生长因子（NGF）", "en": "nerve growth factor (NGF)", "source": "glossary", "line_start": 620}
+{"unit_id": "ch46_all", "kind": "abbrev", "zh": "脑源性神经营养因子（BDNF）", "en": "brain-derived neurotrophic factor (BDNF)", "source": "glossary", "line_start": 643}
+{"unit_id": "ch46_all", "kind": "abbrev", "zh": "胶质细胞源性神经营养因子（GDNF）", "en": "glial cell line-derived neurotrophic factor (GDNF)", "source": "glossary", "line_start": 645}
+{"unit_id": "ch46_all", "kind": "abbrev", "zh": "酪氨酸激酶（Trk）", "en": "tyrosine kinase (Trk)", "source": "glossary", "line_start": 662}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "细胞凋亡", "en": "apoptosis", "source": "glossary", "line_start": 630}
+{"unit_id": "ch46_all", "kind": "abbrev", "zh": "细胞死亡基因（ced）", "en": "cell death (ced)", "source": "glossary", "line_start": 737}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "半胱天冬酶", "en": "caspase", "source": "glossary", "line_start": 693}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "B 细胞淋巴瘤-2（Bcl-2）", "en": "B-cell lymphoma-2 (Bcl-2)", "source": "glossary", "line_start": 754}
+{"unit_id": "ch46_all", "kind": "concept", "zh": "信号内体", "en": "signalling endosome", "source": "inferred", "line_start": 707}
+{"unit_id": "ch46_all", "kind": "symbol", "zh": "L-谷氨酸", "en": "L-glutamate", "source": "inferred", "line_start": 491}
+{"unit_id": "ch46_all", "kind": "abbrev", "zh": "γ-氨基丁酸（GABA）", "en": "gamma-aminobutyric acid (GABA)", "source": "glossary", "line_start": 491}
+{"unit_id": "ch46_all", "kind": "style", "zh": "每句一行", "en": "one sentence per line", "source": "inferred", "line_start": 1}
+{"unit_id": "ch46_all", "kind": "style", "zh": "专有名词用斜体", "en": "italicize proper nouns", "source": "inferred", "line_start": 57}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "神经元突起", "en": "The processes of neurons", "source": "glossary", "line_start": 20}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "动态极化理论", "en": "law of dynamic polarization", "source": "pdf", "line_start": 22}
+{"unit_id": "ch47_all", "kind": "abbrev", "zh": "微管相关蛋白", "en": "microtubule-associated proteins (MAPs)", "source": "glossary", "line_start": 31}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "生长锥", "en": "growth cone", "source": "pdf", "line_start": 196}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "丝状伪足", "en": "filopodia", "source": "glossary", "line_start": 228}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "片状伪足", "en": "lamellipodia", "source": "glossary", "line_start": 229}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "中央核", "en": "central core", "source": "inferred", "line_start": 227}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "自我回避", "en": "self-avoidance", "source": "inferred", "line_start": 144}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "平铺", "en": "tiling", "source": "inferred", "line_start": 164}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "自我/非自我辨别", "en": "self/non-self discrimination", "source": "inferred", "line_start": 173}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "成簇原钙粘蛋白", "en": "clustered protocadherins", "source": "glossary", "line_start": 173}
+{"unit_id": "ch47_all", "kind": "abbrev", "zh": "Dscam1", "en": "Drosophila Dscam1", "source": "inferred", "line_start": 179}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "同亲型结合", "en": "homophilic binding", "source": "inferred", "line_start": 180}
+{"unit_id": "ch47_all", "kind": "abbrev", "zh": "视网膜神经节细胞", "en": "retinal ganglion cells (RGC)", "source": "glossary", "line_start": 338}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "视顶盖", "en": "optic tectum", "source": "inferred", "line_start": 339}
+{"unit_id": "ch47_all", "kind": "abbrev", "zh": "上丘", "en": "superior colliculus (SC)", "source": "glossary", "line_start": 339}
+{"unit_id": "ch47_all", "kind": "abbrev", "zh": "外侧膝状体核", "en": "lateral geniculate nucleus (LGN)", "source": "glossary", "line_start": 339}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "视网膜映射", "en": "retinotopic map", "source": "glossary", "line_start": 339}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "视交叉", "en": "optic chiasm (OC)", "source": "glossary", "line_start": 438}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "肝配蛋白", "en": "ephrin", "source": "glossary", "line_start": 513}
+{"unit_id": "ch47_all", "kind": "abbrev", "zh": "Eph 激酶", "en": "Eph receptor tyrosine kinase", "source": "inferred", "line_start": 542}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "信号素", "en": "semaphorin", "source": "glossary", "line_start": 567}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "丛蛋白", "en": "plexin", "source": "glossary", "line_start": 567}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "神经毡蛋白", "en": "neuropilin", "source": "inferred", "line_start": 567}
+{"unit_id": "ch47_all", "kind": "abbrev", "zh": "Slit/Robo", "en": "Slit/Robo", "source": "inferred", "line_start": 711}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "底板", "en": "floor plate (FP)", "source": "glossary", "line_start": 641}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "连合神经元", "en": "commissural neuron", "source": "glossary", "line_start": 641}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "轴突导向因子", "en": "netrin", "source": "glossary", "line_start": 655}
+{"unit_id": "ch47_all", "kind": "abbrev", "zh": "结直肠癌缺失蛋白", "en": "deleted in colorectal cancer (DCC)", "source": "glossary", "line_start": 667}
+{"unit_id": "ch47_all", "kind": "abbrev", "zh": "骨形态发生蛋白", "en": "bone morphogenetic protein (BMP)", "source": "glossary", "line_start": 696}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "音猬蛋白", "en": "Sonic hedgehog (Shh)", "source": "glossary", "line_start": 698}
+{"unit_id": "ch47_all", "kind": "abbrev", "zh": "无翅型乳腺肿瘤病毒整合位点家族", "en": "wingless-type MMTV integration site family (Wnt)", "source": "glossary", "line_start": 729}
+{"unit_id": "ch47_all", "kind": "abbrev", "zh": "环磷酸腺苷", "en": "cyclic adenosine monophosphate (cAMP)", "source": "glossary", "line_start": 294}
+{"unit_id": "ch47_all", "kind": "abbrev", "zh": "环磷酸鸟苷", "en": "cyclic guanosine monophosphate (cGMP)", "source": "glossary", "line_start": 295}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "三磷酸鸟苷酶", "en": "GTPase", "source": "inferred", "line_start": 287}
+{"unit_id": "ch47_all", "kind": "concept", "zh": "化学引诱/化学排斥", "en": "chemoattraction/chemorepulsion", "source": "pdf", "line_start": 693}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "突触形成", "en": "synaptogenesis", "source": "glossary", "line_start": 6}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "突触消除", "en": "synapse elimination", "source": "inferred", "line_start": 27}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "神经肌肉接头", "en": "neuromuscular junction", "source": "inferred", "line_start": 20}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "运动神经元", "en": "motor neuron", "source": "glossary", "line_start": 20}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "肌纤维", "en": "muscle fiber", "source": "glossary", "line_start": 297}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "施旺细胞", "en": "Schwann cell", "source": "glossary", "line_start": 297}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "突触间隙", "en": "synaptic cleft", "source": "glossary", "line_start": 304}
+{"unit_id": "ch48_all", "kind": "abbrev", "zh": "乙酰胆碱受体", "en": "acetylcholine receptor (AChR)", "source": "glossary", "line_start": 315}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "集聚蛋白", "en": "agrin", "source": "glossary", "line_start": 463}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "层粘连蛋白", "en": "laminin", "source": "glossary", "line_start": 422}
+{"unit_id": "ch48_all", "kind": "abbrev", "zh": "低密度脂蛋白受体相关蛋白", "en": "low-density lipoprotein receptor-related protein 4 (LRP4)", "source": "glossary", "line_start": 445}
+{"unit_id": "ch48_all", "kind": "abbrev", "zh": "跨膜受体蛋白酪氨酸激酶", "en": "muscle-specific trk-related receptor with a kringle domain (MuSK)", "source": "glossary", "line_start": 474}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "突触受体相关蛋白", "en": "rapsyn", "source": "glossary", "line_start": 476}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "桥蛋白", "en": "gephyrin", "source": "glossary", "line_start": 693}
+{"unit_id": "ch48_all", "kind": "abbrev", "zh": "突触后致密物", "en": "postsynaptic density (PSD)", "source": "glossary", "line_start": 693}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "神经连接蛋白", "en": "neuroligin", "source": "glossary", "line_start": 715}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "神经外素", "en": "neurexin", "source": "glossary", "line_start": 919}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "神经束蛋白", "en": "neurofascin", "source": "glossary", "line_start": 204}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "锚蛋白 G", "en": "ankyrin G", "source": "glossary", "line_start": 204}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "活性带", "en": "active zone", "source": "glossary", "line_start": 382}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "接头皱褶", "en": "junctional fold", "source": "glossary", "line_start": 403}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "视网膜拓扑映射", "en": "retinotopic map", "source": "glossary", "line_start": 227}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "内网层", "en": "inner plexiform layer", "source": "glossary", "line_start": 84}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "给光细胞", "en": "ON cell", "source": "inferred", "line_start": 79}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "撤光细胞", "en": "OFF cell", "source": "glossary", "line_start": 79}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "嗅小球", "en": "olfactory glomerulus", "source": "glossary", "line_start": 138}
+{"unit_id": "ch48_all", "kind": "abbrev", "zh": "环磷酸腺苷", "en": "cyclic adenosine monophosphate (cAMP)", "source": "glossary", "line_start": 162}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "肝配蛋白", "en": "ephrin", "source": "glossary", "line_start": 227}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "血小板反应蛋白", "en": "thrombospondin", "source": "inferred", "line_start": 834}
+{"unit_id": "ch48_all", "kind": "abbrev", "zh": "补体受体 3", "en": "complement receptor 3 (CR3)", "source": "inferred", "line_start": 862}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "小胶质细胞", "en": "microglia", "source": "inferred", "line_start": 849}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "星形胶质细胞", "en": "astrocyte", "source": "inferred", "line_start": 826}
+{"unit_id": "ch48_all", "kind": "concept", "zh": "突触核", "en": "synaptic nucleus", "source": "inferred", "line_start": 540}
+{"unit_id": "ch48_all", "kind": "symbol", "zh": "Ca²⁺", "en": "Ca2+", "source": "inferred", "line_start": 428}
+{"unit_id": "ch48_all", "kind": "symbol", "zh": "乙酰胆碱受体亚基 α/β/γ/δ/ε", "en": "AChR subunits α/β/γ/δ/ε", "source": "inferred", "line_start": 607}
+{"unit_id": "ch48_all", "kind": "style", "zh": "专有名词用斜体", "en": "italicized proper nouns", "source": "inferred", "line_start": 50}
+{"unit_id": "ch48_all", "kind": "style", "zh": "阿拉伯数字（除“第一、第二”外）", "en": "Arabic numerals", "source": "inferred", "line_start": 4}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "关键时期", "en": "critical period", "source": "pdf", "line_start": 25}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "敏感期", "en": "sensitive period", "source": "pdf", "line_start": 23}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "印记", "en": "imprinting", "source": "pdf", "line_start": 30}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "视觉经验", "en": "visual experience", "source": "glossary", "line_start": 127}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "眼优势柱", "en": "ocular dominance column", "source": "inferred", "line_start": 218}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "单眼剥夺", "en": "monocular deprivation", "source": "inferred", "line_start": 179}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "弱视", "en": "amblyopia", "source": "inferred", "line_start": 159}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "外侧膝状体核", "en": "lateral geniculate nucleus (LGN)", "source": "glossary", "line_start": 161}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "视网膜神经节细胞", "en": "retinal ganglion cell (RGC)", "source": "glossary", "line_start": 161}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "感受野", "en": "receptive field (RF)", "source": "glossary", "line_start": 161}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "长时程抑制", "en": "long-term depression (LTD)", "source": "glossary", "line_start": 391}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "长时程增强", "en": "long-term potentiation (LTP)", "source": "glossary", "line_start": 401}
+{"unit_id": "ch49_all", "kind": "abbrev", "zh": "脉冲时序的可塑性（STDP）", "en": "spike timing-dependent plasticity (STDP)", "source": "glossary", "line_start": 399}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "稳态可塑性", "en": "homeostatic plasticity", "source": "glossary", "line_start": 401}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "抑制性中间神经元", "en": "inhibitory interneuron", "source": "glossary", "line_start": 406}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "树突棘", "en": "dendritic spine", "source": "inferred", "line_start": 431}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "神经元周围网", "en": "perineuronal net", "source": "inferred", "line_start": 538}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "勿动蛋白", "en": "Nogo", "source": "glossary", "line_start": 522}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "髓磷脂相关糖蛋白", "en": "myelin-associated glycoprotein (MAG)", "source": "glossary", "line_start": 522}
+{"unit_id": "ch49_all", "kind": "abbrev", "zh": "脑源性神经营养因子（BDNF）", "en": "brain-derived neurotrophic factor (BDNF)", "source": "glossary", "line_start": 505}
+{"unit_id": "ch49_all", "kind": "abbrev", "zh": "酪氨酸激酶（Trk）", "en": "tyrosine kinase (Trk)", "source": "glossary", "line_start": 505}
+{"unit_id": "ch49_all", "kind": "abbrev", "zh": "河豚毒素（TTX）", "en": "tetrodotoxin (TTX)", "source": "glossary", "line_start": 320}
+{"unit_id": "ch49_all", "kind": "abbrev", "zh": "γ-氨基丁酸（GABA）", "en": "γ-aminobutyric acid (GABA)", "source": "glossary", "line_start": 408}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "双耳时间差", "en": "interaural time difference (ITD)", "source": "glossary", "line_start": 682}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "视顶盖", "en": "optic tectum", "source": "inferred", "line_start": 634}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "上丘", "en": "superior colliculus (SC)", "source": "glossary", "line_start": 634}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "拓扑映射", "en": "topographic map", "source": "glossary", "line_start": 657}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "视网膜映射", "en": "retinotopic map", "source": "glossary", "line_start": 667}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "体感皮层", "en": "somatosensory cortex", "source": "glossary", "line_start": 758}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "仓鸮", "en": "barn owl", "source": "inferred", "line_start": 672}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "立体视觉", "en": "stereopsis", "source": "inferred", "line_start": 136}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "斜视", "en": "strabismus", "source": "inferred", "line_start": 136}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "弃儿养育院", "en": "foundling home", "source": "glossary", "line_start": 71}
+{"unit_id": "ch49_all", "kind": "concept", "zh": "依附性抑郁症", "en": "anaclitic depression", "source": "glossary", "line_start": 86}
+{"unit_id": "ch49_all", "kind": "style", "zh": "“关键期”与“关键时期”并用", "en": "critical period", "source": "inferred", "line_start": 357}
+{"unit_id": "ch50_all", "kind": "concept", "zh": "华勒氏变性", "en": "Wallerian degeneration", "source": "glossary", "line_start": 47}
+{"unit_id": "ch50_all", "kind": "concept", "zh": "轴突切断", "en": "axotomy", "source": "glossary", "line_start": 36}
+{"unit_id": "ch50_all", "kind": "concept", "zh": "华勒氏慢变性", "en": "Wallerian degeneration slow (Wlds)", "source": "glossary", "line_start": 68}
+{"unit_id": "ch50_all", "kind": "concept", "zh": "染色质溶解", "en": "chromatolysis", "source": "pdf", "line_start": 59}
+{"unit_id": "ch50_all", "kind": "concept", "zh": "髓鞘", "en": "myelin", "source": "pdf", "line_start": 58}
+{"unit_id": "ch50_all", "kind": "concept", "zh": "胶质瘢痕", "en": "glial scar", "source": "inferred", "line_start": 161}
+{"unit_id": "ch50_all", "kind": "concept", "zh": "神经形成", "en": "neurogenesis", "source": "glossary", "line_start": 27}
+{"unit_id": "ch50_all", "kind": "abbrev", "zh": "CNS", "en": "central nervous system", "source": "glossary", "line_start": 19}
+{"unit_id": "ch50_all", "kind": "concept", "zh": "周围神经系统", "en": "peripheral nervous system", "source": "glossary", "line_start": 19}
+{"unit_id": "ch50_all", "kind": "concept", "zh": "施旺细胞", "en": "Schwann cell", "source": "glossary", "line_start": 138}
+{"unit_id": "ch50_all", "kind": "concept", "zh": "少突胶质细胞", "en": "oligodendrocyte", "source": "glossary", "line_start": 144}
+{"unit_id": "ch50_all", "kind": "abbrev", "zh": "MAG", "en": "myelin-associated glycoprotein", "source": "glossary", "line_start": 333}
+{"unit_id": "ch50_all", "kind": "abbrev", "zh": "OMgp", "en": "oligodendrocyte-myelin glycoprotein", "source": "glossary", "line_start": 333}
+{"unit_id": "ch50_all", "kind": "abbrev", "zh": "CSPG", "en": "chondroitin sulphate proteoglycans", "source": "glossary", "line_start": 368}
+{"unit_id": "ch50_all", "kind": "abbrev", "zh": "cAMP", "en": "cyclic adenosine monophosphate", "source": "glossary", "line_start": 412}
+{"unit_id": "ch50_all", "kind": "abbrev", "zh": "CNTF", "en": "ciliary neurotrophic factor", "source": "glossary", "line_start": 421}
+{"unit_id": "ch50_all", "kind": "abbrev", "zh": "SOCS3", "en": "suppressor of cytokine signaling 3", "source": "inferred", "line_start": 422}
+{"unit_id": "ch50_all", "kind": "abbrev", "zh": "PTEN", "en": "phosphatase and tensin homolog", "source": "glossary", "line_start": 435}
+{"unit_id": "ch50_all", "kind": "abbrev", "zh": "mTOR", "en": "mammalian target of rapamycin", "source": "glossary", "line_start": 442}
+{"unit_id": "ch50_all", "kind": "abbrev", "zh": "JAK/STAT", "en": "Janus kinase-signal transducer and activator of transcription", "source": "glossary", "line_start": 444}
+{"unit_id": "ch50_all", "kind": "concept", "zh": "肌萎缩侧索硬化", "en": "amyotrophic lateral sclerosis (ALS)", "source": "glossary", "line_start": 118}
+{"unit_id": "ch50_all", "kind": "concept", "zh": "帕金森病", "en": "Parkinson disease (PD)", "source": "glossary", "line_start": 566}
+{"unit_id": "ch50_all", "kind": "abbrev", "zh": "ES", "en": "embryonic stem cell", "source": "glossary", "line_start": 595}
+{"unit_id": "ch50_all", "kind": "abbrev", "zh": "iPS", "en": "induced pluripotent stem cell", "source": "glossary", "line_start": 600}
+{"unit_id": "ch50_all", "kind": "abbrev", "zh": "RGC", "en": "retinal ganglion cell", "source": "glossary", "line_start": 430}
+{"unit_id": "ch50_all", "kind": "abbrev", "zh": "SC", "en": "superior colliculus", "source": "glossary", "line_start": 694}
+{"unit_id": "ch50_all", "kind": "concept", "zh": "壳核", "en": "putamen", "source": "glossary", "line_start": 575}
+{"unit_id": "ch50_all", "kind": "concept", "zh": "黑质", "en": "substantia nigra", "source": "inferred", "line_start": 576}
+{"unit_id": "ch50_all", "kind": "concept", "zh": "生长相关蛋白-43", "en": "growth-associated protein 43 (GAP-43)", "source": "inferred", "line_start": 386}
+{"unit_id": "ch50_all", "kind": "concept", "zh": "条件性损伤", "en": "conditioning lesion", "source": "inferred", "line_start": 394}
+{"unit_id": "ch50_all", "kind": "concept", "zh": "回缩球", "en": "retraction bulb", "source": "inferred", "line_start": 207}
+{"unit_id": "ch50_all", "kind": "concept", "zh": "烟酰胺腺嘌呤二核苷酸", "en": "nicotinamide adenine dinucleotide (NAD)", "source": "glossary", "line_start": 84}
+{"unit_id": "ch50_all", "kind": "concept", "zh": "烟酰胺单核苷酸腺嘌呤转移酶", "en": "nicotinamide mononucleotide adenylyltransferase (NMNAT)", "source": "inferred", "line_start": 84}
+{"unit_id": "ch50_all", "kind": "style", "zh": "轴突切断术", "en": "axotomy", "source": "glossary", "line_start": 56}
+{"unit_id": "ch50_all", "kind": "style", "zh": "中心法则", "en": "central dogma", "source": "pdf", "line_start": 25}
+{"unit_id": "ch50_all", "kind": "style", "zh": "神经胶质疤痕", "en": "glial scar", "source": "inferred", "line_start": 161}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "性", "en": "sex", "source": "pdf", "line_start": 36}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "性别", "en": "gender", "source": "pdf", "line_start": 36}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "染色体性别", "en": "chromosomal sex", "source": "glossary", "line_start": 40}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "性腺性别", "en": "gonadal sex", "source": "pdf", "line_start": 39}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "解剖性别", "en": "anatomical sex", "source": "pdf", "line_start": 38}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "性别认同", "en": "gender identity", "source": "pdf", "line_start": 46}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "性取向", "en": "sexual orientation", "source": "pdf", "line_start": 47}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "性别角色", "en": "gender role", "source": "pdf", "line_start": 44}
+{"unit_id": "ch51_all", "kind": "abbrev", "zh": "Y染色体性别决定区 (SRY)", "en": "sex-determining region on Y (SRY)", "source": "glossary", "line_start": 75}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "性二态行为", "en": "sexually dimorphic behavior", "source": "glossary", "line_start": 30}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "组织作用", "en": "organizing action", "source": "pdf", "line_start": 110}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "雄激素", "en": "androgens", "source": "glossary", "line_start": 140}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "雌激素", "en": "estrogens", "source": "pdf", "line_start": 140}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "睾酮", "en": "testosterone", "source": "pdf", "line_start": 141}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "5α-二氢睾酮", "en": "5α-dihydrotestosterone (DHT)", "source": "glossary", "line_start": 151}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "黄体酮", "en": "progesterone", "source": "inferred", "line_start": 141}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "芳香酶", "en": "aromatase", "source": "inferred", "line_start": 159}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "副中肾管", "en": "Müllerian duct", "source": "glossary", "line_start": 117}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "中肾管", "en": "Wolffian duct", "source": "glossary", "line_start": 116}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "副中肾管抑制物", "en": "Müllerian inhibiting substance (MIS)", "source": "glossary", "line_start": 119}
+{"unit_id": "ch51_all", "kind": "abbrev", "zh": "先天性肾上腺皮质增生症 (CAH)", "en": "congenital adrenal hyperplasia (CAH)", "source": "glossary", "line_start": 211}
+{"unit_id": "ch51_all", "kind": "abbrev", "zh": "雄激素不敏感综合症 (AIS)", "en": "androgen insensitivity syndrome (AIS)", "source": "glossary", "line_start": 226}
+{"unit_id": "ch51_all", "kind": "abbrev", "zh": "球海绵体肌脊髓核 (SNB)", "en": "spinal nucleus of the bulbocavernosus (SNB)", "source": "glossary", "line_start": 352}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "球海绵体肌", "en": "bulbocavernosus muscle", "source": "glossary", "line_start": 353}
+{"unit_id": "ch51_all", "kind": "abbrev", "zh": "终纹床核 (BNST)", "en": "bed nucleus of the stria terminalis (BNST)", "source": "glossary", "line_start": 467}
+{"unit_id": "ch51_all", "kind": "abbrev", "zh": "视前区性二态核团 (SDN-POA)", "en": "sexually dimorphic nucleus of the preoptic area (SDN-POA)", "source": "glossary", "line_start": 473}
+{"unit_id": "ch51_all", "kind": "abbrev", "zh": "高级发声中枢 (HVC)", "en": "high vocal center (HVC)", "source": "glossary", "line_start": 443}
+{"unit_id": "ch51_all", "kind": "abbrev", "zh": "古纹状体强健核 (RA)", "en": "robust nucleus of the archistriatum (RA)", "source": "glossary", "line_start": 443}
+{"unit_id": "ch51_all", "kind": "abbrev", "zh": "无效基因 (fru)", "en": "fruitless (fru)", "source": "glossary", "line_start": 280}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "信息素", "en": "pheromone", "source": "glossary", "line_start": 498}
+{"unit_id": "ch51_all", "kind": "abbrev", "zh": "主嗅上皮 (MOE)", "en": "main olfactory epithelium (MOE)", "source": "glossary", "line_start": 502}
+{"unit_id": "ch51_all", "kind": "abbrev", "zh": "犁鼻器 (VNO)", "en": "vomeronasal organ (VNO)", "source": "glossary", "line_start": 502}
+{"unit_id": "ch51_all", "kind": "abbrev", "zh": "下丘脑前间质核 (INAH)", "en": "interstitial nucleus of the anterior hypothalamus (INAH)", "source": "glossary", "line_start": 704}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "奥努夫罗维奇核", "en": "Onuf's nucleus", "source": "glossary", "line_start": 702}
+{"unit_id": "ch51_all", "kind": "concept", "zh": "催产素", "en": "oxytocin", "source": "glossary", "line_start": 602}
+{"unit_id": "ch51_all", "kind": "abbrev", "zh": "糖皮质激素受体 (GR)", "en": "glucocorticoid receptor (GR)", "source": "glossary", "line_start": 572}
+{"unit_id": "ch51_all", "kind": "style", "zh": "磁共振成像", "en": "magnetic resonance imaging (MRI)", "source": "inferred", "line_start": 718}
+{"unit_id": "ch51_all", "kind": "style", "zh": "正电子发射断层成像", "en": "positron emission tomography (PET)", "source": "inferred", "line_start": 797}

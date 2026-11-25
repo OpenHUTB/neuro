@@ -1,0 +1,680 @@
+{
+ "schema_version": "1.0",
+ "unit_id": "ch48_all",
+ "agent": "terms",
+ "status": "flagged",
+ "patches": [
+  {
+   "id": "g001",
+   "line_start": 463,
+   "line_end": 463,
+   "original": "聚集蛋白",
+   "replacement": "集聚蛋白",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "本章 25 处作“集聚蛋白”，仅 463、472、512 三处作“聚集蛋白”；术语表（chap0/preface.tex:276）agrin 亦作“集聚蛋白”，故统一为“集聚蛋白”。",
+   "confidence": 0.9,
+   "basis": "chap0/preface.tex:276；本章第464–526行"
+  },
+  {
+   "id": "g002",
+   "line_start": 512,
+   "line_end": 512,
+   "original": "聚集蛋白",
+   "replacement": "集聚蛋白",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同上：agrin 在本章应统一为“集聚蛋白”，此处为异名。",
+   "confidence": 0.9,
+   "basis": "chap0/preface.tex:276；本章第464、471行"
+  },
+  {
+   "id": "g003",
+   "line_start": 703,
+   "line_end": 703,
+   "original": "中央突触",
+   "replacement": "中枢突触",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "central synapse 在本章 8 处作“中枢突触”，仅 665、703、826 三处作“中央突触”；“中枢”与中枢神经系统一致，故统一为“中枢突触”。",
+   "confidence": 0.85,
+   "basis": "本章第637、646、649、715、726、757、918、919行"
+  },
+  {
+   "id": "g004",
+   "line_start": 753,
+   "line_end": 753,
+   "original": "神经肌肉突触",
+   "replacement": "神经肌肉接头",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "neuromuscular junction 在本章 32 处作“神经肌肉接头”，仅 22、753、808 三处作“神经肌肉突触”，应统一为“神经肌肉接头”。",
+   "confidence": 0.8,
+   "basis": "本章第20、296、637行；第22行同误"
+  },
+  {
+   "id": "g005",
+   "line_start": 862,
+   "line_end": 862,
+   "original": "补体受体 C3R",
+   "replacement": "补体受体 CR3",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "补体受体 3 的国际通行缩写为 CR3（complement receptor 3），“C3R”词序颠倒且非规范名称。",
+   "confidence": 0.75,
+   "basis": "免疫学通行命名 CR3"
+  },
+  {
+   "id": "g006",
+   "line_start": 909,
+   "line_end": 909,
+   "original": "裂隙",
+   "replacement": "突触间隙",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "synaptic cleft 在术语表（chap0/preface.tex:7005）作“突触间隙”，本章 11 处用“突触间隙”，此处单作“裂隙”，应补全。",
+   "confidence": 0.9,
+   "basis": "chap0/preface.tex:7005；本章第304、316、361行"
+  },
+  {
+   "id": "g007",
+   "line_start": 715,
+   "line_end": 715,
+   "original": "例如神经连接蛋白和神经配体",
+   "replacement": "例如神经外素和神经连接蛋白",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "术语表规定 neuroligin 为“神经连接蛋白”（preface:4686）、neurexin 为“神经外素”（preface:4671）；该图注把二者对调，导致“神经连接蛋白”同时指两种蛋白。",
+   "confidence": 0.82,
+   "basis": "chap0/preface.tex:4671、4686；本章第919行"
+  },
+  {
+   "id": "g008",
+   "line_start": 716,
+   "line_end": 716,
+   "original": "与表达神经配体的成纤维细胞共培养时，与这些细胞接触的轴突节段会形成突触前特化结构，其特征是聚集的神经连接蛋白",
+   "replacement": "与表达神经连接蛋白的成纤维细胞共培养时，与这些细胞接触的轴突节段会形成突触前特化结构，其特征是聚集的神经外素",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "按术语表 neuroligin=神经连接蛋白、neurexin=神经外素；成纤维细胞表达 neuroligin 时，轴突末梢聚集的应是 neurexin（神经外素）。",
+   "confidence": 0.8,
+   "basis": "chap0/preface.tex:4671、4686"
+  },
+  {
+   "id": "g009",
+   "line_start": 717,
+   "line_end": 717,
+   "original": "当神经元与表达神经连接蛋白的细胞共培养时，与这些细胞接触的树突会积累谷氨酸受体聚集体，并伴有支架分子（图中未显示）和聚集的神经配体。",
+   "replacement": "当神经元与表达神经外素的细胞共培养时，与这些细胞接触的树突会积累谷氨酸受体聚集体，并伴有支架分子（图中未显示）和聚集的神经连接蛋白。",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "B 图与 A 图相反：细胞表达 neurexin（神经外素），树突聚集 neuroligin（神经连接蛋白）；原文把两名称对调。",
+   "confidence": 0.8,
+   "basis": "chap0/preface.tex:4671、4686"
+  },
+  {
+   "id": "g010",
+   "line_start": 227,
+   "line_end": 227,
+   "original": "粗略\\textit{视网膜映射}",
+   "replacement": "粗略\\textit{视网膜拓扑映射}",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "retinotopic map 在术语表（chap0/preface.tex:6085）作“视网膜拓扑映射”；“视网膜映射”漏译“拓扑”。",
+   "confidence": 0.85,
+   "basis": "chap0/preface.tex:6085"
+  },
+  {
+   "id": "g011",
+   "line_start": 598,
+   "line_end": 598,
+   "original": "转录在突触后核中增强",
+   "replacement": "转录在突触核中增强",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "synaptic nucleus 在本章其余各处作“突触核”（540、545、562、586 行），此处“突触后核”为异称，应统一。",
+   "confidence": 0.85,
+   "basis": "本章第540、545、586行"
+  },
+  {
+   "id": "g012",
+   "line_start": 403,
+   "line_end": 403,
+   "original": "排列在交界褶皱上",
+   "replacement": "排列在连接褶皱上",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "junctional fold 在本章 4 处作“连接褶皱”（362、388、394、615 行），仅此处作“交界褶皱”，应统一为“连接褶皱”。",
+   "confidence": 0.8,
+   "basis": "本章第362、388、394、615行"
+  },
+  {
+   "id": "g013",
+   "line_start": 204,
+   "line_end": 204,
+   "original": "\\textit{锚定蛋白 G}",
+   "replacement": "\\textit{锚蛋白 G}",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "ankyrin G 在术语表（chap0/preface.tex:469）作“锚蛋白G”，本章“锚定蛋白 G”为误加“定”的异名。",
+   "confidence": 0.85,
+   "basis": "chap0/preface.tex:469"
+  },
+  {
+   "id": "g014",
+   "line_start": 50,
+   "line_end": 50,
+   "original": "\\textit{兰列}",
+   "replacement": "\\textit{兰利}",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "J. N. Langley 在术语表（chap0/preface.tex:3647）作“兰利”；“兰列”为形近误译，本章 5 处同误。",
+   "confidence": 0.85,
+   "basis": "chap0/preface.tex:3647"
+  },
+  {
+   "id": "g015",
+   "line_start": 51,
+   "line_end": 51,
+   "original": "\\textit{兰列}",
+   "replacement": "\\textit{兰利}",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "同第50行：人名 Langley 应作“兰利”。",
+   "confidence": 0.85,
+   "basis": "chap0/preface.tex:3647"
+  },
+  {
+   "id": "g016",
+   "line_start": 53,
+   "line_end": 53,
+   "original": "\\textit{兰列}",
+   "replacement": "\\textit{兰利}",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "同第50行：人名 Langley 应作“兰利”。",
+   "confidence": 0.85,
+   "basis": "chap0/preface.tex:3647"
+  },
+  {
+   "id": "g017",
+   "line_start": 64,
+   "line_end": 64,
+   "original": "\\textit{兰列}",
+   "replacement": "\\textit{兰利}",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "同第50行：人名 Langley 应作“兰利”。",
+   "confidence": 0.85,
+   "basis": "chap0/preface.tex:3647"
+  },
+  {
+   "id": "g018",
+   "line_start": 70,
+   "line_end": 70,
+   "original": "\\textit{兰列}",
+   "replacement": "\\textit{兰利}",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "同第50行：人名 Langley 应作“兰利”。",
+   "confidence": 0.85,
+   "basis": "chap0/preface.tex:3647"
+  }
+ ],
+ "inventory": [
+  {
+   "kind": "concept",
+   "zh": "突触形成",
+   "en": "synaptogenesis",
+   "source": "glossary",
+   "line_start": 6
+  },
+  {
+   "kind": "concept",
+   "zh": "突触消除",
+   "en": "synapse elimination",
+   "source": "inferred",
+   "line_start": 27
+  },
+  {
+   "kind": "concept",
+   "zh": "神经肌肉接头",
+   "en": "neuromuscular junction",
+   "source": "inferred",
+   "line_start": 20
+  },
+  {
+   "kind": "concept",
+   "zh": "运动神经元",
+   "en": "motor neuron",
+   "source": "glossary",
+   "line_start": 20
+  },
+  {
+   "kind": "concept",
+   "zh": "肌纤维",
+   "en": "muscle fiber",
+   "source": "glossary",
+   "line_start": 297
+  },
+  {
+   "kind": "concept",
+   "zh": "施旺细胞",
+   "en": "Schwann cell",
+   "source": "glossary",
+   "line_start": 297
+  },
+  {
+   "kind": "concept",
+   "zh": "突触间隙",
+   "en": "synaptic cleft",
+   "source": "glossary",
+   "line_start": 304
+  },
+  {
+   "kind": "abbrev",
+   "zh": "乙酰胆碱受体",
+   "en": "acetylcholine receptor (AChR)",
+   "source": "glossary",
+   "line_start": 315
+  },
+  {
+   "kind": "concept",
+   "zh": "集聚蛋白",
+   "en": "agrin",
+   "source": "glossary",
+   "line_start": 463
+  },
+  {
+   "kind": "concept",
+   "zh": "层粘连蛋白",
+   "en": "laminin",
+   "source": "glossary",
+   "line_start": 422
+  },
+  {
+   "kind": "abbrev",
+   "zh": "低密度脂蛋白受体相关蛋白",
+   "en": "low-density lipoprotein receptor-related protein 4 (LRP4)",
+   "source": "glossary",
+   "line_start": 445
+  },
+  {
+   "kind": "abbrev",
+   "zh": "跨膜受体蛋白酪氨酸激酶",
+   "en": "muscle-specific trk-related receptor with a kringle domain (MuSK)",
+   "source": "glossary",
+   "line_start": 474
+  },
+  {
+   "kind": "concept",
+   "zh": "突触受体相关蛋白",
+   "en": "rapsyn",
+   "source": "glossary",
+   "line_start": 476
+  },
+  {
+   "kind": "concept",
+   "zh": "桥蛋白",
+   "en": "gephyrin",
+   "source": "glossary",
+   "line_start": 693
+  },
+  {
+   "kind": "abbrev",
+   "zh": "突触后致密物",
+   "en": "postsynaptic density (PSD)",
+   "source": "glossary",
+   "line_start": 693
+  },
+  {
+   "kind": "concept",
+   "zh": "神经连接蛋白",
+   "en": "neuroligin",
+   "source": "glossary",
+   "line_start": 715
+  },
+  {
+   "kind": "concept",
+   "zh": "神经外素",
+   "en": "neurexin",
+   "source": "glossary",
+   "line_start": 919
+  },
+  {
+   "kind": "concept",
+   "zh": "神经束蛋白",
+   "en": "neurofascin",
+   "source": "glossary",
+   "line_start": 204
+  },
+  {
+   "kind": "concept",
+   "zh": "锚蛋白 G",
+   "en": "ankyrin G",
+   "source": "glossary",
+   "line_start": 204
+  },
+  {
+   "kind": "concept",
+   "zh": "活性带",
+   "en": "active zone",
+   "source": "glossary",
+   "line_start": 382
+  },
+  {
+   "kind": "concept",
+   "zh": "接头皱褶",
+   "en": "junctional fold",
+   "source": "glossary",
+   "line_start": 403
+  },
+  {
+   "kind": "concept",
+   "zh": "视网膜拓扑映射",
+   "en": "retinotopic map",
+   "source": "glossary",
+   "line_start": 227
+  },
+  {
+   "kind": "concept",
+   "zh": "内网层",
+   "en": "inner plexiform layer",
+   "source": "glossary",
+   "line_start": 84
+  },
+  {
+   "kind": "concept",
+   "zh": "给光细胞",
+   "en": "ON cell",
+   "source": "inferred",
+   "line_start": 79
+  },
+  {
+   "kind": "concept",
+   "zh": "撤光细胞",
+   "en": "OFF cell",
+   "source": "glossary",
+   "line_start": 79
+  },
+  {
+   "kind": "concept",
+   "zh": "嗅小球",
+   "en": "olfactory glomerulus",
+   "source": "glossary",
+   "line_start": 138
+  },
+  {
+   "kind": "abbrev",
+   "zh": "环磷酸腺苷",
+   "en": "cyclic adenosine monophosphate (cAMP)",
+   "source": "glossary",
+   "line_start": 162
+  },
+  {
+   "kind": "concept",
+   "zh": "肝配蛋白",
+   "en": "ephrin",
+   "source": "glossary",
+   "line_start": 227
+  },
+  {
+   "kind": "concept",
+   "zh": "血小板反应蛋白",
+   "en": "thrombospondin",
+   "source": "inferred",
+   "line_start": 834
+  },
+  {
+   "kind": "abbrev",
+   "zh": "补体受体 3",
+   "en": "complement receptor 3 (CR3)",
+   "source": "inferred",
+   "line_start": 862
+  },
+  {
+   "kind": "concept",
+   "zh": "小胶质细胞",
+   "en": "microglia",
+   "source": "inferred",
+   "line_start": 849
+  },
+  {
+   "kind": "concept",
+   "zh": "星形胶质细胞",
+   "en": "astrocyte",
+   "source": "inferred",
+   "line_start": 826
+  },
+  {
+   "kind": "concept",
+   "zh": "突触核",
+   "en": "synaptic nucleus",
+   "source": "inferred",
+   "line_start": 540
+  },
+  {
+   "kind": "symbol",
+   "zh": "Ca²⁺",
+   "en": "Ca2+",
+   "source": "inferred",
+   "line_start": 428
+  },
+  {
+   "kind": "symbol",
+   "zh": "乙酰胆碱受体亚基 α/β/γ/δ/ε",
+   "en": "AChR subunits α/β/γ/δ/ε",
+   "source": "inferred",
+   "line_start": 607
+  },
+  {
+   "kind": "style",
+   "zh": "专有名词用斜体",
+   "en": "italicized proper nouns",
+   "source": "inferred",
+   "line_start": 50
+  },
+  {
+   "kind": "style",
+   "zh": "阿拉伯数字（除“第一、第二”外）",
+   "en": "Arabic numerals",
+   "source": "inferred",
+   "line_start": 4
+  }
+ ],
+ "conflicts": [
+  {
+   "en": "agrin",
+   "variants": [
+    "集聚蛋白",
+    "聚集蛋白"
+   ],
+   "proposed_canonical": "集聚蛋白",
+   "basis": "chap0/preface.tex:276；本章正文25处用“集聚蛋白”"
+  },
+  {
+   "en": "neuromuscular junction",
+   "variants": [
+    "神经肌肉接头",
+    "神经肌肉突触"
+   ],
+   "proposed_canonical": "神经肌肉接头",
+   "basis": "本章32处用“神经肌肉接头”"
+  },
+  {
+   "en": "central synapse",
+   "variants": [
+    "中枢突触",
+    "中央突触"
+   ],
+   "proposed_canonical": "中枢突触",
+   "basis": "与中枢神经系统一致；本章8处用“中枢突触”"
+  },
+  {
+   "en": "active zone",
+   "variants": [
+    "活性带",
+    "活性区域",
+    "活性区",
+    "激活区",
+    "活跃区域"
+   ],
+   "proposed_canonical": "活性带",
+   "basis": "chap0/preface.tex:173；本章四处异名，语法审阅已部分改动但未统一"
+  },
+  {
+   "en": "junctional fold",
+   "variants": [
+    "接头皱褶",
+    "连接褶皱",
+    "交界褶皱"
+   ],
+   "proposed_canonical": "接头皱褶",
+   "basis": "chap0/preface.tex:3581；本章4处“连接褶皱”、1处“交界褶皱”"
+  },
+  {
+   "en": "synaptic cleft",
+   "variants": [
+    "突触间隙",
+    "突触裂隙",
+    "裂隙"
+   ],
+   "proposed_canonical": "突触间隙",
+   "basis": "chap0/preface.tex:7005"
+  },
+  {
+   "en": "olfactory glomerulus",
+   "variants": [
+    "嗅小球",
+    "小球",
+    "球状体",
+    "肾小球"
+   ],
+   "proposed_canonical": "嗅小球",
+   "basis": "chap0/preface.tex:2741"
+  },
+  {
+   "en": "neuroligin / neurexin",
+   "variants": [
+    "神经连接蛋白（neuroligin）",
+    "神经配体（neuroligin）",
+    "神经连接蛋白（neurexin）",
+    "神经外素（neurexin）"
+   ],
+   "proposed_canonical": "neuroligin=神经连接蛋白；neurexin=神经外素",
+   "basis": "chap0/preface.tex:4671、4686；第919行仍混用"
+  },
+  {
+   "en": "axon arbor",
+   "variants": [
+    "轴突分支",
+    "轴突树突"
+   ],
+   "proposed_canonical": "轴突分支",
+   "basis": "本章第241、527、630行用“分支”"
+  },
+  {
+   "en": "retinotopic map",
+   "variants": [
+    "视网膜拓扑映射",
+    "视网膜映射"
+   ],
+   "proposed_canonical": "视网膜拓扑映射",
+   "basis": "chap0/preface.tex:6085"
+  },
+  {
+   "en": "ankyrin G",
+   "variants": [
+    "锚蛋白G",
+    "锚定蛋白 G"
+   ],
+   "proposed_canonical": "锚蛋白 G",
+   "basis": "chap0/preface.tex:469"
+  },
+  {
+   "en": "laminin",
+   "variants": [
+    "层粘连蛋白",
+    "层连蛋白"
+   ],
+   "proposed_canonical": "层粘连蛋白",
+   "basis": "chap0/preface.tex:3753"
+  },
+  {
+   "en": "thrombospondin",
+   "variants": [
+    "血小板反应蛋白",
+    "血小板响应蛋白"
+   ],
+   "proposed_canonical": "血小板反应蛋白",
+   "basis": "通行译名；第834行"
+  },
+  {
+   "en": "complement receptor 3",
+   "variants": [
+    "CR3",
+    "C3R"
+   ],
+   "proposed_canonical": "CR3",
+   "basis": "免疫学通行缩写"
+  },
+  {
+   "en": "synaptic nucleus",
+   "variants": [
+    "突触核",
+    "突触后核",
+    "非突触核",
+    "突触外核"
+   ],
+   "proposed_canonical": "突触核／非突触核",
+   "basis": "本章540–586行以“突触核/非突触核”为主"
+  },
+  {
+   "en": "muscle fiber",
+   "variants": [
+    "肌纤维",
+    "肌肉纤维"
+   ],
+   "proposed_canonical": "肌纤维",
+   "basis": "术语表 muscle fiber→肌纤维"
+  },
+  {
+   "en": "olfactory receptor",
+   "variants": [
+    "嗅觉受体",
+    "气味受体"
+   ],
+   "proposed_canonical": "嗅觉受体",
+   "basis": "olfactory receptor 通行译名；本章两译名各约半数"
+  },
+  {
+   "en": "basal lamina",
+   "variants": [
+    "基底层",
+    "基底膜"
+   ],
+   "proposed_canonical": "基底层",
+   "basis": "本章16处作“基底层”；语法审阅已改361、398行，400、426行仍存"
+  },
+  {
+   "en": "MuSK",
+   "variants": [
+    "肌肉特异性受体酪氨酸激酶",
+    "跨膜受体蛋白酪氨酸激酶"
+   ],
+   "proposed_canonical": "肌肉特异性受体酪氨酸激酶",
+   "basis": "chap0/preface.tex:4550；本章12行13处用异名，跨章亦用，未逐条改动"
+  },
+  {
+   "en": "rostral",
+   "variants": [
+    "头端",
+    "嘴侧",
+    "延髓"
+   ],
+   "proposed_canonical": "头端／嘴侧（按语境）",
+   "basis": "英文摘录 chap48_en_excerpt.txt:116–127；语法审阅已改"
+  }
+ ],
+ "notes": "已通读全章929行并与 chap0/preface.tex 术语表核对；与 ch48_all__grammar.json 已改项目去重，未重复报同一行/同一错误。仍待全书层面裁定的主要问题：MuSK 在术语表作“肌肉特异性受体酪氨酸激酶”而本章及第57章统一使用“跨膜受体蛋白酪氨酸激酶”；第919行 neurexin/neuroligin 仍混用；active zone 仍有“活性区域/活性区/激活区”残留。"
+}

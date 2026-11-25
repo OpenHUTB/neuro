@@ -4996,5 +4996,803 @@
     "basis": "本章第152行"
    }
   ]
+ },
+ {
+  "unit_id": "ch45_all",
+  "line_start": 288,
+  "candidates": [
+   {
+    "original": "后脑囊泡分裂形成后脑，后脑会形成脑桥和小脑，以及中脑会产生延髓。",
+    "replacement": "后脑囊泡分裂形成后脑和髓脑，后脑会形成脑桥和小脑，髓脑会产生延髓。",
+    "agent": "grammar",
+    "basis": "神经胚胎学"
+   },
+   {
+    "original": "以及中脑会产生延髓",
+    "replacement": "以及髓脑会产生延髓",
+    "agent": "terms",
+    "basis": "第 272 行“菱脑分裂形成后脑和髓脑”；第 287 行“中脑……形成下丘和上丘”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch45_all",
+  "line_start": 365,
+  "candidates": [
+   {
+    "original": "前神经脊、丘脑\\textit{限制性间脑区}位于前脑前端和尾部 (间脑) 之间的边界，以及峡部\\textit{组织者细胞}、中脑和后脑的边界。",
+    "replacement": "前神经嵴、位于前脑前端与尾部（间脑）边界处的丘脑\\textit{限制性间脑区}，以及位于中脑和后脑边界的峡部\\textit{组织者细胞}。",
+    "agent": "grammar",
+    "basis": "图注语义与神经解剖学"
+   },
+   {
+    "original": "前神经脊、",
+    "replacement": "前神经嵴、",
+    "agent": "terms",
+    "basis": "第 354 行“前神经嵴”、第 366 行“前神经嵴是成纤维细胞生长因子的来源”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch45_all",
+  "line_start": 598,
+  "candidates": [
+   {
+    "original": "后脑菱形核(r1–r8)和HOX轮廓如左侧所示。",
+    "replacement": "后脑菱脑节（r1–r8）和 HOX 表达谱如左侧所示。",
+    "agent": "grammar",
+    "basis": "神经解剖学与分子生物学"
+   },
+   {
+    "original": "后脑菱形核(r1–r8)",
+    "replacement": "后脑菱脑节 (r1–r8)",
+    "agent": "terms",
+    "basis": "术语表 rhombomere→菱脑节；第 378 行“菱形节 3 和 4（共 7 个）”对应 r1–r8"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch45_all",
+  "line_start": 599,
+  "candidates": [
+   {
+    "original": "肱骨和腰椎水平",
+    "replacement": "臂部和腰部水平",
+    "agent": "grammar",
+    "basis": "解剖学通行译法"
+   },
+   {
+    "original": "在\\textit{外侧运动柱} 内",
+    "replacement": "在\\textit{外侧运动柱}内",
+    "agent": "terms",
+    "basis": "style_rules 体例约定；本章其余同类结构无空格"
+   },
+   {
+    "original": "脊髓的肱骨和腰椎水平",
+    "replacement": "脊髓的臂部和腰椎水平",
+    "agent": "terms",
+    "basis": "brachial plexus/臂部脊髓节段通行译法；第 656 行对应表述"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch45_all",
+  "line_start": 625,
+  "candidates": [
+   {
+    "original": "更多的延髓区域",
+    "replacement": "更靠头侧的区域",
+    "agent": "grammar",
+    "basis": "上下文与神经解剖学"
+   },
+   {
+    "original": "在中脑和后脑内更多的延髓区域表达",
+    "replacement": "在中脑和后脑内更靠尾侧的区域表达",
+    "agent": "terms",
+    "basis": "英文 caudal region；第 127 行“尾侧”正确译法"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch45_all",
+  "line_start": 645,
+  "candidates": [
+   {
+    "original": "菱形核R4",
+    "replacement": "菱脑节 r4",
+    "agent": "grammar",
+    "basis": "神经解剖学通行译法"
+   },
+   {
+    "original": "通常在菱形核R4",
+    "replacement": "通常在菱脑节 R4",
+    "agent": "terms",
+    "basis": "术语表 rhombomere→菱脑节；第 646 行 r2/r4 表述"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch45_all",
+  "line_start": 662,
+  "candidates": [
+   {
+    "original": "配位活性",
+    "replacement": "协同活性",
+    "agent": "grammar",
+    "basis": "上下文语义"
+   },
+   {
+    "original": "多个5'端的HOX基因",
+    "replacement": "多个 5' 端的同源异型基因",
+    "agent": "terms",
+    "basis": "术语表 Hox genes→同源异型基因；第 608、623 行"
+   },
+   {
+    "original": "的配位活性控制的",
+    "replacement": "的协同活性控制的",
+    "agent": "terms",
+    "basis": "第 665 行“相互抑制……转录交叉抑制”上下文；coordinated activity 语义"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch45_all",
+  "line_start": 698,
+  "candidates": [
+   {
+    "original": "Is11",
+    "replacement": "Isl1",
+    "agent": "grammar",
+    "basis": "基因命名规范"
+   },
+   {
+    "original": "Is11 和 Lhx1",
+    "replacement": "Isl1 和 Lhx1",
+    "agent": "terms",
+    "basis": "第 709 行“LIM 同源域蛋白 Isl1”；第 708 行“LIM 类同源结构域蛋白”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch45_all",
+  "line_start": 711,
+  "candidates": [
+   {
+    "original": "肝配蛋白 A A配体",
+    "replacement": "肝配蛋白 A 配体",
+    "agent": "grammar",
+    "basis": "原文校勘"
+   },
+   {
+    "original": "排斥肝配蛋白 A A配体",
+    "replacement": "排斥肝配蛋白 A 配体",
+    "agent": "terms",
+    "basis": "第 709 行“高水平排斥肝配蛋白 B 配体”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch45_all",
+  "line_start": 817,
+  "candidates": [
+   {
+    "original": "在重新连接的雪\\textit{初级听觉皮层}中",
+    "replacement": "在重新连接的雪貂\\textit{初级听觉皮层}中",
+    "agent": "grammar",
+    "basis": "上下文与原文校勘"
+   },
+   {
+    "original": "雪\\textit{初级听觉皮层}中",
+    "replacement": "雪貂\\textit{初级听觉皮层}中",
+    "agent": "terms",
+    "basis": "第 815 行“切除新生雪貂的\\textit{下丘}”；英文 ferret"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch46_all",
+  "line_start": 449,
+  "candidates": [
+   {
+    "original": "它们能够产生神经元并充当迁徙指南",
+    "replacement": "它们能够产生神经元并充当迁移的导向",
+    "agent": "grammar",
+    "basis": "style_rules 一.8 术语翻译错误"
+   },
+   {
+    "original": "充当迁徙指南",
+    "replacement": "充当迁移向导",
+    "agent": "terms",
+    "basis": "本章第 359 行“自由迁移”等迁移体例"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch46_all",
+  "line_start": 636,
+  "candidates": [
+   {
+    "original": "\\textit{神经营养物质}是研究最透彻的",
+    "replacement": "\\textit{神经营养蛋白}是研究最透彻的",
+    "agent": "grammar",
+    "basis": "style_rules 一.8 术语翻译错误"
+   },
+   {
+    "original": "\\textit{神经营养物质}是研究最透彻",
+    "replacement": "\\textit{神经营养蛋白}是研究最透彻",
+    "agent": "terms",
+    "basis": "本章第 640、662、663 等处均作“神经营养蛋白”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch47_all",
+  "line_start": 476,
+  "candidates": [
+   {
+    "original": "向同侧投射的颞叶视网膜轴突的比例",
+    "replacement": "向同侧投射的颞侧视网膜轴突的比例",
+    "agent": "grammar",
+    "basis": "视网膜解剖分区"
+   },
+   {
+    "original": "向同侧投射的颞叶视网膜轴突",
+    "replacement": "向同侧投射的颞侧视网膜轴突",
+    "agent": "terms",
+    "basis": "本章 439/448/522 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch47_all",
+  "line_start": 567,
+  "candidates": [
+   {
+    "original": "E. 信号蛋白可以通过与多种丛蛋白和神经毡蛋白受体相互作用",
+    "replacement": "E. 信号素可以通过与多种丛蛋白和神经毡蛋白受体相互作用",
+    "agent": "grammar",
+    "basis": "本章术语对照"
+   },
+   {
+    "original": "E. 信号蛋白可以通过",
+    "replacement": "E. 信号素可以通过",
+    "agent": "terms",
+    "basis": "preface.tex:6408；本章 71/84 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch47_all",
+  "line_start": 607,
+  "candidates": [
+   {
+    "original": "的颞叶视网膜轴突也避开了头顶盖中的这些斑块",
+    "replacement": "的颞侧视网膜轴突也避开了头顶盖中的这些斑块",
+    "agent": "grammar",
+    "basis": "视网膜解剖分区"
+   },
+   {
+    "original": "的颞叶视网膜轴突也避开了",
+    "replacement": "的颞侧视网膜轴突也避开了",
+    "agent": "terms",
+    "basis": "本章 439/448/522 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch47_all",
+  "line_start": 672,
+  "candidates": [
+   {
+    "original": "unc-6 是一种显示已知线虫梭状芽孢杆菌中调节轴突导向的基因",
+    "replacement": "unc-6 是一种已知在线虫中调节轴突导向的基因",
+    "agent": "grammar",
+    "basis": "模式生物常识"
+   },
+   {
+    "original": "是一种显示已知线虫梭状芽孢杆菌中调节轴突导向的基因",
+    "replacement": "是一种已知在秀丽隐杆线虫中调节轴突导向的基因",
+    "agent": "terms",
+    "basis": "glossary C. elegans 条；本章 673 行“秀丽隐杆线虫”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch47_all",
+  "line_start": 724,
+  "candidates": [
+   {
+    "original": "将在\\textit{结直肠癌缺失蛋白}中缺失的表达连合轴突吸引到脊髓的腹侧中线",
+    "replacement": "将表达\\textit{结直肠癌缺失蛋白}的连合轴突吸引到脊髓的腹侧中线",
+    "agent": "grammar",
+    "basis": "句意"
+   },
+   {
+    "original": "\\textit{轴突导向因子}将在\\textit{结直肠癌缺失蛋白}中缺失的表达连合轴突吸引",
+    "replacement": "\\textit{轴突导向因子}将表达\\textit{结直肠癌缺失蛋白}的连合轴突吸引",
+    "agent": "terms",
+    "basis": "glossary DCC 条；本章 305/667 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch49_all",
+  "line_start": 224,
+  "candidates": [
+   {
+    "original": "\\textit{突触末稍}",
+    "replacement": "\\textit{突触末梢}",
+    "agent": "grammar",
+    "basis": "字形"
+   },
+   {
+    "original": "突触末稍",
+    "replacement": "突触末梢",
+    "agent": "terms",
+    "basis": "术语表 synaptic terminal=突触末梢"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch49_all",
+  "line_start": 225,
+  "candidates": [
+   {
+    "original": "\\textit{突触末稍}柱状阵列",
+    "replacement": "\\textit{突触末梢}柱状阵列",
+    "agent": "grammar",
+    "basis": "字形"
+   },
+   {
+    "original": "突触末稍",
+    "replacement": "突触末梢",
+    "agent": "terms",
+    "basis": "术语表 synaptic terminal=突触末梢"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch49_all",
+  "line_start": 263,
+  "candidates": [
+   {
+    "original": "下腔静脉层逐渐分为每只眼睛的交替输入部位",
+    "replacement": "IVC 层逐渐分为每只眼睛的交替输入部位",
+    "agent": "grammar",
+    "basis": "神经解剖学术语/本章上下文"
+   },
+   {
+    "original": "下腔静脉层",
+    "replacement": "IVC 层",
+    "agent": "terms",
+    "basis": "章内第169、219、220、235、259行均作“IVC 层”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch49_all",
+  "line_start": 359,
+  "candidates": [
+   {
+    "original": "他们的大部分工作都涉及到使用老鼠，因为老鼠比\\textit{休伯尔}、\\textit{威泽尔}和他们的弟子研究的猫和猴子更容易进行机械分析。",
+    "replacement": "他们的大部分工作都涉及使用小鼠，因为与\\textit{休伯尔}、\\textit{威泽尔}及其弟子研究的猫和猴子相比，小鼠更容易进行机制分析。",
+    "agent": "grammar",
+    "basis": "术语/本章用词一致"
+   },
+   {
+    "original": "使用老鼠，因为老鼠比",
+    "replacement": "使用小鼠，因为小鼠比",
+    "agent": "terms",
+    "basis": "章内第364、365、371、437、456行均用“小鼠”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch49_all",
+  "line_start": 433,
+  "candidates": [
+   {
+    "original": "脊柱运动在出生后早期发育过程中尤为明显，脊柱动力学和数量的增加与行为变化有关。",
+    "replacement": "树突棘运动在出生后早期发育过程中尤为明显，树突棘动力学和数量的增加与行为变化有关。",
+    "agent": "grammar",
+    "basis": "神经科学术语/上下文"
+   },
+   {
+    "original": "脊柱运动在出生后早期",
+    "replacement": "树突棘运动在出生后早期",
+    "agent": "terms",
+    "basis": "本章第431、437、446行“树突棘”语境；glossary 树突棘=dendritic spine"
+   },
+   {
+    "original": "脊柱动力学和数量",
+    "replacement": "树突棘动力学和数量",
+    "agent": "terms",
+    "basis": "本章“树突棘”语境"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch49_all",
+  "line_start": 459,
+  "candidates": [
+   {
+    "original": "这些结果支持脊柱动力学与关键时期可塑性的联系。",
+    "replacement": "这些结果支持树突棘动力学与关键时期可塑性的联系。",
+    "agent": "grammar",
+    "basis": "神经科学术语"
+   },
+   {
+    "original": "支持脊柱动力学与",
+    "replacement": "支持树突棘动力学与",
+    "agent": "terms",
+    "basis": "本章树突棘语境"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch49_all",
+  "line_start": 460,
+  "candidates": [
+   {
+    "original": "脊柱运动可能是由于睁眼和闭眼输入双眼神经元的不平衡造成的",
+    "replacement": "树突棘运动可能是由于睁眼和闭眼输入到双眼神经元的不平衡造成的",
+    "agent": "grammar",
+    "basis": "神经科学术语/句法"
+   },
+   {
+    "original": "脊柱运动可能是由于",
+    "replacement": "树突棘运动可能是由于",
+    "agent": "terms",
+    "basis": "本章树突棘语境"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch49_all",
+  "line_start": 468,
+  "candidates": [
+   {
+    "original": "如图~\\ref{fig:49_4}~所示，脊柱的局部变化与眼优势柱的大规模结构变化有何关系？",
+    "replacement": "如图~\\ref{fig:49_4}~所示，树突棘的局部变化与眼优势柱的大规模结构变化有何关系？",
+    "agent": "grammar",
+    "basis": "神经科学术语"
+   },
+   {
+    "original": "脊柱的局部变化",
+    "replacement": "树突棘的局部变化",
+    "agent": "terms",
+    "basis": "本章树突棘语境"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch49_all",
+  "line_start": 498,
+  "candidates": [
+   {
+    "original": "通过脊柱的电生理记录和成像",
+    "replacement": "通过树突棘的电生理记录和成像",
+    "agent": "grammar",
+    "basis": "神经科学术语"
+   },
+   {
+    "original": "通过脊柱的电生理记录",
+    "replacement": "通过树突棘的电生理记录",
+    "agent": "terms",
+    "basis": "本章树突棘语境"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch49_all",
+  "line_start": 538,
+  "candidates": [
+   {
+    "original": "另一种可能的闭合剂是神经元网",
+    "replacement": "另一种可能的关闭因素是神经元周围网",
+    "agent": "grammar",
+    "basis": "术语通行译法/本章用词"
+   },
+   {
+    "original": "是神经元网，一种包裹",
+    "replacement": "是神经元周围网，一种包裹",
+    "agent": "terms",
+    "basis": "本章第540、896行；神经科学通行译名 perineuronal net=神经元周围网"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch49_all",
+  "line_start": 540,
+  "candidates": [
+   {
+    "original": "消化神经周围网的软骨素酶的注入可保持可塑性。",
+    "replacement": "注射消化神经元周围网的软骨素酶可保持可塑性。",
+    "agent": "grammar",
+    "basis": "汉语语序/术语一致"
+   },
+   {
+    "original": "消化神经周围网的软骨素酶",
+    "replacement": "消化神经元周围网的软骨素酶",
+    "agent": "terms",
+    "basis": "本章第538行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch49_all",
+  "line_start": 568,
+  "candidates": [
+   {
+    "original": "被分离到外侧膝状核中的交替层中",
+    "replacement": "被分离到外侧膝状体核中的交替层中",
+    "agent": "grammar",
+    "basis": "本章术语一致"
+   },
+   {
+    "original": "外侧膝状核中的交替层",
+    "replacement": "外侧膝状体核中的交替层",
+    "agent": "terms",
+    "basis": "术语表 LGN=外侧膝状体核；章内第161、217、568等处"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch49_all",
+  "line_start": 570,
+  "candidates": [
+   {
+    "original": "后来，终端通过改进过程被隔离。",
+    "replacement": "后来，末梢通过细化过程被隔离。",
+    "agent": "grammar",
+    "basis": "本章术语一致"
+   },
+   {
+    "original": "终端通过改进过程被隔离",
+    "replacement": "末梢通过细化过程被隔离",
+    "agent": "terms",
+    "basis": "章内第571行“末梢分枝”、第618行“回路细化”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch49_all",
+  "line_start": 625,
+  "candidates": [
+   {
+    "original": "将轴突从 2 个视网膜分离到外侧膝状核的不同层，然后分离到视觉皮层的不同列",
+    "replacement": "将轴突从 2 个视网膜分离到外侧膝状体核的不同层，然后分离到视觉皮层的不同柱",
+    "agent": "grammar",
+    "basis": "本章术语一致"
+   },
+   {
+    "original": "外侧膝状核的不同层，然后分离到视觉皮层的不同列",
+    "replacement": "外侧膝状体核的不同层，然后分离到视觉皮层的不同柱",
+    "agent": "terms",
+    "basis": "术语表 LGN 条目；CHANGELOG“神经元列→神经元柱”；章内第218、288、470行“柱”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch49_all",
+  "line_start": 631,
+  "candidates": [
+   {
+    "original": "\\subsection{视觉系统开发的许多方面都依赖于活动}",
+    "replacement": "\\subsection{视觉系统发育的许多方面都依赖于活动}",
+    "agent": "grammar",
+    "basis": "术语义项/本章用词"
+   },
+   {
+    "original": "视觉系统开发",
+    "replacement": "视觉系统发育",
+    "agent": "terms",
+    "basis": "本章第633行“依赖于活动发育”；全章“发育”用法"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch49_all",
+  "line_start": 839,
+  "candidates": [
+   {
+    "original": "年轻成年人的眼部优势可塑性程度",
+    "replacement": "年轻成年人的眼优势可塑性程度",
+    "agent": "grammar",
+    "basis": "本章术语一致"
+   },
+   {
+    "original": "眼部优势可塑性",
+    "replacement": "眼优势可塑性",
+    "agent": "terms",
+    "basis": "章内第365、728、835、878行“眼优势”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch50_all",
+  "line_start": 83,
+  "candidates": [
+   {
+    "original": "对该法规性质的深入了解",
+    "replacement": "对该规律性质的深入了解",
+    "agent": "grammar",
+    "basis": "上下文语义"
+   },
+   {
+    "original": "导致了对该法规性质的深入了解",
+    "replacement": "导致了对该调控性质的深入了解",
+    "agent": "terms",
+    "basis": "上下文“退化是主动调节的响应”；regulation 的生物学义项"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch50_all",
+  "line_start": 153,
+  "candidates": [
+   {
+    "original": "或染色质神经元的树突",
+    "replacement": "或染色质溶解的神经元的树突",
+    "agent": "grammar",
+    "basis": "上下文与术语"
+   },
+   {
+    "original": "染色质神经元的树突",
+    "replacement": "染色质溶解的神经元的树突",
+    "agent": "terms",
+    "basis": "英文 chromatolytic neurons；第 126 行 chromatolysis"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch50_all",
+  "line_start": 462,
+  "candidates": [
+   {
+    "original": "脊柱内迂回 。",
+    "replacement": "脊髓内迂回。",
+    "agent": "grammar",
+    "basis": "上下文解剖结构；标点规范"
+   },
+   {
+    "original": "脊柱内迂回",
+    "replacement": "脊髓内迂回",
+    "agent": "terms",
+    "basis": "上下文为脊髓损伤后环路重组；英文 intraspinal"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch51_all",
+  "line_start": 121,
+  "candidates": [
+   {
+    "original": "勒管抑制物的缺失导致",
+    "replacement": "副中肾管抑制物的缺失导致",
+    "agent": "grammar",
+    "basis": "上下文与解剖学名词"
+   },
+   {
+    "original": "导致\\textit{中肾管}吸收。",
+    "replacement": "导致\\textit{中肾管}退化。",
+    "agent": "grammar",
+    "basis": "原文语义；上下文"
+   },
+   {
+    "original": "勒管抑制物的缺失",
+    "replacement": "副中肾管抑制物的缺失",
+    "agent": "terms",
+    "basis": "glossary: preface.tex 4556"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch51_all",
+  "line_start": 150,
+  "candidates": [
+   {
+    "original": "体内所有\\textit{雌性激素}的专性前体",
+    "replacement": "体内所有\\textit{雌激素}的专性前体",
+    "agent": "grammar",
+    "basis": "内分泌学名词"
+   },
+   {
+    "original": "\\textit{雌性激素}",
+    "replacement": "\\textit{雌激素}",
+    "agent": "terms",
+    "basis": "全章统计：雌性激素 3 处"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch51_all",
+  "line_start": 232,
+  "candidates": [
+   {
+    "original": "比睾丸激素的结合紧密约 3 倍",
+    "replacement": "比睾酮的结合紧密约 3 倍",
+    "agent": "grammar",
+    "basis": "内分泌学名词；上下文"
+   },
+   {
+    "original": "结合比睾丸激素的结合",
+    "replacement": "结合比睾酮的结合",
+    "agent": "terms",
+    "basis": "全章统计：睾丸激素 7 处"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch51_all",
+  "line_start": 375,
+  "candidates": [
+   {
+    "original": "细胞核的运动神经元在出生时存在于男女两性中",
+    "replacement": "该核团的运动神经元在出生时存在于男女两性中",
+    "agent": "grammar",
+    "basis": "神经解剖学名词"
+   },
+   {
+    "original": "细胞核的运动神经元在出生时",
+    "replacement": "该核团的运动神经元在出生时",
+    "agent": "terms",
+    "basis": "本章 fig:51_7 图注语境：brain nucleus 与 cell nucleus 区分"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch51_all",
+  "line_start": 528,
+  "candidates": [
+   {
+    "original": "是性别歧视和指导男性与女性交配所必需的",
+    "replacement": "是辨别性别和指导雄性同雌性交配所必需的",
+    "agent": "grammar",
+    "basis": "CHANGELOG neuro 2.2.2；原文语义"
+   },
+   {
+    "original": "是性别歧视和指导",
+    "replacement": "是性别辨别和指导",
+    "agent": "terms",
+    "basis": "CHANGELOG: 歧视→辨别"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch51_all",
+  "line_start": 591,
+  "candidates": [
+   {
+    "original": "糖皮层激素协调",
+    "replacement": "糖皮质激素协调",
+    "agent": "grammar",
+    "basis": "内分泌学名词；上下文"
+   },
+   {
+    "original": "受体的糖皮层激素协调",
+    "replacement": "受体的糖皮质激素协调",
+    "agent": "terms",
+    "basis": "glossary: 糖皮质激素受体 (GR)"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch51_all",
+  "line_start": 791,
+  "candidates": [
+   {
+    "original": "他们似乎使用主要的嗅觉上皮细胞和球",
+    "replacement": "他们似乎使用的是主嗅上皮和主嗅球",
+    "agent": "grammar",
+    "basis": "神经解剖学名词；上下文"
+   },
+   {
+    "original": "使用主要的嗅觉上皮细胞和球。",
+    "replacement": "使用主嗅上皮和主嗅球。",
+    "agent": "terms",
+    "basis": "glossary: 主嗅上皮 (MOE) 4071；主嗅球 (MOB) 4068"
+   }
+  ]
  }
 ]
