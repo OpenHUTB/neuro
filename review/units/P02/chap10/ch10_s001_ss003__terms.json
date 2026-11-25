@@ -1,0 +1,36 @@
+{"schema_version":"1.0","unit_id":"ch10_s001_ss003","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":351,"line_end":351,"original":"未夹紧轴突","replacement":"未钳制轴突",
+   "category":"术语翻译错误","severity":"major","rationale":"clamp 在电生理语境固定译为“钳制/钳”，本处“夹紧”为机械义直译，与同章“电压钳”“未钳制条件”不一致，属术语误译。",
+   "confidence":0.85,"basis":"chap0/preface.tex:7743 Voltage-clamp=电压钳；chap31/chap31.tex:325 作“未钳制条件”；chap10.tex:73、410 均用“电压钳”。"},
+  {"id":"g002","line_start":385,"line_end":385,"original":"漏电流","replacement":"泄漏电流",
+   "category":"术语统一","severity":"minor","rationale":"同一概念 leakage current 在本章既作“泄漏电流”（定义处并加 \\textit）又作“漏电流”，本条按术语表与首次定义统一为“泄漏电流”。",
+   "confidence":0.75,"basis":"chap0/preface.tex:3870 leakage current=泄漏电流；chap10.tex:151 以 \\textit{泄漏电流} 定义并配符号 $I_l$。"},
+  {"id":"g003","line_start":419,"line_end":419,"original":"残余增加","replacement":"残留增加",
+   "category":"术语统一","severity":"minor","rationale":"416 行与 419 行同指动作电位后 \\ce{K+} 电导的 residual increase，前者作“残留增加”，后者作“残余增加”，属同词异译，按先出现者统一。",
+   "confidence":0.6,"basis":"chap10.tex:416 “\\ce{K+} 电导残留增加”与本章相邻段落同一英文表述对照。"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"动作电位","en":"action potential","source":"glossary","line_start":344},
+  {"kind":"concept","zh":"膜电导","en":"membrane conductance","source":"inferred","line_start":346},
+  {"kind":"concept","zh":"电压门控","en":"voltage-gated","source":"glossary","line_start":344},
+  {"kind":"concept","zh":"霍奇金-赫胥黎模型","en":"Hodgkin-Huxley model","source":"inferred","line_start":353},
+  {"kind":"concept","zh":"未钳制","en":"unclamped","source":"inferred","line_start":351},
+  {"kind":"concept","zh":"不应期","en":"refractory period","source":"glossary","line_start":392},
+  {"kind":"concept","zh":"绝对不应期","en":"absolute refractory period","source":"glossary","line_start":393},
+  {"kind":"concept","zh":"相对不应期","en":"relative refractory period","source":"inferred","line_start":394},
+  {"kind":"concept","zh":"后超极化","en":"after-hyperpolarization","source":"glossary","line_start":419},
+  {"kind":"concept","zh":"全有或全无","en":"all-or-none","source":"glossary","line_start":376},
+  {"kind":"concept","zh":"泄漏电流","en":"leakage current","source":"glossary","line_start":385},
+  {"kind":"symbol","zh":"钠电导 $g_\\text{Na}$","en":"Na+ conductance","source":"inferred","line_start":357},
+  {"kind":"symbol","zh":"泄漏电流 $I_l$","en":"$I_l$","source":"glossary","line_start":383},
+  {"kind":"abbrev","zh":"背根神经节（DRG）","en":"dorsal root ganglion (DRG)","source":"glossary","line_start":407},
+  {"kind":"style","zh":"专有名词斜体（\\textit{霍奇金}）","en":"italicized proper names","source":"inferred","line_start":346}
+ ],
+ "conflicts":[
+  {"en":"leakage current","variants":["泄漏电流","漏电流"],"proposed_canonical":"泄漏电流","basis":"chap0/preface.tex:3870 登记为“泄漏电流”；chap10.tex:151 以 \\textit{泄漏电流} 首次定义并配符号 $I_l$，但 159、160、171、506 行又作“漏电流”。"},
+  {"en":"unclamped","variants":["未夹紧","未钳制"],"proposed_canonical":"未钳制","basis":"clamp 全书译“钳制”（preface.tex:7743 Voltage-clamp=电压钳，5210 patch-clamp=膜片钳；chap31:325 用“未钳制条件”），本章 351 行“未夹紧”为孤例。"},
+  {"en":"residual increase","variants":["残留增加","残余增加"],"proposed_canonical":"残留增加","basis":"chap10.tex:416 与 419 相邻段落同指动作电位后 \\ce{K+} 电导的残余升高，用词不一。"},
+  {"en":"Hodgkin-Huxley","variants":["\\textit{霍奇金}-\\textit{赫胥黎}","霍奇金-赫胥黎"],"proposed_canonical":"\\textit{霍奇金}-\\textit{赫胥黎}","basis":"style_rules 二：专有名词须用 \\textit{} 包裹；同章 346、370、376、397、426 行均加斜体，352、353 行漏标（因需新增 \\textit 命令、改动命令集合，本次未出 patch）。"}
+ ],
+ "notes":"1) 352、353 行的\\textit{}缺失属体例问题，已列入 conflicts，但因硬性约束要求命令集合不变，未生成 patch。2) 418 行 \\ref{eq:9_resting_membrance_potential} 的标签拼写“membrance”有误，改标签会破坏交叉引用，故仅记录不建议在本单元修改。3) 344 行标题与 406、411 行图注中 \\ce{Na+} 后不加空格，正文则加空格，属排版层不统一，留给语法/体例 agent。4) “唤起另一个动作电位”“神经纤维细胞外刺激”等属搭配与语序问题，交由语法 agent 处理。5) 未通读英文摘录（该摘录仅含章首导言，不含本小节），可疑术语均以术语表与全书用词核对，无法确证者标 inferred。"}

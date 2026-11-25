@@ -1,0 +1,5 @@
+{"schema_version":"1.0","unit_id":"ch10_s008","agent":"grammar","status":"ok",
+ "patches":[{"id":"g001","line_start":913,"line_end":913,"original":"电压门控离子通道的表达、定位和功能状态在特定神经元中控制动作电位放电的速率和模式并不总是固定的","replacement":"控制特定神经元中动作电位放电的速率和模式的电压门控离子通道，其表达、定位和功能状态并不总是固定的","category":"语序不当","severity":"major","rationale":"原句把定语“在特定神经元中控制动作电位放电的速率和模式”置于中心语“电压门控离子通道”之后、谓语之前，读者会先误读为“功能状态……控制速率和模式”，句子主语与定语边界不清；将定语移回中心语之前，并以“其”复指，语义层次清晰。","confidence":0.78,"basis":"汉语长定语须前置；style_rules.md 第4条（语序不当）"},{"id":"g002","line_start":917,"line_end":917,"original":"细胞运输","replacement":"转运","category":"搭配不当","severity":"minor","rationale":"“细胞运输”不是汉语惯用搭配，此处指离子通道在细胞内的转运过程（trafficking），“控制特定离子通道转录或转运”动宾搭配自然。","confidence":0.62,"basis":"style_rules.md 第3、8条（搭配不当/术语）；仅作局部修正，不涉及全书统一译名"},{"id":"g003","line_start":918,"line_end":918,"original":"和与神经性疼痛等病症相关的过度兴奋","replacement":"以及与神经性疼痛等病症相关的过度兴奋","category":"搭配不当","severity":"minor","rationale":"“和与”两个连词连用，与后接的介宾结构“与……相关”叠用，读来拗口且并列关系不清；改为“以及”使“癫痫”与“过度兴奋”两个并列宾语界限分明。","confidence":0.6,"basis":"style_rules.md 第3、4条（搭配不当/语序）"}],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"未改动第914、915、916行：句法与指代均可成立。第917行行末有一个多余空格，属纯格式问题，未纳入 patch 以避免无实质收益的改动。"}

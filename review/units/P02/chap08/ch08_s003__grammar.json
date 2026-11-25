@@ -1,0 +1,18 @@
+{"schema_version":"1.0","unit_id":"ch08_s003","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":400,"line_end":400,"original":"信号序列从成熟蛋白上切下","replacement":"信号序列从成熟蛋白上被切下",
+   "category":"成分残缺","severity":"minor","rationale":"原句缺被动标记，主语“信号序列”与谓语“切下”构成主动语态，读成“信号序列切下了某物”，语义倒错；补“被”后与英文原意（is cleaved from the mature protein）一致，且不触动句末 \\cite。","confidence":0.82,"basis":"汉语被动句常规搭配；原文被动语义"},
+  {"id":"g002","line_start":418,"line_end":418,"original":"定点突变是一种基因工程，在这种工程中，特定的氨基酸残基会被替换或删除。","replacement":"定点突变是一种基因工程技术，在这种技术中，特定的氨基酸残基会被替换或删除。",
+   "category":"搭配不当","severity":"minor","rationale":"“基因工程”是学科/领域名，不能受“一种”计量；定点突变属于具体技术手段，应作“一种基因工程技术”，后文“这种工程”随之改为“这种技术”以保持指代一致。","confidence":0.75,"basis":"量词与中心语搭配；“基因工程”为领域名"},
+  {"id":"g003","line_start":372,"line_end":372,"original":"或者来自组织成重复基序的单个多肽链","replacement":"或者由组织成重复基序的单个多肽链构建",
+   "category":"句式杂糅","severity":"minor","rationale":"前两个并列项为“可以构建为……异源寡聚体”“作为……同源寡聚体”，均含构造义动词，第三项只剩“来自……多肽链”，动词缺失且与前两项句式不平行；补“由……构建”恢复并列结构。","confidence":0.66,"basis":"并列成分结构应一致；英文原文为 or from a single polypeptide chain"},
+  {"id":"g004","line_start":381,"line_end":381,"original":"根据使用电子和X射线衍射分析实验确定相关蛋白质的结构，预测二级结构区域","replacement":"根据使用电子和X射线衍射分析实验所确定的相关蛋白质结构，可以预测二级结构区域",
+   "category":"成分残缺","severity":"major","rationale":"“确定相关蛋白质的结构”作“根据”的宾语时缺定语标记，读作“确定……结构”这一动作而非“已确定的结构”，全句因此无主句、谓语悬空；改为“所确定的相关蛋白质结构”并在后一分句补出主语与情态，句子才成立。","confidence":0.62,"basis":"“根据+名词性短语”要求中心语为名词；原文为 based on structures determined by ..."},
+  {"id":"g005","line_start":421,"line_end":421,"original":"这表明该区域对通道功能的重要性","replacement":"这表明该氨基酸所在区域对通道功能的重要性",
+   "category":"指代不明","severity":"minor","rationale":"上句只说“通道蛋白中单个氨基酸的局部变化”，“该区域”既可读作单个氨基酸所在位置，也可读作整段通道蛋白，指代对象不清；显化为“该氨基酸所在区域”后语义唯一。","confidence":0.6,"basis":"指代对象需在上文有唯一先行语"},
+  {"id":"g006","line_start":392,"line_end":392,"original":"膜片段由亲水性残基的细胞质或细胞外片段（环）连接。","replacement":"膜片段由亲水性残基组成的细胞质或细胞外片段（环）连接。",
+   "category":"成分残缺","severity":"minor","rationale":"“亲水性残基的……片段”缺少“组成的”，使定语与中心语之间只剩领属关系，读成“亲水性残基所具有的片段”，与“由亲水性残基构成的连接环”这一原意不符。","confidence":0.58,"basis":"“由……组成”结构；“X 的片段”表领属而非构成"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"本小节另见若干跨小节译名不统一（“烟碱乙酰胆碱受体”与“烟碱型乙酰胆碱受体”并存，第390、395行）、以及“X 射线”与“X射线”空格不一致，均属术语/体例统一范畴，未在本文件中提出。"}

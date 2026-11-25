@@ -1,0 +1,16 @@
+{"schema_version":"1.0","unit_id":"ch10_s004","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":555,"line_end":555,"original":"对于大多数可兴奋细胞来说是常见的","replacement":"对于大多数可兴奋细胞来说是共有的",
+   "category":"搭配不当","severity":"minor","rationale":"“机制……是常见的”主谓搭配不合汉语习惯，原意为该基本机制为大多数可兴奋细胞所共有，宜用“共有的”。","confidence":0.62,"basis":"语义与汉语搭配习惯"},
+  {"id":"g002","line_start":557,"line_end":557,"original":"鱿鱼轴突异常简单","replacement":"乌贼轴突异常简单",
+   "category":"术语翻译错误","severity":"minor","rationale":"同指乌贼（squid）巨型轴突，第 555、564 行作“乌贼”，此处“鱿鱼”为同一动物的异名，造成同段指称不一致；仅作本处局部统一。","confidence":0.7,"basis":"上下文第 555、564 行“乌贼轴突”"},
+  {"id":"g003","line_start":558,"line_end":558,"original":"这些通道由在不同种类的神经细胞和肌肉细胞中广泛表达相关基因的亚家族编码。","replacement":"这些通道由相关基因的亚家族编码，这些基因在不同种类的神经细胞和肌肉细胞中广泛表达。",
+   "category":"句式杂糅","severity":"major","rationale":"原句把“由……亚家族编码”与“相关基因广泛表达”两种结构压进一个定语，字面成了“亚家族广泛表达相关基因的亚家族”，逻辑主语错位；拆开后“基因广泛表达”才成立。","confidence":0.72,"basis":"英文原意：encoded by subfamilies of related genes that are widely expressed in different kinds of nerve and muscle cells"},
+  {"id":"g004","line_start":563,"line_end":563,"original":"这些通道的分布在不同类型的神经元之间甚至在单个神经元的不同区域之间也不同。","replacement":"这些通道在不同类型的神经元之间、甚至在单个神经元的不同区域之间的分布也不同。",
+   "category":"语序不当","severity":"minor","rationale":"“分布在不同……之间……也不同”使状语与谓语错位，把“分布”提到句末作中心语后，状语层次（不同类型神经元之间／单个神经元不同区域之间）更清晰，并与“甚至”递进相配。","confidence":0.62,"basis":"汉语状语—中心语语序"},
+  {"id":"g005","line_start":564,"line_end":564,"original":"使神经元能够以比乌贼轴突更大范围的频率和模式激发动作电位","replacement":"使神经元能够以范围比乌贼轴突更大的频率和模式激发动作电位",
+   "category":"语序不当","severity":"minor","rationale":"“以比乌贼轴突更大范围的频率”中比较项与中心语错位，读来像“乌贼轴突更大范围”；调整为“范围比乌贼轴突更大的频率和模式”。","confidence":0.68,"basis":"比较结构语序"},
+  {"id":"g006","line_start":564,"line_end":564,"original":"从而允许比仅有 2 种类型的通道更为复杂的信息处理能力和调节控制","replacement":"从而支持比仅有 2 种类型的通道更为复杂的信息处理和调节控制",
+   "category":"搭配不当","severity":"major","rationale":"“允许……能力”动宾搭配不成立（allow for 直译），且“能力和调节控制”并列层次不齐；改为“支持……信息处理和调节控制”。","confidence":0.65,"basis":"动宾搭配与并列成分一致性"}
+ ],
+ "inventory":[],"conflicts":[],"notes":"第 558 行“\\ce{Ca^2+}通道”与第 562 行“\\ce{Ca^2+}和 \\ce{K+} 通道”空格体例不一，属排版体例、不属本 8 类错误，未出 patch。"}

@@ -1,0 +1,69 @@
+{
+ "unit_id": "ch09_s002_ss002",
+ "applied": [
+  {
+   "unit_id": "ch09_s002_ss002",
+   "line_start": 254,
+   "original": "并通过跨膜的负电位差驱动进入细胞",
+   "replacement": "同时也被跨膜的负电位差驱动进入细胞",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "主语为「\\ce{Na+}」，前一分句「倾向于沿着……浓度梯度流入细胞」中 \\ce{Na+} 是主动者，后一分句「通过跨膜的负电位差驱动进入细胞」却把 \\ce{Na+} 写成「驱动」的施动者，施受关系颠倒，读起来像 \\ce{Na+} 驱动自身。补出被动标记「被」并把并列关系理清为「同时也被……驱动」。",
+   "basis": "style_rules.md 第 7-9 行（搭配不当/成分残缺）；同小节第 260 行在描述同一驱动过程时用「驱动 \\ce{K+} 进入细胞的电力」，可见此处 \\ce{Na+} 应为受动者",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s002_ss002",
+   "line_start": 261,
+   "original": "膜电位去极化并远离 \\ce{K+} 平衡电位越多",
+   "replacement": "膜电位去极化并远离 \\ce{K+} 平衡电位的程度越大，将 \\ce{K+} 驱出细胞的净电化学驱动力就越大，因此净 \\ce{K+} 流出量也越大。\r\n",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "「远离……越多」不合汉语搭配：距离只能「越远」或「程度越大」，不能「越多」；且与后一分句「力就越大」构成「越……越……」时缺少可对应的量。改为「……的程度越大」与「就越大」相呼应。",
+   "basis": "style_rules.md 第 7 行（搭配不当）；同段第 262-263 行以「恰好平衡」「略高于」表述距离关系，可证此处指距离程度",
+   "confidence": 0.7,
+   "agent": "grammar",
+   "composed_from": [
+    "膜电位去极化并远离 \\ce{K+} 平衡电位越多",
+    "净电化学力"
+   ]
+  },
+  {
+   "unit_id": "ch09_s002_ss002",
+   "line_start": 263,
+   "original": " (−75 毫伏)",
+   "replacement": "（−75 毫伏）",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "本句前两处电位值均用全角括号「（−75 毫伏）」「（+55 毫伏）」，第三处却用半角「( )」，中英文标点混用，与全书体例不一致。",
+   "basis": "style_rules.md 第 11 行（中英文标点混用）；同句 263 行前两处及第 230、255 行同类数值均为全角括号",
+   "confidence": 0.9,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s002_ss002",
+   "line_start": 252,
+   "original": "静止的 \\ce{Na+} 通道",
+   "replacement": "静息的 \\ce{Na+} 通道",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "resting Na+ channel 指静息时开放的 Na+ 通道；全书“静息通道”64 处、“静止通道”仅 4 处，本小节标题及第 223 行均用“静息”，此处“静止”为局部孤例。",
+   "basis": "全书用词统计 静息通道 64 : 静止通道 4；chap09:221、223 的“静息”用法",
+   "confidence": 0.88,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch09_s002_ss002",
+   "line_start": 266,
+   "original": "膜电导率",
+   "replacement": "膜电导",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "conductance 是“电导”（单位 S），电导率对应 conductivity（S/m）；本小节第 269、271 行均作“膜电导”，全书“膜电导”58 处、“膜电导率”仅 2 处。",
+   "basis": "chap09:269、271 的“膜电导”；全书用词统计 58:2",
+   "confidence": 0.9,
+   "agent": "terms"
+  }
+ ]
+}

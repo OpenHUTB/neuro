@@ -1,0 +1,35 @@
+{"schema_version":"1.0","unit_id":"ch09_s002_ss002","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":252,"line_end":252,"original":"静止的 \\ce{Na+} 通道","replacement":"静息的 \\ce{Na+} 通道","category":"术语统一","severity":"minor","rationale":"resting Na+ channel 指静息时开放的 Na+ 通道；全书“静息通道”64 处、“静止通道”仅 4 处，本小节标题及第 223 行均用“静息”，此处“静止”为局部孤例。","confidence":0.88,"basis":"全书用词统计 静息通道 64 : 静止通道 4；chap09:221、223 的“静息”用法"},
+  {"id":"g002","line_start":260,"line_end":260,"original":"电力","replacement":"电驱动力","category":"术语翻译错误","severity":"major","rationale":"electrical driving force 应作“电驱动力”；本小节第 238–239 行已明确定义“电驱动力”，而“电力”在汉语中通常指电功率，属术语误译且前后不一致。","confidence":0.82,"basis":"chap09:238–239 的定义；全书 电驱动力 24 处、电力 12 处"},
+  {"id":"g003","line_start":261,"line_end":261,"original":"净电化学力","replacement":"净电化学驱动力","category":"术语统一","severity":"minor","rationale":"net electrochemical driving force 应与第 266 行“电化学驱动力”统一；全书“净电化学驱动力”4 处、“净电化学力”2 处。","confidence":0.78,"basis":"chap09:266 的“电化学驱动力”；全书用词统计 4:2"},
+  {"id":"g004","line_start":266,"line_end":266,"original":"膜电导率","replacement":"膜电导","category":"术语翻译错误","severity":"major","rationale":"conductance 是“电导”（单位 S），电导率对应 conductivity（S/m）；本小节第 269、271 行均作“膜电导”，全书“膜电导”58 处、“膜电导率”仅 2 处。","confidence":0.9,"basis":"chap09:269、271 的“膜电导”；全书用词统计 58:2"},
+  {"id":"g005","line_start":270,"line_end":270,"original":"化学力和电力","replacement":"化学驱动力和电驱动力","category":"术语统一","severity":"minor","rationale":"本小节第 238–239 行将二者定义为“化学驱动力”和“电驱动力”，此处简称“化学力和电力”既与定义不一致，且“电力”易误解为电功率，应统一。","confidence":0.8,"basis":"chap09:238–239；chap09:260 同问题"},
+  {"id":"g006","line_start":272,"line_end":272,"original":"静止细胞","replacement":"静息细胞","category":"术语统一","severity":"minor","rationale":"resting cell 全书多作“静息细胞”（8:6），本小节标题及第 223 行均用“静息”，此处应统一。","confidence":0.82,"basis":"全书用词统计 静息细胞 8 : 静止细胞 6；chap09:221、223"},
+  {"id":"g007","line_start":272,"line_end":272,"original":"高电导率","replacement":"高电导","category":"术语翻译错误","severity":"major","rationale":"high conductance 指“高电导”；“电导率”对应 conductivity，与本节第 269、271 行“膜电导”不一致。","confidence":0.9,"basis":"chap09:269、271；conductance 与 conductivity 的物理量区别"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"静息膜电位","en":"resting membrane potential","source":"pdf","line_start":230},
+  {"kind":"concept","zh":"静息电位","en":"resting potential","source":"pdf","line_start":243},
+  {"kind":"concept","zh":"平衡电位","en":"equilibrium potential","source":"inferred","line_start":230},
+  {"kind":"concept","zh":"电驱动力","en":"electrical driving force","source":"inferred","line_start":238},
+  {"kind":"concept","zh":"化学驱动力","en":"chemical driving force","source":"inferred","line_start":238},
+  {"kind":"concept","zh":"净驱动力","en":"net driving force","source":"inferred","line_start":239},
+  {"kind":"concept","zh":"电化学驱动力","en":"electrochemical driving force","source":"inferred","line_start":266},
+  {"kind":"concept","zh":"膜电导","en":"membrane conductance","source":"inferred","line_start":266},
+  {"kind":"concept","zh":"通量","en":"flux","source":"pdf","line_start":266},
+  {"kind":"concept","zh":"稳态","en":"steady state","source":"inferred","line_start":246},
+  {"kind":"concept","zh":"去极化","en":"depolarization","source":"inferred","line_start":255},
+  {"kind":"concept","zh":"渗透性","en":"permeability","source":"pdf","line_start":223},
+  {"kind":"concept","zh":"浓度梯度","en":"concentration gradient","source":"inferred","line_start":225},
+  {"kind":"concept","zh":"有机阴离子","en":"organic anion","source":"inferred","line_start":224},
+  {"kind":"symbol","zh":"$V_r$（静息膜电位）","en":"V_r","source":"inferred","line_start":230}
+ ],
+ "conflicts":[
+  {"en":"membrane conductance","variants":["膜电导","膜电导率","电导率"],"proposed_canonical":"膜电导","basis":"conductance 为电导（S），conductivity 才是电导率（S/m）；全书“膜电导”58 处、“膜电导率”2 处，本节 269、271 行亦作“膜电导”。"},
+  {"en":"resting (cell/channel)","variants":["静息","静止"],"proposed_canonical":"静息","basis":"全书“静息”535 处、“静止”194 处；“静息通道”64:4、“静息细胞”8:6，本小节标题及 223 行均用“静息”。"},
+  {"en":"electrical driving force","variants":["电驱动力","电力"],"proposed_canonical":"电驱动力","basis":"本小节 238–239 行定义为“电驱动力”；“电力”通常指电功率，易混淆。"},
+  {"en":"chemical driving force","variants":["化学驱动力","化学力"],"proposed_canonical":"化学驱动力","basis":"本小节 238–239 行定义为“化学驱动力”，全书 56:10。"},
+  {"en":"net electrochemical driving force","variants":["净电化学驱动力","净电化学力"],"proposed_canonical":"净电化学驱动力","basis":"全书 4:2，且与 266 行“电化学驱动力”保持一致。"}
+ ],
+ "notes":"permeability 依全书惯例保留“渗透性/可渗透”（渗透性 133 处、通透性仅 4 处），不采纳个别语法单元改为“通透性”的建议；$V_r$ 与 $V_m$ 在本章分别指静息膜电位与膜电位，非符号冲突，未改动。"}

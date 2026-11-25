@@ -1,167 +1,230 @@
-{"unit_id": "ch00_g007", "reason": "bad_category", "category": "符号/体例"}
-{"unit_id": "ch00_g014", "reason": "bad_category", "category": "术语错字"}
-{"unit_id": "ch00_g014", "reason": "bad_category", "category": "术语漏译"}
-{"unit_id": "ch00_g015", "reason": "bad_category", "category": "term_unification"}
-{"unit_id": "ch00_g016", "reason": "bad_category", "category": "术语不统一"}
-{"unit_id": "ch00_g017", "reason": "low_confidence", "line_start": 1507, "original": "辅助递质", "replacement": "共同递质"}
-{"unit_id": "ch00_g017", "reason": "bad_category", "category": "term_translation"}
-{"unit_id": "ch00_g017", "reason": "bad_category", "category": "term_unification"}
-{"unit_id": "ch00_g017", "reason": "bad_category", "category": "term_translation"}
-{"unit_id": "ch00_g017", "reason": "bad_category", "category": "term_translation"}
-{"unit_id": "ch00_g017", "reason": "bad_category", "category": "term_unification"}
-{"unit_id": "ch00_g020", "reason": "low_confidence", "line_start": 1737, "original": "结直肠癌缺失", "replacement": "结直肠癌缺失基因"}
-{"unit_id": "ch00_g022", "reason": "bad_category", "category": "terminology-error"}
-{"unit_id": "ch00_g022", "reason": "bad_category", "category": "terminology-error"}
-{"unit_id": "ch00_g022", "reason": "bad_category", "category": "terminology-consistency"}
-{"unit_id": "ch00_g022", "reason": "bad_category", "category": "terminology-consistency"}
-{"unit_id": "ch00_g022", "reason": "bad_category", "category": "terminology-consistency"}
-{"unit_id": "ch00_g022", "reason": "low_confidence", "line_start": 1990, "original": "电紧张传输", "replacement": "电紧张传递"}
-{"unit_id": "ch00_g023", "reason": "bad_category", "category": "术语翻译错误（人名音译）"}
-{"unit_id": "ch00_g023", "reason": "bad_category", "category": "术语翻译错误（人名音译）"}
-{"unit_id": "ch00_g023", "reason": "bad_category", "category": "术语翻译错误（人名音译）"}
-{"unit_id": "ch00_g023", "reason": "bad_category", "category": "术语翻译错误（人名音译）"}
-{"unit_id": "ch00_g023", "reason": "bad_category", "category": "术语翻译错误（概念）"}
-{"unit_id": "ch00_g024", "reason": "bad_category", "category": "缩写不规范"}
-{"unit_id": "ch00_g025", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g025", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g026", "reason": "bad_category", "category": "grammar-word-order"}
-{"unit_id": "ch00_g026", "reason": "bad_category", "category": "term-inconsistent"}
-{"unit_id": "ch00_g026", "reason": "bad_category", "category": "term-inconsistent"}
-{"unit_id": "ch00_g026", "reason": "bad_category", "category": "term-inconsistent"}
-{"unit_id": "ch00_g027", "reason": "bad_category", "category": "grammar-missing-component"}
-{"unit_id": "ch00_g027", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g027", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g027", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g027", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g028", "reason": "bad_category", "category": "grammar-style"}
-{"unit_id": "ch00_g028", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g028", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g028", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g029", "reason": "bad_category", "category": "grammar-missing-component"}
-{"unit_id": "ch00_g029", "reason": "bad_category", "category": "grammar-punctuation"}
-{"unit_id": "ch00_g029", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g029", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g030", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g030", "reason": "low_confidence", "line_start": 2685, "original": "桥蛋白", "replacement": "桥尾蛋白"}
-{"unit_id": "ch00_g031", "reason": "bad_category", "category": "grammar-punctuation"}
-{"unit_id": "ch00_g031", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g031", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g031", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g031", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g032", "reason": "bad_category", "category": "grammar-punctuation"}
-{"unit_id": "ch00_g032", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g032", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g032", "reason": "bad_category", "category": "term-inconsistent"}
-{"unit_id": "ch00_g033", "reason": "bad_category", "category": "grammar-punctuation"}
-{"unit_id": "ch00_g033", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g033", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g033", "reason": "bad_category", "category": "term-inconsistent"}
-{"unit_id": "ch00_g034", "reason": "bad_category", "category": "grammar-punctuation"}
-{"unit_id": "ch00_g034", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g034", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g035", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g035", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g035", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g035", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g035", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g035", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g035", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g036", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g036", "reason": "bad_category", "category": "term-unification"}
-{"unit_id": "ch00_g037", "reason": "bad_category", "category": "term-consistency"}
-{"unit_id": "ch00_g037", "reason": "bad_category", "category": "term-consistency"}
-{"unit_id": "ch00_g037", "reason": "bad_category", "category": "term-consistency"}
-{"unit_id": "ch00_g037", "reason": "bad_category", "category": "term-consistency"}
-{"unit_id": "ch00_g039", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g039", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g039", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g040", "reason": "original_not_unique", "line_start": 3625, "original": "约瑟夫$\\cdot$奥特曼"}
-{"unit_id": "ch00_g043", "reason": "bad_category", "category": "term-unification"}
-{"unit_id": "ch00_g043", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g043", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g043", "reason": "bad_category", "category": "term-mistranslation"}
-{"unit_id": "ch00_g046", "reason": "bad_category", "category": "体例"}
-{"unit_id": "ch00_g048", "reason": "bad_category", "category": "术语不完整"}
-{"unit_id": "ch00_g052", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g052", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g052", "reason": "bad_category", "category": "terminology-consistency"}
-{"unit_id": "ch00_g052", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g052", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g052", "reason": "bad_category", "category": "terminology-consistency"}
-{"unit_id": "ch00_g052", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g054", "reason": "bad_category", "category": "体例"}
-{"unit_id": "ch00_g055", "reason": "bad_category", "category": "术语误译"}
-{"unit_id": "ch00_g055", "reason": "bad_category", "category": "术语误译"}
-{"unit_id": "ch00_g057", "reason": "bad_category", "category": "术语用字"}
-{"unit_id": "ch00_g058", "reason": "bad_category", "category": "术语翻译"}
-{"unit_id": "ch00_g064", "reason": "bad_category", "category": "terminology-translation"}
-{"unit_id": "ch00_g064", "reason": "bad_category", "category": "terminology-conflict"}
-{"unit_id": "ch00_g064", "reason": "bad_category", "category": "terminology-translation"}
-{"unit_id": "ch00_g064", "reason": "bad_category", "category": "terminology-unification"}
-{"unit_id": "ch00_g065", "reason": "bad_category", "category": "consistency"}
-{"unit_id": "ch00_g065", "reason": "bad_category", "category": "symbol"}
-{"unit_id": "ch00_g067", "reason": "bad_category", "category": "terminology-consistency"}
-{"unit_id": "ch00_g067", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g068", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g069", "reason": "bad_category", "category": "terminology-consistency"}
-{"unit_id": "ch00_g069", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g070", "reason": "bad_category", "category": "term-consistency"}
-{"unit_id": "ch00_g070", "reason": "bad_category", "category": "term-consistency"}
-{"unit_id": "ch00_g070", "reason": "bad_category", "category": "term-transliteration"}
-{"unit_id": "ch00_g072", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g072", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g072", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g072", "reason": "bad_category", "category": "terminology-consistency"}
-{"unit_id": "ch00_g072", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g073", "reason": "bad_category", "category": "terminology-consistency"}
-{"unit_id": "ch00_g073", "reason": "bad_category", "category": "terminology-consistency"}
-{"unit_id": "ch00_g073", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g073", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g073", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g074", "reason": "bad_category", "category": "term-unification"}
-{"unit_id": "ch00_g074", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g075", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g075", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g075", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g075", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g076", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g076", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g076", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g076", "reason": "bad_category", "category": "term-consistency"}
-{"unit_id": "ch00_g077", "reason": "bad_category", "category": "term-unification"}
-{"unit_id": "ch00_g077", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g077", "reason": "bad_category", "category": "term-unification"}
-{"unit_id": "ch00_g077", "reason": "bad_category", "category": "term-unification"}
-{"unit_id": "ch00_g077", "reason": "bad_category", "category": "term-spelling"}
-{"unit_id": "ch00_g078", "reason": "bad_category", "category": "terminology"}
-{"unit_id": "ch00_g078", "reason": "bad_category", "category": "terminology"}
-{"unit_id": "ch00_g078", "reason": "bad_category", "category": "terminology"}
-{"unit_id": "ch00_g078", "reason": "bad_category", "category": "terminology"}
-{"unit_id": "ch00_g078", "reason": "bad_category", "category": "terminology"}
-{"unit_id": "ch00_g079", "reason": "bad_category", "category": "术语错误"}
-{"unit_id": "ch00_g079", "reason": "bad_category", "category": "术语错误"}
-{"unit_id": "ch00_g080", "reason": "bad_category", "category": "术语错误"}
-{"unit_id": "ch00_g080", "reason": "bad_category", "category": "术语错误"}
-{"unit_id": "ch00_g081", "reason": "bad_category", "category": "term-consistency"}
-{"unit_id": "ch00_g081", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g081", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g081", "reason": "bad_category", "category": "term-consistency"}
-{"unit_id": "ch00_g082", "reason": "bad_category", "category": "术语错误"}
-{"unit_id": "ch00_g082", "reason": "bad_category", "category": "术语错误"}
-{"unit_id": "ch00_g082", "reason": "bad_category", "category": "术语错误"}
-{"unit_id": "ch00_g083", "reason": "bad_category", "category": "术语错误"}
-{"unit_id": "ch00_g083", "reason": "bad_category", "category": "术语错误"}
-{"unit_id": "ch00_g084", "reason": "bad_category", "category": "术语错误"}
-{"unit_id": "ch00_g084", "reason": "bad_category", "category": "术语错误"}
-{"unit_id": "ch00_g084", "reason": "bad_category", "category": "术语错误"}
-{"unit_id": "ch00_g084", "reason": "bad_category", "category": "术语错误"}
-{"unit_id": "ch00_g084", "reason": "bad_category", "category": "术语错误"}
-{"unit_id": "ch00_g085", "agent": "terms", "reason": "bad_json:Invalid \\escape: line 24 column 29 (char 2516)"}
-{"unit_id": "ch00_g086", "reason": "bad_category", "category": "术语不统一"}
-{"unit_id": "ch00_g087", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g087", "reason": "bad_category", "category": "term-consistency"}
-{"unit_id": "ch00_g087", "reason": "bad_category", "category": "term-consistency"}
-{"unit_id": "ch00_g087", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g087", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g088", "reason": "bad_category", "category": "term-translation"}
-{"unit_id": "ch00_g088", "reason": "bad_category", "category": "term-consistency"}
+{"unit_id": "ch07_pre", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_pre", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_pre", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_pre", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_pre", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch07_pre", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch07_pre", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_pre", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch07_pre", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch07_s001", "reason": "protected", "line_start": 222, "original": "位于脊柱的起点"}
+{"unit_id": "ch07_s001", "reason": "protected", "line_start": 222, "original": "脊柱的起点"}
+{"unit_id": "ch07_s002", "reason": "low_confidence", "line_start": 280, "original": "最薄的单元是形成卷曲螺旋异二聚体的单体", "replacement": "最小的单元是形成卷曲螺旋异二聚体的单体"}
+{"unit_id": "ch07_s002", "reason": "bad_category", "category": "symbol"}
+{"unit_id": "ch07_s002", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s002", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s002", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s002", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s002", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s002", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s002", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s002", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s002", "reason": "bad_category", "category": "symbol"}
+{"unit_id": "ch07_s002", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s002", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s003", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s003", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s003", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s003", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s003", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s003", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s003", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s003", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s003", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s003", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s003", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s003", "reason": "bad_category", "category": "term"}
+{"unit_id": "ch07_s003_ss001", "reason": "protected", "line_start": 574, "original": "图中\\textit{树突}为含有长线粒体的树突主轴放大 6 万倍。"}
+{"unit_id": "ch07_s003_ss001", "reason": "bad_category", "category": "term_consistency"}
+{"unit_id": "ch07_s003_ss001", "reason": "bad_category", "category": "term_consistency"}
+{"unit_id": "ch07_s003_ss001", "reason": "bad_category", "category": "term_consistency"}
+{"unit_id": "ch07_s003_ss001", "reason": "bad_category", "category": "term_consistency"}
+{"unit_id": "ch07_s003_ss001", "reason": "bad_category", "category": "term_consistency"}
+{"unit_id": "ch07_s003_ss001", "reason": "bad_category", "category": "term_consistency"}
+{"unit_id": "ch07_s003_ss001", "reason": "bad_category", "category": "term_consistency"}
+{"unit_id": "ch07_s003_ss001", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s003_ss001", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s003_ss001", "reason": "bad_category", "category": "term_consistency"}
+{"unit_id": "ch07_s003_ss001", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s003_ss001", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s003_ss001", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s003_ss002", "reason": "low_confidence", "line_start": 585, "original": "构成细胞骨架纤维状元素的蛋白质", "replacement": "构成细胞骨架的纤维状元件的蛋白质"}
+{"unit_id": "ch07_s003_ss002", "reason": "low_confidence", "line_start": 593, "original": "凝乳蛋白", "replacement": "网格蛋白"}
+{"unit_id": "ch07_s003_ss002", "reason": "bad_category", "category": "term_consistency"}
+{"unit_id": "ch07_s003_ss002", "reason": "bad_category", "category": "term_consistency"}
+{"unit_id": "ch07_s003_ss002", "reason": "bad_category", "category": "term_consistency"}
+{"unit_id": "ch07_s003_ss002", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s003_ss002", "reason": "bad_category", "category": "term_consistency"}
+{"unit_id": "ch07_s003_ss002", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s004_ss001", "reason": "protected", "line_start": 619, "original": "粗糙内质网"}
+{"unit_id": "ch07_s004_ss001", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s004_ss001", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s004_ss001", "reason": "bad_category", "category": "term_consistency"}
+{"unit_id": "ch07_s004_ss001", "reason": "bad_category", "category": "term_consistency"}
+{"unit_id": "ch07_s004_ss001", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s004_ss001", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s004_ss001", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s004_ss001", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s004_ss001", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s004_ss002", "reason": "bad_category", "category": "术语错字"}
+{"unit_id": "ch07_s004_ss002", "reason": "bad_category", "category": "术语错字"}
+{"unit_id": "ch07_s006", "reason": "bad_category", "category": "term-translation"}
+{"unit_id": "ch07_s006", "reason": "bad_category", "category": "term-consistency"}
+{"unit_id": "ch07_s006", "reason": "bad_category", "category": "term-consistency"}
+{"unit_id": "ch07_s006", "reason": "bad_category", "category": "term-consistency"}
+{"unit_id": "ch07_s006", "reason": "bad_category", "category": "term-consistency"}
+{"unit_id": "ch07_s006_ss002", "reason": "protected", "line_start": 973, "original": "星形胶质细胞通过高亲和力转运蛋白摄取从突触间隙去除谷氨酸"}
+{"unit_id": "ch07_s006_ss002", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s006_ss002", "reason": "bad_category", "category": "term_consistency"}
+{"unit_id": "ch07_s006_ss002", "reason": "bad_category", "category": "term_consistency"}
+{"unit_id": "ch07_s006_ss002", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s006_ss002", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s006_ss002", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s006_ss002", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s006_ss002", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s006_ss002", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s006_ss003", "reason": "bad_category", "category": "term_consistency"}
+{"unit_id": "ch07_s006_ss003", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s006_ss003", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s006_ss003", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch07_s006_ss003", "reason": "bad_category", "category": "term_consistency"}
+{"unit_id": "ch07_s007", "reason": "protected", "line_start": 1106, "original": "流体从毛细管流入心室的方向"}
+{"unit_id": "ch07_s007", "reason": "protected", "line_start": 1106, "original": "流体从毛细管流入心室的方向"}
+{"unit_id": "ch08_s001", "reason": "bad_category", "category": "体例"}
+{"unit_id": "ch08_s002_ss001", "reason": "low_confidence", "line_start": 247, "original": "其中 1 西门子", "replacement": "这里 1 西门子"}
+{"unit_id": "ch08_s002_ss002", "reason": "protected", "line_start": 324, "original": "这与通常打开通道的配体结合位点不同"}
+{"unit_id": "ch08_s002_ss002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch08_s002_ss002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch08_s002_ss002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch08_s002_ss002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch08_s003", "reason": "protected", "line_start": 400, "original": "信号序列从成熟蛋白上切下"}
+{"unit_id": "ch08_s003", "reason": "low_confidence", "line_start": 392, "original": "膜片段由亲水性残基的细胞质或细胞外片段（环）连接。", "replacement": "膜片段由亲水性残基组成的细胞质或细胞外片段（环）连接。"}
+{"unit_id": "ch08_s003", "reason": "bad_category", "category": "体例"}
+{"unit_id": "ch08_s003_ss001", "reason": "protected", "line_start": 458, "original": "氨基序列不同"}
+{"unit_id": "ch08_s003_ss001", "reason": "protected", "line_start": 458, "original": "氨基序列不同"}
+{"unit_id": "ch08_s003_ss002", "reason": "bad_category", "category": "terminology_unification"}
+{"unit_id": "ch08_s003_ss002", "reason": "bad_category", "category": "terminology_unification"}
+{"unit_id": "ch08_s003_ss002", "reason": "bad_category", "category": "terminology_unification"}
+{"unit_id": "ch08_s003_ss002", "reason": "bad_category", "category": "terminology_unification"}
+{"unit_id": "ch08_s003_ss002", "reason": "bad_category", "category": "terminology_unification"}
+{"unit_id": "ch08_s003_ss002", "reason": "bad_category", "category": "terminology_unification"}
+{"unit_id": "ch08_s003_ss002", "reason": "bad_category", "category": "terminology_error"}
+{"unit_id": "ch08_s003_ss002", "reason": "bad_category", "category": "terminology_error"}
+{"unit_id": "ch08_s003_ss002", "reason": "bad_category", "category": "terminology_unification"}
+{"unit_id": "ch08_s003_ss002", "reason": "bad_category", "category": "terminology_unification"}
+{"unit_id": "ch08_s003_ss002", "reason": "bad_category", "category": "terminology_unification"}
+{"unit_id": "ch08_s003_ss002", "reason": "bad_category", "category": "terminology_unification"}
+{"unit_id": "ch08_s003_ss003", "reason": "protected", "line_start": 707, "original": "pro-val-pro 铰链"}
+{"unit_id": "ch08_s003_ss003", "reason": "bad_category", "category": "term-translation"}
+{"unit_id": "ch08_s003_ss003", "reason": "bad_category", "category": "term-unification"}
+{"unit_id": "ch08_s003_ss003", "reason": "bad_category", "category": "term-unification"}
+{"unit_id": "ch08_s003_ss003", "reason": "bad_category", "category": "term-unification"}
+{"unit_id": "ch08_s003_ss003", "reason": "bad_category", "category": "style"}
+{"unit_id": "ch08_s003_ss003", "reason": "bad_category", "category": "term-unification"}
+{"unit_id": "ch08_s003_ss003", "reason": "bad_category", "category": "term-unification"}
+{"unit_id": "ch08_s003_ss003", "reason": "bad_category", "category": "term-unification"}
+{"unit_id": "ch08_s003_ss003", "reason": "bad_category", "category": "term-unification"}
+{"unit_id": "ch08_s003_ss004", "reason": "bad_category", "category": "体例"}
+{"unit_id": "ch08_s003_ss004", "reason": "protected", "line_start": 823, "original": "梯度传输另一个离子"}
+{"unit_id": "ch09_pre", "reason": "bad_category", "category": "term translation"}
+{"unit_id": "ch09_pre", "reason": "bad_category", "category": "term consistency"}
+{"unit_id": "ch09_s001", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s001", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s001", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s001", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s001", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s001", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch09_s001", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch09_s001", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch09_s001", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch09_s001", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s001", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch09_s002_ss001", "reason": "bad_category", "category": "符号统一"}
+{"unit_id": "ch09_s002_ss001", "reason": "bad_category", "category": "符号统一"}
+{"unit_id": "ch09_s002_ss002", "reason": "low_confidence", "line_start": 266, "original": "与膜电导率的乘积", "replacement": "与膜电导的乘积"}
+{"unit_id": "ch09_s004", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s004", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s004", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s004", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s004", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch09_s004", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s004", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s005", "reason": "low_confidence", "line_start": 579, "original": "可以保持充电的离子细胞", "replacement": "可以维持离子的带电梯度"}
+{"unit_id": "ch09_s005", "reason": "protected", "line_start": 707, "original": "静息电位细胞（$ E_r $）的值由方程"}
+{"unit_id": "ch09_s005", "reason": "protected", "line_start": 707, "original": "静息电位细胞（$ E_r $）"}
+{"unit_id": "ch09_s006_ss001", "reason": "low_confidence", "line_start": 740, "original": "但由于其电容", "replacement": "但由于神经元的电容"}
+{"unit_id": "ch09_s006_ss001", "reason": "protected", "line_start": 750, "original": "2 个元素"}
+{"unit_id": "ch09_s006_ss001", "reason": "low_confidence", "line_start": 773, "original": "向外电流", "replacement": "外向电流"}
+{"unit_id": "ch09_s006_ss001", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch09_s006_ss001", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s006_ss001", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch09_s006_ss001", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s006_ss001", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s006_ss002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s006_ss002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s006_ss002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s006_ss002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s006_ss002", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch09_s006_ss002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s006_ss002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s006_ss002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s006_ss002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s006_ss002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s006_ss002", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch09_s006_ss002", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch09_s006_ss002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s006_ss003", "reason": "bad_category", "category": "term_mistranslation"}
+{"unit_id": "ch09_s006_ss003", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s006_ss003", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s006_ss003", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s006_ss003", "reason": "bad_category", "category": "term_mistranslation"}
+{"unit_id": "ch09_s006_ss004", "reason": "bad_category", "category": "term_unify"}
+{"unit_id": "ch09_s006_ss004", "reason": "bad_category", "category": "term_unify"}
+{"unit_id": "ch09_s006_ss004", "reason": "bad_category", "category": "term_unify"}
+{"unit_id": "ch09_s006_ss004", "reason": "bad_category", "category": "term_unify"}
+{"unit_id": "ch09_s006_ss004", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch09_s006_ss004", "reason": "bad_category", "category": "term_unify"}
+{"unit_id": "ch09_s006_ss004", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch09_s006_ss004", "reason": "bad_category", "category": "term_unify"}
+{"unit_id": "ch09_s007", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s007", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s007", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s007", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch09_s007", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch09_s007", "reason": "bad_category", "category": "term_translation"}
+{"unit_id": "ch09_s007", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s007", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s007", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch09_s007", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch10_s001_ss002", "reason": "bad_category", "category": "符号不一致"}
+{"unit_id": "ch10_s002", "reason": "bad_category", "category": "term_error"}
+{"unit_id": "ch10_s002", "reason": "bad_category", "category": "term_error"}
+{"unit_id": "ch10_s002", "reason": "bad_category", "category": "term_error"}
+{"unit_id": "ch10_s002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch10_s002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch10_s002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch10_s002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch10_s002", "reason": "bad_category", "category": "style"}
+{"unit_id": "ch10_s002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch10_s002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch10_s002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch10_s002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch10_s002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch10_s002", "reason": "bad_category", "category": "term_unification"}
+{"unit_id": "ch10_s004", "agent": "terms", "reason": "bad_json:Invalid \\escape: line 25 column 107 (char 2545)"}
+{"unit_id": "ch10_s004_ss001", "reason": "protected", "line_start": 631, "original": "使电压门控持久 \\ce{Na+} 电流成为主导"}
+{"unit_id": "ch10_s004_ss001", "reason": "protected", "line_start": 595, "original": "只有 2 个跨膜区域和 1 个 P 区域"}
+{"unit_id": "ch10_s004_ss001", "reason": "protected", "line_start": 631, "original": "电压门控持久 \\ce{Na+} 电流"}
+{"unit_id": "ch10_s004_ss003", "reason": "low_confidence", "line_start": 691, "original": "不同的电压门控、动力学特性", "replacement": "不同的电压门控特性、动力学特性"}
+{"unit_id": "ch10_s004_ss005", "reason": "low_confidence", "line_start": 766, "original": "来自静息的超极化", "replacement": "从静息状态开始的超极化"}
+{"unit_id": "ch10_s005", "reason": "bad_category", "category": "符号体例"}
+{"unit_id": "ch10_s005", "reason": "bad_category", "category": "符号体例"}
+{"unit_id": "ch10_s006", "reason": "protected", "line_start": 841, "original": "激发频率"}
+{"unit_id": "ch10_s007", "reason": "bad_category", "category": "成分赘余"}
+{"unit_id": "ch10_s007", "reason": "bad_category", "category": "terminology"}
+{"unit_id": "ch10_s007", "reason": "bad_category", "category": "terminology"}
+{"unit_id": "ch10_s007", "reason": "bad_category", "category": "terminology"}
+{"unit_id": "ch10_s007", "reason": "bad_category", "category": "style"}
+{"unit_id": "ch10_s007", "reason": "bad_category", "category": "terminology"}
+{"unit_id": "ch10_s009", "reason": "low_confidence", "line_start": 942, "original": "选择钠。", "replacement": "选择钠离子。"}
+{"unit_id": "ch10_s009", "reason": "low_confidence", "line_start": 948, "original": "多种基因产物异聚通道的形成", "replacement": "由多种基因产物形成异聚通道"}

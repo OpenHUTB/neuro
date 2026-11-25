@@ -1,0 +1,12 @@
+{"schema_version":"1.0","unit_id":"ch10_s004_ss004","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":730,"line_end":730,"original":"或来自同一 Kv 家族（异源通道）的不同基因产物","replacement":"也可以是来自同一 Kv 家族的不同基因产物（异源通道）","category":"语序不当","severity":"minor","rationale":"“异源通道”指由同一 Kv 家族的不同基因产物组装而成，括注应紧贴“不同基因产物”，现紧贴“同一 Kv 家族”，使同源/异源的界定错位；同时“可以是……或……”缺谓语中心，补出“也可以是”后并列项才对称。","confidence":0.68,"basis":"style_rules 一.4 语序不当；上下文 731 行“异聚组合”语义"},
+  {"id":"g002","line_start":735,"line_end":735,"original":"一种方法是通过是否存在失活","replacement":"一种方法是根据是否存在失活","category":"句式杂糅","severity":"minor","rationale":"“一种方法是……”与“通过……”两种句式叠加，“通过是否存在失活”不成状语；改为“根据是否存在失活”后与“区分……的方法”搭配。","confidence":0.72,"basis":"style_rules 一.5 句式杂糅"},
+  {"id":"g003","line_start":743,"line_end":743,"original":"具有失活 \\ce{K+} 电流的成分","replacement":"具有失活的 \\ce{K+} 电流成分","category":"搭配不当","severity":"minor","rationale":"“具有”的宾语是“成分”，“失活……电流的成分”中“的”使成分被限定为电流所有，语义走偏；改为“失活的 K+ 电流成分”才与“称为 A 型电流”承接一致。","confidence":0.72,"basis":"style_rules 一.3 搭配不当"},
+  {"id":"g004","line_start":748,"line_end":748,"original":"\\ce{Ca^2+}通道 3 家族","replacement":"\\ce{Ca^2+} 通道的 3 个家族","category":"语序不当","severity":"minor","rationale":"“通道 3 家族”为英文“three families of channels”的硬译，数量词位置不合汉语习惯且缺量词；改为“通道的 3 个家族”后与“与……的情况一样”衔接顺畅，并补上与其他行一致的命令后空格。","confidence":0.75,"basis":"style_rules 一.4 语序不当、一.2 成分残缺"},
+  {"id":"g005","line_start":748,"line_end":748,"original":"而且在静息状态下小量去极化也会导致稳态失活","replacement":"而且在静息状态下小幅去极化也会导致稳态失活","category":"搭配不当","severity":"minor","rationale":"“小量”多修饰可计量事物，修饰“去极化”这种幅度变化不合汉语习惯，应用“小幅”（或“微小”）。","confidence":0.7,"basis":"style_rules 一.3 搭配不当"},
+  {"id":"g006","line_start":752,"line_end":752,"original":"（因此另一个名称“M-current”的起源）","replacement":"（因此又称“M 电流”）","category":"成分残缺","severity":"minor","rationale":"“因此另一个名称……的起源”是英文“(hence the origin of the alternative name …)”的逐字直译，缺谓语、句意不完整；改为“因此又称‘M 电流’”既补足句子，也把正文中的英文名改为中文表述。","confidence":0.7,"basis":"style_rules 一.2 成分残缺、二.19 尽量不用英文"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"同小节内“成分”（735、743 行）与“分量”（738 行）并存，均对应 component，属术语统一问题，交术语 agent；744 行“$\\alpha$-亚基”与 710 行“$\\alpha$ 亚基”写法不一致，亦建议由体例/术语 agent 统一。"}

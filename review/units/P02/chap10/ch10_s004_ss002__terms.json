@@ -1,0 +1,37 @@
+{"schema_version":"1.0","unit_id":"ch10_s004_ss002","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":675,"line_end":675,"original":"伤害受体","replacement":"伤害感受器",
+   "category":"术语翻译错误","severity":"major",
+   "rationale":"nociceptor 的通行译名为“伤害感受器”，术语表中 mechanical/polymodal/silent/thermal nociceptor 均译作“伤害感受器（伤害性感受器）”；“伤害受体”易与 receptor（受体）混淆，且与术语表不一致。",
+   "confidence":0.92,"basis":"chap0/preface.tex:4183 中英对照表（mechanical nociceptor → 机械性伤害感受器）"},
+  {"id":"g002","line_start":675,"line_end":675,"original":"外围感觉神经元","replacement":"周围感觉神经元",
+   "category":"术语统一","severity":"minor",
+   "rationale":"同一段第 674 行已用“周围神经系统”，术语表亦将 peripheral nervous system 定为“周围神经系统”；此处 peripheral sensory neurons 应统一为“周围感觉神经元”。",
+   "confidence":0.72,"basis":"glossary_hits: peripheral nervous system → 周围神经系统；本段 674 行内部一致"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"电压门控钠通道","en":"voltage-gated sodium channel","source":"pdf","line_start":669},
+  {"kind":"symbol","zh":"Nav1.1–Nav1.9","en":"Nav1.1–Nav1.9","source":"inferred","line_start":672},
+  {"kind":"concept","zh":"α 亚基","en":"α subunit","source":"inferred","line_start":671},
+  {"kind":"concept","zh":"周围神经系统","en":"peripheral nervous system","source":"glossary","line_start":674},
+  {"kind":"concept","zh":"自主神经元","en":"autonomic neuron","source":"inferred","line_start":674},
+  {"kind":"concept","zh":"感觉神经元","en":"sensory neuron","source":"inferred","line_start":674},
+  {"kind":"concept","zh":"伤害感受器","en":"nociceptor","source":"glossary","line_start":675},
+  {"kind":"concept","zh":"痛觉初级感觉神经元","en":"pain-sensing primary sensory neuron","source":"inferred","line_start":675},
+  {"kind":"concept","zh":"失活动力学","en":"inactivation kinetics","source":"inferred","line_start":676},
+  {"kind":"concept","zh":"骨骼肌纤维","en":"skeletal muscle fiber","source":"inferred","line_start":677},
+  {"kind":"concept","zh":"心肌","en":"cardiac muscle","source":"inferred","line_start":677},
+  {"kind":"concept","zh":"抑制性中间神经元","en":"inhibitory interneuron","source":"glossary","line_start":681},
+  {"kind":"concept","zh":"γ-氨基丁酸能","en":"GABAergic","source":"glossary","line_start":681},
+  {"kind":"concept","zh":"功能丧失突变","en":"loss-of-function mutation","source":"inferred","line_start":681},
+  {"kind":"concept","zh":"婴儿严重肌阵挛性癫痫","en":"Dravet syndrome","source":"glossary","line_start":681}
+ ],
+ "conflicts":[
+  {"en":"nociceptor","variants":["伤害受体","伤害感受器","伤害性感受器"],"proposed_canonical":"伤害感受器",
+   "basis":"chap0/preface.tex:4183、5588、7165 术语表；伤害受体为误译，伤害性感受器为词表内变体，统一取“伤害感受器”"},
+  {"en":"peripheral sensory neuron","variants":["外围感觉神经元","周围感觉神经元"],"proposed_canonical":"周围感觉神经元",
+   "basis":"术语表 peripheral nervous system → 周围神经系统；同段 674 行已用“周围神经系统”"},
+  {"en":"voltage-gated Na+ channel（书写体例）","variants":["电压门控~\\ce{Na+}通道","电压门控~\\ce{Na+} 通道","电压门控 \\ce{Na+} 电流"],"proposed_canonical":"电压门控~\\ce{Na+} 通道",
+   "basis":"全章以波浪号连接“电压门控”与化学式，化学式与中文间留空格；本小节 669/671/677 三种写法并存"}
+ ],
+ "notes":"标题 669 行用 \\ce{Na+}，而本章其他小节标题（51、252 行）用“钠/钾”中文全称；因命令集合不得改动，未提 patch，仅记录。另：$\\alpha$ 亚基与 $\\alpha$-亚基在本章并存，属排印体例问题，未提 patch。"}

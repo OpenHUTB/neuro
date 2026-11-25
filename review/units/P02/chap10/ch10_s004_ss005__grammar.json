@@ -1,0 +1,22 @@
+{"schema_version":"1.0","unit_id":"ch10_s004_ss005","agent":"grammar","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":761,"line_end":761,"original":"循环核苷酸","replacement":"环核苷酸",
+   "category":"术语翻译错误","severity":"major",
+   "rationale":"“cyclic nucleotide”的通行译名为“环核苷酸”，“循环核苷酸”是字面误译；且本节第 764、765 行及本章第 572、577、590–592、620–624、893、945 行均用“环核苷酸”，标题与正文自相矛盾。",
+   "confidence":0.97,"basis":"style_rules 一.8 及本章内部用词一致；第 765 行“环核苷酸门控阳离子通道”"},
+  {"id":"g002","line_start":765,"line_end":765,"original":"在 \\ce{K+} 通道的选择性过滤器中发现的 4 个负结合位点中只有 2 个","replacement":"只具有在 \\ce{K+} 通道的选择性过滤器中发现的 4 个负结合位点中的 2 个",
+   "category":"语序不当","severity":"minor",
+   "rationale":"原句“这些通道在……位点中只有 2 个”把处所状语放在谓语前，字面成了“通道位于结合位点之中”，且“只有 2 个”缺中心语；改为“只具有……4 个负结合位点中的 2 个”后主谓宾与比较关系均清楚，未改变原意。",
+   "confidence":0.72,"basis":"style_rules 一.3、一.4；英文原意为这些通道只具有 K+ 通道选择性过滤器中 4 个负结合位点中的 2 个"},
+  {"id":"g003","line_start":765,"line_end":765,"original":"逆转电位","replacement":"反转电位",
+   "category":"术语翻译错误","severity":"minor",
+   "rationale":"“reversal potential”在生理学中通行译作“反转电位”，本章第 286 行亦用“反转电位”；“逆转电位”属局部异译，此处仅作局部修正，不涉及全书统一。",
+   "confidence":0.7,"basis":"第 286 行“即它们的反转电位”；style_rules 一.8"},
+  {"id":"g004","line_start":766,"line_end":766,"original":"来自静息的超极化","replacement":"从静息状态开始的超极化",
+   "category":"搭配不当","severity":"minor",
+   "rationale":"“来自静息”是“hyperpolarization from rest”的硬译，“来自”与“静息”（状态）搭配不合汉语习惯；改为“从静息状态开始的超极化”既通顺又保留“相对于静息”的方向含义。",
+   "confidence":0.55,"basis":"style_rules 一.3；同段语境“在动作电位之后……会打开通道”"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"仅审阅 761–769 行；渗透性（第 765 行）与本章第 4、32、33、47、54、537 行一致，未改；“D~所示”为本章通行排版（第 12、592 行同），未改。"}

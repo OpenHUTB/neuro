@@ -1,0 +1,17 @@
+{
+ "unit_id": "ch07_s006",
+ "applied": [
+  {
+   "unit_id": "ch07_s006",
+   "line_start": 770,
+   "original": "双星形胶质细胞在神经细胞体",
+   "replacement": "两个星形胶质细胞在神经细胞体",
+   "category": "搭配不当",
+   "severity": "major",
+   "rationale": "“双星形胶质细胞”是英文 two astrocytes 的逐字硬译：汉语没有“双+名词”表数量的搭配，且“双星形……”易被读成一种细胞类型（如双极细胞），与图注（D）中“其中一个星形胶质细胞”所隐含的“两个”数量相矛盾。",
+   "basis": "图注（B）（D）逻辑：两个细胞中的一个发出分支形成另一个巢，英文对应 two astrocytes；《现代汉语词典》“双”作数量修饰须带量词（一双、两个）。",
+   "confidence": 0.66,
+   "agent": "grammar"
+  }
+ ]
+}

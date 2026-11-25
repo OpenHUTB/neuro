@@ -1,0 +1,94 @@
+{
+ "unit_id": "ch10_s003",
+ "applied": [
+  {
+   "unit_id": "ch10_s003",
+   "line_start": 540,
+   "original": "足以容纳一个 \\ce{Na+} 接触一个水分子",
+   "replacement": "足以容纳一个与一个水分子接触的 \\ce{Na+}",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“容纳一个 Na+ 接触一个水分子”中“容纳”带的是主谓短语作宾语，动宾与述宾结构不匹配，句子不成话；改为“容纳一个与一个水分子接触的 Na+”，使“容纳”的宾语为名词性成分，语义（横截面恰好容纳一个与一个水分子接触的 Na+）不变。",
+   "basis": "style_rules.md 一、第3类搭配不当；现代汉语“容纳+名词性宾语”的常规结构",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch10_s003",
+   "line_start": 541,
+   "original": "比选择性过滤器的尺寸大",
+   "replacement": "比选择性过滤器大",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "原句把离子与“尺寸”作比较（“……K+ 比选择性过滤器的尺寸大”），比较项不对等；删去“的尺寸”后比较双方同为通道/过滤器，逻辑与汉语习惯均通顺。",
+   "basis": "style_rules.md 一、第3类搭配不当；比较句要求比较项同类",
+   "confidence": 0.65,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch10_s003",
+   "line_start": 544,
+   "original": "带负电荷的谷氨酸或天冬氨酸残基的羧酸基团位于孔的外口",
+   "replacement": "谷氨酸或天冬氨酸残基的带负电荷的羧酸基团位于孔的外口",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "原文“带负电荷的”紧贴“残基”，易读成残基带负电；实际带电的是羧酸基团，定语应后移修饰“羧酸基团”，语序调整后修饰关系与原文语义（Glu/Asp 残基的带负电羧基）一致。",
+   "basis": "style_rules.md 一、第4类语序不当；修饰语须紧邻被修饰的中心语",
+   "confidence": 0.65,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch10_s003",
+   "line_start": 545,
+   "original": "有效性程度",
+   "replacement": "有效程度",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“有效性”本身已含程度义，再加“程度”语义重复、搭配累赘；改为“有效程度”既保留“程度因离子种类而异”的原意，又消除叠床架屋。",
+   "basis": "style_rules.md 一、第3类搭配不当；现代汉语避免同义成分叠加",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch10_s003",
+   "line_start": 547,
+   "original": "足够大以容纳",
+   "replacement": "由于 \\ce{Na+} 通道大到足以容纳与多个水分子接触的阳离子，因此脱水的能量成本不如 \\ce{K+} 通道的大。\r\n",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "“足够大以容纳”是英语 large enough to 的生硬直译，把“足够大”与“以……”两种结构硬拼在一起；改为“大到足以容纳”符合汉语“形容词+到足以+动词”的表达。",
+   "basis": "style_rules.md 一、第5类句式杂糅；汉语“大到足以……”句式",
+   "confidence": 0.7,
+   "agent": "grammar",
+   "composed_from": [
+    "因此脱水的能量消耗不如 \\ce{K+} 通道大",
+    "因此脱水的能量消耗不如",
+    "足够大以容纳"
+   ]
+  },
+  {
+   "unit_id": "ch10_s003",
+   "line_start": 548,
+   "original": "$P_\\text{Na}$/$P_\\text{K}$ ~ 12/1。",
+   "replacement": "$P_\\text{Na}$/$P_\\text{K}$ 约为 12/1。",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“但并不完美，$P_\\text{Na}$/$P_\\text{K}$ 12/1”后一分句只有主语和数值、缺少谓语，成分残缺；且原文此处仅有一个不等宽空格（`~`），无任何表示“约”的字样，补“约为”使分句完整、语义明确。",
+   "basis": "style_rules.md 一、第2类成分残缺；数值说明句需谓语",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch10_s003",
+   "line_start": 546,
+   "original": "羧酸的负电荷能够与",
+   "replacement": "羧酸基团的负电荷能够与",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同一概念 carboxylate group 在本小节出现「羧酸基团」（545 行前文、544 行）与「羧酸」（546 行）两种写法；「羧酸」指 carboxylic acid，与带负电的羧酸根不符，应统一为已确立的「羧酸基团」。",
+   "basis": "本小节 544 行「羧酸基团」、545 行「负羧酸基团」；chap08 第 174 行同一论述亦作「谷氨酸或天冬氨酸的带负电的羧酸基团」",
+   "confidence": 0.82,
+   "agent": "terms"
+  }
+ ]
+}

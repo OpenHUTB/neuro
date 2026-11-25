@@ -1,0 +1,18 @@
+{"schema_version":"1.0","unit_id":"ch08_s002","agent":"terms","status":"ok",
+"patches":[
+{"id":"g001","line_start":187,"line_end":187,"original":"都有几个功能特征","replacement":"都有几个共同的功能特征","category":"术语翻译错误","severity":"minor","rationale":"英文标题为 Ion Channels in All Cells Share Several Functional Characteristics，share 强调各细胞通道“共同具有”这些特征；现译“都有几个功能特征”丢失“共同”义，易误读为每类通道各自另有若干特征。按标题体例补出“共同”，不改动 \\section 命令。","confidence":0.72,"basis":"chap08_en_excerpt.txt:37 \"Ion Channels in All Cells Share Several Functional Characteristics\"；正文第 190 行亦强调“并无本质区别”，与“共同特征”呼应"}
+],
+"inventory":[
+{"kind":"concept","zh":"离子通道","en":"ion channel","source":"pdf","line_start":187},
+{"kind":"concept","zh":"功能特征","en":"functional characteristics","source":"pdf","line_start":187},
+{"kind":"concept","zh":"神经细胞","en":"nerve cell","source":"pdf","line_start":189},
+{"kind":"concept","zh":"肌肉细胞","en":"muscle cell","source":"inferred","line_start":189},
+{"kind":"concept","zh":"局部信号","en":"local signal","source":"inferred","line_start":189},
+{"kind":"concept","zh":"长距离信号传递","en":"long-distance signaling","source":"inferred","line_start":189},
+{"kind":"concept","zh":"通道密度","en":"channel density","source":"inferred","line_start":190},
+{"kind":"concept","zh":"一般特性","en":"general properties","source":"inferred","line_start":191},
+{"kind":"concept","zh":"电流","en":"current","source":"pdf","line_start":191},
+{"kind":"style","zh":"记录（非“录音”）","en":"record","source":"glossary","line_start":191}
+],
+"conflicts":[],
+"notes":"本小节仅 3 句正文，术语密度低，未发现同词异译的硬冲突。三点登记不改：1) “神经细胞/神经元”并存（本章 10 处/11 处），但英文 nerve cell 与 neuron 本为两词，此处第 189、190 行及本章第 12、24 行均对应 nerve cells，故不统一为“神经元”，仅在 conflicts 留空。2) 标题“功能特征”（functional characteristics）与正文“一般特性”（general properties）分属不同英文词，不构成同词异译。3) 第 191 行“这些细胞通过……记录……电流来确定”系 as determined by recording... 的结构性误译（确定对象应为“特性”而非“细胞”），属语法/指代问题，按分工留给 grammar agent，本 agent 未提 patch。英文摘录仅覆盖章首至第 164 行，本段对应原书段落未收录，除标题与 nerve cells 外英文均标 inferred。"}

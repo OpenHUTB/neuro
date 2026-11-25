@@ -1,0 +1,30 @@
+{"schema_version":"1.0","unit_id":"ch10_s003","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":546,"line_end":546,"original":"羧酸的负电荷能够与","replacement":"羧酸基团的负电荷能够与",
+   "category":"术语统一","severity":"minor","rationale":"同一概念 carboxylate group 在本小节出现「羧酸基团」（545 行前文、544 行）与「羧酸」（546 行）两种写法；「羧酸」指 carboxylic acid，与带负电的羧酸根不符，应统一为已确立的「羧酸基团」。","confidence":0.82,"basis":"本小节 544 行「羧酸基团」、545 行「负羧酸基团」；chap08 第 174 行同一论述亦作「谷氨酸或天冬氨酸的带负电的羧酸基团」"},
+  {"id":"g002","line_start":547,"line_end":547,"original":"因此脱水的能量消耗不如","replacement":"因此脱水的能量成本不如",
+   "category":"术语统一","severity":"minor","rationale":"同一概念 energy cost 在本小节 530、533 行均译「能量成本」，547 行改用「能量消耗」，指同一物理量（脱水所需付出的能量代价），应统一；「能量消耗」在全书另用于 energy expenditure（代谢消耗），不宜混用。","confidence":0.85,"basis":"本小节 530 行「脱水的能量成本」、533 行「高能量成本」；chap08 第 617 行「脱去水合水时产生的高能量成本」"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"电压门控钠通道","en":"voltage-gated sodium channel","source":"pdf","line_start":524},
+  {"kind":"concept","zh":"选择性过滤器","en":"selectivity filter","source":"inferred","line_start":527},
+  {"kind":"concept","zh":"水合能量","en":"energy of hydration","source":"pdf","line_start":524},
+  {"kind":"concept","zh":"水合水","en":"water of hydration","source":"inferred","line_start":527},
+  {"kind":"concept","zh":"分子筛","en":"molecular sieve","source":"inferred","line_start":538},
+  {"kind":"concept","zh":"相对渗透性","en":"relative permeability","source":"pdf","line_start":537},
+  {"kind":"concept","zh":"有机阳离子","en":"organic cation","source":"inferred","line_start":537},
+  {"kind":"concept","zh":"无机阳离子","en":"inorganic cation","source":"inferred","line_start":537},
+  {"kind":"concept","zh":"识别位点","en":"recognition site","source":"inferred","line_start":538},
+  {"kind":"concept","zh":"羧酸基团","en":"carboxylate group","source":"inferred","line_start":544},
+  {"kind":"concept","zh":"库仑相互作用","en":"Coulomb interaction","source":"inferred","line_start":546},
+  {"kind":"concept","zh":"低温电子显微镜","en":"cryo-electron microscopy","source":"inferred","line_start":549},
+  {"kind":"concept","zh":"X 射线晶体学","en":"X-ray crystallography","source":"inferred","line_start":549},
+  {"kind":"symbol","zh":"$P_\\text{Na}$/$P_\\text{K}$（钠/钾渗透性比）","en":"permeability ratio P_Na/P_K","source":"inferred","line_start":548},
+  {"kind":"style","zh":"人名以 \\textit{} 包裹并用 $\\cdot$ 分隔（\\textit{贝蒂尔$\\cdot$希勒}）","en":"Bertil Hille","source":"glossary","line_start":537}
+ ],
+ "conflicts":[
+  {"en":"cryo-electron microscopy","variants":["低温电子显微镜","冷冻电子显微镜"],"proposed_canonical":"低温电子显微镜","basis":"本小节 549 行及 chap08 第 360、543 行、chap18 第 368 行均作「低温电子显微镜」，为 P02 内多数用法；chap08 第 870 行、chap13 第 260 行作「冷冻电子显微镜」。中文规范名多用「冷冻电子显微镜」，但统一需跨章处理，本单元按多数用法不改，留待全书决策"},
+  {"en":"energy cost","variants":["能量成本","能量消耗"],"proposed_canonical":"能量成本","basis":"表示「能量代价」时本小节 530、533 行与 chap08 第 617 行用「能量成本」；「能量消耗」全书多用于 energy expenditure（如 chap41），此处 547 行属混用，已改"},
+  {"en":"carboxylate group","variants":["羧酸基团","羧酸"],"proposed_canonical":"羧酸基团","basis":"本小节 544、545 行及 chap08 第 174 行均用「羧酸基团」指 carboxylate；546 行单用「羧酸」易与未解离的羧酸混淆，已改"}
+ ],
+ "notes":"标题（524 行）与本章小结（942 行）均作「水合能量」，对应英文小标题 Energy of Hydration，属可接受的直译，未改。permeability 在本章及第 9 章统一作「渗透性」（详见 ch10_s001 审阅备注），不改。548 行 $P_\\text{Na}$/$P_\\text{K}$ 的写法与 chap09 第 441–459 行一致，符号体例无误。539 行「矩形尺寸」为 rectangular dimensions 的直译，544 行「孔的外口」与 545 行「孔隙」分别对应 pore 的外部与内部，均非术语冲突，语义/搭配问题留给语法 agent。本小节未出现英文缩写，无需登记缩写条目。"}

@@ -1,0 +1,42 @@
+{"schema_version":"1.0","unit_id":"ch10_s006","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":798,"line_end":798,"original":"离子通道补充","replacement":"离子通道组合",
+   "category":"术语翻译错误","severity":"minor","rationale":"原文为 complement of ion channels，complement 在此指「整套/组合」而非「补充」；「离子通道补充」在汉语中不成词，且与「表达不同的……」搭配不通。改为「组合」既保留原意，也与本节「表达水平」「表达」的论述一致。","confidence":0.72,"basis":"inferred：英文原句为 Through expression of different complements of ion channels（章级英文摘录未含本节正文，按术语通行义推定）"},
+  {"id":"g002","line_start":840,"line_end":840,"original":"在震动细胞中放电","replacement":"在“喋喋不休”细胞中放电",
+   "category":"术语统一","severity":"minor","rationale":"图注 D 的细胞类型与正文第 829 行「“喋喋不休”的细胞」为同一英文术语 chattering cell，此处却译作「震动细胞」，形成同一概念两个译名，读者会误认为两类细胞。按正文已有译法统一，并用引号标示其为比喻性命名。","confidence":0.76,"basis":"本节第 829 行「“喋喋不休”的细胞以反复短暂的高频激活响应」；图 10-14 四种放电模式依次为适应、快速放电、内在爆发、chattering"},
+  {"id":"g003","line_start":841,"line_end":841,"original":"激发频率","replacement":"激活频率",
+   "category":"术语统一","severity":"minor","rationale":"firing frequency 在本节已有两种译法：第 841 行「激发频率」、第 856 行「激活频率」，另第 826 行「激活率」（firing rate）。术语表将 firing rate 定为「激活率」、firing field 定为「激活场」，firing 词族宜统一用「激活」，故图注 E 改用「激活频率」。","confidence":0.82,"basis":"术语表 firing rate=激活率、firing field=激活场（preface.tex 2384、2381 行）；本节第 856 行「调整激活频率」；CHANGELOG「发射频率」改为「激活率」"},
+  {"id":"g004","line_start":847,"line_end":847,"original":"快速脉冲神经元","replacement":"快速放电神经元",
+   "category":"术语翻译错误","severity":"minor","rationale":"fast-spiking neuron 的通行译法为「快速放电神经元」（或称快放电神经元），spiking 指产生锋电位/放电，不指「脉冲」这一波形本身；且图注 B（838 行）与第 852 行描述同一类细胞时均用「放电」。此处「快速脉冲」既非通行术语，也与本节译法脱节。","confidence":0.72,"basis":"inferred：英文为 fast-spiking neurons；本节第 838 行「维持高频重复放电」、第 852 行「高频重复放电」"},
+  {"id":"g005","line_start":852,"line_end":852,"original":"重复发射","replacement":"重复放电",
+   "category":"术语统一","severity":"minor","rationale":"同一段第 850 行作「高频重复放电」，本行作「高频重复发射」，指同一现象（repetitive firing）；「发射」在本节仅两见，且 CHANGELOG 已否定「发射频率」的用法，宜统一为「放电」。","confidence":0.7,"basis":"本节第 850 行「维持高达 500 赫兹的高频重复放电」；CHANGELOG「发射频率」改为「激活率」"},
+  {"id":"g006","line_start":871,"line_end":871,"original":"持久性","replacement":"持续性",
+   "category":"术语统一","severity":"minor","rationale":"persistent Na+ current 在本节第 869 行作「持续 Na+ 电流」，本行作「持久性 Na+ 电流」，同一电流两个译名；「持久性」多用于记忆、变化的持续性，修饰离子电流宜作「持续性」，与「持续」同源且更规范。","confidence":0.66,"basis":"本节第 869 行「亚阈值持续 Na+ 电流」；生理学通行译名为「持续性钠电流」"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"兴奋性特性","en":"excitability properties","source":"pdf","line_start":796},
+  {"kind":"concept","zh":"电压门控通道","en":"voltage-gated channels","source":"glossary","line_start":802},
+  {"kind":"concept","zh":"后超极化","en":"afterhyperpolarization","source":"glossary","line_start":809},
+  {"kind":"concept","zh":"后去极化","en":"afterdepolarization","source":"inferred","line_start":814},
+  {"kind":"concept","zh":"适应","en":"adaptation","source":"glossary","line_start":825},
+  {"kind":"concept","zh":"激活率","en":"firing rate","source":"glossary","line_start":826},
+  {"kind":"concept","zh":"喋喋不休细胞","en":"chattering cell","source":"inferred","line_start":829},
+  {"kind":"concept","zh":"内在爆发","en":"intrinsic bursting","source":"inferred","line_start":839},
+  {"kind":"concept","zh":"快速放电神经元","en":"fast-spiking neuron","source":"inferred","line_start":847},
+  {"kind":"concept","zh":"不应期","en":"refractory period","source":"pdf","line_start":852},
+  {"kind":"concept","zh":"起搏","en":"pacemaking","source":"glossary","line_start":863},
+  {"kind":"concept","zh":"泄漏电流","en":"leak current","source":"glossary","line_start":871},
+  {"kind":"concept","zh":"全有或全无","en":"all-or-none","source":"glossary","line_start":815},
+  {"kind":"abbrev","zh":"Kv（电压门控钾通道家族）","en":"voltage-gated potassium channel (Kv)","source":"glossary","line_start":803},
+  {"kind":"style","zh":"数字用阿拉伯数字、单位用中文（500 赫兹、−70 毫伏）","en":"Arabic numerals with Chinese units","source":"inferred","line_start":850}
+ ],
+ "conflicts":[
+  {"en":"chattering cell","variants":["“喋喋不休”的细胞","震动细胞"],"proposed_canonical":"喋喋不休细胞","basis":"同一图 10-14 的 D 类细胞；第 829 行已在正文使用「“喋喋不休”的细胞」，第 840 行图注另译「震动细胞」，属同一概念两个译名"},
+  {"en":"fast-spiking neuron","variants":["快速脉冲神经元","快速放电神经元"],"proposed_canonical":"快速放电神经元","basis":"fast-spiking 的通行译法为「快速放电」；本节描述同类细胞时用「高频重复放电」，未见「脉冲神经元」的说法"},
+  {"en":"firing frequency","variants":["激发频率","激活频率","激活率"],"proposed_canonical":"激活频率","basis":"术语表 firing rate=激活率、firing field=激活场，firing 词族统一用「激活」；第 856 行已作「激活频率」，第 841 行「激发频率」应改"},
+  {"en":"fire / firing","variants":["放电","发射","激发","激活"],"proposed_canonical":"放电","basis":"本节 20 余处作「放电」（自发放电、放电模式、高频重复放电），「发射」仅 2 处（852、856 行）、「激发」3 处（841、870 行等），宜统一为「放电」；唯 firing rate 一项沿用术语表既有决策「激活率」"},
+  {"en":"persistent Na+ current","variants":["持续 Na+ 电流","持久性 Na+ 电流"],"proposed_canonical":"持续性 Na+ 电流","basis":"第 869 行与第 871 行指同一电流（亚阈值持续 Na+ 电流驱动起搏），却分别作「持续」「持久性」；生理学通行译名为「持续性钠电流」"},
+  {"en":"voltage-gated / voltage-activated channel","variants":["电压门控","电压激活"],"proposed_canonical":"电压门控","basis":"术语表 voltage-gated Ca2+ channels、voltage-gated K+ channels 均作「电压门控」；本节 805、810 行作「电压激活」，802、816、857、871 行作「电压门控」。英文若确为 voltage-activated 则可保留，故本单元未改，建议全章核对英文后统一"},
+  {"en":"Purkinje cell / neuron","variants":["浦肯野神经元","浦肯野细胞"],"proposed_canonical":"浦肯野细胞","basis":"术语表 Purkinje cell (PC) 作「浦肯野细胞」（preface.tex 5874 行）；第 803 行作「浦肯野神经元」。英文或为 Purkinje neuron，两者均通，故仅登记不改，跨章统一时以术语表为准"}
+ ],
+ "notes":"章级英文摘录（chap10_en_excerpt.txt）只含本章开篇与目录，未覆盖本节正文，故 afterdepolarization、chattering cell、fast-spiking 等英文按学科通行术语标为 inferred，未逐句核对原书。体例问题另记：第 811 行「\\textit{小电导钙激活\\ce{K+}通道}」与第 826 行「\\textit{激活率}」的斜体标注范围与全书「专有名词才用 \\textit」的约定不一致，且第 811 行 \\ce{K+} 与「通道」之间缺空格（他处为「\\ce{K+} 通道」），属体例 agent 范畴，未改。第 851 行「许多主要神经元」疑为 principal neurons 的直译，通行译法为「主神经元」，因缺英文原文佐证且不影响理解，仅提示不改。第 869 行 −70 毫伏使用 U+2212 负号，与全书一致，保留。第 823、868 行行末有多余空格，不影响编译，未动。"}

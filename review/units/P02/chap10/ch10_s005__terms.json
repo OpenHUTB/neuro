@@ -1,0 +1,28 @@
+{"schema_version":"1.0","unit_id":"ch10_s005","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":784,"line_end":784,"original":"大电导钙激活钾离子通道","replacement":"大电导钙激活\\ce{K+} 通道","category":"术语统一","severity":"minor","rationale":"该通道名用“钾离子通道”，而同段小电导通道名用“\\ce{K+}通道”，同一“calcium-activated K+ channel”表述不一致；全书“\\ce{K+} 通道”远多于“钾离子通道”，统一为化学式写法，并与本行后文“电压门控~\\ce{K+} 通道”一致。","confidence":0.78,"basis":"preface.tex 第6626行 SK 词条用 \\ce{K+}；全书统计 \\ce{K+} 通道 228 处 vs 钾离子通道 5 处"},
+  {"id":"g002","line_start":786,"line_end":786,"original":"大电导钙激活钾离子通道","replacement":"大电导钙激活\\ce{K+} 通道","category":"术语统一","severity":"minor","rationale":"与第784行同一通道名统一为化学式写法，避免同段内“钾离子”与“\\ce{K+}”两种表示并存。","confidence":0.78,"basis":"同上；术语表 SK 词条及全书主导写法"},
+  {"id":"g003","line_start":787,"line_end":787,"original":"小电导钙激活\\ce{K+}通道","replacement":"小电导钙激活\\ce{K+} 通道","category":"符号体例","severity":"minor","rationale":"化学式与中文“通道”之间缺空格，与全书主导写法“\\ce{K+} 通道”及同段第784行“\\ce{K+} 通道”不一致；补齐空格以统一体例。","confidence":0.72,"basis":"chap10 内 \\ce{K+} 通道 与 \\ce{K+}通道 并存；全书 191 vs 37"},
+  {"id":"g004","line_start":788,"line_end":788,"original":"小电导钙激活\\ce{K+}通道","replacement":"小电导钙激活\\ce{K+} 通道","category":"符号体例","severity":"minor","rationale":"同一通道名在第788行重复出现，空格体例应与第787行统一为“\\ce{K+} 通道”。","confidence":0.72,"basis":"同上"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"离子通道门控","en":"ion channel gating","source":"glossary","line_start":770},
+  {"kind":"concept","zh":"细胞质因子","en":"cytosolic factor","source":"inferred","line_start":772},
+  {"kind":"symbol","zh":"细胞内 \\ce{Ca^2+} 浓度","en":"intracellular Ca2+ concentration","source":"inferred","line_start":776},
+  {"kind":"concept","zh":"电压门控 \\ce{Ca^2+} 通道","en":"voltage-gated Ca2+ channel","source":"glossary","line_start":779},
+  {"kind":"concept","zh":"大电导钙激活钾通道（BK）","en":"large-conductance Ca2+-activated K+ channel (BK channel)","source":"glossary","line_start":784},
+  {"kind":"concept","zh":"小电导钙激活钾通道（SK）","en":"small-conductance Ca2+-activated K+ channel (SK channel)","source":"glossary","line_start":787},
+  {"kind":"concept","zh":"单通道电导","en":"single-channel conductance","source":"inferred","line_start":784},
+  {"kind":"concept","zh":"去极化","en":"depolarization","source":"inferred","line_start":784},
+  {"kind":"concept","zh":"复极化","en":"repolarization","source":"inferred","line_start":786},
+  {"kind":"concept","zh":"失活","en":"inactivation","source":"inferred","line_start":789},
+  {"kind":"concept","zh":"神经递质释放","en":"neurotransmitter release","source":"inferred","line_start":792},
+  {"kind":"concept","zh":"基因表达","en":"gene expression","source":"inferred","line_start":792},
+  {"kind":"style","zh":"化学式 \\ce{} 与相邻中文的空格","en":"spacing around chemical formulas","source":"inferred","line_start":784},
+  {"kind":"abbrev","zh":"BK / SK 通道缩写","en":"BK channel / SK channel","source":"glossary","line_start":784}
+ ],
+ "conflicts":[
+  {"en":"large/small-conductance calcium-activated K+ channel","variants":["大电导钙激活钾离子通道","\\ce{K+}通道"],"proposed_canonical":"大电导钙激活\\ce{K+} 通道","basis":"全书 \\ce{K+} 通道 228 处、钾离子通道 5 处；preface.tex SK 词条用 \\ce{K+}。建议术语表第3768行 BK 词条同步为 \\ce{K+} 形式以免与正文冲突"},
+  {"en":"\\ce{K+} followed by 通道","variants":["\\ce{K+} 通道","\\ce{K+}通道"],"proposed_canonical":"\\ce{K+} 通道","basis":"chap10 与全书均以带空格为主（191 vs 37），且化学式与中文间留空格符合排印习惯"}
+ ],
+ "notes":"本段无发现“摩尔/毫摩尔”单位问题：全书（chap09/chap15 等）一致以“毫摩尔”“10^-7 摩尔”表示 mmol/L、M，属既定全书体例，故不改动。BK 词条在 preface.tex 中为“钾离子通道”，与 SK 词条及正文不一致，属术语表层问题，因不可改术语表文件，仅在 conflicts 中建议同步。"}

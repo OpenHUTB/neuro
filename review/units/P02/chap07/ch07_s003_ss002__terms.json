@@ -1,0 +1,33 @@
+{"schema_version":"1.0","unit_id":"ch07_s003_ss002","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":579,"line_end":579,"original":"细胞骨架的元素","replacement":"细胞骨架元件","category":"term_consistency","severity":"minor","rationale":"elements of the cytoskeleton 指细胞骨架的结构元件，「元素」在中文中主要指化学元素，易生歧义；同章前一小节（487–488 行）已将 elements 统一处理为「元件」（527 行「内质网元件」），标题应随之统一。","confidence":0.8,"basis":"英文标题 'Elements of the Cytoskeleton'（PDF 摘录第 43 行）；同章 ss001 的 527 行「内质网元件」体例"},
+  {"id":"g002","line_start":585,"line_end":585,"original":"细胞骨架纤维状元素","replacement":"细胞骨架纤维状元件","category":"term_consistency","severity":"minor","rationale":"同句 elements 与标题同词，应与 g001 统一为「元件」，避免同一小节内「元素/元件」并存。","confidence":0.75,"basis":"本小节 579 行标题；同章 527 行「元件」体例"},
+  {"id":"g003","line_start":585,"line_end":585,"original":"较慢的成分","replacement":"较慢成分","category":"term_consistency","severity":"minor","rationale":"the slower component 在本小节有「较慢的成分」「较慢部分」「较慢成分」三种写法（585、592、587 行），此处带「的」的形式与 587 行「较慢成分」不一致，统一为不加「的」的定名形式。","confidence":0.8,"basis":"本小节 587 行「较慢成分」；592 行同指"},
+  {"id":"g004","line_start":587,"line_end":587,"original":"这些纤维蛋白","replacement":"这些纤维状蛋白","category":"term_translation","severity":"major","rationale":"此处指上文神经丝与微管蛋白这类 fibrous proteins（纤维状蛋白）；「纤维蛋白」在中文是 fibrin（凝血因子）的固定译名，属同名异指的概念冲突，须补「状」字区分。585 行已用「纤维状元素」可证。","confidence":0.8,"basis":"本小节 585 行「纤维状元素」；术语学上 fibrin=纤维蛋白、fibrous protein=纤维状蛋白"},
+  {"id":"g005","line_start":592,"line_end":592,"original":"较慢部分","replacement":"较慢成分","category":"term_consistency","severity":"minor","rationale":"与 585、587 行同指 the slower component，本行却作「较慢部分」，同一小节三处异名，统一为「较慢成分」。","confidence":0.82,"basis":"本小节 585、587 行"},
+  {"id":"g006","line_start":593,"line_end":593,"original":"凝乳蛋白","replacement":"网格蛋白","category":"term_translation","severity":"critical","rationale":"「凝乳蛋白」是 casein（乳酪蛋白）的译名，慢速轴突运输的较快成分并不携带 casein；该成分携带的是 clathrin 等细胞溶质蛋白，本书其余 24 处 clathrin 一律译「网格蛋白」（如 749–752 行），此处显系误译，应按全书定名改为「网格蛋白」。","confidence":0.65,"basis":"第 749–752 行 clathrin=「网格蛋白」；casein=「凝乳蛋白」为乳蛋白术语，与轴突运输语境不符"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"慢速轴突运输","en":"slow axonal transport","source":"pdf","line_start":579},
+  {"kind":"concept","zh":"细胞溶质蛋白","en":"cytosolic proteins","source":"pdf","line_start":579},
+  {"kind":"concept","zh":"细胞骨架元件","en":"elements of the cytoskeleton","source":"pdf","line_start":579},
+  {"kind":"concept","zh":"顺行方向","en":"anterograde direction","source":"inferred","line_start":582},
+  {"kind":"concept","zh":"动力学成分","en":"kinetic components","source":"inferred","line_start":582},
+  {"kind":"concept","zh":"神经丝","en":"neurofilament","source":"inferred","line_start":586},
+  {"kind":"concept","zh":"微管蛋白","en":"tubulin","source":"glossary","line_start":586},
+  {"kind":"symbol","zh":"α-微管蛋白","en":"α-tubulin","source":"inferred","line_start":586},
+  {"kind":"symbol","zh":"β-微管蛋白","en":"β-tubulin","source":"inferred","line_start":586},
+  {"kind":"concept","zh":"纤维状蛋白","en":"fibrous proteins","source":"inferred","line_start":587},
+  {"kind":"concept","zh":"微管滑动","en":"microtubule sliding","source":"inferred","line_start":588},
+  {"kind":"concept","zh":"蛋白质桥","en":"protein cross-bridges","source":"inferred","line_start":589},
+  {"kind":"concept","zh":"肌动蛋白","en":"actin","source":"glossary","line_start":593},
+  {"kind":"concept","zh":"肌动蛋白结合蛋白","en":"actin-binding proteins","source":"inferred","line_start":593},
+  {"kind":"concept","zh":"网格蛋白","en":"clathrin","source":"inferred","line_start":593}
+ ],
+ "conflicts":[
+  {"en":"elements of the cytoskeleton","variants":["元素","元件"],"proposed_canonical":"元件","basis":"书内 elements 已有「元件」先例（本小节 527 行「内质网元件」）；「元素」对应 chemical element，易混"},
+  {"en":"the slower component","variants":["较慢的成分","较慢部分","较慢成分"],"proposed_canonical":"较慢成分","basis":"同一实体的三种写法并存于 585、587、592 行，取不带「的」的定名形式"},
+  {"en":"fibrous proteins","variants":["纤维蛋白","纤维状蛋白"],"proposed_canonical":"纤维状蛋白","basis":"「纤维蛋白」＝fibrin（凝血因子），与 fibrous protein 冲突；585 行「纤维状元素」为同段证据"},
+  {"en":"clathrin","variants":["凝乳蛋白","网格蛋白"],"proposed_canonical":"网格蛋白","basis":"第 749–752 行 clathrin 均译「网格蛋白」；「凝乳蛋白」对应 casein，与语境不符"}
+ ],
+ "notes":"英文 PDF 摘录仅含章首与各级标题（第 42–43 行 'Slow Axonal Transport Carries Cytosolic Proteins and Elements of the Cytoskeleton'），本小节正文无英文对照，故除 tubulin/actin 取自术语表、标题级术语取自 PDF 外，其余英文标为 inferred。观察但未提 patch：581 行「细胞体」与全书「胞体」并用（chap07 行 450 亦作「细胞体」），章内一致，证据不足以判定违规；581 行「细胞溶质」与 124、139 行「胞质溶胶」（cytosol 名词）并存，属名词/形容词分工，暂不统一；587 行行末多余空格留给格式 agent。"}

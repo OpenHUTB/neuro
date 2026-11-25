@@ -1,0 +1,105 @@
+{
+ "unit_id": "ch08_s003_ss003",
+ "applied": [
+  {
+   "unit_id": "ch08_s003_ss003",
+   "line_start": 649,
+   "original": "如何响应膜电位的变化穿过膜电场",
+   "replacement": "如何响应膜电位的变化而穿过膜电场",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“响应……变化”与“穿过膜电场”两个谓语直接相连，缺少连接成分，句子读来不完整；补“而”使“响应变化”成为“穿过”的方式状语。",
+   "basis": "汉语中“随/响应……而……”为固定搭配；本句对应英文 in response to changes in membrane potential。",
+   "confidence": 0.62,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch08_s003_ss003",
+   "line_start": 657,
+   "original": "Kv1.2-2.1 嵌合体",
+   "replacement": "Kv1.2-Kv2.1 嵌合体",
+   "category": "错别字",
+   "severity": "minor",
+   "rationale": "“Kv1.2-2.1”漏写第二个亚基名前的“Kv”，与同段 654 行及 724 行的“Kv1.2-Kv2.1 嵌合体”不一致，易被误读为“Kv1.2-2.1”这一不存在的命名。",
+   "basis": "654 行“嵌合体 Kv1.2-Kv2.1”、724 行“Kv1.2-Kv2.1 嵌合体”。",
+   "confidence": 0.68,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch08_s003_ss003",
+   "line_start": 669,
+   "original": "（P 螺旋）是 P 区选择性过滤器的一部分",
+   "replacement": "（P 螺旋），它是 P 区选择性过滤器的一部分",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "“还包含一个短的 α-螺旋（P 螺旋）是 P 区选择性过滤器的一部分”把“包含……”与“（P 螺旋）是……”两套主谓结构硬拼，缺连接；加逗号并补主语“它”，使后一分句独立。",
+   "basis": "图注同段并列成分“以及连接……的 α螺旋”表明前项应为完整的“包含一个……α-螺旋”结构。",
+   "confidence": 0.85,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch08_s003_ss003",
+   "line_start": 683,
+   "original": "Kv1.2–2.1 嵌合体",
+   "replacement": "Kv1.2-Kv2.1 嵌合体",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "此处连接号误用半字线（en dash）“–”且漏写“Kv”，与本节 654、724 行的“Kv1.2-Kv2.1”体例不一致；改为连字符并补全亚基名。",
+   "basis": "654、724 行均作“Kv1.2-Kv2.1”；本节其余复合名（如 S4-S5、S5-P-S6）均用连字符。",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch08_s003_ss003",
+   "line_start": 695,
+   "original": "Kv1.2-2.1 嵌合体",
+   "replacement": "\t\t在图中的每个部分中，左图显示了开放电压门控 Kv1.2-Kv2.1 嵌合体的实际结构，而右图显示了闭合电压门控~\\ce{K+} 通道的假设结构，部分基于闭合状态下\\textit{链霉菌 A 的 \\ce{K+} 通道}孔区的结构。\r\n",
+   "category": "错别字",
+   "severity": "minor",
+   "rationale": "同 657 行，漏写第二个“Kv”，与 654、724 行的规范写法不一致。",
+   "basis": "654、724 行“Kv1.2-Kv2.1 嵌合体”。",
+   "confidence": 0.68,
+   "agent": "grammar",
+   "composed_from": [
+    "Kv1.2-2.1 嵌合体",
+    "部分基于关于"
+   ]
+  },
+  {
+   "unit_id": "ch08_s003_ss003",
+   "line_start": 705,
+   "original": "S5-P–S6 孔区域的侧视图显示了 S4–S5",
+   "replacement": "S5-P-S6 孔区域的侧视图显示了 S4-S5",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "同一句内两个结构名混用半字线“–”与连字符，且与本节其余各处（658、659、703、706 行）的“S5-P-S6”“S4-S5”体例不一致，统一为连字符。",
+   "basis": "658 行“S5-P-S6”、659/703/706 行“S4-S5”均用连字符。",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch08_s003_ss003",
+   "line_start": 732,
+   "original": "通道栅极",
+   "replacement": "通道门",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "“栅极”是电子学中 gate electrode 的译名，离子通道语境下的 gate 应译“门”（本节 650、682、735 行均作“门/门控”），此处误译会误导读者以为指电场栅极。",
+   "basis": "682 行“形成通道的封闭门”、735 行“向 S6 施加力并关闭门”；通道 gate 通行译作“门”。",
+   "confidence": 0.85,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch08_s003_ss003",
+   "line_start": 744,
+   "original": "）和机械门控通道",
+   "replacement": "）以及机械门控通道",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "同一列举中连用三个“和”（“……失活（第10章）和配体门控（第12、13章）和机械门控通道（第18章）……”），层次不清；末项改用“以及”以区分并列层级。",
+   "basis": "汉语多项并列通常末项用“以及/及”收束。",
+   "confidence": 0.68,
+   "agent": "grammar"
+  }
+ ]
+}

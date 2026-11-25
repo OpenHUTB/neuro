@@ -1,0 +1,83 @@
+{
+ "schema_version": "1.0",
+ "unit_id": "ch07_s006_ss003",
+ "agent": "grammar",
+ "status": "flagged",
+ "patches": [
+  {
+   "id": "g001",
+   "line_start": 1046,
+   "line_end": 1046,
+   "original": "并终存在在于大脑",
+   "replacement": "并最终存在于大脑",
+   "category": "错别字",
+   "severity": "major",
+   "rationale": "“终存在在”为“最终存在”之误且多出一个“在”字，导致句子无法顺读；改为“最终存在于”后与“大脑的各个区域”搭配完整。",
+   "confidence": 0.95,
+   "basis": "语法与用字通读"
+  },
+  {
+   "id": "g002",
+   "line_start": 1043,
+   "line_end": 1043,
+   "original": "卵黄囊中的骨髓祖细胞",
+   "replacement": "卵黄囊中的髓系祖细胞",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "“myeloid progenitor cell”应译“髓系祖细胞”；“骨髓祖细胞”指骨髓来源祖细胞，与句中“卵黄囊中”自相矛盾。",
+   "confidence": 0.66,
+   "basis": "myeloid=髓系，bone marrow=骨髓；上下文为卵黄囊来源"
+  },
+  {
+   "id": "g003",
+   "line_start": 1057,
+   "line_end": 1057,
+   "original": "非微胶质细胞",
+   "replacement": "非小胶质细胞",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "本小节及全书均作“小胶质细胞”，“微胶质细胞”为同实异形误写，图注内亦应统一。",
+   "confidence": 0.9,
+   "basis": "本小节标题及正文均用“小胶质细胞”"
+  },
+  {
+   "id": "g004",
+   "line_start": 1073,
+   "line_end": 1073,
+   "original": "扩大淋巴细胞数量",
+   "replacement": "增加淋巴细胞数量",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“扩大”不能与“数量”搭配，数量应“增加”；且前文“带入中枢神经系统”与“增加数量”构成递进。",
+   "confidence": 0.85,
+   "basis": "现代汉语动宾搭配"
+  },
+  {
+   "id": "g005",
+   "line_start": 1074,
+   "line_end": 1074,
+   "original": "淋巴细胞还能吞噬碎屑",
+   "replacement": "小胶质细胞还能吞噬碎屑",
+   "category": "指代不明",
+   "severity": "critical",
+   "rationale": "吞噬碎屑、濒死细胞及有毒蛋白是上文所述小胶质细胞的功能，淋巴细胞并无此作用；主语承前误作“淋巴细胞”，造成事实与逻辑错误。",
+   "confidence": 0.76,
+   "basis": "上下文主语链及小胶质细胞吞噬功能"
+  },
+  {
+   "id": "g006",
+   "line_start": 1075,
+   "line_end": 1075,
+   "original": "神经毒性响应性星形胶质细胞",
+   "replacement": "神经毒性反应性星形胶质细胞",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "“reactive astrocyte”通行译法为“反应性星形胶质细胞”，“响应性”系误译，且“响应性星形胶质”不成为固定术语。",
+   "confidence": 0.78,
+   "basis": "reactive astrogliosis=反应性星形胶质增生"
+  }
+ ],
+ "inventory": [],
+ "conflicts": [],
+ "notes": "仅提出局部用字与搭配修正；免疫响应/免疫应答等译名统一问题留待术语 agent。未改动图环境结构，仅改 \\caption 文字。"
+}

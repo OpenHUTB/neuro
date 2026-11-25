@@ -1,0 +1,38 @@
+{"schema_version":"1.0","unit_id":"ch09_s007","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":1005,"line_end":1005,"original":"静止状态","replacement":"静息状态","category":"term_unification","severity":"minor","rationale":"同一小节内“resting”同时译作“静止”（1005、1045 行）与“静息”（1009 行“静息膜电位/静息通道”），与全书固定术语“静息膜电位/静息状态”不一致，统一为“静息”。","confidence":0.82,"basis":"chap09.tex:555“静息状态下”、:1009“静息膜电位”；术语表未收 resting，取章内既有用法"},
+  {"id":"g002","line_start":1005,"line_end":1005,"original":"静止值","replacement":"静息值","category":"term_unification","severity":"minor","rationale":"“resting value”在本章 660 行已作“静息值”，本行“静止值”与之不一致，统一为“静息值”。","confidence":0.78,"basis":"chap09.tex:660“与静息值基本不变”"},
+  {"id":"g003","line_start":1025,"line_end":1025,"original":"通过耦合","replacement":"通过偶联","category":"term_unification","severity":"minor","rationale":"同段 1026 行用“偶联”，本行用“耦合”指同一 coupling 概念，统一为生理学常用“偶联”。","confidence":0.75,"basis":"chap09.tex:1026“偶联可以采用……”；本小节内部一致性"},
+  {"id":"g004","line_start":1025,"line_end":1025,"original":"下坡离子梯度","replacement":"顺浓度梯度","category":"term_translation","severity":"minor","rationale":"downhill gradient 直译为“下坡”不合中文生理学表述；本章均用“（沿着）浓度梯度”，规范为“顺浓度梯度”。","confidence":0.7,"basis":"chap09.tex:156“沿着其化学浓度梯度”、:318“逆浓度梯度转运离子”"},
+  {"id":"g005","line_start":1025,"line_end":1025,"original":"上坡传输","replacement":"逆浓度梯度转运","category":"term_translation","severity":"minor","rationale":"uphill transport 直译“上坡”不合中文表达；本章用“逆浓度梯度转运”，据此统一。","confidence":0.7,"basis":"chap09.tex:318“逆浓度梯度转运离子”"},
+  {"id":"g006","line_start":1026,"line_end":1026,"original":"同步传输（同向）或反传输（相反方向）","replacement":"同向转运或反向转运","category":"term_translation","severity":"major","rationale":"symport/antiport 的标准译名为“同向转运/反向转运”，译作“同步传输/反传输”属术语误译，且与 1029 行 antiporter 的译法需一致。","confidence":0.78,"basis":"chap09.tex:354“被称为反向转运体”、:373“沿同一方向转运”；symport/antiport 通行译法"},
+  {"id":"g007","line_start":1029,"line_end":1029,"original":"抗转运蛋白","replacement":"反向转运体","category":"term_unification","severity":"major","rationale":"antiporter 在本章 354 行统一作“反向转运体”，本行“抗转运蛋白”为另造译名，且与 1026 行“反传输”同指一概念，统一为“反向转运体”。","confidence":0.8,"basis":"chap09.tex:354“因此交换器被称为反向转运体”"},
+  {"id":"g008","line_start":1031,"line_end":1031,"original":"共转运蛋白","replacement":"协同转运蛋白","category":"term_unification","severity":"major","rationale":"cotransporter 在本章及本小节 1025、1030 行均作“协同转运蛋白”，本行“共转运蛋白”为不一致变体。","confidence":0.88,"basis":"chap09.tex:324/367/370/373/1025/1030“协同转运蛋白”"},
+  {"id":"g009","line_start":1032,"line_end":1032,"original":"共转运体","replacement":"协同转运蛋白","category":"term_unification","severity":"major","rationale":"同上，cotransporter 统一作“协同转运蛋白”；本行“共转运体”系第三种译法。","confidence":0.88,"basis":"chap09.tex:324/1025/1030“协同转运蛋白”"},
+  {"id":"g010","line_start":1045,"line_end":1045,"original":"在静止时打开","replacement":"在静息时打开","category":"term_unification","severity":"minor","rationale":"同句后半已用“静息电位”，前半“静止时”与之不一致，统一为“静息时”。","confidence":0.75,"basis":"本行内部“静息电位”；chap09.tex:36“静息时细胞的膜电位”"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"静息膜电位","en":"resting membrane potential","source":"inferred","line_start":1009},
+  {"kind":"concept","zh":"渗透性","en":"permeability","source":"inferred","line_start":1008},
+  {"kind":"concept","zh":"戈德曼方程","en":"Goldman equation","source":"glossary","line_start":1009},
+  {"kind":"concept","zh":"平衡（能斯特）电位","en":"equilibrium (Nernst) potential","source":"inferred","line_start":1010},
+  {"kind":"concept","zh":"本体浓度","en":"bulk concentration","source":"glossary","line_start":1016},
+  {"kind":"concept","zh":"等效回路","en":"equivalent circuit","source":"inferred","line_start":1019},
+  {"kind":"concept","zh":"离子电导","en":"ionic conductance","source":"inferred","line_start":1019},
+  {"kind":"concept","zh":"电动势","en":"electromotive force","source":"inferred","line_start":1019},
+  {"kind":"concept","zh":"初级主动运输","en":"primary active transport","source":"glossary","line_start":1024},
+  {"kind":"concept","zh":"次级主动运输","en":"secondary active transport","source":"glossary","line_start":1025},
+  {"kind":"concept","zh":"协同转运蛋白","en":"cotransporter","source":"inferred","line_start":1025},
+  {"kind":"concept","zh":"反向转运体","en":"antiporter","source":"inferred","line_start":1029},
+  {"kind":"symbol","zh":"氯离子平衡电位","en":"Cl- equilibrium potential (E_Cl)","source":"inferred","line_start":1031},
+  {"kind":"concept","zh":"电压门控通道","en":"voltage-gated channels","source":"inferred","line_start":1048},
+  {"kind":"concept","zh":"髓鞘化","en":"myelination","source":"inferred","line_start":1052}
+ ],
+ "conflicts":[
+  {"en":"cotransporter","variants":["协同转运蛋白","共转运蛋白","共转运体"],"proposed_canonical":"协同转运蛋白","basis":"chap09.tex 全章以“协同转运蛋白”为主（324/367/370/373/376/379/1025/1030），1031、1032 行为仅见变体"},
+  {"en":"antiporter / antiport","variants":["反向转运体","抗转运蛋白","反传输"],"proposed_canonical":"反向转运体","basis":"chap09.tex:354 明确“交换器被称为反向转运体”；1026、1029 行为变体"},
+  {"en":"symport","variants":["同向转运","同步传输"],"proposed_canonical":"同向转运","basis":"symport 指同方向协同转运，非“同时传输”；chap09.tex:373“沿同一方向转运”"},
+  {"en":"resting (state/value)","variants":["静止状态","静息状态","静止值","静息值"],"proposed_canonical":"静息","basis":"固定术语“静息膜电位”及 chap09.tex:555“静息状态”、:660“静息值”"},
+  {"en":"coupling","variants":["耦合","偶联"],"proposed_canonical":"偶联","basis":"1025/1026 行同段并用；生理学通行译法为“偶联”"}
+ ],
+ "notes":"1) 1023 行“离子泵防止离子细胞由于……而耗尽”疑为“防止细胞……耗尽离子”的语序/成分问题，属语法范畴，未提术语 patch，转语法 agent。2) 本章通篇将 permeability 作“渗透性”（143/150/181/225/1008 等），与通行“通透性”有别但全书一致，为避免制造新不一致未改。3) 1025 行另有“运输”与章内“转运”并存（初级/次级主动运输，术语表作“运输”），以术语表为准未改。4) 1009 行“由传导 K+、Cl- 和 Na+ 的静息通道决定”中“传导”作“导通”更贴切，属措辞问题，未提。"}

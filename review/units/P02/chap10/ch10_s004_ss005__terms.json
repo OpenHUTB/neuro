@@ -1,0 +1,27 @@
+{"schema_version":"1.0","unit_id":"ch10_s004_ss005","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":761,"line_end":761,"original":"电压门控超极化激活循环核苷酸门控通道","replacement":"电压门控超极化激活环核苷酸门控通道","category":"术语翻译错误","severity":"major","rationale":"cyclic nucleotide 指“环核苷酸”（cAMP/cGMP 一类），译作“循环核苷酸”是误译，“循环”对应 circulation；本小节正文（第 764、765 行）及全书术语表均作“环核苷酸”，标题与正文、术语表不一致，且与英文标题 Voltage-Gated Hyperpolarization-Activated Cyclic Nucleotide-Gated Channels 不符。","confidence":0.95,"basis":"glossary line 1578 “cyclic nucleotide–gated channel && 环核苷酸门控离子通道”；preface.tex line 3169 “超极化激活环核苷酸门控阳离子通道”；本小节第 764、765 行内部对照"},
+  {"id":"g002","line_start":765,"line_end":765,"original":"逆转电位","replacement":"反转电位","category":"术语统一","severity":"minor","rationale":"reversal potential 在同一章第 286 行已作“反转电位”（并紧接“反转其极性”），第 12、13 章亦以“反转电位”为主；“逆转电位”为同概念异译，应统一为“反转电位”。","confidence":0.85,"basis":"chap10.tex line 286 “即它们的反转电位”；chap12/chap13 多数作“反转电位”（反转电位 19 处 vs 逆转电位 5 处）"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"超极化激活环核苷酸门控阳离子通道","en":"hyperpolarization-activated cyclic nucleotide-gated cation channel","source":"glossary","line_start":765},
+  {"kind":"abbrev","zh":"HCN 通道","en":"hyperpolarization-activated cyclic nucleotide-gated channel (HCN)","source":"glossary","line_start":765},
+  {"kind":"concept","zh":"环核苷酸","en":"cyclic nucleotide","source":"glossary","line_start":764},
+  {"kind":"concept","zh":"电压门控","en":"voltage-gated","source":"pdf","line_start":761},
+  {"kind":"concept","zh":"超极化","en":"hyperpolarization","source":"pdf","line_start":764},
+  {"kind":"symbol","zh":"$I_h$","en":"hyperpolarization-activated current (I_h)","source":"inferred","line_start":766},
+  {"kind":"concept","zh":"反转电位","en":"reversal potential","source":"inferred","line_start":765},
+  {"kind":"concept","zh":"选择性过滤器","en":"selectivity filter","source":"inferred","line_start":765},
+  {"kind":"concept","zh":"通透性","en":"permeability","source":"pdf","line_start":765},
+  {"kind":"concept","zh":"负结合位点","en":"negatively charged binding site","source":"inferred","line_start":765},
+  {"kind":"concept","zh":"静息电位","en":"resting potential","source":"inferred","line_start":766},
+  {"kind":"concept","zh":"突触抑制","en":"synaptic inhibition","source":"inferred","line_start":766},
+  {"kind":"concept","zh":"内向去极化电流","en":"inward depolarizing current","source":"inferred","line_start":766},
+  {"kind":"concept","zh":"动作电位","en":"action potential","source":"glossary","line_start":766},
+  {"kind":"style","zh":"通道全称用 \\textit{} 斜体","en":"italicized channel name","source":"inferred","line_start":765}
+ ],
+ "conflicts":[
+  {"en":"cyclic nucleotide","variants":["循环核苷酸","环核苷酸"],"proposed_canonical":"环核苷酸","basis":"glossary line 1578 及 preface.tex line 3169 均作“环核苷酸”；“循环”对应 circulation，属误译；本小节正文第 764、765 行亦作“环核苷酸”，仅标题第 761 行作“循环核苷酸”。"},
+  {"en":"reversal potential","variants":["逆转电位","反转电位"],"proposed_canonical":"反转电位","basis":"chap10.tex 第 286 行作“反转电位”，chap12/chap13 以“反转电位”为主（19 处 vs 5 处）；术语表未收该词条。"}
+ ],
+ "notes":"英文 PDF 摘录只覆盖本章开头（168 行），未包含 HCN 小节，故非术语表条目均标 inferred。另发现但未提 patch 的问题：(1) 第 765 行“在 \\ce{K+} 通道的选择性过滤器中发现的 4 个负结合位点中只有 2 个”缺介词且“负结合位点”疑为 negatively charged binding sites 的直译，宜作“带负电的结合位点”，但无英文原文可核，未改，属成分残缺交语法 agent；(2) 第 766 行“来自静息的超极化”应为“从静息电位开始的超极化”，属搭配/成分问题，留语法 agent；(3) 第 765 行“渗透性”对应 permeability，与第 12 章“通透性”并存，但全书“渗透性”66 处、“通透性”仅 2 处，属既定全书译法，不宜在本小节单独改动，故只记录不改；(4) 标题未含“阳离子”，与英文标题一致（英文标题亦无 cation），不算不一致；(5) 本小节未出现 HCN 缩写，符合 style_rules“尽量不用英文缩写”。"}

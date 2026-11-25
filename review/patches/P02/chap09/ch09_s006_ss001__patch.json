@@ -1,0 +1,65 @@
+{
+ "unit_id": "ch09_s006_ss001",
+ "applied": [
+  {
+   "unit_id": "ch09_s006_ss001",
+   "line_start": 736,
+   "original": "薄膜电容减缓了电信号的时程",
+   "replacement": "膜电容延长了电信号的时程",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "本节讨论的是细胞膜的膜电容（membrane capacitance），标题\"薄膜电容\"是 thin-film capacitor（薄膜电容器）这一电子元件的名称，与正文的\"膜电容\"不一致，属误译；且\"减缓\"不能与\"时程\"搭配（时程是时间段，只能变长/延长），\"减缓时程\"不合汉语搭配习惯，故一并改为\"延长了……时程\"。",
+   "basis": "style_rules 一.8、一.3；本节正文第 746、776 行均作\"膜电容\"",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s006_ss001",
+   "line_start": 739,
+   "original": "时间进程",
+   "replacement": "时间过程",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "time course 在本小节同一段内另作\"时间过程\"（第 780 行\"电位变化的时间过程\"），此处\"时间进程\"与之不一致且非神经电生理通行译法，宜局部统一为\"时间过程\"。",
+   "basis": "同小节第 780 行译法；time course 通行译作\"时间过程/时程\"",
+   "confidence": 0.65,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s006_ss001",
+   "line_start": 763,
+   "original": "电容器（$I_c$）上必须有电流",
+   "replacement": "电容器上必须有电流（$I_c$）",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "$I_c$ 是流过电容器的电流符号，不是电容器的名称；原句把符号括注挂在\"电容器\"之后，读成\"电容器（$I_c$）\"，把电流符号误标为器件，应移到\"电流\"之后。",
+   "basis": "style_rules 一.4；同段第 764 行\"$I_c$ = \\Delta Q/ \\Delta t\" 表明 $I_c$ 为电流",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s006_ss001",
+   "line_start": 770,
+   "original": "因为需要时间来从电容器沉积和移除电荷",
+   "replacement": "因为向电容器沉积电荷和从电容器移除电荷需要时间",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "\"从电容器沉积……电荷\"介词与动词方向矛盾（沉积是向电容器上加电荷，移除才是从其上取走），且两个动作共用\"从电容器\"造成搭配错乱；改为分别表述\"向电容器沉积\"\"从电容器移除\"。",
+   "basis": "style_rules 一.3",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s006_ss001",
+   "line_start": 784,
+   "original": "自然对数系统的底数",
+   "replacement": "自然对数的底数",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "\"自然对数系统\"是 base of the natural logarithm system 的逐字硬译，汉语数学表述为\"自然对数的底数\"，\"系统\"多余且不成词。",
+   "basis": "style_rules 一.8；汉语数学通用表述",
+   "confidence": 0.7,
+   "agent": "grammar"
+  }
+ ]
+}

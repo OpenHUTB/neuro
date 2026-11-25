@@ -1,0 +1,29 @@
+{
+ "unit_id": "ch10_s004_ss002",
+ "applied": [
+  {
+   "unit_id": "ch10_s004_ss002",
+   "line_start": 676,
+   "original": "相似的电压门控和相对较快的激活和失活动力学",
+   "replacement": "相似的电压门控特性以及相对较快的激活与失活动力学",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“具有相似的电压门控”中“电压门控”作名词性宾语缺中心语“特性”，属成分残缺；同一句中连用两个“和”造成层级不清，外层并列改用“以及”，内层改用“与”。",
+   "basis": "style_rules.md 第一节第2、3类；汉语并列层级表达习惯",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch10_s004_ss002",
+   "line_start": 681,
+   "original": "的兴奋性丧失更大",
+   "replacement": "的兴奋性丧失程度更大",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“反映了……丧失更大”中“更大”直接修饰动词性短语“丧失”，缺比较的中心语，补“程度”后“丧失程度更大”搭配完整。",
+   "basis": "style_rules.md 第一节第2、3类",
+   "confidence": 0.65,
+   "agent": "grammar"
+  }
+ ]
+}

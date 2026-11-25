@@ -1,0 +1,35 @@
+{"schema_version":"1.0","unit_id":"ch08_s002_ss002","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":271,"line_end":271,"original":"膜电压（$V_m$）","replacement":"膜电位（$V_m$）",
+   "category":"term_unification","severity":"minor","rationale":"同一概念 membrane potential 在本小节内既作“膜电压”又作“膜电位”（第 273、299、300 行），宜统一为生理学通行译名“膜电位”。","confidence":0.9,"basis":"style_rules 二（名词译法统一）；英文摘录第 5、7、80 行 membrane potential"},
+  {"id":"g002","line_start":274,"line_end":274,"original":"这种通道被称为“整流”","replacement":"这种通道被称为“整流器”",
+   "category":"term_unification","severity":"minor","rationale":"第 263 行已用“整流器”指称同一对象（通道起到整流器的作用），此处把装置名译成动作“整流”，与上下文不一致；英文为 rectifier。","confidence":0.85,"basis":"本小节第 263 行内部一致性；rectifier 为名词"},
+  {"id":"g003","line_start":322,"line_end":322,"original":"外源配体（例如药物）","replacement":"外源性配体（例如药物）",
+   "category":"term_unification","severity":"minor","rationale":"同段第 323 行用“内源性配体”、第 324 行用“外源性药物”，唯独此处作“外源配体”；与“内源性”对举应统一为“外源性”，英文均为 exogenous。","confidence":0.75,"basis":"本小节第 323–324 行内部对举；exogenous ligand"},
+  {"id":"g004","line_start":345,"line_end":345,"original":"增加阻滞效果","replacement":"增加阻断效果",
+   "category":"term_unification","severity":"minor","rationale":"本段阻断剂（blocker）统一译“阻断”（第 343–346 行），仅此处出现“阻滞效果”，同一英文 block 出现两种译名，统一为“阻断”。","confidence":0.8,"basis":"本小节第 343–346 行内部一致性；block/blocker"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"离子通量","en":"ion flux","source":"pdf","line_start":253},
+  {"kind":"concept","zh":"电化学驱动力","en":"electrochemical driving force","source":"inferred","line_start":254},
+  {"kind":"concept","zh":"电导","en":"conductance","source":"inferred","line_start":253},
+  {"kind":"concept","zh":"整流器","en":"rectifier","source":"inferred","line_start":263},
+  {"kind":"concept","zh":"欧姆通道","en":"ohmic channel","source":"inferred","line_start":272},
+  {"kind":"concept","zh":"配体门控通道","en":"ligand-gated channel","source":"glossary","line_start":295},
+  {"kind":"concept","zh":"电压门控通道","en":"voltage-gated channel","source":"glossary","line_start":299},
+  {"kind":"concept","zh":"失活（不应）状态","en":"refractory (inactivated) state","source":"inferred","line_start":311},
+  {"kind":"concept","zh":"钙调蛋白","en":"calmodulin","source":"glossary","line_start":314},
+  {"kind":"concept","zh":"米氏方程","en":"Michaelis-Menten equation","source":"glossary","line_start":337},
+  {"kind":"concept","zh":"解离常数","en":"dissociation constant","source":"inferred","line_start":338},
+  {"kind":"concept","zh":"电扩散","en":"electrodiffusion","source":"inferred","line_start":334},
+  {"kind":"concept","zh":"阻断剂","en":"blocker","source":"inferred","line_start":343},
+  {"kind":"symbol","zh":"γ","en":"conductance (gamma)","source":"inferred","line_start":272},
+  {"kind":"concept","zh":"膜电位","en":"membrane potential","source":"pdf","line_start":271}
+ ],
+ "conflicts":[
+  {"en":"membrane potential","variants":["膜电位","膜电压"],"proposed_canonical":"膜电位","basis":"生理学通行译名；本小节第 273、299、300 行均作“膜电位”，仅图 8-3 说明用“膜电压”。"},
+  {"en":"rectifier","variants":["整流器","整流"],"proposed_canonical":"整流器","basis":"rectifier 为名词性装置名；第 263 行“起到整流器的作用”与第 274 行“被称为‘整流’”自相矛盾。"},
+  {"en":"block (blocker)","variants":["阻断","阻滞"],"proposed_canonical":"阻断","basis":"本段阻断剂/阻断剂结合均用“阻断”，仅第 345 行“阻滞效果”例外。"},
+  {"en":"exogenous","variants":["外源","外源性"],"proposed_canonical":"外源性","basis":"与第 323 行“内源性配体”对举，且第 324 行已用“外源性药物”。"}
+ ],
+ "notes":"英文摘录仅覆盖章首导言，未包含本小节正文，除术语表已收录条目（配体门控通道、电压门控通道、钙调蛋白、米氏方程）与 membrane potential/ion flux 外，英文原文均按通行译法标为 inferred。存疑但未提改动的项：第 343 行“水孔”（aqueous pore，疑宜作“水性孔道”）、第 298 行“高能磷酸盐$P_i$”（Pi 通常指无机磷酸）、第 347 行 \\ce{Na+} 与其余 \\ce{Ca^2+} 等上标体例不统一，因依据不足或属排版层面，仅记录不建议改动。"}

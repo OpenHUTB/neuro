@@ -1,0 +1,238 @@
+{
+ "unit_id": "ch09_s002_ss003",
+ "applied": [
+  {
+   "unit_id": "ch09_s002_ss003",
+   "line_start": 288,
+   "original": "泵类似于离子通道，因为它们催化离子穿过细胞膜的运动。",
+   "replacement": "泵类似于离子通道，因为两者都催化离子穿过细胞膜的运动。",
+   "category": "指代不明",
+   "severity": "minor",
+   "rationale": "The pronoun \"它们\" follows \"离子通道\" and so reads as referring only to channels, whereas the comparison requires the shared property of pumps and channels; \"两者都\" makes the reference explicit.",
+   "basis": "style_rules §一.6 (指代不明); semantics of the comparison clause.",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s002_ss003",
+   "line_start": 290,
+   "original": "泵需要化学能源来逆着其电化学梯度传输离子",
+   "replacement": "首先，虽然离子通道是允许离子沿其电化学梯度向下移动的被动管道，但泵需要化学能来逆着其电化学梯度转运离子。\r\n",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "\"化学能源\" denotes an energy resource (e.g. fuels); the sense here is chemical energy as a driving source, i.e. \"化学能\".",
+   "basis": "style_rules §一.3 (搭配不当); standard usage of 化学能 for chemical energy.",
+   "confidence": 0.75,
+   "agent": "grammar",
+   "composed_from": [
+    "泵需要化学能源来逆着其电化学梯度传输离子",
+    "传输离子"
+   ]
+  },
+  {
+   "unit_id": "ch09_s002_ss003",
+   "line_start": 301,
+   "original": "从而产生延长的外向电流",
+   "replacement": "从而产生持续时间较长的外向电流",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "\"延长\" modifies duration, not an electric current; \"延长的外向电流\" is not idiomatic, while the source sense is a current that lasts longer.",
+   "basis": "style_rules §一.3 (修饰语与中心语搭配); source sense of \"prolonged outward current\".",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s002_ss003",
+   "line_start": 308,
+   "original": "，在哺乳动物中约为 2 毫摩尔",
+   "replacement": "，后者在哺乳动物中约为 2 毫摩尔",
+   "category": "指代不明",
+   "severity": "minor",
+   "rationale": "The 2 mM value describes the external concentration, but the trailing clause attaches to the sentence subject \"该浓度\" (cytosolic), producing a wrong reading; \"后者\" pins it to \"外部浓度\".",
+   "basis": "style_rules §一.6 (指代不明); 50–100 nM intracellular vs ~2 mM extracellular.",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s002_ss003",
+   "line_start": 310,
+   "original": "其他位于内膜的~\\ce{Ca^2+}泵，例如光滑的内质网，将~\\ce{Ca^2+}从细胞质转运到这些细胞内~\\ce{Ca^2+}库中。",
+   "replacement": "其他位于内膜（例如滑面内质网）的~\\ce{Ca^2+}泵将~\\ce{Ca^2+}从细胞质转运到这些细胞内~\\ce{Ca^2+}库中。\r\n",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "The example \"光滑的内质网\" illustrates a kind of internal membrane, not a kind of pump; in the current order \"泵，例如……内质网\" the pump is misidentified with the organelle. Moving the example inside parentheses after \"内膜\" restores the intended modification.",
+   "basis": "style_rules §一.4 (修饰语位置) and §二 (双破折号内容改用括号).",
+   "confidence": 0.8,
+   "agent": "grammar",
+   "composed_from": [
+    "其他位于内膜的~\\ce{Ca^2+}泵，例如光滑的内质网，将~\\ce{Ca^2+}从细胞质转运到这些细胞内~\\ce{Ca^2+}库中。",
+    "光滑的内质网"
+   ]
+  },
+  {
+   "unit_id": "ch09_s002_ss003",
+   "line_start": 311,
+   "original": "钙泵被认为为每个水解的\\textit{三磷酸腺苷}分子输送 2 个\\ce{Ca^2+}， 2 个质子沿相反方向输送。",
+   "replacement": "据认为，钙泵每水解 1 个\\textit{三磷酸腺苷}分子就输送 2 个\\ce{Ca^2+}，同时沿相反方向输送 2 个质子。",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "\"被认为为\" stacks two 为 and is ungrammatical; the second clause \"2 个质子沿相反方向输送\" hangs without a connective or predicate link to the main clause, so the two patterns are fused. Rewriting gives one clean passive-report frame plus a parallel second predicate.",
+   "basis": "style_rules §一.5 (句式杂糅) and §一.2 (成分残缺); source sense \"is thought to transport ... with 2 protons transported in the opposite direction\".",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s002_ss003",
+   "line_start": 336,
+   "original": "一组不同的突变会导致明显的神经系统疾病、儿童交替性偏瘫、影响身体一侧的瘫痪并在 2 岁以下的儿童中发生。",
+   "replacement": "一组不同的突变会导致一种明显的神经系统疾病（儿童交替性偏瘫），该病会造成影响身体一侧的瘫痪，并在 2 岁以下的儿童中发生。",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "\"儿童交替性偏瘫\" is the name of the disease just mentioned, but the 顿号 makes it a second object of \"导致\", and \"影响身体一侧的瘫痪\" a third, so the verb governs items that are not coordinate. Parenthetical apposition plus a separate predicate restores the logical structure.",
+   "basis": "style_rules §一.3 (动宾搭配) and §二 (插入说明用括号).",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s002_ss003",
+   "line_start": 345,
+   "original": "一组不同的突变会导致明显的神经系统疾病、儿童交替性偏瘫、影响身体一侧的瘫痪并在 2 岁以下的儿童中发生。",
+   "replacement": "一组不同的突变会导致一种明显的神经系统疾病（儿童交替性偏瘫），该病会造成影响身体一侧的瘫痪，并在 2 岁以下的儿童中发生。",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "Same sentence as line 336 (the paragraph is duplicated verbatim in the source file), so the same coordinate-object problem applies and is fixed identically.",
+   "basis": "style_rules §一.3; duplication of the paragraph at lines 339–345 noted in notes.",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s002_ss003",
+   "line_start": 354,
+   "original": "由于~\\ce{Na+} 和~\\ce{Ca^2+} 的运输方向相反，因此交换器被称为反向转运体。",
+   "replacement": "由于~\\ce{Na+} 和~\\ce{Ca^2+} 的转运方向相反，交换器被称为逆向转运蛋白。\r\n",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "\"由于……因此……\" pairs a causal preposition with a causal conjunction, an redundant mixed construction; either marker alone suffices.",
+   "basis": "style_rules §一.5 (句式杂糅).",
+   "confidence": 0.9,
+   "agent": "grammar",
+   "composed_from": [
+    "由于~\\ce{Na+} 和~\\ce{Ca^2+} 的运输方向相反，因此交换器被称为反向转运体。",
+    "反向转运体",
+    "运输方向"
+   ]
+  },
+  {
+   "unit_id": "ch09_s002_ss003",
+   "line_start": 276,
+   "original": "主动传输",
+   "replacement": "主动运输",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "小节标题对应英文 Active Transport of the Ions。术语表把 active transport 定为“主动运输”，且紧邻的下一小节标题（360 行“Cl- 也被主动运输”）与本章小结（1024、1025、1036 行）均作“主动运输”；本行“主动传输”为孤例，与同章标题体例不一致。",
+   "basis": "preface.tex:169 active transport→主动运输；preface.tex:5707/6390；chap09:360、1024、1025、1036",
+   "confidence": 0.88,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch09_s002_ss003",
+   "line_start": 285,
+   "original": "而是处于稳定状态",
+   "replacement": "而是处于稳态",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "steady state 在本章统一作“稳态”（246、684、785 行“稳态条件/稳态值”），全书“稳态”6 次、“稳定状态”2 次；本句以“平衡状态”对“稳态”正是标准对照，宜统一术语。",
+   "basis": "chap09:246、684、739、785；全书用词统计 稳态 6 : 稳定状态 2",
+   "confidence": 0.72,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch09_s002_ss003",
+   "line_start": 291,
+   "original": "传输速度",
+   "replacement": "转运速度",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同 g003：此处指离子经通道的 transport 速率，属跨膜转运，应与本节“转运”统一，避免同一段内“传输/转运”并用。",
+   "basis": "chap09:310、356、1025；本章“传输”专指信号传递",
+   "confidence": 0.75,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch09_s002_ss003",
+   "line_start": 323,
+   "original": "离子传输",
+   "replacement": "离子转运",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "图注此处指离子跨膜 transport（重入膜环对离子通过很重要），与 g003/g004 同属“转运”范畴，宜与正文统一；仅改 \\caption 文字，未触及 \\ce、\\ref 与环境结构。",
+   "basis": "chap09:310、356、1025；“传输”在本书用于信号",
+   "confidence": 0.72,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch09_s002_ss003",
+   "line_start": 331,
+   "original": "110 k 道尔顿",
+   "replacement": "110 千道尔顿",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "kDa 即 kilodalton，中文应作“千道尔顿”；“k 道尔顿”把词头 k 与单位拆开书写，不符合计量单位书写规范（相当于把 kDa 写成 k Da）。",
+   "basis": "kDa 的定义；README 数字与单位体例",
+   "confidence": 0.72,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch09_s002_ss003",
+   "line_start": 340,
+   "original": "110 k 道尔顿",
+   "replacement": "110 千道尔顿",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "与 331 行为重复段落中的同一表述，须与 g007 同步修改，保持两段一致（该段落重复问题本身见 notes，不属术语范畴）。",
+   "basis": "同 g007；331 行同句",
+   "confidence": 0.72,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch09_s002_ss003",
+   "line_start": 350,
+   "original": "协同转运体",
+   "replacement": "协同转运蛋白",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "cotransporter 在本节 324、356 行以及第 8 章 757–759 行均作“协同转运蛋白”，全书“协同转运蛋白”19 次、“协同转运体”3 次；本行为少数变体，应统一。",
+   "basis": "chap09:324、356；chap08:757、758、759；全书用词统计 19:3",
+   "confidence": 0.85,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch09_s002_ss003",
+   "line_start": 351,
+   "original": "协同转运体利用存储在第二种离子电化学梯度中的能量，逆着电化学梯度移动一种离子（第~\\ref{chap:chap8}~章讨论的\\textit{夏科雷登氏结晶} \\ce{Cl-}-\\ce{H+} 协同转运体是一种交换器）",
+   "replacement": "协同转运蛋白利用存储在第二种离子电化学梯度中的能量，逆着电化学梯度移动一种离子（第~\\ref{chap:chap8}~章讨论的\\textit{夏科雷登氏结晶} \\ce{Cl-}-\\ce{H+} 协同转运蛋白是一种交换器）",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同 g009：本行前后两处“协同转运体”指同一类蛋白（先定义、后举例 Cl--H+ 交换器），第 8 章同概念均作“协同转运蛋白”；整行内两处一并统一，避免同一行出现两种译名。保留 \\ce、\\textit、\\ref 与花括号不变。",
+   "basis": "chap08:757–759；chap09:324、356；全书 19:3",
+   "confidence": 0.85,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch09_s002_ss003",
+   "line_start": 356,
+   "original": "次级主动转运",
+   "replacement": "因此，由协同转运蛋白驱动的离子通量通常被称为次级主动运输，以区别于由\\textit{三磷酸腺苷酶}直接驱动的初级主动运输。\r\n",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "术语表 Secondary active transport→“次级主动运输”，本章小结 1025、1036 行（含斜体术语标记）同；“次级主动转运”仅见本行，属体例回退。",
+   "basis": "preface.tex:6390；chap09:1025、1036",
+   "confidence": 0.88,
+   "agent": "terms",
+   "composed_from": [
+    "次级主动转运",
+    "初级主动转运"
+   ]
+  }
+ ]
+}

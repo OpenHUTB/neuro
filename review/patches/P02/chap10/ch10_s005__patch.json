@@ -1,0 +1,65 @@
+{
+ "unit_id": "ch10_s005",
+ "applied": [
+  {
+   "unit_id": "ch10_s005",
+   "line_start": 785,
+   "original": "在更多的负电位下打开",
+   "replacement": "\\ce{Ca^2+}与通道细胞质表面某个位点的结合会改变该通道的电压门控，从而允许通道在更负的电位下打开。\r\n",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "「更多的负电位」是英文 more negative potentials 的逐词硬译，「更多」修饰的是数量，不能修饰电位的极性方向；汉语神经生理学表述作「更负的电位」（或「更低的电位」）。",
+   "basis": "汉语比较句「更+形容词」用法；神经电生理通行表述「更负的膜电位」",
+   "confidence": 0.9,
+   "agent": "grammar",
+   "composed_from": [
+    "在更多的负电位下打开",
+    "会改变其电压门控"
+   ]
+  },
+  {
+   "unit_id": "ch10_s005",
+   "line_start": 786,
+   "original": "可以打开并帮助使动作电位复极化",
+   "replacement": "随着~\\ce{Ca^2+}在动作电位期间的流入，\\textit{大电导钙激活\\ce{K+} 通道}可以打开并促进动作电位复极化。\r\n",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "「帮助使」把「帮助+宾语+动词」与「使+兼语」两种句式叠合，且「帮助」后缺宾语，结构不完整；改为「促进……复极化」，动宾搭配与单句结构均通顺。",
+   "basis": "兼语句式规范（「帮助」须带宾语或改用「有助于/促进」）；style_rules 一-5 句式杂糅",
+   "confidence": 0.72,
+   "agent": "grammar",
+   "composed_from": [
+    "可以打开并帮助使动作电位复极化",
+    "大电导钙激活钾离子通道"
+   ]
+  },
+  {
+   "unit_id": "ch10_s005",
+   "line_start": 789,
+   "original": "由于通过通道本身进入而",
+   "replacement": "一些~\\ce{Ca^2+}通道本身对细胞内~\\ce{Ca^2+}水平敏感，当细胞内~\\ce{Ca^2+}因经通道本身流入而增加时便会失活。\r\n",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "「由于通过通道本身进入而增加」把方式状语「通过通道本身」塞进「由于……而」框架，「进入」的施事（Ca2+）被挤到前面作话题，读来支离；改为「因经通道本身流入而增加」，状语与「因……而」框架各归其位。",
+   "basis": "汉语原因状语「因……而……」句式；「经通道流入」为本书既有搭配（chap10 第 779 行「电压门控 Ca2+ 流入」）",
+   "confidence": 0.7,
+   "agent": "grammar",
+   "composed_from": [
+    "由于通过通道本身进入而",
+    "增加时变得失活"
+   ]
+  },
+  {
+   "unit_id": "ch10_s005",
+   "line_start": 784,
+   "original": "大电导钙激活钾离子通道",
+   "replacement": "大电导钙激活\\ce{K+} 通道",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "该通道名用“钾离子通道”，而同段小电导通道名用“\\ce{K+}通道”，同一“calcium-activated K+ channel”表述不一致；全书“\\ce{K+} 通道”远多于“钾离子通道”，统一为化学式写法，并与本行后文“电压门控~\\ce{K+} 通道”一致。",
+   "basis": "preface.tex 第6626行 SK 词条用 \\ce{K+}；全书统计 \\ce{K+} 通道 228 处 vs 钾离子通道 5 处",
+   "confidence": 0.78,
+   "agent": "terms"
+  }
+ ]
+}

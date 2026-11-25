@@ -1,0 +1,10 @@
+{"schema_version":"1.0","unit_id":"ch09_s003","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":391,"line_end":391,"original":"被取消","replacement":"被打破","category":"搭配不当","severity":"minor","rationale":"“取消”用于约定、计划、资格等可撤销事项，与“通量的平衡”搭配不合汉语习惯；此处指动作电位期间静息时的离子通量平衡不复存在，宜作“被打破”。","confidence":0.65,"basis":"汉语搭配习惯：平衡被打破/破坏；英文原义为 balance is abolished"},
+  {"id":"g002","line_start":393,"line_end":393,"original":"静止的神经细胞","replacement":"静息的神经细胞","category":"术语翻译错误","severity":"minor","rationale":"resting nerve cell 的通行译法为“静息的神经细胞”；“静止”指物体不运动，不能准确表达细胞处于静息状态，且与本小节标题“静息膜”及 409 行以下论述不一致。","confidence":0.8,"basis":"神经生理学通行译法 resting→静息（静息膜电位、静息状态）；同节标题“静息膜”"},
+  {"id":"g003","line_start":412,"line_end":412,"original":"在静止时","replacement":"在静息时","category":"术语翻译错误","severity":"minor","rationale":"此处指动作电位之外膜处于静息状态（at rest），与前文“静息膜”及 g002 的改法保持一致；“静止时”易误解为细胞停止活动。","confidence":0.8,"basis":"resting state 通行译名“静息状态”；同小节 391 行标题"},
+  {"id":"g004","line_start":412,"line_end":412,"original":"的渗透性占主导地位","replacement":"的通透性占主导地位","category":"术语翻译错误","severity":"major","rationale":"permeability 指膜对某种离子的通透能力，神经生理学通行译名为“通透性”；“渗透性”多对应 osmotic（渗透压相关），此处易与渗透概念混淆。仅建议本处局部替换，全书统一由术语 agent 决定。","confidence":0.75,"basis":"膜 permeability→膜通透性为生理学通行译法；相邻小节 ch09_s002 已按“膜通透性”处理"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"未改动但建议关注：(1) 396–397 行连续三句以“导致”承接，读来重复，属行文风格，非 8 类硬错，未改；(2) 397 行“去极化的增加”为 further depolarization 的直译，语义可通但略生硬，可考虑“去极化的进一步加深”，因无把握未改；(3) 402 行公式中 ln、log 未加反斜杠（应为 \\ln、\\log），属 LaTeX 排版问题且会改变命令集合，未改；(4) 412 行“就像……一样，膜电位趋于接近……”句序使主句被比较从句切断，且“趋于接近”语义冗余，整句宜重组，因改动幅度较大未提；(5) 393 行行末有多余行尾空格。"}

@@ -1,0 +1,149 @@
+{
+ "unit_id": "ch09_s006_ss002",
+ "applied": [
+  {
+   "unit_id": "ch09_s006_ss002",
+   "line_start": 796,
+   "original": "随着距起始点的离的增加而减小",
+   "replacement": "随着距起始点的距离的增加而减小",
+   "category": "错别字",
+   "severity": "major",
+   "rationale": "“距起始点的离”漏“距”字，应为“距起始点的距离”，否则句子成分残缺不可读。",
+   "basis": "汉语语法/上下文（后文均用“距离”）",
+   "confidence": 0.95,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s006_ss002",
+   "line_start": 803,
+   "original": "电紧张传导过程中神经元过程中膜电位的变化随距离的增加而减小。",
+   "replacement": "电紧张传导过程中膜电位的变化随距离的增加而减小。",
+   "category": "句式杂糅",
+   "severity": "major",
+   "rationale": "“过程中神经元过程中”两个“过程中”叠加，属衍文，图注首句主干应为“膜电位的变化随距离的增加而减小”。",
+   "basis": "图注行文/上下文语义",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s006_ss002",
+   "line_start": 805,
+   "original": "B. $V_m$的变化随着距电流注入点的距离呈指数衰减。",
+   "replacement": "B. $V_m$ 随着距电流注入点的距离呈指数衰减。",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“变化……衰减”主谓搭配不当，呈指数衰减的是 $V_m$ 本身；且“$V_m$”与汉字间应留空格，与下一行体例一致。",
+   "basis": "物理语义/体例",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s006_ss002",
+   "line_start": 815,
+   "original": "的相对值 )。",
+   "replacement": "的相对值）。",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "全角左括号“（”未配对，行末残留半角空格加右括号，应改为全角“）”。",
+   "basis": "中文标点体例",
+   "confidence": 0.95,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s006_ss002",
+   "line_start": 817,
+   "original": "这种随距离的衰减是指数的，表示为:",
+   "replacement": "这种随距离的衰减是指数的，表示为：",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "汉语行文中引出公式应用全角冒号，此处误用半角“:”。",
+   "basis": "中文标点体例",
+   "confidence": 0.95,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s006_ss002",
+   "line_start": 825,
+   "original": "长度常数是沿着树突到$\\Delta V_m$ 衰减到 1/$e$ 或其初始值 37\\% 位置的距离。",
+   "replacement": "长度常数是沿树突使 $\\Delta V_m$ 衰减到其初始值的 1/$e$（即 37\\%）处的距离。",
+   "category": "句式杂糅",
+   "severity": "major",
+   "rationale": "“沿着树突到……衰减到……位置的距离”把“沿树突的距离”与“衰减到某值”两种句式硬拼，缺谓语衔接，语义不清。",
+   "basis": "句式分析/图注 B 同义表述",
+   "confidence": 0.65,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s006_ss002",
+   "line_start": 826,
+   "original": "它是电紧张传导效率的量度（电压变化沿神经元的被动扩散）由膜电阻和轴向电阻的值决定，如下所示：",
+   "replacement": "它是电紧张传导效率（电压变化沿神经元的被动扩散）的量度，由膜电阻和轴向电阻的值决定，如下所示：",
+   "category": "句式杂糅",
+   "severity": "major",
+   "rationale": "“是……的量度”与“由……决定”两个谓语直接相连而无连词或停顿，且插入语位置割裂了“电紧张传导”与释义，须将括注紧贴被释词并补逗号。",
+   "basis": "汉语句法/上下文",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s006_ss002",
+   "line_start": 832,
+   "original": "越大）和内核的导电性能越好",
+   "replacement": "越大），内核的导电性能越好",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "两个主谓小句（绝缘性越好、导电性能越好）之间不能用并列连词“和”连接，应改为逗号分句。",
+   "basis": "汉语语法",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s006_ss002",
+   "line_start": 840,
+   "original": "长度常数也是神经元突直径的函数。",
+   "replacement": "长度常数也是神经元突起直径的函数。",
+   "category": "错别字",
+   "severity": "major",
+   "rationale": "“神经元突直径”漏“起”字，本节他处均作“神经元突起”，此处成分残缺。",
+   "basis": "上下文/术语用词一致",
+   "confidence": 0.9,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s006_ss002",
+   "line_start": 852,
+   "original": "单位长度的膜 $r_m$ 的电阻与单位长度的神经元过程中的通道总数成反比。",
+   "replacement": "单位长度膜电阻 $r_m$ 与单位长度的神经元过程中的通道总数成反比。",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "“单位长度的膜 $r_m$ 的电阻”多层定语套叠、语序混乱，应为“单位长度膜电阻 $r_m$”。",
+   "basis": "汉语语序",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s006_ss002",
+   "line_start": 859,
+   "original": "与突起的的半径成正比",
+   "replacement": "与突起的半径成正比",
+   "category": "错别字",
+   "severity": "major",
+   "rationale": "“的的”重复，属衍字。",
+   "basis": "文字校对",
+   "confidence": 0.95,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s006_ss002",
+   "line_start": 879,
+   "original": "不太积极的静息区域",
+   "replacement": "不太活跃的静息区域",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "“less active”指电活动较弱，译为“不太积极”是望文生义，且与前文“更活跃的活动区域”、后文“不太活跃的区域”不一致。",
+   "basis": "同段上下文（active→活跃）",
+   "confidence": 0.85,
+   "agent": "grammar"
+  }
+ ]
+}

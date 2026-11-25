@@ -1,0 +1,20 @@
+{"schema_version":"1.0","unit_id":"ch10_s004_ss003","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":691,"line_end":691,"original":"不同的电压门控、动力学特性","replacement":"不同的电压门控特性、动力学特性",
+   "category":"搭配不当","severity":"minor","rationale":"“具有不同的电压门控、动力学特性和亚细胞定位”中“电压门控”为区别词性成分，不能直接充当“具有”的并列宾语，与“动力学特性”“亚细胞定位”并列时缺中心语；补“特性”后三项并列成立，且不改动译名本身。","confidence":0.55,"basis":"汉语并列宾语需同层级名词性成分；本小节后文均以“电压门控……通道”作定语用法"},
+  {"id":"g002","line_start":692,"line_end":692,"original":"1.3 （统称为","replacement":"1.3（统称为",
+   "category":"标点误用","severity":"minor","rationale":"全角括号前多一个半角空格，与同行“2.1（P/Q 型通道）”“2.3（R 型通道）”的排法不一致，属多余空格。","confidence":0.85,"basis":"同行同类结构“2.1（P/Q 型通道）”无空格，中文全角括号前不加空格"},
+  {"id":"g003","line_start":692,"line_end":692,"original":"（N 型通道）, 和","replacement":"（N 型通道）和",
+   "category":"标点误用","severity":"major","rationale":"并列项之间误用半角逗号加“和”，中文并列应以“、”分隔、末项直接以“和”连接；此处删去半角逗号，保留“和”，与前面顿号体系一致。","confidence":0.9,"basis":"中文标点规范：并列词语间用顿号，不用半角逗号；本行其余并列项均用“、”"},
+  {"id":"g004","line_start":696,"line_end":696,"original":"\\textit{低压激活} 通道","replacement":"\\textit{低压激活}通道",
+   "category":"标点误用","severity":"minor","rationale":"术语标记“低压激活”与“通道”之间多一空格，与第 699 行“\\textit{低压激活}通道”、第 693 行“\\textit{高阈值或高压激活}~\\ce{Ca^2+}通道”写法不一致，中文词内不应有空格。","confidence":0.75,"basis":"同小节内同一术语的三处写法比对（693、696、699 行）"},
+  {"id":"g005","line_start":698,"line_end":698,"original":"通道 3 通道通常是失活的","replacement":"通道 3 通常是失活的",
+   "category":"搭配不当","severity":"minor","rationale":"“电压门控 Ca^2+ 通道 3 通道”中“通道”重复赘余，与第 702 行“电压门控 Ca^2+ 通道 3 的类似反弹激活”写法不一致；删去重复的“通道”。","confidence":0.7,"basis":"同小节 702 行同一专名作“电压门控 Ca^2+ 通道 3”，无重复“通道”"},
+  {"id":"g006","line_start":700,"line_end":700,"original":"通道 3 通道失活时","replacement":"通道 3 失活时",
+   "category":"搭配不当","severity":"minor","rationale":"同 g005，“通道 3 通道”重复赘余，删去多余“通道”。","confidence":0.7,"basis":"同小节 702 行专名写法"},
+  {"id":"g007","line_start":700,"line_end":700,"original":"当 电压门控","replacement":"当电压门控",
+   "category":"错别字","severity":"minor","rationale":"“当”与“电压门控”之间夹入多余空格（衍文），中文句中不应有该空格，且与全篇“当……时”写法不一致。","confidence":0.9,"basis":"中文行文规范；空格为排版遗留"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"第 701 行 \\ref{fig:44_2} 与第 702 行 \\ref{fig:10_15} 并存，前者标签疑为跨章遗留（本章其余图标签为 fig:10_*）；因属交叉引用而非 8 类语法错误，且硬性约束要求保留 \\ref，未作改动，供后续核查。第 700、701 行行末各有一个多余行尾空格，未提出 patch。"}

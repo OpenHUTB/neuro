@@ -1,0 +1,37 @@
+{"schema_version":"1.0","unit_id":"ch08_pre","agent":"terms","status":"ok",
+"patches":[
+{"id":"g001","line_start":64,"line_end":64,"original":"\\textit{三磷酸腺苷酶}","replacement":"\\textit{三磷酸腺苷}","category":"术语翻译错误","severity":"major","rationale":"英文原文为 chemical energy, often in the form of adenosine triphosphate (ATP)，指化学能载体 ATP 本身；译文多出“酶”字，把底物写成了催化酶 ATPase，与术语表 ATPase→三磷酸腺苷酶 的条目混用，改变科学含义。","confidence":0.9,"basis":"chap08_en_excerpt.txt:135-137 \"use chemical energy, often in the form of adenosine triphosphate (ATP)\""},
+{"id":"g002","line_start":41,"line_end":41,"original":"渗透性","replacement":"通透性","category":"术语翻译错误","severity":"major","rationale":"permeability 指膜/通道对离子的通透能力，生理学规范译名为“通透性”；“渗透性”对应渗透压/osmotic 性质，易与 osmosis 混淆。","confidence":0.88,"basis":"chap08_en_excerpt.txt:91-93 \"100-fold more permeable to K+ than to Na+\"；高频术语 Permeability 见 chap08_en_excerpt.txt:49"},
+{"id":"g003","line_start":42,"line_end":42,"original":"对~\\ce{Na+} 的渗透性比对~\\ce{K+} 的渗透性高","replacement":"对~\\ce{Na+} 的通透性比对~\\ce{K+} 的通透性高","category":"术语翻译错误","severity":"major","rationale":"同 g002，permeable to Na+ 应为“对 Na+ 的通透性”，同段内统一。","confidence":0.88,"basis":"chap08_en_excerpt.txt:93-95 \"10- to 20-fold more permeable to Na+ than to K+\""},
+{"id":"g004","line_start":31,"line_end":31,"original":"电气、化学或机械信号","replacement":"电、化学或机械信号","category":"术语翻译错误","severity":"minor","rationale":"electrical signals 指电信号，“电气”为电气工程语域用词，与本章“电信号/电梯度”体系不一致。","confidence":0.8,"basis":"chap08_en_excerpt.txt:71-74 \"specific electrical, chemical, or mechanical, signals\""},
+{"id":"g005","line_start":65,"line_end":65,"original":"主动运输","replacement":"主动转运","category":"术语统一","severity":"minor","rationale":"active transport 的生理学规范译名为“主动转运”，且与本段“转运蛋白/转运体”“离子转运”用词一致；“运输”为旧称。","confidence":0.75,"basis":"chap08_en_excerpt.txt:138 \"Such ion movements are termed active transport\""},
+{"id":"g006","line_start":66,"line_end":66,"original":"离子泵和转运体","replacement":"离子泵和转运蛋白","category":"术语统一","severity":"minor","rationale":"同一英文 transporters 在第24行译“离子转运蛋白”、第74行译“转运蛋白”，此处“转运体”为第三变体，统一为“转运蛋白”。","confidence":0.68,"basis":"chap08_en_excerpt.txt:139 \"The function and structure of ion pumps and transporters\""},
+{"id":"g007","line_start":49,"line_end":49,"original":"“静止”通道","replacement":"“静息”通道","category":"术语统一","severity":"minor","rationale":"原文为 resting channels，与同句及全文“静息电位”同源，改“静息”以统一 resting 的译名；“静止”易与 quiescent 混淆。","confidence":0.7,"basis":"chap08_en_excerpt.txt:106-107 \"through these “resting” channels ... the resting potential\""},
+{"id":"g008","line_start":16,"line_end":16,"original":"功能失常","replacement":"功能失调","category":"术语统一","severity":"minor","rationale":"同一英文 malfunction 在第16行译“功能失常”、第17-18行两处译“功能失调”，属同词多译；按少数服从多数统一为“功能失调”。","confidence":0.62,"basis":"chap08_en_excerpt.txt:22-27 \"malfunctioning of ion channels ... ion channel malfunction ... ion channel malfunction\""}
+],
+"inventory":[
+{"kind":"concept","zh":"离子通道","en":"ion channel","source":"pdf","line_start":11},
+{"kind":"concept","zh":"整合膜蛋白","en":"integral membrane protein","source":"pdf","line_start":11},
+{"kind":"concept","zh":"离子转运蛋白","en":"ion transporter","source":"pdf","line_start":24},
+{"kind":"concept","zh":"离子泵","en":"ion pump","source":"pdf","line_start":24},
+{"kind":"concept","zh":"通透性","en":"permeability","source":"pdf","line_start":41},
+{"kind":"concept","zh":"选择性","en":"selectivity","source":"pdf","line_start":39},
+{"kind":"concept","zh":"电压门控/配体门控/机械门控通道","en":"voltage-gated / ligand-gated / mechanically gated channel","source":"pdf","line_start":47},
+{"kind":"concept","zh":"静息电位","en":"resting potential","source":"pdf","line_start":49},
+{"kind":"concept","zh":"主动转运","en":"active transport","source":"pdf","line_start":65},
+{"kind":"concept","zh":"构象变化","en":"conformational change","source":"pdf","line_start":62},
+{"kind":"concept","zh":"周转率","en":"turnover rate","source":"pdf","line_start":36},
+{"kind":"concept","zh":"门控","en":"gating","source":"pdf","line_start":71},
+{"kind":"abbrev","zh":"三磷酸腺苷（ATP）","en":"adenosine triphosphate (ATP)","source":"glossary","line_start":64},
+{"kind":"symbol","zh":"K⁺、Na⁺、Ca²⁺ 离子符号","en":"K+, Na+, Ca2+","source":"pdf","line_start":41},
+{"kind":"style","zh":"数字用阿拉伯数字（3 个特性、6 个问题）","en":"Arabic numerals for counts","source":"inferred","line_start":29}
+],
+"conflicts":[
+{"en":"permeability","variants":["渗透性","通透性"],"proposed_canonical":"通透性","basis":"生理学规范译名；原文 Permeability 为章内小节标题（chap08_en_excerpt.txt:49）"},
+{"en":"malfunction","variants":["功能失常","功能失调"],"proposed_canonical":"功能失调","basis":"第16-18行三处同源，2:1，取多数并避免同词多译"},
+{"en":"transporter","variants":["转运蛋白","转运体"],"proposed_canonical":"转运蛋白","basis":"第24/74行已用“转运蛋白”，第66行“转运体”为孤例"},
+{"en":"signaling","variants":["信号传递","信号传导","信号转导"],"proposed_canonical":"信号传导","basis":"同一英文 signaling 在本单元出现三种译名（第3/16/20行“传递”、第11/25行“传导”、第43行“转导”）；建议“信号传导”对应 signaling，保留“信号转导”专指 signal transduction，改动涉及多行故仅登记不擅改"},
+{"en":"electrical gradient","variants":["电梯度","电位梯度"],"proposed_canonical":"电梯度","basis":"第53行“电梯度”与“浓度梯度”并列，第64行改称“电位梯度”，同一概念两种表述；因两处均可通，仅登记"},
+{"en":"adenosine triphosphate / ATPase","variants":["三磷酸腺苷","三磷酸腺苷酶"],"proposed_canonical":"三磷酸腺苷（ATP）；三磷酸腺苷酶（ATPase）","basis":"二者为不同实体，译文第64行误将 ATP 写成 ATPase，已由 g001 修正"}
+],
+"notes":"章首导言，术语表命中少，英文核对仅抽查 permeability、active transport、ATP 三处；第75行“（第~\\ref{chap:chap11}、\\ref{chap:chap12}~和~\\ref{chap:chap13}）”缺“章”字属语法/成分残缺，未列入术语 patch。第8行“每秒 500 伏特的速度”中 rate 作“速度”，属可选润色，未改。"}

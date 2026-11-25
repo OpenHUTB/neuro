@@ -1,0 +1,38 @@
+{"schema_version":"1.0","unit_id":"ch07_s004_ss001","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":605,"line_end":605,"original":"网状细胞的膜表面","replacement":"粗面内质网的膜表面","category":"term_translation","severity":"major","rationale":" endoplasmic reticulum（内质网）被误译为「网状细胞」，而 reticular cell 才是网状细胞；此句主语是附着在粗面内质网膜上的核糖体，故应为「粗面内质网的膜表面」。","confidence":0.9,"basis":"术语表 chap0/preface.tex:2124 Endoplasmic reticulum→内质网；:6284 rough endoplasmic reticulum→粗面内质网；本小节 601、602 行已作「粗面内质网」"},
+  {"id":"g002","line_start":606,"line_end":606,"original":"多肽链完全转移到网状细胞腔中时，会产生一种分泌蛋白（网状细胞的内部与细胞的外部有关）。","replacement":"多肽链完全转移到内质网腔中时，会产生一种分泌蛋白（内质网的内部与细胞的外部有关）。","category":"term_translation","severity":"major","rationale":"同句两处「网状细胞」均系 reticulum 的误译，「网状细胞腔」应为「内质网腔」；内质网腔与细胞外相通正是本句括号所述内容。","confidence":0.9,"basis":"术语表 Endoplasmic reticulum→内质网；本小节 601 行「内质网腔内」"},
+  {"id":"g003","line_start":619,"line_end":619,"original":"\\textit{粗糙内质网}","replacement":"\\textit{粗面内质网}","category":"term_consistency","severity":"minor","rationale":"rough endoplasmic reticulum 在本小节正文（601、602 行）与术语表均作「粗面内质网」，图注此处「粗糙内质网」为同词异译，应统一。","confidence":0.9,"basis":"术语表 chap0/preface.tex:6284 rough endoplasmic reticulum→粗面内质网；本小节 601、602 行"},
+  {"id":"g004","line_start":638,"line_end":638,"original":"锚定到细胞膜的胞质侧","replacement":"锚定到细胞质膜的胞质侧","category":"term_consistency","severity":"minor","rationale":"plasma membrane 在术语表及本小节 625 行作「细胞质膜」，此处简作「细胞膜」为同词异译；且下文紧接「胞质侧」，用全称可避免「细胞膜/胞质」混淆。","confidence":0.7,"basis":"术语表 chap0/preface.tex:5488 plasma membrane→细胞质膜；本小节 625 行"},
+  {"id":"g005","line_start":644,"line_end":644,"original":"这些响应","replacement":"这些反应","category":"term_translation","severity":"minor","rationale":"此处指磷酸化/去磷酸化这类生化反应（reaction），译「响应」易被读作 signaling response（信号响应），改变概念；本段 643 行讨论的正是酶催化的反应。","confidence":0.78,"basis":"上下文 643–647 行磷酸化/去磷酸化反应；生物化学通行译法 reaction→反应"},
+  {"id":"g006","line_start":647,"line_end":647,"original":"磷酸化-去磷酸化响应","replacement":"磷酸化-去磷酸化反应","category":"term_translation","severity":"minor","rationale":"protein phosphorylation-dephosphorylation reactions 指可逆的共价修饰反应，不是「响应」；本句列举其对通道动力学、转录因子活性与细胞骨架组装的影响。","confidence":0.75,"basis":"上下文 642–647 行；本小节 644 行同词"},
+  {"id":"g007","line_start":659,"line_end":659,"original":"内质体-溶酶体系统","replacement":"内体-溶酶体系统","category":"term_translation","severity":"major","rationale":"endosome 的规范译名为「内体」，「内质体」既非通行译名，又易与「内质网」混淆；endosome-lysosome system 应作「内体-溶酶体系统」。","confidence":0.8,"basis":"细胞生物学通行译名 endosome→内体；本段 660 行「内吞作用和再循环」语境"},
+  {"id":"g008","line_start":665,"line_end":665,"original":"泛素-蛋白酶通路","replacement":"泛素-蛋白酶体通路","category":"term_translation","severity":"major","rationale":"此处为 ATP-ubiquitin-proteasome pathway，proteasome 是「蛋白酶体」，而「蛋白酶」是 protease；漏「体」字会使读者误认为由蛋白酶降解，与本小节 662 行「蛋白酶体」自相矛盾。","confidence":0.9,"basis":"本小节 662 行「蛋白酶体…能够将蛋白质降解成短肽」；术语表 ubiquitin→泛素"},
+  {"id":"g009","line_start":671,"line_end":671,"original":"一系列响应","replacement":"一系列反应","category":"term_translation","severity":"minor","rationale":"a series of reactions controlled by chaperones 指糖链修剪的酶促反应序列，译「响应」属 response/reaction 混译，与 672 行伴侣蛋白的作用不符。","confidence":0.75,"basis":"上下文 670–673 行糖基化修剪；生物化学通行译法 reaction→反应"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"分泌蛋白","en":"secretory protein","source":"inferred","line_start":601},
+  {"kind":"concept","zh":"膜蛋白","en":"membrane protein","source":"inferred","line_start":601},
+  {"kind":"concept","zh":"内质网","en":"endoplasmic reticulum","source":"glossary","line_start":599},
+  {"kind":"concept","zh":"粗面内质网","en":"rough endoplasmic reticulum (RER)","source":"glossary","line_start":601},
+  {"kind":"abbrev","zh":"信使核糖核酸（mRNA）","en":"messenger Ribonucleic Acid (mRNA)","source":"glossary","line_start":601},
+  {"kind":"concept","zh":"多核糖体","en":"polyribosome","source":"inferred","line_start":617},
+  {"kind":"concept","zh":"翻译转运同步机制","en":"cotranslational transfer","source":"glossary","line_start":602},
+  {"kind":"concept","zh":"二硫键","en":"disulfide bond","source":"inferred","line_start":627},
+  {"kind":"concept","zh":"细胞质膜","en":"plasma membrane","source":"glossary","line_start":625},
+  {"kind":"concept","zh":"法尼基","en":"farnesyl","source":"glossary","line_start":639},
+  {"kind":"concept","zh":"泛素","en":"ubiquitin","source":"glossary","line_start":650},
+  {"kind":"concept","zh":"蛋白酶体","en":"proteasome","source":"inferred","line_start":662},
+  {"kind":"concept","zh":"伴侣蛋白","en":"chaperone","source":"glossary","line_start":671},
+  {"kind":"abbrev","zh":"核糖核酸干扰（RNAi）","en":"Ribonucleic Acid interference (RNAi)","source":"glossary","line_start":679},
+  {"kind":"style","zh":"阿拉伯数字（3 种酶、5 个以上、2 个）","en":"Arabic numerals","source":"inferred","line_start":651}
+ ],
+ "conflicts":[
+  {"en":"endoplasmic reticulum","variants":["内质网","网状细胞"],"proposed_canonical":"内质网","basis":"术语表 2124 行；本小节 599、601、602、619 行均作「内质网」，605、606 行「网状细胞」为误译"},
+  {"en":"rough endoplasmic reticulum","variants":["粗面内质网","粗糙内质网"],"proposed_canonical":"粗面内质网","basis":"术语表 6284 行；本小节 601、602 行作「粗面」，619 行图注「粗糙」为孤例"},
+  {"en":"plasma membrane","variants":["细胞质膜","细胞膜"],"proposed_canonical":"细胞质膜","basis":"术语表 5488 行；本小节 625 行作「细胞质膜」，638 行简作「细胞膜」"},
+  {"en":"reaction","variants":["反应","响应"],"proposed_canonical":"反应","basis":"644、647、671 行「响应」均对应 reaction/酶促反应，中文「响应」对应 response，易与信号响应混淆"},
+  {"en":"proteasome","variants":["蛋白酶体","蛋白酶"],"proposed_canonical":"蛋白酶体","basis":"662 行作「蛋白酶体」，665 行「泛素-蛋白酶通路」漏「体」，与 protease 混同"},
+  {"en":"endosome","variants":["内体","内质体"],"proposed_canonical":"内体","basis":"endosome 通行译名为「内体」；「内质体」易与内质网混淆，且非规范术语"}
+ ],
+ "notes":"英文 PDF 摘录仅含章首与目录标题（190 行），本小节正文无英文对照，除术语表可查者外英文均标 inferred。未提 patch 的可疑处：625 行「液泡器」疑为 vacuolar apparatus，通行译「液泡系统」，但证据不足未改；670 行「天冬酰胺残基的氨基」严格应为「酰胺基（酰胺氮）」，属原文表述问题，未改；680 行「它能够组成任何目标蛋白质的合成」语义不通（疑原文为 block/prevent），属语义/语法问题，留待语法 agent。601 行「通过粗面内质网的膜进行翻译」亦为语义问题。术语表 1511 行已将 cotranslational transfer 登记为「翻译转运同步机制」，故 602 行不改。"}

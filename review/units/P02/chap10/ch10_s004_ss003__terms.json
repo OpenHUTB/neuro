@@ -1,0 +1,32 @@
+{"schema_version":"1.0","unit_id":"ch10_s004_ss003","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":696,"line_end":696,"original":"\\textit{低压激活} 通道","replacement":"\\textit{低电压激活} 通道","category":"术语统一","severity":"minor","rationale":"low-voltage activated (LVA) 在本行作“低压激活”，而 chap0/preface.tex 中英对照表两处 LVA 条目（第 4005、4014 行）均作“低电压激活”，本小节后文第 890 行亦作“低电压激活的 T 型 Ca2+ 通道”，属同一英文术语两种译名，应统一为“低电压激活”。","confidence":0.9,"basis":"chap0/preface.tex:4005、4014；chap10/chap10.tex:890 内部对照"},
+  {"id":"g002","line_start":699,"line_end":699,"original":"\\textit{低压激活}通道","replacement":"\\textit{低电压激活}通道","category":"术语统一","severity":"minor","rationale":"同上，LVA 的第二次出现仍作“低压激活”，与对照表及第 890 行“低电压激活”不一致；仅改中文，保留 \\textit 与原有空格范围。","confidence":0.9,"basis":"chap0/preface.tex:4005、4014；chap10/chap10.tex:890 内部对照"},
+  {"id":"g003","line_start":701,"line_end":701,"original":"这种抑制后突发放电在丘脑","replacement":"这种抑制后爆发性放电在丘脑","category":"术语翻译错误","severity":"minor","rationale":"burst（burst firing，抑制后反弹爆发）在本章一律译作“爆发/爆发性放电”（第 612、614、618、622、623、700、815 行，共 13 处），此处“突发”是“突然发生”义，不能表达 burst 的簇发含义，属误译并造成同词异译。","confidence":0.8,"basis":"chap10/chap10.tex:612、618、700、815 内部对照；burst firing 通行译名为“爆发性放电”"},
+  {"id":"g004","line_start":701,"line_end":701,"original":"驱动神经回路中的同步突发放电","replacement":"驱动神经回路中的同步爆发性放电","category":"术语翻译错误","severity":"minor","rationale":"同句第二处 burst 亦作“突发”，与前一处及全章“爆发”译法不一致；synchronous bursts 应为“同步爆发性放电”。","confidence":0.8,"basis":"chap10/chap10.tex:612、618、700、815 内部对照"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"电压门控 Ca2+ 通道","en":"voltage-gated Ca2+ channel (VGCC, Cav)","source":"glossary","line_start":687},
+  {"kind":"symbol","zh":"Ca2+","en":"Ca2+","source":"glossary","line_start":687},
+  {"kind":"concept","zh":"去极化","en":"depolarization","source":"inferred","line_start":687},
+  {"kind":"concept","zh":"电化学梯度","en":"electrochemical gradient","source":"inferred","line_start":688},
+  {"kind":"concept","zh":"内向电流","en":"inward current","source":"inferred","line_start":688},
+  {"kind":"concept","zh":"亚细胞定位","en":"subcellular localization","source":"inferred","line_start":691},
+  {"kind":"concept","zh":"动力学特性","en":"kinetic properties","source":"inferred","line_start":691},
+  {"kind":"concept","zh":"L 型通道","en":"L-type channel","source":"inferred","line_start":692},
+  {"kind":"concept","zh":"P/Q 型通道","en":"P/Q-type channel","source":"inferred","line_start":692},
+  {"kind":"concept","zh":"N 型通道","en":"N-type channel","source":"inferred","line_start":692},
+  {"kind":"abbrev","zh":"高阈值或高压激活","en":"high-threshold or high-voltage activated (HVA)","source":"glossary","line_start":693},
+  {"kind":"abbrev","zh":"低电压激活","en":"low-voltage activated (LVA)","source":"glossary","line_start":696},
+  {"kind":"concept","zh":"失活","en":"inactivation","source":"inferred","line_start":697},
+  {"kind":"concept","zh":"起搏电位","en":"pacemaker potential","source":"glossary","line_start":702},
+  {"kind":"concept","zh":"爆发性放电","en":"burst (burst firing)","source":"inferred","line_start":700}
+ ],
+ "conflicts":[
+  {"en":"low-voltage activated (LVA)","variants":["低压激活","低电压激活"],"proposed_canonical":"低电压激活","basis":"chap0/preface.tex 第 4005、4014 行两条 LVA 条目均作“低电压激活”，为对照表规定译名；chap10:890、chap15:266 正文亦作“低电压激活”；仅 chap10:696、699 与 chap28:181 作“低压激活”"},
+  {"en":"high-voltage activated (HVA)","variants":["高压激活","高电压激活"],"proposed_canonical":"高压激活","basis":"chap0/preface.tex:3067 对照表作“高阈值或高压激活”，本单元第 693 行与之一致，故不改；但 chap15:265 正文作“高电压激活的 Ca2+ 通道”，与之冲突，且与 LVA 作“低电压激活”不对称，需在全书层面裁定（超出本单元范围，未提 patch）"},
+  {"en":"burst (firing)","variants":["爆发","突发"],"proposed_canonical":"爆发（爆发性放电）","basis":"chap10 内“爆发”共 13 处（612、614、618、622、623、700、815 等），“突发”仅第 701 行一处两见；“突发”为“突然发生”义，不表 burst 的簇发含义"},
+  {"en":"CaV1.2 / CaV1.3 / CaV2.x / CaV3.x","variants":["电压门控 Ca2+ 通道 1.2","CaV1.2（Ca_v1.2）"],"proposed_canonical":"电压门控 Ca2+ 通道 1.2（CaV1.2）","basis":"README 规定尽量不用英文缩写，本单元第 692 行采取中文全称展开式；但 chap10:890 作“Nav1.6、Kv1、Kv7”，chap15 表格作 Ca_v1.1，全书亚型记法不统一，建议首次出现中文全称并附 CaV1.2，其后统一用 CaV1.2。涉及 \\ce 与公式记法，本单元未改"},
+  {"en":"inactivation","variants":["失活","灭活"],"proposed_canonical":"失活","basis":"本单元第 697、699、700 行及本章多数位置作“失活”；chap10:321 作“快速灭活过程”，属同词异译（该行不在本单元范围，未提 patch）"}
+ ],
+ "notes":"英文 PDF 摘录（chap10_en_excerpt.txt，168 行）仅含本章目录标题与开篇数页，未覆盖本小节正文，故除术语表已有条目外一律标 source:\"inferred\"，未臆造英文。以下问题不属术语职责或依据不足，未提 patch，转语法/体例 agent：(1) 第 692 行“（N 型通道）, 和”使用半角逗号、且“（统称为 L 型通道）”前有多余空格；(2) 第 696、699 行 \\textit 术语后与“通道”之间的空格（699 行已与术语一并处理，未额外改空格）；(3) 第 698、700 行“电压门控 Ca2+ 通道 3 通道”名词重复，第 700 行“当 电压门控”多余空格；(4) 第 693 行“各种……2 家族通道统称为”句式杂糅；(5) 第 687 行“响应膜去极化而打开”宜作“响应膜去极化而开放”；(6) 第 688 行“强大的电化学梯度”对应 steep gradient，专业表述多为“陡峭的电化学梯度”，因无英文原文可核，仅提示；(7) 第 692 行亚型名称展开式与第 890 行 Nav1.6/Kv1 缩写记法不一致，见 conflicts 第 4 条，改动涉及 \\ce{}，未动。"}

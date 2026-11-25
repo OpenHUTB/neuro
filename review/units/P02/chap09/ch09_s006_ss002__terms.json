@@ -1,0 +1,46 @@
+{"schema_version":"1.0","unit_id":"ch09_s006_ss002","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":794,"line_end":794,"original":"细胞体内信号传导","replacement":"胞体内信号传导","category":"term_unification","severity":"minor","rationale":"cell body 在同段内已有“胞体”（第795、814行）与“细胞体”（第794、795行）两种译名；第795行一句之内即混用二者，应统一为“胞体”。","confidence":0.85,"basis":"本单元内部第795、814行；style_rules 名词以中英对照表为准"},
+  {"id":"g002","line_start":795,"line_end":795,"original":"细胞体可以近似为一个球体","replacement":"胞体可以近似为一个球体","category":"term_unification","severity":"minor","rationale":"与同句前半“神经元胞体”及第814行“流向胞体”不一致，统一为“胞体”。","confidence":0.85,"basis":"同 g001"},
+  {"id":"g003","line_start":803,"line_end":803,"original":"神经元过程","replacement":"神经元突起","category":"term_unification","severity":"major","rationale":"process（神经元突起）在本节有“神经元过程”“突起”两种译名；术语表“The processes of neuron”条规范为“神经元突起”，第841、857行亦作“突起”“突起”，故统一。","confidence":0.9,"basis":"glossary_hits 条目 The processes of neuron→神经元突起"},
+  {"id":"g004","line_start":804,"line_end":804,"original":"神经元过程","replacement":"神经元突起","category":"term_unification","severity":"major","rationale":"同一图注内与 g003 为同一术语，统一为“神经元突起”。","confidence":0.9,"basis":"同 g003"},
+  {"id":"g005","line_start":840,"line_end":840,"original":"神经元突直径","replacement":"神经元突起直径","category":"term_translation","severity":"minor","rationale":"“神经元突”漏“起”字且与本节规范译名“神经元突起”不符（同段第841、857行均作“突起”），属术语用字不一致。","confidence":0.85,"basis":"本单元第841、857行；glossary_hits 神经元突起"},
+  {"id":"g006","line_start":842,"line_end":842,"original":"神经元过程","replacement":"神经元突起","category":"term_unification","severity":"major","rationale":"同 g003；此处与同句“较窄的过程”“较粗的轴突和树突”并列，统一为“神经元突起”。","confidence":0.9,"basis":"同 g003"},
+  {"id":"g007","line_start":844,"line_end":844,"original":"因为髓磷脂的绝缘特性","replacement":"因为髓鞘的绝缘特性","category":"term_unification","severity":"minor","rationale":"myelin 在同一句及上一句分别作“髓鞘”（有髓鞘/无髓鞘）与“髓磷脂”；髓鞘指结构、髓磷脂指脂质成分，此处谈绝缘特性应统一为“髓鞘”。","confidence":0.8,"basis":"本单元第843、844行同一句内对照"},
+  {"id":"g008","line_start":849,"line_end":849,"original":"神经元过程","replacement":"神经元突起","category":"term_unification","severity":"major","rationale":"同 g003，process 的第三种写法，统一为“神经元突起”。","confidence":0.9,"basis":"同 g003"},
+  {"id":"g009","line_start":849,"line_end":849,"original":"单位长度的阻力测量值","replacement":"单位长度的电阻测量值","category":"term_unification","severity":"major","rationale":"此处为 electrical resistance 的测量值，应作“电阻”；“阻力”仅用于“阻力最小的路径”（path of least resistance，第804行），本节第815、816行亦作“电阻”。","confidence":0.9,"basis":"本单元第815行 r_m/r_a 均称“电阻”；第804行“阻力最小的路径”为固定搭配，不属同一概念"},
+  {"id":"g010","line_start":852,"line_end":852,"original":"神经元过程","replacement":"神经元突起","category":"term_unification","severity":"major","rationale":"同 g003，process 的第四种写法，统一为“神经元突起”。","confidence":0.9,"basis":"同 g003"},
+  {"id":"g011","line_start":869,"line_end":869,"original":"活性区域和静止区域","replacement":"活性区域和静息区域","category":"term_translation","severity":"major","rationale":"resting region 指未兴奋的膜区域，应作“静息”；同图注第879行同一概念作“静息区域”，而“静止”对应 mechanical rest，属误译。","confidence":0.9,"basis":"本单元第879行；ch09_s004 已将 resting membrane 的“静止”统一为“静息”"},
+  {"id":"g012","line_start":879,"line_end":879,"original":"不太积极的静息区域","replacement":"不太活跃的静息区域","category":"term_translation","severity":"major","rationale":"less active 的 active 指电活动活跃程度，应作“活跃”；同图注第877行“更活跃的活动区域”即用“活跃”，“积极”为误译。","confidence":0.9,"basis":"本单元第877行对照"},
+  {"id":"g013","line_start":880,"line_end":880,"original":"重新极化","replacement":"复极化","category":"term_unification","severity":"minor","rationale":"repolarization 的规范译名为“复极化”，与本节“去极化”（第867、868、869行）构成同一术语系列；“重新极化”为不统一的直译。","confidence":0.8,"basis":"本节去极化/复极化术语系列；神经电生理通行译法"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"膜电阻","en":"membrane resistance (r_m)","source":"pdf","line_start":815},
+  {"kind":"concept","zh":"细胞质电阻（轴向电阻）","en":"cytoplasmic/axial resistance (r_a)","source":"pdf","line_start":815},
+  {"kind":"symbol","zh":"单位长度膜电阻 $r_m$（$\\Omega \\cdot cm$）","en":"membrane resistance per unit length","source":"inferred","line_start":815},
+  {"kind":"symbol","zh":"单位长度轴向电阻 $r_a$（$\\Omega/cm$）","en":"axial resistance per unit length","source":"inferred","line_start":815},
+  {"kind":"concept","zh":"长度常数","en":"length constant","source":"inferred","line_start":822},
+  {"kind":"symbol","zh":"长度常数 $\\lambda$","en":"length constant (lambda)","source":"inferred","line_start":822},
+  {"kind":"concept","zh":"电紧张传导","en":"electrotonic conduction","source":"inferred","line_start":803},
+  {"kind":"concept","zh":"神经元突起","en":"neuronal process","source":"glossary","line_start":803},
+  {"kind":"concept","zh":"亚阈值","en":"subthreshold","source":"inferred","line_start":796},
+  {"kind":"concept","zh":"电压门控离子通道","en":"voltage-gated ion channel","source":"inferred","line_start":861},
+  {"kind":"concept","zh":"空间总和","en":"spatial summation","source":"inferred","line_start":865},
+  {"kind":"concept","zh":"触发区","en":"trigger zone","source":"inferred","line_start":865},
+  {"kind":"concept","zh":"局部回路电流","en":"local circuit current","source":"inferred","line_start":878},
+  {"kind":"concept","zh":"髓鞘","en":"myelin sheath","source":"inferred","line_start":844},
+  {"kind":"style","zh":"单位写作 $\\Omega \\cdot cm$ 与 $\\Omega/cm$","en":"ohm-centimeter / ohm per centimeter","source":"inferred","line_start":815}
+ ],
+ "conflicts":[
+  {"en":"neuronal process","variants":["神经元过程","神经元突起","神经元突","过程"],"proposed_canonical":"神经元突起","basis":"glossary_hits 中“The processes of neuron→神经元突起”；本单元第841、857行已作“突起”，第803/804/842/849/852行作“过程”，第840行漏字作“神经元突”。"},
+  {"en":"cell body","variants":["细胞体","胞体"],"proposed_canonical":"胞体","basis":"第795行同一句内混用两译名；第814行“胞体”为本节主流用法。"},
+  {"en":"electrical resistance","variants":["电阻","阻力"],"proposed_canonical":"电阻","basis":"指电学量时（第815、816行及第849行“阻力测量值”）应作“电阻”；“阻力最小的路径”为 path of least resistance 的固定译法，属另一概念，可保留。"},
+  {"en":"myelin","variants":["髓鞘","髓磷脂"],"proposed_canonical":"髓鞘","basis":"第843、844行同段出现“无髓鞘/有髓鞘”与“髓磷脂”；绝缘特性层面应统一为“髓鞘”。"},
+  {"en":"resting (region/membrane)","variants":["静息区域","静止区域"],"proposed_canonical":"静息区域","basis":"第879行作“静息区域”，第869行作“静止区域”；“静止”对应 mechanical rest，本章 resting 均作“静息”。"},
+  {"en":"active (region)","variants":["活跃","积极"],"proposed_canonical":"活跃","basis":"第877行“更活跃的活动区域”与第879行“不太积极”指同一对比，active 应统一为“活跃”。"},
+  {"en":"repolarization","variants":["复极化","重新极化"],"proposed_canonical":"复极化","basis":"与本节“去极化”构成统一术语系列，电生理通行译法为“复极化”。"},
+  {"en":"electrotonic transmission / conduction","variants":["电紧张传导","电紧张传输"],"proposed_canonical":"电紧张传导","basis":"本单元标题与第803、826、864、876行英文语境为 conduction（信号传导），故取“电紧张传导”；术语表“electrotonic transmission→电紧张传输”对应另一英文词，不宜在本节回改。"},
+  {"en":"length constant","variants":["长度常数","膜长度常数"],"proposed_canonical":"长度常数","basis":"第822行“膜长度常数”与第825、829、832、840、843行“长度常数”并存；本节 λ 已由上下文限定为膜长度常数，宜统一为“长度常数”。"}
+ ],
+ "notes":"英文 PDF 摘录仅含目录与章首正文，本小节（第791–886行）英文原文缺失，除 glossary 条目外均标 inferred。第851行横截面积写作 $1/(2\\pi\\cdot\\texttt{半径})$，与 $r_a$ 反比于横截面积（$\\pi r^2$）不符，属公式问题且涉及 \\texttt 命令，未纳入术语 patch，建议交公式/语法 agent 裁定。第803行图注“传导过程中神经元过程中”叠用“过程中”，属语法冗余，留给 grammar agent。第815行末尾多余“ )”、第817行半角冒号亦未在术语 patch 中处理。"
+}

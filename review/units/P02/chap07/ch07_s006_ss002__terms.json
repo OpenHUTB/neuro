@@ -1,0 +1,42 @@
+{"schema_version":"1.0","unit_id":"ch07_s006_ss002","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":957,"line_end":957,"original":"有大量细长的突触","replacement":"有大量细长的突起","category":"term_translation","severity":"critical","rationale":"astrocyte processes（星形胶质细胞突起）误译为「突触」。星形胶质细胞不形成突触，且同句后半「包裹着突触或突触群」说明此处的结构是包裹突触的突起；965 行图注亦作「突起」，可证。","confidence":0.9,"basis":"本小节 965、967 行「突起」；星形胶质细胞形态学"},
+  {"id":"g002","line_start":953,"line_end":953,"original":"纤维状星形胶质细胞","replacement":"纤维性星形胶质细胞","category":"term_consistency","severity":"minor","rationale":"fibrous astrocyte 在术语表登记为「纤维性星形胶质细胞」，此处作「纤维状」，与术语表不一致；同段「原生质星形胶质细胞」已按形态而非「……状」命名，宜统一。","confidence":0.85,"basis":"术语表 fibrous astrocyte → 纤维性星形胶质细胞"},
+  {"id":"g003","line_start":965,"line_end":965,"original":"\\textit{星状胶质细胞突起}","replacement":"\\textit{星形胶质细胞突起}","category":"term_consistency","severity":"major","rationale":"同一细胞在全小节均作「星形胶质细胞」（947、950、951、966 行等），图注中「星状胶质细胞」为孤例，属同一术语的两种写法，须统一。","confidence":0.92,"basis":"本小节 945、947、966 行；术语表 astrocyte"},
+  {"id":"g004","line_start":981,"line_end":981,"original":"具有高浓度的~\\ce{K+} 通道","replacement":"具有高密度的~\\ce{K+} 通道","category":"term_translation","severity":"minor","rationale":"原文为膜上 K+ 通道的高密度（high density of K+ channels），「浓度」用于溶液中的离子/分子，不能修饰通道数目；误用会使读者理解为通道蛋白浓度。","confidence":0.74,"basis":"细胞膜离子通道分布表述惯例；同段 979–983 行缓冲机制语境"},
+  {"id":"g005","line_start":992,"line_end":992,"original":"5\\textit{-羟色氨}","replacement":"5\\textit{-羟色胺}","category":"term_translation","severity":"major","rationale":"serotonin 的规范中文名为「5-羟色胺」，「羟色氨」为形近误写；术语表 serotonin reuptake transporter 亦作「5-羟色胺」。","confidence":0.95,"basis":"术语表 serotonin → 5-羟色胺；药理学通行译名"},
+  {"id":"g006","line_start":1000,"line_end":1000,"original":"称为间隙连接的细胞间水通道","replacement":"称为细胞间隙连接的细胞间通道","category":"term_translation","severity":"major","rationale":"两处问题：①gap junction 被译成「细胞间水通道」，水通道指 aquaporin，属概念误译，实质为细胞间通道；②同书 967 行作「\\textit{细胞间隙连接}」，此处「间隙连接」为同词异译，须统一。","confidence":0.86,"basis":"本小节 967 行；术语表 gap junction → 细胞间隙连接"},
+  {"id":"g007","line_start":1011,"line_end":1011,"original":"血小板响应蛋白","replacement":"血小板反应蛋白","category":"term_translation","severity":"major","rationale":"thrombospondin 的通行中文名为「血小板反应蛋白」（凝血酶敏感蛋白），「响应蛋白」非该蛋白译名，且与突触形成因子的语境不符。","confidence":0.86,"basis":"细胞外基质蛋白通行译名；本句所列 hevin、glypican 均为突触形成相关基质蛋白"},
+  {"id":"g008","line_start":1011,"line_end":1011,"original":"一种\\textit{蛋白聚糖}glycipans","replacement":"一种\\textit{蛋白聚糖}（glypican）","category":"term_translation","severity":"minor","rationale":"glypican 拼写有误（glycipans），且英文原词直接裸排在中文正文中未加处理；改为括注规范拼写，保留「蛋白聚糖」这一中文术语与原有 \\textit。","confidence":0.8,"basis":"术语表 glycipan → 一种蛋白聚糖；蛋白聚糖家族通行拼写 glypican"},
+  {"id":"g009","line_start":1027,"line_end":1027,"original":"响应性星形胶质细胞增多症","replacement":"响应性星形胶质细胞增生症","category":"term_translation","severity":"major","rationale":"astrogliosis 指星形胶质细胞的增生性反应，中文作「星形胶质细胞增生（症）」；「增多症」是血液细胞增多（-cytosis）的译法，用于胶质细胞属术语误用。","confidence":0.78,"basis":"病理学通行译名 astrogliosis → 星形胶质细胞增生"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"星形胶质细胞","en":"astrocyte","source":"inferred","line_start":947},
+  {"kind":"concept","zh":"原生质星形胶质细胞","en":"protoplasmic astrocyte","source":"inferred","line_start":952},
+  {"kind":"concept","zh":"纤维性星形胶质细胞","en":"fibrous astrocyte","source":"glossary","line_start":953},
+  {"kind":"concept","zh":"郎飞结","en":"node of Ranvier","source":"inferred","line_start":953},
+  {"kind":"concept","zh":"贝格曼胶质细胞","en":"Bergmann glia","source":"inferred","line_start":954},
+  {"kind":"concept","zh":"米勒胶质细胞","en":"Müller glia","source":"glossary","line_start":954},
+  {"kind":"concept","zh":"细胞间隙连接","en":"gap junction","source":"glossary","line_start":967},
+  {"kind":"abbrev","zh":"AMPA 受体","en":"α-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) receptor","source":"inferred","line_start":972},
+  {"kind":"concept","zh":"空间缓冲器","en":"spatial buffer","source":"inferred","line_start":981},
+  {"kind":"concept","zh":"谷氨酰胺合成酶","en":"glutamine synthetase (GS)","source":"glossary","line_start":989},
+  {"kind":"concept","zh":"兴奋性毒性","en":"excitotoxicity","source":"inferred","line_start":991},
+  {"kind":"concept","zh":"高内皮静脉蛋白","en":"hevin","source":"glossary","line_start":1011},
+  {"kind":"abbrev","zh":"中枢神经系统","en":"central nervous system (CNS)","source":"glossary","line_start":1013},
+  {"kind":"concept","zh":"血脑屏障","en":"blood–brain barrier","source":"inferred","line_start":1021},
+  {"kind":"concept","zh":"响应性星形胶质细胞","en":"reactive astrocyte","source":"inferred","line_start":1028}
+ ],
+ "conflicts":[
+  {"en":"astrocyte","variants":["星形胶质细胞","星状胶质细胞"],"proposed_canonical":"星形胶质细胞","basis":"945、947、950、951、966 行均作「星形胶质细胞」，965 行图注「星状」为孤例"},
+  {"en":"fibrous astrocyte","variants":["纤维性星形胶质细胞","纤维状星形胶质细胞"],"proposed_canonical":"纤维性星形胶质细胞","basis":"术语表登记为「纤维性」；953 行「纤维状」与术语表不一致"},
+  {"en":"gap junction","variants":["细胞间隙连接","间隙连接","细胞间水通道"],"proposed_canonical":"细胞间隙连接","basis":"术语表与 967 行作「细胞间隙连接」；1000 行「间隙连接」为简写，且「水通道」误指 aquaporin"},
+  {"en":"astrocyte process","variants":["突起","突触"],"proposed_canonical":"突起","basis":"957 行「细长的突触」与同句「包裹着突触」自相矛盾；965、967 行均作「突起」"},
+  {"en":"thrombospondin","variants":["血小板反应蛋白","血小板响应蛋白"],"proposed_canonical":"血小板反应蛋白","basis":"该蛋白通行中文名为「血小板反应蛋白」；「响应蛋白」非术语"},
+  {"en":"glypican","variants":["glypican","glycipans"],"proposed_canonical":"glypican","basis":"1011 行拼写 glycipans 有误；术语表条目亦沿此误拼，建议以规范拼写 glypican 为准"},
+  {"en":"serotonin (5-HT)","variants":["5-羟色胺","5-羟色氨"],"proposed_canonical":"5-羟色胺","basis":"术语表 serotonin → 5-羟色胺；992 行「羟色氨」为形近误写"},
+  {"en":"high density of K+ channels","variants":["高密度","高浓度"],"proposed_canonical":"高密度","basis":"981 行以「浓度」修饰通道数目，与离子浓度的同段用法混淆"},
+  {"en":"reactive astrocyte","variants":["响应性星形胶质细胞","反应性星形胶质细胞"],"proposed_canonical":"反应性星形胶质细胞","basis":"神经病理学通行译名为「反应性」；但 1027–1033 行及 1075 行全书一致用「响应性」，改为「反应性」需全书统一，故本小节暂不提 patch"},
+  {"en":"astrogliosis","variants":["星形胶质细胞增生症","星形胶质细胞增多症"],"proposed_canonical":"星形胶质细胞增生症","basis":"-gliosis 译「增生」；「增多症」对应血液细胞 -cytosis，属术语误用"}
+ ],
+ "notes":"英文 PDF 摘录仅含章首（134–135 页）与目录标题，本小节正文无英文对照，故多数英文标 inferred，仅按术语表与领域通行译名判断。未提 patch 的可疑处：972 行「不仅激活突触后神经元上的受体，还激活AMPA受体」疑为原文「突触后膜 AMPA 受体 / 星形胶质细胞受体」的错位翻译，属内容错误而非纯术语问题，留待语法/内容 agent；1015 行「胶质营养因子」疑为 glial cell line–derived neurotrophic factor（术语表作「胶质细胞源性神经营养因子」），因无英文对照未提；1012/1013 行「重塑」与 1034 行「突触重组」可能同源（remodeling），证据不足；1011 行「多种突触因子」疑为 synaptogenic factors。102 行「响应性」系列术语（含 1075 行）建议全书统一为「反应性」，需跨小节处理。"}

@@ -1,0 +1,89 @@
+{
+ "unit_id": "ch10_s004_ss003",
+ "applied": [
+  {
+   "unit_id": "ch10_s004_ss003",
+   "line_start": 692,
+   "original": "1.3 （统称为",
+   "replacement": "在中枢神经元和周围神经元中广泛表达的~\\ce{Ca^2+}通道包括电压门控~\\ce{Ca^2+}通道 1.2 和电压门控~\\ce{Ca^2+}通道 1.3（统称为 L 型通道）、电压门控~\\ce{Ca^2+}通道 2.1（P/Q 型通道）、电压门控~\\ce{Ca^2+}通道 2.2（N 型通道）和电压门控~\\ce{Ca^2+}通道 2.3（R 型通道）。\r\n",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "全角括号前多一个半角空格，与同行“2.1（P/Q 型通道）”“2.3（R 型通道）”的排法不一致，属多余空格。",
+   "basis": "同行同类结构“2.1（P/Q 型通道）”无空格，中文全角括号前不加空格",
+   "confidence": 0.85,
+   "agent": "grammar",
+   "composed_from": [
+    "（N 型通道）, 和",
+    "1.3 （统称为"
+   ]
+  },
+  {
+   "unit_id": "ch10_s004_ss003",
+   "line_start": 696,
+   "original": "\\textit{低压激活} 通道",
+   "replacement": "\\textit{低电压激活} 通道",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "low-voltage activated (LVA) 在本行作“低压激活”，而 chap0/preface.tex 中英对照表两处 LVA 条目（第 4005、4014 行）均作“低电压激活”，本小节后文第 890 行亦作“低电压激活的 T 型 Ca2+ 通道”，属同一英文术语两种译名，应统一为“低电压激活”。",
+   "basis": "chap0/preface.tex:4005、4014；chap10/chap10.tex:890 内部对照",
+   "confidence": 0.9,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch10_s004_ss003",
+   "line_start": 698,
+   "original": "通道 3 通道通常是失活的",
+   "replacement": "通道 3 通常是失活的",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“电压门控 Ca^2+ 通道 3 通道”中“通道”重复赘余，与第 702 行“电压门控 Ca^2+ 通道 3 的类似反弹激活”写法不一致；删去重复的“通道”。",
+   "basis": "同小节 702 行同一专名作“电压门控 Ca^2+ 通道 3”，无重复“通道”",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch10_s004_ss003",
+   "line_start": 700,
+   "original": "通道 3 通道失活时",
+   "replacement": "这种激活可以产生再生去极化，触发 \\ce{Na+} 动作电位的爆发，当电压门控~\\ce{Ca^2+}通道 3 失活时终止。 \r\n",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "同 g005，“通道 3 通道”重复赘余，删去多余“通道”。",
+   "basis": "同小节 702 行专名写法",
+   "confidence": 0.7,
+   "agent": "grammar",
+   "composed_from": [
+    "通道 3 通道失活时",
+    "当 电压门控"
+   ]
+  },
+  {
+   "unit_id": "ch10_s004_ss003",
+   "line_start": 699,
+   "original": "\\textit{低压激活}通道",
+   "replacement": "\\textit{低电压激活}通道",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同上，LVA 的第二次出现仍作“低压激活”，与对照表及第 890 行“低电压激活”不一致；仅改中文，保留 \\textit 与原有空格范围。",
+   "basis": "chap0/preface.tex:4005、4014；chap10/chap10.tex:890 内部对照",
+   "confidence": 0.9,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch10_s004_ss003",
+   "line_start": 701,
+   "original": "这种抑制后突发放电在丘脑",
+   "replacement": "如图~\\ref{fig:44_2}~所示，这种抑制后爆发性放电在丘脑的某些区域很常见，可以帮助驱动神经回路中的同步爆发性放电。 \r\n",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "burst（burst firing，抑制后反弹爆发）在本章一律译作“爆发/爆发性放电”（第 612、614、618、622、623、700、815 行，共 13 处），此处“突发”是“突然发生”义，不能表达 burst 的簇发含义，属误译并造成同词异译。",
+   "basis": "chap10/chap10.tex:612、618、700、815 内部对照；burst firing 通行译名为“爆发性放电”",
+   "confidence": 0.8,
+   "agent": "terms",
+   "composed_from": [
+    "驱动神经回路中的同步突发放电",
+    "这种抑制后突发放电在丘脑"
+   ]
+  }
+ ]
+}

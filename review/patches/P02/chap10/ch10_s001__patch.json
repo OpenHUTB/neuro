@@ -1,0 +1,41 @@
+{
+ "unit_id": "ch10_s001",
+ "applied": [
+  {
+   "unit_id": "ch10_s001",
+   "line_start": 46,
+   "original": "从而将膜电位推向 $E_{\\text{Na}}$ 方向发展",
+   "replacement": "从而推动膜电位向 $E_{\\text{Na}}$ 方向发展",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "「将……推向……」与「向……方向发展」两种句式硬拼，语义重复；改为单一「推动……向……方向发展」。",
+   "basis": "同句「压倒……电导」为并列谓语，需一个完整动补结构；汉语「推向……方向发展」不成句",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch10_s001",
+   "line_start": 45,
+   "original": "从而提供了对该问题的关键见解",
+   "replacement": "为这一问题提供了关键见解",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "同句前文已用「从而表明」，再次以「从而」引导并列谓语造成关联词冗余；且「对……提供见解」介词搭配不合汉语习惯，改为「为……提供见解」。",
+   "basis": "句内「通过……从而表明……从而提供……」两个「从而」重复；「为……提供见解」为通行搭配",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch10_s001",
+   "line_start": 30,
+   "original": "对动作电位的产生方式提供了重要的早期见解",
+   "replacement": "为动作电位的产生方式提供了重要的早期见解",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "「对……提供见解」介词与动词搭配不合汉语习惯，表示「就某问题提供见解」宜用「为/就……提供见解」。",
+   "basis": "「提供」常与「为」搭配（为……提供……）；「对」多与「提出/发表」搭配",
+   "confidence": 0.65,
+   "agent": "grammar"
+  }
+ ]
+}

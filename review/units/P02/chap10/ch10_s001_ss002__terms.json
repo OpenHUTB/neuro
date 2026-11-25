@@ -1,0 +1,235 @@
+{
+ "schema_version": "1.0",
+ "unit_id": "ch10_s001_ss002",
+ "agent": "terms",
+ "status": "flagged",
+ "patches": [
+  {
+   "id": "g001",
+   "line_start": 266,
+   "line_end": 266,
+   "original": "泄漏通道的离子细胞$E_l$等于静息膜电位，$g_\\text{Na}$和$g_\\text{K}$与其适当的离子细胞串联",
+   "replacement": "泄漏通道的离子电池$E_l$等于静息膜电位，$g_\\text{Na}$和$g_\\text{K}$与其适当的离子电池串联",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "此处对应 ionic battery（等效回路中代表离子化学梯度的电池元件，battery 与 cell 同形但义为“电池”），误译为“离子细胞”后与生物学“细胞”混淆，句意不成立；同句两处一并改正。",
+   "confidence": 0.95,
+   "basis": "inferred（等效回路语境；battery 指电池元件，非 cell=细胞）"
+  },
+  {
+   "id": "g002",
+   "line_start": 297,
+   "line_end": 297,
+   "original": "化学梯度的细胞串联",
+   "replacement": "化学梯度的电池串联",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "图 10-5 图注同指代表 Na+/K+ 化学梯度的离子电池（ionic batteries in series），与 g001 同一误译，须统一改为“电池”。",
+   "confidence": 0.95,
+   "basis": "inferred（与 g001 同一概念，图注语境）"
+  },
+  {
+   "id": "g003",
+   "line_start": 263,
+   "line_end": 263,
+   "original": "所有静止（非极化）",
+   "replacement": "所有静息（非门控）",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "原文为 resting (non-gated) channels，指不具门控的静息通道；“非极化”系将 non-gated 误读为 non-polarized，概念错误（非极化在电生理中指去极化状态，与文意相反）；resting 亦按全书统一为“静息”。",
+   "confidence": 0.85,
+   "basis": "inferred（上下文：泄漏通道即非门控通道；resting=静息见 ss001 已定）"
+  },
+  {
+   "id": "g004",
+   "line_start": 321,
+   "line_end": 321,
+   "original": "快速灭活过程",
+   "replacement": "快速失活过程",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同一 inactivation 概念本段第 311、320、327、332 行均作“失活”，仅此作“灭活”；全章仅此一处“灭活”，应统一。",
+   "confidence": 0.92,
+   "basis": "inferred（段内一致性；inactivation=失活）"
+  },
+  {
+   "id": "g005",
+   "line_start": 278,
+   "line_end": 278,
+   "original": "I_k",
+   "replacement": "I_\text{K}",
+   "category": "符号不一致",
+   "severity": "minor",
+   "rationale": "钾电流符号应为 $I_\\text{K}$（第 270、285 行同），此处下标误作小写斜体 k，且与右侧 $E_\\text{K}$ 体例不符；仅改下标，公式结构不变。",
+   "confidence": 0.9,
+   "basis": "inferred（同段符号体例 g_\\text{K}/E_\\text{K}）"
+  },
+  {
+   "id": "g006",
+   "line_start": 327,
+   "line_end": 327,
+   "original": "（静止、激活或失活）",
+   "replacement": "（静息、激活或失活）",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "resting state 在本段第 333 行作“静息状态”，第 266 行“静息膜电位”，全章“静息”21 处、“静止”6 处；统一为“静息”。",
+   "confidence": 0.78,
+   "basis": "inferred（同段 333 行“静息状态”；ss001 已定 resting=静息）"
+  }
+ ],
+ "inventory": [
+  {
+   "kind": "concept",
+   "zh": "电压门控通道",
+   "en": "voltage-gated channel",
+   "source": "glossary",
+   "line_start": 264
+  },
+  {
+   "kind": "concept",
+   "zh": "泄漏电导",
+   "en": "leak conductance",
+   "source": "glossary",
+   "line_start": 263
+  },
+  {
+   "kind": "concept",
+   "zh": "离子电池",
+   "en": "ionic battery",
+   "source": "inferred",
+   "line_start": 266
+  },
+  {
+   "kind": "concept",
+   "zh": "等效回路",
+   "en": "equivalent circuit",
+   "source": "inferred",
+   "line_start": 262
+  },
+  {
+   "kind": "concept",
+   "zh": "电压钳",
+   "en": "voltage clamp",
+   "source": "pdf",
+   "line_start": 285
+  },
+  {
+   "kind": "concept",
+   "zh": "电化学驱动力",
+   "en": "electrochemical driving force",
+   "source": "inferred",
+   "line_start": 255
+  },
+  {
+   "kind": "concept",
+   "zh": "反转电位",
+   "en": "reversal potential",
+   "source": "inferred",
+   "line_start": 286
+  },
+  {
+   "kind": "concept",
+   "zh": "失活",
+   "en": "inactivation",
+   "source": "inferred",
+   "line_start": 311
+  },
+  {
+   "kind": "concept",
+   "zh": "激活门",
+   "en": "activation gate",
+   "source": "inferred",
+   "line_start": 338
+  },
+  {
+   "kind": "concept",
+   "zh": "失活门",
+   "en": "inactivation gate",
+   "source": "inferred",
+   "line_start": 339
+  },
+  {
+   "kind": "concept",
+   "zh": "静息膜电位",
+   "en": "resting membrane potential",
+   "source": "inferred",
+   "line_start": 266
+  },
+  {
+   "kind": "symbol",
+   "zh": "钠、钾电导",
+   "en": "gNa, gK",
+   "source": "inferred",
+   "line_start": 255
+  },
+  {
+   "kind": "symbol",
+   "zh": "膜电位",
+   "en": "Vm",
+   "source": "inferred",
+   "line_start": 268
+  },
+  {
+   "kind": "symbol",
+   "zh": "膜电容",
+   "en": "Cm",
+   "source": "inferred",
+   "line_start": 262
+  },
+  {
+   "kind": "style",
+   "zh": "符号体例：电导 g、电位 E 用正体下标（g_\\text{Na}），单字母下标用斜体",
+   "en": "n/a",
+   "source": "inferred",
+   "line_start": 255
+  }
+ ],
+ "conflicts": [
+  {
+   "en": "ionic battery",
+   "variants": [
+    "离子电池",
+    "离子细胞"
+   ],
+   "proposed_canonical": "离子电池",
+   "basis": "battery 指等效回路中代表离子化学梯度的电池元件，非 cell（细胞）；chap09 第 579、658、667、1023 行同样误作“离子细胞”，需全书统一"
+  },
+  {
+   "en": "resting state",
+   "variants": [
+    "静息",
+    "静止"
+   ],
+   "proposed_canonical": "静息",
+   "basis": "同章“静息电位/静息膜电位/静息状态”为通行译法；本段 263、327 行“静止”与 333 行“静息状态”并存，ss001 已定 resting=静息"
+  },
+  {
+   "en": "inactivation",
+   "variants": [
+    "失活",
+    "灭活"
+   ],
+   "proposed_canonical": "失活",
+   "basis": "本段 311/320/327/332 行“失活”，仅 321 行“灭活”；全章无其他“灭活”用例"
+  },
+  {
+   "en": "reversal potential",
+   "variants": [
+    "反转电位",
+    "逆转电位"
+   ],
+   "proposed_canonical": "反转电位",
+   "basis": "本段 286 行作“反转电位”，chap10 第 765 行作“逆转电位”，同一术语两种译名"
+  },
+  {
+   "en": "IK (potassium current)",
+   "variants": [
+    "$I_\\text{K}$",
+    "$I_k$"
+   ],
+   "proposed_canonical": "$I_\\text{K}$",
+   "basis": "同段 270、285 行均作 $I_\\text{K}$，278 行下标误作小写斜体 k"
+  }
+ ],
+ "notes": "离子细胞→离子电池为跨小节系统性问题（chap09 同类 4 处），本单元只改本段，建议全书统一。第 327 行 \\ref{fig:8_6} 疑为 \\ref{fig:10_7} 之类的错引，属引用问题非术语，未提 patch。图注“泄漏电流（gl 和 El）”把电导与电池并称电流，英文原图注即如此，未改。"
+}

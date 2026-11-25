@@ -1,0 +1,165 @@
+{
+ "unit_id": "ch07_s004_ss002",
+ "applied": [
+  {
+   "unit_id": "ch07_s004_ss002",
+   "line_start": 691,
+   "original": "突触末稍",
+   "replacement": "突触末梢",
+   "category": "错别字",
+   "severity": "minor",
+   "rationale": "“末稍”为形近误字，规范写法为“末梢”；同小节第 728、731 行均作“轴突末梢”，第 731 行同一内容亦误作“末稍”，可互证。",
+   "basis": "chap0/preface.tex:7008 术语表 synaptic terminal → 突触末梢；chap07.tex:728 用“轴突末梢”",
+   "confidence": 0.95,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch07_s004_ss002",
+   "line_start": 706,
+   "original": "\\textit{靶膜靶膜可溶性}",
+   "replacement": "\\textit{靶膜可溶性}",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“靶膜”连写两遍系衍字，与前半句“\\textit{囊泡可溶性}……”的构词方式不对称，删去重复的一处后与术语表词条一致。",
+   "basis": "chap0/preface.tex:7058 target membrane SNAREs (t-SNAREs) → 靶膜可溶性N-乙基马来酰亚胺敏感因子附着受体",
+   "confidence": 0.95,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch07_s004_ss002",
+   "line_start": 711,
+   "original": "酶促响应",
+   "replacement": "酶促反应",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "原文指高尔基体隔室中依次进行的酶促反应（enzymatic reactions），reaction 应译“反应”；“响应”对应 response，属误译。",
+   "basis": "生物化学通译；style_rules 第一节第 8 类",
+   "confidence": 0.9,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch07_s004_ss002",
+   "line_start": 712,
+   "original": "特定类型的响应",
+   "replacement": "特定类型的反应",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "同上，指每个高尔基体小室专门承担某一类化学反应，“响应”误译，应与 711 行统一为“反应”。",
+   "basis": "与 g004 同一概念统一",
+   "confidence": 0.9,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch07_s004_ss002",
+   "line_start": 714,
+   "original": "O-连接（在丝氨酸和苏氨酸的羟基上）糖基化",
+   "replacement": "O-连接糖基化（在丝氨酸和苏氨酸的羟基上）",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "括注插在复合术语“O-连接糖基化”中间，把该并列项割裂为“O-连接”与“糖基化”两截，与前后并列项“N-连接寡糖”“磷酸化”“硫酸化”层次不齐；将括注移至术语之后，既保留原信息又不破坏并列结构。",
+   "basis": "style_rules.md 一.4 语序不当、一.7 标点误用；同句并列项结构",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch07_s004_ss002",
+   "line_start": 726,
+   "original": "（渗透压亲和）",
+   "replacement": "（嗜锇性）",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "原文 osmiophilic 指易被锇酸着色的“嗜锇性”，与渗透压无关，“渗透压亲和”属误译。",
+   "basis": "osmiophilic 通译“嗜锇的”；电镜染色术语",
+   "confidence": 0.85,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch07_s004_ss002",
+   "line_start": 731,
+   "original": "突触末稍",
+   "replacement": "最近的研究表明，突触小泡（负责在轴突末梢快速释放神经递质的电子透明小泡）作为单独的货物被主动运输到\\textit{突触末梢}。\r\n",
+   "category": "错别字",
+   "severity": "minor",
+   "rationale": "同 g001，同一小节内第二处“末稍”误字；该行前文已正确写作“轴突末梢”，属同句内自相矛盾。",
+   "basis": "chap0/preface.tex:7008；本行“轴突末梢”",
+   "confidence": 0.95,
+   "agent": "grammar",
+   "composed_from": [
+    "小突触囊泡（负责",
+    "突触末稍"
+   ]
+  },
+  {
+   "unit_id": "ch07_s004_ss002",
+   "line_start": 695,
+   "original": "单细胞原核生物（酵母）",
+   "replacement": "单细胞真核生物（酵母）",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "酵母是单细胞真核生物而非原核生物，原文指“simple unicellular eukaryotes (yeast)”，译名与生物学事实相反。",
+   "basis": "学科常识；分泌通路存在于真核生物",
+   "confidence": 0.92,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch07_s004_ss002",
+   "line_start": 702,
+   "original": "凝集素衣被",
+   "replacement": "网格蛋白衣被",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "内吞过程中形成衣被的是网格蛋白（clathrin）；凝集素（lectin）为另一类糖结合蛋白，此处系形近/概念混淆误译。",
+   "basis": "clathrin 通译“网格蛋白”；lectin 通译“凝集素”",
+   "confidence": 0.82,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch07_s004_ss002",
+   "line_start": 713,
+   "original": "即逆高尔基网络",
+   "replacement": "即逆高尔基体网络",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同一结构在本小节另两处（718、732 行）均作“逆高尔基体网络”，此处首次定义处缺“体”，应统一为多数写法。",
+   "basis": "小节内一致性；718/732 行",
+   "confidence": 0.88,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch07_s004_ss002",
+   "line_start": 718,
+   "original": "核内体和其他膜性细胞器",
+   "replacement": "内体和其他膜性细胞器",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "endosome 通译“内体”（或胞内体），“核内体”易被误读为核内结构；同小节 721 行已用“内体”，应统一。",
+   "basis": "endosome 通译；721 行“次级内体”",
+   "confidence": 0.88,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch07_s004_ss002",
+   "line_start": 724,
+   "original": "（调节分泌）",
+   "replacement": "（调节型分泌）",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "与 719 行“组成型分泌”构成一对概念，原文为 regulated secretion，规范译名为“调节型分泌”，保持“X 型分泌”体例。",
+   "basis": "constitutive/regulated secretion 对译；719 行",
+   "confidence": 0.85,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch07_s004_ss002",
+   "line_start": 732,
+   "original": "小突触囊泡的蛋白质成分",
+   "replacement": "突触小泡的蛋白质成分",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "同 g011，同一小节内 synaptic vesicle 不应并存两种译名。",
+   "basis": "与 g011 同一决策",
+   "confidence": 0.9,
+   "agent": "terms"
+  }
+ ]
+}

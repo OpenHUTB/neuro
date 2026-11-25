@@ -1,0 +1,32 @@
+{"schema_version":"1.0","unit_id":"ch09_s002_ss004","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":362,"line_end":362,"original":"主动转运机制","replacement":"主动运输机制","category":"术语统一","severity":"major","rationale":"active transport 的规范译名为“主动运输”（术语表、初级/次级主动运输词条一致），本小节标题（360 行）亦作“主动运输”；本行“主动转运”与标题及术语表冲突，属同段内回退。","confidence":0.87,"basis":"preface.tex:169 active transport→主动运输；preface.tex:5707、6390；chap09:360、1024–1036"},
+  {"id":"g002","line_start":369,"line_end":369,"original":"$E_\\text{Cl}$对$V_r$呈阳性","replacement":"$E_\\text{Cl}$相对于$V_r$为正","category":"术语翻译错误","severity":"major","rationale":"英文为 ECl is positive relative to Vr，指电位差符号为正；“呈阳性”是医学检验结果用语，用于电位极性属误译，读者会误解为“阳性反应”。本章 1032 行同一现象作“产生相对正的 $E_\\text{Cl}$”，可证。","confidence":0.86,"basis":"chap09:1032“产生相对正的 $E_\\text{Cl}$”；chap09_en_excerpt.txt:231“more positive”"},
+  {"id":"g003","line_start":372,"line_end":372,"original":"转运体是电中性的","replacement":"转运蛋白是电中性的","category":"术语统一","severity":"minor","rationale":"“转运体”回指 370–371 行刚述及的 Na+-K+-Cl- 协同转运蛋白，同一对象在相邻两句换名；本章“转运蛋白”26 次、“转运体”6 次（后者多为“协同转运体/反向转运体”复合词），术语表 transporter 条目亦以“转运蛋白”为主，宜统一。","confidence":0.8,"basis":"chap09:370“这种类型的转运蛋白”；chap09 用词统计 转运蛋白 26 : 转运体 6；preface 各 transporter 词条"},
+  {"id":"g004","line_start":373,"line_end":373,"original":"交换剂","replacement":"交换器","category":"术语统一","severity":"minor","rationale":"exchanger 在本章统一作“交换器”（322、323、349、352、353、355 行，共 8 处），本行“交换剂”为孤例；“交换剂”在化学中多指交换树脂等药剂，指膜蛋白易生歧义。","confidence":0.85,"basis":"chap09:322、323、349、352、353、355；本章 交换器 8 : 交换剂 1（本行）"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"氯离子（\\ce{Cl-}）","en":"chloride ion (Cl−)","source":"pdf","line_start":361},
+  {"kind":"concept","zh":"主动运输","en":"active transport","source":"glossary","line_start":360},
+  {"kind":"concept","zh":"转运蛋白","en":"transporter","source":"glossary","line_start":364},
+  {"kind":"concept","zh":"协同转运蛋白","en":"cotransporter (symporter)","source":"inferred","line_start":364},
+  {"kind":"concept","zh":"交换器","en":"exchanger","source":"inferred","line_start":373},
+  {"kind":"concept","zh":"能斯特电位","en":"Nernst potential","source":"inferred","line_start":363},
+  {"kind":"concept","zh":"静息电位","en":"resting potential","source":"pdf","line_start":362},
+  {"kind":"symbol","zh":"$E_\\text{Cl}$","en":"Cl− equilibrium (Nernst) potential","source":"inferred","line_start":362},
+  {"kind":"symbol","zh":"$V_r$","en":"resting membrane potential","source":"inferred","line_start":362},
+  {"kind":"concept","zh":"电中性","en":"electroneutral","source":"inferred","line_start":372},
+  {"kind":"concept","zh":"去极化","en":"depolarization","source":"pdf","line_start":369},
+  {"kind":"concept","zh":"超极化","en":"hyperpolarization","source":"inferred","line_start":378},
+  {"kind":"concept","zh":"配体门控通道","en":"ligand-gated channel","source":"glossary","line_start":384},
+  {"kind":"concept","zh":"γ-氨基丁酸","en":"γ-aminobutyric acid (GABA)","source":"glossary","line_start":384},
+  {"kind":"style","zh":"数量用阿拉伯数字（“3 种离子”“2 个 \\ce{Cl-}”）","en":"Arabic numerals for quantities","source":"inferred","line_start":371}
+ ],
+ "conflicts":[
+  {"en":"active transport","variants":["主动运输","主动转运"],"proposed_canonical":"主动运输","basis":"preface.tex:169/5707/6390 定为“主动运输/初级主动运输/次级主动运输”；chap09:360 小节标题同；本章 主动运输 5 : 主动转运 4，属长期混用，需全章一次清理。"},
+  {"en":"transporter","variants":["转运蛋白","转运体"],"proposed_canonical":"转运蛋白","basis":"术语表 transporter 类词条以“转运蛋白”为主（胆碱、多巴胺、甘氨酸、5-羟色胺等）；本章 26 : 6，且 372 行与 370 行同指一物，先行在本小节统一。"},
+  {"en":"exchanger","variants":["交换器","交换剂"],"proposed_canonical":"交换器","basis":"chap09:322、323、349、352、353、355 均作“交换器”；“交换剂”仅 373 行一处，且易与化学交换剂混淆。"},
+  {"en":"positive (relative to Vr)","variants":["为正/相对正","呈阳性"],"proposed_canonical":"相对于……为正","basis":"chap09:1032 同一概念作“相对正的 $E_\\text{Cl}$”；“阳性”为检验结果用语，不用于电位极性（369 行误译）。"},
+  {"en":"cotransporter","variants":["协同转运蛋白","协同转运体","共转运体"],"proposed_canonical":"协同转运蛋白","basis":"本章 协同转运蛋白 16 : 协同转运体 3（350、351 行）: 共转运体 1（1032 行）；同章 ss003 已就 350/351 行出同类 patch，本小节内部已统一，仅登记章级残余。"}
+ ],
+ "notes":"1) 361 行“氯化物（Cl-）”未改：chloride 作“氯化物”本身可通，且全书仅此一处，改为“氯离子”会成孤例；若全书统一为“氯离子”，建议与 362 行以后各句一并处理。2) 368 行“增加到比……时被动达到更高的水平”成分残缺（缺“的/时”），属语法问题，留语法 agent。3) 363、378 行句首“结果，”为 As a result 直译，体例上宜作“因此/其结果是”，非术语问题未提 patch。4) 362、369、377 行数学式与中文之间空格不统一（如“$E_\\text{Cl}$不同”“$E_\\text{Cl}$ 通常”），属排版体例，未提 patch。5) 384、385、387 行三处 \\textit{$\\gamma$-氨基丁酸} 用法一致，符合专有名词斜体约定，无需改动。6) 373 行“\\ce{Na+}-\\ce{K+}-\\ce{Cl-}协同转运蛋白”与 370 行“\\ce{Na+}-\\ce{K+}-\\ce{Cl-} 协同转运蛋白”（后接空格）不一致，属空格体例，未提 patch。7) 386 行“慢性疼痛综合症”与 CHANGELOG“综合征→综合症”决策一致，保留。"}

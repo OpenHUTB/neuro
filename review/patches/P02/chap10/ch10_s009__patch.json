@@ -1,0 +1,81 @@
+{
+ "unit_id": "ch10_s009",
+ "applied": [
+  {
+   "unit_id": "ch10_s009",
+   "line_start": 932,
+   "original": "尖锐阈值发生在",
+   "replacement": "3. 动作电位产生的尖锐阈值出现在内向 \\ce{Na+} 电流刚好超过通过泄漏通道和电压门控 \\ce{K+} 通道的外向电流的电压处。\r\n",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“阈值”是一种临界条件，不是事件，与“发生”搭配不合汉语习惯；改为“出现在……电压处”才与后续“的电压处”呼应。",
+   "basis": "style_rules.md 第3条（搭配不当）；同书他处“阈值出现在……处”用法",
+   "confidence": 0.66,
+   "agent": "grammar",
+   "composed_from": [
+    "内向 \\ce{Na+} 通道电流",
+    "尖锐阈值发生在"
+   ]
+  },
+  {
+   "unit_id": "ch10_s009",
+   "line_start": 942,
+   "original": "水合能量",
+   "replacement": "水合能",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "“水合能”是物理化学与生理学中 hydration energy 的通行译名，“水合能量”属生造搭配。",
+   "basis": "style_rules.md 第8条；专业通行译法",
+   "confidence": 0.6,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch10_s009",
+   "line_start": 945,
+   "original": "尤其是 \\ce{K+} 通道的特性差异很大",
+   "replacement": "尤其是 \\ce{K+} 通道，其特性差异很大",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "“尤其是 X 的特性差异很大”把“尤其是 K+ 通道”这一补充说明与“K+ 通道的特性差异很大”这一主谓句硬拼在一起，结构不完整；断开并加“其”复指后层次清楚。",
+   "basis": "style_rules.md 第5、6条（句式杂糅/指代）",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch10_s009",
+   "line_start": 957,
+   "original": "根据细胞活动、细胞环境变化或病理过程进行调节",
+   "replacement": "受细胞活动、细胞环境变化或病理过程调节",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“根据……”表示调节的依据（按什么标准调），此处三个并列项是调节的施因，应作“受……调节”；介词误用导致因果关系颠倒。",
+   "basis": "style_rules.md 第3条（搭配不当）",
+   "confidence": 0.65,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch10_s009",
+   "line_start": 928,
+   "original": "电压激活的 \\ce{Na+} 通道",
+   "replacement": "电压门控 \\ce{Na+} 通道",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同一小节对同一结构先用「电压激活的 Na+ 通道」，第935、942行又用「电压门控 Na+ 通道」。术语表以「电压门控」对应 voltage-gated，本章「电压门控…Na+ 通道」出现于 36 行，而「电压激活…Na+ 通道」仅此 1 处，故统一为「电压门控」。",
+   "basis": "review/glossary_hits/ch10_s009.json 中 voltage-gated Ca2+/K+ 通道均作「电压门控」；chap10 全文 电压门控 344 次 vs 电压激活 16 次；同段第935、942行用法",
+   "confidence": 0.82,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch10_s009",
+   "line_start": 935,
+   "original": "动作电位后~\\ce{Na+}通道失活和~\\ce{K+}通道持续激活",
+   "replacement": "动作电位后~\\ce{Na+} 通道失活和~\\ce{K+} 通道持续激活",
+   "category": "体例统一",
+   "severity": "minor",
+   "rationale": "同段第932行作「\\ce{Na+} 通道」「\\ce{K+} 通道」，第935行两处均缺空格，行内与全段体例不一致；补空格以统一化学式与汉字的间隔。",
+   "basis": "本单元第932行「内向 \\ce{Na+} 通道电流」「电压门控 \\ce{K+} 通道」；第942、945行同样在 \\ce{} 后加空格",
+   "confidence": 0.8,
+   "agent": "terms"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "unit_id": "ch09_s006_ss003",
+ "applied": [
+  {
+   "unit_id": "ch09_s006_ss003",
+   "line_start": 906,
+   "original": "轴突比较小的轴突更有效地去极化",
+   "replacement": "较大的轴突比较小的轴突更有效地去极化",
+   "category": "成分残缺",
+   "severity": "major",
+   "rationale": "比较句缺少比较项的中心成分，\"轴突比 较小的轴突\"读不通，且与前一分句\"更多的电流进入较大的轴突\"失去呼应；补出\"较大的\"后主语明确，与原文对照关系成立。",
+   "basis": "style_rules.md 第一节第2项（成分残缺）；同句前文\"较大的轴突\"可作依据",
+   "confidence": 0.9,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_s006_ss003",
+   "line_start": 892,
+   "original": "神经通过第二对皮肤电压记录电极。",
+   "replacement": "神经通过第二对皮肤电压记录电极进行记录。",
+   "category": "成分残缺",
+   "severity": "major",
+   "rationale": "该句以\"神经\"作主语，却只有介宾短语\"通过……电极\"，没有谓语，句子不成立；补出谓语\"进行记录\"后语义完整，且与上句\"记录由此产生的动作电位\"衔接自然。",
+   "basis": "style_rules.md 第一节第2项（成分残缺）；上句\"并记录……\"的动词线索",
+   "confidence": 0.7,
+   "agent": "grammar"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{"schema_version":"1.0","unit_id":"ch09_pre","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":11,"line_end":11,"original":"是结构性开放的，不受膜电压变化的限制","replacement":"是组成性开放的，不被膜电压变化门控","category":"term translation","severity":"minor","rationale":"英文原文为 constitutively open and are not gated by changes in membrane voltage。constitutively open 指通道持续/组成性开放，译作“结构性开放”把功能状态误作结构特征；同时 gated 在下一行译作“门控”，此处却弱化为“限制”，丢失术语对应。","confidence":0.72,"basis":"pdf: chap09_en_excerpt.txt 第22–24行；“门控”依据同段第12行及 glossary gated channel 用法。"},
+  {"id":"g002","line_start":4,"line_end":4,"original":"远离其静止值","replacement":"远离其静息值","category":"term consistency","severity":"minor","rationale":"resting value 指膜电位离开其静息水平，全书统一使用“静息”（静息膜电位、静息电位），此处“静止值”与同一 resting 概念的定译不一致。","confidence":0.6,"basis":"pdf: 第13–14行“away from its resting value”；chap09 全章“静息膜电位/静息电位”用法。"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"膜电位","en":"membrane potential","source":"pdf","line_start":1},
+  {"kind":"concept","zh":"被动电特性","en":"passive electrical properties","source":"pdf","line_start":1},
+  {"kind":"concept","zh":"静息膜电位","en":"resting membrane potential","source":"pdf","line_start":10},
+  {"kind":"concept","zh":"静息电位","en":"resting potential","source":"pdf","line_start":17},
+  {"kind":"concept","zh":"瞬态电信号","en":"transient electrical signal","source":"pdf","line_start":4},
+  {"kind":"concept","zh":"受体电位","en":"receptor potential","source":"glossary","line_start":4},
+  {"kind":"concept","zh":"突触电位","en":"synaptic potential","source":"pdf","line_start":4},
+  {"kind":"concept","zh":"动作电位","en":"action potential","source":"glossary","line_start":4},
+  {"kind":"concept","zh":"离子通道","en":"ion channel","source":"pdf","line_start":9},
+  {"kind":"concept","zh":"静息通道和门控通道","en":"resting and gated channels","source":"pdf","line_start":9},
+  {"kind":"concept","zh":"去极化","en":"depolarization","source":"pdf","line_start":13},
+  {"kind":"concept","zh":"电压门控通道","en":"voltage-gated channel","source":"pdf","line_start":13},
+  {"kind":"concept","zh":"靶细胞","en":"target cell","source":"pdf","line_start":3},
+  {"kind":"concept","zh":"轴突","en":"axon","source":"pdf","line_start":19},
+  {"kind":"style","zh":"数字与部分编号（2 种类型；第 IV 部分）","en":"numbering style","source":"inferred","line_start":20}
+ ],
+ "conflicts":[
+  {"en":"gated (by voltage)","variants":["门控","限制"],"proposed_canonical":"门控","basis":"英文“not gated by changes in membrane voltage”；同段第12行“由电压变化门控”已用“门控”，应统一。"},
+  {"en":"resting","variants":["静息","静止"],"proposed_canonical":"静息","basis":"本章“静息膜电位/静息电位/静息通道”为定译；“静止值”“膜静止时”指同一 resting 概念，宜统一为“静息”。"}
+ ],
+ "notes":"未改动项：第20行“第 IV 部分”与全书“第 5 部分/第9部分”阿拉伯数字体例不一致，因无 \\part 标题佐证且可能沿用原书 Part 编号，仅记录不提 patch；“传送/传输/传递”分别用于 carried/transmitted，属汉语分工差异，未强改；\\ce{Ca^2+} 写法全书一致，保留。"}

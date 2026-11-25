@@ -1,0 +1,34 @@
+{"schema_version":"1.0","unit_id":"ch10_s009","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":928,"line_end":928,"original":"电压激活的 \\ce{Na+} 通道","replacement":"电压门控 \\ce{Na+} 通道",
+   "category":"术语统一","severity":"minor",
+   "rationale":"同一小节对同一结构先用「电压激活的 Na+ 通道」，第935、942行又用「电压门控 Na+ 通道」。术语表以「电压门控」对应 voltage-gated，本章「电压门控…Na+ 通道」出现于 36 行，而「电压激活…Na+ 通道」仅此 1 处，故统一为「电压门控」。",
+   "confidence":0.82,
+   "basis":"review/glossary_hits/ch10_s009.json 中 voltage-gated Ca2+/K+ 通道均作「电压门控」；chap10 全文 电压门控 344 次 vs 电压激活 16 次；同段第935、942行用法"},
+  {"id":"g002","line_start":935,"line_end":935,"original":"动作电位后~\\ce{Na+}通道失活和~\\ce{K+}通道持续激活","replacement":"动作电位后~\\ce{Na+} 通道失活和~\\ce{K+} 通道持续激活",
+   "category":"体例统一","severity":"minor",
+   "rationale":"同段第932行作「\\ce{Na+} 通道」「\\ce{K+} 通道」，第935行两处均缺空格，行内与全段体例不一致；补空格以统一化学式与汉字的间隔。",
+   "confidence":0.8,
+   "basis":"本单元第932行「内向 \\ce{Na+} 通道电流」「电压门控 \\ce{K+} 通道」；第942、945行同样在 \\ce{} 后加空格"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"动作电位","en":"action potential","source":"glossary","line_start":925},
+  {"kind":"concept","zh":"电压门控通道","en":"voltage-gated channel","source":"pdf","line_start":925},
+  {"kind":"concept","zh":"去极化","en":"depolarization","source":"pdf","line_start":925},
+  {"kind":"concept","zh":"复极化","en":"repolarization","source":"inferred","line_start":929},
+  {"kind":"concept","zh":"失活","en":"inactivation","source":"inferred","line_start":929},
+  {"kind":"concept","zh":"不应期","en":"refractory period","source":"pdf","line_start":935},
+  {"kind":"concept","zh":"阈值","en":"threshold","source":"pdf","line_start":932},
+  {"kind":"concept","zh":"再生性打开","en":"regenerative opening","source":"pdf","line_start":928},
+  {"kind":"concept","zh":"电压门控 Na+ 通道","en":"voltage-gated Na+ channel","source":"pdf","line_start":928},
+  {"kind":"symbol","zh":"Na+、K+、Ca2+、Cl−","en":"Na+, K+, Ca2+, Cl-","source":"pdf","line_start":928},
+  {"kind":"concept","zh":"水合能量","en":"energy of hydration","source":"pdf","line_start":942},
+  {"kind":"concept","zh":"超极化激活环核苷酸门控阳离子通道（HCN）","en":"hyperpolarization-activated cyclic nucleotide-gated (HCN) channel","source":"glossary","line_start":945},
+  {"kind":"concept","zh":"信使核糖核酸（mRNA）","en":"messenger RNA (mRNA)","source":"glossary","line_start":948},
+  {"kind":"concept","zh":"可变剪接","en":"alternative splicing","source":"inferred","line_start":948},
+  {"kind":"concept","zh":"内在兴奋性","en":"intrinsic excitability","source":"inferred","line_start":957}
+ ],
+ "conflicts":[
+  {"en":"voltage-gated Na+ channel","variants":["电压门控 Na+ 通道","电压激活的 Na+ 通道"],"proposed_canonical":"电压门控 Na+ 通道","basis":"术语表 VGCC/Kv 条目均以「电压门控」对应 voltage-gated；chap10 中「电压门控…Na+ 通道」36 行，第928行「电压激活…Na+ 通道」仅 1 处，且同段第935、942行已用「电压门控」"}
+ ],
+ "notes":"英文摘录 chap10_en_excerpt.txt 只含章首与节标题，未含本节 Highlights 正文，故多数 en 字段依术语表或推断填写。语法 agent 已就第932行「Na+ 通道电流」、第942行「水合能量」「选择钠」提出修改，本单不重复。第942、945行 \\ce{} 与汉字间空格亦不完全统一，属同类排版体例，未逐处改动。「动作电位激活率」依 CHANGELOG「发射频率→激活率」保留。全书「可变剪接」6 次与「选择性剪接」7 次并用，术语表无对应条目，暂不裁定。"}

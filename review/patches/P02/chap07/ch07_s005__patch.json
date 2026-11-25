@@ -1,0 +1,65 @@
+{
+ "unit_id": "ch07_s005",
+ "applied": [
+  {
+   "unit_id": "ch07_s005",
+   "line_start": 743,
+   "original": "表面的稳定状态",
+   "replacement": "面积的稳定状态",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "原文为“maintaining the area of the membrane in a steady state”，重心是维持“膜面积”恒定；现译只剩“表面的稳定状态”，脱落了中心语“面积”，句子意思变成维持表面状态，与上一句“平衡囊泡运输”所述膜面积收支的语境脱节。补出“面积”即可，句式不动。",
+   "basis": "style_rules 一.2 成分残缺；英文原文（split_full_doc/13.md）“maintaining the area of the membrane in a steady state”",
+   "confidence": 0.65,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch07_s005",
+   "line_start": 745,
+   "original": "降解区",
+   "replacement": "降解隔室",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "原文“the degradative compartments of the cells”为复数“隔室”，指溶酶体等膜性降解区室，并非笼统的“区”；本小节及本章其余处均以“隔室”对译 compartment（第 155、625 行），此处“降解区”既不合术语，也易被读成细胞内的一个区域。",
+   "basis": "style_rules 一.8；英文原文“degradative compartments”；第 155、625 行“隔室”用例",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch07_s005",
+   "line_start": 750,
+   "original": "网格蛋白外膜",
+   "replacement": "网格蛋白包被",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "clathrin coat 的 coat 意为“包被/衣被”，非“外膜”（outer membrane 指线粒体等的外膜，为另一结构）。同句 749 行已用“网格蛋白包被的囊泡”，此处应改“包被”以正确且一致。",
+   "basis": "chap0/preface.tex:1317 Coated pit=包被小窝；本小节 749 行“网格蛋白包被的囊泡”；chap15:722“未包被的凹坑”(non-coated pits)",
+   "confidence": 0.9,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch07_s005",
+   "line_start": 753,
+   "original": "无外膜的空泡",
+   "replacement": "无包被的空泡",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "non-coated vacuoles 的 non-coated 指“无包被”，与 coat=包被 的译法一致；“无外膜”将 coat 误作 outer membrane。",
+   "basis": "chap15:722“未包被的凹坑”(non-coated pits)；chap0/preface.tex:1317 Coated pit=包被小窝",
+   "confidence": 0.85,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch07_s005",
+   "line_start": 749,
+   "original": "内吞运输",
+   "replacement": "胞吞运输",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同一英文术语 endocytic traffic 在本小节出现两种译法：742 行作“胞吞运输”，749 行作“内吞运输”，属同概念异译，应统一为术语表已登记的“胞吞运输”。",
+   "basis": "chap0/preface.tex:2121 endocytic traffic=胞吞运输；本小节 742 行同类表述为“胞吞运输”",
+   "confidence": 0.95,
+   "agent": "terms"
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "unit_id": "ch08_s003_ss004",
+ "applied": [
+  {
+   "unit_id": "ch08_s003_ss004",
+   "line_start": 771,
+   "original": "与中心区域最宽的~\\ce{K+} 通道的孔不同",
+   "replacement": "与孔在中心区域最宽的~\\ce{K+} 通道不同",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "原句定语“中心区域最宽的”紧贴“~\\ce{K+} 通道”，字面成了“通道最宽”而非“孔在中心处最宽”，比较对象（孔 vs 孔）被模糊；调整后“孔在中心区域最宽”修饰通道，“不同”的比较项清楚地落在两种蛋白的孔上。",
+   "basis": "英文原意为 the pore of the K+ channel, which is widest at its center；下文“每个孔都具有沙漏轮廓”正是与“孔”作对比。",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch08_s003_ss004",
+   "line_start": 772,
+   "original": "其宽度刚好足以包含 3 个完全脱水的",
+   "replacement": "其宽度刚好足以容纳 3 个完全脱水的",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“宽度……包含”主谓搭配不合汉语习惯，表示空间可容纳物体时应用“容纳”。",
+   "basis": "汉语中“空间/宽度足以容纳”为固定搭配；“包含”用于抽象范围或集合成员。",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch08_s003_ss004",
+   "line_start": 782,
+   "original": "自己的离子传输通路和门",
+   "replacement": "自己的离子转运通路和门",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "此处指离子经通道的 transport pathway，本小节他处均译“转运”（如 805 行“离子转运通路”、750 行“主动转运”），“传输”多用于信号或数据，宜就地改为“转运”。",
+   "basis": "805 行“在离子转运通路中具有改进的门”；750 行“主动转运”“被动扩散”。",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch08_s003_ss004",
+   "line_start": 789,
+   "original": "在显著方面不同",
+   "replacement": "在重要方面显著不同",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "“显著”原应修饰“不同”（differ significantly），却前置于“方面”，形成“在显著方面”这一不成词的搭配；改为“在重要方面显著不同”，状语与中心语各得其位。",
+   "basis": "英文 in significant respects 意为“在重要方面”；汉语“显著”作状语修饰“不同”。",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch08_s003_ss004",
+   "line_start": 796,
+   "original": "但在这两类膜蛋白中进化出惊人相似的功能特征，促进了高度的离子选择性和高效的通量",
+   "replacement": "但这两类膜蛋白都进化出了惊人相似的功能特征，实现了高度的离子选择性和高效的通量",
+   "category": "成分残缺",
+   "severity": "major",
+   "rationale": "“在……中进化出……”使“进化出”失去主语，全句成为无主句；补出主语“这两类膜蛋白”并以“都”呼应前面的“尽管”，同时“促进……通量”动宾搭配不当，改为“实现……通量”。",
+   "basis": "汉语“尽管……但……”分句需各有主语；797 行“这些特征都以惊人的保真度保存下来”亦以特征为主语陈述进化结果。",
+   "confidence": 0.85,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch08_s003_ss004",
+   "line_start": 800,
+   "original": "而另一些则发挥传统通道的作用",
+   "replacement": "而另一些如何发挥传统通道的作用",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“了解一些……如何发挥……功能，而另一些则发挥……作用”中，后一分句缺“如何”，与前一分句的宾语结构不平行，语义由“了解方式”滑向“陈述事实”。",
+   "basis": "前一分句“了解一些……如何发挥……的功能”为“如何+动词”结构，并列成分应保持一致。",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch08_s003_ss004",
+   "line_start": 802,
+   "original": "紧密耦合响应循环",
+   "replacement": "紧密耦合的响应循环",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“紧密耦合”作定语修饰“响应循环”时缺结构助词“的”，三词连排易被读成“耦合响应”这一名词短语。",
+   "basis": "汉语多重定语间需“的”标示修饰关系；同段 817 行作“离子运动与 2 个门的打开和关闭循环紧密相关”。",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch08_s003_ss004",
+   "line_start": 753,
+   "original": "速率传输离子",
+   "replacement": "速率转运离子",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "此处描述转运蛋白以低速率转运离子，英文为 transport ions；本章技术义一律作“转运”（750 行“主动转运”、758 行“协同转运蛋白”），“传输”不合术语体例。",
+   "basis": "chap08 用词统计：转运 24 处、传输 6 处；同段 750、757、758 行均用“转运”。",
+   "confidence": 0.8,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch08_s003_ss004",
+   "line_start": 759,
+   "original": "跨膜转移以换取",
+   "replacement": "跨膜转运以换取",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "“将 2 个 Cl- 跨膜转移”指转运蛋白的跨膜转运（translocate/transport），同一概念在本节他处均作“转运”，应统一。",
+   "basis": "750 行“主动转运”、757 行“协同转运蛋白”、805 行“离子转运通路”。",
+   "confidence": 0.8,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch08_s003_ss004",
+   "line_start": 760,
+   "original": "称为离子交换剂",
+   "replacement": "称为交换器",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "“离子交换剂”是 ion-exchange resin（离子交换树脂）的化学术语，不能指膜转运蛋白中的 exchanger；本节 801、802、816、823 行均作“交换器”，应据英文 exchanger 统一为“交换器”。",
+   "basis": "同段 801、802、816、823 行“交换器”；英文概念为 exchanger，而非 ion-exchange agent。",
+   "confidence": 0.9,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch08_s003_ss004",
+   "line_start": 804,
+   "original": "逆其浓度梯度传输",
+   "replacement": "逆其浓度梯度转运",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "此句言 Cl- 逆浓度梯度的跨膜转运，属 transport 的技术用法，本节统一作“转运”；“传输”易与信号传输混淆。",
+   "basis": "本节 750 行“主动转运”、805 行“离子转运通路”；术语表相关条目均以“转运蛋白”对 transporter。",
+   "confidence": 0.75,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch08_s003_ss004",
+   "line_start": 805,
+   "original": "与转运体十分相似",
+   "replacement": "与转运蛋白十分相似",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "transporter 在本节 750、757、758、800、801、814、816 行均译“转运蛋白”，仅此处作“转运体”，同一概念应统一。",
+   "basis": "本节“转运蛋白”7 处、“转运体”1 处；术语表多数条目（VGlut、DAT、CHT 等）亦作“转运蛋白”。",
+   "confidence": 0.8,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch08_s003_ss004",
+   "line_start": 822,
+   "original": "从细胞外部传输到细胞内部，而另一种类型的离子从细胞内部传输到细胞外部",
+   "replacement": "从细胞外部转运到细胞内部，而另一种类型的离子从细胞内部转运到细胞外部",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "图注描述交换器每个循环将离子跨膜转运，两处“传输”均应作“转运”，与 823 行“交换器……转运”及本节术语一致。",
+   "basis": "同图注 823 行“逆着其电化学梯度转运”；本节 750、805 行均用“转运”。",
+   "confidence": 0.75,
+   "agent": "terms"
+  }
+ ]
+}

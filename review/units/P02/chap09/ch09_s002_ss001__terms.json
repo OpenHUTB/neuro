@@ -1,0 +1,32 @@
+{"schema_version":"1.0","unit_id":"ch09_s002_ss001","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":192,"line_end":192,"original":"[X]_0","replacement":"[X]_o","category":"符号统一","severity":"major","rationale":"能斯特方程中外部离子浓度的下标应为字母 o（outside），本行误录为数字 0，与紧随其后的 [X]_i 及第194、200行的 [X]_o 不一致，属形近误录。","confidence":0.95,"basis":"第194行“$ [X]_o $ 和 $ [X]_i $”、第200行 \\frac{[X]_o}{[X]_i}；下标 o/i 分别表示细胞外/内"},
+  {"id":"g002","line_start":194,"line_end":194,"original":"化学活性","replacement":"活度","category":"术语翻译错误","severity":"minor","rationale":"电化学与能斯特方程语境中 activity 的规范中文术语是“活度”，“化学活性”为字面直译，非该领域通行译名；此处正是指应以热力学活度代替浓度。","confidence":0.72,"basis":"physical chemistry 通行译名 activity→活度；本句“应使用……而不是浓度”的语义"},
+  {"id":"g003","line_start":204,"line_end":204,"original":"鱿鱼轴突","replacement":"鱿鱼巨型轴突","category":"术语统一","severity":"minor","rationale":"同一实验材料 squid giant axon 在本章有“鱿鱼的巨大轴突”“鱿鱼的巨轴”“鱿鱼巨型轴突”“鱿鱼轴突”多种写法；相邻单元已定 giant axon→巨型轴突，且本节第213行作“鱿鱼巨型轴突”，此处应统一。","confidence":0.86,"basis":"ch09_s002__terms.json g003–g005 的既有决定；本章第213行“鱿鱼巨型轴突”"},
+  {"id":"g004","line_start":206,"line_end":206,"original":"E_k","replacement":"E_K","category":"符号统一","severity":"minor","rationale":"同一钾平衡电位在第173行写作 $E_\\text{K}$，本行却用小写 k；钾的平衡电位符号应为 E_K，小写 k 属符号大小写不一致。","confidence":0.8,"basis":"第173行“\\ce{K+} 平衡电位 $E_\\text{K}$”；第190、199行通式 $E_x$"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"胶质细胞","en":"glial cell","source":"glossary","line_start":148},
+  {"kind":"concept","zh":"开放通道","en":"open channels","source":"pdf","line_start":148},
+  {"kind":"concept","zh":"渗透性（可渗透）","en":"permeability (permeable to)","source":"pdf","line_start":150},
+  {"kind":"concept","zh":"静息膜电位","en":"resting membrane potential","source":"pdf","line_start":151},
+  {"kind":"concept","zh":"平衡电位","en":"equilibrium potential","source":"inferred","line_start":173},
+  {"kind":"concept","zh":"能斯特方程","en":"Nernst equation","source":"glossary","line_start":190},
+  {"kind":"concept","zh":"能斯特电位","en":"Nernst potential","source":"inferred","line_start":212},
+  {"kind":"concept","zh":"化学浓度梯度","en":"chemical concentration gradient","source":"inferred","line_start":156},
+  {"kind":"concept","zh":"化学驱动力","en":"chemical driving force","source":"inferred","line_start":167},
+  {"kind":"concept","zh":"电驱动力","en":"electrical driving force","source":"inferred","line_start":168},
+  {"kind":"concept","zh":"化学活性/活度","en":"chemical activity","source":"inferred","line_start":194},
+  {"kind":"symbol","zh":"$E_\\text{K}$（钾平衡电位）","en":"E_K","source":"inferred","line_start":173},
+  {"kind":"symbol","zh":"$[X]_o$、$[X]_i$（细胞外/内离子浓度）","en":"[X]_o, [X]_i","source":"inferred","line_start":192},
+  {"kind":"symbol","zh":"$z$（离子化合价）","en":"valence z","source":"inferred","line_start":194},
+  {"kind":"abbrev","zh":"三磷酸腺苷（未用缩写 ATP）","en":"adenosine triphosphate (ATP)","source":"glossary","line_start":217}
+ ],
+ "conflicts":[
+  {"en":"permeability / permeable to","variants":["渗透性","可渗透","通透性","通透"],"proposed_canonical":"通透性/对……通透","basis":"生理学中 membrane permeability 的通行译名为“通透性”；本章 16 处均作“渗透/渗透性”、0 处“通透性”，属全章层面的译名选择，故只登记规范译名，不在本单元单点改动以免加剧跨小节不一致。"},
+  {"en":"squid giant axon","variants":["鱿鱼的巨大轴突","鱿鱼的巨轴","鱿鱼巨型轴突","鱿鱼轴突"],"proposed_canonical":"鱿鱼巨型轴突","basis":"相邻单元 ch09_s002 已决定 giant axon→巨型轴突（g003–g005），本章第213行亦作“鱿鱼巨型轴突”。"},
+  {"en":"equilibrium potential symbol","variants":["$E_x$","$E_X$","$E_\\text{K}$","$E_k$"],"proposed_canonical":"通式 $E_X$；特定离子 $E_\\text{K}$","basis":"第190行称“任何离子 X”却写 $E_x$（大小写不一致）；第173行用 $E_\\text{K}$，第206行用 $E_k$。公式改动面较大，且 E_x 亦为常见写法，暂只登记。"},
+  {"en":"ion concentration subscript","variants":["[X]_0","[X]_o"],"proposed_canonical":"[X]_o","basis":"第192行下标为数字 0，第194、200行均为字母 o（outside）；已出 patch g001。"},
+  {"en":"chemical activity","variants":["化学活性","活度"],"proposed_canonical":"活度","basis":"电化学规范译名 activity→活度；已出 patch g002。"}
+ ],
+ "notes":"在 [148,220] 内共 4 处改动：符号 2 处（[X]_0、E_k）、术语 2 处（活度、鱿鱼巨型轴突）。“渗透/渗透性”为全章统一用词（16:0），仅登记冲突不出 patch。第204行 $z=\\pm1$ 与 K⁺ 电荷数 +1 不符，但改动须删除 \\pm 命令、违反命令集合不变，故未出 patch。$E_x$ 与“离子 X”大小写、\\ce 前后空格不统一仅登记。"}
