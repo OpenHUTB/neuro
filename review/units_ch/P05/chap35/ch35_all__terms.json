@@ -1,0 +1,960 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch35_all",
+  "agent": "terms",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "t001",
+      "line_start": 136,
+      "line_end": 136,
+      "original": "由外旋神经（第 VI 颅神经）支配，外旋神经的核",
+      "replacement": "由展神经（第 VI 颅神经）支配，展神经的核",
+      "category": "术语翻译错误",
+      "severity": "critical",
+      "rationale": "abducens nerve 是第 VI 颅神经，规范译名为“展神经”；“外旋”对应 extorsion（外旋运动），二者混淆会把神经与眼球扭转运动混为一谈",
+      "confidence": 0.96,
+      "basis": "chap0/preface.tex 第 101、104 行：abducens nerve→展神经，abducens nucleus→展神经核"
+    },
+    {
+      "id": "t002",
+      "line_start": 180,
+      "line_end": 180,
+      "original": "{外旋神经}",
+      "replacement": "{展神经}",
+      "category": "术语翻译错误",
+      "severity": "critical",
+      "rationale": "文本框小标题指第 VI 颅神经，应为“展神经”",
+      "confidence": 0.95,
+      "basis": "chap0/preface.tex 第 101 行"
+    },
+    {
+      "id": "t003",
+      "line_start": 182,
+      "line_end": 182,
+      "original": "外旋神经（第 6 对颅神经）损伤",
+      "replacement": "展神经（第 6 对颅神经）损伤",
+      "category": "术语翻译错误",
+      "severity": "critical",
+      "rationale": "同上，第 6 对颅神经为展神经",
+      "confidence": 0.96,
+      "basis": "chap0/preface.tex 第 101 行"
+    },
+    {
+      "id": "t004",
+      "line_start": 244,
+      "line_end": 244,
+      "original": "活跃的外旋神经元数量",
+      "replacement": "活跃的展神经运动神经元数量",
+      "category": "术语翻译错误",
+      "severity": "critical",
+      "rationale": "此处指支配外直肌的 abducens motor neurons，不是“外旋”神经元",
+      "confidence": 0.93,
+      "basis": "chap0/preface.tex 第 107 行：abducens motor neurons→展神经运动神经元"
+    },
+    {
+      "id": "t005",
+      "line_start": 351,
+      "line_end": 351,
+      "original": "记录来自猴子的外旋神经元",
+      "replacement": "记录来自猴子的展神经运动神经元",
+      "category": "术语翻译错误",
+      "severity": "critical",
+      "rationale": "图注记录的是展神经运动神经元",
+      "confidence": 0.93,
+      "basis": "chap0/preface.tex 第 107 行"
+    },
+    {
+      "id": "t006",
+      "line_start": 378,
+      "line_end": 378,
+      "original": "\\textit{外旋神经核}",
+      "replacement": "\\textit{展神经核}",
+      "category": "术语翻译错误",
+      "severity": "critical",
+      "rationale": "abducens nucleus 规范译名为“展神经核”",
+      "confidence": 0.96,
+      "basis": "chap0/preface.tex 第 104 行"
+    },
+    {
+      "id": "t007",
+      "line_start": 389,
+      "line_end": 389,
+      "original": "\\textit{外旋神经核}中的运动神经元",
+      "replacement": "\\textit{展神经核}中的运动神经元",
+      "category": "术语翻译错误",
+      "severity": "critical",
+      "rationale": "同上",
+      "confidence": 0.96,
+      "basis": "chap0/preface.tex 第 104 行"
+    },
+    {
+      "id": "t008",
+      "line_start": 390,
+      "line_end": 390,
+      "original": "\\textit{外旋运动神经元}投射到同侧外直肌",
+      "replacement": "\\textit{展神经运动神经元}投射到同侧外直肌",
+      "category": "术语翻译错误",
+      "severity": "critical",
+      "rationale": "abducens motor neuron 应译“展神经运动神经元”",
+      "confidence": 0.95,
+      "basis": "chap0/preface.tex 第 107 行"
+    },
+    {
+      "id": "t009",
+      "line_start": 391,
+      "line_end": 391,
+      "original": "抑制对侧\\textit{外旋运动神经元}",
+      "replacement": "抑制对侧\\textit{展神经运动神经元}",
+      "category": "术语翻译错误",
+      "severity": "critical",
+      "rationale": "同上",
+      "confidence": 0.95,
+      "basis": "chap0/preface.tex 第 107 行"
+    },
+    {
+      "id": "t010",
+      "line_start": 395,
+      "line_end": 395,
+      "original": "位置信号激发同侧外旋神经元并抑制对侧外旋神经元",
+      "replacement": "位置信号激发同侧展神经运动神经元并抑制对侧展神经运动神经元",
+      "category": "术语翻译错误",
+      "severity": "critical",
+      "rationale": "两处均指展神经运动神经元",
+      "confidence": 0.94,
+      "basis": "chap0/preface.tex 第 107 行"
+    },
+    {
+      "id": "t011",
+      "line_start": 407,
+      "line_end": 407,
+      "original": "\\textit{外旋神经核}中的运动神经元",
+      "replacement": "\\textit{展神经核}中的运动神经元",
+      "category": "术语翻译错误",
+      "severity": "critical",
+      "rationale": "同上",
+      "confidence": 0.96,
+      "basis": "chap0/preface.tex 第 104 行"
+    },
+    {
+      "id": "t012",
+      "line_start": 409,
+      "line_end": 409,
+      "original": "抑制对侧外旋神经元和对侧兴奋性爆发神经元",
+      "replacement": "抑制对侧展神经运动神经元和对侧兴奋性爆发神经元",
+      "category": "术语翻译错误",
+      "severity": "critical",
+      "rationale": "“外旋神经元”实为展神经运动神经元",
+      "confidence": 0.93,
+      "basis": "chap0/preface.tex 第 107 行"
+    },
+    {
+      "id": "t013",
+      "line_start": 435,
+      "line_end": 435,
+      "original": "和舌下核前位核的神经元投射到同侧\\textit{外旋神经核}",
+      "replacement": "和舌下神经前置核的神经元投射到同侧\\textit{展神经核}",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "同一句中 nucleus prepositus hypoglossi 的异译“舌下核前位核”与 abducens nucleus 的误译一并规范",
+      "confidence": 0.92,
+      "basis": "chap0/preface.tex 4859（舌下神经前置核）、104（展神经核）"
+    },
+    {
+      "id": "t014",
+      "line_start": 436,
+      "line_end": 436,
+      "original": "\\textit{外旋神经核}中的 2 个神经元群",
+      "replacement": "\\textit{展神经核}中的 2 个神经元群",
+      "category": "术语翻译错误",
+      "severity": "critical",
+      "rationale": "同上",
+      "confidence": 0.96,
+      "basis": "chap0/preface.tex 第 104 行"
+    },
+    {
+      "id": "t015",
+      "line_start": 470,
+      "line_end": 470,
+      "original": "\\textit{外旋神经核}的损伤具有类似的效果，因为\\textit{外旋运动神经元}",
+      "replacement": "\\textit{展神经核}的损伤具有类似的效果，因为\\textit{展神经运动神经元}",
+      "category": "术语翻译错误",
+      "severity": "critical",
+      "rationale": "同一句两处 abducens 术语均误译",
+      "confidence": 0.95,
+      "basis": "chap0/preface.tex 第 104、107 行"
+    },
+    {
+      "id": "t016",
+      "line_start": 744,
+      "line_end": 744,
+      "original": "急性部分外旋神经损伤",
+      "replacement": "急性部分展神经损伤",
+      "category": "术语翻译错误",
+      "severity": "critical",
+      "rationale": "临床病例描述的是展神经损伤",
+      "confidence": 0.95,
+      "basis": "chap0/preface.tex 第 101 行"
+    },
+    {
+      "id": "t017",
+      "line_start": 745,
+      "line_end": 745,
+      "original": "由于外旋神经正常的眼睛",
+      "replacement": "由于展神经正常的眼睛",
+      "category": "术语翻译错误",
+      "severity": "critical",
+      "rationale": "同上",
+      "confidence": 0.95,
+      "basis": "chap0/preface.tex 第 101 行"
+    },
+    {
+      "id": "t018",
+      "line_start": 916,
+      "line_end": 916,
+      "original": "脑桥中的\\textit{外旋神经核}包含外直肌的神经元",
+      "replacement": "脑桥中的\\textit{展神经核}包含外直肌的神经元",
+      "category": "术语翻译错误",
+      "severity": "critical",
+      "rationale": "要点部分仍误作“外旋神经核”",
+      "confidence": 0.95,
+      "basis": "chap0/preface.tex 第 104 行"
+    },
+    {
+      "id": "t019",
+      "line_start": 393,
+      "line_end": 393,
+      "original": "前庭内侧核和舌下前核的神经元",
+      "replacement": "前庭内侧核和舌下神经前置核的神经元",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "nucleus prepositus hypoglossi 在本章有五种译法，统一为“舌下神经前置核”",
+      "confidence": 0.92,
+      "basis": "chap0/preface.tex 第 4859 行"
+    },
+    {
+      "id": "t020",
+      "line_start": 399,
+      "line_end": 399,
+      "original": "\\textit{舌下前置核}",
+      "replacement": "\\textit{舌下神经前置核}",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "同上",
+      "confidence": 0.92,
+      "basis": "chap0/preface.tex 第 4859 行"
+    },
+    {
+      "id": "t021",
+      "line_start": 429,
+      "line_end": 429,
+      "original": "舌下核前位核与小脑的绒球",
+      "replacement": "舌下神经前置核与小脑的绒球",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "同上",
+      "confidence": 0.92,
+      "basis": "chap0/preface.tex 第 4859 行"
+    },
+    {
+      "id": "t022",
+      "line_start": 431,
+      "line_end": 431,
+      "original": "双侧舌下前位核和内侧前庭核",
+      "replacement": "双侧舌下神经前置核和内侧前庭核",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "同上",
+      "confidence": 0.92,
+      "basis": "chap0/preface.tex 第 4859 行"
+    },
+    {
+      "id": "t023",
+      "line_start": 794,
+      "line_end": 794,
+      "original": "\\textit{舌下前置核}",
+      "replacement": "\\textit{舌下神经前置核}",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "同上",
+      "confidence": 0.92,
+      "basis": "chap0/preface.tex 第 4859 行"
+    },
+    {
+      "id": "t024",
+      "line_start": 930,
+      "line_end": 930,
+      "original": "舌下核前置核中",
+      "replacement": "舌下神经前置核中",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "要点部分仍作“舌下核前置核”",
+      "confidence": 0.92,
+      "basis": "chap0/preface.tex 第 4859 行"
+    },
+    {
+      "id": "t025",
+      "line_start": 413,
+      "line_end": 413,
+      "original": "\\textit{全面停止神经元}",
+      "replacement": "\\textit{全暂停神经元}",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "omnipause neurons 本章并存“全面停止神经元/全暂停神经元”两种译名，统一为后者",
+      "confidence": 0.94,
+      "basis": "chap0/preface.tex 第 4968 行：omnipause neurons→全暂停神经元"
+    },
+    {
+      "id": "t026",
+      "line_start": 415,
+      "line_end": 415,
+      "original": "\\textit{全面停止神经元}",
+      "replacement": "\\textit{全暂停神经元}",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "同上",
+      "confidence": 0.94,
+      "basis": "chap0/preface.tex 第 4968 行"
+    },
+    {
+      "id": "t027",
+      "line_start": 462,
+      "line_end": 462,
+      "original": "桥脑\\textit{全面停止神经元}细胞",
+      "replacement": "脑桥\\textit{全暂停神经元}细胞",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "统一全暂停神经元译名，同时“桥脑”按规范解剖名改为“脑桥”",
+      "confidence": 0.93,
+      "basis": "preface.tex 4968；解剖学规范名为脑桥，本章其余 19 处作“脑桥”"
+    },
+    {
+      "id": "t028",
+      "line_start": 597,
+      "line_end": 597,
+      "original": "刺激\\textit{全面停止神经元}",
+      "replacement": "刺激\\textit{全暂停神经元}",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "同上",
+      "confidence": 0.94,
+      "basis": "chap0/preface.tex 第 4968 行"
+    },
+    {
+      "id": "t029",
+      "line_start": 205,
+      "line_end": 205,
+      "original": "在休息时被绑架",
+      "replacement": "在休息时外转",
+      "category": "术语翻译错误",
+      "severity": "critical",
+      "rationale": "abducted 被误译为“被绑架”，实为眼球“外转”",
+      "confidence": 0.95,
+      "basis": "preface.tex 第 110 行：abduction→外转；原文 the eye is abducted at rest"
+    },
+    {
+      "id": "t030",
+      "line_start": 207,
+      "line_end": 207,
+      "original": "由于眼睛是被诱拐的，完整的上斜肌的主要作用是内翻而不是凹陷。",
+      "replacement": "由于眼睛外转，完整的上斜肌的主要作用是内旋而不是下转。",
+      "category": "术语翻译错误",
+      "severity": "critical",
+      "rationale": "abducted 误译“被诱拐”，intorsion 误译“内翻”，depression 误译“凹陷”；应为外转、内旋、下转",
+      "confidence": 0.94,
+      "basis": "preface.tex 110（外转）、2273（extorsion/intorsion→外旋/内旋）；原文 intorsion rather than depression"
+    },
+    {
+      "id": "t031",
+      "line_start": 226,
+      "line_end": 226,
+      "original": "左滑车神经麻痹的疗效",
+      "replacement": "左滑车神经麻痹的效应",
+      "category": "术语翻译错误",
+      "severity": "minor",
+      "rationale": "effects 指“效应/影响”，不是治疗“疗效”",
+      "confidence": 0.9,
+      "basis": "英文图题 Effects of left trochlear nerve palsy"
+    },
+    {
+      "id": "t032",
+      "line_start": 250,
+      "line_end": 250,
+      "original": "最终共同目标",
+      "replacement": "最终共同通路",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "final common pathway 是神经解剖固定术语“最终共同通路”，非“目标”",
+      "confidence": 0.92,
+      "basis": "神经解剖学通行译法；final common pathway"
+    },
+    {
+      "id": "t033",
+      "line_start": 504,
+      "line_end": 504,
+      "original": "前额眼场直接刺激丘",
+      "replacement": "额叶视区直接刺激上丘",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "frontal eye field 本章统一作“额叶视区”，“前额眼场”为孤例；上丘也不应简作“丘”",
+      "confidence": 0.9,
+      "basis": "preface.tex 2519：Frontal Eye Field→额叶视区；本章其余 30 处作“额叶视区”"
+    },
+    {
+      "id": "t034",
+      "line_start": 700,
+      "line_end": 700,
+      "original": "左\\textit{辅助眼区}中的神经元",
+      "replacement": "左\\textit{辅助视区}中的神经元",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "supplementary eye field 本章作“辅助视区”，此处“辅助眼区”为孤例",
+      "confidence": 0.91,
+      "basis": "本章第 699 行作“辅助视区”；SEF 通行译名"
+    },
+    {
+      "id": "t035",
+      "line_start": 772,
+      "line_end": 772,
+      "original": "旋转回到轨道中心",
+      "replacement": "旋转回到眼眶中心",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "orbit 指眼眶，不是“轨道”；本章第 760、761 行均作“眼眶中心”",
+      "confidence": 0.94,
+      "basis": "orbit→眼眶（preface 6940 Superior orbital fissure 眶上裂）；本章内部一致用法"
+    },
+    {
+      "id": "t036",
+      "line_start": 848,
+      "line_end": 848,
+      "original": "视黄质缺陷",
+      "replacement": "视网膜拓扑缺陷",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "retinotopic deficit 误译为化学名词“视黄质”，应为“视网膜拓扑缺陷”",
+      "confidence": 0.93,
+      "basis": "preface.tex 6085：retinotopic map→视网膜拓扑映射"
+    },
+    {
+      "id": "t037",
+      "line_start": 884,
+      "line_end": 884,
+      "original": "这个过程称为适应",
+      "replacement": "这个过程称为调节",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "accommodation 指晶状体“调节”，本章第 158、885–894 行均作“调节”，此处“适应”为误译",
+      "confidence": 0.93,
+      "basis": "preface.tex 140：accommodation→眼调节"
+    },
+    {
+      "id": "t038",
+      "line_start": 889,
+      "line_end": 889,
+      "original": "住宿和聚散度是相关的",
+      "replacement": "调节和聚散度是相关的",
+      "category": "术语翻译错误",
+      "severity": "critical",
+      "rationale": "accommodation 误译为“住宿”，语义完全错误",
+      "confidence": 0.95,
+      "basis": "preface.tex 140；下文第 890 行即用“调节”"
+    },
+    {
+      "id": "t039",
+      "line_start": 917,
+      "line_end": 917,
+      "original": "滑车核包含上斜神经元",
+      "replacement": "滑车神经核包含上斜神经元",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "trochlear nucleus 本章第 137、146 行作“滑车神经核”，此处简作“滑车核”",
+      "confidence": 0.9,
+      "basis": "preface.tex 7410：trochlear nucleus→滑车神经核"
+    }
+  ],
+  "inventory": [
+    {
+      "kind": "concept",
+      "zh": "动眼神经系统",
+      "en": "oculomotor system",
+      "source": "pdf",
+      "line_start": 11
+    },
+    {
+      "kind": "concept",
+      "zh": "中央凹",
+      "en": "fovea",
+      "source": "pdf",
+      "line_start": 13
+    },
+    {
+      "kind": "concept",
+      "zh": "眼外肌",
+      "en": "extraocular muscles",
+      "source": "pdf",
+      "line_start": 19
+    },
+    {
+      "kind": "symbol",
+      "zh": "外转",
+      "en": "abduction",
+      "source": "glossary",
+      "line_start": 30
+    },
+    {
+      "kind": "symbol",
+      "zh": "内转",
+      "en": "adduction",
+      "source": "glossary",
+      "line_start": 30
+    },
+    {
+      "kind": "symbol",
+      "zh": "内旋",
+      "en": "intorsion",
+      "source": "glossary",
+      "line_start": 32
+    },
+    {
+      "kind": "symbol",
+      "zh": "外旋",
+      "en": "extorsion",
+      "source": "glossary",
+      "line_start": 32
+    },
+    {
+      "kind": "concept",
+      "zh": "同向运动",
+      "en": "version movement",
+      "source": "pdf",
+      "line_start": 53
+    },
+    {
+      "kind": "concept",
+      "zh": "聚散运动",
+      "en": "vergence movement",
+      "source": "glossary",
+      "line_start": 57
+    },
+    {
+      "kind": "concept",
+      "zh": "总腱环",
+      "en": "annulus of Zinn",
+      "source": "pdf",
+      "line_start": 64
+    },
+    {
+      "kind": "concept",
+      "zh": "直肌",
+      "en": "rectus muscle",
+      "source": "glossary",
+      "line_start": 64
+    },
+    {
+      "kind": "concept",
+      "zh": "斜肌",
+      "en": "oblique muscle",
+      "source": "pdf",
+      "line_start": 68
+    },
+    {
+      "kind": "concept",
+      "zh": "滑车",
+      "en": "trochlea",
+      "source": "pdf",
+      "line_start": 67
+    },
+    {
+      "kind": "abbrev",
+      "zh": "颅神经",
+      "en": "cranial nerve",
+      "source": "glossary",
+      "line_start": 133
+    },
+    {
+      "kind": "abbrev",
+      "zh": "动眼神经",
+      "en": "oculomotor nerve",
+      "source": "glossary",
+      "line_start": 153
+    },
+    {
+      "kind": "abbrev",
+      "zh": "展神经",
+      "en": "abducens nerve",
+      "source": "glossary",
+      "line_start": 136
+    },
+    {
+      "kind": "abbrev",
+      "zh": "滑车神经",
+      "en": "trochlear nerve",
+      "source": "glossary",
+      "line_start": 137
+    },
+    {
+      "kind": "concept",
+      "zh": "眼跳",
+      "en": "saccade",
+      "source": "glossary",
+      "line_start": 252
+    },
+    {
+      "kind": "concept",
+      "zh": "平滑跟踪",
+      "en": "smooth pursuit",
+      "source": "pdf",
+      "line_start": 262
+    },
+    {
+      "kind": "abbrev",
+      "zh": "前庭-眼动反射",
+      "en": "vestibulo-ocular reflex (VOR)",
+      "source": "glossary",
+      "line_start": 268
+    },
+    {
+      "kind": "concept",
+      "zh": "视动运动",
+      "en": "optokinetic movement",
+      "source": "inferred",
+      "line_start": 271
+    },
+    {
+      "kind": "concept",
+      "zh": "注视",
+      "en": "fixation",
+      "source": "inferred",
+      "line_start": 274
+    },
+    {
+      "kind": "concept",
+      "zh": "眼跳脉冲",
+      "en": "saccadic pulse",
+      "source": "inferred",
+      "line_start": 365
+    },
+    {
+      "kind": "concept",
+      "zh": "眼跳阶跃",
+      "en": "saccadic step",
+      "source": "inferred",
+      "line_start": 368
+    },
+    {
+      "kind": "abbrev",
+      "zh": "脑桥旁正中网状结构",
+      "en": "paramedian pontine reticular formation (PPRF)",
+      "source": "glossary",
+      "line_start": 378
+    },
+    {
+      "kind": "concept",
+      "zh": "爆发神经元",
+      "en": "burst neuron",
+      "source": "inferred",
+      "line_start": 379
+    },
+    {
+      "kind": "concept",
+      "zh": "神经整合器",
+      "en": "neural integrator",
+      "source": "inferred",
+      "line_start": 393
+    },
+    {
+      "kind": "abbrev",
+      "zh": "舌下神经前置核",
+      "en": "nucleus prepositus hypoglossi",
+      "source": "glossary",
+      "line_start": 399
+    },
+    {
+      "kind": "abbrev",
+      "zh": "内侧纵束",
+      "en": "medial longitudinal fasciculus (MLF)",
+      "source": "glossary",
+      "line_start": 438
+    },
+    {
+      "kind": "concept",
+      "zh": "全暂停神经元",
+      "en": "omnipause neuron",
+      "source": "glossary",
+      "line_start": 413
+    },
+    {
+      "kind": "abbrev",
+      "zh": "上丘",
+      "en": "superior colliculus (SC)",
+      "source": "glossary",
+      "line_start": 514
+    },
+    {
+      "kind": "abbrev",
+      "zh": "额叶视区",
+      "en": "frontal eye field (FEF)",
+      "source": "glossary",
+      "line_start": 502
+    },
+    {
+      "kind": "abbrev",
+      "zh": "外侧顶内区",
+      "en": "lateral intraparietal area (LIP)",
+      "source": "glossary",
+      "line_start": 618
+    },
+    {
+      "kind": "abbrev",
+      "zh": "辅助视区",
+      "en": "supplementary eye field (SEF)",
+      "source": "inferred",
+      "line_start": 699
+    },
+    {
+      "kind": "concept",
+      "zh": "黑质",
+      "en": "substantia nigra",
+      "source": "inferred",
+      "line_start": 502
+    },
+    {
+      "kind": "concept",
+      "zh": "尾状核",
+      "en": "caudate nucleus",
+      "source": "inferred",
+      "line_start": 503
+    },
+    {
+      "kind": "concept",
+      "zh": "视网膜拓扑映射",
+      "en": "retinotopic map",
+      "source": "glossary",
+      "line_start": 523
+    },
+    {
+      "kind": "concept",
+      "zh": "调节",
+      "en": "accommodation",
+      "source": "glossary",
+      "line_start": 884
+    },
+    {
+      "kind": "concept",
+      "zh": "近距离响应",
+      "en": "near response",
+      "source": "inferred",
+      "line_start": 893
+    },
+    {
+      "kind": "concept",
+      "zh": "霍纳综合症",
+      "en": "Horner syndrome",
+      "source": "inferred",
+      "line_start": 217
+    }
+  ],
+  "conflicts": [
+    {
+      "en": "abducens nerve / abducens nucleus",
+      "variants": [
+        "外旋神经",
+        "外旋神经核",
+        "外旋运动神经元",
+        "外旋神经元",
+        "展神经",
+        "展神经核"
+      ],
+      "proposed_canonical": "展神经 / 展神经核 / 展神经运动神经元",
+      "basis": "chap0/preface.tex 101、104、107 行；术语表 hits 误作“外旋神经”，与 extorsion“外旋”冲突"
+    },
+    {
+      "en": "lateral intraparietal area (LIP)",
+      "variants": [
+        "侧顶叶",
+        "侧顶内区",
+        "外侧顶内区"
+      ],
+      "proposed_canonical": "外侧顶内区",
+      "basis": "chap0/preface.tex 3801 行；本章“侧顶叶”8 处、“侧顶内区”1 处"
+    },
+    {
+      "en": "nucleus prepositus hypoglossi",
+      "variants": [
+        "舌下前置核",
+        "舌下前位核",
+        "舌下核前位核",
+        "舌下前核",
+        "舌下核前置核",
+        "舌下神经前置核"
+      ],
+      "proposed_canonical": "舌下神经前置核",
+      "basis": "chap0/preface.tex 4859 行"
+    },
+    {
+      "en": "omnipause neurons",
+      "variants": [
+        "全暂停神经元",
+        "全面停止神经元",
+        "全暂停细胞"
+      ],
+      "proposed_canonical": "全暂停神经元",
+      "basis": "chap0/preface.tex 4968 行"
+    },
+    {
+      "en": "abduction",
+      "variants": [
+        "外转",
+        "外展"
+      ],
+      "proposed_canonical": "外转",
+      "basis": "chap0/preface.tex 110 行；本章“外展”5 处未改"
+    },
+    {
+      "en": "adduction",
+      "variants": [
+        "内转",
+        "内收"
+      ],
+      "proposed_canonical": "内转",
+      "basis": "chap0/preface.tex 212 行；本章“内收”6 处未改"
+    },
+    {
+      "en": "pons",
+      "variants": [
+        "脑桥",
+        "桥脑"
+      ],
+      "proposed_canonical": "脑桥",
+      "basis": "解剖学规范名；本章 19 处作“脑桥”，6 处作“桥脑”"
+    },
+    {
+      "en": "saccadic step",
+      "variants": [
+        "眼跳步长",
+        "步幅",
+        "阶跃",
+        "眼跳步",
+        "步进分量",
+        "步进信号"
+      ],
+      "proposed_canonical": "阶跃",
+      "basis": "与 pulse“脉冲”成对，图 35-7、35-8；本章五种写法"
+    },
+    {
+      "en": "burst neuron",
+      "variants": [
+        "爆发神经元",
+        "突发神经元"
+      ],
+      "proposed_canonical": "爆发神经元",
+      "basis": "本章 26 处作“爆发”，9 处作“突发”"
+    },
+    {
+      "en": "medium-lead burst neuron",
+      "variants": [
+        "中导",
+        "中导联"
+      ],
+      "proposed_canonical": "中导联",
+      "basis": "英文 medium-lead，与“长导联”对应"
+    },
+    {
+      "en": "retinotopic map",
+      "variants": [
+        "视网膜映射",
+        "视网膜拓扑映射"
+      ],
+      "proposed_canonical": "视网膜拓扑映射",
+      "basis": "chap0/preface.tex 6085 行；本章 3 处作“视网膜映射”"
+    },
+    {
+      "en": "accommodation",
+      "variants": [
+        "调节",
+        "适应",
+        "住宿",
+        "眼调节"
+      ],
+      "proposed_canonical": "调节",
+      "basis": "chap0/preface.tex 140 行；第 884 行“适应”、第 889 行“住宿”已改"
+    },
+    {
+      "en": "medial vestibular nucleus",
+      "variants": [
+        "内侧前庭核",
+        "前庭内侧核"
+      ],
+      "proposed_canonical": "前庭内侧核",
+      "basis": "解剖学规范名；本章 5 处作“内侧前庭核”，1 处作“前庭内侧核”"
+    },
+    {
+      "en": "prestriate cortex",
+      "variants": [
+        "前纹状体",
+        "前纹状皮层",
+        "纹状皮层"
+      ],
+      "proposed_canonical": "前纹状皮层",
+      "basis": "本章第 518、650 行作“纹状皮层/前纹状皮层”"
+    },
+    {
+      "en": "middle temporal area (MT)",
+      "variants": [
+        "中颞",
+        "中颞区",
+        "中颞叶"
+      ],
+      "proposed_canonical": "中颞区",
+      "basis": "本章第 814、818、848 行“中颞/中颞区”，第 540 行“中颞叶”"
+    },
+    {
+      "en": "supplementary eye field (SEF)",
+      "variants": [
+        "辅助视区",
+        "辅助眼区"
+      ],
+      "proposed_canonical": "辅助视区",
+      "basis": "本章第 699 行作“辅助视区”，第 700 行作“辅助眼区”"
+    },
+    {
+      "en": "final common pathway",
+      "variants": [
+        "最终共同目标",
+        "最终共同通路"
+      ],
+      "proposed_canonical": "最终共同通路",
+      "basis": "神经解剖学固定术语"
+    },
+    {
+      "en": "hypertropia / strabismus",
+      "variants": [
+        "斜视",
+        "上斜视",
+        "高斜视"
+      ],
+      "proposed_canonical": "上斜视",
+      "basis": "图 35-4 描述的是垂直偏斜（hypertropia），与一般 strabismus“斜视”不同"
+    },
+    {
+      "en": "saccade",
+      "variants": [
+        "眼跳",
+        "扫视"
+      ],
+      "proposed_canonical": "眼跳",
+      "basis": "glossary_hits 6317 与本章 189 处均作“眼跳”；preface 3188 的“辨距不足的扫视”为内部冲突"
+    },
+    {
+      "en": "smooth pursuit",
+      "variants": [
+        "平滑跟踪",
+        "平滑追踪"
+      ],
+      "proposed_canonical": "平滑跟踪",
+      "basis": "本章 46 处均作“平滑跟踪”，无“追踪”"
+    }
+  ],
+  "notes": "本章 abducens 系列术语误译严重（外旋神经/核/神经元，18 行），已按 preface 全部改为展神经。受 patch 上限限制，LIP（侧顶叶→外侧顶内区，8 行）、外展/内收→外转/内转（11 行）、桥脑→脑桥（5 行）、阶跃/爆发/中导联系列、视网膜映射等仅在 conflicts 中给出规范，未列入 patches，建议后续批次统一处理。"
+}

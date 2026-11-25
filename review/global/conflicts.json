@@ -3592,5 +3592,815 @@
     "basis": "本章第271行“神经系统的脊髓上区域”；第828行“脊髓通路”"
    }
   ]
+ },
+ {
+  "unit_id": "ch34_all",
+  "line_start": 111,
+  "candidates": [
+   {
+    "original": "肌肉骨骼植物",
+    "replacement": "肌肉骨骼系统",
+    "agent": "grammar",
+    "basis": "Control-theory terminology"
+   },
+   {
+    "original": "（肌肉骨骼植物）",
+    "replacement": "（肌肉骨骼被控对象）",
+    "agent": "terms",
+    "basis": "Control-theory terminology"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch34_all",
+  "line_start": 206,
+  "candidates": [
+   {
+    "original": "颈部增大水平",
+    "replacement": "颈膨大水平",
+    "agent": "grammar",
+    "basis": "Internal consistency"
+   },
+   {
+    "original": "颈部增大水平的脊髓横截面",
+    "replacement": "颈膨大水平的脊髓横截面",
+    "agent": "terms",
+    "basis": "Spinal cord anatomy"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch34_all",
+  "line_start": 445,
+  "candidates": [
+   {
+    "original": "几行证据表明",
+    "replacement": "几项证据表明",
+    "agent": "grammar",
+    "basis": "Chinese collocation"
+   },
+   {
+    "original": "几行证据",
+    "replacement": "几条证据",
+    "agent": "terms",
+    "basis": "Idiomatic rendering"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch34_all",
+  "line_start": 566,
+  "candidates": [
+   {
+    "original": "这些延髓\\textit{扣带运动区}",
+    "replacement": "这些嘴侧\\textit{扣带运动区}",
+    "agent": "grammar",
+    "basis": "Neuroanatomy"
+   },
+   {
+    "original": "这表明这些延髓\\textit{扣带运动区}神经元",
+    "replacement": "这表明这些嘴侧\\textit{扣带运动区}神经元",
+    "agent": "terms",
+    "basis": "Rostrocaudal terminology"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch34_all",
+  "line_start": 891,
+  "candidates": [
+   {
+    "original": "控制脊柱活动",
+    "replacement": "控制脊髓活动",
+    "agent": "grammar",
+    "basis": "Neuroanatomy"
+   },
+   {
+    "original": "控制脊柱活动的运动命令",
+    "replacement": "控制脊髓活动的运动命令",
+    "agent": "terms",
+    "basis": "Spinal cord anatomy"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch34_all",
+  "line_start": 954,
+  "candidates": [
+   {
+    "original": "几个脊柱节段",
+    "replacement": "几个脊髓节段",
+    "agent": "grammar",
+    "basis": "Neuroanatomy"
+   },
+   {
+    "original": "分布在几个脊柱节段上",
+    "replacement": "分布在几个脊髓节段上",
+    "agent": "terms",
+    "basis": "Spinal cord anatomy"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch34_all",
+  "line_start": 978,
+  "candidates": [
+   {
+    "original": "猫\\textit{初级视觉皮层}",
+    "replacement": "猫\\textit{初级运动皮层}",
+    "agent": "grammar",
+    "basis": "Context"
+   },
+   {
+    "original": "猫\\textit{初级视觉皮层}中的锥体束神经元",
+    "replacement": "猫\\textit{初级运动皮层}中的锥体束神经元",
+    "agent": "terms",
+    "basis": "Corticospinal anatomy; cf. line 941"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch34_all",
+  "line_start": 1022,
+  "candidates": [
+   {
+    "original": "特定的肌肉力量（运动学）",
+    "replacement": "特定的肌肉力量（动力学）",
+    "agent": "grammar",
+    "basis": "Motor-control terminology"
+   },
+   {
+    "original": "（运动学）将引起",
+    "replacement": "（动力学）将引起",
+    "agent": "terms",
+    "basis": "Kinematics/kinetics distinction"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch34_all",
+  "line_start": 1067,
+  "candidates": [
+   {
+    "original": "皮层激素神经元细胞",
+    "replacement": "皮层运动神经元细胞",
+    "agent": "grammar",
+    "basis": "Context"
+   },
+   {
+    "original": "几种不同皮层激素神经元细胞",
+    "replacement": "几种不同皮层运动神经元细胞",
+    "agent": "terms",
+    "basis": "Corticomotoneuronal cells (glossary CM)"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch34_all",
+  "line_start": 1072,
+  "candidates": [
+   {
+    "original": "等轴测力",
+    "replacement": "等长力",
+    "agent": "grammar",
+    "basis": "Internal consistency"
+   },
+   {
+    "original": "产生等轴测力的方向",
+    "replacement": "产生等长力的方向",
+    "agent": "terms",
+    "basis": "Isometric contraction terminology"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch34_all",
+  "line_start": 1155,
+  "candidates": [
+   {
+    "original": "平均流量率",
+    "replacement": "平均放电率",
+    "agent": "grammar",
+    "basis": "Neuroscience terminology"
+   },
+   {
+    "original": "平均流量率的函数",
+    "replacement": "平均激活率的函数",
+    "agent": "terms",
+    "basis": "CHANGELOG decision; glossary firing rate = 激活率"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch34_all",
+  "line_start": 1252,
+  "candidates": [
+   {
+    "original": "不会脱落太多 洞察底层的神经计算",
+    "replacement": "不会透露太多关于底层神经计算的洞见",
+    "agent": "grammar",
+    "basis": "Context"
+   },
+   {
+    "original": "非代表性运动控制模型",
+    "replacement": "非表征性运动控制模型",
+    "agent": "terms",
+    "basis": "Representational model terminology"
+   },
+   {
+    "original": "但不会脱落太多 洞察底层的神经计算",
+    "replacement": "但不会提供太多关于底层神经计算的洞见",
+    "agent": "terms",
+    "basis": "Idiomatic rendering"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch35_all",
+  "line_start": 207,
+  "candidates": [
+   {
+    "original": "由于眼睛是被诱拐的，完整的上斜肌的主要作用是内翻而不是凹陷",
+    "replacement": "由于眼睛处于外展位，完整的上斜肌的主要作用是内旋而不是下转",
+    "agent": "grammar",
+    "basis": "abduct = 外展；intorsion = 内旋；depression = 下转"
+   },
+   {
+    "original": "由于眼睛是被诱拐的，完整的上斜肌的主要作用是内翻而不是凹陷。",
+    "replacement": "由于眼睛外转，完整的上斜肌的主要作用是内旋而不是下转。",
+    "agent": "terms",
+    "basis": "preface.tex 110（外转）、2273（extorsion/intorsion→外旋/内旋）；原文 intorsion rather than depression"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch35_all",
+  "line_start": 226,
+  "candidates": [
+   {
+    "original": "左滑车神经麻痹的疗效。",
+    "replacement": "左滑车神经麻痹的表现。",
+    "agent": "grammar",
+    "basis": "图注内容描述麻痹造成的偏斜与代偿，非治疗效果"
+   },
+   {
+    "original": "左滑车神经麻痹的疗效",
+    "replacement": "左滑车神经麻痹的效应",
+    "agent": "terms",
+    "basis": "英文图题 Effects of left trochlear nerve palsy"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch35_all",
+  "line_start": 250,
+  "candidates": [
+   {
+    "original": "的最终共同目标",
+    "replacement": "的最终共同通路",
+    "agent": "grammar",
+    "basis": "final common path = 最终共同通路"
+   },
+   {
+    "original": "最终共同目标",
+    "replacement": "最终共同通路",
+    "agent": "terms",
+    "basis": "神经解剖学通行译法；final common pathway"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch35_all",
+  "line_start": 772,
+  "candidates": [
+   {
+    "original": "回到轨道中心",
+    "replacement": "回到眼眶中心",
+    "agent": "grammar",
+    "basis": "orbit = 眼眶；本章他处均作“眼眶”"
+   },
+   {
+    "original": "旋转回到轨道中心",
+    "replacement": "旋转回到眼眶中心",
+    "agent": "terms",
+    "basis": "orbit→眼眶（preface 6940 Superior orbital fissure 眶上裂）；本章内部一致用法"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch35_all",
+  "line_start": 884,
+  "candidates": [
+   {
+    "original": "这个过程称为适应。",
+    "replacement": "这个过程称为调节。",
+    "agent": "grammar",
+    "basis": "accommodation = 调节；line 885“调节能力下降”"
+   },
+   {
+    "original": "这个过程称为适应",
+    "replacement": "这个过程称为调节",
+    "agent": "terms",
+    "basis": "preface.tex 140：accommodation→眼调节"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch35_all",
+  "line_start": 889,
+  "candidates": [
+   {
+    "original": "住宿和聚散度",
+    "replacement": "调节和聚散度",
+    "agent": "grammar",
+    "basis": "accommodation = 调节"
+   },
+   {
+    "original": "住宿和聚散度是相关的",
+    "replacement": "调节和聚散度是相关的",
+    "agent": "terms",
+    "basis": "preface.tex 140；下文第 890 行即用“调节”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch35_all",
+  "line_start": 917,
+  "candidates": [
+   {
+    "original": "滑车核包含上斜神经元，动眼神经核包含内侧、上、下直肌和下斜肌的运动神经元。",
+    "replacement": "滑车核包含上斜肌运动神经元，动眼神经核包含内直肌、上直肌、下直肌和下斜肌的运动神经元。",
+    "agent": "grammar",
+    "basis": "superior oblique motor neurons；medial/superior/inferior rectus"
+   },
+   {
+    "original": "滑车核包含上斜神经元",
+    "replacement": "滑车神经核包含上斜神经元",
+    "agent": "terms",
+    "basis": "preface.tex 7410：trochlear nucleus→滑车神经核"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch36_all",
+  "line_start": 422,
+  "candidates": [
+   {
+    "original": "姿势不稳定的标志",
+    "replacement": "姿态不稳定的标志",
+    "agent": "grammar",
+    "basis": "本章标题与正文均作“姿态”"
+   },
+   {
+    "original": "姿势不稳定",
+    "replacement": "姿态不稳定",
+    "agent": "terms",
+    "basis": "章内统一用“姿态”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch36_all",
+  "line_start": 423,
+  "candidates": [
+   {
+    "original": "正常的自动和预判性姿态调整",
+    "replacement": "正常的自动和预期姿态调整",
+    "agent": "grammar",
+    "basis": "第 148、354 行“预期姿态调整”"
+   },
+   {
+    "original": "预判性姿态调整",
+    "replacement": "预期姿态调整",
+    "agent": "terms",
+    "basis": "章内 14 处“预期姿态调整”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch36_all",
+  "line_start": 467,
+  "candidates": [
+   {
+    "original": "（体重力感受）",
+    "replacement": "（重力感受）",
+    "agent": "grammar",
+    "basis": "原词 graviception"
+   },
+   {
+    "original": "体重力感受",
+    "replacement": "重力感受",
+    "agent": "terms",
+    "basis": "上下文“对重力……敏感”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch36_all",
+  "line_start": 830,
+  "candidates": [
+   {
+    "original": "左旋多巴替代品极大地提高了患者的能力",
+    "replacement": "左旋多巴替代疗法极大地提高了患者的能力",
+    "agent": "grammar",
+    "basis": "第 811 行“左旋多巴替代疗法”"
+   },
+   {
+    "original": "左旋多巴替代品极大地提高了",
+    "replacement": "左旋多巴替代疗法极大地提高了",
+    "agent": "terms",
+    "basis": "本章第811行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch37_all",
+  "line_start": 686,
+  "candidates": [
+   {
+    "original": "但它的适应性在实验动物中确实并且可以被称为絮状复合体的前庭小脑外侧部分的损伤所阻断。",
+    "replacement": "但它的适应性在实验动物中确实存在，并且可以被絮状复合体的前庭小脑外侧部分的损伤所阻断。",
+    "agent": "grammar",
+    "basis": "原文 but its adaptation can be blocked by lesions of …"
+   },
+   {
+    "original": "被称为絮状复合体的",
+    "replacement": "被称为绒球复合体的",
+    "agent": "terms",
+    "basis": "术语表 cerebellar flocculus→小脑绒球（preface.tex:1111）；本章 139、214、231 行“绒球小结叶”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch38_all",
+  "line_start": 58,
+  "candidates": [
+   {
+    "original": "5\\textit{-羟色氨}",
+    "replacement": "5\\textit{-羟色胺}",
+    "agent": "grammar",
+    "basis": "药理学/神经化学通用译名"
+   },
+   {
+    "original": "羟色氨",
+    "replacement": "羟色胺",
+    "agent": "terms",
+    "basis": "English excerpt line 175 gives midbrain raphe (serotonin); standard pharmacology term 5-羟色胺"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch38_all",
+  "line_start": 107,
+  "candidates": [
+   {
+    "original": "具有高水平的血管紧张性活动",
+    "replacement": "具有高水平的紧张性活动",
+    "agent": "grammar",
+    "basis": "原句对应 tonic activity；同章第431行亦误作“血管紧张性活动”"
+   },
+   {
+    "original": "血管紧张性活动",
+    "replacement": "强直性活动",
+    "agent": "terms",
+    "basis": "Glossary hit itself is erroneous; lines 303/675/801 use 强直"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch38_all",
+  "line_start": 140,
+  "candidates": [
+   {
+    "original": "（\\textit{内侧苍白球核}和\\textit{黑质致密部}）",
+    "replacement": "（\\textit{内侧苍白球}和\\textit{黑质网状部}）",
+    "agent": "grammar",
+    "basis": "本章第102–114行对输出核的定义"
+   },
+   {
+    "original": "之间的平衡来确定的",
+    "replacement": "之间的平衡决定的",
+    "agent": "grammar",
+    "basis": "style_rules.md 第5类（句式杂糅）"
+   },
+   {
+    "original": "内侧苍白球核",
+    "replacement": "内侧苍白球",
+    "agent": "terms",
+    "basis": "Chapter-internal usage 内侧苍白球 (lines 104, 149, 783)"
+   },
+   {
+    "original": "黑质致密部",
+    "replacement": "黑质网状部",
+    "agent": "terms",
+    "basis": "English excerpt lines 144-145: main output nuclei are SNr and internal globus pallidus"
+   },
+   {
+    "original": "的直接路径与通过\\textit{外侧苍白球}和\\textit{丘脑底核}的中继从纹状体到输出核的间接路径",
+    "replacement": "的直接通路与通过\\textit{外侧苍白球}和\\textit{丘脑底核}的中继从纹状体到输出核的间接通路",
+    "agent": "terms",
+    "basis": "Chapter headings and lines 147-150, 794 use 直接通路/间接通路"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch38_all",
+  "line_start": 141,
+  "candidates": [
+   {
+    "original": "来自\\textit{黑质网状部}的传入多巴胺能信号",
+    "replacement": "来自\\textit{黑质致密部}的传入多巴胺能信号",
+    "agent": "grammar",
+    "basis": "本章第84–85行：黑质致密部含多巴胺能神经元"
+   },
+   {
+    "original": "黑质网状部",
+    "replacement": "黑质致密部",
+    "agent": "terms",
+    "basis": "English excerpt lines 174-175: dopaminergic input from substantia nigra pars compacta"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch38_all",
+  "line_start": 183,
+  "candidates": [
+   {
+    "original": "到中脑腹侧\\textit{黑质网状部}和\\textit{腹侧被盖区}多巴胺神经元",
+    "replacement": "到中脑腹侧\\textit{黑质致密部}和\\textit{腹侧被盖区}多巴胺神经元",
+    "agent": "grammar",
+    "basis": "第84–85、141行"
+   },
+   {
+    "original": "黑质网状部",
+    "replacement": "黑质致密部",
+    "agent": "terms",
+    "basis": "Physiology of SNc/VTA dopamine cells; chapter line 84"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch38_all",
+  "line_start": 276,
+  "candidates": [
+   {
+    "original": "5\\textit{-羟色氨}能输入",
+    "replacement": "5\\textit{-羟色胺}能输入",
+    "agent": "grammar",
+    "basis": "神经化学规范译名"
+   },
+   {
+    "original": "羟色氨",
+    "replacement": "羟色胺",
+    "agent": "terms",
+    "basis": "Standard term 5-羟色胺"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch38_all",
+  "line_start": 283,
+  "candidates": [
+   {
+    "original": "5\\textit{-羟色氨}能和胆碱能",
+    "replacement": "5\\textit{-羟色胺}能和胆碱能",
+    "agent": "grammar",
+    "basis": "神经化学规范译名"
+   },
+   {
+    "original": "羟色氨",
+    "replacement": "羟色胺",
+    "agent": "terms",
+    "basis": "Standard term 5-羟色胺"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch38_all",
+  "line_start": 295,
+  "candidates": [
+   {
+    "original": "5\\textit{-羟色氨}能输入",
+    "replacement": "5\\textit{-羟色胺}能输入",
+    "agent": "grammar",
+    "basis": "神经化学规范译名"
+   },
+   {
+    "original": "羟色氨",
+    "replacement": "羟色胺",
+    "agent": "terms",
+    "basis": "Standard term 5-羟色胺"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch38_all",
+  "line_start": 342,
+  "candidates": [
+   {
+    "original": "这种高度的形态学和神经化学保护",
+    "replacement": "这种高度的形态学和神经化学保守",
+    "agent": "grammar",
+    "basis": "第382、804行均作“保守/保守性”"
+   },
+   {
+    "original": "形态学和神经化学保护",
+    "replacement": "形态学和神经化学保守性",
+    "agent": "terms",
+    "basis": "Context of evolutionary conservation (lines 334-345)"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch38_all",
+  "line_start": 344,
+  "candidates": [
+   {
+    "original": "考虑到，在特定神经网络中",
+    "replacement": "考虑到在特定神经网络中",
+    "agent": "grammar",
+    "basis": "标点规范"
+   },
+   {
+    "original": "基底神经节结构的保护对其整体功能",
+    "replacement": "基底神经节结构的保守对其整体功能",
+    "agent": "grammar",
+    "basis": "本章“高度保守”用法"
+   },
+   {
+    "original": "基底神经节结构的保护",
+    "replacement": "基底神经节结构的保守性",
+    "agent": "terms",
+    "basis": "Consistent with g020"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch38_all",
+  "line_start": 431,
+  "candidates": [
+   {
+    "original": "有一个单独的，通常更大的群体",
+    "replacement": "有一个单独的、通常更大的群体",
+    "agent": "grammar",
+    "basis": "标点规范"
+   },
+   {
+    "original": "\\textit{血管紧张性活动}",
+    "replacement": "\\textit{紧张性活动}",
+    "agent": "grammar",
+    "basis": "第107行同类错误"
+   },
+   {
+    "original": "血管紧张性活动",
+    "replacement": "强直性活动",
+    "agent": "terms",
+    "basis": "Glossary hit is erroneous; chapter uses 强直"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch38_all",
+  "line_start": 699,
+  "candidates": [
+   {
+    "original": "投射到外苍侧白球（间接通路）的神经元",
+    "replacement": "投射到外侧苍白球（间接通路）的神经元",
+    "agent": "grammar",
+    "basis": "本章第39、40、118行"
+   },
+   {
+    "original": "外苍侧白球",
+    "replacement": "外侧苍白球",
+    "agent": "terms",
+    "basis": "Chapter uses 外侧苍白球 at lines 40, 81, 106, 121"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch38_all",
+  "line_start": 701,
+  "candidates": [
+   {
+    "original": "亨廷顿舞蹈症的症状",
+    "replacement": "亨廷顿病的症状",
+    "agent": "grammar",
+    "basis": "第625、690、692行"
+   },
+   {
+    "original": "亨廷顿舞蹈症",
+    "replacement": "亨廷顿病",
+    "agent": "terms",
+    "basis": "Glossary entry Huntington / 亨廷顿病; lines 3, 625, 692"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch39_all",
+  "line_start": 85,
+  "candidates": [
+   {
+    "original": "运动脑机接口和通讯脑机接口",
+    "replacement": "运动脑机接口和交流脑机接口",
+    "agent": "grammar",
+    "basis": "本章术语用法统一"
+   },
+   {
+    "original": "通讯脑机接口",
+    "replacement": "交流脑机接口",
+    "agent": "terms",
+    "basis": "本章第47、57、94、211、319行均作“交流脑机接口”；pdf 第41、58行 communication BMIs"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch39_all",
+  "line_start": 336,
+  "candidates": [
+   {
+    "original": "在总体活动空间中产生一个点",
+    "replacement": "在群体活动空间中产生一个点",
+    "agent": "grammar",
+    "basis": "本章术语前后一致"
+   },
+   {
+    "original": "总体活动空间",
+    "replacement": "群体活动空间",
+    "agent": "terms",
+    "basis": "第335、337、338、339、349、352行“群体活动空间”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch39_all",
+  "line_start": 353,
+  "candidates": [
+   {
+    "original": "B. 持续使用相位。",
+    "replacement": "B. 持续使用阶段。",
+    "agent": "grammar",
+    "basis": "phase 的语境义；本章前后用词"
+   },
+   {
+    "original": "持续使用相位",
+    "replacement": "持续使用阶段",
+    "agent": "terms",
+    "basis": "第325、328、362行“持续使用阶段”；第347行“校准阶段”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch39_all",
+  "line_start": 380,
+  "candidates": [
+   {
+    "original": "各种连续解码算法的不同之处在于它们如何确定推送向量。",
+    "replacement": "各种连续解码算法的不同之处在于它们如何确定推动向量。",
+    "agent": "grammar",
+    "basis": "本章术语前后一致"
+   },
+   {
+    "original": "推送向量",
+    "replacement": "推动向量",
+    "agent": "terms",
+    "basis": "第378、379、381、385、393、396、400–402、408、409、417行“推动向量”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch39_all",
+  "line_start": 423,
+  "candidates": [
+   {
+    "original": "和\\textit{沟通脑机接口}性能和能力的提高",
+    "replacement": "和\\textit{交流脑机接口}性能和能力的提高",
+    "agent": "grammar",
+    "basis": "本章术语前后一致"
+   },
+   {
+    "original": "沟通脑机接口",
+    "replacement": "交流脑机接口",
+    "agent": "terms",
+    "basis": "第47、57、94、211、319行“交流脑机接口”；pdf 第56–58行 Communication BMIs"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch39_all",
+  "line_start": 441,
+  "candidates": [
+   {
+    "original": "发生的峰值数量用于预测",
+    "replacement": "发生的脉冲数量用于预测",
+    "agent": "grammar",
+    "basis": "本章术语 spike 的译法"
+   },
+   {
+    "original": "峰值数量",
+    "replacement": "脉冲数量",
+    "agent": "terms",
+    "basis": "第442、449、451行“脉冲计数”；全章“脉冲”"
+   }
+  ]
  }
 ]
