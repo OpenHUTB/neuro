@@ -6484,5 +6484,665 @@
     "basis": "本章核心术语 perceptual decision=感知决策"
    }
   ]
+ },
+ {
+  "unit_id": "ch59_all",
+  "line_start": 3,
+  "candidates": [
+   {
+    "original": "但术语认知的确切含义",
+    "replacement": "但术语“认知”的确切含义",
+    "agent": "grammar",
+    "basis": "style_rules.md 二（体例统一）；上下文引号用法"
+   },
+   {
+    "original": "术语认知的确切含义",
+    "replacement": "术语“认知”的确切含义",
+    "agent": "terms",
+    "basis": "style_rules.md 二；本章第 5、11 行体例"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch59_all",
+  "line_start": 145,
+  "candidates": [
+   {
+    "original": "模棱两可的数字。",
+    "replacement": "模棱两可的图形。",
+    "agent": "grammar",
+    "basis": "图注内容与插图对照"
+   },
+   {
+    "original": "模棱两可的数字",
+    "replacement": "模棱两可的图形",
+    "agent": "terms",
+    "basis": "pdf 摘录标题 Ambiguous figures；第 137 行“模棱两可的图”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch59_all",
+  "line_start": 324,
+  "candidates": [
+   {
+    "original": "有意的束缚就会减少",
+    "replacement": "有意绑定就会减少",
+    "agent": "grammar",
+    "basis": "章内用词（第309、323行）"
+   },
+   {
+    "original": "那么有意的束缚就会减少",
+    "replacement": "那么意向绑定就会减少",
+    "agent": "terms",
+    "basis": "本章第 308、323 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch59_all",
+  "line_start": 392,
+  "candidates": [
+   {
+    "original": "一项广泛使用的协议测试了",
+    "replacement": "一项广泛使用的实验程序测试了",
+    "agent": "grammar",
+    "basis": "术语译法（实验范式）"
+   },
+   {
+    "original": "一项广泛使用的协议",
+    "replacement": "一项广泛使用的实验方案",
+    "agent": "terms",
+    "basis": "上下文为单词列表回忆实验"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch59_all",
+  "line_start": 516,
+  "candidates": [
+   {
+    "original": "面部识别区域",
+    "replacement": "面孔识别区",
+    "agent": "grammar",
+    "basis": "章内用词（第178、527行）"
+   },
+   {
+    "original": "梭状回（“面部识别区域”）",
+    "replacement": "梭状回面孔区",
+    "agent": "terms",
+    "basis": "术语表 FFA；CHANGELOG 面部斑块→面部识别块"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch59_all",
+  "line_start": 609,
+  "candidates": [
+   {
+    "original": "许多人会感到有一个虚拟的假肢",
+    "replacement": "许多人会感到有一条幻肢",
+    "agent": "grammar",
+    "basis": "术语译法（幻肢）"
+   },
+   {
+    "original": "有一个虚拟的假肢",
+    "replacement": "有一只幻肢",
+    "agent": "terms",
+    "basis": "本章第 363、365 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch60_all",
+  "line_start": 194,
+  "candidates": [
+   {
+    "original": "多基因风险评分只能解释精神分裂患者群体中的部分差异",
+    "replacement": "多基因风险评分只能解释精神分裂症患者群体中的部分差异",
+    "agent": "grammar",
+    "basis": "病名规范"
+   },
+   {
+    "original": "精神分裂患者群体",
+    "replacement": "精神分裂症患者群体",
+    "agent": "terms",
+    "basis": "chap0/preface.tex:6448 schizophrenia && 精神分裂症；本章第 193 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch60_all",
+  "line_start": 199,
+  "candidates": [
+   {
+    "original": "但一小部分病例受到渗透突变的高度影响",
+    "replacement": "但一小部分病例受到高外显率突变的高度影响",
+    "agent": "grammar",
+    "basis": "本章 217 行同一术语译法"
+   },
+   {
+    "original": "受到渗透突变的高度影响",
+    "replacement": "受到外显率突变的高度影响",
+    "agent": "terms",
+    "basis": "本章第 207、217 行“外显率/高外显率突变”；英文原文 penetrant mutations"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch60_all",
+  "line_start": 317,
+  "candidates": [
+   {
+    "original": "用高尔基体法染色的人脑大脑皮层锥体神经元",
+    "replacement": "用高尔基染色法染色的人脑大脑皮层锥体神经元",
+    "agent": "grammar",
+    "basis": "组织学方法通行译名"
+   },
+   {
+    "original": "用高尔基体法染色的人脑",
+    "replacement": "用高尔基染色法处理的人脑",
+    "agent": "terms",
+    "basis": "英文原文 Golgi method；组织学通行译法“高尔基染色法”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch60_all",
+  "line_start": 379,
+  "candidates": [
+   {
+    "original": "其中有几个编码离子通路。",
+    "replacement": "其中有几个编码离子通道。",
+    "agent": "grammar",
+    "basis": "电生理学通行术语"
+   },
+   {
+    "original": "编码离子通路",
+    "replacement": "编码离子通道",
+    "agent": "terms",
+    "basis": "英文原文 ion channels；本章第 389 行“信号通路”用法"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch61_all",
+  "line_start": 243,
+  "candidates": [
+   {
+    "original": "躁狂发作的症状",
+    "replacement": "惊恐发作的症状",
+    "agent": "grammar",
+    "basis": "表内症状条目与上下文；style_rules 一.8"
+   },
+   {
+    "original": "躁狂发作的症状~\\cite{vahia2013diagnostic} \\label{tab:61_3}",
+    "replacement": "惊恐发作的症状~\\cite{vahia2013diagnostic} \\label{tab:61_3}",
+    "agent": "terms",
+    "basis": "同表正文第 246–259 行；第 239 行“（表~\\ref{tab:61_3}）”前文为惊恐发作"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch61_all",
+  "line_start": 305,
+  "candidates": [
+   {
+    "original": "其中遗传性由遗传变异解释表现型变异的百分比来表示",
+    "replacement": "其中遗传性以遗传变异所解释的表型变异百分比来表示",
+    "agent": "grammar",
+    "basis": "定语完整性；style_rules 一.2"
+   },
+   {
+    "original": "这些疾病具有显著的遗传性，其中遗传性由遗传变异解释表现型变异的百分比来表示",
+    "replacement": "这些疾病具有显著的遗传度，其中遗传度由遗传变异解释表型变异的百分比来表示",
+    "agent": "terms",
+    "basis": "遗传学术语规范；同句定义“由遗传变异解释表型变异的百分比”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch61_all",
+  "line_start": 313,
+  "candidates": [
+   {
+    "original": "种群风险",
+    "replacement": "群体风险",
+    "agent": "grammar",
+    "basis": "style_rules 三（CHANGELOG）"
+   },
+   {
+    "original": "这意味着种群风险似乎涉及",
+    "replacement": "这意味着群体风险似乎涉及",
+    "agent": "terms",
+    "basis": "style_rules 三 CHANGELOG（neuro 2.2.2）"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch61_all",
+  "line_start": 509,
+  "candidates": [
+   {
+    "original": "观察到的容量减少",
+    "replacement": "观察到的体积减少",
+    "agent": "grammar",
+    "basis": "本章术语一致性"
+   },
+   {
+    "original": "观察到的容量减少与抑郁发作的持续时间相关",
+    "replacement": "观察到的体积减少与抑郁发作的持续时间相关",
+    "agent": "terms",
+    "basis": "章内 506、507、510、518 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch61_all",
+  "line_start": 649,
+  "candidates": [
+   {
+    "original": "通过阻断囊泡单胺转运蛋白\\textit{囊泡单胺转运蛋白}干扰",
+    "replacement": "通过阻断\\textit{囊泡单胺转运蛋白}干扰",
+    "agent": "grammar",
+    "basis": "语义重复；style_rules 一.5"
+   },
+   {
+    "original": "通过阻断囊泡单胺转运蛋白\\textit{囊泡单胺转运蛋白}干扰\\textit{去甲肾上腺素}、多巴胺和5\\textit{-羟色氨}向突触囊泡的转运",
+    "replacement": "通过阻断囊泡单胺转运蛋白干扰\\textit{去甲肾上腺素}、多巴胺和5-羟色胺向突触囊泡的转运",
+    "agent": "terms",
+    "basis": "第 621 行同一转运蛋白的表述；t016"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch62_all",
+  "line_start": 253,
+  "candidates": [
+   {
+    "original": "单卵兄弟姐妹",
+    "replacement": "同卵双胞胎",
+    "agent": "grammar",
+    "basis": "本章术语前后一致"
+   },
+   {
+    "original": "单卵兄弟姐妹共享他们所有的",
+    "replacement": "同卵兄弟姐妹共享他们所有的",
+    "agent": "terms",
+    "basis": "本章 244/247/252 行“同卵双胞胎”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch62_all",
+  "line_start": 308,
+  "candidates": [
+   {
+    "original": "\\textit{代谢5型谷氨酸受体}",
+    "replacement": "\\textit{代谢型谷氨酸受体5}",
+    "agent": "grammar",
+    "basis": "mGluR5 通行译名"
+   },
+   {
+    "original": "所必需的长期抑郁症",
+    "replacement": "所必需的长时程抑制",
+    "agent": "terms",
+    "basis": "上下文讲 mGluR5 激活与局部蛋白合成、LTD"
+   },
+   {
+    "original": "\\textit{代谢5型谷氨酸受体}的拮抗剂",
+    "replacement": "\\textit{代谢型谷氨酸受体5}的拮抗剂",
+    "agent": "terms",
+    "basis": "术语表 mGluR5 条目；药理学通行译名"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch62_all",
+  "line_start": 375,
+  "candidates": [
+   {
+    "original": "（在 MEC2 复制和",
+    "replacement": "（在 MECP2 重复和",
+    "agent": "grammar",
+    "basis": "基因命名 MECP2；MECP2 duplication syndrome"
+   },
+   {
+    "original": "在 MEC2 复制和",
+    "replacement": "在 MECP2 重复和",
+    "agent": "terms",
+    "basis": "术语表 MECP2；342 行“重复综合症”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch62_all",
+  "line_start": 391,
+  "candidates": [
+   {
+    "original": "谷氨酰胺能突触",
+    "replacement": "谷氨酸能突触",
+    "agent": "grammar",
+    "basis": "神经递质术语"
+   },
+   {
+    "original": "在谷氨酰胺能突触的突触后密度",
+    "replacement": "在谷氨酸能突触的突触后密度",
+    "agent": "terms",
+    "basis": "本章 653 行“谷氨酸能神经元”；glutamate/glutamine 区分"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch57_all",
+  "line_start": 32,
+  "candidates": [
+   {
+    "original": "大脑和大脑之间关系的本质究竟是什么？",
+    "replacement": "大脑与心智之间关系的本质究竟是什么？",
+    "agent": "grammar",
+    "basis": "上下文语义"
+   },
+   {
+    "original": "大脑和大脑之间关系",
+    "replacement": "大脑和心智之间关系",
+    "agent": "terms",
+    "basis": "上下文（brain and mind）；第 42 行同义表述"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch57_all",
+  "line_start": 76,
+  "candidates": [
+   {
+    "original": "查尔斯$\\cdot$查尔斯·谢灵顿",
+    "replacement": "查尔斯$\\cdot$斯科特·谢灵顿",
+    "agent": "grammar",
+    "basis": "人名事实"
+   },
+   {
+    "original": "\\textit{查尔斯$\\cdot$查尔斯·谢灵顿}",
+    "replacement": "\\textit{查尔斯$\\cdot$谢灵顿}",
+    "agent": "terms",
+    "basis": "原文 Charles Sherrington（PDF 摘录第 6 行）"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch57_all",
+  "line_start": 445,
+  "candidates": [
+   {
+    "original": "称为触觉传递",
+    "replacement": "称为旁突触传递",
+    "agent": "grammar",
+    "basis": "神经生理学术语"
+   },
+   {
+    "original": "触觉传递",
+    "replacement": "旁触传递",
+    "agent": "terms",
+    "basis": "ephaptic transmission 通行译名“旁触传递/电紧张传递”；同句“串扰”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch57_all",
+  "line_start": 786,
+  "candidates": [
+   {
+    "original": "肌养蛋白定位于",
+    "replacement": "抗肌萎缩蛋白定位于",
+    "agent": "grammar",
+    "basis": "本章术语一致性"
+   },
+   {
+    "original": "肌养蛋白",
+    "replacement": "抗肌萎缩蛋白",
+    "agent": "terms",
+    "basis": "第 777、783、787 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch58_all",
+  "line_start": 304,
+  "candidates": [
+   {
+    "original": "阵发性去极化转移之后",
+    "replacement": "阵发性去极化偏移之后",
+    "agent": "grammar",
+    "basis": "本章术语一致性"
+   },
+   {
+    "original": "阵发性去极化转移",
+    "replacement": "阵发性去极化偏移",
+    "agent": "terms",
+    "basis": "本章 303/314/315 行“阵发性去极化偏移”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch58_all",
+  "line_start": 369,
+  "candidates": [
+   {
+    "original": "原灶神经元的后超极化",
+    "replacement": "原发灶神经元的后超极化",
+    "agent": "grammar",
+    "basis": "style_rules 一类错别字"
+   },
+   {
+    "original": "克服了抑制性环绕，原灶神经元的后超极化",
+    "replacement": "克服了环绕抑制，原病灶神经元的后超极化",
+    "agent": "terms",
+    "basis": "本章 342/314 行“环绕抑制”，全章“病灶”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch58_all",
+  "line_start": 624,
+  "candidates": [
+   {
+    "original": "她形成了一种由恐惧感组成的气场",
+    "replacement": "她形成了一种由恐惧感组成的先兆",
+    "agent": "grammar",
+    "basis": "本章第99–102行"
+   },
+   {
+    "original": "由恐惧感组成的气场",
+    "replacement": "由恐惧感组成的先兆",
+    "agent": "terms",
+    "basis": "本章 99/101/102 行“先兆”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch58_all",
+  "line_start": 744,
+  "candidates": [
+   {
+    "original": "或兴奋性中毒",
+    "replacement": "或兴奋性毒性",
+    "agent": "grammar",
+    "basis": "本章术语一致性"
+   },
+   {
+    "original": "脑损伤或兴奋性中毒",
+    "replacement": "脑损伤或兴奋性毒性",
+    "agent": "terms",
+    "basis": "本章 731/733 行；英文 PDF 第 58 行 Excitotoxicity"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch58_all",
+  "line_start": 858,
+  "candidates": [
+   {
+    "original": "早期的侮辱会引发",
+    "replacement": "最初的损伤会引发",
+    "agent": "grammar",
+    "basis": "医学语境通行译法"
+   },
+   {
+    "original": "即早期的侮辱会引发",
+    "replacement": "即早期损伤会引发",
+    "agent": "terms",
+    "basis": "上下文讨论皮层损伤后癫痫发生；style_rules 术语翻译错误"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch58_all",
+  "line_start": 892,
+  "candidates": [
+   {
+    "original": "许多直接早期基因编码",
+    "replacement": "许多即刻早期基因编码",
+    "agent": "grammar",
+    "basis": "分子生物学通行译法"
+   },
+   {
+    "original": "由于许多直接早期基因编码",
+    "replacement": "由于许多即刻早期基因编码",
+    "agent": "terms",
+    "basis": "同上"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch63_all",
+  "line_start": 64,
+  "candidates": [
+   {
+    "original": "都保存得很好的348-kDa蛋白",
+    "replacement": "都高度保守的 348 kDa 蛋白",
+    "agent": "grammar",
+    "basis": "分子进化通行译法"
+   },
+   {
+    "original": "功能增加",
+    "replacement": "功能增强",
+    "agent": "grammar",
+    "basis": "汉语动宾搭配"
+   },
+   {
+    "original": "导致亨廷顿蛋白的功能增加",
+    "replacement": "导致亨廷顿蛋白的功能获得",
+    "agent": "terms",
+    "basis": "英文原文 causes a gain of function；本章第 100、189、358 行用“功能获得”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch63_all",
+  "line_start": 578,
+  "candidates": [
+   {
+    "original": "深部脑刺激的进步是有希望的",
+    "replacement": "深部脑刺激的进展是有希望的",
+    "agent": "grammar",
+    "basis": "汉语近义词辨异"
+   },
+   {
+    "original": "深部脑刺激的进步",
+    "replacement": "脑深部刺激的进步",
+    "agent": "terms",
+    "basis": "神经科学通行译名 deep brain stimulation"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch64_all",
+  "line_start": 54,
+  "candidates": [
+   {
+    "original": "在 10 岁甚至 11 岁时几乎保持完好认知",
+    "replacement": "在 100 岁甚至 110 岁时几乎保持完好认知",
+    "agent": "grammar",
+    "basis": "上下文 55 行“百岁老人”"
+   },
+   {
+    "original": "在 10 岁甚至 11 岁时",
+    "replacement": "在第十个甚至第十一个十年时",
+    "agent": "terms",
+    "basis": "英文摘录第 95–97 行 “into their tenth or even eleventh decade”＋第 55 行“百岁老人”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch64_all",
+  "line_start": 395,
+  "candidates": [
+   {
+    "original": "的 3 倍体是导致该人群\\textit{阿尔茨海默病}的原因",
+    "replacement": "的 3 个拷贝是否是导致该人群\\textit{阿尔茨海默病}的原因",
+    "agent": "grammar",
+    "basis": "style_rules.md 一.5"
+   },
+   {
+    "original": "\\textit{淀粉样前体蛋白}的 3 倍体",
+    "replacement": "\\textit{淀粉样前体蛋白}的三体状态",
+    "agent": "terms",
+    "basis": "遗传学 trisomy 通行译名＋本章第 392 行“21 三体”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch64_all",
+  "line_start": 402,
+  "candidates": [
+   {
+    "original": "、presenilin-1 和 presenilin-2 的基因",
+    "replacement": "、早老素-1 和早老素-2 的基因",
+    "agent": "grammar",
+    "basis": "上下文 383 行“早老素 1”"
+   },
+   {
+    "original": "presenilin-1 和 presenilin-2",
+    "replacement": "\\textit{早老蛋白-1} 和 \\textit{早老蛋白-2}",
+    "agent": "terms",
+    "basis": "术语表 Presenilin-1=早老蛋白-1＋本章第 413/430 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch64_all",
+  "line_start": 428,
+  "candidates": [
+   {
+    "original": "\\textit{突触末稍}",
+    "replacement": "\\textit{突触末梢}",
+    "agent": "grammar",
+    "basis": "style_rules.md 一.1"
+   },
+   {
+    "original": "出现淀粉样蛋白斑块、A$\\beta$ 沉积物附近的营养不良神经突、淀粉样蛋白斑块周围\\textit{突触末稍}密度降低",
+    "replacement": "出现淀粉样斑块、A$\\beta$ 沉积物附近的营养不良性神经突、淀粉样斑块周围\\textit{突触末梢}密度降低",
+    "agent": "terms",
+    "basis": "本章第 279/322/470 行“淀粉样斑块”＋dystrophic neurite/突触末梢通行写法"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch64_all",
+  "line_start": 685,
+  "candidates": [
+   {
+    "original": "脑血管疾病、帕金森和路易体痴呆",
+    "replacement": "脑血管疾病、帕金森病和路易体痴呆",
+    "agent": "grammar",
+    "basis": "style_rules.md 一.2"
+   },
+   {
+    "original": "帕金森和路易体痴呆",
+    "replacement": "帕金森病和路易体痴呆",
+    "agent": "terms",
+    "basis": "术语表 Parkinson disease (PD)=帕金森病＋本章第 215 行"
+   }
+  ]
  }
 ]

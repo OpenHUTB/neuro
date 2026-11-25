@@ -5969,3 +5969,296 @@
 {"unit_id": "ch56_all", "kind": "concept", "zh": "命题", "en": "proposition", "source": "glossary", "line_start": 22}
 {"unit_id": "ch56_all", "kind": "symbol", "zh": "观看持续时间", "en": "t (viewing duration)", "source": "inferred", "line_start": 385}
 {"unit_id": "ch56_all", "kind": "style", "zh": "除序数外数字用阿拉伯数字", "en": "Arabic numerals except ordinals", "source": "inferred", "line_start": 160}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "认知", "en": "cognition", "source": "pdf", "line_start": 3}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "失认症", "en": "agnosia", "source": "pdf", "line_start": 44}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "面容失认症", "en": "prosopagnosia", "source": "pdf", "line_start": 47}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "盲视", "en": "blindsight", "source": "inferred", "line_start": 98}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "单侧忽视", "en": "unilateral neglect", "source": "glossary", "line_start": 104}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "变化盲", "en": "change blindness", "source": "glossary", "line_start": 139}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "内克尔立方体", "en": "Necker cube", "source": "glossary", "line_start": 137}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "神经相关物", "en": "neural correlate", "source": "glossary", "line_start": 126}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "梭状回面孔区", "en": "fusiform face area (FFA)", "source": "glossary", "line_start": 178}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "海马旁回", "en": "parahippocampal gyrus (PHC/PPA/Ph)", "source": "glossary", "line_start": 179}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "下颞皮层", "en": "inferotemporal cortex", "source": "glossary", "line_start": 198}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "形状失认症", "en": "form agnosia", "source": "glossary", "line_start": 268}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "替身综合症", "en": "Capgras syndrome", "source": "glossary", "line_start": 247}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "意向绑定", "en": "intentional binding", "source": "inferred", "line_start": 308}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "能动感", "en": "sense of agency", "source": "inferred", "line_start": 323}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "准备电位", "en": "readiness potential", "source": "inferred", "line_start": 296}
+{"unit_id": "ch59_all", "kind": "abbrev", "zh": "经颅磁刺激", "en": "transcranial magnetic stimulation (TMS)", "source": "glossary", "line_start": 206}
+{"unit_id": "ch59_all", "kind": "abbrev", "zh": "脑电图", "en": "electroencephalogram (EEG)", "source": "glossary", "line_start": 296}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "皮肤电导", "en": "skin conductance", "source": "inferred", "line_start": 231}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "情景记忆", "en": "episodic memory", "source": "glossary", "line_start": 384}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "陈述性记忆", "en": "declarative memory", "source": "inferred", "line_start": 384}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "程序性记忆", "en": "procedural memory", "source": "inferred", "line_start": 385}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "遗忘症", "en": "amnesia", "source": "glossary", "line_start": 571}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "虚构症", "en": "confabulation", "source": "inferred", "line_start": 429}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "装病", "en": "malingering", "source": "inferred", "line_start": 536}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "癔症", "en": "hysteria", "source": "glossary", "line_start": 571}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "元认知", "en": "metacognition", "source": "inferred", "line_start": 470}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "信号检测理论", "en": "signal detection theory", "source": "inferred", "line_start": 467}
+{"unit_id": "ch59_all", "kind": "symbol", "zh": "辨别力 d'", "en": "d-prime (d')", "source": "inferred", "line_start": 467}
+{"unit_id": "ch59_all", "kind": "abbrev", "zh": "初级视觉皮层", "en": "V1", "source": "glossary", "line_start": 99}
+{"unit_id": "ch59_all", "kind": "abbrev", "zh": "二级视觉皮层", "en": "V2", "source": "glossary", "line_start": 187}
+{"unit_id": "ch59_all", "kind": "concept", "zh": "幻肢", "en": "phantom limb", "source": "inferred", "line_start": 363}
+{"unit_id": "ch59_all", "kind": "style", "zh": "术语首次出现加中文全角引号", "en": "quotation marks for terms", "source": "inferred", "line_start": 3}
+{"unit_id": "ch59_all", "kind": "style", "zh": "阿拉伯数字与“世纪/年代”之间加空格", "en": "spacing in date expressions", "source": "inferred", "line_start": 18}
+{"unit_id": "ch59_all", "kind": "style", "zh": "每句一行、不合并多句", "en": "one sentence per line", "source": "inferred", "line_start": 1}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "精神分裂症", "en": "schizophrenia", "source": "glossary", "line_start": 1}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "思维障碍", "en": "thought disorder", "source": "pdf", "line_start": 57}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "缺陷症状（阴性症状）", "en": "deficit symptoms (negative symptoms)", "source": "pdf", "line_start": 39}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "精神病症状", "en": "psychotic symptoms", "source": "pdf", "line_start": 39}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "认知障碍", "en": "cognitive impairments", "source": "pdf", "line_start": 40}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "早发性痴呆", "en": "dementia praecox", "source": "pdf", "line_start": 46}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "幻觉", "en": "hallucination", "source": "pdf", "line_start": 107}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "妄想", "en": "delusion", "source": "pdf", "line_start": 114}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "联想力减弱", "en": "loosening of association", "source": "pdf", "line_start": 59}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "新词", "en": "neologisms", "source": "pdf", "line_start": 60}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "前驱症状", "en": "prodrome", "source": "inferred", "line_start": 91}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "超高风险状态", "en": "ultra-high risk state", "source": "inferred", "line_start": 91}
+{"unit_id": "ch60_all", "kind": "abbrev", "zh": "全基因组关联研究（GWAS）", "en": "genome-wide association studies (GWAS)", "source": "glossary", "line_start": 174}
+{"unit_id": "ch60_all", "kind": "abbrev", "zh": "单核苷酸多态性", "en": "single nucleotide polymorphism", "source": "glossary", "line_start": 177}
+{"unit_id": "ch60_all", "kind": "abbrev", "zh": "多基因风险评分（PRS）", "en": "polygenic risk scores (PRS)", "source": "glossary", "line_start": 184}
+{"unit_id": "ch60_all", "kind": "abbrev", "zh": "拷贝数变异（CNV）", "en": "copy number variation (CNV)", "source": "glossary", "line_start": 200}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "22q11.2 微缺失", "en": "22q11.2 microdeletion", "source": "inferred", "line_start": 203}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "腭心面综合症", "en": "velocardiofacial syndrome (VCFS)", "source": "glossary", "line_start": 206}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "迪格奥尔格综合症", "en": "DiGeorge syndrome", "source": "glossary", "line_start": 206}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "外显率", "en": "penetrance", "source": "inferred", "line_start": 207}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "表现型", "en": "phenotype", "source": "glossary", "line_start": 169}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "基因座", "en": "locus", "source": "glossary", "line_start": 176}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "前额叶皮层", "en": "prefrontal cortex", "source": "glossary", "line_start": 227}
+{"unit_id": "ch60_all", "kind": "abbrev", "zh": "背外侧前额叶皮层（DLPFC）", "en": "dorsolateral prefrontal cortex (DLPFC)", "source": "glossary", "line_start": 227}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "灰质", "en": "gray matter", "source": "inferred", "line_start": 226}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "锥体神经元", "en": "pyramidal neurons", "source": "glossary", "line_start": 310}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "树突棘", "en": "dendritic spine", "source": "inferred", "line_start": 310}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "突触修剪", "en": "synaptic pruning", "source": "inferred", "line_start": 336}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "补体因子4（C4）", "en": "complement factor 4 (C4)", "source": "glossary", "line_start": 355}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "补体因子3b（C3b）", "en": "complement factor 3b (C3b)", "source": "glossary", "line_start": 365}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "小胶质细胞", "en": "microglia", "source": "inferred", "line_start": 357}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "多巴胺 D2 受体", "en": "dopamine D2 receptor", "source": "inferred", "line_start": 388}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "氯丙嗪", "en": "chlorpromazine", "source": "inferred", "line_start": 406}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "氯氮平", "en": "clozapine", "source": "inferred", "line_start": 428}
+{"unit_id": "ch60_all", "kind": "abbrev", "zh": "5-羟色胺 2A 受体", "en": "5-hydroxytryptamine 2A receptor", "source": "glossary", "line_start": 432}
+{"unit_id": "ch60_all", "kind": "abbrev", "zh": "弥散张量成像（DTI）", "en": "diffusion tensor imaging (DTI)", "source": "glossary", "line_start": 284}
+{"unit_id": "ch60_all", "kind": "abbrev", "zh": "功能性核磁共振成像（fMRI）", "en": "functional magnetic resonance imaging (fMRI)", "source": "glossary", "line_start": 268}
+{"unit_id": "ch60_all", "kind": "concept", "zh": "静息状态", "en": "resting state", "source": "inferred", "line_start": 285}
+{"unit_id": "ch60_all", "kind": "style", "zh": "专有名词用 \\textit{} 包裹", "en": "italicized proper terms", "source": "glossary", "line_start": 45}
+{"unit_id": "ch60_all", "kind": "style", "zh": "综合症（按 CHANGELOG 决策，不用“综合征”）", "en": "syndrome", "source": "glossary", "line_start": 206}
+{"unit_id": "ch61_all", "kind": "concept", "zh": "重性抑郁障碍", "en": "major depressive disorder", "source": "glossary", "line_start": 21}
+{"unit_id": "ch61_all", "kind": "concept", "zh": "重性抑郁", "en": "major depression", "source": "glossary", "line_start": 69}
+{"unit_id": "ch61_all", "kind": "concept", "zh": "单相抑郁症", "en": "unipolar depression", "source": "pdf", "line_start": 20}
+{"unit_id": "ch61_all", "kind": "concept", "zh": "双相情感障碍", "en": "bipolar disorder", "source": "pdf", "line_start": 20}
+{"unit_id": "ch61_all", "kind": "concept", "zh": "躁狂发作", "en": "manic episode", "source": "pdf", "line_start": 110}
+{"unit_id": "ch61_all", "kind": "concept", "zh": "轻躁狂", "en": "hypomania", "source": "inferred", "line_start": 155}
+{"unit_id": "ch61_all", "kind": "concept", "zh": "快感缺失", "en": "anhedonia", "source": "inferred", "line_start": 71}
+{"unit_id": "ch61_all", "kind": "concept", "zh": "惊恐发作", "en": "panic attack", "source": "inferred", "line_start": 237}
+{"unit_id": "ch61_all", "kind": "concept", "zh": "广场恐惧症", "en": "agoraphobia", "source": "inferred", "line_start": 267}
+{"unit_id": "ch61_all", "kind": "concept", "zh": "广泛性焦虑障碍", "en": "generalized anxiety disorder", "source": "inferred", "line_start": 286}
+{"unit_id": "ch61_all", "kind": "concept", "zh": "社交焦虑症", "en": "social anxiety disorder", "source": "inferred", "line_start": 291}
+{"unit_id": "ch61_all", "kind": "concept", "zh": "简单恐惧症", "en": "simple phobia", "source": "inferred", "line_start": 224}
+{"unit_id": "ch61_all", "kind": "concept", "zh": "创伤后应激障碍", "en": "posttraumatic stress disorder", "source": "glossary", "line_start": 272}
+{"unit_id": "ch61_all", "kind": "concept", "zh": "遗传度", "en": "heritability", "source": "inferred", "line_start": 305}
+{"unit_id": "ch61_all", "kind": "concept", "zh": "多基因", "en": "polygenic", "source": "inferred", "line_start": 313}
+{"unit_id": "ch61_all", "kind": "concept", "zh": "显著性网络", "en": "salience network", "source": "inferred", "line_start": 421}
+{"unit_id": "ch61_all", "kind": "concept", "zh": "膝下扣带皮层", "en": "subgenual cingulate cortex", "source": "inferred", "line_start": 473}
+{"unit_id": "ch61_all", "kind": "concept", "zh": "模式分离", "en": "pattern separation", "source": "inferred", "line_start": 534}
+{"unit_id": "ch61_all", "kind": "concept", "zh": "消退学习", "en": "extinction learning", "source": "inferred", "line_start": 738}
+{"unit_id": "ch61_all", "kind": "abbrev", "zh": "选择性5-羟色胺再摄取抑制剂", "en": "selective serotonin reuptake inhibitor (SSRI)", "source": "inferred", "line_start": 484}
+{"unit_id": "ch61_all", "kind": "abbrev", "zh": "单胺氧化酶", "en": "monoamine oxidase (MAO)", "source": "glossary", "line_start": 596}
+{"unit_id": "ch61_all", "kind": "abbrev", "zh": "下丘脑-垂体-肾上腺轴", "en": "hypothalamic-pituitary-adrenal (HPA) axis", "source": "glossary", "line_start": 340}
+{"unit_id": "ch61_all", "kind": "abbrev", "zh": "促肾上腺皮质激素释放激素", "en": "corticotropin-releasing hormone (CRH)", "source": "glossary", "line_start": 371}
+{"unit_id": "ch61_all", "kind": "abbrev", "zh": "促肾上腺皮质激素", "en": "adrenocorticotropic hormone (ACTH)", "source": "inferred", "line_start": 375}
+{"unit_id": "ch61_all", "kind": "abbrev", "zh": "深部脑刺激", "en": "deep brain stimulation (DBS)", "source": "glossary", "line_start": 408}
+{"unit_id": "ch61_all", "kind": "abbrev", "zh": "电痉挛疗法", "en": "electroconvulsive therapy (ECT)", "source": "glossary", "line_start": 746}
+{"unit_id": "ch61_all", "kind": "abbrev", "zh": "经颅磁刺激", "en": "transcranial magnetic stimulation (TMS)", "source": "inferred", "line_start": 767}
+{"unit_id": "ch61_all", "kind": "abbrev", "zh": "正电子发射断层成像", "en": "positron emission tomography (PET)", "source": "glossary", "line_start": 472}
+{"unit_id": "ch61_all", "kind": "abbrev", "zh": "功能性核磁共振成像", "en": "functional magnetic resonance imaging (fMRI)", "source": "glossary", "line_start": 334}
+{"unit_id": "ch61_all", "kind": "abbrev", "zh": "多基因风险评分", "en": "polygenic risk score (PRS)", "source": "glossary", "line_start": 328}
+{"unit_id": "ch61_all", "kind": "abbrev", "zh": "全基因组关联研究", "en": "genome-wide association study (GWAS)", "source": "inferred", "line_start": 321}
+{"unit_id": "ch61_all", "kind": "abbrev", "zh": "去甲肾上腺素转运蛋白", "en": "norepinephrine transporter (NET)", "source": "glossary", "line_start": 678}
+{"unit_id": "ch61_all", "kind": "abbrev", "zh": "5-羟色胺再摄取转运蛋白", "en": "serotonin transporter (SERT)", "source": "inferred", "line_start": 684}
+{"unit_id": "ch61_all", "kind": "abbrev", "zh": "囊泡单胺转运蛋白", "en": "vesicular monoamine transporter (VMAT2)", "source": "inferred", "line_start": 621}
+{"unit_id": "ch61_all", "kind": "abbrev", "zh": "儿茶酚氧位甲基转移酶", "en": "catechol-O-methyltransferase (COMT)", "source": "inferred", "line_start": 665}
+{"unit_id": "ch61_all", "kind": "concept", "zh": "蓝斑", "en": "locus ceruleus", "source": "glossary", "line_start": 585}
+{"unit_id": "ch61_all", "kind": "concept", "zh": "中缝核", "en": "raphe nuclei", "source": "glossary", "line_start": 570}
+{"unit_id": "ch61_all", "kind": "symbol", "zh": "α2 肾上腺素能受体", "en": "alpha2-adrenergic receptor", "source": "inferred", "line_start": 653}
+{"unit_id": "ch61_all", "kind": "symbol", "zh": "5-羟色胺 2A 受体", "en": "5-HT2A receptor", "source": "inferred", "line_start": 629}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "孤独症谱系障碍", "en": "autism spectrum disorder", "source": "glossary", "line_start": 6}
+{"unit_id": "ch62_all", "kind": "abbrev", "zh": "ASD", "en": "autism spectrum disorder", "source": "glossary", "line_start": 6}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "心智理论", "en": "theory of mind", "source": "glossary", "line_start": 71}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "心智失明", "en": "mind blindness", "source": "glossary", "line_start": 92}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "心智化", "en": "mentalizing", "source": "inferred", "line_start": 88}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "萨莉-安妮测试", "en": "Sally-Anne test", "source": "glossary", "line_start": 92}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "学者综合症", "en": "savant syndrome", "source": "glossary", "line_start": 205}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "脆性X综合症", "en": "fragile X syndrome", "source": "pdf", "line_start": 5}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "雷特综合症", "en": "Rett syndrome", "source": "glossary", "line_start": 318}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "威廉综合症", "en": "Williams syndrome", "source": "glossary", "line_start": 351}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "天使综合症", "en": "Angelman syndrome", "source": "glossary", "line_start": 16}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "小胖威利综合症", "en": "Prader-Willi syndrome", "source": "pdf", "line_start": 16}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "表现型", "en": "phenotype", "source": "inferred", "line_start": 21}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "特发性", "en": "idiopathic", "source": "inferred", "line_start": 6}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "新生突变", "en": "de novo mutation", "source": "glossary", "line_start": 434}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "拷贝数变异", "en": "copy number variation", "source": "glossary", "line_start": 406}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "全基因组关联研究", "en": "genome-wide association study", "source": "glossary", "line_start": 455}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "脆性X智力低下蛋白", "en": "fragile X mental retardation protein", "source": "inferred", "line_start": 298}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "甲基-CpG结合蛋白2", "en": "methyl-CpG-binding protein 2", "source": "glossary", "line_start": 325}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "代谢型谷氨酸受体5", "en": "metabotropic glutamate receptor 5", "source": "glossary", "line_start": 308}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "长时程抑制", "en": "long-term depression", "source": "inferred", "line_start": 304}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "谷氨酸能", "en": "glutamatergic", "source": "inferred", "line_start": 391}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "功能丧失", "en": "loss-of-function", "source": "inferred", "line_start": 325}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "共同注意", "en": "joint attention", "source": "inferred", "line_start": 172}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "颞上回", "en": "superior temporal gyrus", "source": "inferred", "line_start": 157}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "脑类器官", "en": "brain organoid", "source": "inferred", "line_start": 552}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "基础率", "en": "base rate", "source": "inferred", "line_start": 467}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "患病率", "en": "prevalence", "source": "pdf", "line_start": 38}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "印迹基因", "en": "imprinted gene", "source": "inferred", "line_start": 426}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "男性偏倚", "en": "male bias", "source": "pdf", "line_start": 44}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "同卵双胞胎", "en": "monozygotic twins", "source": "inferred", "line_start": 244}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "遗传力", "en": "heritability", "source": "inferred", "line_start": 480}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "神经连接蛋白", "en": "neuroligin", "source": "glossary", "line_start": 391}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "浦肯野细胞", "en": "Purkinje cell", "source": "glossary", "line_start": 566}
+{"unit_id": "ch62_all", "kind": "concept", "zh": "孟德尔综合症", "en": "Mendelian syndrome", "source": "inferred", "line_start": 275}
+{"unit_id": "ch62_all", "kind": "style", "zh": "疾病名斜体标记", "en": "italicized disease names", "source": "inferred", "line_start": 6}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "运动单位", "en": "motor unit", "source": "glossary", "line_start": 76}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "运动单位电位", "en": "motor unit potential", "source": "inferred", "line_start": 163}
+{"unit_id": "ch57_all", "kind": "abbrev", "zh": "肌电图", "en": "electromyogram (EMG)", "source": "glossary", "line_start": 162}
+{"unit_id": "ch57_all", "kind": "abbrev", "zh": "复合肌肉动作电位", "en": "compound muscle action potential (CMAP)", "source": "glossary", "line_start": 217}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "周围神经病变", "en": "peripheral neuropathy", "source": "glossary", "line_start": 90}
+{"unit_id": "ch57_all", "kind": "abbrev", "zh": "肌萎缩侧索硬化", "en": "amyotrophic lateral sclerosis (ALS)", "source": "glossary", "line_start": 280}
+{"unit_id": "ch57_all", "kind": "abbrev", "zh": "重症肌无力", "en": "myasthenia gravis (MG)", "source": "glossary", "line_start": 567}
+{"unit_id": "ch57_all", "kind": "abbrev", "zh": "肌无力综合症", "en": "Lambert-Eaton myasthenic syndrome (LEMS)", "source": "pdf", "line_start": 670}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "肌营养不良症", "en": "muscular dystrophy", "source": "pdf", "line_start": 153}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "杜氏营养不良症", "en": "Duchenne muscular dystrophy", "source": "glossary", "line_start": 720}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "贝克肌营养不良", "en": "Becker muscular dystrophy", "source": "inferred", "line_start": 722}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "抗肌萎缩蛋白", "en": "dystrophin", "source": "inferred", "line_start": 777}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "肌聚糖", "en": "sarcoglycan", "source": "inferred", "line_start": 819}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "抗肌萎缩蛋白聚糖", "en": "dystroglycan", "source": "inferred", "line_start": 819}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "层粘连蛋白", "en": "laminin", "source": "inferred", "line_start": 819}
+{"unit_id": "ch57_all", "kind": "abbrev", "zh": "腓骨肌萎缩症", "en": "Charcot-Marie-Tooth disease (CMT)", "source": "glossary", "line_start": 522}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "遗传性神经性肌萎缩", "en": "hereditary motor and sensory neuropathy", "source": "glossary", "line_start": 488}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "神经病变", "en": "neuropathy", "source": "glossary", "line_start": 424}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "脱髓鞘", "en": "demyelination", "source": "inferred", "line_start": 438}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "轴索性神经病变", "en": "axonal neuropathy", "source": "inferred", "line_start": 440}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "郎飞结", "en": "node of Ranvier", "source": "inferred", "line_start": 463}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "施旺细胞", "en": "Schwann cell", "source": "inferred", "line_start": 460}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "终板电位", "en": "end-plate potential (EPP)", "source": "inferred", "line_start": 608}
+{"unit_id": "ch57_all", "kind": "abbrev", "zh": "乙酰胆碱酯酶", "en": "acetylcholinesterase (AChE)", "source": "glossary", "line_start": 581}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "烟碱乙酰胆碱受体", "en": "nicotinic acetylcholine receptor (nAChR)", "source": "inferred", "line_start": 576}
+{"unit_id": "ch57_all", "kind": "abbrev", "zh": "反义寡核苷酸", "en": "antisense oligonucleotide (ASO)", "source": "glossary", "line_start": 385}
+{"unit_id": "ch57_all", "kind": "abbrev", "zh": "腺相关病毒", "en": "adeno-associated virus (AAV)", "source": "glossary", "line_start": 377}
+{"unit_id": "ch57_all", "kind": "abbrev", "zh": "运动神经元生存", "en": "survival motor neuron (SMN)", "source": "glossary", "line_start": 361}
+{"unit_id": "ch57_all", "kind": "abbrev", "zh": "信使核糖核酸", "en": "messenger RNA (mRNA)", "source": "glossary", "line_start": 372}
+{"unit_id": "ch57_all", "kind": "abbrev", "zh": "三磷酸腺苷", "en": "adenosine triphosphate (ATP)", "source": "glossary", "line_start": 460}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "横管", "en": "transverse tubule (T-tubule)", "source": "inferred", "line_start": 895}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "雷诺丁受体", "en": "ryanodine receptor", "source": "inferred", "line_start": 898}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "低钾性周期性麻痹", "en": "hypokalemic periodic paralysis (HypoPP)", "source": "glossary", "line_start": 966}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "先天性肌强直", "en": "myotonia congenita", "source": "inferred", "line_start": 977}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "巴彬斯基征", "en": "Babinski sign", "source": "pdf", "line_start": 268}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "肌强直蛋白激酶", "en": "dystrophia myotonica protein kinase (DMPK)", "source": "inferred", "line_start": 885}
+{"unit_id": "ch57_all", "kind": "concept", "zh": "肌浆网", "en": "sarcoplasmic reticulum", "source": "inferred", "line_start": 895}
+{"unit_id": "ch57_all", "kind": "abbrev", "zh": "肌酸激酶", "en": "creatine kinase (CK)", "source": "inferred", "line_start": 233}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "癫痫发作", "en": "seizure", "source": "pdf", "line_start": 9}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "癫痫", "en": "epilepsy", "source": "pdf", "line_start": 9}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "局灶性癫痫发作", "en": "focal seizure", "source": "glossary", "line_start": 25}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "全身性癫痫发作", "en": "generalized seizure", "source": "pdf", "line_start": 106}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "部分性发作", "en": "partial seizure", "source": "pdf", "line_start": 93}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "先兆", "en": "aura", "source": "inferred", "line_start": 99}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "癫痫病灶", "en": "epileptic focus / seizure focus", "source": "pdf", "line_start": 286}
+{"unit_id": "ch58_all", "kind": "abbrev", "zh": "阵发性去极化偏移", "en": "paroxysmal depolarizing shift (PDS)", "source": "inferred", "line_start": 303}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "后超极化", "en": "afterhyperpolarization (AHP)", "source": "inferred", "line_start": 304}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "环绕抑制", "en": "surround inhibition", "source": "pdf", "line_start": 342}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "脑电图", "en": "electroencephalogram (EEG)", "source": "glossary", "line_start": 156}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "场电位", "en": "field potential", "source": "inferred", "line_start": 161}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "棘波", "en": "spike", "source": "inferred", "line_start": 164}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "棘慢波", "en": "spike-and-wave", "source": "inferred", "line_start": 524}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "电流阱", "en": "current sink", "source": "glossary", "line_start": 205}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "失神性癫痫", "en": "absence epilepsy", "source": "glossary", "line_start": 112}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "强直阵挛发作", "en": "tonic-clonic seizure", "source": "inferred", "line_start": 121}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "癫痫持续状态", "en": "status epilepticus", "source": "inferred", "line_start": 708}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "兴奋性毒性", "en": "excitotoxicity", "source": "pdf", "line_start": 731}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "点燃", "en": "kindling", "source": "inferred", "line_start": 866}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "苔藓纤维发芽", "en": "mossy fiber sprouting", "source": "glossary", "line_start": 879}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "通道病", "en": "channelopathy", "source": "inferred", "line_start": 792}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "磁共振成像", "en": "magnetic resonance imaging (MRI)", "source": "inferred", "line_start": 606}
+{"unit_id": "ch58_all", "kind": "abbrev", "zh": "正电子发射断层成像", "en": "positron emission tomography (PET)", "source": "glossary", "line_start": 676}
+{"unit_id": "ch58_all", "kind": "abbrev", "zh": "单光子发射计算机断层扫描", "en": "single-photon emission computed tomography (SPECT)", "source": "glossary", "line_start": 683}
+{"unit_id": "ch58_all", "kind": "abbrev", "zh": "癫痫突发意外死亡", "en": "sudden unexpected death in epilepsy (SUDEP)", "source": "glossary", "line_start": 713}
+{"unit_id": "ch58_all", "kind": "abbrev", "zh": "响应神经刺激系统", "en": "responsive neurostimulation system (RNS)", "source": "glossary", "line_start": 423}
+{"unit_id": "ch58_all", "kind": "abbrev", "zh": "γ-氨基丁酸", "en": "γ-aminobutyric acid (GABA)", "source": "glossary", "line_start": 320}
+{"unit_id": "ch58_all", "kind": "abbrev", "zh": "NMDA 型受体", "en": "N-methyl-D-aspartate (NMDA) receptor", "source": "glossary", "line_start": 321}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "T 型钙通道", "en": "T-type Ca2+ channel", "source": "inferred", "line_start": 571}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "丘脑网状核", "en": "reticular thalamic nucleus", "source": "inferred", "line_start": 578}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "中继神经元", "en": "relay neuron", "source": "glossary", "line_start": 538}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "阿蒙角", "en": "cornu Ammonis (CA)", "source": "glossary", "line_start": 726}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "齿状回", "en": "dentate gyrus", "source": "inferred", "line_start": 883}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "结节性硬化症", "en": "tuberous sclerosis", "source": "inferred", "line_start": 843}
+{"unit_id": "ch58_all", "kind": "concept", "zh": "哺乳动物雷帕霉素靶蛋白", "en": "mammalian target of rapamycin (mTOR)", "source": "glossary", "line_start": 843}
+{"unit_id": "ch58_all", "kind": "style", "zh": "综合症（非综合征）", "en": "syndrome", "source": "glossary", "line_start": 140}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "三核苷酸重复疾病", "en": "triplet repeat diseases", "source": "glossary", "line_start": 3}
+{"unit_id": "ch63_all", "kind": "abbrev", "zh": "胞嘧啶-腺嘌呤-鸟嘌呤（CAG）", "en": "cytosine-adenine-guanine (CAG)", "source": "glossary", "line_start": 18}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "亨廷顿病", "en": "Huntington disease", "source": "glossary", "line_start": 28}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "亨廷顿蛋白", "en": "huntingtin", "source": "glossary", "line_start": 64}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "聚谷氨酰胺", "en": "polyglutamine", "source": "pdf", "line_start": 18}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "遗传早现", "en": "anticipation", "source": "pdf", "line_start": 22}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "纹状体", "en": "striatum", "source": "glossary", "line_start": 45}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "多棘神经元", "en": "medium spiny neurons", "source": "pdf", "line_start": 47}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "舞蹈症", "en": "chorea", "source": "pdf", "line_start": 32}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "运动迟缓", "en": "bradykinesia", "source": "pdf", "line_start": 33}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "肌张力障碍", "en": "dystonia", "source": "glossary", "line_start": 42}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "僵硬", "en": "rigidity", "source": "pdf", "line_start": 42}
+{"unit_id": "ch63_all", "kind": "abbrev", "zh": "脊髓延髓肌萎缩症（SBMA）", "en": "spinobulbar muscular atrophy (SBMA)", "source": "glossary", "line_start": 90}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "脊髓小脑共济失调", "en": "spinocerebellar ataxias (SCA)", "source": "pdf", "line_start": 104}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "齿状核红核苍白球路易体萎缩症", "en": "dentatorubro-pallidoluysian atrophy (DRPLA)", "source": "glossary", "line_start": 106}
+{"unit_id": "ch63_all", "kind": "abbrev", "zh": "共济失调蛋白-1（ATXN1）", "en": "ataxin-1 (ATXN1)", "source": "glossary", "line_start": 174}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "Capicua", "en": "Capicua", "source": "inferred", "line_start": 174}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "动态突变", "en": "dynamic mutation", "source": "pdf", "line_start": 21}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "帕金森病", "en": "Parkinson disease (PD)", "source": "glossary", "line_start": 228}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "黑质致密部", "en": "substantia nigra pars compacta", "source": "inferred", "line_start": 232}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "路易体", "en": "Lewy body", "source": "inferred", "line_start": 232}
+{"unit_id": "ch63_all", "kind": "abbrev", "zh": "SNCA", "en": "synuclein alpha (SNCA)", "source": "inferred", "line_start": 273}
+{"unit_id": "ch63_all", "kind": "abbrev", "zh": "蛋白酪氨酸磷酸酶基因诱导假定激酶1（PINK1）", "en": "PTEN-induced putative kinase 1 (PINK1)", "source": "glossary", "line_start": 284}
+{"unit_id": "ch63_all", "kind": "abbrev", "zh": "parkin（PARK2）", "en": "parkin (PARK2)", "source": "inferred", "line_start": 284}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "葡萄糖脑苷脂酶", "en": "glucocerebrosidase", "source": "inferred", "line_start": 296}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "戈谢病", "en": "Gaucher disease", "source": "inferred", "line_start": 297}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "神经元选择性", "en": "selective neuronal vulnerability", "source": "inferred", "line_start": 305}
+{"unit_id": "ch63_all", "kind": "abbrev", "zh": "反义寡核苷酸（ASO）", "en": "antisense oligonucleotides (ASOs)", "source": "glossary", "line_start": 585}
+{"unit_id": "ch63_all", "kind": "abbrev", "zh": "信使核糖核酸（mRNA）", "en": "messenger RNA (mRNA)", "source": "glossary", "line_start": 586}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "半胱天冬酶", "en": "caspase", "source": "glossary", "line_start": 541}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "线粒体自噬", "en": "mitophagy", "source": "inferred", "line_start": 532}
+{"unit_id": "ch63_all", "kind": "concept", "zh": "泛素", "en": "ubiquitin", "source": "glossary", "line_start": 288}
+{"unit_id": "ch63_all", "kind": "symbol", "zh": "Ca2+", "en": "calcium ion (Ca2+)", "source": "inferred", "line_start": 188}
+{"unit_id": "ch63_all", "kind": "style", "zh": "专有名词斜体（\\textit）", "en": "italicized proper nouns", "source": "inferred", "line_start": 174}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "大脑老化", "en": "aging brain", "source": "pdf", "line_start": 1}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "痴呆", "en": "dementia", "source": "pdf", "line_start": 23}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "阿尔茨海默病", "en": "Alzheimer disease (AD)", "source": "glossary", "line_start": 24}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "轻度认知损伤", "en": "mild cognitive impairment (MCI)", "source": "glossary", "line_start": 180}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "情景记忆", "en": "episodic memory", "source": "glossary", "line_start": 245}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "执行功能", "en": "executive function", "source": "inferred", "line_start": 237}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "淀粉样前体蛋白", "en": "amyloid precursor protein (APP)", "source": "glossary", "line_start": 341}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "$\\beta$-淀粉样蛋白", "en": "amyloid-$\\beta$ (A$\\beta$)", "source": "inferred", "line_start": 278}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "淀粉样斑块", "en": "amyloid plaque", "source": "glossary", "line_start": 279}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "神经原纤维缠结", "en": "neurofibrillary tangle", "source": "inferred", "line_start": 306}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "过度磷酸化", "en": "hyperphosphorylation", "source": "inferred", "line_start": 308}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "微管相关蛋白 tau", "en": "microtubule-associated protein tau", "source": "glossary", "line_start": 308}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "脑淀粉样血管病", "en": "cerebral amyloid angiopathy", "source": "inferred", "line_start": 285}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "早老蛋白-1", "en": "presenilin-1 (PS1)", "source": "glossary", "line_start": 240}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "分泌酶", "en": "$\\alpha$/$\\beta$/$\\gamma$-secretase", "source": "glossary", "line_start": 348}
+{"unit_id": "ch64_all", "kind": "abbrev", "zh": "$\\beta$-位点淀粉样前体蛋白裂解酶 1", "en": "beta-site APP cleaving enzyme 1 (BACE1)", "source": "inferred", "line_start": 379}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "载脂蛋白E", "en": "apolipoprotein E (ApoE)", "source": "glossary", "line_start": 525}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "唐氏综合症", "en": "Down syndrome", "source": "glossary", "line_start": 392}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "额颞痴呆", "en": "frontotemporal dementia", "source": "glossary", "line_start": 215}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "路易体痴呆", "en": "Lewy body dementia", "source": "glossary", "line_start": 215}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "慢性创伤性脑病", "en": "chronic traumatic encephalopathy (CTE)", "source": "glossary", "line_start": 216}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "脑脊液", "en": "cerebrospinal fluid (CSF)", "source": "glossary", "line_start": 597}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "间质液", "en": "interstitial fluid (ISF)", "source": "glossary", "line_start": 368}
+{"unit_id": "ch64_all", "kind": "abbrev", "zh": "正电子发射断层成像", "en": "positron emission tomography (PET)", "source": "glossary", "line_start": 580}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "匹兹堡化合物B", "en": "Pittsburgh compound B", "source": "glossary", "line_start": 581}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "核磁共振成像", "en": "magnetic resonance imaging (MRI)", "source": "inferred", "line_start": 572}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "生物标志物", "en": "biomarker", "source": "inferred", "line_start": 188}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "临床前阿尔茨海默病", "en": "preclinical Alzheimer disease", "source": "inferred", "line_start": 482}
+{"unit_id": "ch64_all", "kind": "concept", "zh": "全基因组关联研究", "en": "genome-wide association study (GWAS)", "source": "inferred", "line_start": 541}
+{"unit_id": "ch64_all", "kind": "symbol", "zh": "A$\\beta$40 与 A$\\beta$42", "en": "A$\\beta$40, A$\\beta$42", "source": "inferred", "line_start": 331}
+{"unit_id": "ch64_all", "kind": "abbrev", "zh": "载脂蛋白E4 等位基因", "en": "APOE4 / ApoE4", "source": "glossary", "line_start": 531}
+{"unit_id": "ch64_all", "kind": "style", "zh": "专有名词与关键术语用斜体", "en": "italics for proper nouns", "source": "inferred", "line_start": 24}
+{"unit_id": "ch64_all", "kind": "style", "zh": "中英文之间加空格", "en": "space between CJK and Latin", "source": "inferred", "line_start": 346}
+{"unit_id": "ch64_all", "kind": "style", "zh": "除序数外数字用阿拉伯数字", "en": "Arabic numerals except ordinals", "source": "inferred", "line_start": 161}

@@ -271,7 +271,10 @@ def main() -> None:
                 stats["conflicts"] += 1
 
         if not accepted:
-            applied_units.add(uid)
+            if len(results) >= 2:
+                applied_units.add(uid)
+            else:
+                stats["partial_unit_not_sealed"] += 1
             continue
         before = "".join(lines)
         after_lines = list(lines)
@@ -293,7 +296,10 @@ def main() -> None:
             continue
         stats["units_applied"] += 1
         stats["patches_applied"] += len(accepted)
-        applied_units.add(uid)
+        if len(results) >= 2:
+            applied_units.add(uid)
+        else:
+            stats["partial_unit_not_sealed"] += 1
         if not args.dry_run:
             write_lines(src, after_lines)
             line_cache[rel] = after_lines
