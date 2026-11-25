@@ -1,14 +1,14 @@
 {
- "timestamp": "2026-11-25T15:11:55",
+ "timestamp": "2026-11-25T15:44:15",
  "part": "P02",
  "dry_run": false,
- "batch": "ch-b2",
+ "batch": "ch-b3",
  "stats": {
-  "patches_proposed": 254,
-  "conflicts": 13,
-  "units_applied": 3,
-  "patches_applied": 200,
-  "missing_result": 2
+  "skipped_already_applied": 3,
+  "patches_proposed": 53,
+  "conflicts": 5,
+  "units_applied": 1,
+  "patches_applied": 37
  },
- "inventory_items": 110
+ "inventory_items": 38
 }

@@ -544,5 +544,725 @@
     "basis": "本章第 227、372 行"
    }
   ]
+ },
+ {
+  "unit_id": "ch10_all",
+  "line_start": 186,
+  "candidates": [
+   {
+    "original": "阳离子\\textit{四乙胺}会特异性阻断一些电压门控",
+    "replacement": "阳离子\\textit{四乙铵}会特异性阻断一些电压门控",
+    "agent": "grammar",
+    "basis": "第 163、450 行“四乙铵”"
+   },
+   {
+    "original": "阳离子\\textit{四乙胺}会特异性阻断",
+    "replacement": "阳离子\\textit{四乙铵}会特异性阻断",
+    "agent": "terms",
+    "basis": "preface.tex 第 7081 行 tetraethylammonium (TEA)=四乙铵；第 163 行“四乙铵”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch10_all",
+  "line_start": 189,
+  "candidates": [
+   {
+    "original": "当\\textit{四乙胺}应用于轴突以阻断",
+    "replacement": "当\\textit{四乙铵}应用于轴突以阻断",
+    "agent": "grammar",
+    "basis": "第 163、450 行“四乙铵”"
+   },
+   {
+    "original": "当\\textit{四乙胺}应用于轴突",
+    "replacement": "当\\textit{四乙铵}应用于轴突",
+    "agent": "terms",
+    "basis": "preface.tex 第 7081 行；第 163、450 行“四乙铵”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch10_all",
+  "line_start": 266,
+  "candidates": [
+   {
+    "original": "泄漏通道的离子细胞$E_l$",
+    "replacement": "泄漏通道的离子电池$E_l$",
+    "agent": "grammar",
+    "basis": "第 297 行“代表 Na+ 和 K+ 化学梯度的电池”"
+   },
+   {
+    "original": "与其适当的离子细胞串联",
+    "replacement": "与其适当的离子电池串联",
+    "agent": "grammar",
+    "basis": "第 297 行“电池串联”"
+   },
+   {
+    "original": "泄漏通道的离子细胞$E_l$等于静息膜电位，$g_\\text{Na}$和$g_\\text{K}$与其适当的离子细胞串联。",
+    "replacement": "泄漏通道的离子电池$E_l$等于静息膜电位，$g_\\text{Na}$和$g_\\text{K}$与其适当的离子电池串联。",
+    "agent": "terms",
+    "basis": "第 297 行图注“代表 Na+ 和 K+ 化学梯度的电池串联”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch10_all",
+  "line_start": 321,
+  "candidates": [
+   {
+    "original": "缺乏快速灭活过程",
+    "replacement": "缺乏快速失活过程",
+    "agent": "grammar",
+    "basis": "第 311、320、332 行均用“失活”"
+   },
+   {
+    "original": "它们缺乏快速灭活过程",
+    "replacement": "它们缺乏快速失活过程",
+    "agent": "terms",
+    "basis": "第 311、320、332、339 行均用“失活”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch10_all",
+  "line_start": 761,
+  "candidates": [
+   {
+    "original": "超极化激活循环核苷酸门控通道",
+    "replacement": "超极化激活环核苷酸门控通道",
+    "agent": "grammar",
+    "basis": "第 572、765 行“环核苷酸”"
+   },
+   {
+    "original": "循环核苷酸",
+    "replacement": "环核苷酸",
+    "agent": "terms",
+    "basis": "preface.tex 第 3169 行 HCN=超极化激活环核苷酸门控阳离子通道；第 572、764 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch11_all",
+  "line_start": 321,
+  "candidates": [
+   {
+    "original": "在海螺海兔中",
+    "replacement": "在加州海兔中",
+    "agent": "grammar",
+    "basis": "style_rules 8类·术语翻译错误；第310行"
+   },
+   {
+    "original": "海螺海兔",
+    "replacement": "海兔",
+    "agent": "terms",
+    "basis": "glossary/preface: Aplysia→海兔；本章 310 行“海兔”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch11_all",
+  "line_start": 357,
+  "candidates": [
+   {
+    "original": "递质从突触前轴突的特化膨大（突触小球）中释放出来，突触小球通常包含",
+    "replacement": "递质从突触前轴突的特化的膨大（突触小结）中释放出来，突触小结通常包含",
+    "agent": "grammar",
+    "basis": "style_rules 8类·术语翻译错误；第373行"
+   },
+   {
+    "original": "特化膨大（突触小球）中释放出来，突触小球通常包含",
+    "replacement": "特化膨大（突触扣结）中释放出来，突触扣结通常包含",
+    "agent": "terms",
+    "basis": "preface: synaptic boutons && 突触扣结；chap12 使用“突触扣结”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch11_all",
+  "line_start": 487,
+  "candidates": [
+   {
+    "original": "产生仅持续几毫秒的相对快速的突触动作",
+    "replacement": "产生仅持续几毫秒的相对快速的突触作用",
+    "agent": "grammar",
+    "basis": "style_rules 8类·术语翻译错误"
+   },
+   {
+    "original": "相对快速的突触动作",
+    "replacement": "相对快速的突触作用",
+    "agent": "terms",
+    "basis": "本章 545 行“化学突触作用”；action 在药理学语境译“作用”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch12_all",
+  "line_start": 31,
+  "candidates": [
+   {
+    "original": "一个末端的“心轴”定义了运动终板的区域。",
+    "replacement": "一个末端的“轴索”定义了运动终板的区域。",
+    "agent": "grammar",
+    "basis": "style_rules 一.8；神经解剖学通行译名"
+   },
+   {
+    "original": "一个末端的“心轴”定义了",
+    "replacement": "一个末端的“树状分支”定义了",
+    "agent": "terms",
+    "basis": "chap12_en_excerpt.txt 第88行：A terminal “arbor” defines the area of the motor end-plate"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch12_all",
+  "line_start": 59,
+  "candidates": [
+   {
+    "original": "突触结节包含合成和释放\\textit{乙酰胆碱}所需的所有机制。",
+    "replacement": "突触扣结包含合成和释放\\textit{乙酰胆碱}所需的所有机制。",
+    "agent": "grammar",
+    "basis": "style_rules 二；章内术语一致性"
+   },
+   {
+    "original": "突触结节包含合成和释放",
+    "replacement": "突触扣结包含合成和释放",
+    "agent": "terms",
+    "basis": "glossary_hits_ch12_all.json synaptic boutons→突触扣结；本章第29、40行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch12_all",
+  "line_start": 135,
+  "candidates": [
+   {
+    "original": "是从\\textit{金环蛇}的毒液中提取的",
+    "replacement": "是从\\textit{银环蛇}的毒液中提取的",
+    "agent": "grammar",
+    "basis": "style_rules 一.8；第 65 行同章表述"
+   },
+   {
+    "original": "$\\alpha$-金环蛇毒素是从\\textit{金环蛇}的毒液中提取的",
+    "replacement": "$\\alpha$-银环蛇毒素是从\\textit{银环蛇}的毒液中提取的",
+    "agent": "terms",
+    "basis": "glossary_hits_ch12_all.json Bungarus multicinctus→银环蛇（source_line 926）；chap12_en_excerpt.txt 第116行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch12_all",
+  "line_start": 465,
+  "candidates": [
+   {
+    "original": "从电斑中纯化了受体，电斑是专门的肌肉样细胞",
+    "replacement": "从电板中纯化了受体，电板是专门的肌肉样细胞",
+    "agent": "grammar",
+    "basis": "style_rules 二；第 138、140 行同章表述"
+   },
+   {
+    "original": "从电斑中纯化了受体，电斑是专门的",
+    "replacement": "从电板中纯化了受体，电板是专门的",
+    "agent": "terms",
+    "basis": "本章第138、140行“电板”；chap12_en_excerpt.txt 第58行 Postscript 段落外图注体系"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch12_all",
+  "line_start": 501,
+  "candidates": [
+   {
+    "original": "5\\textit{-羟色氨}的受体",
+    "replacement": "5\\textit{-羟色胺}的受体",
+    "agent": "grammar",
+    "basis": "style_rules 一.1；药理学通行译名"
+   },
+   {
+    "original": "甘氨酸和5\\textit{-羟色氨}的受体",
+    "replacement": "甘氨酸和 5\\textit{-羟色胺}的受体",
+    "agent": "terms",
+    "basis": "药理学/生理学通行译名 5-羟色胺；本章列举 GABA、甘氨酸同类递质受体"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch12_all",
+  "line_start": 550,
+  "candidates": [
+   {
+    "original": "（第~\\ref{chap:chap57} 章）",
+    "replacement": "（第~\\ref{chap:chap57}~章）",
+    "agent": "grammar",
+    "basis": "style_rules 二；本章交叉引用体例"
+   },
+   {
+    "original": "第~\\ref{chap:chap57} 章",
+    "replacement": "第~\\ref{chap:chap57}~章",
+    "agent": "terms",
+    "basis": "本章第62、67、173、208行同一体例"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch12_all",
+  "line_start": 619,
+  "candidates": [
+   {
+    "original": "1 个 $\\beta$-$\\gamma$-亚基和 $\\delta$-亚基",
+    "replacement": "1 个 $\\beta$-亚基、1 个 $\\gamma$-亚基和 1 个 $\\delta$-亚基",
+    "agent": "grammar",
+    "basis": "style_rules 一.2；第 467 行及受体化学计量"
+   },
+   {
+    "original": "1 个 $\\beta$-$\\gamma$-亚基和 $\\delta$-亚基组成",
+    "replacement": "1 个 $\\beta$-亚基、1 个 $\\gamma$-亚基和 1 个 $\\delta$-亚基组成",
+    "agent": "terms",
+    "basis": "本章第467、475行；chap12_en_excerpt.txt 第466行前后亚基组成描述"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch12_all",
+  "line_start": 648,
+  "candidates": [
+   {
+    "original": "由代表静息电位（$ E_l $）的细胞静息电位与静息通道的电导（$ g_l $）串联组成",
+    "replacement": "由细胞静息电位（$ E_l $）与静息通道的电导（$ g_l $）串联组成",
+    "agent": "grammar",
+    "basis": "style_rules 一.3"
+   },
+   {
+    "original": "的细胞静息电位与静息通道的电导",
+    "replacement": "的电池与静息通道的电导",
+    "agent": "terms",
+    "basis": "本章第648行同句“另一个电导路径…串联组成”；第755行同类表述"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch12_all",
+  "line_start": 671,
+  "candidates": [
+   {
+    "original": "L_{\\text{EPSP}} = g_{\\text{EPSP}} \\times (V_m - E_{\\text{EPSP}}).",
+    "replacement": "I_{\\text{EPSP}} = g_{\\text{EPSP}} \\times (V_m - E_{\\text{EPSP}}).",
+    "agent": "grammar",
+    "basis": "style_rules 一.1；公式符号一致性"
+   },
+   {
+    "original": "L_{\\text{EPSP}} = g_{\\text{EPSP}}",
+    "replacement": "I_{\\text{EPSP}} = g_{\\text{EPSP}}",
+    "agent": "terms",
+    "basis": "本章第669、730行；第264行公式 I_EPSP"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch12_all",
+  "line_start": 700,
+  "candidates": [
+   {
+    "original": "电流通过静止通道",
+    "replacement": "电流通过静息通道",
+    "agent": "grammar",
+    "basis": "style_rules 一.1；本章“静息通道”用例"
+   },
+   {
+    "original": "通过静止通道（$V_m - E_l$）的向外驱动力",
+    "replacement": "通过静息通道（$V_m - E_l$）的向外驱动力",
+    "agent": "terms",
+    "basis": "本章第637、661、702、715行“静息通道”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch12_all",
+  "line_start": 755,
+  "candidates": [
+   {
+    "original": "2 个细胞的电动势",
+    "replacement": "2 个电池的电动势",
+    "agent": "grammar",
+    "basis": "style_rules 一.1；等效回路上下文"
+   },
+   {
+    "original": "2 个细胞的电动势的加权平均值",
+    "replacement": "2 个电池的电动势的加权平均值",
+    "agent": "terms",
+    "basis": "本章第648行“电池值”；第756行“加权因子由 2 个电导的相对大小给出”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch12_all",
+  "line_start": 796,
+  "candidates": [
+   {
+    "original": "\\delta = V_m - E_1 = -15",
+    "replacement": "\\delta = V_m - E_l = -15",
+    "agent": "grammar",
+    "basis": "style_rules 一.1；公式符号一致性"
+   },
+   {
+    "original": "= 75.",
+    "replacement": "= 75 \\, \\textit{mV}.",
+    "agent": "grammar",
+    "basis": "style_rules 一.2；量纲一致性"
+   },
+   {
+    "original": "\\delta = V_m - E_1 = -15 \\, \\textit{mV} - (-90 \\, \\textit{mV}) = 75.",
+    "replacement": "\\delta = V_m - E_l = -15 \\, \\textit{mV} - (-90 \\, \\textit{mV}) = 75 \\, \\textit{mV}.",
+    "agent": "terms",
+    "basis": "本章第648、682、734、760行 $E_l$ 与 mV 单位体例"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch13_all",
+  "line_start": 589,
+  "candidates": [
+   {
+    "original": "这种逆转潜力发生在 $E_\\text{Cl}$",
+    "replacement": "这种反转电位发生在 $E_\\text{Cl}$",
+    "agent": "grammar",
+    "basis": "style_rules.md 一.8 术语翻译错误"
+   },
+   {
+    "original": "逆转潜力",
+    "replacement": "反转电位",
+    "agent": "terms",
+    "basis": "英文 PDF 第13章：This reversal potential；本章第 591 行作“反转电位”。"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch13_all",
+  "line_start": 628,
+  "candidates": [
+   {
+    "original": "传输门控 \\ce{Cl-} 通道",
+    "replacement": "递质门控 \\ce{Cl-} 通道",
+    "agent": "grammar",
+    "basis": "style_rules.md 一.8 术语翻译错误"
+   },
+   {
+    "original": "传输门控",
+    "replacement": "递质门控",
+    "agent": "terms",
+    "basis": "英文 PDF 第13章：transmitter-gated Cl− channels。"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch13_all",
+  "line_start": 674,
+  "candidates": [
+   {
+    "original": "5\\textit{-羟基色氨酸}3 类离子型受体通道的神经递质5\\textit{-羟基色氨酸}",
+    "replacement": "5\\textit{-羟色胺}3 类离子型受体通道的神经递质5\\textit{-羟色胺}",
+    "agent": "grammar",
+    "basis": "style_rules.md 一.8 术语翻译错误；药理学通行译名"
+   },
+   {
+    "original": "作用于5\\textit{-羟基色氨酸}3 类离子型受体通道的神经递质5\\textit{-羟基色氨酸}",
+    "replacement": "作用于5\\textit{-羟色胺}3 类离子型受体通道的神经递质5\\textit{-羟色胺}",
+    "agent": "terms",
+    "basis": "英文 PDF 第13章：serotonin (5-HT) acting at the 5-HT3 class of ionotropic receptor-channels。"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch13_all",
+  "line_start": 676,
+  "candidates": [
+   {
+    "original": "接近 0 毫伏的逆转电位",
+    "replacement": "接近 0 毫伏的反转电位",
+    "agent": "grammar",
+    "basis": "style_rules.md 一.8、二"
+   },
+   {
+    "original": "5\\textit{-羟基色氨酸}3 受体通道可渗透单价阳离子，并具有接近 0 毫伏的逆转电位",
+    "replacement": "5\\textit{-羟色胺}3 受体通道可渗透单价阳离子，并具有接近 0 毫伏的反转电位",
+    "agent": "terms",
+    "basis": "英文 PDF 第13章：5-HT3 receptor-channels；reversal potential。"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch13_all",
+  "line_start": 713,
+  "candidates": [
+   {
+    "original": "\\textit{查尔斯$\\cdot$查尔斯·谢灵顿}",
+    "replacement": "\\textit{查尔斯$\\cdot$谢灵顿}",
+    "agent": "grammar",
+    "basis": "style_rules.md 一.1 错别字"
+   },
+   {
+    "original": "查尔斯$\\cdot$查尔斯·谢灵顿",
+    "replacement": "查尔斯$\\cdot$谢灵顿",
+    "agent": "terms",
+    "basis": "英文 PDF 第13章：Charles Sherrington。"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch14_all",
+  "line_start": 46,
+  "candidates": [
+   {
+    "original": "5\\textit{-羟色氨}受体",
+    "replacement": "5\\textit{-羟色胺}受体",
+    "agent": "grammar",
+    "basis": "上下文术语及同章用字"
+   },
+   {
+    "original": "谷氨酸和5\\textit{-羟色氨}受体",
+    "replacement": "谷氨酸和5\\textit{-羟色胺}受体",
+    "agent": "terms",
+    "basis": "第599行已用“5-羟色胺”；领域通行译名"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch14_all",
+  "line_start": 65,
+  "candidates": [
+   {
+    "original": "和 $\\gamma$-组成的三聚体蛋白",
+    "replacement": "和 $\\gamma$-亚基组成的三聚体蛋白",
+    "agent": "grammar",
+    "basis": "上下文并列结构与语义"
+   },
+   {
+    "original": "$\\beta$-亚基和 $\\gamma$-组成的三聚体蛋白",
+    "replacement": "$\\beta$-亚基和 $\\gamma$-亚基组成的三聚体蛋白",
+    "agent": "terms",
+    "basis": "英文 PDF 摘录 an α-, β-, and γ-subunit"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch14_all",
+  "line_start": 402,
+  "candidates": [
+   {
+    "original": "\\textit{环磷酸腺苷依赖蛋白激酶}与",
+    "replacement": "\\textit{环磷酸鸟苷依赖蛋白激酶}与",
+    "agent": "grammar",
+    "basis": "上下文（cGMP 结合域）与术语一致性"
+   },
+   {
+    "original": "\\textit{环磷酸腺苷依赖蛋白激酶}与\\textit{蛋白激酶}A的不同之处",
+    "replacement": "\\textit{环磷酸鸟苷依赖蛋白激酶}与\\textit{蛋白激酶}A的不同之处",
+    "agent": "terms",
+    "basis": "第402行同句“\\text{环磷酸鸟苷}结合”证据"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch14_all",
+  "line_start": 596,
+  "candidates": [
+   {
+    "original": "5\\textit{-羟色氨}使",
+    "replacement": "5\\textit{-羟色胺}使",
+    "agent": "grammar",
+    "basis": "同章术语用字"
+   },
+   {
+    "original": "使退缩反射敏感，增强",
+    "replacement": "使退缩反射敏感化，增强",
+    "agent": "grammar",
+    "basis": "上下文语义"
+   },
+   {
+    "original": "释放的5\\textit{-羟色氨}使退缩反射",
+    "replacement": "释放的5\\textit{-羟色胺}使退缩反射",
+    "agent": "terms",
+    "basis": "第599行章内一致性"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch14_all",
+  "line_start": 611,
+  "candidates": [
+   {
+    "original": "5\\textit{-羟基色氨酸}受体",
+    "replacement": "5\\textit{-羟色胺}受体",
+    "agent": "grammar",
+    "basis": "上下文语义"
+   },
+   {
+    "original": "5\\textit{-羟基色氨酸}受体与刺激",
+    "replacement": "5\\textit{-羟色胺}受体与刺激",
+    "agent": "terms",
+    "basis": "上下文 5-HT 受体偶联 Gs"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch14_all",
+  "line_start": 613,
+  "candidates": [
+   {
+    "original": "说明了5\\textit{-羟基色氨酸}、",
+    "replacement": "说明了5\\textit{-羟色胺}、",
+    "agent": "grammar",
+    "basis": "上下文语义"
+   },
+   {
+    "original": "说明了5\\textit{-羟基色氨酸}、\\textit{环磷酸腺苷}",
+    "replacement": "说明了5\\textit{-羟色胺}、\\textit{环磷酸腺苷}",
+    "agent": "terms",
+    "basis": "上下文 5-HT 对 S 型通道的作用"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch14_all",
+  "line_start": 615,
+  "candidates": [
+   {
+    "original": "应用的5\\textit{-羟基色氨酸}无法",
+    "replacement": "应用的5\\textit{-羟色胺}无法",
+    "agent": "grammar",
+    "basis": "上下文语义"
+   },
+   {
+    "original": "应用的5\\textit{-羟基色氨酸}无法直接进入",
+    "replacement": "应用的5\\textit{-羟色胺}无法直接进入",
+    "agent": "terms",
+    "basis": "上下文 5-HT 扩散信使实验"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch14_all",
+  "line_start": 693,
+  "candidates": [
+   {
+    "original": "胃磨机节律",
+    "replacement": "胃磨节律",
+    "agent": "grammar",
+    "basis": "同章用词"
+   },
+   {
+    "original": "激活幽门和胃磨机节律",
+    "replacement": "激活幽门和胃磨节律",
+    "agent": "terms",
+    "basis": "章内一致性；第692行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch14_all",
+  "line_start": 762,
+  "candidates": [
+   {
+    "original": "5\\textit{-羟色氨}、",
+    "replacement": "5\\textit{-羟色胺}、",
+    "agent": "grammar",
+    "basis": "同章术语用字"
+   },
+   {
+    "original": "谷氨酸、5\\textit{-羟色氨}、多巴胺",
+    "replacement": "谷氨酸、5\\textit{-羟色胺}、多巴胺",
+    "agent": "terms",
+    "basis": "第599行章内一致性"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch14_all",
+  "line_start": 784,
+  "candidates": [
+   {
+    "original": "5\\textit{-羟色氨}通过",
+    "replacement": "5\\textit{-羟色胺}通过",
+    "agent": "grammar",
+    "basis": "同章术语用字"
+   },
+   {
+    "original": "5\\textit{-羟色氨}通过\\textit{环磷酸腺苷}",
+    "replacement": "5\\textit{-羟色胺}通过\\textit{环磷酸腺苷}",
+    "agent": "terms",
+    "basis": "第599行章内一致性"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch14_all",
+  "line_start": 785,
+  "candidates": [
+   {
+    "original": "5\\textit{-羟色氨}会改变",
+    "replacement": "5\\textit{-羟色胺}会改变",
+    "agent": "grammar",
+    "basis": "同章术语用字"
+   },
+   {
+    "original": "长时间接触5\\textit{-羟色氨}会改变",
+    "replacement": "长时间接触5\\textit{-羟色胺}会改变",
+    "agent": "terms",
+    "basis": "第599行章内一致性"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch15_all",
+  "line_start": 477,
+  "candidates": [
+   {
+    "original": "大多数突触前神经节只有 1 个活动区",
+    "replacement": "大多数突触前末梢只有 1 个活动区",
+    "agent": "grammar",
+    "basis": "上下文语义"
+   },
+   {
+    "original": "大多数突触前神经节只有",
+    "replacement": "大多数突触前末梢只有",
+    "agent": "terms",
+    "basis": "英文原文 presynaptic terminals；上下文"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch15_all",
+  "line_start": 1071,
+  "candidates": [
+   {
+    "original": "激活末梢代谢受体",
+    "replacement": "激活末梢的代谢型受体",
+    "agent": "grammar",
+    "basis": "句法与术语"
+   },
+   {
+    "original": "末梢代谢受体",
+    "replacement": "末梢代谢型受体",
+    "agent": "terms",
+    "basis": "本章内部用法"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch15_all",
+  "line_start": 1186,
+  "candidates": [
+   {
+    "original": "称为“抑郁”和“易化”的现象",
+    "replacement": "称为“抑制”和“易化”的现象",
+    "agent": "grammar",
+    "basis": "突触可塑性术语"
+   },
+   {
+    "original": "“抑郁”",
+    "replacement": "“抑制”",
+    "agent": "terms",
+    "basis": "英文原文 depression；本章内部用法"
+   }
+  ]
  }
 ]

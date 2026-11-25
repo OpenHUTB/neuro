@@ -1,0 +1,639 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch15_all",
+  "agent": "terms",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 119,
+      "line_end": 119,
+      "original": "四乙基铵",
+      "replacement": "四乙铵",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "同一种阻断剂在本章第 70、71、88 行均作“四乙铵”，此处“四乙基铵”为唯一异形。",
+      "confidence": 0.8,
+      "basis": "本章内部多数用法"
+    },
+    {
+      "id": "g002",
+      "line_start": 321,
+      "line_end": 321,
+      "original": "（称为故障）",
+      "replacement": "（称为失败）",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "量子分析中的 failure 指“释放失败”，不是设备“故障”；本章第 339、358 行均作“失败”。",
+      "confidence": 0.88,
+      "basis": "英文原文 failure；本章内部用法"
+    },
+    {
+      "id": "g003",
+      "line_start": 471,
+      "line_end": 471,
+      "original": "突触前神经节数",
+      "replacement": "突触前末梢数",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "此处指接触同一突触后细胞的突触前末梢（terminal/bouton）数量，译作“神经节（ganglion）”属概念错误。",
+      "confidence": 0.85,
+      "basis": "英文原文 presynaptic terminals；上下文"
+    },
+    {
+      "id": "g004",
+      "line_start": 477,
+      "line_end": 477,
+      "original": "大多数突触前神经节只有",
+      "replacement": "大多数突触前末梢只有",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "与第 471 行同源错误：具有 1 个活动区的是突触前末梢，而非神经节。",
+      "confidence": 0.85,
+      "basis": "英文原文 presynaptic terminals；上下文"
+    },
+    {
+      "id": "g005",
+      "line_start": 511,
+      "line_end": 511,
+      "original": "胞吞作用",
+      "replacement": "内吞作用",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "endocytosis 在本章另有 11 处作“内吞作用”，仅 6 处作“胞吞作用”；统一为多数用法的“内吞作用”。",
+      "confidence": 0.7,
+      "basis": "本章多数用法"
+    },
+    {
+      "id": "g006",
+      "line_start": 569,
+      "line_end": 569,
+      "original": "胞吞作用",
+      "replacement": "内吞作用",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "同 g005，图注中 endocytosis 统一为“内吞作用”。",
+      "confidence": 0.7,
+      "basis": "本章多数用法"
+    },
+    {
+      "id": "g007",
+      "line_start": 579,
+      "line_end": 579,
+      "original": "胞吞作用",
+      "replacement": "内吞作用",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "同 g005，统一 endocytosis 译名。",
+      "confidence": 0.7,
+      "basis": "本章多数用法"
+    },
+    {
+      "id": "g008",
+      "line_start": 597,
+      "line_end": 597,
+      "original": "（即涂层凹坑）",
+      "replacement": "（即包被凹坑）",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": " coated pit 在第 580、581 行作“包被凹坑/包被的凹坑”，此处“涂层凹坑”应统一。",
+      "confidence": 0.82,
+      "basis": "本章内部用法；coated pit 通行译名"
+    },
+    {
+      "id": "g009",
+      "line_start": 598,
+      "line_end": 598,
+      "original": "涂层凹坑从膜上夹断，并在细胞质中显示为涂层囊泡",
+      "replacement": "包被凹坑从膜上夹断，并在细胞质中显示为包被囊泡",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "同一句内 coated pit 与 coated vesicle 的“涂层”均应统一为第 580–581 行使用的“包被”。",
+      "confidence": 0.82,
+      "basis": "本章内部用法；coated pit/vesicle 通行译名"
+    },
+    {
+      "id": "g010",
+      "line_start": 599,
+      "line_end": 599,
+      "original": "包被坑形成",
+      "replacement": "包被凹坑形成",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "“包被坑”为“包被凹坑”的简写异形，本章其余处均作“包被凹坑”。",
+      "confidence": 0.8,
+      "basis": "本章内部用法"
+    },
+    {
+      "id": "g011",
+      "line_start": 603,
+      "line_end": 603,
+      "original": "胞吞动力学",
+      "replacement": "内吞动力学",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "小节标题中的 endocytosis 统一为“内吞”，与正文多数用法一致。",
+      "confidence": 0.7,
+      "basis": "本章多数用法"
+    },
+    {
+      "id": "g012",
+      "line_start": 617,
+      "line_end": 617,
+      "original": "胞吞作用",
+      "replacement": "内吞作用",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "同 g005，统一图注中的 endocytosis 译名。",
+      "confidence": 0.7,
+      "basis": "本章多数用法"
+    },
+    {
+      "id": "g013",
+      "line_start": 624,
+      "line_end": 624,
+      "original": "胞吞作用",
+      "replacement": "内吞作用",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "同 g005，统一图注中的 endocytosis 译名。",
+      "confidence": 0.7,
+      "basis": "本章多数用法"
+    },
+    {
+      "id": "g014",
+      "line_start": 680,
+      "line_end": 680,
+      "original": "致密核囊泡",
+      "replacement": "致密核心囊泡",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "dense-core vesicle 在本章第 610、619、1142 行作“致密核心囊泡”，此处“致密核囊泡”为异形。",
+      "confidence": 0.85,
+      "basis": "本章内部多数用法"
+    },
+    {
+      "id": "g015",
+      "line_start": 685,
+      "line_end": 685,
+      "original": "大致密核囊泡",
+      "replacement": "大致密核心囊泡",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "同 g014，large dense-core vesicle 统一为“（大）致密核心囊泡”。",
+      "confidence": 0.85,
+      "basis": "本章内部多数用法"
+    },
+    {
+      "id": "g016",
+      "line_start": 722,
+      "line_end": 722,
+      "original": "大量回收通路",
+      "replacement": "批量回收通路",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "bulk retrieval 在第 744 行作“批量回收”，此处“大量回收”应统一。",
+      "confidence": 0.72,
+      "basis": "本章内部用法"
+    },
+    {
+      "id": "g017",
+      "line_start": 723,
+      "line_end": 723,
+      "original": "这些未涂层的池",
+      "replacement": "这些未包被的凹坑",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "指 uncoated pits，pit 误译为“池（pool）”，且与第 722 行“未包被的凹坑”不一致。",
+      "confidence": 0.8,
+      "basis": "英文原文 uncoated pits；上下文"
+    },
+    {
+      "id": "g018",
+      "line_start": 731,
+      "line_end": 731,
+      "original": "亲完就跑",
+      "replacement": "亲吻和奔跑",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "kiss-and-run 在第 718 行作“亲吻和奔跑”，此处口语化“亲完就跑”应统一。",
+      "confidence": 0.82,
+      "basis": "本章内部用法"
+    },
+    {
+      "id": "g019",
+      "line_start": 736,
+      "line_end": 736,
+      "original": "超快胞吞作用",
+      "replacement": "超快内吞作用",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "同上，endocytosis 统一为“内吞作用”。",
+      "confidence": 0.7,
+      "basis": "本章多数用法"
+    },
+    {
+      "id": "g020",
+      "line_start": 740,
+      "line_end": 740,
+      "original": "涂层凹坑周围出现涂层",
+      "replacement": "包被凹坑周围出现包被",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "coated pit/coat 统一为“包被凹坑/包被”。",
+      "confidence": 0.8,
+      "basis": "本章内部用法；通行译名"
+    },
+    {
+      "id": "g021",
+      "line_start": 752,
+      "line_end": 752,
+      "original": "\\textit{突触泡蛋白}",
+      "replacement": "\\textit{小突触囊泡蛋白}",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "此句对应 synaptophysin（图 15-11 注第 764 行作“小突触囊泡蛋白”）；“突触泡蛋白”是 synaptobrevin，属两蛋白混同。",
+      "confidence": 0.72,
+      "basis": "图注内部对应；领域通行译名"
+    },
+    {
+      "id": "g022",
+      "line_start": 769,
+      "line_end": 769,
+      "original": "complexin",
+      "replacement": "复合蛋白",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "complexin 在本章第 855、907、921 行均作“复合蛋白”，此处保留英文应统一。",
+      "confidence": 0.78,
+      "basis": "本章内部用法"
+    },
+    {
+      "id": "g023",
+      "line_start": 792,
+      "line_end": 792,
+      "original": "\\textit{突触素}-1",
+      "replacement": "\\textit{突触蛋白}-1",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "synapsin 在本小节第 789–797 行均作“突触蛋白”，仅此处作“突触素-1”。",
+      "confidence": 0.82,
+      "basis": "本章内部多数用法"
+    },
+    {
+      "id": "g024",
+      "line_start": 849,
+      "line_end": 849,
+      "original": "突触小蛋白",
+      "replacement": "突触泡蛋白",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "与 syntaxin、SNAP-25 并列的是 synaptobrevin，本章通译“突触泡蛋白”；“突触小蛋白”为误写。",
+      "confidence": 0.82,
+      "basis": "本章第 752、768、832 行用法；英文原文"
+    },
+    {
+      "id": "g025",
+      "line_start": 851,
+      "line_end": 851,
+      "original": "\\textit{血清粘蛋白}",
+      "replacement": "\\textit{SM 蛋白}",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "SM protein 指 Sec1/Munc18 样蛋白，“血清粘蛋白（serum mucin）”为字面误译；括注已给出 sec1/Munc18 样蛋白可证。",
+      "confidence": 0.68,
+      "basis": "括注 sec1/Munc18 样蛋白；领域通行译名（术语表该条亦误）"
+    },
+    {
+      "id": "g026",
+      "line_start": 854,
+      "line_end": 854,
+      "original": "\\textit{血清粘蛋白}",
+      "replacement": "\\textit{SM 蛋白}",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "同 g025，核心融合机制中的 SM protein 应作“SM 蛋白”。",
+      "confidence": 0.68,
+      "basis": "上下文；领域通行译名"
+    },
+    {
+      "id": "g027",
+      "line_start": 905,
+      "line_end": 905,
+      "original": "complexin",
+      "replacement": "复合蛋白",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "同 g022，图注中 complexin 统一为“复合蛋白”。",
+      "confidence": 0.76,
+      "basis": "本章内部用法"
+    },
+    {
+      "id": "g028",
+      "line_start": 923,
+      "line_end": 923,
+      "original": "络合物",
+      "replacement": "复合蛋白",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "此处“络合物”指 complexin，与本章“复合蛋白”同物异名，且易与“复合物（complex）”混淆。",
+      "confidence": 0.75,
+      "basis": "上下文；本章“复合蛋白”用法"
+    },
+    {
+      "id": "g029",
+      "line_start": 926,
+      "line_end": 926,
+      "original": "络合物",
+      "replacement": "复合蛋白",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "同 g028。",
+      "confidence": 0.75,
+      "basis": "上下文；本章“复合蛋白”用法"
+    },
+    {
+      "id": "g030",
+      "line_start": 930,
+      "line_end": 930,
+      "original": "络合物",
+      "replacement": "复合蛋白",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "同 g028，“解除络合物介导的融合锁定”应为“解除复合蛋白介导……”。",
+      "confidence": 0.75,
+      "basis": "上下文；本章“复合蛋白”用法"
+    },
+    {
+      "id": "g031",
+      "line_start": 1023,
+      "line_end": 1023,
+      "original": "甘油二酯",
+      "replacement": "二酰甘油",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "diacylglycerol 在第 1024 行两处作“二酰甘油”，此处“甘油二酯”为同物异名。",
+      "confidence": 0.8,
+      "basis": "本章内部用法；DAG 通行译名"
+    },
+    {
+      "id": "g032",
+      "line_start": 1062,
+      "line_end": 1062,
+      "original": "称为突触前促进",
+      "replacement": "称为突触前易化",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "presynaptic facilitation 在第 1096 行作“突触前易化”，本章对同一概念并用“突触前促进”，应统一为“突触前易化”。",
+      "confidence": 0.72,
+      "basis": "本章内部用法；领域通行译名"
+    },
+    {
+      "id": "g033",
+      "line_start": 1063,
+      "line_end": 1063,
+      "original": "突触前促进",
+      "replacement": "突触前易化",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "同 g032，使本节“突触前抑制和突触前易化”并列一致。",
+      "confidence": 0.72,
+      "basis": "本章内部用法"
+    },
+    {
+      "id": "g034",
+      "line_start": 1071,
+      "line_end": 1071,
+      "original": "末梢代谢受体",
+      "replacement": "末梢代谢型受体",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "metabotropic receptor 在第 1063 行作“代谢型受体”，此处“代谢受体”为异形。",
+      "confidence": 0.8,
+      "basis": "本章内部用法"
+    },
+    {
+      "id": "g035",
+      "line_start": 1074,
+      "line_end": 1074,
+      "original": "促代谢受体",
+      "replacement": "代谢型受体",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "同 g034，“促代谢受体”为 metabotropic receptor 的另一异形。",
+      "confidence": 0.78,
+      "basis": "本章内部用法"
+    },
+    {
+      "id": "g036",
+      "line_start": 1075,
+      "line_end": 1075,
+      "original": "称为突触前促进",
+      "replacement": "称为突触前易化",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "同 g032，图注中 presynaptic facilitation 统一为“突触前易化”。",
+      "confidence": 0.72,
+      "basis": "本章内部用法"
+    },
+    {
+      "id": "g037",
+      "line_start": 1123,
+      "line_end": 1123,
+      "original": "“活跃区”",
+      "replacement": "“活性区”",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "active zone 在本章主要作“活动区/活性区”，“活跃区”为第三异形；按第 934 行小节标题用“活性区”统一。",
+      "confidence": 0.68,
+      "basis": "本章小节标题用法"
+    },
+    {
+      "id": "g038",
+      "line_start": 1161,
+      "line_end": 1161,
+      "original": "\\textit{血清粘蛋白}家族",
+      "replacement": "\\textit{SM 蛋白}家族",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "同 g025，要点中 SM protein 亦应作“SM 蛋白”。",
+      "confidence": 0.68,
+      "basis": "上下文；领域通行译名"
+    },
+    {
+      "id": "g039",
+      "line_start": 1186,
+      "line_end": 1186,
+      "original": "“抑郁”",
+      "replacement": "“抑制”",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "此处 depression 指突触抑制（synaptic depression），非情绪“抑郁”；本章第 991、997 行均作“突触抑制”。",
+      "confidence": 0.9,
+      "basis": "英文原文 depression；本章内部用法"
+    }
+  ],
+  "inventory": [
+    {"kind": "concept", "zh": "递质释放", "en": "transmitter release", "source": "glossary", "line_start": 1},
+    {"kind": "concept", "zh": "动作电位", "en": "action potential (AP)", "source": "glossary", "line_start": 8},
+    {"kind": "concept", "zh": "突触前末梢", "en": "presynaptic terminal", "source": "glossary", "line_start": 6},
+    {"kind": "concept", "zh": "兴奋性突触后电位", "en": "excitatory postsynaptic potential (EPSP)", "source": "glossary", "line_start": 18},
+    {"kind": "concept", "zh": "河豚毒素", "en": "tetrodotoxin (TTX)", "source": "glossary", "line_start": 27},
+    {"kind": "concept", "zh": "四乙铵", "en": "tetraethylammonium (TEA)", "source": "inferred", "line_start": 70},
+    {"kind": "concept", "zh": "电压门控钙通道", "en": "voltage-gated Ca2+ channel", "source": "inferred", "line_start": 104},
+    {"kind": "concept", "zh": "活动区/活性区", "en": "active zone", "source": "inferred", "line_start": 137},
+    {"kind": "concept", "zh": "花萼突触", "en": "calyx of Held", "source": "glossary", "line_start": 175},
+    {"kind": "concept", "zh": "斜方体", "en": "trapezoid body", "source": "inferred", "line_start": 175},
+    {"kind": "concept", "zh": "量子", "en": "quantum", "source": "inferred", "line_start": 288},
+    {"kind": "concept", "zh": "微型终板电位", "en": "miniature end-plate potential (mEPP)", "source": "inferred", "line_start": 296},
+    {"kind": "concept", "zh": "终板电位", "en": "end-plate potential (EPP)", "source": "inferred", "line_start": 296},
+    {"kind": "concept", "zh": "量子含量", "en": "quantal content", "source": "inferred", "line_start": 408},
+    {"kind": "concept", "zh": "突触小泡", "en": "synaptic vesicle", "source": "inferred", "line_start": 452},
+    {"kind": "concept", "zh": "胞吐作用", "en": "exocytosis", "source": "inferred", "line_start": 513},
+    {"kind": "concept", "zh": "内吞作用", "en": "endocytosis", "source": "inferred", "line_start": 511},
+    {"kind": "concept", "zh": "融合孔", "en": "fusion pore", "source": "inferred", "line_start": 645},
+    {"kind": "concept", "zh": "网格蛋白", "en": "clathrin", "source": "inferred", "line_start": 597},
+    {"kind": "concept", "zh": "包被凹坑", "en": "coated pit", "source": "inferred", "line_start": 597},
+    {"kind": "abbrev", "zh": "可溶性N-乙基马来酰亚胺敏感因子附着受体", "en": "soluble N-ethylmaleimide-sensitive factor attachment protein receptor (SNARE)", "source": "glossary", "line_start": 804},
+    {"kind": "abbrev", "zh": "N-乙基顺丁烯二酰亚胺敏感性的融合蛋白", "en": "N-ethylmaleimide-sensitive fusion protein (NSF)", "source": "glossary", "line_start": 858},
+    {"kind": "concept", "zh": "突触泡蛋白", "en": "synaptobrevin (VAMP)", "source": "inferred", "line_start": 832},
+    {"kind": "concept", "zh": "突触融合蛋白", "en": "syntaxin", "source": "inferred", "line_start": 768},
+    {"kind": "concept", "zh": "突触结合蛋白", "en": "synaptotagmin", "source": "glossary", "line_start": 752},
+    {"kind": "concept", "zh": "复合蛋白", "en": "complexin", "source": "inferred", "line_start": 855},
+    {"kind": "concept", "zh": "突触蛋白", "en": "synapsin", "source": "inferred", "line_start": 789},
+    {"kind": "concept", "zh": "哺乳动物非协调蛋白18", "en": "Munc18 (mammalian uncoordinated protein 18)", "source": "inferred", "line_start": 850},
+    {"kind": "concept", "zh": "Rab相互作用分子", "en": "Rab-interacting molecule (RIM)", "source": "glossary", "line_start": 770},
+    {"kind": "concept", "zh": "致密核心囊泡", "en": "dense-core vesicle", "source": "inferred", "line_start": 610},
+    {"kind": "concept", "zh": "强直刺激", "en": "tetanic stimulation (tetanus)", "source": "glossary", "line_start": 1015},
+    {"kind": "concept", "zh": "强直后增强", "en": "post-tetanic potentiation (PTP)", "source": "inferred", "line_start": 1018},
+    {"kind": "concept", "zh": "突触前抑制", "en": "presynaptic inhibition", "source": "inferred", "line_start": 1060},
+    {"kind": "concept", "zh": "突触前易化", "en": "presynaptic facilitation", "source": "inferred", "line_start": 1062},
+    {"kind": "concept", "zh": "代谢型受体", "en": "metabotropic receptor", "source": "inferred", "line_start": 1063},
+    {"kind": "symbol", "zh": "可释放量子数 n", "en": "number of releasable quanta (n)", "source": "inferred", "line_start": 370},
+    {"kind": "symbol", "zh": "释放概率 p", "en": "release probability (p)", "source": "inferred", "line_start": 370},
+    {"kind": "symbol", "zh": "量子响应大小 a", "en": "quantal response size (a)", "source": "inferred", "line_start": 370}
+  ],
+  "conflicts": [
+    {
+      "en": "active zone",
+      "variants": ["活动区", "活性区", "活跃区"],
+      "proposed_canonical": "活性区",
+      "basis": "第 934 行小节标题“融合机制嵌入在活性区的保守蛋白质支架中”及“活性区蛋白”等复合词；全章 three variants 并存，需专批统一"
+    },
+    {
+      "en": "endocytosis",
+      "variants": ["胞吞作用", "内吞作用"],
+      "proposed_canonical": "内吞作用",
+      "basis": "本章多数用法（内吞 11 处、胞吞 6 处），且“内吞作用”为通行译名"
+    },
+    {
+      "en": "SNARE (soluble NSF attachment protein receptor)",
+      "variants": ["可溶性N-乙基马来酰亚胺敏感因子附着受体", "靶膜可溶性N-乙基马来酰亚胺敏感因子附着受体", "v-靶膜可溶性N-乙基马来酰亚胺敏感因子附着受体", "靶膜靶膜可溶性N-乙基马来酰亚胺敏感因子附着受体"],
+      "proposed_canonical": "可溶性N-乙基马来酰亚胺敏感因子附着受体",
+      "basis": "v-SNARE/R-SNARE 不应带“靶膜”限定；第 828–833 行 v-/R- 前误加“靶膜”，t-/Q- 可简作“靶膜SNARE”"
+    },
+    {
+      "en": "complexin",
+      "variants": ["复合蛋白", "complexin", "络合物"],
+      "proposed_canonical": "复合蛋白",
+      "basis": "第 855、907、921、924 行均作“复合蛋白”；“络合物”易与 complex（复合物）混淆"
+    },
+    {
+      "en": "coated pit / coated vesicle",
+      "variants": ["涂层凹坑", "包被凹坑", "包被坑", "涂层囊泡", "包被囊泡"],
+      "proposed_canonical": "包被凹坑 / 包被囊泡",
+      "basis": "第 580–581 行的既有用法"
+    },
+    {
+      "en": "kiss-and-run / kiss-and-stay",
+      "variants": ["亲吻和奔跑", "亲完就跑", "亲吻和停留", "亲吻并停留"],
+      "proposed_canonical": "亲吻和奔跑 / 亲吻和停留",
+      "basis": "第 718 行首次定义处用法"
+    },
+    {
+      "en": "synaptophysin vs synaptobrevin",
+      "variants": ["突触泡蛋白（兼指两蛋白）", "小突触囊泡蛋白"],
+      "proposed_canonical": "synaptophysin=小突触囊泡蛋白；synaptobrevin=突触泡蛋白",
+      "basis": "图 15-11 注第 764 行与第 752 行对照；两蛋白混同"
+    },
+    {
+      "en": "synapsin",
+      "variants": ["突触蛋白", "突触素"],
+      "proposed_canonical": "突触蛋白",
+      "basis": "第 789–797 行多数用法"
+    },
+    {
+      "en": "SM protein (Sec1/Munc18-like protein)",
+      "variants": ["血清粘蛋白", "SM 蛋白"],
+      "proposed_canonical": "SM 蛋白",
+      "basis": "括注 sec1/Munc18 样蛋白；术语表“SM protein→血清粘蛋白”条亦属误译，需同步修订"
+    },
+    {
+      "en": "tetraethylammonium (TEA)",
+      "variants": ["四乙铵", "四乙基铵"],
+      "proposed_canonical": "四乙铵",
+      "basis": "第 70、71、88 行用法"
+    },
+    {
+      "en": "dense-core vesicle",
+      "variants": ["致密核心囊泡", "致密核囊泡"],
+      "proposed_canonical": "致密核心囊泡",
+      "basis": "第 610、619、1142 行用法"
+    },
+    {
+      "en": "diacylglycerol (DAG)",
+      "variants": ["甘油二酯", "二酰甘油"],
+      "proposed_canonical": "二酰甘油",
+      "basis": "第 1024 行两处用法；DAG 通行译名"
+    },
+    {
+      "en": "metabotropic receptor",
+      "variants": ["代谢型受体", "代谢受体", "促代谢受体"],
+      "proposed_canonical": "代谢型受体",
+      "basis": "第 1063 行用法"
+    },
+    {
+      "en": "failure (of release)",
+      "variants": ["故障", "失败"],
+      "proposed_canonical": "失败",
+      "basis": "第 339、358 行用法；quantal failure 指释放失败"
+    },
+    {
+      "en": "bulk retrieval / bulk endocytosis",
+      "variants": ["大量回收", "批量回收"],
+      "proposed_canonical": "批量回收",
+      "basis": "第 744 行用法"
+    },
+    {
+      "en": "presynaptic facilitation",
+      "variants": ["突触前促进", "突触前易化", "易化"],
+      "proposed_canonical": "突触前易化",
+      "basis": "第 1096 行用法；与“突触前抑制”并列"
+    },
+    {
+      "en": "serotonin (5-HT)",
+      "variants": ["5-羟色氨", "5-羟色胺"],
+      "proposed_canonical": "5-羟色胺",
+      "basis": "化学名规范用“胺”；本章 7 处误作“氨”，需专批统一"
+    },
+    {
+      "en": "SNARE complex",
+      "variants": ["复合体", "复合物"],
+      "proposed_canonical": "复合体",
+      "basis": "第 810、811、816、822、823、858、922、926 行用法；与 generic complex（复合物）区分"
+    },
+    {
+      "en": "synaptotagmin-1",
+      "variants": ["突触结合蛋白-1", "突触结合蛋白1"],
+      "proposed_canonical": "突触结合蛋白-1",
+      "basis": "第 752、875、883、892 行用法"
+    },
+    {
+      "en": "N-ethylmaleimide",
+      "variants": ["N-乙基马来酰亚胺", "N-乙基顺丁烯二酰亚胺"],
+      "proposed_canonical": "N-乙基马来酰亚胺",
+      "basis": "SNARE 全称（多处）用法；NSF 条译名用另一写法，需统一"
+    }
+  ],
+  "notes": "active zone（约 69 处，活动区/活性区各半）与 5-羟色胺（7 处）、内吞作用、SNARE 全称的完全统一超出本次 40 条 patch 上限，已只提交定位明确的高优先级改动，并在 conflicts 中给出规范译名供后续专批处理。第 828–833 行 v-/R-SNARE 的“靶膜”前缀及“靶膜靶膜”叠字属结构性误译，改动面大且易误伤，仅登记未逐条 patch。"
+}

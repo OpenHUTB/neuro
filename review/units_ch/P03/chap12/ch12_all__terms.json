@@ -1,0 +1,751 @@
+{
+ "schema_version": "1.0",
+ "unit_id": "ch12_all",
+ "agent": "terms",
+ "status": "ok",
+ "patches": [
+  {
+   "id": "g001",
+   "line_start": 31,
+   "line_end": 31,
+   "original": "一个末端的“心轴”定义了",
+   "replacement": "一个末端的“树状分支”定义了",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "英文原文为 terminal \"arbor\"，指神经末梢的树枝状分支；“心轴”是 arbor（芯轴/心轴）的机械义误译，与突触形态无关。",
+   "confidence": 0.82,
+   "basis": "chap12_en_excerpt.txt 第88行：A terminal “arbor” defines the area of the motor end-plate"
+  },
+  {
+   "id": "g002",
+   "line_start": 59,
+   "line_end": 59,
+   "original": "突触结节包含合成和释放",
+   "replacement": "突触扣结包含合成和释放",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同章第29、40行均作“突触扣结”（synaptic bouton），此处“突触结节”为同概念异名，统一为全章已用的“突触扣结”。",
+   "confidence": 0.9,
+   "basis": "glossary_hits_ch12_all.json synaptic boutons→突触扣结；本章第29、40行"
+  },
+  {
+   "id": "g003",
+   "line_start": 65,
+   "line_end": 65,
+   "original": "可以使用 $\\alpha$-金环蛇毒素（$\\alpha$BTX）研究\\textit{乙酰胆碱}受体的分布，$\\alpha$-金环蛇毒素（$\\alpha$BTX）是一种从",
+   "replacement": "可以使用 $\\alpha$-银环蛇毒素（$\\alpha$BTX）研究\\textit{乙酰胆碱}受体的分布，$\\alpha$-银环蛇毒素（$\\alpha$BTX）是一种从",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "α-bungarotoxin 因蛇属 Bungarus 得名，通行译名为“α-银环蛇毒素”；同章第75、420、485行均作“银环蛇毒素”，仅此处及第135行作“金环蛇毒素”。",
+   "confidence": 0.9,
+   "basis": "chap12_en_excerpt.txt 第115–116行：α-bungarotoxin (αBTX) ... Bungarus multicinctus；本章第75、420行"
+  },
+  {
+   "id": "g004",
+   "line_start": 66,
+   "line_end": 66,
+   "original": "碘化 BTX（125I-$\\alpha$BTX）",
+   "replacement": "碘化 BTX（$^{125}$I-$\\alpha$BTX）",
+   "category": "体例统一",
+   "severity": "minor",
+   "rationale": "放射性核素 125 应作上标 $^{125}$I，与本章其余公式/单位的上标体例一致；现值 125I 为平排，易误读为 125×I。",
+   "confidence": 0.8,
+   "basis": "chap12_en_excerpt.txt 第119行 iodinated BTX (125I-αBTX)；style_rules.md 四、数字/公式改动须有依据"
+  },
+  {
+   "id": "g005",
+   "line_start": 135,
+   "line_end": 135,
+   "original": "$\\alpha$-金环蛇毒素是从\\textit{金环蛇}的毒液中提取的",
+   "replacement": "$\\alpha$-银环蛇毒素是从\\textit{银环蛇}的毒液中提取的",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "原文蛇种为 Bungarus multicinctus，中文正名为“银环蛇”（“金环蛇”对应 Bungarus fasciatus），且毒素名须与第65行统一为“α-银环蛇毒素”。",
+   "confidence": 0.9,
+   "basis": "glossary_hits_ch12_all.json Bungarus multicinctus→银环蛇（source_line 926）；chap12_en_excerpt.txt 第116行"
+  },
+  {
+   "id": "g006",
+   "line_start": 173,
+   "line_end": 173,
+   "original": "和本章末尾的附言所示",
+   "replacement": "和本章末尾的后记所示",
+   "category": "体例统一",
+   "severity": "minor",
+   "rationale": "本章末节标题为“后记：终板电流可从等效回路中计算”（第626行），此处“附言”为同节异称，统一为“后记”（英文 Postscript）。",
+   "confidence": 0.85,
+   "basis": "本章第626行 \\section{后记…}；chap12_en_excerpt.txt 第58行 Postscript"
+  },
+  {
+   "id": "g007",
+   "line_start": 386,
+   "line_end": 386,
+   "original": "阶梯迹线为A部分 6 条",
+   "replacement": "阶梯迹线为 A 部分 6 条",
+   "category": "体例统一",
+   "severity": "minor",
+   "rationale": "图注分图引用体例为“A 部分”（见第685行“B. A 部分所示时间”），此处“A部分”缺空格且与全书图注体例不一致。",
+   "confidence": 0.8,
+   "basis": "本章第685行图注；style_rules.md 二、体例约定"
+  },
+  {
+   "id": "g008",
+   "line_start": 465,
+   "line_end": 465,
+   "original": "从电斑中纯化了受体，电斑是专门的",
+   "replacement": "从电板中纯化了受体，电板是专门的",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "electroplaque 在本章图12_2注释中译为“电板”（第138、140行），此处“电斑”为同概念异名且非通行译法，统一为“电板”。",
+   "confidence": 0.82,
+   "basis": "本章第138、140行“电板”；chap12_en_excerpt.txt 第58行 Postscript 段落外图注体系"
+  },
+  {
+   "id": "g009",
+   "line_start": 501,
+   "line_end": 501,
+   "original": "甘氨酸和5\\textit{-羟色氨}的受体",
+   "replacement": "甘氨酸和 5\\textit{-羟色胺}的受体",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "5-hydroxytryptamine（5-HT，血清素）中文正名为“5-羟色胺”，“羟色氨”为错字（氨/胺混用），且数字与汉字间应留空格。",
+   "confidence": 0.95,
+   "basis": "药理学/生理学通行译名 5-羟色胺；本章列举 GABA、甘氨酸同类递质受体"
+  },
+  {
+   "id": "g010",
+   "line_start": 522,
+   "line_end": 522,
+   "original": "2 个 a4 亚基和 3 个 b2 亚基",
+   "replacement": "2 个 $\\alpha$4 亚基和 3 个 $\\beta$2 亚基",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "神经元烟碱受体亚型为 α4β2，此处 a4/b2 系 α/β 的拉丁字母误录；同章第496行已用“$\\alpha$7 亚型”体例。",
+   "confidence": 0.9,
+   "basis": "本章第496行“（$\\alpha$7 亚型）”；第523行“肌肉受体的$\\alpha$亚基和$\\beta$亚基”"
+  },
+  {
+   "id": "g011",
+   "line_start": 550,
+   "line_end": 550,
+   "original": "第~\\ref{chap:chap57} 章",
+   "replacement": "第~\\ref{chap:chap57}~章",
+   "category": "体例统一",
+   "severity": "minor",
+   "rationale": "本章交叉引用统一写作“第~\\ref{...}~章”（见第62、67、173行），此处“} 章”缺不换行空格，排版会出现断行。",
+   "confidence": 0.85,
+   "basis": "本章第62、67、173、208行同一体例"
+  },
+  {
+   "id": "g012",
+   "line_start": 554,
+   "line_end": 554,
+   "original": "通过X 射线晶体研究揭示",
+   "replacement": "通过 X 射线晶体研究揭示",
+   "category": "体例统一",
+   "severity": "minor",
+   "rationale": "中文与拉丁字母/数字间留空格为全书排版体例，本节标题“通过X 射线”缺前置空格，与正文“X 射线晶体学”写法不一致。",
+   "confidence": 0.75,
+   "basis": "style_rules.md 二、体例约定；本章第556、562行"
+  },
+  {
+   "id": "g013",
+   "line_start": 582,
+   "line_end": 582,
+   "original": "被认为形成选择性滤波器",
+   "replacement": "被认为形成选择性过滤器",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "selectivity filter 本章译名不统一：第361、520、583行作“选择性过滤器”，仅此处作“选择性滤波器”；统一为“选择性过滤器”。",
+   "confidence": 0.85,
+   "basis": "本章第361、520、583行“选择性过滤器”"
+  },
+  {
+   "id": "g014",
+   "line_start": 610,
+   "line_end": 610,
+   "original": "4.神经肌肉传递的安全系数",
+   "replacement": "4. 神经肌肉传递的安全系数",
+   "category": "体例统一",
+   "severity": "minor",
+   "rationale": "“要点”列表其余各项均为“1. ”“2. ”（数字+点+空格），此处“4.”后缺空格，体例不一致。",
+   "confidence": 0.85,
+   "basis": "本章第597、601、606、614行列表体例"
+  },
+  {
+   "id": "g015",
+   "line_start": 619,
+   "line_end": 619,
+   "original": "1 个 $\\beta$-$\\gamma$-亚基和 $\\delta$-亚基组成",
+   "replacement": "1 个 $\\beta$-亚基、1 个 $\\gamma$-亚基和 1 个 $\\delta$-亚基组成",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "原文把 β、γ 合并成“1 个 \\beta$-\\gamma$-亚基”，与第467、475行“1 个 β-亚基、1 个 γ-亚基和 1 个 δ-亚基”及五聚体（2α+β+γ+δ）组成矛盾。",
+   "confidence": 0.85,
+   "basis": "本章第467、475行；chap12_en_excerpt.txt 第466行前后亚基组成描述"
+  },
+  {
+   "id": "g016",
+   "line_start": 646,
+   "line_end": 646,
+   "original": "该回路具有 3 个平行的电流。",
+   "replacement": "该回路具有 3 个并联的电流。",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "电路语境中 parallel 应译“并联”（第635行已作“3 个并联电流通路”），此处“平行的电流”为直译，术语不统一。",
+   "confidence": 0.8,
+   "basis": "本章第635行“3 个并联电流通路”"
+  },
+  {
+   "id": "g017",
+   "line_start": 647,
+   "line_end": 647,
+   "original": "由串联的\\textit{乙酰胆碱}受体在突触后膜上产生的电位差与\\textit{乙酰胆碱}受体（$ g_{\\text{EPSP}} $）的电导（$E_{\\text{EPSP}}$）组成",
+   "replacement": "由串联的\\textit{乙酰胆碱}受体在突触后膜上产生的电位差（$E_{\\text{EPSP}}$）与\\textit{乙酰胆碱}受体通道的电导（$ g_{\\text{EPSP}} $）组成",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "符号与所指错位：$g_{\\text{EPSP}}$ 是电导、$E_{\\text{EPSP}}$ 是反转电位（见第264、667行及文本框12_1），此处却把 g 标在“电导”前、E 标在其后，须按“电位差（E）/电导（g）”对应关系改正。",
+   "confidence": 0.75,
+   "basis": "本章第264、374、667行；box:12_1 符号定义"
+  },
+  {
+   "id": "g018",
+   "line_start": 648,
+   "line_end": 648,
+   "original": "的细胞静息电位与静息通道的电导",
+   "replacement": "的电池与静息通道的电导",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "等效回路中代表静息电位的是“电池”（battery），原文为 the resting potential of the cell represented by a battery；此处“细胞静息电位”把 battery 误作 cell，导致“电位与电导串联”不成电路元件。",
+   "confidence": 0.75,
+   "basis": "本章第648行同句“另一个电导路径…串联组成”；第755行同类表述"
+  },
+  {
+   "id": "g019",
+   "line_start": 662,
+   "line_end": 662,
+   "original": "该通路的电导率与打开的通道数成正比",
+   "replacement": "该通路的电导与打开的通道数成正比",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "conductance 为“电导”（单位 S），conductivity 才是“电导率”；本条讨论 g_EPSP 与开放通道数成正比，应为电导，与第663行“电导为 0”一致。",
+   "confidence": 0.85,
+   "basis": "本章第663、664行“电导”；第269–273行 g=n×γ"
+  },
+  {
+   "id": "g020",
+   "line_start": 671,
+   "line_end": 671,
+   "original": "L_{\\text{EPSP}} = g_{\\text{EPSP}}",
+   "replacement": "I_{\\text{EPSP}} = g_{\\text{EPSP}}",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "电流符号应为 $I_{\\text{EPSP}}$，此处拉丁字母 L 误录；同式第730行、第669行均作 I_EPSP。",
+   "confidence": 0.92,
+   "basis": "本章第669、730行；第264行公式 I_EPSP"
+  },
+  {
+   "id": "g021",
+   "line_start": 700,
+   "line_end": 700,
+   "original": "通过静止通道（$V_m - E_l$）的向外驱动力",
+   "replacement": "通过静息通道（$V_m - E_l$）的向外驱动力",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "resting channel 本章统一作“静息通道”（第637、661、702、715、721行），此处“静止通道”为异名。",
+   "confidence": 0.9,
+   "basis": "本章第637、661、702、715行“静息通道”"
+  },
+  {
+   "id": "g022",
+   "line_start": 724,
+   "line_end": 724,
+   "original": "I_{\\text{EPSP}} + I_1 = 0.",
+   "replacement": "I_{\\text{EPSP}} + I_l = 0.",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "静息（泄漏）通道电流符号为 $I_l$（字母 l，见第682、692、703、715、728行），此处下标误录为数字 1，导致公式与正文符号不符。",
+   "confidence": 0.9,
+   "basis": "本章第692、703、728、734行 $I_l$"
+  },
+  {
+   "id": "g023",
+   "line_start": 755,
+   "line_end": 755,
+   "original": "2 个细胞的电动势的加权平均值",
+   "replacement": "2 个电池的电动势的加权平均值",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "句意为两个电池（g_EPSP 通路与静息通路）的电动势加权平均，原文为 two batteries；此处“细胞”（cell）系 battery 误译。",
+   "confidence": 0.82,
+   "basis": "本章第648行“电池值”；第756行“加权因子由 2 个电导的相对大小给出”"
+  },
+  {
+   "id": "g024",
+   "line_start": 796,
+   "line_end": 796,
+   "original": "\\delta = V_m - E_1 = -15 \\, \\textit{mV} - (-90 \\, \\textit{mV}) = 75.",
+   "replacement": "\\delta = V_m - E_l = -15 \\, \\textit{mV} - (-90 \\, \\textit{mV}) = 75 \\, \\textit{mV}.",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "静息电位符号为 $E_l$（字母 l），此处下标误作数字 1；且峰值振幅结果缺单位 mV，与本章“数值+单位”体例及第760、790行不一致。",
+   "confidence": 0.85,
+   "basis": "本章第648、682、734、760行 $E_l$ 与 mV 单位体例"
+  }
+ ],
+ "inventory": [
+  {
+   "kind": "concept",
+   "zh": "神经肌肉接头",
+   "en": "neuromuscular junction",
+   "source": "pdf",
+   "line_start": 28
+  },
+  {
+   "kind": "concept",
+   "zh": "运动终板",
+   "en": "motor end-plate",
+   "source": "pdf",
+   "line_start": 28
+  },
+  {
+   "kind": "concept",
+   "zh": "突触扣结",
+   "en": "synaptic bouton",
+   "source": "glossary",
+   "line_start": 29
+  },
+  {
+   "kind": "concept",
+   "zh": "曲张体",
+   "en": "varicosity",
+   "source": "pdf",
+   "line_start": 29
+  },
+  {
+   "kind": "concept",
+   "zh": "活动区",
+   "en": "active zone",
+   "source": "pdf",
+   "line_start": 60
+  },
+  {
+   "kind": "concept",
+   "zh": "突触间隙",
+   "en": "synaptic cleft",
+   "source": "glossary",
+   "line_start": 83
+  },
+  {
+   "kind": "concept",
+   "zh": "初级褶皱／连接褶皱",
+   "en": "primary folds / junctional folds",
+   "source": "pdf",
+   "line_start": 53
+  },
+  {
+   "kind": "concept",
+   "zh": "基底层（基底膜）",
+   "en": "basal lamina (basement membrane)",
+   "source": "pdf",
+   "line_start": 85
+  },
+  {
+   "kind": "concept",
+   "zh": "乙酰胆碱",
+   "en": "acetylcholine (ACh)",
+   "source": "pdf",
+   "line_start": 16
+  },
+  {
+   "kind": "abbrev",
+   "zh": "ACh",
+   "en": "acetylcholine",
+   "source": "pdf",
+   "line_start": 30
+  },
+  {
+   "kind": "concept",
+   "zh": "烟碱乙酰胆碱受体",
+   "en": "nicotinic ACh receptor",
+   "source": "glossary",
+   "line_start": 18
+  },
+  {
+   "kind": "concept",
+   "zh": "乙酰胆碱酯酶",
+   "en": "acetylcholinesterase (AChE)",
+   "source": "glossary",
+   "line_start": 86
+  },
+  {
+   "kind": "concept",
+   "zh": "终板电位",
+   "en": "end-plate potential",
+   "source": "pdf",
+   "line_start": 99
+  },
+  {
+   "kind": "concept",
+   "zh": "兴奋性突触后电位",
+   "en": "excitatory postsynaptic potential (EPSP)",
+   "source": "glossary",
+   "line_start": 97
+  },
+  {
+   "kind": "concept",
+   "zh": "微终板电位",
+   "en": "miniature end-plate potential",
+   "source": "inferred",
+   "line_start": 195
+  },
+  {
+   "kind": "abbrev",
+   "zh": "mEPSP",
+   "en": "miniature excitatory postsynaptic potential",
+   "source": "glossary",
+   "line_start": 199
+  },
+  {
+   "kind": "concept",
+   "zh": "量子（递质量子）",
+   "en": "quantum",
+   "source": "inferred",
+   "line_start": 206
+  },
+  {
+   "kind": "concept",
+   "zh": "电压钳",
+   "en": "voltage clamp",
+   "source": "glossary",
+   "line_start": 171
+  },
+  {
+   "kind": "concept",
+   "zh": "膜片钳",
+   "en": "patch clamp",
+   "source": "inferred",
+   "line_start": 230
+  },
+  {
+   "kind": "symbol",
+   "zh": "单通道电导 γ",
+   "en": "single-channel conductance (γ)",
+   "source": "pdf",
+   "line_start": 237
+  },
+  {
+   "kind": "symbol",
+   "zh": "pS（皮西门子）",
+   "en": "picosiemens",
+   "source": "glossary",
+   "line_start": 268
+  },
+  {
+   "kind": "concept",
+   "zh": "反转电位",
+   "en": "reversal potential",
+   "source": "inferred",
+   "line_start": 276
+  },
+  {
+   "kind": "concept",
+   "zh": "α-银环蛇毒素",
+   "en": "α-bungarotoxin",
+   "source": "pdf",
+   "line_start": 65
+  },
+  {
+   "kind": "abbrev",
+   "zh": "αBTX",
+   "en": "α-bungarotoxin",
+   "source": "pdf",
+   "line_start": 65
+  },
+  {
+   "kind": "concept",
+   "zh": "箭毒／D-筒箭毒碱",
+   "en": "curare / D-tubocurarine",
+   "source": "inferred",
+   "line_start": 109
+  },
+  {
+   "kind": "concept",
+   "zh": "石纹电鳐",
+   "en": "Torpedo marmorata",
+   "source": "glossary",
+   "line_start": 138
+  },
+  {
+   "kind": "concept",
+   "zh": "电板",
+   "en": "electroplaque",
+   "source": "inferred",
+   "line_start": 138
+  },
+  {
+   "kind": "concept",
+   "zh": "脱敏",
+   "en": "desensitization",
+   "source": "inferred",
+   "line_start": 428
+  },
+  {
+   "kind": "concept",
+   "zh": "重症肌无力",
+   "en": "myasthenia gravis",
+   "source": "inferred",
+   "line_start": 547
+  },
+  {
+   "kind": "concept",
+   "zh": "慢通道综合症",
+   "en": "slow channel syndrome",
+   "source": "inferred",
+   "line_start": 550
+  },
+  {
+   "kind": "abbrev",
+   "zh": "pLGIC（五聚体配体门控离子通道）",
+   "en": "pentameric ligand-gated ion channel",
+   "source": "glossary",
+   "line_start": 501
+  },
+  {
+   "kind": "concept",
+   "zh": "半胱氨酸环",
+   "en": "Cys-loop",
+   "source": "glossary",
+   "line_start": 501
+  },
+  {
+   "kind": "concept",
+   "zh": "选择性过滤器",
+   "en": "selectivity filter",
+   "source": "inferred",
+   "line_start": 361
+  },
+  {
+   "kind": "concept",
+   "zh": "电压门控通道",
+   "en": "voltage-gated channel",
+   "source": "inferred",
+   "line_start": 102
+  },
+  {
+   "kind": "concept",
+   "zh": "安全系数",
+   "en": "safety factor",
+   "source": "inferred",
+   "line_start": 104
+  },
+  {
+   "kind": "concept",
+   "zh": "等效回路",
+   "en": "equivalent circuit",
+   "source": "pdf",
+   "line_start": 635
+  },
+  {
+   "kind": "style",
+   "zh": "后记",
+   "en": "Postscript",
+   "source": "pdf",
+   "line_start": 626
+  },
+  {
+   "kind": "style",
+   "zh": "要点",
+   "en": "Highlights",
+   "source": "pdf",
+   "line_start": 595
+  }
+ ],
+ "conflicts": [
+  {
+   "en": "α-bungarotoxin",
+   "variants": [
+    "α-金环蛇毒素",
+    "α-银环蛇毒素"
+   ],
+   "proposed_canonical": "α-银环蛇毒素",
+   "basis": "bungarotoxin 源自 Bungarus（银环蛇属），且本章第75、420、485行已用“银环蛇毒素”，第65、135行为异名。"
+  },
+  {
+   "en": "Bungarus multicinctus",
+   "variants": [
+    "金环蛇",
+    "银环蛇"
+   ],
+   "proposed_canonical": "银环蛇",
+   "basis": "glossary 第125–128行 Bungarus multicinctus→银环蛇；英文摘录第116行明确蛇种为 Bungarus multicinctus。金环蛇对应 Bungarus fasciatus，为另一物种。"
+  },
+  {
+   "en": "synaptic bouton",
+   "variants": [
+    "突触扣结",
+    "突触结节"
+   ],
+   "proposed_canonical": "突触扣结",
+   "basis": "术语表 synaptic boutons→突触扣结；本章第29、40行亦用此名，第59行“突触结节”为孤例。"
+  },
+  {
+   "en": "succinylcholine",
+   "variants": [
+    "琥珀酰胆碱",
+    "琥珀胆碱"
+   ],
+   "proposed_canonical": "琥珀酰胆碱",
+   "basis": "同一药物在第436、437行相邻两句出现两种译名，前者为药品规范名。"
+  },
+  {
+   "en": "selectivity filter",
+   "variants": [
+    "选择性过滤器",
+    "选择性滤波器"
+   ],
+   "proposed_canonical": "选择性过滤器",
+   "basis": "本章第361、520、583行作“过滤器”，仅第582行作“滤波器”；filter 与滤波器（electronic filter）易混。"
+  },
+  {
+   "en": "electroplaque",
+   "variants": [
+    "电板",
+    "电斑"
+   ],
+   "proposed_canonical": "电板",
+   "basis": "图12_2注释（第138、140行）用“电板”，第465行“电斑”为孤例且非通行译名。"
+  },
+  {
+   "en": "resting channel",
+   "variants": [
+    "静息通道",
+    "静止通道"
+   ],
+   "proposed_canonical": "静息通道",
+   "basis": "本章第637、661、702、715、721行统一作“静息通道”，第700行“静止通道”为异名。"
+  },
+  {
+   "en": "conductance",
+   "variants": [
+    "电导",
+    "电导率"
+   ],
+   "proposed_canonical": "电导",
+   "basis": "电导单位为 S；电导率（conductivity）为另一物理量。第662行误作“电导率”，与第663、664行冲突。"
+  },
+  {
+   "en": "battery (equivalent circuit)",
+   "variants": [
+    "电池",
+    "细胞"
+   ],
+   "proposed_canonical": "电池",
+   "basis": "等效回路中的 voltage source 为 battery；第648、755行出现“细胞静息电位”“2 个细胞”，与第648行“电池值”不符。"
+  },
+  {
+   "en": "nicotinic ACh receptor",
+   "variants": [
+    "烟碱乙酰胆碱受体",
+    "烟碱型乙酰胆碱受体",
+    "烟碱受体"
+   ],
+   "proposed_canonical": "烟碱乙酰胆碱受体（首次出现后可简称烟碱受体）",
+   "basis": "第473、547行作“烟碱型”，其余作“烟碱”；建议全章统一，简称“烟碱受体”仅在已明确指代后使用。"
+  },
+  {
+   "en": "pentameric ligand-gated ion channel (pLGIC)",
+   "variants": [
+    "五聚体配体门控离子通道",
+    "五聚体家族配体门控通道"
+   ],
+   "proposed_canonical": "五聚体配体门控离子通道",
+   "basis": "术语表 pLGIC→五聚体配体门控离子通道；第350行“五聚体家族配体门控通道”为变体。"
+  },
+  {
+   "en": "muscle membrane / sarcolemma",
+   "variants": [
+    "肌纤维膜",
+    "肌膜",
+    "肌肉膜",
+    "终板膜"
+   ],
+   "proposed_canonical": "肌纤维膜（终板区可作终板膜）",
+   "basis": "第41行“肌纤维膜”、第96/87行“肌肉膜”、第597行“肌膜”混用；同一结构四种称法。"
+  },
+  {
+   "en": "voltage clamp",
+   "variants": [
+    "电压钳",
+    "电压钳制"
+   ],
+   "proposed_canonical": "电压钳",
+   "basis": "术语表 Voltage-clamp→电压钳；第180、184行作“电压钳制”，第171行作“电压钳”。"
+  },
+  {
+   "en": "Postscript",
+   "variants": [
+    "后记",
+    "附言"
+   ],
+   "proposed_canonical": "后记",
+   "basis": "本章第626行节标题为“后记”，第173行正文却称“附言”。"
+  },
+  {
+   "en": "5-hydroxytryptamine (5-HT)",
+   "variants": [
+    "5-羟色氨",
+    "5-羟色胺"
+   ],
+   "proposed_canonical": "5-羟色胺",
+   "basis": "胺类递质正名为“5-羟色胺”；“氨”为错字。"
+  },
+  {
+   "en": "α4β2 nicotinic receptor",
+   "variants": [
+    "a4/b2",
+    "α4/β2"
+   ],
+   "proposed_canonical": "α4、β2",
+   "basis": "第522行用拉丁字母 a4、b2，第496行用“$\\alpha$7 亚型”，符号体系不一致。"
+  },
+  {
+   "en": "minus sign in values",
+   "variants": [
+    "−90",
+    "–90",
+    "-90"
+   ],
+   "proposed_canonical": "−90（U+2212）",
+   "basis": "第183、233、326、760行混用 U+2212 减号与 en dash/连字符，数值负号应统一为数学减号。"
+  },
+  {
+   "en": "I_EPSP (current symbol)",
+   "variants": [
+    "I_{\\text{EPSP}}",
+    "L_{\\text{EPSP}}"
+   ],
+   "proposed_canonical": "I_{\\text{EPSP}}",
+   "basis": "第671行公式左侧误作 L，其余各处（第264、669、730行）均为 I。"
+  },
+  {
+   "en": "I_l (resting current)",
+   "variants": [
+    "I_l",
+    "I_1"
+   ],
+   "proposed_canonical": "I_l",
+   "basis": "第724行下标误为数字 1，与第682、692、703、728行字母 l 不符。"
+  },
+  {
+   "en": "E_l (resting potential)",
+   "variants": [
+    "E_l",
+    "E_1"
+   ],
+   "proposed_canonical": "E_l",
+   "basis": "第796行下标误为数字 1，与第648、682、734、760行字母 l 不符。"
+  }
+ ],
+ "notes": "已通读 1–799 行全文。未改动任何 LaTeX 命令、\\label/\\ref/\\href 及 figure/tabular 环境；仅修正 caption 文字与正文术语、符号。语法类问题（如第334行“也是如此”逻辑、第430行“脱敏响应响应”、第499行“他们”）按分工留给语法 agent，未列入 patch。第109行“箭毒”与第133行“D-筒箭毒碱”为总称/具体化合物关系，不视为冲突。"
+}

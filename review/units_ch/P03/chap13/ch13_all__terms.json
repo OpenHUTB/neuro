@@ -1,0 +1,930 @@
+{
+ "schema_version": "1.0",
+ "unit_id": "ch13_all",
+ "agent": "terms",
+ "status": "flagged",
+ "patches": [
+  {
+   "id": "g001",
+   "line_start": 81,
+   "line_end": 81,
+   "original": "灰色类型 I 和 II",
+   "replacement": "格雷 I 型和 II 型",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "同一英文 Gray types I and II 在本章既作“灰色类型 I 和 II”，又在图 13-2 图注作“格雷 I 型和 II 型”；统一为“格雷 I 型和 II 型”。",
+   "confidence": 0.96,
+   "basis": "英文 PDF 第13章：Gray types I and II；本章图 13-2 图注已用“格雷 I 型和 II 型”。"
+  },
+  {
+   "id": "g002",
+   "line_start": 102,
+   "line_end": 102,
+   "original": "轴突、轴体和轴突-轴突",
+   "replacement": "轴-树突、轴-体和轴-轴",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "英文为 axodendritic, axosomatic, axo-axonic；原译把 axodendritic 误作“轴突”，且三个复合词均未按“轴-树/轴-体/轴-轴”体例译出。",
+   "confidence": 0.93,
+   "basis": "英文 PDF 第13章：axodendritic, axosomatic, and axo-axonic。"
+  },
+  {
+   "id": "g003",
+   "line_start": 294,
+   "line_end": 294,
+   "original": "突触后密度",
+   "replacement": "突触后致密物",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "postsynaptic density 在本章有“突触后致密物”（术语表规范）与“突触后密度”两译；小节标题应统一为规范译名。",
+   "confidence": 0.95,
+   "basis": "术语表：postsynaptic density (PSD)=突触后致密物；本章其余处多用“突触后致密物”。"
+  },
+  {
+   "id": "g004",
+   "line_start": 321,
+   "line_end": 321,
+   "original": "突触后密度蛋白",
+   "replacement": "突触后致密物蛋白",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "图注中同一 PSD 概念前后混用；统一为“突触后致密物蛋白”。",
+   "confidence": 0.9,
+   "basis": "术语表：postsynaptic density (PSD)=突触后致密物；同句已用“突触后致密物-95”。"
+  },
+  {
+   "id": "g005",
+   "line_start": 402,
+   "line_end": 402,
+   "original": "逆转电位",
+   "replacement": "反转电位",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "reversal potential 本章主要作“反转电位”，此处作“逆转电位”，应统一。",
+   "confidence": 0.95,
+   "basis": "英文 PDF 第13章：reversal potential；本章第 585、591、600 行均作“反转电位”。"
+  },
+  {
+   "id": "g006",
+   "line_start": 415,
+   "line_end": 415,
+   "original": "同时发生探测器",
+   "replacement": "符合检测器",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "coincidence detector 在本章“要点”第 5 条已译“符合检测器”，此处“同时发生探测器”应统一。",
+   "confidence": 0.96,
+   "basis": "英文 PDF 第13章：coincidence detector；本章第 961 行作“符合检测器”。"
+  },
+  {
+   "id": "g007",
+   "line_start": 424,
+   "line_end": 424,
+   "original": "长期突触可塑性",
+   "replacement": "长时程突触可塑性",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "long-term synaptic plasticity 与小节标题、LTP/LTD 的“长时程”体例不一致；统一为“长时程突触可塑性”。",
+   "confidence": 0.92,
+   "basis": "英文 PDF 第13章：long-term synaptic plasticity；本章 LTP 作“长时程增强”、LTD 作“长时程抑制”。"
+  },
+  {
+   "id": "g008",
+   "line_start": 428,
+   "line_end": 428,
+   "original": "长期突触可塑性",
+   "replacement": "长时程突触可塑性",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "小节标题中的同一术语应与正文及 LTP/LTD 的“长时程”体例统一。",
+   "confidence": 0.92,
+   "basis": "英文 PDF 第13章小节标题：Long-Term Synaptic Plasticity。"
+  },
+  {
+   "id": "g009",
+   "line_start": 430,
+   "line_end": 430,
+   "original": "帝姆",
+   "replacement": "蒂姆",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "Tim Bliss 的通行中文译名为“蒂姆·布利斯”，“帝姆”为误译。",
+   "confidence": 0.9,
+   "basis": "英文 PDF 第13章：Tim Bliss；人名通行译法。"
+  },
+  {
+   "id": "g010",
+   "line_start": 459,
+   "line_end": 459,
+   "original": "单个脊柱",
+   "replacement": "单个树突棘",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "spine 指树突棘，不是“脊柱”（vertebral column）；此误译会造成解剖概念错误。",
+   "confidence": 0.98,
+   "basis": "英文 PDF 第13章：the individual spines；本章第 907 行作“树突棘”。"
+  },
+  {
+   "id": "g011",
+   "line_start": 465,
+   "line_end": 465,
+   "original": "脉冲时序的可塑性",
+   "replacement": "脉冲时序依赖可塑性",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "spike-timing-dependent plasticity 的“dependent（依赖）”被漏译，规范译名为“脉冲时序依赖可塑性”。",
+   "confidence": 0.95,
+   "basis": "英文 PDF 第13章：spike-timing-dependent plasticity (STDP)。"
+  },
+  {
+   "id": "g012",
+   "line_start": 467,
+   "line_end": 467,
+   "original": "脉冲时序的可塑性",
+   "replacement": "脉冲时序依赖可塑性",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "与前一处同一术语保持一致，补出“依赖”。",
+   "confidence": 0.95,
+   "basis": "英文 PDF 第13章：spike-timing-dependent plasticity (STDP)。"
+  },
+  {
+   "id": "g013",
+   "line_start": 475,
+   "line_end": 475,
+   "original": "谷氨酸兴奋性中毒",
+   "replacement": "兴奋性毒性",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "excitotoxicity 本章后文作“兴奋性毒性”，此处“谷氨酸兴奋性中毒”不是规范术语。",
+   "confidence": 0.93,
+   "basis": "英文 PDF 第13章：excitotoxicity；本章第 482 行作“兴奋性毒性”。"
+  },
+  {
+   "id": "g014",
+   "line_start": 589,
+   "line_end": 589,
+   "original": "逆转潜力",
+   "replacement": "反转电位",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "reversal potential 被误译为“逆转潜力”，既非术语也与其他处“反转电位”不一致。",
+   "confidence": 0.97,
+   "basis": "英文 PDF 第13章：This reversal potential；本章第 591 行作“反转电位”。"
+  },
+  {
+   "id": "g015",
+   "line_start": 628,
+   "line_end": 628,
+   "original": "传输门控",
+   "replacement": "递质门控",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "transmitter-gated 指“递质门控”，不是“传输门控”；与本章“配体门控/递质门控”体例不符。",
+   "confidence": 0.93,
+   "basis": "英文 PDF 第13章：transmitter-gated Cl− channels。"
+  },
+  {
+   "id": "g016",
+   "line_start": 674,
+   "line_end": 674,
+   "original": "作用于5\\textit{-羟基色氨酸}3 类离子型受体通道的神经递质5\\textit{-羟基色氨酸}",
+   "replacement": "作用于5\\textit{-羟色胺}3 类离子型受体通道的神经递质5\\textit{-羟色胺}",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "5-hydroxytryptamine 是 5-羟色胺（serotonin），不是 5-羟基色氨酸（5-HTP）；受体为 5-羟色胺3（5-HT3）受体。",
+   "confidence": 0.99,
+   "basis": "英文 PDF 第13章：serotonin (5-HT) acting at the 5-HT3 class of ionotropic receptor-channels。"
+  },
+  {
+   "id": "g017",
+   "line_start": 676,
+   "line_end": 676,
+   "original": "5\\textit{-羟基色氨酸}3 受体通道可渗透单价阳离子，并具有接近 0 毫伏的逆转电位",
+   "replacement": "5\\textit{-羟色胺}3 受体通道可渗透单价阳离子，并具有接近 0 毫伏的反转电位",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "同前，5-HT3 应作“5-羟色胺3”；reversal potential 统一作“反转电位”。",
+   "confidence": 0.98,
+   "basis": "英文 PDF 第13章：5-HT3 receptor-channels；reversal potential。"
+  },
+  {
+   "id": "g018",
+   "line_start": 713,
+   "line_end": 713,
+   "original": "查尔斯$\\cdot$查尔斯·谢灵顿",
+   "replacement": "查尔斯$\\cdot$谢灵顿",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "人名重复“查尔斯”，Charles Sherrington 应为“查尔斯·谢灵顿”。",
+   "confidence": 0.95,
+   "basis": "英文 PDF 第13章：Charles Sherrington。"
+  },
+  {
+   "id": "g019",
+   "line_start": 754,
+   "line_end": 754,
+   "original": "A. 空间累积。",
+   "replacement": "A. 时间总和。",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "A 部分讲时间常数与连续 EPSP 相加，英文为 Temporal summation，误作“空间累积”。",
+   "confidence": 0.98,
+   "basis": "英文 PDF 图 13-14 图注：A. Temporal summation. The time constant..."
+  },
+  {
+   "id": "g020",
+   "line_start": 760,
+   "line_end": 760,
+   "original": "B. 空间累积。",
+   "replacement": "B. 空间总和。",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "B 部分讲长度常数与不同部位输入相加，英文为 Spatial summation；应与正文“空间总和”统一，而非“累积”。",
+   "confidence": 0.96,
+   "basis": "英文 PDF 图 13-14 图注：B. Spatial summation. The length constant..."
+  },
+  {
+   "id": "g021",
+   "line_start": 774,
+   "line_end": 774,
+   "original": "这个过程称为空间累积。",
+   "replacement": "这个过程称为空间总和。",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "spatial summation 的规范译名为“空间总和”，与第 745 行“时间总和”对举。",
+   "confidence": 0.96,
+   "basis": "英文 PDF 第13章：This process is called spatial summation。"
+  },
+  {
+   "id": "g022",
+   "line_start": 796,
+   "line_end": 796,
+   "original": "轴突细胞（也称为",
+   "replacement": "轴-轴细胞（也称为",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "axo-axonic cells 是“轴-轴细胞”，不是“轴突细胞”；后者会被误读为轴突本身。",
+   "confidence": 0.95,
+   "basis": "英文 PDF 图 13-15 图注：Axo-axonic cells, also called chandelier cells。"
+  },
+  {
+   "id": "g023",
+   "line_start": 801,
+   "line_end": 801,
+   "original": "神经肽$\\gamma$",
+   "replacement": "神经肽Y",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "英文为 neuropeptide Y；希腊字母 γ 与 Y 混淆，导致递质名称错误。",
+   "confidence": 0.98,
+   "basis": "英文 PDF 第13章：release neuropeptide Y in addition to GABA。"
+  },
+  {
+   "id": "g024",
+   "line_start": 828,
+   "line_end": 828,
+   "original": "也表达小白蛋白的\\textit{吊灯细胞}具有轴突分枝，其具有分支模式和\\textit{突触末稍}集群",
+   "replacement": "也表达小清蛋白的\\textit{吊灯细胞}具有轴突分枝，其具有分支模式和\\textit{突触末梢}集群",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "parvalbumin 本章多作“小清蛋白”，此处“小白蛋白”不一致；同句“突触末稍”为“突触末梢”之误。",
+   "confidence": 0.94,
+   "basis": "本章第 797、827、837 行作“小清蛋白”；英文 PDF：parvalbumin。"
+  },
+  {
+   "id": "g025",
+   "line_start": 836,
+   "line_end": 836,
+   "original": "表达小白蛋白的中间神经元",
+   "replacement": "表达小清蛋白的中间神经元",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "与前文“小清蛋白”统一。",
+   "confidence": 0.93,
+   "basis": "本章第 837 行：小清蛋白中间神经元。"
+  },
+  {
+   "id": "g026",
+   "line_start": 890,
+   "line_end": 890,
+   "original": "NMDA峰值",
+   "replacement": "NMDA锋电位",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "NMDA spike 在本段先后译作“NMDA峰值/ NMDA脉冲”，应统一为“NMDA锋电位”。",
+   "confidence": 0.78,
+   "basis": "英文 PDF 第13章：NMDA spike；spike 在本章多译“锋电位/动作电位”。"
+  },
+  {
+   "id": "g027",
+   "line_start": 891,
+   "line_end": 891,
+   "original": "NMDA脉冲",
+   "replacement": "NMDA锋电位",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "与前句“NMDA峰值”、后句“NMDA峰值”统一为同一术语。",
+   "confidence": 0.78,
+   "basis": "英文 PDF 第13章：Such NMDA spikes are purely local events。"
+  },
+  {
+   "id": "g028",
+   "line_start": 892,
+   "line_end": 892,
+   "original": "NMDA峰值",
+   "replacement": "NMDA锋电位",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "同一段落三次出现两种译名，统一为“NMDA锋电位”。",
+   "confidence": 0.78,
+   "basis": "英文 PDF 第13章：NMDA spikes。"
+  },
+  {
+   "id": "g029",
+   "line_start": 904,
+   "line_end": 904,
+   "original": "长期突触可塑性",
+   "replacement": "长时程突触可塑性",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "与前文及 LTP 的“长时程”体例统一。",
+   "confidence": 0.9,
+   "basis": "英文 PDF 第13章：long-term synaptic plasticity。"
+  },
+  {
+   "id": "g030",
+   "line_start": 908,
+   "line_end": 908,
+   "original": "终止于棘突",
+   "replacement": "终止于树突棘",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "spine 应作“树突棘”；“棘突”是脊椎骨的解剖结构，概念错误。",
+   "confidence": 0.97,
+   "basis": "英文 PDF 第13章：most excitatory inputs terminate on spines。"
+  },
+  {
+   "id": "g031",
+   "line_start": 909,
+   "line_end": 909,
+   "original": "虽然棘突的功能",
+   "replacement": "虽然树突棘的功能",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "同前，dendritic spine 不作“棘突”。",
+   "confidence": 0.97,
+   "basis": "英文 PDF 第13章：the function of spines。"
+  },
+  {
+   "id": "g032",
+   "line_start": 910,
+   "line_end": 910,
+   "original": "单个脊柱头部",
+   "replacement": "单个树突棘头部",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "spine head 指树突棘头部；“脊柱”是 vertebral column，严重误译。",
+   "confidence": 0.98,
+   "basis": "英文 PDF 第13章：the head of a single spine。"
+  },
+  {
+   "id": "g033",
+   "line_start": 921,
+   "line_end": 921,
+   "original": "脊柱 1 显示",
+   "replacement": "树突棘 1 显示",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "图注以“脊柱 1/2/3”标记树突棘，属严重解剖术语误译。",
+   "confidence": 0.98,
+   "basis": "英文 PDF 图 13-18 图注：Spine 1 shows..."
+  },
+  {
+   "id": "g034",
+   "line_start": 922,
+   "line_end": 922,
+   "original": "仅限于脊柱头部",
+   "replacement": "仅限于树突棘头部",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "同图注，spine head 应作“树突棘头部”。",
+   "confidence": 0.98,
+   "basis": "英文 PDF 图 13-18 图注：confined to the spine head。"
+  },
+  {
+   "id": "g035",
+   "line_start": 923,
+   "line_end": 923,
+   "original": "脊柱 2 和 3",
+   "replacement": "树突棘 2 和 3",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "同图注，Spines 2 and 3 应作“树突棘 2 和 3”。",
+   "confidence": 0.98,
+   "basis": "英文 PDF 图 13-18 图注：Spines 2 and 3 show..."
+  },
+  {
+   "id": "g036",
+   "line_start": 924,
+   "line_end": 924,
+   "original": "脊柱中的钙积累",
+   "replacement": "树突棘中的钙积累",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "同图注，calcium accumulation in spines 应作“树突棘中的钙积累”。",
+   "confidence": 0.98,
+   "basis": "英文 PDF 图 13-18 图注：calcium accumulation in spines is greatest。"
+  },
+  {
+   "id": "g037",
+   "line_start": 930,
+   "line_end": 930,
+   "original": "脊柱 \\ce{Ca^2+} 信号",
+   "replacement": "树突棘 \\ce{Ca^2+} 信号",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "正文继续把 spine 误作“脊柱”，与图注及第 907 行“树突棘”冲突。",
+   "confidence": 0.98,
+   "basis": "英文 PDF 第13章：the spine Ca2+ signal。"
+  },
+  {
+   "id": "g038",
+   "line_start": 931,
+   "line_end": 931,
+   "original": "特定于激活的脊柱，并且发生是因为动作电位期间的去极化导致 \\ce{Mg^2+} 从NMDA受体通道中排出，使其能够将 \\ce{Ca^2+} 传导到脊柱中",
+   "replacement": "特定于激活的树突棘，并且发生是因为动作电位期间的去极化导致 \\ce{Mg^2+} 从NMDA受体通道中排出，使其能够将 \\ce{Ca^2+} 传导到树突棘中",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "同段两处 spine 均误作“脊柱”，统一改为“树突棘”。",
+   "confidence": 0.98,
+   "basis": "英文 PDF 第13章：specific to the activated spine... conduct Ca2+ into the spine。"
+  },
+  {
+   "id": "g039",
+   "line_start": 935,
+   "line_end": 935,
+   "original": "因为细的脊柱颈至少部分地限制了 \\ce{Ca^2+} 的升高，从而限制了接收突触输入的脊柱的长期可塑性，因此脊柱还确保突触功能的活动依赖性变化",
+   "replacement": "因为细的树突棘颈至少部分地限制了 \\ce{Ca^2+} 的升高，从而限制了接收突触输入的树突棘的长期可塑性，因此树突棘还确保突触功能的活动依赖性变化",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "同段三处 spine 均误作“脊柱”，应统一为“树突棘”。",
+   "confidence": 0.98,
+   "basis": "英文 PDF 第13章：the spine neck... the spine... spines also ensure。"
+  },
+  {
+   "id": "g040",
+   "line_start": 966,
+   "line_end": 966,
+   "original": "长期突触可塑性",
+   "replacement": "长时程突触可塑性",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "要点部分与前文统一为“长时程突触可塑性”。",
+   "confidence": 0.9,
+   "basis": "英文 PDF 第13章：long-term synaptic plasticity。"
+  }
+ ],
+ "inventory": [
+  {
+   "kind": "concept",
+   "zh": "突触整合",
+   "en": "synaptic integration",
+   "source": "inferred",
+   "line_start": 1
+  },
+  {
+   "kind": "concept",
+   "zh": "中枢神经系统（CNS）",
+   "en": "central nervous system (CNS)",
+   "source": "glossary",
+   "line_start": 1
+  },
+  {
+   "kind": "abbrev",
+   "zh": "动作电位（AP）",
+   "en": "action potential (AP)",
+   "source": "glossary",
+   "line_start": 16
+  },
+  {
+   "kind": "abbrev",
+   "zh": "兴奋性突触后电位（EPSP）",
+   "en": "excitatory postsynaptic potential (EPSP)",
+   "source": "glossary",
+   "line_start": 52
+  },
+  {
+   "kind": "abbrev",
+   "zh": "抑制性突触后电位（IPSP）",
+   "en": "inhibitory postsynaptic potential (IPSP)",
+   "source": "glossary",
+   "line_start": 45
+  },
+  {
+   "kind": "concept",
+   "zh": "离子型受体",
+   "en": "ionotropic receptor",
+   "source": "inferred",
+   "line_start": 12
+  },
+  {
+   "kind": "concept",
+   "zh": "代谢型受体",
+   "en": "metabotropic receptor",
+   "source": "inferred",
+   "line_start": 12
+  },
+  {
+   "kind": "concept",
+   "zh": "轴突起始段",
+   "en": "axon initial segment",
+   "source": "glossary",
+   "line_start": 60
+  },
+  {
+   "kind": "concept",
+   "zh": "触发区",
+   "en": "trigger zone",
+   "source": "glossary",
+   "line_start": 741
+  },
+  {
+   "kind": "concept",
+   "zh": "突触后致密物（PSD）",
+   "en": "postsynaptic density (PSD)",
+   "source": "glossary",
+   "line_start": 302
+  },
+  {
+   "kind": "abbrev",
+   "zh": "突触后致密物-95（PSD-95）",
+   "en": "postsynaptic density protein 95 (PSD-95)",
+   "source": "glossary",
+   "line_start": 333
+  },
+  {
+   "kind": "concept",
+   "zh": "谷氨酸",
+   "en": "glutamate",
+   "source": "inferred",
+   "line_start": 76
+  },
+  {
+   "kind": "abbrev",
+   "zh": "γ-氨基丁酸（GABA）",
+   "en": "γ-aminobutyric acid (GABA)",
+   "source": "glossary",
+   "line_start": 77
+  },
+  {
+   "kind": "concept",
+   "zh": "甘氨酸",
+   "en": "glycine",
+   "source": "glossary",
+   "line_start": 77
+  },
+  {
+   "kind": "concept",
+   "zh": "NMDA受体",
+   "en": "NMDA receptor",
+   "source": "glossary",
+   "line_start": 127
+  },
+  {
+   "kind": "concept",
+   "zh": "AMPA受体",
+   "en": "AMPA receptor",
+   "source": "pdf",
+   "line_start": 127
+  },
+  {
+   "kind": "concept",
+   "zh": "红藻氨酸受体",
+   "en": "kainate receptor",
+   "source": "glossary",
+   "line_start": 127
+  },
+  {
+   "kind": "abbrev",
+   "zh": "长时程增强（LTP）",
+   "en": "long-term potentiation (LTP)",
+   "source": "glossary",
+   "line_start": 430
+  },
+  {
+   "kind": "concept",
+   "zh": "长时程抑制（LTD）",
+   "en": "long-term depression (LTD)",
+   "source": "pdf",
+   "line_start": 487
+  },
+  {
+   "kind": "concept",
+   "zh": "强直刺激",
+   "en": "tetanus",
+   "source": "glossary",
+   "line_start": 430
+  },
+  {
+   "kind": "abbrev",
+   "zh": "脉冲时序依赖可塑性（STDP）",
+   "en": "spike-timing-dependent plasticity (STDP)",
+   "source": "pdf",
+   "line_start": 465
+  },
+  {
+   "kind": "concept",
+   "zh": "反转电位",
+   "en": "reversal potential",
+   "source": "pdf",
+   "line_start": 123
+  },
+  {
+   "kind": "symbol",
+   "zh": "Cl⁻平衡电位（E_Cl）",
+   "en": "Cl− equilibrium potential (E_Cl)",
+   "source": "inferred",
+   "line_start": 583
+  },
+  {
+   "kind": "concept",
+   "zh": "分流效应",
+   "en": "shunting effect",
+   "source": "pdf",
+   "line_start": 630
+  },
+  {
+   "kind": "concept",
+   "zh": "时间总和",
+   "en": "temporal summation",
+   "source": "pdf",
+   "line_start": 745
+  },
+  {
+   "kind": "concept",
+   "zh": "空间总和",
+   "en": "spatial summation",
+   "source": "pdf",
+   "line_start": 774
+  },
+  {
+   "kind": "concept",
+   "zh": "树突棘",
+   "en": "dendritic spine",
+   "source": "pdf",
+   "line_start": 907
+  },
+  {
+   "kind": "concept",
+   "zh": "小清蛋白",
+   "en": "parvalbumin",
+   "source": "pdf",
+   "line_start": 797
+  },
+  {
+   "kind": "concept",
+   "zh": "篮状细胞",
+   "en": "basket cell",
+   "source": "glossary",
+   "line_start": 794
+  },
+  {
+   "kind": "concept",
+   "zh": "吊灯细胞",
+   "en": "chandelier cell",
+   "source": "glossary",
+   "line_start": 796
+  },
+  {
+   "kind": "concept",
+   "zh": "生长抑素",
+   "en": "somatostatin",
+   "source": "pdf",
+   "line_start": 799
+  },
+  {
+   "kind": "concept",
+   "zh": "血管活性肠肽（VIP）",
+   "en": "vasoactive intestinal peptide (VIP)",
+   "source": "pdf",
+   "line_start": 840
+  },
+  {
+   "kind": "abbrev",
+   "zh": "三磷酸腺苷（ATP）",
+   "en": "adenosine triphosphate (ATP)",
+   "source": "glossary",
+   "line_start": 174
+  },
+  {
+   "kind": "concept",
+   "zh": "P2X受体",
+   "en": "P2X receptor",
+   "source": "inferred",
+   "line_start": 682
+  },
+  {
+   "kind": "abbrev",
+   "zh": "5-羟色胺（5-HT）",
+   "en": "5-hydroxytryptamine (5-HT, serotonin)",
+   "source": "pdf",
+   "line_start": 674
+  },
+  {
+   "kind": "concept",
+   "zh": "神经连接蛋白",
+   "en": "neuroligin",
+   "source": "pdf",
+   "line_start": 336
+  }
+ ],
+ "conflicts": [
+  {
+   "en": "postsynaptic density (PSD)",
+   "variants": [
+    "突触后致密物",
+    "突触后密度"
+   ],
+   "proposed_canonical": "突触后致密物",
+   "basis": "术语表规定 PSD=突触后致密物；本章 17 处用“突触后致密物”、13 处用“突触后密度”，应以术语表为准。"
+  },
+  {
+   "en": "dendritic spine",
+   "variants": [
+    "树突棘",
+    "脊柱",
+    "棘突"
+   ],
+   "proposed_canonical": "树突棘",
+   "basis": "spine 指树突棘；“脊柱”(vertebral column) 与“棘突”(spinous process) 均为解剖学误译，本章图 13-18 图注尤甚。"
+  },
+  {
+   "en": "axon initial segment",
+   "variants": [
+    "轴突起始段",
+    "轴突初始段",
+    "初始段"
+   ],
+   "proposed_canonical": "轴突起始段",
+   "basis": "术语表 initial segment=起始段；本章“初始段”13 处、“起始段”12 处，应统一为“轴突起始段”。"
+  },
+  {
+   "en": "reversal potential",
+   "variants": [
+    "反转电位",
+    "逆转电位",
+    "逆转潜力"
+   ],
+   "proposed_canonical": "反转电位",
+   "basis": "英文 PDF 统一作 reversal potential；本章多数作“反转电位”，“逆转潜力”为明显误译。"
+  },
+  {
+   "en": "long-term synaptic plasticity",
+   "variants": [
+    "长时程突触可塑性",
+    "长期突触可塑性"
+   ],
+   "proposed_canonical": "长时程突触可塑性",
+   "basis": "与本章 LTP“长时程增强”、LTD“长时程抑制”的“长时程”体例一致。"
+  },
+  {
+   "en": "coincidence detector",
+   "variants": [
+    "符合检测器",
+    "同时发生探测器"
+   ],
+   "proposed_canonical": "符合检测器",
+   "basis": "本章要点第 5 条已作“符合检测器”，正文第 415 行不一致。"
+  },
+  {
+   "en": "excitotoxicity",
+   "variants": [
+    "兴奋性毒性",
+    "谷氨酸兴奋性中毒"
+   ],
+   "proposed_canonical": "兴奋性毒性",
+   "basis": "英文 PDF 作 excitotoxicity；本章第 482 行已作“兴奋性毒性”。"
+  },
+  {
+   "en": "spike-timing-dependent plasticity (STDP)",
+   "variants": [
+    "脉冲时序依赖可塑性",
+    "脉冲时序的可塑性"
+   ],
+   "proposed_canonical": "脉冲时序依赖可塑性",
+   "basis": "dependent 不可省略；英文 PDF 明示 spike-timing-dependent plasticity。"
+  },
+  {
+   "en": "parvalbumin",
+   "variants": [
+    "小清蛋白",
+    "小白蛋白"
+   ],
+   "proposed_canonical": "小清蛋白",
+   "basis": "本章多数作“小清蛋白”，且与前文钙结合蛋白译名一致。"
+  },
+  {
+   "en": "NMDA spike",
+   "variants": [
+    "NMDA锋电位",
+    "NMDA峰值",
+    "NMDA脉冲"
+   ],
+   "proposed_canonical": "NMDA锋电位",
+   "basis": "同一段三种写法；spike 在本章多对应“锋电位/动作电位”，宜统一为“NMDA锋电位”。"
+  },
+  {
+   "en": "axo-axonic cell",
+   "variants": [
+    "轴-轴细胞",
+    "轴突细胞"
+   ],
+   "proposed_canonical": "轴-轴细胞",
+   "basis": "英文 PDF：Axo-axonic cells, also called chandelier cells；应保留“轴-轴”复合词结构。"
+  },
+  {
+   "en": "Gray type I/II",
+   "variants": [
+    "格雷 I 型",
+    "灰色类型 I"
+   ],
+   "proposed_canonical": "格雷 I 型",
+   "basis": "英文 PDF：Gray types I and II；本章图 13-2 图注已用“格雷 I 型”。"
+  },
+  {
+   "en": "synaptic terminal",
+   "variants": [
+    "突触末梢",
+    "突触末稍"
+   ],
+   "proposed_canonical": "突触末梢",
+   "basis": "“末稍”为“末梢”的形近误写；英文 PDF 作 synaptic terminals。"
+  },
+  {
+   "en": "serotonin / 5-hydroxytryptamine",
+   "variants": [
+    "5-羟色胺",
+    "5-羟基色氨酸"
+   ],
+   "proposed_canonical": "5-羟色胺",
+   "basis": "5-hydroxytryptamine 是 5-羟色胺；5-羟基色氨酸是 5-HTP，属不同分子。"
+  },
+  {
+   "en": "neuropeptide Y",
+   "variants": [
+    "神经肽Y",
+    "神经肽γ"
+   ],
+   "proposed_canonical": "神经肽Y",
+   "basis": "英文 PDF 明示 neuropeptide Y，希腊字母 γ 系排版/识别错误。"
+  },
+  {
+   "en": "transmitter-gated",
+   "variants": [
+    "递质门控",
+    "传输门控"
+   ],
+   "proposed_canonical": "递质门控",
+   "basis": "英文 PDF：transmitter-gated Cl− channels；transmitter 在本章统一译“递质”。"
+  },
+  {
+   "en": "active zone",
+   "variants": [
+    "活性区",
+    "活动区"
+   ],
+   "proposed_canonical": "活性区",
+   "basis": "英文 PDF：active zone；本章第 83 行作“活性区”，图注第 94 行作“活动区”。"
+  },
+  {
+   "en": "metabotropic",
+   "variants": [
+    "代谢型",
+    "促代谢"
+   ],
+   "proposed_canonical": "代谢型",
+   "basis": "本章受体名统一作“代谢型受体”；“促代谢功能/作用”与术语表体例不符。"
+  },
+  {
+   "en": "temporal summation / spatial summation",
+   "variants": [
+    "时间总和",
+    "空间总和",
+    "空间累积"
+   ],
+   "proposed_canonical": "时间总和 / 空间总和",
+   "basis": "英文图 13-14 分列 Temporal summation 与 Spatial summation；正文以“时间总和”定义时间相加，空间相加应作“空间总和”，图注 A 的“空间累积”系误标。"
+  },
+  {
+   "en": "synaptic facilitation",
+   "variants": [
+    "突触易化",
+    "突触促进"
+   ],
+   "proposed_canonical": "突触易化",
+   "basis": "英文 PDF：synaptic facilitation；与“突触抑制”对举，规范译名为“突触易化”。"
+  }
+ ],
+ "notes": "逐窗读完 1–990 行。共 40 条 patch，集中在 5-羟色胺/5-HT3、树突棘误作“脊柱”、突触后致密物、长时程可塑性、时间/空间总和、STDP、轴-轴细胞、parvalbumin 等。因 40 条上限，仍有未逐行修正的术语变体：突触后密度（另 11 处）、轴突初始段（13 处）、突触末稍（第 80 行）、活动区（第 94 行）、促代谢（第 487–488 行）、红藻氨酸盐（第 141 行）、突触促进（第 835 行），均列入 conflicts。"
+}
