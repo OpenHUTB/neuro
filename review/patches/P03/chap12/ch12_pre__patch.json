@@ -1,0 +1,93 @@
+{
+ "unit_id": "ch12_pre",
+ "applied": [
+  {
+   "unit_id": "ch12_pre",
+   "line_start": 4,
+   "original": "控制大脑化学突触原理",
+   "replacement": "我们对大脑化学突触工作原理的大部分理解是基于对运动神经元在骨骼肌细胞上形成的突触的研究。\r\n",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“控制……原理”搭配不合汉语习惯，\"principles governing\"指“工作原理/支配原理”，宜改为“工作原理”。",
+   "basis": "汉语动宾搭配；英文原意 principles governing chemical synapses",
+   "confidence": 0.8,
+   "agent": "grammar",
+   "composed_from": [
+    "对骨骼肌细胞上运动神经元形成突触的研究",
+    "控制大脑化学突触原理"
+   ]
+  },
+  {
+   "unit_id": "ch12_pre",
+   "line_start": 9,
+   "original": "神经肌肉制剂",
+   "replacement": "神经肌肉标本",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "生理学实验中 preparation 指离体“标本”，汉语“制剂”指药物配制品，易误解。仅作局部修正，不涉及全书统一。",
+   "basis": "神经生理学惯用译法“神经肌肉标本”",
+   "confidence": 0.65,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch12_pre",
+   "line_start": 12,
+   "original": "神经元只在一个部位",
+   "replacement": "肌纤维只在一个部位",
+   "category": "搭配不当",
+   "severity": "major",
+   "rationale": "被支配（innervated）的是肌纤维而非神经元；说“神经元受到支配”主谓搭配错误且与事实不符（见第 41、597 行均以肌纤维为被支配对象）。",
+   "basis": "上下文与本章第 41、597 行对照；肌肉在单一终板处受支配",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch12_pre",
+   "line_start": 13,
+   "original": "整个树突末梢和体细胞",
+   "replacement": "整个树突树和胞体",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "\"dendritic tree\" 通译“树突树”，非“树突末梢”；神经元胞体（soma）通译“胞体”，“体细胞”在汉语中另指体细胞（非生殖细胞）。",
+   "basis": "神经科学通行译名；dendritic tree / soma",
+   "confidence": 0.65,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch12_pre",
+   "line_start": 18,
+   "original": "与突触后膜中的一种受体结合，即烟碱\\textit{乙酰胆碱}受体。",
+   "replacement": "与突触后膜中的一种受体，即烟碱\\textit{乙酰胆碱}受体，结合。",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "“即……”同位语应紧贴被说明的“一种受体”，原句后置易误读为说明整个分句。",
+   "basis": "同位语紧邻原则",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch12_pre",
+   "line_start": 21,
+   "original": "合成和天然药物",
+   "replacement": "合成药物和天然药物",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "原表述可误读为“合成（作用）和天然药物”，并列项不齐；应为“合成药物和天然药物”（synthetic and natural drugs）。",
+   "basis": "并列结构对称；synthetic and natural drugs",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch12_pre",
+   "line_start": 22,
+   "original": "包括治疗由",
+   "replacement": "包括用于治疗由",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“治疗剂，包括治疗……疾病”缺谓语衔接，中心语“治疗剂”与“治疗疾病”搭配错位，补“用于”后通顺。",
+   "basis": "动宾搭配与句式完整",
+   "confidence": 0.68,
+   "agent": "grammar"
+  }
+ ]
+}

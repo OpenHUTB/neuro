@@ -1,0 +1,12 @@
+{"schema_version":"1.0","unit_id":"ch11_s003","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":355,"line_end":355,"original":"化学突触（突触间隙）处 2 个细胞之间的间隔","replacement":"化学突触处 2 个细胞之间的间隔（突触间隙）","category":"语序不当","severity":"minor","rationale":"括注紧跟“化学突触”，等于把“突触”与“突触间隙”视为同一结构，与句意不符；“突触间隙”实为对“2 个细胞之间的间隔”的注释，应后置。","confidence":0.7,"basis":"句内语义关系；英文原文 the gap between the two cells at a chemical synapse (the synaptic cleft)"},
+  {"id":"g002","line_start":356,"line_end":356,"original":"（神经递质是一种化学物质），可扩散穿过突触间隙并结合并激活靶细胞膜中的受体","replacement":"（一种化学物质），递质可扩散穿过突触间隙，结合并激活靶细胞膜上的受体","category":"成分残缺","severity":"major","rationale":"原句主语为“化学突触传递”，而“可扩散穿过突触间隙”的主事者是神经递质，主语缺失致搭配不当；另“并结合并激活”两个“并”连用，且受体位于膜的表面，“膜中”应为“膜上”。","confidence":0.8,"basis":"主谓搭配与汉语习惯"},
+  {"id":"g003","line_start":357,"line_end":357,"original":"递质从突触前轴突的特殊肿胀中（突触小球）释放出来，通常包含","replacement":"递质从突触前轴突的特化膨大（突触小球）中释放出来，突触小球通常包含","category":"语序不当","severity":"major","rationale":"括注“（突触小球）”插在“中”之后，割裂“从……中释放”结构；“肿胀”是病理学用语，轴突末梢的 swelling 应为“膨大”；“通常包含 100 到 200 个突触小泡”另起分句后缺主语，应补“突触小球”。","confidence":0.75,"basis":"汉语介词结构与神经解剖学常用译法（轴突终末膨大）"},
+  {"id":"g004","line_start":373,"line_end":373,"original":"的特殊区域，称为活动区","replacement":"的特化区域，该区域称为活动区","category":"成分残缺","severity":"minor","rationale":"“，称为活动区”前一分句的主语是“突触小泡”，字面上成了小泡被称为活动区，指代错位，需补出被称名的“区域”。","confidence":0.8,"basis":"后一分句主语缺失导致指代错误"},
+  {"id":"g005","line_start":375,"line_end":375,"original":"引发生化响应","replacement":"引发生化反应","category":"搭配不当","severity":"minor","rationale":"biochemical response 在汉语中通常作“生化反应”；“响应”多用于刺激—应答或工程语境，与“生化”搭配不合习惯。","confidence":0.6,"basis":"汉语搭配习惯"},
+  {"id":"g006","line_start":382,"line_end":382,"original":"尽管其生化复杂","replacement":"尽管其生化过程复杂","category":"成分残缺","severity":"minor","rationale":"“生化”为区别词，不能直接作“复杂”的谓语中心，缺中心语“过程”。","confidence":0.85,"basis":"形容词谓语对中心语的要求"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"同节内 synaptic bouton 出现两种译名：357 行“突触小球”、373 行“突触小结”，属同物异名，建议由术语 agent 统一，本节未作改动。另 384 行“目标细胞”与 356 行“靶细胞”亦不一致，同属全书统一问题，未提 patch。"}

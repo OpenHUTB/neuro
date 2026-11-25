@@ -1,0 +1,33 @@
+{"schema_version":"1.0","unit_id":"ch11_s001","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":83,"line_end":83,"original":"查尔斯$\\cdot$查尔斯·谢灵顿","replacement":"查尔斯$\\cdot$谢灵顿","category":"term","severity":"major","rationale":"人名重复：原文为 Charles Sherrington，未出现两个 Charles，重复的“查尔斯”系误植，且同一行内分隔符先作 $\\cdot$ 后作“·”，体例不一。","confidence":0.95,"basis":"pdf:30 \"Charles Sherrington\"; style_rules §二 专有名词体例"},
+  {"id":"g002","line_start":83,"line_end":83,"original":"通信的专门接触区","replacement":"通信的特化接触区","category":"term","severity":"minor","rationale":"specialized zone of contact 中的 specialized 指结构上的“特化”，译作“专门”是字面直译，使“接触区”读作普通处所而非特化结构；神经生物学通行译法为“特化”。","confidence":0.75,"basis":"pdf:31-32 \"the specialized zone of contact\""},
+  {"id":"g003","line_start":94,"line_end":94,"original":"\\textit{谢林顿}的学生","replacement":"\\textit{谢灵顿}的学生","category":"term_unify","severity":"minor","rationale":"同一人名 Sherrington 在本小节内两译：第 83 行“谢灵顿”、第 94 行“谢林顿”。按首个出现并与通行译名一致者统一为“谢灵顿”。","confidence":0.9,"basis":"内部一致性（第 83 行）；pdf:30 \"Sherrington\""},
+  {"id":"g004","line_start":87,"line_end":87,"original":"通过电传输来运作","replacement":"通过电传递来运作","category":"term_unify","severity":"minor","rationale":"electrical transmission 与本章标题“突触传递”（synaptic transmission）同源，应统一作“传递”；“传输”多用于数据/能量传输，与突触语境不符。","confidence":0.85,"basis":"pdf:67-68 \"operate by means of electrical transmission\"; 第 81 行标题“突触传递”"},
+  {"id":"g005","line_start":96,"line_end":96,"original":"2 种传播形式都存在","replacement":"2 种传递形式都存在","category":"term_unify","severity":"minor","rationale":"both forms of transmission 指突触传递形式，“传播”在本章指信号扩散而非突触传递，与本小节其余“传递”译法冲突，统一为“传递”。","confidence":0.85,"basis":"pdf:88-89 \"both forms of transmission exist\"; 第 81 行标题“突触传递”"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"突触","en":"synapse","source":"pdf","line_start":83},
+  {"kind":"concept","zh":"电突触","en":"electrical synapse","source":"pdf","line_start":87},
+  {"kind":"concept","zh":"化学突触","en":"chemical synapse","source":"pdf","line_start":95},
+  {"kind":"concept","zh":"突触间隙","en":"synaptic cleft","source":"pdf","line_start":101},
+  {"kind":"concept","zh":"间隙连接通道","en":"gap-junction channel","source":"glossary","line_start":109},
+  {"kind":"concept","zh":"化学递质","en":"chemical transmitter","source":"pdf","line_start":113},
+  {"kind":"concept","zh":"神经递质","en":"neurotransmitter","source":"pdf","line_start":136},
+  {"kind":"concept","zh":"超微结构","en":"ultrastructure","source":"pdf","line_start":100},
+  {"kind":"concept","zh":"活动区（应为活性区）","en":"active zone","source":"pdf","line_start":123},
+  {"kind":"concept","zh":"电压门控离子通道","en":"voltage-gated ion channel","source":"pdf","line_start":111},
+  {"kind":"concept","zh":"静息（非门控）离子通道","en":"resting (nongated) ion channel","source":"pdf","line_start":134},
+  {"kind":"concept","zh":"去极化","en":"depolarization","source":"pdf","line_start":107},
+  {"kind":"abbrev","zh":"动作电位（本小节未用缩写 AP）","en":"action potential (AP)","source":"glossary","line_start":94},
+  {"kind":"style","zh":"传递/传输/传播（transmission）","en":"transmission","source":"pdf","line_start":81},
+  {"kind":"style","zh":"人名分隔符 $\\cdot$ 与“·”混用","en":"name separator","source":"pdf","line_start":83}
+ ],
+ "conflicts":[
+  {"en":"transmission","variants":["传递","传输","传播"],"proposed_canonical":"传递","basis":"本章标题“突触传递”及第 95、96 行均用“传递”；表 11-1 表头“传输代理”“传输方向”属同一词，因表格内部禁改暂不处理。"},
+  {"en":"Sherrington","variants":["谢灵顿","谢林顿"],"proposed_canonical":"谢灵顿","basis":"通行译名及本小节第 83 行首现形式；pdf 作 Charles Sherrington。"},
+  {"en":"active zone","variants":["活动区","活性区"],"proposed_canonical":"活性区","basis":"突触前膜递质释放位点的通行译名为“活性区/活性带”；位于 tabular 内不可改，仅登记。"},
+  {"en":"agent of transmission","variants":["传输代理","传递媒介"],"proposed_canonical":"传递媒介","basis":"agent 在此指承载传递的物质（离子电流/化学递质），非“代理”；位于 tabular 表头不可改，仅登记。"},
+  {"en":"Ramón y Cajal","variants":["拉蒙·卡哈尔","圣地亚哥·拉蒙-卡哈尔"],"proposed_canonical":"圣地亚哥·拉蒙-卡哈尔","basis":"glossary_hits 记为“圣地亚哥拉蒙卡哈尔”；本小节简称可接受，未提 patch 以免过度改动。"}
+ ],
+ "notes":"另需注意（非本 agent patch 范围）：第 94、95 行把“生理/药理”单独斜体、把“学家”留在斜体之外，英文原文斜体覆盖整词 physiologists/pharmacologists，属体例问题；表 11-1 内“显著：至少0.3毫秒”缺空格、“活动区”“传输代理”等均因 tabular 内部禁改而未出 patch。"}

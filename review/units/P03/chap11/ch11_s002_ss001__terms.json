@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch11_s002_ss001",
+  "agent": "terms",
+  "status": "ok",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 255,
+      "line_end": 255,
+      "original": "缝隙连接通道",
+      "replacement": "间隙连接通道",
+      "category": "term-consistency",
+      "severity": "major",
+      "rationale": "同一概念在本小节其余 10 余处及节标题、图注中均为“间隙连接通道”，此处“缝隙连接通道”为孤例，属同义异译，应统一。",
+      "confidence": 0.95,
+      "basis": "glossary: gap-junction channel=间隙连接通道（preface.tex:2610）；本小节内部一致性（214、217、220、223、229、231 行等）"
+    },
+    {
+      "id": "g002",
+      "line_start": 260,
+      "line_end": 260,
+      "original": "人类连接蛋白 26",
+      "replacement": "人连接蛋白 26",
+      "category": "term-consistency",
+      "severity": "minor",
+      "rationale": "同指 human connexin 26，图注（272 行）作“人连接蛋白 26”，此处作“人类连接蛋白 26”，应统一为“人连接蛋白”。",
+      "confidence": 0.8,
+      "basis": "本小节内部一致性（272 行图注）；connexin 译“连接蛋白”（glossary: connexin-32=连接蛋白32）"
+    },
+    {
+      "id": "g003",
+      "line_start": 274,
+      "line_end": 274,
+      "original": "N 末端螺旋",
+      "replacement": "N 端螺旋",
+      "category": "term-consistency",
+      "severity": "minor",
+      "rationale": "同一结构（N-terminal helix，NTH）在 238、251、263、285 行均作“N 端”，仅此处作“N 末端”，应统一为“N 端”。",
+      "confidence": 0.8,
+      "basis": "本小节内部一致性（238、251、263、285 行）"
+    }
+  ],
+  "inventory": [
+    {"kind": "concept", "zh": "间隙连接", "en": "gap junction", "source": "glossary", "line_start": 216},
+    {"kind": "concept", "zh": "间隙连接通道", "en": "gap-junction channel", "source": "glossary", "line_start": 217},
+    {"kind": "concept", "zh": "电突触", "en": "electrical synapse", "source": "inferred", "line_start": 216},
+    {"kind": "concept", "zh": "半通道", "en": "hemichannel", "source": "inferred", "line_start": 220},
+    {"kind": "concept", "zh": "连接子", "en": "connexon", "source": "inferred", "line_start": 220},
+    {"kind": "concept", "zh": "连接蛋白", "en": "connexin", "source": "glossary", "line_start": 247},
+    {"kind": "concept", "zh": "配体门控通道", "en": "ligand-gated channel", "source": "glossary", "line_start": 222},
+    {"kind": "concept", "zh": "电压门控通道", "en": "voltage-gated channel", "source": "glossary", "line_start": 222},
+    {"kind": "concept", "zh": "孔", "en": "pore", "source": "inferred", "line_start": 222},
+    {"kind": "concept", "zh": "亚基", "en": "subunit", "source": "inferred", "line_start": 236},
+    {"kind": "abbrev", "zh": "N 端螺旋（NTH）", "en": "N-terminal helix (NTH)", "source": "inferred", "line_start": 238},
+    {"kind": "concept", "zh": "同嗜性匹配", "en": "homotypic matching", "source": "inferred", "line_start": 239},
+    {"kind": "concept", "zh": "解偶联", "en": "uncoupling", "source": "inferred", "line_start": 256},
+    {"kind": "concept", "zh": "电压门", "en": "voltage gate", "source": "inferred", "line_start": 263},
+    {"kind": "style", "zh": "N 端（非“N 末端”）", "en": "N-terminal", "source": "inferred", "line_start": 238}
+  ],
+  "conflicts": [
+    {
+      "en": "gap junction",
+      "variants": ["间隙连接", "缝隙连接", "细胞间隙连接"],
+      "proposed_canonical": "间隙连接",
+      "basis": "本小节及第 8、14、22、37 章正文一律作“间隙连接”，且复合词“间隙连接通道”已为术语表登记；术语表 2607 行“细胞间隙连接”与 255 行“缝隙连接”应另行归并。"
+    },
+    {
+      "en": "human connexin 26",
+      "variants": ["人类连接蛋白 26", "人连接蛋白 26"],
+      "proposed_canonical": "人连接蛋白 26",
+      "basis": "本小节 260 行与 272 行图注并存两种写法，图注及简洁体例倾向“人连接蛋白”。"
+    },
+    {
+      "en": "N-terminal",
+      "variants": ["N 端", "N 末端"],
+      "proposed_canonical": "N 端",
+      "basis": "本小节 4 处作“N 端”，仅 274 行作“N 末端”；全书其余章节亦多用“N 端”。"
+    },
+    {
+      "en": "apposed",
+      "variants": ["并置", "并列"],
+      "proposed_canonical": "并置",
+      "basis": "第 11 章 21 行译“并置”，本小节 216、273、280 行译“并列”；“并置”更贴合 gap junction 膜并靠的通行表述，但改动面大，本轮未提 patch。"
+    }
+  ],
+  "notes": "本小节术语主体一致（间隙连接通道/半通道/连接子/连接蛋白），主要问题为 255 行“缝隙连接”孤例。英文原文摘录仅为章节目录，未含正文，故多数英文对应标 source:inferred。未对“同嗜性匹配”提 patch：无法确认原文为 homotypic 还是 homophilic，避免臆改。"
+}

@@ -1,0 +1,10 @@
+{"schema_version":"1.0","unit_id":"ch11_s003_ss002","agent":"grammar","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":481,"line_end":481,"original":"在这些第二信使中的许多能激活蛋白激酶，这些酶可以磷酸化不同底物蛋白的酶。","replacement":"这些第二信使中的许多能激活蛋白激酶，这些酶可以磷酸化不同底物蛋白。","category":"语序不当；句式杂糅；多字","severity":"major","rationale":"“在这些第二信使中的许多”语序不当，“在……中的许多”不能作主语，应为“这些第二信使中的许多”；句末“不同底物蛋白的酶”与前一分句“这些酶”重复，属句式杂糅兼多字，删去“的酶”后“这些酶（蛋白激酶）可以磷酸化不同底物蛋白”才通顺。","confidence":0.9,"basis":"汉语主谓结构与原文英文语义（many of these second messengers activate protein kinases, which phosphorylate various substrate proteins）"},
+  {"id":"g002","line_start":488,"line_end":488,"original":"这些通常在于介导快速行为的神经回路的突触中发现","replacement":"这些通常见于介导快速行为的神经回路的突触中","category":"句式杂糅","severity":"major","rationale":"“在于……中发现”把“在于”（表示所在）与“在……中发现”两种句式硬拼在一起，谓语重复且不通；改为“见于……突触中”，一处即可表达“存在于……之中并可被观察到”。","confidence":0.85,"basis":"现代汉语常用句式“见于……中”；对应英文 are usually found at synapses of circuits that mediate rapid behaviors"},
+  {"id":"g003","line_start":479,"line_end":479,"original":"通过改变细胞内代谢响应发挥作用","replacement":"通过改变细胞内代谢发挥作用","category":"搭配不当","severity":"minor","rationale":"“代谢响应”搭配不当：“响应”对应 response，而此处英文为 altering intracellular metabolism（改变细胞内代谢），代谢本身并非“响应”，删去“响应”后动宾搭配成立。","confidence":0.75,"basis":"英文原意 act by altering intracellular metabolism；生理学常用“改变细胞内代谢”"},
+  {"id":"g004","line_start":469,"line_end":469,"original":"是独立于它调节的通道的独特大分子","replacement":"是独立于其所调节通道的独特大分子","category":"指代不明；搭配不当","severity":"minor","rationale":"“它调节的通道”中的“它”紧邻“通道”，易被读成指代通道本身，改用“其”并明确“所调节通道”可消除歧义；同时避免“独立于……的……的”连续两个“的”造成的结构拖沓。","confidence":0.6,"basis":"英文 the receptor is a distinct macromolecule separate from the channel it regulates；“其”回指受体"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"另有两处仅记录、未改动：1) 第 458 行“离子通量”与全书其他处“离子流”可能不一致，但“通量”在生物物理语境可用，是否统一留给术语 agent；2) 第 487、489 行“突触动作”疑为 synaptic action 的直译（更常见“突触作用”），因本节内前后一致且属译名统一问题，未提局部修改；3) 第 471 行“三磷酸鸟苷结合蛋白”与同段“G 蛋白”并存，属术语统一范畴。"}

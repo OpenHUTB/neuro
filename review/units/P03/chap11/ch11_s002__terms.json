@@ -1,0 +1,42 @@
+{
+ "schema_version": "1.0",
+ "unit_id": "ch11_s002",
+ "agent": "terms",
+ "status": "flagged",
+ "patches": [
+  {"id":"g001","line_start":142,"line_end":142,"original":"信号传输","replacement":"信号传递","category":"term_unify","severity":"minor","rationale":"标题的 signal transmission 与第 174 行“信号传递”、第 207 行同句译法不一致；“传输”多用于数据/能量传输，神经信号通行作“传递”。","confidence":0.8,"basis":"第 174 行“信号传递”；ch11_s001 terms g004（electrical transmission→电传递）"},
+  {"id":"g002","line_start":160,"line_end":160,"original":"横向巨大纤维","replacement":"侧巨纤维","category":"term","severity":"minor","rationale":"lateral giant fiber 的 lateral 指位于神经索两侧，应作“侧/外侧”；“横向”对应 transverse，且与同句“沿神经索向下延伸”自相矛盾。","confidence":0.78,"basis":"lateral giant fiber 通行译名“侧巨纤维”（图注英文不在 pdf 摘录内，source: inferred）"},
+  {"id":"g003","line_start":163,"line_end":163,"original":"电突触的传输","replacement":"电突触的传递","category":"term_unify","severity":"minor","rationale":"electrical transmission 与本章“突触传递”同源，应统一作“传递”。","confidence":0.85,"basis":"第 174 行“信号传递”；ch11_s001 terms g004"},
+  {"id":"g004","line_start":186,"line_end":186,"original":"巨型运动电突触","replacement":"巨大运动突触","category":"term_unify","severity":"minor","rationale":"同一 giant motor synapse 在第 151、159 行作“巨大运动突触”，此处“巨型运动电突触”为孤例异译。","confidence":0.85,"basis":"内部一致性（第 151、159、210 行）"},
+  {"id":"g005","line_start":186,"line_end":186,"original":"近乎瞬时的传输","replacement":"近乎瞬时的传递","category":"term_unify","severity":"minor","rationale":"transmission 统一作“传递”，与第 163 行改动一致。","confidence":0.85,"basis":"第 174 行；ch11_s001 terms g004"},
+  {"id":"g006","line_start":190,"line_end":190,"original":"电传输","replacement":"电传递","category":"term_unify","severity":"minor","rationale":"electrical transmission；本章第 144、151、159 行均作“电突触传递”，应统一为“电传递”。","confidence":0.88,"basis":"ch11_s001 terms g004（电传输→电传递）"},
+  {"id":"g007","line_start":198,"line_end":198,"original":"电传输","replacement":"电传递","category":"term_unify","severity":"minor","rationale":"图注首句 Electrical transmission is graded，与第 190 行同词，统一作“电传递”。","confidence":0.88,"basis":"ch11_s001 terms g004；内部一致性（第 190 行）"},
+  {"id":"g008","line_start":205,"line_end":205,"original":"可以传输","replacement":"可以传递","category":"term_unify","severity":"minor","rationale":"transmit depolarizing and hyperpolarizing currents 的 transmit 与 transmission 同源，统一作“传递”。","confidence":0.75,"basis":"内部一致性；ch11_s001 terms g004"},
+  {"id":"g009","line_start":207,"line_end":207,"original":"信号传输","replacement":"信号传递","category":"term_unify","severity":"minor","rationale":"signal transmission；同节第 174 行已作“信号传递”，此处为孤例。","confidence":0.85,"basis":"第 174 行“信号传递”"},
+  {"id":"g010","line_start":209,"line_end":209,"original":"\\textit{矫正突触}","replacement":"\\textit{整流突触}","category":"term","severity":"major","rationale":"rectifying synapse 指只允许电流单向通过，“整流”是电学 rectification 的通行译法；“矫正”意为纠正、矫治，与单向导电无关，属误译。","confidence":0.97,"basis":"chap0/preface.tex:5970 rectifying synapses=整流突触"},
+  {"id":"g011","line_start":210,"line_end":210,"original":"巨型运动突触","replacement":"巨大运动突触","category":"term_unify","severity":"minor","rationale":"同一突触在第 151、159 行作“巨大运动突触”，此处为异译；与第 186 行统一。","confidence":0.85,"basis":"内部一致性（第 151、159 行）"}
+ ],
+ "inventory": [
+  {"kind":"concept","zh":"电突触","en":"electrical synapse","source":"pdf","line_start":142},
+  {"kind":"concept","zh":"兴奋性突触传递","en":"excitatory synaptic transmission","source":"pdf","line_start":144},
+  {"kind":"concept","zh":"电压门控离子通道","en":"voltage-gated ion channel","source":"pdf","line_start":144},
+  {"kind":"concept","zh":"输入电阻","en":"input resistance","source":"pdf","line_start":148},
+  {"kind":"concept","zh":"巨大运动突触","en":"giant motor synapse","source":"inferred","line_start":151},
+  {"kind":"concept","zh":"突触延迟","en":"synaptic delay","source":"pdf","line_start":153},
+  {"kind":"concept","zh":"突触前尖峰","en":"presynaptic spike","source":"inferred","line_start":153},
+  {"kind":"concept","zh":"活性区/活动区","en":"active zone","source":"pdf","line_start":175},
+  {"kind":"concept","zh":"亚阈值","en":"subthreshold","source":"inferred","line_start":191},
+  {"kind":"concept","zh":"分级","en":"graded","source":"inferred","line_start":198},
+  {"kind":"concept","zh":"双相","en":"biphasic","source":"inferred","line_start":206},
+  {"kind":"concept","zh":"电紧张传输","en":"electrotonic transmission","source":"glossary","line_start":207},
+  {"kind":"concept","zh":"间隙连接","en":"gap junction","source":"pdf","line_start":208},
+  {"kind":"concept","zh":"整流突触","en":"rectifying synapse","source":"glossary","line_start":209},
+  {"kind":"style","zh":"传递（非“传输”）","en":"transmission","source":"pdf","line_start":142}
+ ],
+ "conflicts": [
+  {"en":"active zone","variants":["活性带","活动区","活性区"],"proposed_canonical":"活性带","basis":"chap0/preface.tex:173 登记 active zone=活性带；本章正文 6 处（123、175、367、373、374、405 行）作“活动区”，本图注 176–177 行作“活性区”，为同一概念三种译名。按 style_rules“名词译法以 preface 中英对照表为准”应统一为“活性带”；因涉及全章多处、本单元仅图注 3 处，未出单点 patch，建议全书统一替换。"},
+  {"en":"transmission (electrical/signal)","variants":["传递","传输"],"proposed_canonical":"传递","basis":"本章标题“突触传递”、第 174 行“信号传递”及 ch11_s001 术语裁定（electrical transmission→电传递）均用“传递”；“传输”见于第 142、163、186、190、198、205、207 行，已按此统一；固定术语“电紧张传输”按术语表保留。"},
+  {"en":"giant motor synapse","variants":["巨大运动突触","巨型运动突触","巨型运动电突触"],"proposed_canonical":"巨大运动突触","basis":"第 151、159 行首见且两见“巨大运动突触”；第 186 行“巨型运动电突触”、第 210 行“巨型运动突触”为异译，已统一。"}
+ ],
+ "notes": "active zone 仅登记冲突、未出 patch：术语表作“活性带”，本章正文与图注另有“活动区/活性区”，需全书统一后一次替换。另：第 151 行 Edwin Furshpan 译“爱德华”（Edward），Edwin 通译“埃德温”，但术语表已登记“爱德华”，建议术语表层面核对；第 206 行“超极化后电位”按 AHP 通行译法宜作“后超极化电位”，无术语表依据未出 patch。第 209 行“整流突触”patch 与语法审阅重复，合并时去重即可。"
+}

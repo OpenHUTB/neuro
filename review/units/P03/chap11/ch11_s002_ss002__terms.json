@@ -1,0 +1,43 @@
+{"schema_version":"1.0","unit_id":"ch11_s002_ss002","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":292,"line_end":292,"original":"快速同步激活","replacement":"快速同步放电",
+   "category":"term-mistranslation","severity":"major",
+   "rationale":"英文节标题为“Electrical Transmission Allows Rapid and Synchronous Firing of Interconnected Cells”，“firing”指神经元放电，不是“激活”（activation）；本小节正文第306、312、314行均作“同步放电”，标题应与之一致。",
+   "confidence":0.95,"basis":"pdf 英文节标题；chap11.tex 第306/312/314行“同步放电”"},
+  {"id":"g002","line_start":321,"line_end":321,"original":"海螺海兔","replacement":"海兔",
+   "category":"term-mistranslation","severity":"major",
+   "rationale":"“海螺”为 conch，与海兔（Aplysia，sea hare）不是同一动物，“海螺海兔”为叠合误译；正文第310行已用“海兔”，图注应统一为“海兔”。",
+   "confidence":0.85,"basis":"正文第310行；Aplysia=海兔"},
+  {"id":"g003","line_start":329,"line_end":329,"original":"肌醇 1,4、 5-三磷酸（IP$_3$）","replacement":"肌醇 1,4,5-三磷酸（IP$_3$）",
+   "category":"term-format","severity":"minor",
+   "rationale":"英文为 inositol 1,4,5-trisphosphate，位置编号应以逗号分隔；原文误用顿号并多出空格，且与术语表“肌醇1,4,5-三磷酸”不一致。",
+   "confidence":0.9,"basis":"术语表 inositol 1,4,5-trisphosphate (IP_3)"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"电传输（电传递）","en":"electrical transmission","source":"pdf","line_start":292},
+  {"kind":"concept","zh":"同步放电","en":"synchronous firing","source":"pdf","line_start":292},
+  {"kind":"concept","zh":"电突触","en":"electrical synapse","source":"pdf","line_start":295},
+  {"kind":"concept","zh":"电耦合","en":"electrical coupling","source":"inferred","line_start":302},
+  {"kind":"concept","zh":"毛特讷氏细胞","en":"Mauthner cell","source":"glossary","line_start":297},
+  {"kind":"concept","zh":"间隙连接","en":"gap junction","source":"glossary","line_start":314},
+  {"kind":"concept","zh":"间隙连接通道","en":"gap-junction channel","source":"glossary","line_start":329},
+  {"kind":"concept","zh":"抑制性中间神经元","en":"inhibitory interneuron","source":"glossary","line_start":314},
+  {"kind":"concept","zh":"运动神经元","en":"motor neuron","source":"glossary","line_start":311},
+  {"kind":"concept","zh":"甩尾响应","en":"tail-flip response","source":"inferred","line_start":297},
+  {"kind":"concept","zh":"眼跳","en":"saccade","source":"inferred","line_start":313},
+  {"kind":"concept","zh":"海兔","en":"Aplysia (sea hare)","source":"inferred","line_start":310},
+  {"kind":"abbrev","zh":"肌醇1,4,5-三磷酸","en":"inositol 1,4,5-trisphosphate (IP_3)","source":"glossary","line_start":329},
+  {"kind":"symbol","zh":"Na⁺、Ca²⁺ 离子符号","en":"Na+, Ca2+","source":"inferred","line_start":306},
+  {"kind":"style","zh":"专有名词（海兔、眼跳、毛特讷氏细胞）用 \\textit{} 包裹","en":"italicized proper nouns","source":"inferred","line_start":297}
+ ],
+ "conflicts":[
+  {"en":"electrical transmission","variants":["电传输","电突触传递","电传递"],"proposed_canonical":"电传递（首次出现可作“电突触传递”）",
+   "basis":"本章标题“突触传递”、第295行“电突触传递”；“传输”多用于工程语境。注意本章第87/190/198/501行另有4处“电传输”，需章级统一，故本次不在本小节单独改动。"},
+  {"en":"synchronous firing","variants":["同步激活","同步放电"],"proposed_canonical":"同步放电",
+   "basis":"英文节标题 firing；本章第306/312/314行均用“同步放电”，仅标题第292行作“同步激活”。"},
+  {"en":"gap junction","variants":["间隙连接","细胞间隙连接","缝隙连接"],"proposed_canonical":"间隙连接",
+   "basis":"本章“间隙连接”46处、“缝隙连接”仅第255行1处；术语表条目“gap junction”给出“细胞间隙连接”属冗赘，宜与正文统一为“间隙连接”。"},
+  {"en":"sea hare (Aplysia)","variants":["海兔","海螺海兔"],"proposed_canonical":"海兔",
+   "basis":"正文第310行作“海兔”；“海螺”为 conch，与 Aplysia 无关，第321行图注“海螺海兔”系误加。"}
+ ],
+ "notes":"本章“响应”15处、“反应”0处，属章内一致用法，未改；第311行“运动细胞”对应英文 motor cells，与“运动神经元”不构成冲突；第292/301行“电传输”虽非通行译法，但全章共6处，须章级统一后再改，避免造成新的不一致。"}

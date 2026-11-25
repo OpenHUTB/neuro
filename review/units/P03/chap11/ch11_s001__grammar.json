@@ -1,0 +1,14 @@
+{"schema_version":"1.0","unit_id":"ch11_s001","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":83,"line_end":83,"original":"查尔斯$\\cdot$查尔斯·谢灵顿","replacement":"查尔斯$\\cdot$谢灵顿","category":"错别字","severity":"major","rationale":"人名重复：谢灵顿的名（查尔斯）被重复一次，形成“查尔斯·查尔斯·谢灵顿”，属多字错误；删去重复的名即可，不改动 \\textit 包裹。","confidence":0.92,"basis":"原文上下文与谢灵顿（Charles Scott Sherrington）通行中文译名"},
+  {"id":"g002","line_start":89,"line_end":89,"original":"20世纪 30 年代","replacement":"20 世纪 30 年代","category":"标点误用","severity":"minor","rationale":"阿拉伯数字与“世纪”之间缺空格，与本小节其他处“20 世纪初”“20 世纪 50 年代”的排印体例不一致。","confidence":0.85,"basis":"本小节内部体例（第 83、96 行）"},
+  {"id":"g003","line_start":93,"line_end":93,"original":"都支持单一的机制用于所有突触传递","replacement":"都支持用单一机制解释所有突触传递","category":"搭配不当","severity":"minor","rationale":"“支持……机制用于……”动宾与介词结构搭配生硬，属英语式语序；改为“支持用单一机制解释……”更合汉语习惯，语义不变。","confidence":0.72,"basis":"现代汉语动宾搭配习惯"},
+  {"id":"g004","line_start":96,"line_end":96,"original":"20 世纪50 年代和 60 年代","replacement":"20 世纪 50 年代和 60 年代","category":"标点误用","severity":"minor","rationale":"“世纪”与“50”之间缺空格，排印不统一。","confidence":0.85,"basis":"本小节内部体例（第 83、89 行）"},
+  {"id":"g005","line_start":96,"line_end":96,"original":"2 种传播形式","replacement":"2 种传递形式","category":"术语翻译错误","severity":"minor","rationale":"此处对应 transmission（突触传递），本章及本节标题均用“传递”；“传播”易与动作电位传播混淆，局部改为“传递形式”即可。","confidence":0.66,"basis":"本章术语用法（标题“突触传递概述”、第 93–95 行“突触传递”）"},
+  {"id":"g006","line_start":103,"line_end":103,"original":"直接连接 2 个细胞细胞质","replacement":"直接连接 2 个细胞的细胞质","category":"成分残缺","severity":"minor","rationale":"“2 个细胞细胞质”缺结构助词“的”，两个名词直接连用造成歧义，补“的”后修饰关系明确。","confidence":0.8,"basis":"汉语定语标记规则"},
+  {"id":"g007","line_start":107,"line_end":107,"original":"细胞以引发去极化","replacement":"细胞来引发去极化","category":"句式杂糅","severity":"minor","rationale":"“通过……以……”把“通过……来……”与“为……而……”两种句式叠用；统一为“通过……来……”。","confidence":0.55,"basis":"汉语常见句式搭配"},
+  {"id":"g008","line_start":117,"line_end":117,"original":"的区分性质","replacement":"的区别特征","category":"搭配不当","severity":"minor","rationale":"“区分性质”非汉语惯用搭配（对应 distinguishing properties），改为“区别特征”；仅改 \\caption 文字，不动 table 环境其他内容。","confidence":0.6,"basis":"表题语义与汉语搭配习惯"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"第 83 行作“谢灵顿”、第 94 行作“谢林顿”，同一人名前后不一致；因涉及全书译名统一，未出 patch，提请术语 agent 裁定（本处仅修正第 83 行重复的名）。"}

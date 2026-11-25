@@ -1,0 +1,32 @@
+{"schema_version":"1.0","unit_id":"ch12_pre","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":1,"line_end":1,"original":"直接门控传输","replacement":"直接门控传递","category":"term_unification","severity":"major","rationale":"transmission 在本章正文（第 5、6、16 行）均译“传递”，且“突触传递”为神经科学通行译名；章标题“传输”与之不一致，应统一为“传递”。","confidence":0.95,"basis":"style_rules 第五节（同一英文多译名须统一）；英文原文章标题 Directly Gated Transmission"},
+  {"id":"g002","line_start":4,"line_end":4,"original":"控制大脑化学突触原理","replacement":"支配大脑化学突触的原理","category":"term_translation_error","severity":"minor","rationale":"英文为 the principles that govern chemical synapses，govern 应译“支配/决定”而非“控制”；“控制……原理”在汉语中搭配也不成立，补“的”使定语完整。","confidence":0.8,"basis":"pdf 摘录第 61–62 行 principles that govern chemical synapses"},
+  {"id":"g003","line_start":9,"line_end":9,"original":"神经肌肉制剂","replacement":"神经肌肉标本","category":"term_translation_error","severity":"major","rationale":"preparation 在离体电生理语境指实验标本，规范译名为“标本”；“制剂”指药物/配方，属误译。","confidence":0.9,"basis":"pdf 摘录第 14 行 nerve-muscle preparations；生理学通用译名“神经肌肉标本”"},
+  {"id":"g004","line_start":11,"line_end":11,"original":"潜在的离子电流","replacement":"其背后的离子电流","category":"term_translation_error","severity":"major","rationale":"underlying ionic currents 指突触电位背后的离子电流，underlying 并非“潜在（latent）”；“潜在的离子电流”会被读成尚未出现的电流。","confidence":0.85,"basis":"pdf 摘录第 20 行 synaptic potentials and underlying ionic currents"},
+  {"id":"g005","line_start":13,"line_end":13,"original":"整个树突末梢和体细胞","replacement":"整个树突树和胞体","category":"term_translation_error","severity":"major","rationale":"dendritic arbor 指树突树/树突分支，非“树突末梢（dendritic terminal）”；soma 的规范译名为“胞体”，“体细胞”是 somatic cell 的译法。","confidence":0.92,"basis":"pdf 摘录第 25 行 the dendritic arbor and the soma"},
+  {"id":"g006","line_start":18,"line_end":18,"original":"烟碱\\textit{乙酰胆碱}受体","replacement":"烟碱型\\textit{乙酰胆碱}受体","category":"term_translation_error","severity":"minor","rationale":"nicotinic ACh receptor 的规范译名为“烟碱型乙酰胆碱受体”，须有“型”字以对应 nicotinic 这一受体亚型限定。","confidence":0.9,"basis":"pdf 摘录第 66 行 the nicotinic ACh receptor；药理学术语“烟碱型受体”"},
+  {"id":"g007","line_start":21,"line_end":21,"original":"烟碱\\textit{乙酰胆碱}受体","replacement":"烟碱型\\textit{乙酰胆碱}受体","category":"term_unification","severity":"minor","rationale":"与第 18 行同一术语保持一致，统一为“烟碱型乙酰胆碱受体”。","confidence":0.9,"basis":"同 g006；本小节内部一致性"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"直接门控传递","en":"directly gated transmission","source":"pdf","line_start":1},
+  {"kind":"concept","zh":"神经肌肉突触","en":"nerve-muscle synapse","source":"pdf","line_start":1},
+  {"kind":"concept","zh":"化学突触传递","en":"chemical synaptic transmission","source":"pdf","line_start":6},
+  {"kind":"concept","zh":"运动神经元","en":"motor neuron","source":"glossary","line_start":4},
+  {"kind":"concept","zh":"神经肌肉标本","en":"nerve-muscle preparation","source":"pdf","line_start":9},
+  {"kind":"concept","zh":"运动终板","en":"motor end-plate","source":"pdf","line_start":12},
+  {"kind":"concept","zh":"突触电位","en":"synaptic potential","source":"pdf","line_start":11},
+  {"kind":"concept","zh":"离子电流","en":"ionic current","source":"pdf","line_start":11},
+  {"kind":"concept","zh":"树突树","en":"dendritic arbor","source":"pdf","line_start":13},
+  {"kind":"concept","zh":"胞体","en":"soma","source":"pdf","line_start":13},
+  {"kind":"concept","zh":"乙酰胆碱","en":"acetylcholine","source":"glossary","line_start":16},
+  {"kind":"abbrev","zh":"ACh","en":"acetylcholine","source":"glossary","line_start":16},
+  {"kind":"concept","zh":"烟碱型乙酰胆碱受体","en":"nicotinic ACh receptor","source":"pdf","line_start":18},
+  {"kind":"concept","zh":"胆碱能突触","en":"cholinergic synapse","source":"pdf","line_start":21},
+  {"kind":"concept","zh":"伯纳德·卡茨","en":"Bernard Katz","source":"glossary","line_start":5}
+ ],
+ "conflicts":[
+  {"en":"transmission","variants":["传输","传递"],"proposed_canonical":"传递","basis":"正文第 5、6、16 行均作“突触传递”，神经科学通行译名为“突触传递”；章标题第 1 行“传输”应回改以保持一致（patch g001）"},
+  {"en":"Bernard Katz","variants":["伯纳德·卡茨","伯纳德卡茨"],"proposed_canonical":"伯纳德·卡茨","basis":"本行使用间隔号，术语表命中（source_line 802）作“伯纳德卡茨”；外国人名译名应统一使用间隔号"}
+ ],
+ "notes":"本小节数字体例（2 个、1 个、20 世纪）符合 style_rules 的阿拉伯数字约定，未提改动。第 21 行“合成和天然药物”对应 synthetic and natural agents，存在“受体的合成药物”歧义，但属句法层面，留待语法 agent。术语表命中项把 abducens/gamma/motor neuron 均映射为“运动神经元”，属术语表层面的颗粒度问题，不在本单元行范围内，仅记录未提 patch。"}

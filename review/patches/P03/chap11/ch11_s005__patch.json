@@ -1,0 +1,57 @@
+{
+ "unit_id": "ch11_s005",
+ "applied": [
+  {
+   "unit_id": "ch11_s005",
+   "line_start": 524,
+   "original": "，它为电荷在通信神经元的细胞质之间流动提供了直接通路，使电荷能够在沟通神经元的细胞质之间流动。",
+   "replacement": "，这些间隙连接为电荷在通信神经元的细胞质之间流动提供了直接通路。",
+   "category": "句式杂糅",
+   "severity": "major",
+   "rationale": "同一意思在句中被重复表述两次（“提供了直接通路”与“使电荷能够……流动”），属成分赘余；且同一概念先后写作“通信神经元”“沟通神经元”，用词不一。删去重复分句并把“它”明确为“这些间隙连接”，可消除重复与指代不明。",
+   "basis": "style_rules 一.5 句式杂糅、一.6 指代不明；本句为“供……流动”重复铺陈",
+   "confidence": 0.85,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch11_s005",
+   "line_start": 528,
+   "original": "半透明通道",
+   "replacement": "3. 电突触处的神经元通过间隙连接通道连接，间隙连接通道由一对称为连接子的半通道形成，每个半通道各由突触前和突触后细胞提供。\r\n",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "connexon 前的 hemichannel 指“半通道”（间隙连接通道的一半），译作“半透明通道”系将 half 误作 translucent；同句后文与 529 行均作“半通道”，此处应一致。",
+   "basis": "hemichannel 通行译名为“半通道”；本小节同句后文“每个半通道”",
+   "confidence": 0.95,
+   "agent": "grammar",
+   "composed_from": [
+    "每个半通道由突触前和突触后细胞贡献",
+    "半透明通道"
+   ]
+  },
+  {
+   "unit_id": "ch11_s005",
+   "line_start": 539,
+   "original": "有两大类传递受体。",
+   "replacement": "有两大类递质受体。",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "transmitter receptor 指“递质受体”，本小节 533 行已用“递质受体”；“传递受体”易与传递过程混淆，属局部术语误译。",
+   "basis": "本小节 533 行“递质受体”；transmitter receptor 通行译名",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch11_s005",
+   "line_start": 545,
+   "original": "促代谢受体负责第二大类化学突触作用。",
+   "replacement": "促代谢受体介导第二大类化学突触作用。",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "原文为 mediate（介导），译作“负责……作用”动宾搭配不当，且与 542 行“可介导……”用词不一致。",
+   "basis": "style_rules 一.3；本小节 542 行“介导”",
+   "confidence": 0.75,
+   "agent": "grammar"
+  }
+ ]
+}

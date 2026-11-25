@@ -1,0 +1,101 @@
+{
+ "unit_id": "ch11_s002_ss003",
+ "applied": [
+  {
+   "unit_id": "ch11_s002_ss003",
+   "line_start": 338,
+   "original": "可以释放神经递质",
+   "replacement": "脑切片中神经元通路的电刺激可以引起神经递质释放，从而触发某些星形胶质细胞内~\\ce{Ca^2+}的升高。\r\n",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "主语是“电刺激”，而“释放神经递质”的动作主体应为神经元；电刺激只能“引起/触发”释放，构成主谓搭配不当。",
+   "basis": "汉语主谓搭配习惯；“电刺激可以释放神经递质”动作主体错位",
+   "confidence": 0.85,
+   "agent": "grammar",
+   "composed_from": [
+    "某些星形胶质细胞中细胞内",
+    "可以释放神经递质"
+   ]
+  },
+  {
+   "unit_id": "ch11_s002_ss003",
+   "line_start": 339,
+   "original": "（10-100 米每秒的传播）",
+   "replacement": "（传播速度为 10-100 米每秒）",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“10-100 米每秒”是速度量，不能直接修饰中心语“传播”，应补出“速度”并调整语序。",
+   "basis": "量词与中心语搭配；“米每秒”只能限定速度，不能限定“传播”这一动作",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch11_s002_ss003",
+   "line_start": 340,
+   "original": "它们的存在表",
+   "replacement": "尽管波的确切功能尚不清楚，但它们的存在表明\\textit{胶质}细胞可能在大脑的细胞间信号传导中发挥积极作用。\r\n",
+   "category": "成分残缺",
+   "severity": "major",
+   "rationale": "“表……可能……”缺谓语中心，“表”后漏“明”，导致“它们的存在”与后续小句无合法连接。",
+   "basis": "句子结构完整性；“表明”为唯一可成立的谓语",
+   "confidence": 0.95,
+   "agent": "grammar",
+   "composed_from": [
+    "\\textit{胶状质}细胞",
+    "它们的存在表"
+   ]
+  },
+  {
+   "unit_id": "ch11_s002_ss003",
+   "line_start": 343,
+   "original": "某些胶质细胞内的交流",
+   "replacement": "某些胶质细胞间的交流",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "间隙连接连接相邻细胞，增强的是细胞间（intercellular）交流；“细胞内交流”与间隙连接的功能不符。",
+   "basis": "间隙连接为细胞间通道，介导相邻细胞间的电/化学耦合",
+   "confidence": 0.62,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch11_s002_ss003",
+   "line_start": 344,
+   "original": "通过间隙连接。",
+   "replacement": "通过间隙连接相连。",
+   "category": "成分残缺",
+   "severity": "major",
+   "rationale": "“髓鞘层通过间隙连接”缺谓语中心，介词结构“通过间隙连接”不能单独作谓语，句意不完整。",
+   "basis": "该句需“相连/连接在一起”作谓语，才能表达“layers are joined by gap junctions”",
+   "confidence": 0.86,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch11_s002_ss003",
+   "line_start": 347,
+   "original": "是\\textit{施旺细胞}中表达的基因。",
+   "replacement": "是\\textit{施旺细胞}中表达的蛋白。",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“连接蛋白 32”是蛋白而非基因，主语与宾语中心语搭配不当；改“基因”为“蛋白”可最小改动修正。",
+   "basis": "connexin 32 为缝隙连接蛋白（由 GJB1 基因编码）",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch11_s002_ss003",
+   "line_start": 348,
+   "original": "会阻止耳蜗中连接蛋白（连接蛋白 26）的功能",
+   "replacement": "遗传性突变会破坏耳蜗中连接蛋白（连接蛋白 26）的功能，该连接蛋白通常形成对内耳液体分泌很重要的间隙连接通道，这类突变占所有先天性耳聋病例的一半。\r\n",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“阻止……功能”动宾搭配不当，突变对已存在的蛋白功能应为“破坏/阻断”。",
+   "basis": "动宾搭配习惯；“阻止”的对象是事件，“破坏/阻断”的对象可为功能",
+   "confidence": 0.72,
+   "agent": "grammar",
+   "composed_from": [
+    "会阻止耳蜗中连接蛋白（连接蛋白 26）的功能",
+    "，占所有先天性耳聋病例的一半。"
+   ]
+  }
+ ]
+}

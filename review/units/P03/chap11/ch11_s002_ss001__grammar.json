@@ -1,0 +1,22 @@
+{"schema_version":"1.0","unit_id":"ch11_s002_ss001","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":220,"line_end":220,"original":"一个位于突触前，另一个","replacement":"一个位于突触前膜，另一个",
+   "category":"成分残缺","severity":"minor","rationale":"并列的两个分句一缺中心词\"膜\"、一有\"细胞膜\"，前后不对称且\"位于突触前\"表意不完整，应补出\"膜\"。","confidence":0.6,"basis":"同句后半\"位于突触后细胞膜\"；英文原意为 one in the presynaptic and one in the postsynaptic membrane"},
+  {"id":"g002","line_start":221,"line_end":221,"original":"形成了一个连续的桥接","replacement":"形成了一个连续的桥",
+   "category":"搭配不当","severity":"minor","rationale":"\"桥接\"在上一行已用作动词（\"由间隙连接通道桥接\"），此处作\"形成\"的宾语是动词误用为名词；应为\"桥\"或\"桥接结构\"。","confidence":0.6,"basis":"同小节 217 行\"桥接\"的动词用法；英文 a continuous bridge"},
+  {"id":"g004","line_start":240,"line_end":240,"original":"连接蛋白的排列方式是在结构的中心形成一个孔","replacement":"连接蛋白的排列方式使结构中心形成一个孔",
+   "category":"搭配不当","severity":"minor","rationale":"主语\"排列方式\"不能作\"形成\"的施动者，\"方式是在……形成一个孔\"主谓搭配不通；改为\"使……形成\"。","confidence":0.6,"basis":"英文 The connexins are arranged to form a pore in the center of the structure"},
+  {"id":"g005","line_start":247,"line_end":247,"original":"组成，称为连接蛋白。","replacement":"组成，这些亚基称为连接蛋白。",
+   "category":"指代不明","severity":"major","rationale":"\"称为连接蛋白\"紧接\"连接子\"，字面可读成\"连接子称为连接蛋白\"，把连接子（connexon）与连接蛋白（connexin）混为一谈；须明确被命名的是亚基。","confidence":0.7,"basis":"图 11-4 图注\"每个半通道或连接子由 6 个相同的亚基（称为连接蛋白）组成\"；英文 connexin 为亚基名"},
+  {"id":"g006","line_start":248,"line_end":248,"original":"由一个由 21 个独立但相关的基因组成的大家族编码","replacement":"由 21 个独立但相关的基因组成的大家族编码",
+   "category":"句式杂糅","severity":"minor","rationale":"\"由……由一个由……组成的大家族编码\"叠用两个\"由\"，介词结构套叠致句子杂糅；删去前一个\"由\"即通。","confidence":0.8,"basis":"style_rules.md 一、5 句式杂糅；原句语法结构"},
+  {"id":"g007","line_start":255,"line_end":255,"original":"大多数缝隙连接通道","replacement":"大多数间隙连接通道",
+   "category":"术语翻译错误","severity":"minor","rationale":"本节其余各处及标题均作\"间隙连接\"，此处\"缝隙连接\"为同物异名，属局部用词不一致，应统一为本小节用法。","confidence":0.85,"basis":"同小节 214、216、217、220、254 行均作\"间隙连接\"；style_rules.md 要求全书一致"},
+  {"id":"g009","line_start":264,"line_end":264,"original":"推断出通道细胞外侧有一个单独的门","replacement":"推断出通道的细胞外侧有一个单独的门",
+   "category":"成分残缺","severity":"minor","rationale":"\"通道细胞外侧\"两个名词直接相连，缺结构助词\"的\"，方位短语与中心语关系不清。","confidence":0.65,"basis":"汉语\"名词+的+方位词\"体例；英文 on the extracellular side of the channel"},
+  {"id":"g010","line_start":265,"line_end":265,"original":"关闭未配对到并列细胞中的半通道伙伴的孤立半通道","replacement":"关闭尚未与并列细胞中的半通道伙伴配对的孤立半通道",
+   "category":"语序不当","severity":"major","rationale":"\"未配对到……伙伴的孤立半通道\"把\"配对\"的宾语与\"孤立半通道\"的定语纠缠在一起，\"未配对到\"也不成词，读者无法确定\"孤立\"修饰谁；改为\"尚未与……配对的孤立半通道\"后层次清楚。","confidence":0.7,"basis":"英文 the isolated hemichannels that have not paired with a hemichannel partner in an apposed cell"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"仅做局部语法与用词修正，未统一全书译名；\"缝隙连接/间隙连接\"只按本小节内部一致性提出。"}

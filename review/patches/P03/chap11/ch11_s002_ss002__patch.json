@@ -1,0 +1,57 @@
+{
+ "unit_id": "ch11_s002_ss002",
+ "applied": [
+  {
+   "unit_id": "ch11_s002_ss002",
+   "line_start": 297,
+   "original": "毛特讷氏细胞",
+   "replacement": "毛特纳氏细胞",
+   "category": "错别字",
+   "severity": "minor",
+   "rationale": "Mauthner cell 的规范译名为“毛特纳氏细胞”，“讷”与“纳”形近音近，属误字。",
+   "basis": "chap0/preface.tex 中英对照表：Mauthner cell = 毛特纳氏细胞",
+   "confidence": 0.9,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch11_s002_ss002",
+   "line_start": 298,
+   "original": "毛特讷氏细胞",
+   "replacement": "毛特纳氏细胞",
+   "category": "错别字",
+   "severity": "minor",
+   "rationale": "同上，同一术语在本小节第二处出现，仍作“毛特讷”，应改为对照表译名。",
+   "basis": "chap0/preface.tex 中英对照表：Mauthner cell = 毛特纳氏细胞",
+   "confidence": 0.9,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch11_s002_ss002",
+   "line_start": 313,
+   "original": "由电耦合运动神经元共同激发所介导",
+   "replacement": "由电耦合运动神经元的共同激发所介导",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "“由……介导”与“……所介导”两种被动句式杂糅，且“由”后应接名词性成分，补“的”使“共同激发”名词化，句子才成立。",
+   "basis": "现代汉语“由+名词性成分+所+动词”被动格式",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch11_s002_ss002",
+   "line_start": 329,
+   "original": "肌醇 1,4、 5-三磷酸",
+   "replacement": "由于其大孔径，间隙连接通道可传导多种无机阳离子和阴离子，包括第二信使~\\ce{Ca^2+}，甚至可传导中等大小的有机化合物（分子量大于 1 kDa），如第二信使肌醇 1,4,5-三磷酸（IP$_3$）、\\textit{环磷酸腺苷}，甚至小肽。\r\n",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "化学名中的位次编号应以逗号连接，此处顿号误用且顿号后多出空格，导致“1,4、5”读作并列项而非同一化合物的位次。",
+   "basis": "IUPAC 位次表示法及全书化学名标点体例",
+   "confidence": 0.9,
+   "agent": "grammar",
+   "composed_from": [
+    "（大于 1 kDa 分子量）",
+    "肌醇 1,4、 5-三磷酸"
+   ]
+  }
+ ]
+}
