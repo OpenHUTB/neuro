@@ -3094,5 +3094,503 @@
     "basis": "术语表 step cycle=步进周期；同段语义为旧周期中断、新周期开始"
    }
   ]
+ },
+ {
+  "unit_id": "ch28_all",
+  "line_start": 244,
+  "candidates": [
+   {
+    "original": "中间神经元与小脑浦肯野细胞非常相似，后者反过来抑制梭状细胞。",
+    "replacement": "这种中间神经元与小脑浦肯野细胞非常相似，并反过来抑制梭形细胞。",
+    "agent": "grammar",
+    "basis": "原文语义：the interneuron ... which in turn inhibits fusiform cells"
+   },
+   {
+    "original": "抑制梭状细胞",
+    "replacement": "抑制梭形细胞",
+    "agent": "terms",
+    "basis": "本章内部 242/245 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch28_all",
+  "line_start": 245,
+  "candidates": [
+   {
+    "original": "激发梭状细胞和抑制性中间神经元",
+    "replacement": "激发梭形细胞和抑制性中间神经元",
+    "agent": "grammar",
+    "basis": "本章术语一致性"
+   },
+   {
+    "original": "激发梭状细胞",
+    "replacement": "激发梭形细胞",
+    "agent": "terms",
+    "basis": "本章内部 242 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch28_all",
+  "line_start": 338,
+  "candidates": [
+   {
+    "original": "持有的大肾盏末端使得通过斜方体内侧核的突触通路的高传导速度成为可能，它们以短而一致的时间激活斜方体内侧核中的神经元延迟",
+    "replacement": "巨大的花萼状末梢使通过斜方体内侧核的突触通路能够高速传导，从而以短而一致的延迟激活斜方体内侧核中的神经元",
+    "agent": "grammar",
+    "basis": "原文语义：large calyceal endings ... enable high conduction velocity ... activate neurons with short, consistent delays"
+   },
+   {
+    "original": "球状\\textit{多毛细胞}的大轴突和持有的大肾盏末端",
+    "replacement": "球状\\textit{丛细胞}的大轴突和大花萼末梢",
+    "agent": "terms",
+    "basis": "本章 197、373、384、388 行；calyx of Held 通行译法"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch28_all",
+  "line_start": 342,
+  "candidates": [
+   {
+    "original": "对侧半视野中声源位置的映射",
+    "replacement": "对侧半空间中声源位置的映射",
+    "agent": "grammar",
+    "basis": "原文语义：contralateral hemifield（声学语境）"
+   },
+   {
+    "original": "对侧半视野中声源位置",
+    "replacement": "对侧半空间中声源位置",
+    "agent": "terms",
+    "basis": "本章内部 294/322 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch28_all",
+  "line_start": 397,
+  "candidates": [
+   {
+    "original": "橄榄蜗神经元形成从上橄榄复合体",
+    "replacement": "橄榄耳蜗神经元形成从上橄榄复合体",
+    "agent": "grammar",
+    "basis": "本章术语一致性"
+   },
+   {
+    "original": "橄榄蜗神经元形成",
+    "replacement": "橄榄耳蜗神经元形成",
+    "agent": "terms",
+    "basis": "本章内部 399/401 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch28_all",
+  "line_start": 401,
+  "candidates": [
+   {
+    "original": "外侧橄榄蜗神经元轴突同侧终止于",
+    "replacement": "外侧橄榄耳蜗神经元轴突同侧终止于",
+    "agent": "grammar",
+    "basis": "本章术语一致性"
+   },
+   {
+    "original": "外侧橄榄蜗神经元轴突同侧终止",
+    "replacement": "外侧橄榄耳蜗神经元轴突同侧终止",
+    "agent": "terms",
+    "basis": "本章 399–400、426 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch28_all",
+  "line_start": 431,
+  "candidates": [
+   {
+    "original": "\\subsection{抑制下丘外侧丘系形状响应的腹侧核和背侧核}",
+    "replacement": "\\subsection{外侧丘系的腹侧核和背侧核塑造下丘的响应}",
+    "agent": "grammar",
+    "basis": "原文语义：ventral and dorsal nuclei of the lateral lemniscus shape responses in the inferior colliculus"
+   },
+   {
+    "original": "抑制下丘外侧丘系形状响应的腹侧核和背侧核",
+    "replacement": "外侧丘系的腹侧核和背侧核通过抑制塑造下丘中的响应",
+    "agent": "terms",
+    "basis": "英文摘录第 55–57 行章节标题"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch28_all",
+  "line_start": 435,
+  "candidates": [
+   {
+    "original": "接收来自外侧和内侧上级的输入橄榄核",
+    "replacement": "接收来自外侧和内侧上橄榄核的输入",
+    "agent": "grammar",
+    "basis": "原文语义：inputs from the lateral and medial superior olives"
+   },
+   {
+    "original": "接收来自外侧和内侧上级的输入橄榄核并对来自双耳的输入做出响应",
+    "replacement": "接收来自外侧上橄榄和内侧上橄榄的输入，并对来自双耳的输入做出响应",
+    "agent": "terms",
+    "basis": "本章 454 行；superior olive 通行译法"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch28_all",
+  "line_start": 656,
+  "candidates": [
+   {
+    "original": "而带区域的神经元",
+    "replacement": "而带状区的神经元",
+    "agent": "grammar",
+    "basis": "本章术语一致性"
+   },
+   {
+    "original": "带区域的神经元更喜欢复杂的声音",
+    "replacement": "带状区域的神经元更喜欢复杂的声音",
+    "agent": "terms",
+    "basis": "本章 653、714 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch28_all",
+  "line_start": 896,
+  "candidates": [
+   {
+    "original": "所示的\"恒频-恒频\"组合敏感神经元",
+    "replacement": "所示的“恒频-恒频”组合敏感神经元",
+    "agent": "grammar",
+    "basis": "汉语标点规范"
+   },
+   {
+    "original": "\"恒频-恒频\"组合敏感神经元",
+    "replacement": "“恒频-恒频”组合敏感神经元",
+    "agent": "terms",
+    "basis": "style_rules 标点体例；本章 796 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch30_all",
+  "line_start": 91,
+  "candidates": [
+   {
+    "original": "这些大脑和脊柱区域",
+    "replacement": "这些大脑和脊髓区域",
+    "agent": "grammar",
+    "basis": "神经解剖学通名"
+   },
+   {
+    "original": "但这些大脑和脊柱区域通常作为一个网络一起工作",
+    "replacement": "但这些大脑和脊髓区域通常作为一个网络一起工作",
+    "agent": "terms",
+    "basis": "英文摘录“these brain and spinal areas normally work together as a network”。"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch30_all",
+  "line_start": 211,
+  "candidates": [
+   {
+    "original": "我们在过马路时牵着一个叛逆孩子的手时就使用了这种共同收缩",
+    "replacement": "我们在过马路时牵着一个叛逆孩子的手，就使用了这种共同收缩",
+    "agent": "grammar",
+    "basis": "汉语句式"
+   },
+   {
+    "original": "时就使用了这种共同收缩",
+    "replacement": "时就使用了这种协同收缩",
+    "agent": "terms",
+    "basis": "本章 854、858 行“协同收缩”。"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch30_all",
+  "line_start": 487,
+  "candidates": [
+   {
+    "original": "对效果复制和感觉反馈的相对依赖",
+    "replacement": "对传出副本和感觉反馈的相对依赖",
+    "agent": "grammar",
+    "basis": "本章术语定义"
+   },
+   {
+    "original": "确定了对效果复制和感觉反馈的相对依赖",
+    "replacement": "确定了对传出副本和感觉反馈的相对依赖",
+    "agent": "terms",
+    "basis": "本章 484 行“使用运动命令的\\textit{传出副本}”；术语表：efference copy→传出副本。"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch30_all",
+  "line_start": 1029,
+  "candidates": [
+   {
+    "original": "任何现有原语",
+    "replacement": "任何现有基元",
+    "agent": "grammar",
+    "basis": "本章术语一致性"
+   },
+   {
+    "original": "任何现有原语都无法近似",
+    "replacement": "任何现有基元都无法近似",
+    "agent": "terms",
+    "basis": "本章 1025 行“运动基元”。"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch31_all",
+  "line_start": 20,
+  "candidates": [
+   {
+    "original": "\\textit{查尔斯$\\cdot$查尔斯·谢灵顿}",
+    "replacement": "\\textit{查尔斯$\\cdot$谢灵顿}",
+    "agent": "grammar",
+    "basis": "同句内人名自我重复，非有意复姓"
+   },
+   {
+    "original": "查尔斯$\\cdot$查尔斯·谢灵顿",
+    "replacement": "查尔斯$\\cdot$谢灵顿",
+    "agent": "terms",
+    "basis": "pdf chap31 第25-26行“a concept proposed by Charles Sherrington in 1925”；style_rules 体例（专名格式统一）"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch31_all",
+  "line_start": 90,
+  "candidates": [
+   {
+    "original": "由于 2 种肌肉的神经支配数量不同",
+    "replacement": "由于 2 块肌肉的神经支配数量不同",
+    "agent": "grammar",
+    "basis": "量词搭配；全章多用\"块肌肉\""
+   },
+   {
+    "original": "2 种肌肉",
+    "replacement": "2 块肌肉",
+    "agent": "terms",
+    "basis": "pdf 第216-220行“the two muscles”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch31_all",
+  "line_start": 122,
+  "candidates": [
+   {
+    "original": "以较低的动作电位速度达到最大力量",
+    "replacement": "以较低的动作电位速率达到最大力量",
+    "agent": "grammar",
+    "basis": "同章 fig:31_2 图注用\"速率\""
+   },
+   {
+    "original": "动作电位速度",
+    "replacement": "激活率",
+    "agent": "terms",
+    "basis": "glossary: firing rate=激活率；CHANGELOG 发射频率→激活率"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch31_all",
+  "line_start": 218,
+  "candidates": [
+   {
+    "original": "显着增加",
+    "replacement": "显著增加",
+    "agent": "grammar",
+    "basis": "CHANGELOG：显著（原\"显着\"）"
+   },
+   {
+    "original": "显着",
+    "replacement": "显著",
+    "agent": "terms",
+    "basis": "style_rules CHANGELOG：显著（原‘显着’）"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch31_all",
+  "line_start": 313,
+  "candidates": [
+   {
+    "original": "单胺类5\\textit{-羟色氨}",
+    "replacement": "单胺类5\\textit{-羟色胺}",
+    "agent": "grammar",
+    "basis": "通行化学名"
+   },
+   {
+    "original": "羟色氨",
+    "replacement": "羟色胺",
+    "agent": "terms",
+    "basis": "药学/生理学通用译名 5-羟色胺；本章第313行上下文“单胺类…和去甲肾上腺素”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch31_all",
+  "line_start": 411,
+  "candidates": [
+   {
+    "original": "横断管、终末池和肌浆网",
+    "replacement": "横管、终末池和肌浆网",
+    "agent": "grammar",
+    "basis": "同章 410 行、371 行\"横向小管\""
+   },
+   {
+    "original": "横断管",
+    "replacement": "横管",
+    "agent": "terms",
+    "basis": "本章第410、414行“横管”；pdf 第107行“transverse tubules”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch31_all",
+  "line_start": 442,
+  "candidates": [
+   {
+    "original": "这是在肌动蛋白结合 \\ce{Ca^2+}",
+    "replacement": "这是在肌联蛋白结合 \\ce{Ca^2+}",
+    "agent": "grammar",
+    "basis": "同章 515 行、441 行"
+   },
+   {
+    "original": "肌动蛋白在激活的肌节拉伸过程中产生的力因其增加刚度",
+    "replacement": "肌联蛋白在激活的肌节拉伸过程中产生的力因其增加刚度",
+    "agent": "terms",
+    "basis": "第441行“由肌联蛋白延伸产生的力会显著增加肌节力”；第841行“Ca2+ 介导的\\textit{肌联蛋白}刚度增加”"
+   },
+   {
+    "original": "这是在肌动蛋白结合",
+    "replacement": "这是在肌联蛋白结合",
+    "agent": "terms",
+    "basis": "第841行“Ca2+ 介导的\\textit{肌联蛋白}刚度增加”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch31_all",
+  "line_start": 473,
+  "candidates": [
+   {
+    "original": "这种重叠随着灯丝相对于彼此滑动而变化",
+    "replacement": "这种重叠随着细丝相对于彼此滑动而变化",
+    "agent": "grammar",
+    "basis": "同章 402、415 行用\"细丝\""
+   },
+   {
+    "original": "灯丝",
+    "replacement": "细丝",
+    "agent": "terms",
+    "basis": "本章第359、386、391行“粗丝和细丝”；pdf 第43-48行“thick and thin filaments”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch31_all",
+  "line_start": 522,
+  "candidates": [
+   {
+    "original": "肌肉不会表现出短程僵硬",
+    "replacement": "肌肉不会表现出短程刚度",
+    "agent": "grammar",
+    "basis": "同段 521 行"
+   },
+   {
+    "original": "短程僵硬",
+    "replacement": "短程刚度",
+    "agent": "terms",
+    "basis": "本章第521行“此属性称为短程刚度”；第501-502行“刚度”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch31_all",
+  "line_start": 620,
+  "candidates": [
+   {
+    "original": "3 块股大肌",
+    "replacement": "3 块股肌",
+    "agent": "terms",
+    "basis": "本章表31-2“股外肌/股中肌/股内肌”；第617行“股内侧肌”"
+   },
+   {
+    "original": "羽状角度（中间肌最小）",
+    "replacement": "羽状角（中间肌最小）",
+    "agent": "grammar",
+    "basis": "同章 553、616 行"
+   },
+   {
+    "original": "羽状角度",
+    "replacement": "羽状角",
+    "agent": "terms",
+    "basis": "本章第553行“束的相对方向或羽状角的范围”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch31_all",
+  "line_start": 659,
+  "candidates": [
+   {
+    "original": "关节\\textit{净力矩}是相对肌肉施加的扭矩的差异",
+    "replacement": "关节\\textit{净扭矩}是相对肌肉施加的扭矩的差异",
+    "agent": "grammar",
+    "basis": "同段 700 行"
+   },
+   {
+    "original": "\\textit{净力矩}",
+    "replacement": "\\textit{净扭矩}",
+    "agent": "terms",
+    "basis": "本章第699行“关节净扭矩”；第625行“肌肉扭矩”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch31_all",
+  "line_start": 793,
+  "candidates": [
+   {
+    "original": "股四头肌和三头肌小腿肌肉拉长",
+    "replacement": "股四头肌和小腿三头肌拉长",
+    "agent": "grammar",
+    "basis": "解剖学名称"
+   },
+   {
+    "original": "三头肌小腿肌肉",
+    "replacement": "小腿三头肌",
+    "agent": "terms",
+    "basis": "解剖学通用译名；pdf 第45-48行肌群描述对应关系"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch31_all",
+  "line_start": 869,
+  "candidates": [
+   {
+    "original": "但除了涉及脊柱和脊柱上通路外",
+    "replacement": "但除了涉及脊髓和脊髓上通路外",
+    "agent": "grammar",
+    "basis": "同章 271 行\"脊髓上区域\""
+   },
+   {
+    "original": "脊柱和脊柱上通路",
+    "replacement": "脊髓和脊髓上通路",
+    "agent": "terms",
+    "basis": "本章第271行“神经系统的脊髓上区域”；第828行“脊髓通路”"
+   }
+  ]
  }
 ]
