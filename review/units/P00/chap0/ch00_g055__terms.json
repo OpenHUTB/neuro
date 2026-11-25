@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g055",
+  "agent": "terms",
+  "status": "ok",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 4965,
+      "line_end": 4965,
+      "original": "髓鞘少突胶质细胞糖蛋白",
+      "replacement": "少突胶质细胞髓鞘糖蛋白",
+      "category": "术语误译",
+      "severity": "major",
+      "rationale": "英文为 oligodendrocyte-myelin glycoprotein (OMgp)，按词序应译为“少突胶质细胞髓鞘糖蛋白”；现译“髓鞘少突胶质细胞糖蛋白”对应的是另一种蛋白 MOG（myelin oligodendrocyte glycoprotein），两个概念被混淆。",
+      "confidence": 0.88,
+      "basis": "标准蛋白命名：OMgp=oligodendrocyte-myelin glycoprotein=少突胶质细胞髓鞘糖蛋白；MOG=myelin oligodendrocyte glycoprotein=髓鞘少突胶质细胞糖蛋白；chap50 三处同名蛋白宜同步订正"
+    },
+    {
+      "id": "g002",
+      "line_start": 4991,
+      "line_end": 4991,
+      "original": "视分支",
+      "replacement": "眼支",
+      "category": "术语误译",
+      "severity": "major",
+      "rationale": "ophthalmic division (V1) 指三叉神经的眼神经分支，解剖学通行译名为“眼支”；“视”对应 optic/visual，属于将 ophthalmic（眼的）误译为“视”。chap18:855 同处亦作“视分支”，应一并统一。",
+      "confidence": 0.75,
+      "basis": "解剖学通行译名：三叉神经眼支（V1）/眼神经；ophthalmic=眼的"
+    },
+    {
+      "id": "g003",
+      "line_start": 4978,
+      "line_end": 4978,
+      "original": "奥奴弗罗维奇核",
+      "replacement": "奥努夫核",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "条目主词为 Onuf's nucleus，通行译名“奥努夫核”（chap41:492 已采用）；“奥奴弗罗维奇核”只是转写括号内的全称 Onufrowicz nucleus，且“奥奴”用字不规范（Onuf 的标准音译为“奥努夫”）。",
+      "confidence": 0.65,
+      "basis": "chap41 既有译法“奥努夫核”；Onuf 标准音译"
+    },
+    {
+      "id": "g004",
+      "line_start": 4947,
+      "line_end": 4947,
+      "original": "嗅觉感受神经元",
+      "replacement": "嗅觉感觉神经元",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "全书中该概念绝大多数作“嗅觉感觉神经元”（chap29、chap48 共 20 余处），术语表“嗅觉感受神经元”为少数异文；统一为章节主流译法。",
+      "confidence": 0.6,
+      "basis": "chap29/chap48 主流用法；sensory neuron 通行译名“感觉神经元”"
+    }
+  ],
+  "inventory": [
+    {"kind": "concept", "zh": "嗅觉感受神经元", "en": "olfactory sensory neurons", "source": "glossary", "line_start": 4947},
+    {"kind": "concept", "zh": "嗅上皮", "en": "olfactory epithelium", "source": "glossary", "line_start": 4941},
+    {"kind": "concept", "zh": "嗅球", "en": "olfactory bulb (OB)", "source": "glossary", "line_start": 4935},
+    {"kind": "concept", "zh": "嗅觉皮层", "en": "olfactory cortex", "source": "glossary", "line_start": 4938},
+    {"kind": "concept", "zh": "少突胶质细胞", "en": "oligodendrocyte", "source": "glossary", "line_start": 4956},
+    {"kind": "concept", "zh": "撤光侏儒双极细胞", "en": "FMB midget bipolar", "source": "glossary", "line_start": 4929},
+    {"kind": "concept", "zh": "给光侏儒双极细胞", "en": "ON midget bipolar (IMB)", "source": "glossary", "line_start": 4975},
+    {"kind": "concept", "zh": "奥努夫核", "en": "Onuf's nucleus (Onufrowicz nucleus)", "source": "glossary", "line_start": 4978},
+    {"kind": "concept", "zh": "全面停止神经元", "en": "omnipause neurons", "source": "glossary", "line_start": 4968},
+    {"kind": "concept", "zh": "操作性条件反射", "en": "operant conditioning", "source": "glossary", "line_start": 4984},
+    {"kind": "abbrev", "zh": "髓鞘少突胶质细胞糖蛋白", "en": "OMgp", "source": "glossary", "line_start": 4965},
+    {"kind": "abbrev", "zh": "开放阅读框", "en": "ORF", "source": "glossary", "line_start": 4987},
+    {"kind": "abbrev", "zh": "最佳线性估计器", "en": "OLE", "source": "glossary", "line_start": 5006},
+    {"kind": "symbol", "zh": "眼支（三叉神经第一支）", "en": "$V_1$", "source": "glossary", "line_start": 4991},
+    {"kind": "style", "zh": "英文 && 中文双列对照；人名中间用 $\\cdot$ 分隔", "en": "Oliver Selfridge", "source": "glossary", "line_start": 4959}
+  ],
+  "conflicts": [
+    {
+      "en": "ophthalmic division (V1)",
+      "variants": ["视分支", "眼支"],
+      "proposed_canonical": "眼支",
+      "basis": "解剖学通行译名“三叉神经眼支”；chap18:855 亦误作“视分支”，应随术语表统一"
+    },
+    {
+      "en": "Onuf's nucleus",
+      "variants": ["奥奴弗罗维奇核", "奥努夫核"],
+      "proposed_canonical": "奥努夫核",
+      "basis": "chap41:492 已用“奥努夫核”；主词为 Onuf's nucleus，Onuf 标准音译为“奥努夫”"
+    },
+    {
+      "en": "olfactory sensory neurons",
+      "variants": ["嗅觉感受神经元", "嗅觉感觉神经元", "嗅感觉神经元"],
+      "proposed_canonical": "嗅觉感觉神经元",
+      "basis": "chap29/chap48 主流用法（20 余处）；chap17:424 表格另作“嗅感觉神经元”，宜统一"
+    },
+    {
+      "en": "omnipause neurons",
+      "variants": ["全面停止神经元", "全暂停神经元"],
+      "proposed_canonical": "全面停止神经元",
+      "basis": "术语表与 chap35 多数用法（4 处）一致；“全暂停神经元”仅 2 处（chap35:401、417），宜统一"
+    },
+    {
+      "en": "FMB midget bipolar / ON midget bipolar",
+      "variants": ["FMB midget bipolar (IMB)", "ON midget bipolar (IMB)"],
+      "proposed_canonical": "FMB = flat midget bipolar（撤光）；IMB = invaginating midget bipolar（给光）",
+      "basis": "视网膜双极细胞标准命名：同一缩写 IMB 不应同时指代给光与撤光两种细胞，4929 行英文缩写应为 FMB（英文栏不在本单元中文 patch 范围）"
+    },
+    {
+      "en": "operant conditioning",
+      "variants": ["操作性条件反射", "操作条件反射"],
+      "proposed_canonical": "操作性条件反射",
+      "basis": "术语表与 chap52 多数用法一致；chap52:726“操作条件反射”为孤例"
+    }
+  ],
+  "notes": "本单元为中英对照术语表，英文栏另有两处原文问题（非中文 patch 范围）：4929 行 FMB 条目缩写误作 IMB；4926/4972 行“OFF Cell/ON Cell”首字母大小写不一致。中文栏“气味剂”（odorant）虽非最通行译法，但全书一致使用（chap17/29/53），未改动；“嗅觉皮层”与 chap29:248 单处“嗅皮层”不构成实质冲突。4965 行 OMgp 订正后需同步 chap50:333/336/349 三处同名译法。"
+}

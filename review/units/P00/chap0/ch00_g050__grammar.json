@@ -1,0 +1,5 @@
+{"schema_version":"1.0","unit_id":"ch00_g050","agent":"grammar","status":"flagged",
+ "patches":[{"id":"g001","line_start":4514,"line_end":4514,"original":"运动单位电位波","replacement":"运动单位电位","category":"术语翻译错误","severity":"minor","rationale":"motor unit potential（MUP）的通行译名为“运动单位电位”，“波”为衍字（英文无 wave 对应词），属多字致误。此处仅作局部修正，全书译名统一由术语 agent 决定。","confidence":0.75,"basis":"神经电生理通行译法 MUP=运动单位电位；同行英文词条仅为 potentials，无 wave"}],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"本段为术语表中英对照条目，逐条核对后除 g001 外未见错别字、成分残缺、搭配不当、语序、杂糅、指代与标点问题。未提改动但记录：①第 4469 行“蒙特利尔神经研究所空间”疑漏“学”（Neurological），然“神经学研究所/神经科学研究所”两译并存，且涉全书统一，故不改；②第 4526 行“Muishkin/梅希金”拼写与音译自洽，无法确证所指，不改；③第 4466 行“Montague/蒙太古”与常见“蒙塔古”不同，无确凿依据，不改；④第 4483、4490 行 % 注释行未改动；⑤英文词条首字母大小写不统一（Mood Disorder、Mossy fiber、Multiple sclerosis）属原文体例，未动。"}

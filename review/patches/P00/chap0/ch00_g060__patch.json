@@ -1,0 +1,53 @@
+{
+ "unit_id": "ch00_g060",
+ "applied": [
+  {
+   "unit_id": "ch00_g060",
+   "line_start": 5383,
+   "original": "苯环利定, 天使尘",
+   "replacement": "苯环利定、天使尘",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "中文词条内并列两个名称却使用了半角逗号加半角空格，属中英文标点混用；两个并列的中文名称之间应使用顿号。",
+   "basis": "style_rules.md 一.7（标点误用：中英文标点混用、逗号与顿号误用）",
+   "confidence": 0.88,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch00_g060",
+   "line_start": 5374,
+   "original": "颞骨岩",
+   "replacement": "颞骨岩部",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "petrous temporal bone 指颞骨的岩部，规范解剖学名为“颞骨岩部”；本书正文（chap27 第20行）亦作“颞骨岩部”，术语表缺“部”字造成同一术语两种写法。",
+   "basis": "术语表英文原文 + chap27:20 正文用法",
+   "confidence": 0.92,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch00_g060",
+   "line_start": 5392,
+   "original": "苯丙酮尿（苯丙酮尿症）",
+   "replacement": "苯丙酮尿症",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "phenylketonuria 的规范中文病名为“苯丙酮尿症”，单写“苯丙酮尿”不是独立病名；括号内重复同一词无信息量，且全书正文（chap02）与术语表第5479行均用“苯丙酮尿症”。英文括号中的 PKU 属缩写，按本表体例中文栏不另注。",
+   "basis": "chap02:745-761、preface.tex:5479",
+   "confidence": 0.85,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch00_g060",
+   "line_start": 5407,
+   "original": "蛋白酪氨酸磷酸酶基因",
+   "replacement": "磷酸酶及张力蛋白同源物",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "PTEN 全称 phosphatase and tensin homolog，规范译名为“磷酸酶及张力蛋白同源物”；现译“蛋白酪氨酸磷酸酶基因”丢失 tensin homolog（张力蛋白同源）这一核心成分，且引入原文没有的“蛋白酪氨酸”，属于误译。注意第5570行 PINK1（PTEN-induced putative kinase 1）的中文“蛋白酪氨酸磷酸酶基因诱导假定激酶1”需在其所属单元同步改为“磷酸酶及张力蛋白同源物诱导假定激酶1”。",
+   "basis": "术语表英文全称 + 通行译名（PTEN 磷酸酶及张力蛋白同源物）；5570 行需联动",
+   "confidence": 0.7,
+   "agent": "terms"
+  }
+ ]
+}

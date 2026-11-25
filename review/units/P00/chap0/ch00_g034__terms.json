@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g034",
+  "agent": "terms",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 3035,
+      "line_end": 3035,
+      "original": "遗传可能性",
+      "replacement": "遗传力",
+      "category": "term-mistranslation",
+      "severity": "minor",
+      "rationale": "heritability 是数量遗传学的「遗传力」（亦称遗传率），指表型方差中遗传方差所占比例；「遗传可能性」是逐字直译，且在中文里可被误读为「能否遗传」。",
+      "confidence": 0.7,
+      "basis": "全书「遗传力」5 处 vs「遗传可能性」2 处"
+    },
+    {
+      "id": "g002",
+      "line_start": 3082,
+      "line_end": 3082,
+      "original": "异构核糖核蛋白颗粒",
+      "replacement": "异质性核糖核蛋白颗粒",
+      "category": "term-mistranslation",
+      "severity": "major",
+      "rationale": "hnRNP 的 heterogeneous 指组成不均一（异质性），不是「异构」（isomeric，指同分异构体）；「异构核糖核蛋白」会被理解为某蛋白的异构体。",
+      "confidence": 0.62,
+      "basis": "第 3082 行 hnRNP (heterogeneous nuclear ribonucleoprotein)"
+    }
+  ],
+  "inventory": [
+    {
+      "kind": "concept",
+      "zh": "亨利·莫莱森",
+      "en": "Henry Molaison (HM, H.M.)",
+      "source": "glossary",
+      "line_start": 3023
+    },
+    {
+      "kind": "concept",
+      "zh": "亨森细胞",
+      "en": "Hensen's cells",
+      "source": "glossary",
+      "line_start": 3026
+    },
+    {
+      "kind": "concept",
+      "zh": "肺牵张反射（黑-伯反射）",
+      "en": "Hering-Breuer reflex",
+      "source": "glossary",
+      "line_start": 3032
+    },
+    {
+      "kind": "concept",
+      "zh": "遗传可能性",
+      "en": "Heritability",
+      "source": "glossary",
+      "line_start": 3035
+    },
+    {
+      "kind": "concept",
+      "zh": "异染色质",
+      "en": "heterochromatin",
+      "source": "glossary",
+      "line_start": 3047
+    },
+    {
+      "kind": "concept",
+      "zh": "异突触可塑性",
+      "en": "heterosynaptic plasticity",
+      "source": "glossary",
+      "line_start": 3050
+    },
+    {
+      "kind": "concept",
+      "zh": "高内皮静脉蛋白",
+      "en": "hevin",
+      "source": "glossary",
+      "line_start": 3054
+    },
+    {
+      "kind": "abbrev",
+      "zh": "高级发声中枢",
+      "en": "high vocal center (HVC)",
+      "source": "glossary",
+      "line_start": 3057
+    },
+    {
+      "kind": "concept",
+      "zh": "高功能孤独症",
+      "en": "highfunctioning autism",
+      "source": "glossary",
+      "line_start": 3061
+    },
+    {
+      "kind": "abbrev",
+      "zh": "高阈值机械感受器",
+      "en": "high-threshold mechanoreceptor (HTMR)",
+      "source": "glossary",
+      "line_start": 3064
+    },
+    {
+      "kind": "concept",
+      "zh": "髋关节策略",
+      "en": "hip strategy",
+      "source": "glossary",
+      "line_start": 3073
+    },
+    {
+      "kind": "concept",
+      "zh": "海马体结构",
+      "en": "hippocampal formation",
+      "source": "glossary",
+      "line_start": 3076
+    },
+    {
+      "kind": "concept",
+      "zh": "异构核糖核蛋白颗粒",
+      "en": "hnRNP (heterogeneous nuclear ribonucleoprotein)",
+      "source": "glossary",
+      "line_start": 3082
+    },
+    {
+      "kind": "concept",
+      "zh": "同源异型结构域蛋白",
+      "en": "homeodomain protein",
+      "source": "glossary",
+      "line_start": 3091
+    },
+    {
+      "kind": "concept",
+      "zh": "内稳态",
+      "en": "homeostasis",
+      "source": "glossary",
+      "line_start": 3094
+    }
+  ],
+  "conflicts": [
+    {
+      "en": "Hering",
+      "variants": [
+        "黑-伯（3032 简称）",
+        "黑林（3032 全名）"
+      ],
+      "proposed_canonical": "黑林-伯鲁反射（Hering-Breuer reflex）",
+      "basis": "同一单元格内同一人名的两种音译并存，须择一，否则简称与全名指向不同"
+    },
+    {
+      "en": "hippocampal formation",
+      "variants": [
+        "海马体结构（3076，全书 16 处）",
+        "海马结构（解剖学通行）"
+      ],
+      "proposed_canonical": "维持「海马体结构」",
+      "basis": "全书 16 处一致，按既有决策不回退；仅登记，不出 patch"
+    }
+  ],
+  "notes": "第 3054 行 hevin=高内皮静脉蛋白，其英文全称为 high endothelial venule protein，严格应作「高内皮微静脉蛋白」，但该蛋白在中文文献多直接写 hevin，按「不确定不提」未出 patch。第 3029 行 Herbert Jasper 译「杰士伯」，通行作「贾斯珀」，同属人名音译，本表无对照，未出 patch。"
+}

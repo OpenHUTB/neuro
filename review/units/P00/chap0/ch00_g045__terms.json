@@ -1,0 +1,33 @@
+{"schema_version":"1.0","unit_id":"ch00_g045","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":4014,"line_end":4014,"original":"低压激活","replacement":"低电压激活",
+   "category":"术语统一","severity":"minor","rationale":"low-voltage activated (LVA) 在本表中重复收录两次：第 4005 行作『低电压激活』，本行作『低压激活』，同一概念两种译名。全书正文亦以『低电压激活』为主（chap10 3 处、chap15 2 处、chap28 第 220 行），仅 chap28 第 181 行一处作『低压激活』，应以『低电压激活』为规范译名。","confidence":0.92,"basis":"chap0/preface.tex:4005；review/units/P00/chap0/ch00_g044（第 90 行）；chap10/chap10.tex:696,699,890；chap15/chap15.tex:252,266"},
+  {"id":"g002","line_start":4008,"line_end":4008,"original":"低密度脂蛋白受体相关蛋白","replacement":"低密度脂蛋白受体相关蛋白4",
+   "category":"术语翻译错误","severity":"minor","rationale":"英文词条为 low-density lipoprotein receptor-related protein 4 (LRP4)，现译漏掉编号『4』，中文全称与 LRP4 这一特定成员不对应；本表第 3946 行另一 LRP4 条目（英文误作 lipoprotein-related protein 4 (LPR4)）即译作『脂蛋白相关蛋白4』，保留编号。","confidence":0.7,"basis":"本行英文『protein 4 (LRP4)』；chap0/preface.tex:3946；LRP4 通行中文全称『低密度脂蛋白受体相关蛋白4』"},
+  {"id":"g003","line_start":4059,"line_end":4059,"original":"大神经节细胞","replacement":"大细胞神经节细胞",
+   "category":"术语翻译错误","severity":"minor","rationale":"magnocellular 在视觉通路中指『大细胞（性）』，与 parvocellular（小细胞）相对；本书 chap21 第 201 行同样译为『大细胞层』。现译『大神经节细胞』字面对应 large ganglion cell，丢失 magnocellular 的『大细胞』义，与视网膜 M 型神经节细胞的通行译名不符。","confidence":0.75,"basis":"本行英文 magnocellular ganglion cell；chap21/chap21.tex:201『大细胞层』；chap0/preface.tex:4865 nucleus reticularis magnocellularis→大细胞网状核"}
+ ],
+ "inventory":[
+  {"kind":"abbrev","zh":"低电压激活","en":"low-voltage activated (LVA)","source":"glossary","line_start":4014},
+  {"kind":"abbrev","zh":"低密度脂蛋白受体相关蛋白（4）","en":"low-density lipoprotein receptor-related protein 4 (LRP4)","source":"glossary","line_start":4008},
+  {"kind":"abbrev","zh":"低阈值机械感受器","en":"low-threshold mechanoreceptors (LTMR)","source":"glossary","line_start":4011},
+  {"kind":"abbrev","zh":"麦角酸二乙酰胺","en":"lysergic acid diethylamide (LSD)","source":"glossary","line_start":4023},
+  {"kind":"concept","zh":"卢加洛细胞","en":"Lugaro cell","source":"glossary","line_start":4026},
+  {"kind":"abbrev","zh":"黄体生成素-释放激素","en":"luteinizing hormone–releasing hormone (LHRH)","source":"glossary","line_start":4032},
+  {"kind":"symbol","zh":"l-多巴","en":"l-dihydroxyphenylalanine (l-DOPA)","source":"glossary","line_start":4035},
+  {"kind":"abbrev","zh":"脑磁图","en":"Magnetoencephalography (MEG)","source":"glossary","line_start":4053},
+  {"kind":"concept","zh":"大神经节细胞","en":"magnocellular ganglion cell","source":"glossary","line_start":4059},
+  {"kind":"abbrev","zh":"主嗅球","en":"main olfactory bulb (MOB)","source":"glossary","line_start":4068},
+  {"kind":"abbrev","zh":"主嗅上皮","en":"main olfactory epithelium (MOE)","source":"glossary","line_start":4071},
+  {"kind":"abbrev","zh":"边缘区","en":"marginal zone (MZ)","source":"glossary","line_start":4074},
+  {"kind":"abbrev","zh":"主要组织相容性","en":"major histocompatibility (MHC)","source":"glossary","line_start":4083},
+  {"kind":"abbrev","zh":"哺乳动物雷帕霉素靶蛋白复合体1","en":"mammalian target of rapamycin complex 1 (mTORC1)","source":"glossary","line_start":4089},
+  {"kind":"abbrev","zh":"哺乳动物非协调蛋白13","en":"mammalian uncoordinated-13 (Munc13)","source":"glossary","line_start":4093}
+ ],
+ "conflicts":[
+  {"en":"low-voltage activated (LVA)","variants":["低电压激活(4005, g044:90, chap10:696/699/890, chap15:252/266)","低压激活(4014, chap28:181)"],"proposed_canonical":"低电压激活","basis":"本表两处 LVA 条目及正文多数均作『低电压激活』，『低压激活』为少数孤例"},
+  {"en":"low-density lipoprotein receptor-related protein 4 (LRP4)","variants":["低密度脂蛋白受体相关蛋白(4008, chap48 多处)","脂蛋白相关蛋白4(3946)"],"proposed_canonical":"低密度脂蛋白受体相关蛋白4","basis":"两处条目同指 LRP4，英文全称应统一为 low-density lipoprotein receptor-related protein 4（3946 行作 lipoprotein-related protein 4/LPR4，疑为缩写字母颠倒），中文应保留编号 4"},
+  {"en":"luteinizing hormone–releasing hormone (LHRH)","variants":["黄体生成素-释放激素(4032, chap03:559)","促肾上腺皮质激素释放激素(1504)、促性腺激素释放激素(2816)、促甲状腺素释放激素(7216)（无连字符）"],"proposed_canonical":"黄体生成素释放激素","basis":"本表同类 “–releasing hormone” 术语中 CRH/GnRH/TRH 均不加连字符，LHRH、GHRH 加连字符系照搬英文 en dash，宜统一为无连字符（改动需与 chap03 正文同步，故本段未提 patch）"},
+  {"en":"l-DOPA","variants":["l-多巴(4035, chap16 多数)","左旋多巴(chap16:185/195, chap33:229, chap36, chap63)"],"proposed_canonical":"l-多巴（首次出现可括注『左旋多巴』）","basis":"二者同指 l-dihydroxyphenylalanine；本表与 chap16 化学通路部分用『l-多巴』，临床药物语境用『左旋多巴』，宜按语域分工并在首见处括注，避免误认为两种物质"}
+ ],
+ "notes":"本段为术语表第 45 段（字母 L–M 部分），核心问题 3 处，另有若干仅登记未改事项：①第 4005 行 low voltage activated (LVA) 与本段第 4014 行 low-voltage activated (LVA) 为同一术语重复收录且英文拼写不一（无连字符/有连字符），按 glossary 规则只改 && 右侧中文，英文侧未动；②第 3946 行 lipoprotein-related protein 4 (LPR4)→脂蛋白相关蛋白4 与本段第 4008 行 LRP4 条目重复，且『LPR4』缩写字母顺序疑误，删除/合并整行超出单行 patch 范围；③若采纳 g002，正文 chap48.tex 第 445/474/497/498/500/508/512/913 行共 8 处『低密度脂蛋白受体相关蛋白』均未带编号，需另由术语 agent 全书同步；④Lugaro cell 译『卢加洛细胞』（4026）与 chap37.tex:358 一致，虽较通行的转写『卢加罗』多一音节，但表内与正文同形，未改；⑤Luigi Galvani 作『路易吉·加尔瓦尼』（4029）与 chap01.tex:159 一致，通行译名『伽伐尼』，属人名转写差异且全书同形，未单改；⑥mTOR/mTORC1 译『哺乳动物雷帕霉素靶蛋白（复合体1）』与 chap58.tex:843 一致；同句 chap58 另用『Tsc1-Tsc2 复合物』，『复合体/复合物』全书不统一，超出本段范围；⑦Munc13 作『哺乳动物非协调蛋白13』与 chap15 多处一致；MOB/MOE/MZ/MHC 与正文 chap51、chap60 用法一致，无冲突；⑧人名分隔统一用 $\\cdot$（4017/4020/4029/4038 等），体例一致。"}

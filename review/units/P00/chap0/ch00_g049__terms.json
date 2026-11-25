@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g049",
+  "agent": "terms",
+  "status": "ok",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 4415,
+      "line_end": 4415,
+      "original": "轻度认知损伤",
+      "replacement": "轻度认知障碍",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "MCI（mild cognitive impairment）是已确立的临床诊断实体，通行中文译名为“轻度认知障碍”，“认知损伤”不符合临床术语惯例。",
+      "confidence": 0.85,
+      "basis": "医学通行译名；MCI 标准中文名为轻度认知障碍"
+    },
+    {
+      "id": "g002",
+      "line_start": 4418,
+      "line_end": 4418,
+      "original": "轻度抑郁",
+      "replacement": "轻度重性抑郁障碍",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "英文为 Mild Major Depressive Disorder，中文漏译“重性抑郁障碍”，仅作“轻度抑郁”，与同表第 4080 行 major depressive disorder→重性抑郁障碍 的既定译名不一致。",
+      "confidence": 0.9,
+      "basis": "chap0/preface.tex:4080 major depressive disorder && 重性抑郁障碍"
+    },
+    {
+      "id": "g003",
+      "line_start": 4457,
+      "line_end": 4457,
+      "original": "中度抑郁",
+      "replacement": "中度重性抑郁障碍",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "英文为 Moderate Major Depressive Disorder，中文漏译“重性抑郁障碍”，应补全并与第 4080 行既定译名一致。",
+      "confidence": 0.9,
+      "basis": "chap0/preface.tex:4080 major depressive disorder && 重性抑郁障碍"
+    },
+    {
+      "id": "g004",
+      "line_start": 4448,
+      "line_end": 4448,
+      "original": "三好氏肌肉病变",
+      "replacement": "三好型肌病",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "全表 myopathy 一律译作“……肌病”（Bethlem 肌病、Brody 肌病、先天性肌病等），“肌肉病变”破坏统一体例；Miyoshi myopathy 通行译名为“三好型肌病”。",
+      "confidence": 0.8,
+      "basis": "chap0/preface.tex:814/902/1391/4604 等 myopathy→肌病 统一体例"
+    },
+    {
+      "id": "g005",
+      "line_start": 4421,
+      "line_end": 4421,
+      "original": "心智失明",
+      "replacement": "心智盲",
+      "category": "术语翻译错误",
+      "severity": "minor",
+      "rationale": "mind blindness（mindblindness）在自闭症/心理理论文献中的通行中文术语为“心智盲”，“心智失明”为字面直译，不符合领域惯用译法。",
+      "confidence": 0.7,
+      "basis": "领域通行译名（心智理论/自闭症研究）"
+    }
+  ],
+  "inventory": [
+    {"kind": "abbrev", "zh": "轻度认知障碍", "en": "mild cognitive impairment (MCI)", "source": "glossary", "line_start": 4415},
+    {"kind": "concept", "zh": "重性抑郁障碍", "en": "Major Depressive Disorder", "source": "glossary", "line_start": 4418},
+    {"kind": "abbrev", "zh": "微兴奋性突触后电位", "en": "miniature Excitatory PostSynaptic Potential (mEPSP)", "source": "glossary", "line_start": 4424},
+    {"kind": "abbrev", "zh": "有丝分裂原活化蛋白激酶", "en": "mitogen-activated protein kinase (MAPK)", "source": "glossary", "line_start": 4436},
+    {"kind": "abbrev", "zh": "有丝分裂原活化/细胞外信号调节激酶", "en": "mitogen-activated/ERK kinase (MEK)", "source": "glossary", "line_start": 4439},
+    {"kind": "abbrev", "zh": "中脑和后脑边界", "en": "midbrain-hindbrain boundary (MHB)", "source": "glossary", "line_start": 4379},
+    {"kind": "abbrev", "zh": "中扣带皮层", "en": "middle cingulate cortex (MCC)", "source": "glossary", "line_start": 4403},
+    {"kind": "abbrev", "zh": "小脑中脚", "en": "middle cerebellar peduncle (MCP)", "source": "glossary", "line_start": 4382},
+    {"kind": "abbrev", "zh": "中下胼胝体扣带皮层", "en": "mid-subcallosal cingulate (Mid-SCC)", "source": "glossary", "line_start": 4412},
+    {"kind": "abbrev", "zh": "微管相关蛋白", "en": "microtubule-associated proteins (MAPs)", "source": "glossary", "line_start": 4385},
+    {"kind": "abbrev", "zh": "微小核糖核酸", "en": "microRNA (miRNA)", "source": "glossary", "line_start": 4376},
+    {"kind": "concept", "zh": "微管相关蛋白tau", "en": "microtubule-associated protein tau", "source": "glossary", "line_start": 4397},
+    {"kind": "concept", "zh": "三好型肌病", "en": "Miyoshi myopathy", "source": "glossary", "line_start": 4448},
+    {"kind": "concept", "zh": "心智盲", "en": "mind blindness", "source": "inferred", "line_start": 4421},
+    {"kind": "concept", "zh": "僧帽细胞", "en": "Mitral cell", "source": "glossary", "line_start": 4442}
+  ],
+  "conflicts": [
+    {
+      "en": "Major Depressive Disorder",
+      "variants": ["轻度抑郁", "中度抑郁", "重性抑郁障碍"],
+      "proposed_canonical": "重性抑郁障碍",
+      "basis": "chap0/preface.tex:4080 已定为重性抑郁障碍；4418/4457 漏译“重性抑郁障碍”，属同一英文多译名"
+    },
+    {
+      "en": "mild cognitive impairment (MCI)",
+      "variants": ["轻度认知损伤", "轻度认知障碍"],
+      "proposed_canonical": "轻度认知障碍",
+      "basis": "临床通行译名"
+    },
+    {
+      "en": "Miyoshi myopathy",
+      "variants": ["三好氏肌肉病变", "三好型肌病"],
+      "proposed_canonical": "三好型肌病",
+      "basis": "全表 myopathy 统一译作“肌病”"
+    },
+    {
+      "en": "mind blindness",
+      "variants": ["心智失明", "心智盲"],
+      "proposed_canonical": "心智盲",
+      "basis": "心理理论/自闭症文献通行译名"
+    },
+    {
+      "en": "Mitral cell",
+      "variants": ["僧帽细胞（4442 行）", "僧帽细胞（4445 行）"],
+      "proposed_canonical": "僧帽细胞（保留一条）",
+      "basis": "4442 与 4445 为完全重复条目，应删除其一；因涉及删行，仅记录不改动"
+    }
+  ],
+  "notes": "本段为术语表第 49 段（4371–4460）。另有两处疑似但置信度不足未提 patch：4379 “中脑和后脑边界”或宜作“中脑-后脑边界”；4412 “中下胼胝体扣带皮层”疑为“胼胝体下扣带中部”的误排。4436/4439 “有丝分裂原活化”与部分文献“丝裂原活化”并存，但段内自洽，暂不改。4442/4445 僧帽细胞重复条目需编辑层面删行，非本 agent 权限。"
+}

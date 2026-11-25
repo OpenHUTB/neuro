@@ -1,0 +1,34 @@
+{"schema_version":"1.0","unit_id":"ch00_g056","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":5009,"line_end":5009,"original":"眼动响应","replacement":"视动响应",
+   "category":"术语翻译错误","severity":"major","rationale":"optokinetic 中的 opto- 义为“视/光”，指视觉运动刺激诱发的眼动反应；译作“眼动响应”丢失 opto- 成分，与 chap35 的“视动运动”“视动系统”也不一致。本表 response 通译为“响应”（引诱响应、补偿响应、刺激响应），故规范为“视动响应”。","confidence":0.85,"basis":"chap35:271「视动运动在持续的头部旋转或平移过程中稳定图像」、chap35:275「视动系统和前庭系统」；本表 633/1349/6815 行 response→响应 体例"},
+  {"id":"g002","line_start":5018,"line_end":5018,"original":"促食欲素能神经元","replacement":"食欲素能神经元",
+   "category":"术语翻译错误","severity":"major","rationale":"orexinergic 意为“食欲素能的”（合成/释放食欲素的神经元），构词为 X-ergic=X 能；译作“促食欲素能”会与 orexigenic（促食欲的）混淆，且 chap44 十余处均作“食欲素能神经元”，仅 569 行图注与本行作“促食欲素能”。","confidence":0.8,"basis":"chap44:154/167/173/176 等处「食欲素能神经元」；「谷氨酸能/胆碱能/多巴胺能」等 X-ergic→X 能 全书构词惯例"},
+  {"id":"g003","line_start":5085,"line_end":5085,"original":"奥吉弗","replacement":"奥基夫",
+   "category":"术语统一","severity":"minor","rationale":"John O'Keefe 在全书统一作“奥基夫”，本行“奥吉弗”为孤例，与本表 3569 行“约翰·奥基夫”及正文用法冲突。","confidence":0.95,"basis":"preface.tex:3569「John O’Keefe && 约翰·奥基夫」；chap05:119/123/148、chap54:727/762 均作“奥基夫”"}
+ ],
+ "inventory":[
+  {"kind":"abbrev","zh":"最佳线性估计器","en":"optimal linear estimator (OLE)","source":"glossary","line_start":5006},
+  {"kind":"concept","zh":"视动响应","en":"optokinetic response","source":"glossary","line_start":5009},
+  {"kind":"abbrev","zh":"眶额皮层","en":"orbital frontal cortex (OFC, OF11)","source":"glossary","line_start":5012},
+  {"kind":"concept","zh":"食欲素","en":"orexin","source":"glossary","line_start":5015},
+  {"kind":"concept","zh":"食欲素能神经元","en":"Orexinergic Neurons","source":"glossary","line_start":5018},
+  {"kind":"concept","zh":"组织者细胞","en":"organizer","source":"glossary","line_start":5025},
+  {"kind":"concept","zh":"组织区","en":"organizer region","source":"glossary","line_start":5028},
+  {"kind":"concept","zh":"耳声发射","en":"otoacoustic emissions","source":"glossary","line_start":5046},
+  {"kind":"concept","zh":"耳畸蛋白","en":"otoferlin","source":"glossary","line_start":5049},
+  {"kind":"abbrev","zh":"外纤维层","en":"outer fiberlayer (OFL)","source":"glossary","line_start":5058},
+  {"kind":"abbrev","zh":"室下外侧区","en":"outer subventricular zone (OSVZ)","source":"glossary","line_start":5061},
+  {"kind":"abbrev","zh":"血氧饱和度","en":"oxygen saturation (SaO2)","source":"glossary","line_start":5079},
+  {"kind":"abbrev","zh":"催产素","en":"oxytocin (OXY)","source":"glossary","line_start":5082},
+  {"kind":"style","zh":"奥基夫","en":"O'Keefe","source":"glossary","line_start":5085},
+  {"kind":"concept","zh":"起搏电位","en":"pacemaker potential","source":"glossary","line_start":5094}
+ ],
+ "conflicts":[
+  {"en":"optokinetic response","variants":["眼动响应","视动运动/视动系统"],"proposed_canonical":"视动响应","basis":"chap35 将 optokinetic 统一译为“视动”（视动运动、视动系统）；本表 response 通译“响应”，故取“视动响应”"},
+  {"en":"orexinergic neurons","variants":["促食欲素能神经元","食欲素能神经元"],"proposed_canonical":"食欲素能神经元","basis":"chap44 正文多处作“食欲素能神经元”，仅 569 行图注与术语表 5018 行作“促食欲素能”；X-ergic 的规范构词为 X 能"},
+  {"en":"O'Keefe","variants":["奥吉弗","奥基夫"],"proposed_canonical":"奥基夫","basis":"preface.tex:3569「约翰·奥基夫」及 chap05、chap54 全部作“奥基夫”，本表 5085 行为孤例"},
+  {"en":"Isthmic organizer","variants":["组织中心","峡部组织者细胞"],"proposed_canonical":"峡部组织者细胞","basis":"chap45 八处均作“峡部组织者细胞”，本表 3470 行（Isthmic Organizer→组织中心）与本段 organizer→组织者细胞 互不一致，需全书统一"},
+  {"en":"organizer region","variants":["组织区","组织者区"],"proposed_canonical":"组织区","basis":"本表 5028 行与 chap45:157/169/170/186/188 均作“组织区”，仅 chap45:208/235 作“组织者区”"}
+ ],
+ "notes":"本段为术语表 o–p 部条目，英文原文即 && 左侧，未查 PDF。要点：(1) 5009 optokinetic→眼动响应 丢失 opto- 成分，改视动响应；(2) 5018 促食欲素能→食欲素能，与 chap44 正文统一；(3) 5085 奥吉弗→奥基夫，与全书人名统一。未改动项：5064 outsider artist→世外艺术家，通行译名为“域外/原生艺术家”，但 chap62:231 同用“世外艺术家”且与图注“非常私密的世界”语境相合，改动会牵动章节，仅记录不提 patch；5058 左侧英文 “fiberlayer” 疑漏空格（应为 fiber layer），中文“外纤维层”无误，英文侧不在本 agent 可改范围；5085 左侧 O'Keefe 用直撇号，术语表 3569 行用弯撇号 O’Keefe，属英文侧体例不统一，无法在 && 右侧修正；5061 OSVZ→室下外侧区与 3302 行 ISVZ→室下内侧区配套，一致；5079 SaO2、5082 OXY 缩写与正文一致，无需改动。"}

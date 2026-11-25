@@ -1,0 +1,29 @@
+{
+ "unit_id": "ch00_g015",
+ "applied": [
+  {
+   "unit_id": "ch00_g015",
+   "line_start": 1283,
+   "original": "克劳德$\\cdot$伯纳德",
+   "replacement": "克劳德$\\cdot$贝尔纳",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "Claude Bernard 为法国生理学家，人名 Bernard 在法语语境通行译作“贝尔纳”；“伯纳德”是按英语读音回译的结果，与该人物通行译名不符。此处仅作局部修正，不涉及全书人名统一。",
+   "basis": "通行译名 克劳德·贝尔纳（Claude Bernard）；法语人名 Bernard 译“贝尔纳”。",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch00_g015",
+   "line_start": 1320,
+   "original": "amphetamineregulated",
+   "replacement": "amphetamine-regulated",
+   "category": "错别字",
+   "severity": "minor",
+   "rationale": "英文条目中 amphetamine 与 regulated 之间缺连字符，属漏字，且与同表 Cocaine- and … 的复合定语写法不一致，影响条目检索与引用。",
+   "basis": "该术语规范写法为 amphetamine-regulated transcript（CART）。",
+   "confidence": 0.85,
+   "agent": "grammar"
+  }
+ ]
+}

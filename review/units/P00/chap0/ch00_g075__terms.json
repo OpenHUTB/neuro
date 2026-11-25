@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g075",
+  "agent": "terms",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 6744,
+      "line_end": 6744,
+      "original": "史坦利$\\cdot$布鲁希纳",
+      "replacement": "斯坦利$\\cdot$普鲁西纳",
+      "category": "term-translation",
+      "severity": "minor",
+      "rationale": "同一人名两处译名问题合并修正：①斯坦利·普鲁西纳（Stanley B. Prusiner）的规范中文译名作“斯坦利·普鲁西纳”，“史坦利”为港台式音译，与本表 6741 行 Stanley Cohen 译“斯坦利”不一致；②Prusiner 词首 Pru- 应音译为“普鲁”，“布鲁”系按 Bru- 误读。",
+      "confidence": 0.8,
+      "basis": "诺贝尔奖官方中文资料及通行中文文献作“斯坦利·普鲁西纳”；本表 6741 行、正文 chap40.tex:10、chap46.tex:620 均用“斯坦利”。正文 chap53.tex:576 同一人名作“史坦利·布鲁希纳”，需全书同步修正。"
+    },
+    {
+      "id": "g002",
+      "line_start": 6747,
+      "line_end": 6747,
+      "original": "史坦利$\\cdot$史蒂文斯",
+      "replacement": "斯坦利$\\cdot$史蒂文斯",
+      "category": "term-translation",
+      "severity": "minor",
+      "rationale": "Stanley 的首名译法应与本表 6741 行 Stanley Cohen“斯坦利·科恩”及正文通行译法统一，改为“斯坦利”；姓氏“史蒂文斯”无误，保留。",
+      "confidence": 0.85,
+      "basis": "本表 6741 行作“斯坦利”；正文 chap40.tex:10、chap46.tex:620 用“斯坦利”。“史坦利”仅见于 6744/6747 两行及正文 chap17.tex:209、chap53.tex:576，属需全书统一的人名译名。"
+    },
+    {
+      "id": "g003",
+      "line_start": 6773,
+      "line_end": 6773,
+      "original": "阶梯函数",
+      "replacement": "陡峭函数",
+      "category": "term-translation",
+      "severity": "major",
+      "rationale": "steep function 的 steep 意为“陡峭、陡变”，译作“阶梯函数”是把 steep 误当成 step（阶跃/阶梯）；“阶梯函数”对应 step function，二者在本表中分列（6773、6776 行相邻），语义混淆。",
+      "confidence": 0.9,
+      "basis": "英文词条即 steep function；正文 chap15.tex:46 同一句“递质释放量……是突触前去极化量的阶梯函数”系同一误译（原文为 steep function），chap15.tex:76 已用“陡峭的关系”译 steep。"
+    },
+    {
+      "id": "g004",
+      "line_start": 6779,
+      "line_end": 6779,
+      "original": "星形细胞",
+      "replacement": "星状细胞",
+      "category": "term-translation",
+      "severity": "minor",
+      "rationale": "stellate cell 通行译“星状细胞”；“星形细胞”在神经科学中通常指星形胶质细胞（astrocyte），易混淆。仅改 \\href 后的显示文字，链接与命令原样保留。",
+      "confidence": 0.75,
+      "basis": "正文 chap28.tex:179“星状细胞和梭形细胞”、chap21.tex:588“多棘星状神经元”均作“星状”；按体例术语以中英对照表为准，故以本表规范反向统一正文。"
+    }
+  ],
+  "inventory": [
+    {"kind": "concept", "zh": "斯坦利·科恩", "en": "Stanley Cohen", "source": "glossary", "line_start": 6741},
+    {"kind": "concept", "zh": "斯坦利·普鲁西纳", "en": "Stanley Prusiner", "source": "glossary", "line_start": 6744},
+    {"kind": "concept", "zh": "斯坦利·史蒂文斯", "en": "Stanley S. Stevens", "source": "glossary", "line_start": 6747},
+    {"kind": "concept", "zh": "镫骨肌反射", "en": "stapedial reflex", "source": "glossary", "line_start": 6751},
+    {"kind": "concept", "zh": "星形无长突细胞", "en": "starburst amacrine cell", "source": "glossary", "line_start": 6757},
+    {"kind": "concept", "zh": "颞上回", "en": "superior temporal gyrus", "source": "glossary", "line_start": 6760},
+    {"kind": "concept", "zh": "Staufen", "en": "Staufen", "source": "glossary", "line_start": 6764},
+    {"kind": "abbrev", "zh": "系统A转运蛋白（SAT）", "en": "system A transporter (SAT)", "source": "glossary", "line_start": 6767},
+    {"kind": "concept", "zh": "Tau信徒", "en": "Tauists", "source": "glossary", "line_start": 6770},
+    {"kind": "concept", "zh": "陡峭函数", "en": "steep function", "source": "glossary", "line_start": 6773},
+    {"kind": "concept", "zh": "步进周期", "en": "step cycle", "source": "glossary", "line_start": 6776},
+    {"kind": "concept", "zh": "星状细胞", "en": "stellate cell", "source": "glossary", "line_start": 6779},
+    {"kind": "abbrev", "zh": "胸锁乳突肌（SCM）", "en": "sternocleidomastoid muscle (SCM)", "source": "glossary", "line_start": 6794},
+    {"kind": "abbrev", "zh": "刺激响应（S-R）", "en": "stimulus-response (S-R)", "source": "glossary", "line_start": 6815},
+    {"kind": "abbrev", "zh": "口胃神经节（STG）", "en": "stomatogastric ganglion (STG)", "source": "glossary", "line_start": 6818}
+  ],
+  "conflicts": [
+    {
+      "en": "Stanley（人名首名）",
+      "variants": ["斯坦利", "史坦利"],
+      "proposed_canonical": "斯坦利",
+      "basis": "本表 6741 行作“斯坦利”，正文 chap40.tex:10、chap46.tex:620 亦作“斯坦利”；6744/6747 行及正文 chap17.tex:209、chap53.tex:576 作“史坦利”，系港台式音译。以“斯坦利”为规范，正文需同步。"
+    },
+    {
+      "en": "Stanley Prusiner",
+      "variants": ["布鲁希纳", "普鲁西纳"],
+      "proposed_canonical": "普鲁西纳",
+      "basis": "Pru- 应音译为“普鲁”，“布鲁”系误按 Bru- 拼读；通行中文文献与诺奖官方资料作“斯坦利·普鲁西纳”。正文 chap53.tex:576 同一误译。"
+    },
+    {
+      "en": "steep function",
+      "variants": ["阶梯函数", "陡峭函数"],
+      "proposed_canonical": "陡峭函数",
+      "basis": "steep 意为“陡峭”，与 step（阶跃/阶梯）不同；“阶梯函数”应留给 step function。正文 chap15.tex:46 同一处误译，需全书同步。"
+    },
+    {
+      "en": "stellate cell",
+      "variants": ["星形细胞", "星状细胞"],
+      "proposed_canonical": "星状细胞",
+      "basis": "stellate 即“星状”；“星形细胞”通常指 astrocyte（星形胶质细胞），易混。正文 chap28.tex:179、chap21.tex:588 均作“星状”。"
+    },
+    {
+      "en": "Stephen Kuffler / Steven Kuffler",
+      "variants": ["斯蒂芬·库夫勒", "史蒂文·库夫勒"],
+      "proposed_canonical": "斯蒂芬·库夫勒",
+      "basis": "6785、6800 行为同一人 Stephen W. Kuffler 的重复收录，区别仅来自英文首名拼写不一（Steven 应为 Stephen），属英文词条层面的重复/拼写问题；中文按 Stephen 作“斯蒂芬·库夫勒”。"
+    },
+    {
+      "en": "Staufen",
+      "variants": ["双链核糖核酸结合蛋白", "Staufen蛋白"],
+      "proposed_canonical": "Staufen蛋白",
+      "basis": "左侧为蛋白名称，右侧却是功能描述（双链 RNA 结合蛋白），名实不符；6762 行已有“% ？”存疑标记。因书内无其他用例可依据，仅列冲突，未提 patch。"
+    }
+  ],
+  "notes": "本段为术语表中英对照表 S 字母段（6739–6830 行），英文原文即 && 左侧，未查 PDF。未提 patch 的疑点：①6757 行 starburst amacrine cell 作“星形无长突细胞”，与正文 chap47.tex:154 一致（更通行译法为“星爆无长突细胞”），为保书内一致暂不改；②6764 行 Staufen 英文为蛋白名、中文为功能描述，且 6762 行有“% ？”注释，无书内依据确定中文名，仅列冲突；③6770 行 Tauists 译“Tau信徒”为意译，书内无其他用例；④6776 行 step cycle 作“步进周期”，与 chap33.tex:146/245/722 等一致，chap36.tex:412 的“步态周期”可能对应英文 gait cycle，未列为冲突；⑤6791 行 stereotypic 作“模式化的”，与正文多数用例一致（chap02/chap36/chap40 等），chap30.tex:634、chap40.tex:563 的“刻板”可能对应 stereotyped，暂不改；⑥6767、6751、6812、6815、6818、6821、6824、6827 行与正文用词一致；⑦采纳 g001/g002 后，正文 chap17.tex:209“史坦利·史蒂文斯”、chap53.tex:576“史坦利·布鲁希纳”须同步；采纳 g003 后 chap15.tex:46“阶梯函数”须同步；采纳 g004 后 6779 行 \\href 仍指向百度“星形细胞”词条，链接目标宜另行更换；⑧6833 行 striatonigral 译“黑质-纹状体”（应为“纹状体-黑质”）超出本单元 6739–6830 行范围，本单元未处理，建议后续单元修正。"
+}

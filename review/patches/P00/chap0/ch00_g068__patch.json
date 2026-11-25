@@ -1,0 +1,29 @@
+{
+ "unit_id": "ch00_g068",
+ "applied": [
+  {
+   "unit_id": "ch00_g068",
+   "line_start": 6181,
+   "original": "Rinné test",
+   "replacement": "Rinne test",
+   "category": "错别字",
+   "severity": "minor",
+   "rationale": "该试验以德国耳科医生 Heinrich Adolf Rinne 命名，英文正字为 Rinne test，不带重音符号；条目中写作“Rinné”属误加锐音符的拼写错误。中文译名“林纳试验”与正文 chap26.tex:176 一致，无需改动。",
+   "basis": "Heinrich Adolf Rinne 命名的听力试验英文标准拼写 Rinne test；同表其他以人名命名的英文条目（如 Rett syndrome）均不加重音符",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch00_g068",
+   "line_start": 6184,
+   "original": "瑞鸥",
+   "replacement": "里奥",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "Rio Hortega 指西班牙神经组织学家 Pío del Río Hortega，Río 为西班牙语姓氏（意为“河流”），通行音译为“里奥”，“瑞鸥”读音与 Río 不符，属人名音译错误。此条与正文 chap07.tex:1041 同误，全书统一由术语 agent 负责；本条仅提出词条层面的局部修正。",
+   "basis": "西班牙语 Río 的标准中译“里奥”；中文文献通称“皮奥·德尔·里奥-奥尔特加”；正文 chap07.tex:1041 同一人名亦作“瑞鸥”",
+   "confidence": 0.8,
+   "agent": "grammar"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{"schema_version":"1.0","unit_id":"ch00_g083","agent":"grammar","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":7479,"line_end":7479,"original":"泛蛋白水解酶","replacement":"泛素水解酶",
+   "category":"术语翻译错误","severity":"minor","rationale":"ubiquitin 在本表 7476 行译为“泛素”、7482 行 ubiquitin ligase 译为“泛素连接酶”，同页 ubiquitin hydrolase 却用旧译“泛蛋白”，译名不一致且“泛蛋白”非通行译法。",
+   "confidence":0.88,"basis":"本表 7476 行 ubiquitin=泛素、7482 行 ubiquitin ligase=泛素连接酶；ubiquitin 通译为“泛素”，ubiquitin hydrolase 即“泛素水解酶”。"},
+  {"id":"g002","line_start":7495,"line_end":7495,"original":"非条件反射","replacement":"非条件反应",
+   "category":"术语翻译错误","severity":"major","rationale":"英文为 unconditioned response (UR)，response 应译“反应”；“反射”对应 reflex，与同表 7498 行 unconditioned stimulus=非条件刺激不能配对为“刺激-反射”，经典条件作用术语为“非条件反应”。",
+   "confidence":0.92,"basis":"条件作用通行术语：unconditioned response (UR)=非条件（无条件）反应，unconditioned stimulus (US)=非条件刺激；reflex=反射。"},
+  {"id":"g003","line_start":7519,"line_end":7519,"original":"使用性行为","replacement":"使用行为",
+   "category":"术语翻译错误","severity":"major","rationale":"utilization behavior 指额叶损伤后对眼前物品的强迫性抓握使用，通行译法为“使用行为”或“利用行为”；现译“使用性行为”多一“性”字，易被误读为“使用性/性行为”，语义错误。",
+   "confidence":0.78,"basis":"神经心理学通行译名：utilization behavior=使用行为（利用行为）；“-性”非英文构词成分，系衍字。"},
+  {"id":"g004","line_start":7540,"line_end":7540,"original":"空泡型氢离子三磷酸腺苷转运酶","replacement":"空泡型氢离子三磷酸腺苷酶",
+   "category":"术语翻译错误","severity":"minor","rationale":"ATPase 即“三磷酸腺苷酶”（本表 200 行 adenosine triphosphatases (ATPase)=三磷酸腺苷酶），译文中“转运”二字无对应英文成分，属误加，使术语变成“转运酶”（transportase）而失真。",
+   "confidence":0.85,"basis":"本表 200 行 ATPase=三磷酸腺苷酶；vacuolar-type H+-ATPase 通译“空泡型（液泡型）H+ 三磷酸腺苷酶/质子泵”。"},
+  {"id":"g005","line_start":7552,"line_end":7552,"original":"终板血管器官","replacement":"终板血管器",
+   "category":"术语翻译错误","severity":"minor","rationale":"血管器（organum vasculosum）为脑室周器官的规范译名，本表 6851、6919 行 subfornical organ 均译“穹窿下器”；OVLT 应作“终板血管器”，与同表体例一致。",
+   "confidence":0.75,"basis":"本表 6851/6919 行 subfornical organ=穹窿下器；脑室周器官（circumventricular organs）规范译名用“器”，OVLT=终板血管器。"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"本段为术语表 U–V 字母段（7471–7561 行），逐条核对英文词条与中文译名。另核查未出 patch 者：①tyrosine kinases (trk) 的缩写 trk 通常指 tropomyosin receptor kinase（Trk 受体），与本词条不匹配，属英文缩略语问题，非中文语法，提请术语 agent 复核；②V1 作“初级视觉皮层”而 V2/V3/V4 作“二级/三级/四级视觉皮层”，与 V1 的“初级”不平行（通行作“次级/第三/第四”），但“二级”在中文文献中亦常见，未改；③Usher syndrome 译“遗传性耳聋-色素性视网膜炎综合症”，“综合症”符合 CHANGELOG 最新决策（综合征→综合症），不改；④美国食品和药物管理局、单侧忽视、钩状束、椭圆囊、地西泮、丙戊酸、终板血管器等余项未见错别字或语法问题。"}

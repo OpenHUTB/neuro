@@ -1,0 +1,16 @@
+{"schema_version":"1.0","unit_id":"ch00_g047","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":4259,"line_end":4259,"original":"内侧颞叶上部","replacement":"上颞内侧区",
+   "category":"术语翻译错误","severity":"major",
+   "rationale":"词条 medial superior temporal (MST) 被误析为\"内侧颞叶上部\"（等于 superomedial temporal lobe），与 MST 的实际含义不符；同一术语表第 4247 行同一英文（medial superior temporal area (MST)）译作\"上颞内侧区\"，且全书正文均作\"上颞内侧区\"，此处属局部误译，改为与二者一致。",
+   "confidence":0.9,
+   "basis":"chap0/preface.tex 第 4247 行（medial superior temporal area (MST) → 上颞内侧区）；chap27/chap27.tex 第 658 行、chap35/chap35.tex 第 814、818、820、824、829 行正文均作\"上颞内侧区\""},
+  {"id":"g002","line_start":4278,"line_end":4278,"original":"延髓网状结构","replacement":"延髓核",
+   "category":"术语翻译错误","severity":"minor",
+   "rationale":"词条 medulla nuclei 指延髓核（核群），并非网状结构；\"延髓网状结构\"对应的是 medullary reticular formation，同一单元第 4284 行该词条已译作\"延髓网状结构\"，本条译名与之重复且语义错误，改为\"延髓核\"。",
+   "confidence":0.8,
+   "basis":"chap0/preface.tex 第 4284 行（medullary reticular formation → 延髓网状结构）；英文 medulla nuclei 的字面语义"}
+ ],
+ "inventory":[],"conflicts":[],
+ "notes":"核对过但按\"不决定全书统一译名\"约束未改的疑点：①第 4192 行\"甲基-CpG结合蛋白重复综合症\"未带\"2\"，但本表第 4352 行及chap62 正文均用这一既有译法（chap58/chap02 另有\"甲基-CpG结合蛋白-2/2\"写法），属术语统一问题；②第 4198 行\"终纹床核后侧的内侧分裂\"与chap41 正文（第 1256、1262、1263 行）一致，其中 division 译\"分裂\"可议（解剖学宜作\"部/分部\"）、posteromedial 译\"后侧\"略失准（宜作\"后内侧\"），因系全书沿用，未改；③第 4217 行\"内顶叶内区\"（medial intraparietal area, MIP）在chap25/27/34/39/56 正文均一致使用，属全书译法，通行译名可作\"内侧顶内区\"，供术语 agent 复核；④第 4235 行\"视前内侧核\"与chap41 正文一致，未改；⑤第 4226 行 DLM 英文\"medial nucleus of the dorsolateral thalamus\"与通行英文 dorsolateral nucleus of the medial thalamus 疑有出入，需核英文 PDF，未改；⑥第 4265 行\"内前庭脊髓束\"与本表第 3843 行\"外前庭脊髓束\"成对，正文另有\"内侧/外侧前庭脊髓束\"（chap27 第 303、312 行，chap36 第 748 行，chap37 第 222 行），属术语统一范畴；⑦第 4244 行\"Medial Superior Olive(MSO)\"括注前缺空格（其余词条均作\"… (缩写)\"），英文排印小疵，未改。"
+}

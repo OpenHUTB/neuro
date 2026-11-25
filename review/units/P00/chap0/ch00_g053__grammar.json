@@ -1,0 +1,16 @@
+{"schema_version":"1.0","unit_id":"ch00_g053","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":4760,"line_end":4760,"original":"神经胶质细胞","replacement":"神经毡",
+   "category":"术语翻译错误","severity":"critical",
+   "rationale":"neuropil 指神经元树突、轴突与胶质细胞突起交织成的致密网络，通行译名为“神经毡”；“神经胶质细胞”是 glial cell 的译名，与本条英文词条完全不对应，属张冠李戴。",
+   "confidence":0.95,
+   "basis":"style_rules.md 一.8；同表第 2720 行另有 glial cell（胶质细胞）单独条目；神经科学通行译名 neuropil=神经毡"},
+  {"id":"g002","line_start":4763,"line_end":4763,"original":"神经轴突指导分子","replacement":"神经毡蛋白",
+   "category":"术语翻译错误","severity":"major",
+   "rationale":"neuropilins 是受体蛋白家族的名称，原译“神经轴突指导分子”是描述性短语（相当于 axon guidance molecule），不是蛋白名；正文第 47 章已将 neuropilin 译作“神经毡蛋白”，术语表应与此一致。",
+   "confidence":0.75,
+   "basis":"chap47.tex 第 567 行“丛蛋白和神经毡蛋白受体”；同表第 5497 行 Plexin 译“丛蛋白”，可对照"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"本段为术语表词条（中英对照），逐条核对后其余未见 8 类错误。未改但记录：①第 4739 行 Neurogenin 译“神经元素”，与第 46 章正文多数用法一致，但同章第 517 行又作“神经生成素”，属全书术语统一问题，留术语 agent 处理；②第 4736 行“神经纤丝轻链亚基”与第 57 章正文一致，未改；③第 4766 行英文括注 (NADH) 与全称 nicotinamide adenine dinucleotide（NAD）不完全对应，属英文源文层面的问题，中文译名本身正确，未改；④第 4808 行“非梭形末梢”、第 4817 行“非电压激活钠泄漏非选择性”虽读来生硬，但分别与第 32 章、第 10 章正文用词一致，未改。"}

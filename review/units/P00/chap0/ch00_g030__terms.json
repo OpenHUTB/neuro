@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g030",
+  "agent": "terms",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 2714,
+      "line_end": 2714,
+      "original": "光滑皮肤",
+      "replacement": "无毛皮肤",
+      "category": "term-mistranslation",
+      "severity": "major",
+      "rationale": "glabrous skin 指没有毛囊、表皮厚的「无毛皮肤」（掌、跖），是躯体感觉研究的固定对照；「光滑」描述的是质地，不能表达「无毛」这一解剖特征，且与 2933 行 hairy skin 的「毛发皮肤」不成对。",
+      "confidence": 0.66,
+      "basis": "第 2933 行 hairy skin（术语 agent 同批改为「有毛皮肤」）；解剖学通行译名"
+    },
+    {
+      "id": "g002",
+      "line_start": 2685,
+      "line_end": 2685,
+      "original": "桥蛋白",
+      "replacement": "桥尾蛋白",
+      "category": "term-mistranslation",
+      "severity": "minor",
+      "rationale": "gephyrin 在中文药理学/神经生物学文献中作「桥尾蛋白」；「桥蛋白」读作泛称的「桥梁蛋白」，不能唯一指认该蛋白。",
+      "confidence": 0.58,
+      "basis": "第 2685 行 gephyrin"
+    }
+  ],
+  "inventory": [
+    {
+      "kind": "concept",
+      "zh": "生殖嵴",
+      "en": "Genital ridge",
+      "source": "glossary",
+      "line_start": 2649
+    },
+    {
+      "kind": "concept",
+      "zh": "全基因组关联研究",
+      "en": "genome-wide association studies (GWAS)",
+      "source": "glossary",
+      "line_start": 2655
+    },
+    {
+      "kind": "concept",
+      "zh": "基因型-表现型",
+      "en": "genotype-phenotype",
+      "source": "glossary",
+      "line_start": 2658
+    },
+    {
+      "kind": "concept",
+      "zh": "桥蛋白",
+      "en": "gephyrin",
+      "source": "glossary",
+      "line_start": 2685
+    },
+    {
+      "kind": "concept",
+      "zh": "香叶基",
+      "en": "geranyl",
+      "source": "glossary",
+      "line_start": 2688
+    },
+    {
+      "kind": "concept",
+      "zh": "生长激素释放肽",
+      "en": "Ghrelin",
+      "source": "glossary",
+      "line_start": 2694
+    },
+    {
+      "kind": "concept",
+      "zh": "巨轴索神经蛋白",
+      "en": "Gigaxonin",
+      "source": "glossary",
+      "line_start": 2697
+    },
+    {
+      "kind": "concept",
+      "zh": "缩鳃反射",
+      "en": "Gill-withdrawal reflex",
+      "source": "glossary",
+      "line_start": 2702
+    },
+    {
+      "kind": "concept",
+      "zh": "光滑皮肤",
+      "en": "glabrous skin",
+      "source": "glossary",
+      "line_start": 2714
+    },
+    {
+      "kind": "concept",
+      "zh": "胶质细胞源性神经营养因子",
+      "en": "glial cell line-derived neurotrophic factor (GDNF)",
+      "source": "glossary",
+      "line_start": 2723
+    },
+    {
+      "kind": "concept",
+      "zh": "胶质纤维酸性蛋白",
+      "en": "glial-fibrillary acidic protein (GFAP)",
+      "source": "glossary",
+      "line_start": 2729
+    },
+    {
+      "kind": "concept",
+      "zh": "全面性失语症",
+      "en": "global aphasia",
+      "source": "glossary",
+      "line_start": 2732
+    },
+    {
+      "kind": "concept",
+      "zh": "苍白球",
+      "en": "globus pallidus (GP)",
+      "source": "glossary",
+      "line_start": 2738
+    }
+  ],
+  "conflicts": [
+    {
+      "en": "glabrous skin / hairy skin",
+      "variants": [
+        "光滑皮肤（2714）",
+        "毛发皮肤（2933）"
+      ],
+      "proposed_canonical": "无毛皮肤／有毛皮肤",
+      "basis": "两行构成一对反义解剖术语，现行译法一侧描述质地、一侧描述毛发，无法成对；须成对统一"
+    },
+    {
+      "en": "G",
+      "variants": [
+        "glial cell (G)（2720）",
+        "Guanine (G)（2877）"
+      ],
+      "proposed_canonical": "胶质细胞不再用单字母 G 作缩写",
+      "basis": "同表同一字母既指胶质细胞又指鸟嘌呤，且 G 蛋白亦用 G，三重冲突"
+    }
+  ],
+  "notes": "第 2658 行「基因型-表现型」的「表现型」与全书 30 处「表现型」一致（「表型」仅 1 处），按既有决策不改，仅备查。第 2697 行 gigaxonin 译「巨轴索神经蛋白」、第 2738 行 globus pallidus=苍白球 均无误。"
+}

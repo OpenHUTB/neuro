@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g026",
+  "agent": "terms",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 2308,
+      "line_end": 2308,
+      "original": "假负",
+      "replacement": "假阴性",
+      "category": "term-inconsistent",
+      "severity": "major",
+      "rationale": "FN 即 false negative。同一区块第 2319 行已用「假阳性率」译 FPR，说明本书采用的是「阴性/阳性」这套对立；「假负」不成词，且与「假阳性」不同轴，应统一为「假阳性/假阴性」。",
+      "confidence": 0.66,
+      "basis": "本表 2319 行「假阳性率」；统计学/机器学习通行译名「假阴性」"
+    },
+    {
+      "id": "g002",
+      "line_start": 2312,
+      "line_end": 2312,
+      "original": "假负",
+      "replacement": "假阴性",
+      "category": "term-inconsistent",
+      "severity": "major",
+      "rationale": "与第 2308 行同形重复的条目，须做同样修正，否则同表出现「假阴性」「假负」并存。",
+      "confidence": 0.6,
+      "basis": "第 2308 行；2319 行「假阳性率」"
+    },
+    {
+      "id": "g003",
+      "line_start": 2316,
+      "line_end": 2316,
+      "original": "假正",
+      "replacement": "假阳性",
+      "category": "term-inconsistent",
+      "severity": "major",
+      "rationale": "FP 即 false positive，「假正」既不成词，也与第 2319 行「假阳性率」不配套；应改「假阳性」。",
+      "confidence": 0.66,
+      "basis": "本表 2319 行「假阳性率」"
+    }
+  ],
+  "inventory": [
+    {
+      "kind": "concept",
+      "zh": "纹外体区域",
+      "en": "extrastriate body area (EBA)",
+      "source": "glossary",
+      "line_start": 2288
+    },
+    {
+      "kind": "concept",
+      "zh": "外在强化",
+      "en": "extrinsic reinforcement",
+      "source": "glossary",
+      "line_start": 2291
+    },
+    {
+      "kind": "concept",
+      "zh": "眼睑条件反射",
+      "en": "eyelid conditioning",
+      "source": "glossary",
+      "line_start": 2298
+    },
+    {
+      "kind": "concept",
+      "zh": "误警",
+      "en": "false alarm",
+      "source": "glossary",
+      "line_start": 2305
+    },
+    {
+      "kind": "abbrev",
+      "zh": "假负（建议改假阴性）",
+      "en": "false negative (FN)",
+      "source": "glossary",
+      "line_start": 2308
+    },
+    {
+      "kind": "abbrev",
+      "zh": "假正（建议改假阳性）",
+      "en": "False Positive (FP)",
+      "source": "glossary",
+      "line_start": 2316
+    },
+    {
+      "kind": "abbrev",
+      "zh": "假阳性率",
+      "en": "false-positive rate (FPR)",
+      "source": "glossary",
+      "line_start": 2319
+    },
+    {
+      "kind": "concept",
+      "zh": "家族性睡眠时相提前综合症",
+      "en": "familial advanced sleep-phase syndrome",
+      "source": "glossary",
+      "line_start": 2322
+    },
+    {
+      "kind": "concept",
+      "zh": "法尼基",
+      "en": "farnesyl",
+      "source": "glossary",
+      "line_start": 2325
+    },
+    {
+      "kind": "concept",
+      "zh": "含Fas关联死亡域蛋白",
+      "en": "Fas Associating Death Domain Containing Protein (FADD)",
+      "source": "glossary",
+      "line_start": 2329
+    },
+    {
+      "kind": "concept",
+      "zh": "快运动单位",
+      "en": "fast motor unit",
+      "source": "glossary",
+      "line_start": 2332
+    },
+    {
+      "kind": "abbrev",
+      "zh": "顶核",
+      "en": "fastigial nucleus (FN)",
+      "source": "glossary",
+      "line_start": 2339
+    },
+    {
+      "kind": "concept",
+      "zh": "反馈控制",
+      "en": "feedback control",
+      "source": "glossary",
+      "line_start": 2345
+    },
+    {
+      "kind": "concept",
+      "zh": "兴奋性突触后电位场（建议改场兴奋性突触后电位）",
+      "en": "field excitatory postsynaptic potential (fEPSP)",
+      "source": "glossary",
+      "line_start": 2372
+    },
+    {
+      "kind": "style",
+      "zh": "人名分隔用 $\\cdot$",
+      "en": "given name $\\cdot$ surname",
+      "source": "inferred",
+      "line_start": 2348
+    }
+  ],
+  "conflicts": [
+    {
+      "en": "FN",
+      "variants": [
+        "假负（false negative）",
+        "顶核（fastigial nucleus）"
+      ],
+      "proposed_canonical": "FN 仅用于 false negative；小脑顶核在同一表中应写全称或改用 FNuc",
+      "basis": "第 2308/2312 行与第 2339 行在同一单元内用同一缩写指两个完全不同的事物，读者无法消歧"
+    },
+    {
+      "en": "FPR / FPRs",
+      "variants": [
+        "假阳性率（false-positive rate, FPR）",
+        "甲酰化多肽受体（formyl peptide-related receptors, FPRs）"
+      ],
+      "proposed_canonical": "FPR=假阳性率；FPRs=甲酰肽受体（须保留复数 s）",
+      "basis": "第 2319 行与第 2452 行（属下一单元）缩写仅差一个 s，中文均省去复数"
+    },
+    {
+      "en": "false negative / false positive",
+      "variants": [
+        "假负/假正",
+        "假阳性率"
+      ],
+      "proposed_canonical": "假阴性/假阳性",
+      "basis": "同表 2308、2316 与 2319 三行内部不一致"
+    }
+  ],
+  "notes": "本单元即中英对照表，英文原文取自 && 左侧，未查 PDF。第 2312 行整条重复第 2308 行，属排版层面的重复条目，不属可单行修改的译名问题，已在语法 agent 处记录。"
+}

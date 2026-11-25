@@ -1,0 +1,18 @@
+{"schema_version":"1.0","unit_id":"ch00_g020","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":1794,"line_end":1794,"original":"二酰基甘油脂酶","replacement":"二酰基甘油脂肪酶",
+   "category":"错别字","severity":"minor",
+   "rationale":"lipase 的通行译名为“脂肪酶”，此处漏“肪”字，作“甘油脂酶”不成词；补足后与英文 diacylglycerol lipase 对应。",
+   "confidence":0.88,"basis":"style_rules.md 一.1（漏字）；英文原词 lipase=脂肪酶"},
+  {"id":"g002","line_start":1782,"line_end":1782,"original":"桥粒样连接","replacement":"桥粒连接",
+   "category":"术语翻译错误","severity":"minor",
+   "rationale":"desmosomal junction 指桥粒这一细胞连接本身，译作“桥粒连接”即可；“桥粒样连接”对应的是 desmosome-like junction，多出“样”字改变了所指。",
+   "confidence":0.6,"basis":"style_rules.md 一.8；英文原词无 -like 成分"},
+  {"id":"g003","line_start":1737,"line_end":1737,"original":"结直肠癌缺失","replacement":"结直肠癌缺失基因",
+   "category":"术语翻译错误","severity":"minor",
+   "rationale":"DCC 为基因名，全称 deleted in colon cancer 指“在结直肠癌中缺失（的基因）”；仅作“结直肠癌缺失”易被读成“结直肠癌的缺失”，补“基因”方能明确其为基因条目。",
+   "confidence":0.55,"basis":"style_rules.md 一.2/一.8；DCC 为 netrin-1 受体基因"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"本段为中英对照表条目，逐条核对英文原词与中文译名；1791“甘油二酯”与 1794“二酰基甘油”属同一 DAG 的不同表述，全书统一归术语 agent，未在此改动。1770“前庭神经下核”、1776“肌间线蛋白”、1818“综合症”均与既有译法或 CHANGELOG 决策相符，未提修改。"}

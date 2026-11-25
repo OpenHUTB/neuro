@@ -1,0 +1,31 @@
+{"schema_version":"1.0","unit_id":"ch00_g079","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":7129,"line_end":7129,"original":"四甲胺","replacement":"四甲基铵",
+   "category":"术语错误","severity":"major","rationale":"tetramethylammonium 是季铵离子 (CH3)4N+，标准中文名为“四甲基铵”；“四甲胺”把铵(ammonium)误写成胺(amine)，化学命名错误。","confidence":0.82,"basis":"化学命名法：ammonium=铵，amine=胺；tetramethylammonium=四甲基铵。"},
+  {"id":"g002","line_start":7146,"line_end":7146,"original":"动态极化理论","replacement":"动态极化定律",
+   "category":"术语错误","severity":"minor","rationale":"英文为 the law of dynamic polarization（卡哈尔动态极化法则），“law”应译为“定律/法则”而非“理论”；且术语表 5730 行 principle of dynamic polarization 已译“动态极化原理”，保留 law/principle 区分。","confidence":0.75,"basis":"law=定律，theory=理论；对照 5730 行 principle→动态极化原理。"},
+  {"id":"g003","line_start":7165,"line_end":7165,"original":"温度性伤害感受器","replacement":"温度性伤害性感受器",
+   "category":"术语统一","severity":"minor","rationale":"nociceptor 全书规范译名为“伤害性感受器”（见 5588 多觉型伤害性感受器、6569 寂静性伤害性感受器），本行“伤害感受器”缺“性”，应统一。","confidence":0.72,"basis":"术语表内部用法 5588/6569 均作“伤害性感受器”。"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"腭帆张肌","en":"tensor veli palatini","source":"glossary","line_start":7108},
+  {"kind":"concept","zh":"终池","en":"Terminal cisterna","source":"glossary","line_start":7117},
+  {"kind":"concept","zh":"强直刺激","en":"tetanus","source":"glossary","line_start":7120},
+  {"kind":"concept","zh":"丁苯那嗪","en":"tetrabenazine","source":"glossary","line_start":7123},
+  {"kind":"abbrev","zh":"四氢大麻酚(THC)","en":"tetrahydrocannabinol (THC)","source":"glossary","line_start":7126},
+  {"kind":"abbrev","zh":"四甲基铵(TMA)","en":"tetramethylammonium (TMA)","source":"glossary","line_start":7129},
+  {"kind":"abbrev","zh":"毛细胞静纤毛中的四跨膜蛋白(TMHS, LHFPL5)","en":"tetraspan membrane protein in hair-cell stereocilia","source":"glossary","line_start":7134},
+  {"kind":"abbrev","zh":"河豚毒素(TTX)","en":"tetrodotoxin (TTX)","source":"glossary","line_start":7137},
+  {"kind":"concept","zh":"丘脑中继","en":"thalamic relay","source":"glossary","line_start":7140},
+  {"kind":"concept","zh":"动态极化定律","en":"the law of dynamic polarization","source":"glossary","line_start":7146},
+  {"kind":"concept","zh":"记忆大师的心灵","en":"The Mind of a Mnemonist","source":"glossary","line_start":7149},
+  {"kind":"concept","zh":"整体活动理论","en":"theory of mass action","source":"glossary","line_start":7159},
+  {"kind":"concept","zh":"心智理论","en":"theory of mind","source":"glossary","line_start":7162},
+  {"kind":"concept","zh":"温度性伤害性感受器","en":"Thermal nociceptor","source":"glossary","line_start":7165},
+  {"kind":"concept","zh":"威胁条件反射","en":"threat conditioning","source":"glossary","line_start":7195}
+ ],
+ "conflicts":[
+  {"en":"nociceptor","variants":["伤害性感受器","伤害感受器"],"proposed_canonical":"伤害性感受器","basis":"术语表 5588 多觉型伤害性感受器、6569 寂静性伤害性感受器用“伤害性感受器”；4183 机械性伤害感受器、7165 温度性伤害感受器缺“性”，应全书统一为“伤害性感受器”（4183 在本次单元范围外，建议另处修订）。"},
+  {"en":"dynamic polarization (law / principle)","variants":["动态极化原理","动态极化理论"],"proposed_canonical":"law→动态极化定律；principle→动态极化原理","basis":"5730 行 principle of dynamic polarization 译“原理”；7146 行 law 译“理论”不当，law 应作“定律”，保留两种英文术语的区分。"}
+ ],
+ "notes":"本单元为中英对照术语表，英文原文即表格左栏，source 统一记 glossary。已核对：the biology of the mind→心理生物学 属意译（psychobiology≈心智生物学），可接受，未改；tetanus→强直刺激 在 LTP 语境下为常用简写，未改；人名（Thomas 系列、Terje Lømo、Theodor Schwann）音译差异未作规范，超出术语错误范围。另：4183 行“机械性伤害感受器”同样缺“性”，在本单元范围外，已在 conflicts 中提示。"}

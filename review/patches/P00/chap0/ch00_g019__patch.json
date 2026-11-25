@@ -1,0 +1,65 @@
+{
+ "unit_id": "ch00_g019",
+ "applied": [
+  {
+   "unit_id": "ch00_g019",
+   "line_start": 1678,
+   "original": "大卫$\\cdot$王子",
+   "replacement": "大卫$\\cdot$普林斯",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "Prince 为姓氏 David Prince（癫痫学、皮质可塑性研究者），不应按普通名词“王子”直译；本表其余人名均为音译（大卫$\\cdot$马尔、大卫$\\cdot$波特），此处应音译为“普林斯”。",
+   "basis": "人名音译通例 + 本表内部体例（同段 David Potter→波特、David Lloyd→劳埃德）",
+   "confidence": 0.97,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch00_g019",
+   "line_start": 1697,
+   "original": "大脑切除术",
+   "replacement": "去大脑术",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "decerebration 指切除/横断大脑使动物失去大脑半球功能，生理学通行译名为“去大脑（术）”；“大脑切除术”易与大脑半球切除术（hemispherectomy/cerebral resection）混淆。",
+   "basis": "神经生理学通行译法（去大脑僵直 decerebrate rigidity 同源术语）",
+   "confidence": 0.85,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch00_g019",
+   "line_start": 1694,
+   "original": "去脑动物",
+   "replacement": "去大脑动物",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "decerebrate animal 与 decerebration 为同源术语，本表内应统一为“去大脑”，“去脑动物”为不规范省译。",
+   "basis": "与 g002 保持同源术语一致；生理学通行译名",
+   "confidence": 0.8,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch00_g019",
+   "line_start": 1722,
+   "original": "丘脑综合征",
+   "replacement": "丘脑综合症",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同一单元格内“综合征”与“综合症”并用，自相矛盾；CHANGELOG 已定“综合征→综合症”，且全书该表 30 处用“综合症”、仅此 1 处用“综合征”，应统一为“综合症”。",
+   "basis": "CHANGELOG 最新决策（综合征→综合症）+ 本表内 30:1 用法统计",
+   "confidence": 0.9,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch00_g019",
+   "line_start": 1657,
+   "original": "大卫$\\cdot$朱利斯",
+   "replacement": "大卫$\\cdot$朱利叶斯",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同一英文姓氏 Julius 在本表第 3635 行（Julius Axelrod）译作“朱利叶斯”，此处“朱利斯”为不同译名，宜统一。",
+   "basis": "本表内部一致性（preface.tex:3635 朱利叶斯$\\cdot$阿克塞尔罗德）",
+   "confidence": 0.7,
+   "agent": "terms"
+  }
+ ]
+}

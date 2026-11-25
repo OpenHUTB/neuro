@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g039",
+  "agent": "terms",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 3470,
+      "line_end": 3470,
+      "original": "组织中心",
+      "replacement": "峡部组织者",
+      "category": "term-mistranslation",
+      "severity": "major",
+      "rationale": "Isthmic Organizer 是位于中脑-后脑边界的发育组织中心，通译「峡部组织者」；发育生物学中 organizer 一律译「组织者」（见本表第 5025 行 organizer && 组织者细胞），「组织中心」既改变了词义，也与本表另一条目冲突。",
+      "confidence": 0.75,
+      "basis": "第 3470 行 Isthmic Organizer；第 5023–5025 行 organizer=组织者细胞；发育神经生物学通行译名"
+    },
+    {
+      "id": "g002",
+      "line_start": 3483,
+      "line_end": 3483,
+      "original": "杰克逊式行军",
+      "replacement": "杰克逊行进",
+      "category": "term-mistranslation",
+      "severity": "minor",
+      "rationale": "Jacksonian march 指癫痫放电沿躯体有序扩布（march=march of seizure，行进、蔓延），神经病学通行译名是「杰克逊行进」；「行军」字面直译，属军事用语，改变了原术语含义。",
+      "confidence": 0.65,
+      "basis": "第 3481 行注释「指阵挛活动沿单侧身体向临近部位扩展」；第 3483 行 Jacksonian march；神经病学通行译名"
+    },
+    {
+      "id": "g003",
+      "line_start": 3467,
+      "line_end": 3467,
+      "original": "植物凝集素",
+      "replacement": "异凝集素 B4",
+      "category": "term-mistranslation",
+      "severity": "minor",
+      "rationale": "Isolectin B4 (IB4) 是从 Griffonia simplicifolia 提取的同工/异凝集素，作伤害性感受器标记物；「植物凝集素」是 phytolectin 的泛称（易与植物血凝素 PHA 混淆），丢失了 isolectin 与 B4 的特异性，术语表应给出对应名称。",
+      "confidence": 0.6,
+      "basis": "第 3467 行 Isolectin B4 (IB4)；神经科学文献通行译名「异凝集素B4」"
+    }
+  ],
+  "inventory": [
+    {
+      "kind": "concept",
+      "zh": "异凝集素 B4",
+      "en": "Isolectin B4 (IB4)",
+      "source": "glossary",
+      "line_start": 3467
+    },
+    {
+      "kind": "concept",
+      "zh": "峡部组织者",
+      "en": "Isthmic Organizer",
+      "source": "glossary",
+      "line_start": 3470
+    },
+    {
+      "kind": "concept",
+      "zh": "杰克逊行进",
+      "en": "Jacksonian march",
+      "source": "glossary",
+      "line_start": 3483
+    },
+    {
+      "kind": "abbrev",
+      "zh": "JamB 视网膜神经节细胞（J-RGC）",
+      "en": "JamB retinal ganglion cell (J-RGC)",
+      "source": "glossary",
+      "line_start": 3493
+    },
+    {
+      "kind": "abbrev",
+      "zh": "两面神激酶-信号转导和转录激活因子（JAK/STAT）",
+      "en": "Janus kinase-signal transducer and activator of transcription (JAK/STAT)",
+      "source": "glossary",
+      "line_start": 3517
+    },
+    {
+      "kind": "concept",
+      "zh": "神经髓鞘形成不全鼠",
+      "en": "jimpy mouse",
+      "source": "glossary",
+      "line_start": 3545
+    },
+    {
+      "kind": "concept",
+      "zh": "詹姆斯·吉布森",
+      "en": "James Gibson / James J. Gibson",
+      "source": "glossary",
+      "line_start": 3499
+    },
+    {
+      "kind": "concept",
+      "zh": "杰克·马克汉",
+      "en": "Jack MacMahan",
+      "source": "glossary",
+      "line_start": 3476
+    },
+    {
+      "kind": "concept",
+      "zh": "杰泽·科诺尔斯基",
+      "en": "Jerzy Konorski",
+      "source": "glossary",
+      "line_start": 3538
+    },
+    {
+      "kind": "concept",
+      "zh": "延斯·布劳尔",
+      "en": "Jens Brauer",
+      "source": "glossary",
+      "line_start": 3535
+    },
+    {
+      "kind": "concept",
+      "zh": "约尔·里希特",
+      "en": "Joel Richter",
+      "source": "glossary",
+      "line_start": 3548
+    },
+    {
+      "kind": "concept",
+      "zh": "让·皮埃尔·尚热",
+      "en": "Jean Pierre Changeux",
+      "source": "glossary",
+      "line_start": 3520
+    },
+    {
+      "kind": "style",
+      "zh": "人名间隔号用 $\\cdot$（如 伊万$\\cdot$巴甫洛夫）",
+      "en": "name separator \\cdot",
+      "source": "glossary",
+      "line_start": 3473
+    },
+    {
+      "kind": "style",
+      "zh": "条目体式：英文 && 中文 \\\\，条目间以 \\midrule 分隔",
+      "en": "glossary row format",
+      "source": "glossary",
+      "line_start": 3466
+    }
+  ],
+  "conflicts": [
+    {
+      "en": "organizer / isthmic organizer",
+      "variants": [
+        "组织中心（3470）",
+        "组织者细胞（5025，organizer）"
+      ],
+      "proposed_canonical": "组织者（isthmic organizer 作「峡部组织者」）",
+      "basis": "同一术语表内 organizer 译「组织者细胞」，Isthmic Organizer 却译「组织中心」，同一词根出现两套译法；发育生物学通行译名为「组织者」"
+    }
+  ],
+  "notes": "1) 术语表内第 3499 行 James Gibson 与第 3505 行 James J. Gibson 为同一人重复收录，中文均为「詹姆斯·吉布森」，属整表编辑问题。2) 人名转写与正文一致但个别与通行译法有出入（Jerzy=耶日、Joel=乔尔、McMahan=麦克马汉、MacMahan 若为 McMahan 则「马克汉」缺音节），因属人名转写且全书统一，未列 patch。3) 第 3491 行注释作 JAMB、条目作 JamB，大小写不一（注释行不可改）。4) 第 3481 行注释「临近部位」宜作「邻近」（注释行不可改）。5) 「两面神激酶」在 3517 与 chap50 两处一致，细胞生物学通行作「Janus激酶」，如需统一应全书一并改，故未单改术语表。6) 若采纳 g002、g003，正文需同步：杰克逊式行军另见 chap58 第 26 行 1 处；植物凝集素（指 IB4）另见 chap18 第 109、125、298、895 行共 4 处。"
+}

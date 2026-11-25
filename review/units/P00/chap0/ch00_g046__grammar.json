@@ -1,0 +1,13 @@
+{"schema_version":"1.0","unit_id":"ch00_g046","agent":"grammar","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":4116,"line_end":4116,"original":"Marc Jeannerod","replacement":"Marcus Raichle",
+   "category":"术语翻译错误","severity":"major",
+   "rationale":"本行英文列与第 4113 行完全重复，而中文“马库斯$\\cdot$赖希勒”并非 Marc Jeannerod 的译名（第 4113 行已作“马克$\\cdot$珍妮罗德”）。正文 chap17 第 710 行“毛里齐奥$\\cdot$科尔贝塔、马库斯$\\cdot$赖希勒及其同事发现……'静息'状态下……血氧水平依赖性信号的低频分量会发生相干波动”正是 Marcus Raichle 与 Maurizio Corbetta 的静息态 fMRI 工作，可确定该词条英文应为 Marcus Raichle。",
+   "confidence":0.9,"basis":"chap17.tex 第 710 行正文（马库斯$\\cdot$赖希勒与毛里齐奥$\\cdot$科尔贝塔的静息态 BOLD 低频波动发现）；第 4113 行 Marc Jeannerod 译名对照"},
+  {"id":"g002","line_start":4158,"line_end":4158,"original":"毛特讷氏细胞","replacement":"毛特纳氏细胞",
+   "category":"错别字","severity":"minor",
+   "rationale":"Mauthner 的通行中文译名为“毛特纳”，“讷”（nè，意为言语迟钝）与“纳”形近，此处系形近误字。仅作局部修正，本书正文 chap11 第 297–298 行同样写作“毛特讷氏细胞”，是否全书统一由术语 agent 裁定。",
+   "confidence":0.7,"basis":"Mauthner cell 的通行译名“毛特纳细胞/毛特纳氏细胞”；“讷”与“纳”形近"}
+ ],
+ "inventory":[],"conflicts":[],
+ "notes":"本段为术语表第 46 段（字母 M 部分）。未提 patch 的疑点：①第 4140 行 masking effect 译“遮蔽效应”，与 chap25 第 202–207 行正文一致，但同表第 691 行 backward masking 作“逆向掩蔽”、chap61 第 443 行作“向后遮蔽”，masking 的译法全书并存“遮蔽/掩蔽”，属术语统一问题；②第 4146 行中文“Mas相关三磷酸鸟苷结合蛋白偶联受体”与表内第 2874 行 G protein→“三磷酸鸟苷结合蛋白”的约定一致，但 chap18 第 695 行作“Mas相关G蛋白偶联受体”，chap20 第 113 行又作“三磷酸鸟苷结合蛋白偶联受体”，孰为规范应全书裁定；同处英文 makecell 把“G protein”断为“G \\\\protein”，属原排版；③第 4186 行 mechanoelectrical transduction 译“机电转导”，chap26 同时使用“机电转导”（第 249、336、481 行）与“机械电转导”（第 330、383 行等），属术语统一问题，且该词条链接标题为“机–电转导”；④第 4102 行 mantle shelf 译“外套膜”未体现 shelf（“架/棚”），正文 chap53 仅见 mantle→“外套膜”，缺可靠依据未改；⑤第 4131 行 Mars 译“马尔斯”（罗马战神名），若指行星应为“火星”，正文无对应词条，未改；⑥第 4168 行 MVC 译“最大自主收缩”，运动生理学亦作“最大随意收缩”，两译均通行，未改；⑦第 4099、4164–4165 行 division 译“分支”与正文 chap18 第 855 行、chap40 第 152–161 行一致，保留；⑧第 4164–4165 行英文 maxillary division 的公式跨物理行断为“($”与“V_2$)”，受“不得合并物理行”约束未动；⑨第 4143 行“Mast cell”首字母大写、第 4128 行“玛尔拉”（Marla 通行作“玛拉”）等属英文列体例或人名转写变体，未改；⑩第 4104–4105 行为 % 注释，按要求未改动。"}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g051",
+  "agent": "terms",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 4553,
+      "line_end": 4553,
+      "original": "蕈体",
+      "replacement": "蘑菇体",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "mushroom body 在本表作「蕈体」，但正文一律作「蘑菇体」：chap29 三处、chap53 两处均以「蘑菇体」作专名出现；「蘑菇体」也是无脊椎动物学通行译名，「蕈体」为全书孤例，宜统一为「蘑菇体」。",
+      "confidence": 0.85,
+      "basis": "chap29/chap29.tex:387,431,433；chap53/chap53.tex:646,647；本表第 4553 行"
+    },
+    {
+      "id": "g002",
+      "line_start": 4601,
+      "line_end": 4601,
+      "original": "肌強直蛋白激酶",
+      "replacement": "肌强直蛋白激酶",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "词条含繁体字「強」，与同段第 4598 行「强直性肌营养不良」及全书简体体例不一致（繁简混用）；myotonin kinase 通行译名为「肌强直蛋白激酶」。chap57 第 761 行表格中同一术语亦作繁体，需同步。",
+      "confidence": 0.97,
+      "basis": "本表第 4598、4601 行；chap57/chap57.tex:761（需同步）"
+    }
+  ],
+  "inventory": [
+    {"kind": "concept", "zh": "蕈体", "en": "mushroom body", "source": "glossary", "line_start": 4553},
+    {"kind": "abbrev", "zh": "副中肾管抑制物", "en": "Müllerian inhibiting substance (MIS)", "source": "glossary", "line_start": 4556},
+    {"kind": "concept", "zh": "米勒胶质细胞", "en": "Müller glia", "source": "glossary", "line_start": 4559},
+    {"kind": "concept", "zh": "米勒肌", "en": "Müller's muscle", "source": "glossary", "line_start": 4562},
+    {"kind": "concept", "zh": "胡须蝙蝠", "en": "mustached bat", "source": "glossary", "line_start": 4565},
+    {"kind": "abbrev", "zh": "重症肌无力", "en": "myasthenia gravis (MG)", "source": "glossary", "line_start": 4568},
+    {"kind": "abbrev", "zh": "髓磷脂碱性蛋白", "en": "myelin basic protein (MBP)", "source": "glossary", "line_start": 4571},
+    {"kind": "abbrev", "zh": "髓磷脂零蛋白", "en": "myelin protein zero (MPZ, P$_0$)", "source": "glossary", "line_start": 4577},
+    {"kind": "abbrev", "zh": "髓磷脂相关糖蛋白", "en": "myelin-associated glycoprotein (MAG)", "source": "glossary", "line_start": 4580},
+    {"kind": "concept", "zh": "杏仁核", "en": "mygdala（应为 amygdala）", "source": "glossary", "line_start": 4583},
+    {"kind": "abbrev", "zh": "肌球蛋白重链", "en": "myosin heavy chain (MHC)", "source": "glossary", "line_start": 4595},
+    {"kind": "concept", "zh": "运动波", "en": "M-wave", "source": "glossary", "line_start": 4611},
+    {"kind": "concept", "zh": "眼球震颤", "en": "nystagmus", "source": "glossary", "line_start": 4623},
+    {"kind": "style", "zh": "人名以 $\\cdot$ 分隔、复合姓氏用连字符（奈兰$\\cdot$拉米雷斯-埃斯帕扎）", "en": "name separator \\cdot; hyphenated surname", "source": "glossary", "line_start": 4614},
+    {"kind": "style", "zh": "词条体式：英文 && 中文 \\\\，部分中文附 \\href 百度百科链接", "en": "glossary row format with \\href", "source": "glossary", "line_start": 4586}
+  ],
+  "conflicts": [
+    {
+      "en": "mushroom body",
+      "variants": ["蕈体（preface.tex:4553）", "蘑菇体（chap29:387/431/433；chap53:646/647）"],
+      "proposed_canonical": "蘑菇体",
+      "basis": "正文全部 5 处均作「蘑菇体」，且「蘑菇体」为通行译名；「蕈体」为孤例，本单元已提 patch"
+    },
+    {
+      "en": "myelin basic protein (MBP)",
+      "variants": ["髓磷脂碱性蛋白（preface.tex:4571；chap07:856/880/882；chap57:465）", "髓鞘碱性蛋白（chap07:560/877/925/926）"],
+      "proposed_canonical": "髓磷脂碱性蛋白",
+      "basis": "术语表与正文明细页多数作「髓磷脂」（本表 myelin 三条目及 chap07 的 myelin 一般译名均用「髓磷脂」）；chap07 4 处「髓鞘碱性蛋白」需同步。另第 4965 行 oligodendrocyte-myelin glycoprotein 作「髓鞘少突胶质细胞糖蛋白」，myelin 部分与全表不一致，一并登记"
+    },
+    {
+      "en": "MHC",
+      "variants": ["major histocompatibility (MHC)（preface.tex:4083；chap02/60 作「主要组织相容性」）", "myosin heavy chain (MHC)（preface.tex:4595；chap31 作 MHC-I/IIA/IIX）"],
+      "proposed_canonical": "双义并存：主要组织相容性复合体（MHC）／肌球蛋白重链（建议英文改用 MyHC 区分）",
+      "basis": "同一缩写在本表指两个不同概念；肌生理文献常以 MyHC 指肌球蛋白重链以避歧义。按 glossary 规则不改英文侧，中文无需改动，建议正文首次出现处给出全称"
+    },
+    {
+      "en": "nystagmus",
+      "variants": ["眼球震颤（preface.tex:4623；chap27 多处；chap37:82；chap63:119/121）", "眼震（preface.tex:2625；chap05:375「凝视诱发性眼震」）"],
+      "proposed_canonical": "眼球震颤（gaze-evoked nystagmus 作「凝视诱发性眼球震颤」）",
+      "basis": "本单元与正文绝大多数作「眼球震颤」，「眼震」仅见于「凝视诱发性眼震」2 处，属简称混用；preface.tex:2625 与 chap05:375 需同步"
+    },
+    {
+      "en": "amygdala; amygdaloid (Am)",
+      "variants": ["amygdala; amygdaloid (Am)（preface.tex:384）", "mygdala（preface.tex:4583，英文脱首字母 a 且与 384 行重复）"],
+      "proposed_canonical": "保留 384 行条目，删除或合并 4583 行",
+      "basis": "两行中文同为「杏仁核」；4583 行英文残缺，按 glossary 规则英文侧不可改、整行删除亦超出单行 patch 范围，仅登记"
+    },
+    {
+      "en": "nebulin",
+      "variants": ["Nebulin（preface.tex:4635）", "nebulin（preface.tex:4644，位于本单元行范围之外）"],
+      "proposed_canonical": "单一词条 nebulin（伴肌动蛋白）",
+      "basis": "同一词条重复收录，仅首字母大小写不同；删除或合并超出单行 patch 范围"
+    }
+  ],
+  "notes": "1) 本段为术语表第 51 段（字母 M 末–N 初）。核心改动 2 处：第 4553 行「蕈体」→「蘑菇体」（与正文统一）；第 4601 行「肌強直蛋白激酶」繁体「強」→简体（chap57:761 同需同步）。\n2) 仅登记未改：①第 4583 行 mygdala 系 amygdala 脱首字母且与第 384 行重复；②第 4635/4644 行 Nebulin/nebulin 重复收录；③第 4623 行 nystagmus 条目字母顺序错位（应排在 4641 行 Nemaline 之后，现夹在 Nancy 与 Nathaniel 之间），行序调整超出 patch 范围；④preface.tex:2625「凝视诱发性眼震」与第 4623 行「眼球震颤」简称混用；⑤M-wave 译「运动波」，中文肌电图文献通行作「M 波」（即复合肌肉动作电位），因全书无先例且不改英文侧，暂未提 patch；⑥Myotubularin「肌微管素」与 chap57:764 一致，虽通行作「肌微管蛋白」，未改。\n3) 已抽查并与正文一致、未改：米勒胶质细胞（chap07:954、chap50:653）、胡须蝙蝠（chap28:879/891/926）、副中肾管抑制物（chap51:119/120/138）、米勒肌（chap35:165/211/217）、重症肌无力、肌管性肌病与肌微管素（chap57:764）、强直性肌营养不良（chap57 多处）、伴肌动蛋白、内克尔立方体、杆状体肌病、人名 $\\cdot$ 分隔与复合姓氏连字符体例（奈兰$\\cdot$拉米雷斯-埃斯帕扎 等）。\n4) 顺带发现：chap51:121「勒管抑制物」疑脱字（应为「副中肾管抑制物」），供 chap51 审阅参考。\n5) 第 4609 行注释「% 由运动轴突直接激活引起的」位于 M-wave 上方，属注释行，未改动。"
+}

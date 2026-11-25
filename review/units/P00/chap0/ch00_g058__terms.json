@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g058",
+  "agent": "terms",
+  "status": "ok",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 5198,
+      "line_end": 5198,
+      "original": "血氧分压",
+      "replacement": "氧分压",
+      "category": "术语翻译",
+      "severity": "minor",
+      "rationale": "英文词条为 partial pressure of oxygen（不含 blood），同表第 1514 行 CO$_2$ partial pressure (PCO$_2$) 译作“二氧化碳分压”，按平行体例对应译名应为“氧分压”；且本行 \\href 的百度百科链接地址解码后指向“氧分压”，anchor 文字“血氧分压”与链接目标不一致。",
+      "confidence": 0.72,
+      "basis": "本表第 1514 行平行词条；本行 href URL 解码（%E6%B0%A7%E5%88%86%E5%8E%8B = 氧分压）。chap40 中“血氧分压”仅用于血液语境（chap40:647-648），属于上下文限定说法，不影响词条本义。"
+    },
+    {
+      "id": "g002",
+      "line_start": 5259,
+      "line_end": 5259,
+      "original": "皮埃尔$\\cdot$保尔$\\cdot$布洛卡",
+      "replacement": "皮埃尔$\\cdot$保罗$\\cdot$布洛卡",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "同一对照表内 12 个“Paul X”人名一律译作“保罗$\\cdot$X”（5229-5265 行），正文（chap01:165 保罗·埃尔利希、chap06:728 保罗·劳特布尔、chap07:445 保罗·韦斯等）亦用“保罗”；仅 Broca 条采用俄语式音译“保尔”，与全书对法语 Paul 的统一译法冲突。保留本书既有的“皮埃尔·保罗”姓名次序，仅修正 Paul 的音译。",
+      "confidence": 0.78,
+      "basis": "本表第 5229/5232/5235/5238/5241/5244/5247/5250/5253/5256/5262/5265 行；chap01 第 165 行、chap06 第 728 行、chap07 第 445 行等。正文 chap01:241、441 与 chap42:220 的 Broca 仍作“保尔”，需在正文审阅时同步为“保罗”。"
+    }
+  ],
+  "inventory": [
+    {"kind": "abbrev", "zh": "帕金森病", "en": "Parkinson disease (PD)", "source": "glossary", "line_start": 5192},
+    {"kind": "concept", "zh": "阵发性去极化漂移", "en": "paroxysmal depolarizing shift (PDS)", "source": "glossary", "line_start": 5195},
+    {"kind": "concept", "zh": "氧分压", "en": "partial pressure of oxygen (PO$_2$)", "source": "glossary", "line_start": 5198},
+    {"kind": "abbrev", "zh": "小清蛋白", "en": "parvalbumin (PV)", "source": "glossary", "line_start": 5204},
+    {"kind": "concept", "zh": "斑块", "en": "patch", "source": "glossary", "line_start": 5207},
+    {"kind": "concept", "zh": "膜片钳放大器", "en": "patch-clamp amplifier", "source": "glossary", "line_start": 5210},
+    {"kind": "concept", "zh": "被动力", "en": "passive force", "source": "glossary", "line_start": 5213},
+    {"kind": "concept", "zh": "髌腱", "en": "patellar tendon", "source": "glossary", "line_start": 5216},
+    {"kind": "concept", "zh": "模式完成", "en": "pattern completion", "source": "glossary", "line_start": 5226},
+    {"kind": "concept", "zh": "巴甫洛夫条件反射", "en": "Pavlovian conditioning", "source": "glossary", "line_start": 5268},
+    {"kind": "abbrev", "zh": "顶内区", "en": "PE intraparietal area (PEip)", "source": "glossary", "line_start": 5271},
+    {"kind": "abbrev", "zh": "脑桥脚核", "en": "pedunculopontine nucleus (PPN)", "source": "glossary", "line_start": 5277},
+    {"kind": "abbrev", "zh": "脚桥被盖核", "en": "pedunculopontine tegmental nucleus (PPT)", "source": "glossary", "line_start": 5281},
+    {"kind": "style", "zh": "音译人名用 $\\cdot$ 作间隔号", "en": "middle dot in transliterated names", "source": "inferred", "line_start": 5219},
+    {"kind": "style", "zh": "对照表行格式“英文 && 中文 \\\\”", "en": "glossary row format", "source": "inferred", "line_start": 5192}
+  ],
+  "conflicts": [
+    {
+      "en": "partial pressure of oxygen (PO$_2$)",
+      "variants": ["血氧分压", "氧分压"],
+      "proposed_canonical": "氧分压",
+      "basis": "词条本义不含 blood，且 href 链接目标为“氧分压”，平行词条 CO$_2$ partial pressure 作“二氧化碳分压”；已提 patch g001。chap40 血液语境中的“血氧分压”可保留为上下文扩展说法。"
+    },
+    {
+      "en": "Paul",
+      "variants": ["保罗", "保尔"],
+      "proposed_canonical": "保罗",
+      "basis": "本表 12 个 Paul 人名及正文 chap01/06/07/08/11/12/15/32/42/47/55/60 相关人名均作“保罗”，仅 Broca 条（及 chap01/42 正文）作“保尔”；已提 patch g002。"
+    },
+    {
+      "en": "pedunculopontine nucleus (PPN) / pedunculopontine tegmental nucleus (PPT)",
+      "variants": ["脑桥脚核", "脚桥核", "脚桥被盖核"],
+      "proposed_canonical": "脑桥脚核（PPN）；脚桥被盖核（PPT）",
+      "basis": "正文 chap33/36/38/40/43/44 共 20 余处统一作“脑桥脚核”，术语表第 5279 行注释“也称脚桥核”仅登记别名；PPT 条作“脚桥被盖核”属独立词条。两词条并非同一 headword 的异译，维持现状，不提案，仅记录 pedunculo- 词素在两条中分别译作“脑桥脚/脚桥”的潜在不一致。"
+    }
+  ],
+  "notes": "本单元为 glossary（中英对照表）段，仅抽查 && 右侧中文；共 2 条 patch，均未改动 \\href、$\\cdot$ 等 LaTeX 命令，未触碰注释行、\\midrule 与表格环境结构，未合并或拆分物理行。第 5207 行 patch→斑块 与第 2303 行注释一致，且正文多处以“斑块”对应 patch，维持不动。第 5271 行“顶内区”对应 PE intraparietal area，与 chap34:143/163 体例一致，维持不动。第 5277 行“脑桥脚核”为全书正文既定译法，维持不动。英文侧拼写瑕疵（Paul Gaugin 应为 Gauguin、patchclamp amplifier 应为 patch-clamp amplifier）按规则不属可改范围（仅改 && 右侧中文），未提案。"
+}

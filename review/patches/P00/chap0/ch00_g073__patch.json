@@ -1,0 +1,41 @@
+{
+ "unit_id": "ch00_g073",
+ "applied": [
+  {
+   "unit_id": "ch00_g073",
+   "line_start": 6572,
+   "original": "静寂突触",
+   "replacement": "沉默突触",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "silent synapse 的通行中文译名为“沉默突触”，本书正文亦一律如此（chap43 第 474 行，chap54 第 193、205、212、226、227 行，含图注“沉默突触解除沉默”）；术语表此条作“静寂突触”与正文不一致，属孤例，应统一为“沉默突触”。",
+   "basis": "chap43.tex:474、chap54.tex:193/205/212/226/227 均作“沉默突触”",
+   "confidence": 0.9,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch00_g073",
+   "line_start": 6581,
+   "original": "乙酰化酶",
+   "replacement": "去乙酰化酶",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "sirtuins（SIRT 家族）是 NAD+ 依赖的组蛋白去乙酰化酶，催化的是脱乙酰反应；“乙酰化酶”指 acetyltransferase，催化方向相反，属概念译错（疑为漏译“去”字）。本词条在术语表中是规范条目，应先按概念订正；chap64 第 168、169 行正文同样作“乙酰化酶”，需术语 agent 另行全书修订。",
+   "basis": "sirtuins 为去乙酰化酶（术语通行译法）；chap64.tex:168-169 同误需全书同步",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch00_g073",
+   "line_start": 6623,
+   "original": "血清粘蛋白",
+   "replacement": "SM蛋白（Sec1/Munc18样蛋白）",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "英文原书第 391 页定义：Munc18 的同系物称为 SM proteins（sec1/Munc18-like proteins），是 SNARE 介导的细胞内融合所必需；“SM”指 sec1/Munc18，与“血清粘蛋白”（seromucoid）毫无关系，现译系按字面误拆缩写造成的概念错误。chap15 第 851、854、1161 行正文亦作“血清粘蛋白”，需术语 agent 全书同步；本条目的 \\href 目标页仍是“血清粘蛋白”词条，改文字后链接需后续替换为目标页。",
+   "basis": "review/pdf/pages/391.txt:8-10 “Homologs of Munc18, referred to as SM proteins (sec1/Munc18-like proteins)”",
+   "confidence": 0.85,
+   "agent": "grammar"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{"schema_version":"1.0","unit_id":"ch00_g058","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":5195,"line_end":5195,"original":"阵发性去极化漂移","replacement":"阵发性去极化偏移",
+   "category":"术语翻译错误","severity":"minor",
+   "rationale":"paroxysmal depolarizing shift (PDS) 中 shift 义为“偏移/转移”，不是“漂移”（drift）；本书第 58 章正文通行译作“阵发性去极化偏移”（chap58.tex 第 303、311、315、320、327、330、507 行），词条译名与正文不符。仅作本词条局部修正。",
+   "confidence":0.85,"basis":"chap58.tex 正文用词；癫痫学通行译名 PDS=阵发性去极化偏移"},
+  {"id":"g002","line_start":5198,"line_end":5198,"original":"血氧分压","replacement":"氧分压",
+   "category":"术语翻译错误","severity":"minor",
+   "rationale":"本表平行词条 CO$_2$ partial pressure (PCO$_2$) 译“二氧化碳分压”（第 1514 行），此处 partial pressure of oxygen 却译“血氧分压”。“血氧分压”是血液中氧分压的专称（对应 partial pressure of oxygen in blood），且同一单元格内 \\href 的链接目标解码后正是百度百科“氧分压”条目，锚文本与英文词条及链接目标均不一致。",
+   "confidence":0.68,"basis":"第 1514 行 PCO$_2$ 词条译法；第 5198 行 href URL 解码为“氧分压”"},
+  {"id":"g003","line_start":5210,"line_end":5210,"original":"patchclamp amplifier","replacement":"patch-clamp amplifier",
+   "category":"错别字","severity":"minor",
+   "rationale":"英文词条 patchclamp 漏掉连字符，拼作一个不存在的词；膜片钳的通行英文写法为 patch-clamp，且同表第 7743 行 Voltage-clamp 即用连字符形式，同行中文亦为“膜片钳放大器”。",
+   "confidence":0.78,"basis":"膜片钳的通行英文写法 patch-clamp；第 7743 行 Voltage-clamp 体例"},
+  {"id":"g004","line_start":5238,"line_end":5238,"original":"Paul Gaugin","replacement":"Paul Gauguin",
+   "category":"错别字","severity":"minor",
+   "rationale":"人名 Paul Gauguin（法国画家，中文通译“高更”）拼写漏掉字母 u，误作 Gaugin；同行中文“高更”可确证所指人物。",
+   "confidence":0.9,"basis":"Gauguin 的通行拼写；同行中文译名“高更”"}
+ ],
+ "inventory":[],"conflicts":[],
+ "notes":"本单元为术语表中英对照长表词条。所有 patch 仅改表格单元格内的文字（两处中文、两处英文词条拼写），未触碰 &&、\\\\、\\midrule 及 longtable 结构，行号与行数不变。未改但记录：①第 5259 行 Paul Pierre Broca 译“皮埃尔$\\cdot$保尔$\\cdot$布洛卡”，姓名顺序及“保尔”写法与正文一致（chap01.tex 第 241、441 行，chap42.tex 第 220 行），属全书统一范畴，未改（通行译法多作“保罗·布罗卡/皮埃尔·保罗·布洛卡”）；②第 5271 行 PE intraparietal area (PEip) 译“顶内区”，与 chap34 正文一致（第 143、163、287、330、407、408 行），但英文词条中的 PE 未译出，且与 AIP/LIP/MIP 等词条译法（另见 ch00_g006）不平行，宜由术语 agent 统一；③PDS 在 chap58 正文另有“阵发性去极化转变/转移”两种写法（第 304、310、364、377、565 行）与“偏移”并存，属全书术语统一范畴；④第 5198 行“血氧分压”在 chap40 正文第 647、648 行用于血液氧分压，若术语 agent 决定全书采用“血氧分压”，本词条应回改；⑤第 5198 行 partial pressure of oxygen 后、第 5204 行 parvalbumin 后均有两个空格，属英文原文排版问题，未动；⑥第 5213 行 passive force 译“被动力”、第 5216 行 patellar tendon 译“髌腱”、第 5277 行 pedunculopontine nucleus 译“脑桥脚核”均与本书正文用词一致；⑦第 5224、5279 行为 % 注释行（前者含半角逗号），按要求未改动。"}

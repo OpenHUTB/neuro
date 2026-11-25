@@ -1,0 +1,32 @@
+{"schema_version":"1.0","unit_id":"ch00_g040","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":3623,"line_end":3623,"original":"约瑟夫$\\cdot$伯根","replacement":"约瑟夫$\\cdot$奥特曼",
+   "category":"术语翻译错误","severity":"major","rationale":"Joseph Altman 的中译名误填为 Bogen 的译名。全书正文（chap50.tex:501 『约瑟夫·奥特曼』发现成年神经发生）与本表第 335 行 Altman && 奥特曼 均作『奥特曼』；人名与该条目英文不符。","confidence":0.95,"basis":"chap0/preface.tex:335;chap50/chap50.tex:501,505"},
+  {"id":"g002","line_start":3626,"line_end":3626,"original":"约瑟夫$\\cdot$奥特曼","replacement":"约瑟夫$\\cdot$伯根",
+   "category":"术语翻译错误","severity":"major","rationale":"Joseph Bogen 的中译名误填为 Altman 的译名，与上一条(g001)系两行译名互换。全书正文 chap01.tex:705 裂脑研究处作『约瑟夫·伯根』。","confidence":0.95,"basis":"chap01/chap01.tex:705"},
+  {"id":"g003","line_start":3608,"line_end":3608,"original":"约翰$\\cdot$兰里","replacement":"约翰$\\cdot$兰利",
+   "category":"术语统一","severity":"minor","rationale":"John N. Langley 与 John Langley 为同一人（本表第 3563 行已作『兰利』），全书正文亦统一作『约翰·兰利』（chap01:165、chap11:434、chap16:21、chap41:204），本行『兰里』为孤例。","confidence":0.93,"basis":"chap0/preface.tex:3563;chap11/chap11.tex:434;chap41/chap41.tex:204"}
+ ],
+ "inventory":[
+  {"kind":"abbrev","zh":"最小可觉差","en":"just noticeable difference (JND)","source":"glossary","line_start":3638},
+  {"kind":"concept","zh":"奥特曼","en":"Altman (Joseph Altman)","source":"glossary","line_start":3623},
+  {"kind":"concept","zh":"伯根","en":"Bogen (Joseph Bogen)","source":"glossary","line_start":3626},
+  {"kind":"concept","zh":"兰利","en":"Langley (John N. Langley)","source":"glossary","line_start":3563},
+  {"kind":"concept","zh":"埃克尔斯","en":"Eccles (John Carew Eccles)","source":"glossary","line_start":3557},
+  {"kind":"concept","zh":"休林斯$\\cdot$杰克逊","en":"Hughlings Jackson","source":"glossary","line_start":3599},
+  {"kind":"concept","zh":"斯维兹","en":"Swets","source":"glossary","line_start":3614},
+  {"kind":"concept","zh":"罗斯柴可","en":"Rauschecker","source":"glossary","line_start":3620},
+  {"kind":"concept","zh":"代热林","en":"Dejerine","source":"glossary","line_start":3632},
+  {"kind":"concept","zh":"阿克塞尔罗德","en":"Axelrod","source":"glossary","line_start":3635},
+  {"kind":"concept","zh":"近结","en":"juxtaparanode","source":"glossary","line_start":3641},
+  {"kind":"concept","zh":"接头皱褶","en":"junctional fold","source":"glossary","line_start":3581},
+  {"kind":"concept","zh":"颈静脉孔","en":"jugular foramen","source":"glossary","line_start":3578},
+  {"kind":"concept","zh":"高桥","en":"Takahashi","source":"glossary","line_start":3575},
+  {"kind":"style","zh":"条目首字母大小写不统一；英文侧出现小写人名 gardner","en":"capitalization / John gardner","source":"inferred","line_start":3593}
+ ],
+ "conflicts":[
+  {"en":"Joseph Altman","variants":["约瑟夫$\\cdot$伯根(3623)","约瑟夫$\\cdot$奥特曼(335, chap50)"],"proposed_canonical":"约瑟夫$\\cdot$奥特曼","basis":"chap0/preface.tex:335 专名条目 Altman→奥特曼；正文 chap50.tex:501/505 用于成年神经发生发现者奥特曼"},
+  {"en":"Joseph Bogen","variants":["约瑟夫$\\cdot$奥特曼(3626)","约瑟夫$\\cdot$伯根(chap01:705)"],"proposed_canonical":"约瑟夫$\\cdot$伯根","basis":"chap01.tex:705 裂脑患者研究处作『约瑟夫·伯根』，与 Altman 条目形成互换错误"},
+  {"en":"Langley (John N. Langley)","variants":["兰利(3563, chap01/chap11/chap16/chap41)","兰里(3608)"],"proposed_canonical":"兰利","basis":"本表第 3563 行及全书正文均作『兰利』"}
+ ],
+ "notes":"本单元为中英人名对照表，除 3 处人名译名问题外未发现其他术语冲突。备注（未提 patch）：1) 3563 John Langley 与 3608 John N. Langley 为同一人（John Newport Langley），3608 宜补全英文为 John Newport Langley 以免表内重复；3557 John Carew Eccles 与 3590 John Eccles 同理。2) 3593 英文侧『John gardner』g 小写，属英文拼写问题，按 glossary 规则只改 && 右侧中文，未处理。3) 3620 Rauschecker→罗斯柴可 与正文 chap55:409 一致（虽与德语读音不够贴合），维持现状以免牵连正文。4) 3581『Junctional fold』首字母大写与其他条目体例不一，属体例问题，未改。"}

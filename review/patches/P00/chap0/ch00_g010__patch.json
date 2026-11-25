@@ -1,0 +1,17 @@
+{
+ "unit_id": "ch00_g010",
+ "applied": [
+  {
+   "unit_id": "ch00_g010",
+   "line_start": 823,
+   "original": "生化级联响应",
+   "replacement": "生化级联反应",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "英文为 biochemical cascade，cascade 对应「级联（反应）」；「响应」为原文所无的增译，且「级联响应」不是该术语的通行译法。改为「生化级联反应」，与 signaling cascade 的通行译名一致。",
+   "basis": "biochemical cascade 通行译名「生化级联反应」；cascade=级联反应，response=响应，二者不可混同",
+   "confidence": 0.82,
+   "agent": "terms"
+  }
+ ]
+}

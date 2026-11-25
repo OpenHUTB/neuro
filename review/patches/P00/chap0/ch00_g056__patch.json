@@ -1,0 +1,65 @@
+{
+ "unit_id": "ch00_g056",
+ "applied": [
+  {
+   "unit_id": "ch00_g056",
+   "line_start": 5009,
+   "original": "眼动响应",
+   "replacement": "视动响应",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "optokinetic 中的 opto- 义为“视/光”，指视觉运动刺激诱发的眼动反应；译作“眼动响应”丢失 opto- 成分，与 chap35 的“视动运动”“视动系统”也不一致。本表 response 通译为“响应”（引诱响应、补偿响应、刺激响应），故规范为“视动响应”。",
+   "basis": "chap35:271「视动运动在持续的头部旋转或平移过程中稳定图像」、chap35:275「视动系统和前庭系统」；本表 633/1349/6815 行 response→响应 体例",
+   "confidence": 0.85,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch00_g056",
+   "line_start": 5018,
+   "original": "促食欲素能神经元",
+   "replacement": "食欲素能神经元",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "orexinergic 意为“食欲素能的”（合成/释放食欲素的神经元），构词为 X-ergic=X 能；译作“促食欲素能”会与 orexigenic（促食欲的）混淆，且 chap44 十余处均作“食欲素能神经元”，仅 569 行图注与本行作“促食欲素能”。",
+   "basis": "chap44:154/167/173/176 等处「食欲素能神经元」；「谷氨酸能/胆碱能/多巴胺能」等 X-ergic→X 能 全书构词惯例",
+   "confidence": 0.8,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch00_g056",
+   "line_start": 5064,
+   "original": "世外艺术家",
+   "replacement": "局外艺术家",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "outsider artist 指未受学院训练、处于主流艺术体制之外的创作者（outsider art／Art Brut），通行译名为“局外艺术家／界外艺术家”；“世外”意为避世隐居，与 outsider 的“体制之外”含义不符，属义项误取。",
+   "basis": "第 62 章第 230–232 行图注语境为孤独症艺术家乔治·怀德纳，所指即 outsider artist；艺术史通行译名 outsider art＝局外艺术／界外艺术。第 62 章第 231 行沿用同译，宜由术语 agent 统一。",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch00_g056",
+   "line_start": 5085,
+   "original": "奥吉弗",
+   "replacement": "奥基夫",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "John O'Keefe 在全书统一作“奥基夫”，本行“奥吉弗”为孤例，与本表 3569 行“约翰·奥基夫”及正文用法冲突。",
+   "basis": "preface.tex:3569「John O’Keefe && 约翰·奥基夫」；chap05:119/123/148、chap54:727/762 均作“奥基夫”",
+   "confidence": 0.95,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch00_g056",
+   "line_start": 5097,
+   "original": "环层小体, 帕西尼安小球",
+   "replacement": "环层小体、帕西尼安小球",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "两个并列的中文异名之间用了半角英文逗号加空格，属中英文标点混用；并列词语之间应用顿号。",
+   "basis": "并列词语之间用顿号是中文标点规范（GB/T 15834）；本行“环层小体”与“帕西尼安小球”为同一词条的两个中文异名，不应用英文逗号分隔。",
+   "confidence": 0.85,
+   "agent": "grammar"
+  }
+ ]
+}

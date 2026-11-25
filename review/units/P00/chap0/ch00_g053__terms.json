@@ -1,0 +1,38 @@
+{"schema_version":"1.0","unit_id":"ch00_g053","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":4760,"line_end":4760,"original":"神经胶质细胞","replacement":"神经毡",
+   "category":"术语翻译错误","severity":"critical","rationale":"neuropil 指轴突、树突和胶质突起交织成的致密网络（神经毡），与“神经胶质细胞”（glial cell）是完全不同的概念，此处系明显误译。","confidence":0.97,"basis":"神经生物学标准译名；本书 chap47 将 neuropilin 译作“神经毡蛋白”，用字与此一致"},
+  {"id":"g002","line_start":4736,"line_end":4736,"original":"神经纤丝轻链亚基","replacement":"神经丝轻链亚基",
+   "category":"术语统一","severity":"minor","rationale":"同一英文 neurofilament 在术语表第 4677 行译为“神经丝”（神经丝重多肽），chap07、chap18 全书亦作“神经丝”，本行“神经纤丝”为孤例。","confidence":0.85,"basis":"chap0:4677「neurofilament heavy polypeptide (NFH) && 神经丝重多肽」及 chap07 全章用法"},
+  {"id":"g003","line_start":4763,"line_end":4763,"original":"神经轴突指导分子","replacement":"神经毡蛋白",
+   "category":"术语翻译错误","severity":"major","rationale":"neuropilin 是受体蛋白名，“神经轴突指导分子”是 axon guidance molecule 的功能描述，不是术语；且 chap48 同句已用“轴突引导分子”表类别，再以之译 neuropilin 会造成同词异指。","confidence":0.75,"basis":"chap47:567「丛蛋白和神经毡蛋白受体」（plexin 与 neuropilin）为本书唯一对 neuropilin 的正式译名"},
+  {"id":"g004","line_start":4769,"line_end":4769,"original":"腺嘌呤转移酶1","replacement":"腺苷酰转移酶1",
+   "category":"术语翻译错误","severity":"minor","rationale":"adenyltransferase 转移的是腺苷酰基（adenylyl，即 AMP 基团），规范汉语酶名为“腺苷酰转移酶”；“腺嘌呤转移酶”易与腺嘌呤碱基转移混淆。","confidence":0.7,"basis":"该酶 EC 2.7.7.1 规范名 nicotinamide-nucleotide adenylyltransferase；chap50 同名酶多处同译，建议后续全书统一"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"神经毡","en":"neuropil","source":"glossary","line_start":4760},
+  {"kind":"concept","zh":"神经毡蛋白","en":"neuropilins","source":"glossary","line_start":4763},
+  {"kind":"concept","zh":"神经丝轻链亚基","en":"Neurofilament light subunit","source":"glossary","line_start":4736},
+  {"kind":"concept","zh":"神经元素","en":"Neurogenin","source":"glossary","line_start":4739},
+  {"kind":"concept","zh":"神经调质","en":"neuromodulators","source":"glossary","line_start":4742},
+  {"kind":"concept","zh":"神经肽Y","en":"neuropeptide Y (NPY)","source":"glossary","line_start":4757},
+  {"kind":"abbrev","zh":"NMNAT1","en":"nicotinamide mononucleotide adenyltransferase 1","source":"glossary","line_start":4769},
+  {"kind":"symbol","zh":"NADH","en":"nicotinamide adenine dinucleotide","source":"glossary","line_start":4766},
+  {"kind":"concept","zh":"烟碱受体","en":"nicotinic receptor (nic)","source":"glossary","line_start":4772},
+  {"kind":"concept","zh":"尼氏体","en":"Nissl substance","source":"glossary","line_start":4784},
+  {"kind":"concept","zh":"郎飞结","en":"Node of Ranvier","source":"glossary","line_start":4793},
+  {"kind":"concept","zh":"非联想学习","en":"Nonassociative learning","source":"glossary","line_start":4802},
+  {"kind":"concept","zh":"非梭形末梢","en":"Nonspindle endings","source":"glossary","line_start":4808},
+  {"kind":"abbrev","zh":"NALCN","en":"non-voltage-activated sodium leak nonselective","source":"glossary","line_start":4817},
+  {"kind":"style","zh":"中文名后不重复标注缩写","en":"abbreviations only on English side of &&","source":"inferred","line_start":4745}
+ ],
+ "conflicts":[
+  {"en":"neuropil","variants":["神经胶质细胞","神经毡"],"proposed_canonical":"神经毡","basis":"neuropil 的标准译名为神经毡；本书 chap47 的“神经毡蛋白”用字一致"},
+  {"en":"neuropilin","variants":["神经轴突指导分子","神经毡蛋白"],"proposed_canonical":"神经毡蛋白","basis":"chap47:567 已用“神经毡蛋白”；“神经轴突指导分子”系功能描述，且与 chap48 中作为类别词的“轴突引导分子”重合"},
+  {"en":"neurofilament","variants":["神经纤丝","神经丝"],"proposed_canonical":"神经丝","basis":"chap0:4677 及 chap07/chap18 均作“神经丝”，仅 4736 一行作“神经纤丝”"},
+  {"en":"Neurogenin","variants":["神经元素","神经生成素"],"proposed_canonical":"神经元素","basis":"术语表及 chap46 四处均作“神经元素”，仅 chap46:517 一处作“神经生成素”"},
+  {"en":"adenylyltransferase (adenyltransferase)","variants":["腺嘌呤转移酶","腺苷酰转移酶"],"proposed_canonical":"腺苷酰转移酶","basis":"酶转移腺苷酰基，规范酶名为腺苷酰转移酶；术语表与 chap50 多处目前均作“腺嘌呤转移酶”，需一并统一"},
+  {"en":"Node of Ranvier","variants":["郎飞结","郎飞氏结"],"proposed_canonical":"郎飞结","basis":"术语表及 chap03/07/09/10/18 多数作“郎飞结”，仅 chap03:591 一处作“郎飞氏结”"}
+ ],
+ "notes":"本段为术语表中 n 部条目，英文原文即 && 左侧，未参考 PDF。要点：(1) 4760 neuropil→神经胶质细胞为概念错译，改神经毡；(2) neuropilin 的译法与 chap47 不一致，统一为神经毡蛋白；(3) neurofilament 在本段与 4677 行不统一，改神经丝；(4) NMNAT1 酶名建议改为腺苷酰转移酶，chap50 同名酶多处同误（超出本单元，未在此改）。未改动项：4817「非电压激活钠泄漏非选择性」虽语序生硬但忠实对应英文左侧且「泄漏」与 line 3870「泄漏电流」一致；4766 中文对应左侧 nicotinamide adenine dinucleotide，左侧括注 NADH 为原文所加，未改；「粘附」全书统一作“粘”（NCAM、NrCAM 皆然），属全书用字习惯，不作术语冲突登记。"
+}

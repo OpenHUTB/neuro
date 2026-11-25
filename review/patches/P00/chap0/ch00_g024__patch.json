@@ -1,0 +1,41 @@
+{
+ "unit_id": "ch00_g024",
+ "applied": [
+  {
+   "unit_id": "ch00_g024",
+   "line_start": 2118,
+   "original": "安道尔$\\cdot$图威",
+   "replacement": "恩德尔$\\cdot$图尔文",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "“Endel”是名（恩德尔），并非国名“安道尔”；“Tulving”通行的中文译名为“图尔文”，此处“图威”为误译。整个姓名应译为“恩德尔·图尔文”。",
+   "basis": "术语表英文列 Endel Tulving + 通行音译（记忆心理学家 Endel Tulving）",
+   "confidence": 0.9,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch00_g024",
+   "line_start": 2138,
+   "original": "记忆的痕迹",
+   "replacement": "记忆痕迹",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "engram 全书正文统一作「记忆痕迹」（第44、52、53、54章共 8 处），术语表却作「记忆的痕迹」，属同一英文多译名；且「记忆痕迹」为神经科学通行术语，不必加「的」。",
+   "basis": "术语表内部一致性 + 正文第44/52/53/54章用法；通行译名 engram=记忆痕迹",
+   "confidence": 0.92,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch00_g024",
+   "line_start": 2159,
+   "original": "轴突导向因子",
+   "replacement": "肝配蛋白",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "Ephrins 是 Eph 受体的膜结合配体家族，规范译名为「肝配蛋白」（第45、46、47章均用「肝配蛋白」「肝配蛋白-A2/B3」）；「轴突导向因子」只是功能类别（如 Netrin 条目也用此译），不能作为 Ephrin 的对应译名，且造成一名多义。",
+   "basis": "第45章 699–713 行、第46章 350/393 行、第47章 582–588 行的「肝配蛋白」用法；Ephrin 为 Eph 受体配体",
+   "confidence": 0.88,
+   "agent": "terms"
+  }
+ ]
+}

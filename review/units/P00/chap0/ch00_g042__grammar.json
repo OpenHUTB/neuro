@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g042",
+  "agent": "grammar",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 3786,
+      "line_end": 3786,
+      "original": "外侧胫骨后肌",
+      "replacement": "外侧腓肠肌",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "gastrocnemius 是腓肠肌，lateral gastrocnemius (LG) 应译“外侧腓肠肌”（或“腓肠肌外侧头”）；“胫骨后肌”是另一块肌肉 tibialis posterior 的译名，两者不可互换，现译把词条指向了完全不同的肌肉。",
+      "confidence": 0.92,
+      "basis": "第 3786 行英文词条 lateral gastrocnemius (LG)；本表第 2616 行 gastrocnemius (GAS) 已译“腓肠肌”；chap31.tex 第 606 行“腓肠肌（外侧）”、第 610 行“胫骨后肌”分别对应 lateral gastrocnemius 与 tibialis posterior；review/pdf/pages/836.txt 第 44 行原文 “tibialis anterior (TA), lateral gastrocnemius (LG), and sartorius”"
+    },
+    {
+      "id": "g002",
+      "line_start": 3753,
+      "line_end": 3753,
+      "original": "层连蛋白",
+      "replacement": "层粘连蛋白",
+      "category": "术语翻译错误",
+      "severity": "minor",
+      "rationale": "laminin 的通行译名（细胞生物学及全国科学技术名词审定委员会）为“层粘连蛋白”，“层连蛋白”为少见异形；本书正文 chap48 亦以“层粘连蛋白”为主。此处仅作局部修正，全书统一由术语 agent 负责。",
+      "confidence": 0.75,
+      "basis": "第 3753 行英文词条 Laminin；chap48.tex 第 422–429、435–444 行均作“层粘连蛋白”；review/pdf/pages/1204.txt、1216.txt 为原书 Laminin 词条"
+    },
+    {
+      "id": "g003",
+      "line_start": 3768,
+      "line_end": 3768,
+      "original": "voltage-and",
+      "replacement": "voltage- and",
+      "category": "错别字",
+      "severity": "minor",
+      "rationale": "英文复合修饰语漏一空格：“large conductance voltage- and calcium-activated …”，连字符后应有空格再接下词，否则读作 “voltage-and” 这一不存在的复合词。",
+      "confidence": 0.85,
+      "basis": "第 3768 行 makecell 内英文 “large conductance voltage-and \\\\calcium-activated \\\\ce{K+} (BK channels)”；同页上下词条均为分行的复合形容词（如第 3768 行 calcium-activated、第 3804 行 ventral portion）"
+    }
+  ],
+  "inventory": [],
+  "conflicts": [],
+  "notes": "① 第 3801、3804 行 LIP、LIPv 译“侧顶叶／侧顶叶腹侧部”，漏去 intraparietal（顶内）限定，且与第 3822 行 lateral parietal“顶叶外侧”难以区分；但正文 chap56.tex 第 458–497、530、640、720 行通篇作“侧顶叶”，属全书既有术语决策，未单改，建议术语 agent 连同第 491 行 AIP“前顶叶”、第 4217 行 MIP“内顶叶内区”、第 7576 行 VIP“顶内沟腹侧区”一并统一。② 第 3813 行 LMAN 译“新纹状体前部大细胞核外侧部”，与 chap51.tex 第 443 行一致；通行译法或作“前新纹状体大细胞核外侧部”，属术语统一问题，未改。③ 第 3810 行为第 3795 行“lateral hypothalamus (LH)　外侧下丘脑”的重复条目，且词间夹制表符，删行超出单行 patch 范围，未改。④ 采纳 g001 后，chap33.tex 第 230 行“外侧胫骨后肌”（对应 Pearson 1991 的 lateral gastrocnemius）需同步改为“外侧腓肠肌”。⑤ 采纳 g002 后，chap48.tex 第 426 行、chap57.tex 第 735 行的“层连蛋白”仍为异形，需术语 agent 全书统一。⑥ 第 3741、3744 行“综合症”符合 CHANGELOG 决定，第 3771 行“大直径”、第 3789 行“外侧膝状体核”等与正文一致，保留。"
+}

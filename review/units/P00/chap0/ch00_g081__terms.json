@@ -1,0 +1,43 @@
+{"schema_version":"1.0","unit_id":"ch00_g081","agent":"terms","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":7301,"line_end":7301,"original":"经皮层运动型失语症","replacement":"经皮层运动性失语症",
+   "category":"term-consistency","severity":"minor",
+   "rationale":"motor aphasia 的规范译名为“运动性失语症”；本书第 55 章同一概念以“经皮层感觉性失语症”对举（见 chap55 第 707、718 行），此处“型”应改为“性”，保持与“感觉性”一致的构词。",
+   "confidence":0.85,"basis":"glossary（英文原词 transcortical motor aphasia）+ 本书 chap55 用法对照；中文神经病学通行译名"},
+  {"id":"g002","line_start":7307,"line_end":7307,"original":"转录振荡","replacement":"转录振荡器",
+   "category":"term-translation","severity":"minor",
+   "rationale":"oscillator 指产生振荡的装置/系统，译“振荡器”；“转录振荡”是过程名词（transcriptional oscillation），漏译“器”。昼夜节律领域通行译名为“转录振荡器”。",
+   "confidence":0.78,"basis":"glossary（英文原词 transcriptional oscillator）；oscillator 的通行译法"},
+  {"id":"g003","line_start":7369,"line_end":7369,"original":"甲状腺素视黄质运载蛋白","replacement":"甲状腺素视黄醇运载蛋白",
+   "category":"term-translation","severity":"minor",
+   "rationale":"transthyretin 承运甲状腺素（thyroxine）与视黄醇（retinol）；“视黄质”不是规范名词（视黄醇=retinol、视黄醛=retinal、视黄酸=retinoic acid），应为“视黄醇”。",
+   "confidence":0.7,"basis":"glossary（英文原词 transthyretin）+ 生物化学名词规范"},
+  {"id":"g004","line_start":7375,"line_end":7375,"original":"横断管","replacement":"横管",
+   "category":"term-consistency","severity":"minor",
+   "rationale":"transverse tubule 的规范解剖名为“横管（T 管）”；正文第 31、57 章“横管”与“横断管”并存，术语表应给出规范译名“横管”。\\href 链接与“（T 管）”括注保持不变。",
+   "confidence":0.62,"basis":"glossary（英文原词 transverse tubules）+ 组织学规范名；chap31 第 410、414 行、chap57 第 908 行用“横管”"}
+ ],
+ "inventory":[
+  {"kind":"abbrev","zh":"微量胺相关受体","en":"trace amine-associated receptors (TAAR)","source":"glossary","line_start":7289},
+  {"kind":"concept","zh":"经皮层失语症","en":"transcortical aphasias","source":"glossary","line_start":7298},
+  {"kind":"abbrev","zh":"经颅磁刺激","en":"transcranial magnetic stimulation (TMS)","source":"glossary","line_start":7304},
+  {"kind":"concept","zh":"转录振荡","en":"transcriptional oscillator","source":"glossary","line_start":7307},
+  {"kind":"abbrev","zh":"经皮神经电刺激","en":"transcutaneous electrical nerve stimulation (TENS)","source":"glossary","line_start":7316},
+  {"kind":"abbrev","zh":"转运核糖核酸","en":"transfer RNA (tRNA)","source":"glossary","line_start":7325},
+  {"kind":"abbrev","zh":"瞬时受体电位","en":"transient receptor potential (TRP)","source":"glossary","line_start":7331},
+  {"kind":"abbrev","zh":"瞬时受体电位锚定蛋白","en":"transient receptor potential ankyrin (TRPA)","source":"glossary","line_start":7334},
+  {"kind":"abbrev","zh":"瞬时受体电位M型","en":"transient receptor potential melastatin (TRPM)","source":"glossary","line_start":7337},
+  {"kind":"abbrev","zh":"瞬时受体电位香草醛受体","en":"transient receptor potential vanilloid (TRPV)","source":"glossary","line_start":7340},
+  {"kind":"abbrev","zh":"跨膜AMPA受体调控蛋白","en":"transmembrane AMPA receptor regulatory proteins (TARP)","source":"glossary","line_start":7353},
+  {"kind":"abbrev","zh":"跨膜离子通道样蛋白1/2","en":"transmembrane channel-like proteins 1 and 2 (TMC1/2)","source":"glossary","line_start":7357},
+  {"kind":"abbrev","zh":"跨膜内耳表达基因","en":"transmembrane inner-ear-expressed gene (TMIE)","source":"glossary","line_start":7360},
+  {"kind":"concept","zh":"甲状腺素视黄质运载蛋白","en":"transthyretin","source":"glossary","line_start":7369},
+  {"kind":"concept","zh":"横断管（T 管）","en":"transverse tubules (T tubule)","source":"glossary","line_start":7375}
+ ],
+ "conflicts":[
+  {"en":"transverse tubule","variants":["横断管","横管"],"proposed_canonical":"横管（T 管）",
+   "basis":"中文组织学规范名；本书 chap31 第 410、414 行与 chap57 第 908 行用“横管”，chap31 第 411 行、chap57 第 895、898 行用“横断管”，需统一"},
+  {"en":"transcortical motor aphasia","variants":["经皮层运动型失语症","经皮层运动性失语症"],"proposed_canonical":"经皮层运动性失语症",
+   "basis":"motor aphasia 通行译为“运动性失语症”；与本书“经皮层感觉性失语症”对举，后缀应统一为“性”"}
+ ],
+ "notes":"本段为中英对照 longtable，patch 仅改 && 右侧中文。需下游同步：chap02 小节标题及正文仍用“转录振荡”，建议改“转录振荡器”；chap57 仍用“甲状腺素视黄质运载蛋白”，建议改“视黄醇”；chap31/chap57“横断管”与“横管”混用。以下全书已一致、未改动以免与正文脱节，仅备案：微量胺相关受体（规范名多用“痕量胺”）、经皮层失语症（亦作“经皮质”）、瞬时受体电位香草醛受体（亦作“香草酸/香草素”）、跨膜AMPA受体调控蛋白（亦作“调节蛋白”）。"}

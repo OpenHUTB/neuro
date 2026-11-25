@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g077",
+  "agent": "terms",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 6962,
+      "line_end": 6962,
+      "original": "辅助视区",
+      "replacement": "辅助眼区",
+      "category": "term-unification",
+      "severity": "minor",
+      "rationale": "supplementary eye field (SEF) 指控制眼动的辅助眼动区，本表译“辅助视区”易与 visual area（视区）混淆；正文 chap35.tex:700 同术语作“辅助眼区”。",
+      "confidence": 0.9,
+      "basis": "正文 chap35.tex:700（及 review/sections/P05/chap35/ch35_s004_ss003.tex:98）“左辅助眼区”；“eye field”通行译“眼区/眼动区”，“视区”对应 visual area。"
+    },
+    {
+      "id": "g002",
+      "line_start": 6977,
+      "line_end": 6977,
+      "original": "运动神经元生存",
+      "replacement": "运动神经元存活蛋白",
+      "category": "term-translation",
+      "severity": "minor",
+      "rationale": "survival motor neuron (SMN) 指 SMN 蛋白（及以其命名的基因），“运动神经元生存”为逐词直译且不完整；通行中文名为“运动神经元存活蛋白”。",
+      "confidence": 0.65,
+      "basis": "survival motor neuron 标准中文作“运动神经元存活（蛋白/基因）”，“存活”为固定医学译法（如 SMN1 运动神经元存活基因）；书内正文无该条目的现成译法可循，属术语补全。"
+    },
+    {
+      "id": "g003",
+      "line_start": 6983,
+      "line_end": 6983,
+      "original": "敏感因子",
+      "replacement": "易感因子",
+      "category": "term-unification",
+      "severity": "minor",
+      "rationale": "susceptibility factor 的 susceptibility 在全书正文一律译“易感性”（chap02/ch61/ch64 等多处），且“敏感因子”已被用于 N-ethylmaleimide-sensitive factor（本表 6657、7058、7680 行），同一中文名对应两个不同英文术语，须区分。",
+      "confidence": 0.75,
+      "basis": "preface.tex:6657/7058/7680 将 sensitive factor 译“敏感因子”；chap02.tex:46/844、chap61.tex:878、chap64.tex:242 将 susceptibility 译“易感性”。"
+    },
+    {
+      "id": "g004",
+      "line_start": 6999,
+      "line_end": 6999,
+      "original": "突触素",
+      "replacement": "突触蛋白",
+      "category": "term-unification",
+      "severity": "major",
+      "rationale": "synapsin 在正文 chap15 全节一律译“突触蛋白”（Greengard 发现的 synapsin 家族），本表作“突触素”与正文不一致；且“突触素”通常对应 synaptophysin，易造成两个不同蛋白同名。",
+      "confidence": 0.9,
+      "basis": "chap15.tex:786–797（及 review/sections/P03/chap15/ch15_s005_ss001.tex）通篇“突触蛋白”对应 synapsin；术语表 5955 行 rapsyn 亦译“受体相连突触蛋白”，保持“-syn”译“突触蛋白”的构词对应。"
+    },
+    {
+      "id": "g005",
+      "line_start": 7008,
+      "line_end": 7008,
+      "original": "突触末稍",
+      "replacement": "突触末梢",
+      "category": "term-spelling",
+      "severity": "minor",
+      "rationale": "“末稍”为“末梢”的形近误字；本表 5698 行 presynaptic terminal 作“突触前末梢”，正文亦统一用“末梢”。",
+      "confidence": 0.95,
+      "basis": "preface.tex:5698“突触前末梢”、961/4808/5720/6401 行均为“末梢”；正文 chap15 等亦作“神经末梢”。"
+    }
+  ],
+  "inventory": [
+    {"kind": "concept", "zh": "上丘", "en": "superior colliculus (SC)", "source": "glossary", "line_start": 6928},
+    {"kind": "concept", "zh": "上纵束", "en": "superior longitudinal fasciculus", "source": "glossary", "line_start": 6934},
+    {"kind": "concept", "zh": "上颞多感觉区", "en": "superior temporal polysensory area (STP)", "source": "glossary", "line_start": 6946},
+    {"kind": "concept", "zh": "颞上沟", "en": "superior temporal sulcus (STS)", "source": "glossary", "line_start": 6950},
+    {"kind": "abbrev", "zh": "辅助眼区", "en": "supplementary eye field (SEF)", "source": "glossary", "line_start": 6962},
+    {"kind": "abbrev", "zh": "辅助运动区", "en": "supplementary motor area (SMA)", "source": "glossary", "line_start": 6965},
+    {"kind": "abbrev", "zh": "辅助运动皮层", "en": "supplementary motor cortex (SMC)", "source": "glossary", "line_start": 6968},
+    {"kind": "abbrev", "zh": "细胞因子信号通路抑制因子3（SOCS3）", "en": "Suppressor of cytokine signaling 3 (SOCS3)", "source": "glossary", "line_start": 6971},
+    {"kind": "abbrev", "zh": "视上核", "en": "supraoptic nucleus (SON)", "source": "glossary", "line_start": 6974},
+    {"kind": "abbrev", "zh": "运动神经元存活蛋白（SMN）", "en": "survival motor neuron (SMN)", "source": "glossary", "line_start": 6977},
+    {"kind": "concept", "zh": "易感因子", "en": "susceptibility factor", "source": "glossary", "line_start": 6983},
+    {"kind": "concept", "zh": "中脑水管", "en": "Sylvian aqueduct", "source": "glossary", "line_start": 6993},
+    {"kind": "abbrev", "zh": "交感神经系统（SNS）", "en": "sympathetic nervous system (SNS)", "source": "glossary", "line_start": 6996},
+    {"kind": "concept", "zh": "突触蛋白", "en": "synapsin", "source": "glossary", "line_start": 6999},
+    {"kind": "concept", "zh": "突触末梢", "en": "synaptic terminal", "source": "glossary", "line_start": 7008}
+  ],
+  "conflicts": [
+    {
+      "en": "synapsin",
+      "variants": ["突触素（本表 6999）", "突触蛋白（chap15 正文）"],
+      "proposed_canonical": "突触蛋白",
+      "basis": "chap15.tex:786–797 全节以“突触蛋白”对应 synapsin；且“突触素”常指 synaptophysin，保留会与另一蛋白同名。"
+    },
+    {
+      "en": "supplementary eye field (SEF)",
+      "variants": ["辅助视区（本表 6962）", "辅助眼区（chap35 正文）"],
+      "proposed_canonical": "辅助眼区",
+      "basis": "“eye field”对应眼动控制区，正文 chap35.tex:700 作“辅助眼区”；“视区”应保留给 visual area。"
+    },
+    {
+      "en": "susceptibility factor",
+      "variants": ["敏感因子（本表 6983）", "易感因子／易感性（chap02、chap61、chap64 正文）"],
+      "proposed_canonical": "易感因子",
+      "basis": "全书的 susceptibility 均译“易感性”；“敏感因子”在本表 6657、7058、7680 行专指 N-ethylmaleimide-sensitive factor，须区分同一中文名对应的两个英文术语。"
+    },
+    {
+      "en": "synaptic terminal",
+      "variants": ["突触末稍（本表 7008）", "突触前末梢／末梢（本表 5698 及正文）"],
+      "proposed_canonical": "突触末梢",
+      "basis": "“末稍”为误字，全书统一作“末梢”。"
+    }
+  ],
+  "notes": "本段为术语表 S 段（6923–7014 行），英文原文直接取自 && 左侧，未查 PDF。未提 patch 的疑点：①6956 行 superficial radial nerves 译“浅桡神经”，规范解剖名为“桡神经浅支”，但 chap19.tex:536 正文同作“浅桡神经”，书内一致且无决策依据，暂不改；②6971 行 SOCS3 译“细胞因子信号通路抑制因子3”，通行译法另有“细胞因子信号传导抑制因子3”，两种均常见，无法判定回退，暂不改；③6959 行“上涎核”与 chap40.tex:424 一致；6989 行“摆动期”与 chap33 正文一致；7002 行“突触扣结”与 chap12.tex:40 一致；7011 行“小突触囊泡蛋白”与 chap15.tex:764 一致；6931 行“额上回语言区”与 chap17.tex:725 一致。④6946 行“上颞多感觉区”与 chap24.tex:212、MST“上颞内侧区”、PSTG“上颞回后部”一致，而 STS 固定译“颞上沟”，属解剖固定名与区域命名的正常差异，不视为冲突。⑤英文字条排序不严（superficial radial nerves 插在 superior 系列之间），且 6948/6991 行为注释行、多处 makecell 结构，均超出中文可改范围，未改动。⑥英文词条 Title Case 与句首小写混用属左侧英文体例，未处理。"
+}

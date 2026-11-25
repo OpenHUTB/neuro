@@ -1,0 +1,36 @@
+{"schema_version":"1.0","unit_id":"ch00_g083","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":7479,"line_end":7479,"original":"泛蛋白水解酶","replacement":"泛素水解酶",
+   "category":"术语统一","severity":"major","rationale":"ubiquitin 在同表 7476 行译为“泛素”、7482 行 ubiquitin ligase 译为“泛素连接酶”，chap53 正文亦作“泛素水解酶”；“泛蛋白”为旧译且与全书不一致。",
+   "confidence":0.95,"basis":"本表 7476 ubiquitin=泛素、7482 ubiquitin ligase=泛素连接酶；chap53.tex:324“一种泛素水解酶”。"},
+  {"id":"g002","line_start":7540,"line_end":7540,"original":"空泡型氢离子三磷酸腺苷转运酶","replacement":"空泡型氢离子三磷酸腺苷酶",
+   "category":"术语错误","severity":"major","rationale":"ATPase 即腺苷三磷酸酶（水解 ATP 的酶），英文 vacuolar-type H+-ATPase 指液泡型质子泵 ATP 酶，不具“转运酶”含义；同表第 200 行 ATPase=三磷酸腺苷酶，此处多出“转运”二字造成不一致。chap16.tex 两处同误，需跨单元统一。",
+   "confidence":0.9,"basis":"本表 adenosine triphosphatases (ATPase)=三磷酸腺苷酶；V-ATPase 通行译名为液泡型（空泡型）质子 ATP 酶。"},
+  {"id":"g003","line_start":7519,"line_end":7519,"original":"使用性行为","replacement":"使用行为",
+   "category":"术语错误","severity":"major","rationale":"utilization behavior 是神经心理学标准术语，指患者强迫性抓握并使用眼前物品，通行译名为“使用行为”；“使用性行为”在汉语中易被误读为性行为，且与英文构词不符。chap34.tex:502 同误，需跨单元统一。",
+   "confidence":0.72,"basis":"神经心理学通行译名（Lhermitte 描述的 utilization behavior=使用行为）；本行英文 utilization behavior 可直接对译。"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"泛素","en":"ubiquitin","source":"glossary","line_start":7476},
+  {"kind":"concept","zh":"泛素水解酶（原译“泛蛋白水解酶”）","en":"Ubiquitin hydrolase","source":"glossary","line_start":7479},
+  {"kind":"concept","zh":"泛素连接酶","en":"ubiquitin ligase","source":"glossary","line_start":7482},
+  {"kind":"abbrev","zh":"非条件反射 (UR)","en":"unconditioned response (UR)","source":"glossary","line_start":7495},
+  {"kind":"abbrev","zh":"非条件刺激 (US)","en":"unconditioned stimulus (US)","source":"glossary","line_start":7498},
+  {"kind":"abbrev","zh":"解偶联蛋白1 (UCP1)","en":"uncoupling protein-1 (UCP1)","source":"glossary","line_start":7501},
+  {"kind":"concept","zh":"单侧忽视","en":"unilateral neglect","source":"glossary","line_start":7504},
+  {"kind":"concept","zh":"单极刷状细胞","en":"unipolar brush cell","source":"glossary","line_start":7507},
+  {"kind":"symbol","zh":"尿苷 (U)","en":"Uridine (U)","source":"glossary","line_start":7510},
+  {"kind":"abbrev","zh":"美国食品和药物管理局 (FDA)","en":"US Food and Drug Administration (FDA)","source":"glossary","line_start":7513},
+  {"kind":"concept","zh":"遗传性耳聋-色素性视网膜炎综合症","en":"Usher syndrome","source":"glossary","line_start":7516},
+  {"kind":"concept","zh":"使用性行为（建议改“使用行为”）","en":"utilization behavior","source":"glossary","line_start":7519},
+  {"kind":"style","zh":"V1–V4=初级/二级/三级/四级视觉皮层","en":"V1–V4 primary/secondary visual cortex","source":"glossary","line_start":7528},
+  {"kind":"abbrev","zh":"空泡型氢离子三磷酸腺苷酶 (V-ATPase)","en":"vacuolar-type H+-ATPase (V-ATPase)","source":"glossary","line_start":7540},
+  {"kind":"concept","zh":"加压素 (VAS) / 血管加压素受体 2 (V2R)","en":"vasopressin (VAS) / Vasopressin receptor 2 (V2R)","source":"glossary","line_start":7558}
+ ],
+ "conflicts":[
+  {"en":"ubiquitin","variants":["泛素","泛蛋白"],"proposed_canonical":"泛素","basis":"同表 7476 行 ubiquitin=泛素、7482 行 ubiquitin ligase=泛素连接酶，chap53.tex:324 作“泛素水解酶”；“泛蛋白”仅 7479 行一处。"},
+  {"en":"tyrosine kinase (Trk)","variants":["Trk","trk"],"proposed_canonical":"Trk","basis":"同表 7400 行作 (Trk)，本单元 7473 行作小写 (trk)；蛋白家族缩写通常首字母大写。英文侧不在可改范围，未出 patch。"},
+  {"en":"vacuolar-type H+-ATPase (V-ATPase)","variants":["空泡型氢离子三磷酸腺苷转运酶","三磷酸腺苷酶"],"proposed_canonical":"空泡型氢离子三磷酸腺苷酶","basis":"ATPase=腺苷三磷酸酶（同表 200 行）；“转运酶”混淆了质子泵的功能描述。chap16.tex:387/390 同误待同步。"},
+  {"en":"vasopressin","variants":["加压素","血管加压素"],"proposed_canonical":"血管加压素","basis":"同单元 7561 行 Vasopressin receptor 2=血管加压素受体 2，7558 行 vasopressin (VAS) 仅作“加压素”；建议正文与受体词条统一为“血管加压素”。"}
+ ],
+ "notes":"本段为术语表 U–V 字母段（7471–7561 行），英文取自 && 左侧，未查 PDF。①Ubiquitin hydrolase 误作“泛蛋白水解酶”，chap53.tex:324 作“泛素水解酶”，需跨单元统一。②V-ATPase 多“转运”二字，chap16.tex 两处同误，需跨单元统一。③使用性行为→使用行为，chap34.tex:502 同误。④核查未改动：非条件反射（response 直译应为“反应”，但 chap52 全书作“非条件反射/条件反射”，属既定译法，不宜单点更改）；Usher 综合症、色素性视网膜炎、V1–V4、终板血管器官、解偶联蛋白1 均与正文一致；CHANGELOG“综合征→综合症”已落实。⑤数字与中文间距不统一（“解偶联蛋白1” vs “血管加压素受体 2”），README 无规定，未改。⑥7473 行 trk 小写与 7400 行 Trk 不一致，属英文侧体例，受“只改 && 右侧”约束仅列入 conflicts。"}

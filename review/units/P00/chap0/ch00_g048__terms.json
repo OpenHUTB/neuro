@@ -1,0 +1,38 @@
+{"schema_version":"1.0","unit_id":"ch00_g048","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":4337,"line_end":4337,"original":"{尿蛋氨酸}","replacement":"{甲硫氨酸}",
+   "category":"术语翻译错误","severity":"major",
+   "rationale":"Met 为甲硫氨酸（methionine）的缩写，\"尿蛋氨酸\"不成词且与本单元 4349 行 Methionine-enkephalin 译作\"甲硫氨酸脑啡肽\"自相矛盾；同一单元内 Met 与 Methionine- 应统一为\"甲硫氨酸\"。",
+   "confidence":0.82,"basis":"单元内部一致性（4349 行）；chap16:716\"甲硫氨酸脑啡肽\"；氨基酸通行译名"},
+  {"id":"g002","line_start":4352,"line_end":4352,"original":"甲基-CpG结合蛋白","replacement":"甲基-CpG结合蛋白2",
+   "category":"术语不完整","severity":"minor",
+   "rationale":"英文条目为 methyl-CpG-binding protein-2，中文漏译序号 2，导致 MeCP2 与通用\"甲基-CpG结合蛋白\"（MeCP2 家族泛指）混淆；补足序号与 chap02:819\"甲基-CpG结合蛋白2\"一致。",
+   "confidence":0.8,"basis":"英文原文 protein-2；chap02:819"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"中脑移动区","en":"mesencephalic locomotor region","source":"glossary","line_start":4322},
+  {"kind":"abbrev","zh":"MLR","en":"mesencephalic locomotor region (MLR)","source":"glossary","line_start":4322},
+  {"kind":"concept","zh":"黑色素浓缩素","en":"melanin-concentrating hormone","source":"glossary","line_start":4295},
+  {"kind":"abbrev","zh":"MCH","en":"melanin-concentrating hormone (MCH)","source":"glossary","line_start":4295},
+  {"kind":"concept","zh":"黑素皮质素受体4","en":"melanocortin-4 receptors","source":"glossary","line_start":4298},
+  {"kind":"abbrev","zh":"MC4R","en":"melanocortin-4 receptors (MC4R)","source":"glossary","line_start":4298},
+  {"kind":"concept","zh":"信使核糖核酸","en":"messenger ribonucleic acid","source":"glossary","line_start":4334},
+  {"kind":"abbrev","zh":"mRNA","en":"messenger ribonucleic acid (mRNA)","source":"glossary","line_start":4334},
+  {"kind":"concept","zh":"代谢型谷氨酸受体","en":"metabotropic glutamate receptor","source":"glossary","line_start":4343},
+  {"kind":"abbrev","zh":"mGluR","en":"metabotropic glutamate receptor (mGluR)","source":"glossary","line_start":4343},
+  {"kind":"concept","zh":"甲硫氨酸","en":"methionine (Met)","source":"glossary","line_start":4337},
+  {"kind":"concept","zh":"甲基-CpG结合蛋白2","en":"methyl-CpG-binding protein-2","source":"glossary","line_start":4352},
+  {"kind":"concept","zh":"梅斯诺小体","en":"Meissner corpuscle","source":"glossary","line_start":4289},
+  {"kind":"concept","zh":"梅克尔细胞","en":"Merkel cell","source":"glossary","line_start":4316},
+  {"kind":"style","zh":"人名间隔号 $\\cdot$","en":"name separator","source":"inferred","line_start":4292}
+ ],
+ "conflicts":[
+  {"en":"methionine (Met)","variants":["尿蛋氨酸","甲硫氨酸"],"proposed_canonical":"甲硫氨酸","basis":"同单元 4349 行、chap16:716 均作\"甲硫氨酸\"；\"尿蛋氨酸\"非规范译名"},
+  {"en":"methyl-CpG-binding protein-2 (MeCP2)","variants":["甲基-CpG结合蛋白","甲基-CpG结合蛋白2","甲基-CpG结合蛋白-2"],"proposed_canonical":"甲基-CpG结合蛋白2","basis":"英文条目含 protein-2；chap02:819 用\"甲基-CpG结合蛋白2\"，chap58:784 用\"甲基-CpG结合蛋白-2\"，宜统一为无连字符形式"},
+  {"en":"medulla nuclei / medullary reticular formation","variants":["延髓网状结构"],"proposed_canonical":"medulla nuclei→延髓核团；medullary reticular formation→延髓网状结构","basis":"4278 行 medulla nuclei 与 4284 行 medullary reticular formation 共用同一中文，两个不同英文对应同一译名；4278 行在本次可改范围外，仅登记"},
+  {"en":"mesencephalic locomotor region (MLR)","variants":["中脑移动区","中脑运动区"],"proposed_canonical":"中脑移动区","basis":"chap33 全书一致使用\"中脑移动区\"（locomotion 统一译\"移动\"），术语表与正文一致，故不改，仅登记与领域通行译名\"中脑运动区\"的差异"},
+  {"en":"melanin-concentrating hormone (MCH)","variants":["黑色素浓缩素","黑色素浓集激素"],"proposed_canonical":"黑色素浓集激素","basis":"MCH 通行译名为\"黑色素浓集激素\"（hormone 应译激素）；但 chap44:234/252 均用\"黑色素浓缩素\"，需全书同步修改，故本单元暂不提 patch"},
+  {"en":"Meissner corpuscle","variants":["梅斯诺小体","迈斯纳小体"],"proposed_canonical":"梅斯诺小体","basis":"chap16/17/18/19 均用\"梅斯诺小体\"，全书已统一，不按通行译名\"迈斯纳小体\"改动"}
+ ],
+ "notes":"英文侧问题（本次只可改 && 右侧，未提 patch）：4295 行 melaninconcentrating 缺连字符，应为 melanin-concentrating；4289 行条目仅写 Meissner，应为 Meissner corpuscle（上方 4286–4287 注释已有 Meissnercorpuscle）；4334 行 messenger Ribonucleic Acid 大小写与其余条目（4349、4352 全小写）不一致；4352 行缩写 MECP2 规范写法为 MeCP2。另：4337 行 \\href 链接目标仍指向\"尿蛋氨酸\"百度百科页面，改中文显示名后链接文字与目标不符，需另行更新 URL。体例上 4322、4337、4349 等行 && 前后空格数不一（2/3 个），不影响排版，未改。"
+}

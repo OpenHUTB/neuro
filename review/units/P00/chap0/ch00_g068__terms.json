@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g068",
+  "agent": "terms",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 6184,
+      "line_end": 6184,
+      "original": "霍特加",
+      "replacement": "奥尔特加",
+      "category": "term-translation",
+      "severity": "minor",
+      "rationale": "Rio Hortega 指西班牙神经组织学家 Pío del Río Hortega；西班牙语词首 h 不发音，Hortega 通行音译为“奥尔特加”，“霍特加”系按英语读音误译。语法 agent 已就同行“瑞鸥→里奥”出 patch，本条只改“霍特加”，两处子串互不重叠，合并后得“里奥·奥尔特加”。",
+      "confidence": 0.8,
+      "basis": "Hortega 源自西班牙语 Ortega（h 不发音）；中文文献通称“皮奥·德尔·里奥·奥尔特加”；正文 chap07.tex:1041 同一人名同误，需全书同步。"
+    }
+  ],
+  "inventory": [
+    {"kind": "abbrev", "zh": "奖励预测误差（RPE）", "en": "reward prediction error (RPE)", "source": "glossary", "line_start": 6106},
+    {"kind": "concept", "zh": "雷克塞德板层", "en": "Rexed’s laminae", "source": "glossary", "line_start": 6109},
+    {"kind": "abbrev", "zh": "产生节律的伸肌（eR）", "en": "Rhythm-generating extensor (eR)", "source": "glossary", "line_start": 6118},
+    {"kind": "abbrev", "zh": "产生节律的屈肌（fR）", "en": "Rhythm-generating flexor (fR)", "source": "glossary", "line_start": 6121},
+    {"kind": "abbrev", "zh": "核糖核酸干扰（RNAi）", "en": "Ribonucleic Acid interference (RNAi)", "source": "glossary", "line_start": 6127},
+    {"kind": "abbrev", "zh": "核糖体核糖核酸（rRNA）", "en": "Ribosomal RNA (rRNA)", "source": "glossary", "line_start": 6133},
+    {"kind": "concept", "zh": "理查德·西蒙", "en": "Richard Semon", "source": "glossary", "line_start": 6154},
+    {"kind": "abbrev", "zh": "右中枢模式发生器（rF）", "en": "right CPG (rF)", "source": "glossary", "line_start": 6160},
+    {"kind": "concept", "zh": "右屈肌（rF）", "en": "right flexor (rF)", "source": "glossary", "line_start": 6163},
+    {"kind": "abbrev", "zh": "右屈肌运动神经元（rFmn）", "en": "right flexor motor neurons (rFmn)", "source": "glossary", "line_start": 6166},
+    {"kind": "concept", "zh": "脊柱强直综合症", "en": "Rigid spine syndrome", "source": "glossary", "line_start": 6178},
+    {"kind": "concept", "zh": "林纳试验", "en": "Rinné test", "source": "glossary", "line_start": 6181},
+    {"kind": "concept", "zh": "里奥·奥尔特加", "en": "Rio Hortega", "source": "glossary", "line_start": 6184},
+    {"kind": "concept", "zh": "丽塔·列维-蒙塔尔奇尼", "en": "Rita Levi-Montalcini", "source": "glossary", "line_start": 6190},
+    {"kind": "style", "zh": "英文词条大小写体例不统一（Title Case 与句首大写混用）", "en": "Ribonucleic Acid / Ribonucleic Acid interference / Rhythm-generating extensor / right CPG", "source": "glossary", "line_start": 6124}
+  ],
+  "conflicts": [
+    {
+      "en": "Pío del Río Hortega",
+      "variants": ["瑞鸥·霍特加", "里奥·奥尔特加"],
+      "proposed_canonical": "里奥·奥尔特加（全名：皮奥·德尔·里奥·奥尔特加）",
+      "basis": "西班牙语 Río 通行音译“里奥”；Hortega 词首 h 不发音，通行译“奥尔特加”；本表 6184 行与正文 chap07.tex:1041 同误，属需全书统一的人名译名。"
+    },
+    {
+      "en": "rF",
+      "variants": ["right CPG (rF)", "right flexor (rF)"],
+      "proposed_canonical": "右中枢模式发生器（建议缩写 rCPG）／右屈肌（rF）",
+      "basis": "本表 6160、6163 行把同一缩写 rF 赋给两个不同概念；对照 3876 行 left CPG (lF) 与 3879 行 left flexor motor neurons (lFmn)，右侧条目未作区分，属英文词条层面的缩写冲突，中文译名本身可区分。"
+    },
+    {
+      "en": "Dejerine-Roussy syndrome",
+      "variants": ["丘脑综合征", "德热里纳-鲁西综合症"],
+      "proposed_canonical": "丘脑综合症（德热里纳-鲁西综合症）",
+      "basis": "CHANGELOG 最新决策为“综合征→综合症”；本表 1722 行同一行内“综合征/综合症”两种写法并存（该行在本单元 6101–6190 之外，未直接修改），6178 行及 chap57.tex:754 已作“综合症”。"
+    }
+  ],
+  "notes": "本段为术语表 R 字母段（6101–6190 行），英文原文取自 && 左侧，未查 PDF。未提 patch 的疑点：①6106 行“奖励预测误差”与 chap06/chap38/chap40/chap43 正文完全一致，“奖赏”仅用于一般性 reward（如 chap38.tex:580），不构成同术语冲突；②6154 行 Richard Semon 系德国学者，按德语读音近“塞蒙/泽蒙”，但本表与 chap54.tex:25 正文均作“西蒙”，改动需全书同步且书内无决策依据，暂不改；③6136–6157 行人名均与正文一致（巴格诺尔见 chap58.tex:714，伊夫里见 chap37.tex:586）；④6109 雷克塞德板层、6118/6121 产生节律的伸肌/屈肌、6133 核糖体核糖核酸、6181 林纳试验、6178 脊柱强直综合症、6187 波纹肌病、6190 列维-蒙塔尔奇尼均与正文一致；⑤6124/6127/6118/6160 等英文词条 Title Case 与句首大写混用，属左侧英文体例，超出中文可改范围；⑥6169/6175 右侧缩写仅 RFL/RHL 一项，而 3882/3888 左侧给出 lFL,LFL / lHL,LHL 两项，为原书体例不对称；⑦语法 agent 已出 6181 行 Rinné→Rinne、6184 行 瑞鸥→里奥 两条 patch，本单元仅补 6184 行“霍特加→奥尔特加”，避免重复；⑧采纳 g001 后，正文 chap07.tex:1041“瑞鸥·霍特加”须同步修正，超出本单元行范围。"
+}

@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g065",
+  "agent": "terms",
+  "status": "ok",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 5834,
+      "line_end": 5834,
+      "original": "强直刺激后增强",
+      "replacement": "强直后增强",
+      "category": "consistency",
+      "severity": "minor",
+      "rationale": "Posttetanic potentiation 在正文 chap15 中一律译作“强直后增强”（且以定义句形式给出：“强直刺激后持续增加称为强直后增强”），术语表此条写作“强直刺激后增强”，属同一概念两种译名，按全书统一原则改为正文用法。",
+      "confidence": 0.85,
+      "basis": "chap15.tex 第 553、1018、1019、1045 行均作“强直后增强”；style_rules 要求同一概念全书统一"
+    },
+    {
+      "id": "g002",
+      "line_start": 5856,
+      "line_end": 5856,
+      "original": "胰腺特异转录因子1Α",
+      "replacement": "胰腺特异转录因子1A",
+      "category": "symbol",
+      "severity": "minor",
+      "rationale": "英文条目为 Ptf1a，末尾是拉丁字母 A；本行中文“1Α”中的 Α 是希腊大写 Alpha（U+0391），并未使用拉丁字母 A，属于键入/编码错误，使中文术语的符号与英文基因名不对应，应改为拉丁 “1A”。",
+      "confidence": 0.85,
+      "basis": "字符编码核查：chap0 中仅本行出现 U+0391（chap46 另有同源错误，超出本单元范围）；Ptf1a 为拉丁字母基因符号"
+    }
+  ],
+  "inventory": [
+    {
+      "kind": "concept",
+      "zh": "强直刺激后增强（建议统一为“强直后增强”）",
+      "en": "Posttetanic potentiation",
+      "source": "glossary",
+      "line_start": 5834
+    },
+    {
+      "kind": "abbrev",
+      "zh": "初级听觉皮层",
+      "en": "primary auditory cortex (A1)",
+      "source": "glossary",
+      "line_start": 5837
+    },
+    {
+      "kind": "concept",
+      "zh": "前阿黑皮素",
+      "en": "pro-opiomelanocortin (POMC)",
+      "source": "glossary",
+      "line_start": 5843
+    },
+    {
+      "kind": "symbol",
+      "zh": "皮西门子",
+      "en": "pS (picosiemens)",
+      "source": "glossary",
+      "line_start": 5846
+    },
+    {
+      "kind": "concept",
+      "zh": "心理测量函数",
+      "en": "psychometric function",
+      "source": "glossary",
+      "line_start": 5850
+    },
+    {
+      "kind": "symbol",
+      "zh": "胰腺特异转录因子1Α",
+      "en": "Ptf1a",
+      "source": "glossary",
+      "line_start": 5856
+    },
+    {
+      "kind": "abbrev",
+      "zh": "每秒脉冲数",
+      "en": "pulses per second (pps)",
+      "source": "glossary",
+      "line_start": 5859
+    },
+    {
+      "kind": "concept",
+      "zh": "丘脑枕／枕核",
+      "en": "pulvinar / pulvinar nucleus (PL)",
+      "source": "glossary",
+      "line_start": 5862
+    },
+    {
+      "kind": "concept",
+      "zh": "瞳孔光反射",
+      "en": "pupillary light reflexes",
+      "source": "glossary",
+      "line_start": 5868
+    },
+    {
+      "kind": "concept",
+      "zh": "浦肯野细胞",
+      "en": "Purkinje cell (PC)",
+      "source": "glossary",
+      "line_start": 5874
+    },
+    {
+      "kind": "concept",
+      "zh": "壳核",
+      "en": "putamen (Put, PUT)",
+      "source": "glossary",
+      "line_start": 5880
+    },
+    {
+      "kind": "concept",
+      "zh": "幽门扩张器",
+      "en": "pyloric dilator (PD)",
+      "source": "glossary",
+      "line_start": 5886
+    },
+    {
+      "kind": "concept",
+      "zh": "锥体细胞／锥体神经元",
+      "en": "pyramidal cell / pyramidal neurons",
+      "source": "glossary",
+      "line_start": 5889
+    },
+    {
+      "kind": "abbrev",
+      "zh": "定量磁共振成像",
+      "en": "quantitative magnetic resonance imaging (qMRI)",
+      "source": "glossary",
+      "line_start": 5910
+    },
+    {
+      "kind": "style",
+      "zh": "每条目一行，格式为“英文（缩写） && 中文 \\\\”，条目间以 \\midrule 分隔，按首字母排序",
+      "en": "glossary entry layout",
+      "source": "glossary",
+      "line_start": 5828
+    }
+  ],
+  "conflicts": [
+    {
+      "en": "posttetanic potentiation (PTP)",
+      "variants": [
+        "强直刺激后增强",
+        "强直后增强"
+      ],
+      "proposed_canonical": "强直后增强",
+      "basis": "chap15 正文四处均用“强直后增强”，且该译为通行术语；术语表 5834 行为唯一异体，本单元已出 patch 统一"
+    },
+    {
+      "en": "pulvinar / pulvinar nucleus",
+      "variants": [
+        "丘脑枕",
+        "枕核"
+      ],
+      "proposed_canonical": "枕核",
+      "basis": "全书正文 chap04、chap20、chap21、chap47 多处均用“枕核”，术语表 5865 行同；仅术语表 5862 行及 chap21 单处用“丘脑枕”，二者指同一丘脑核团，宜统一为占多数的“枕核”"
+    },
+    {
+      "en": "magnetic resonance imaging",
+      "variants": [
+        "磁共振成像",
+        "核磁共振成像"
+      ],
+      "proposed_canonical": "磁共振成像",
+      "basis": "本单元 qMRI（5910）作“定量磁共振成像”，而术语表 fMRI（2550）作“功能性核磁共振成像”；MRI 标准中文名为“磁共振成像”，“核磁共振”为旧称，全书宜统一（2550 行超出本单元范围）"
+    },
+    {
+      "en": "pruritogen",
+      "variants": [
+        "致痒素",
+        "致痒剂"
+      ],
+      "proposed_canonical": "致痒素",
+      "basis": "术语表 5831 行与 chap17 表格均用“致痒素”，chap20 正文用“致痒剂”，同一概念两种写法（chap20 超出本单元范围）"
+    }
+  ],
+  "notes": "1) 英文栏拼写不一致（pro-opiomelanocortin 5843 vs proopiomelanocortin 5763；Piriform 5467 vs pyriform 5904）按本任务规则不改英文侧，建议合稿时统一。2) chap46 两处“胰腺特异转录因子1Α”含与 5856 行相同的希腊字母 Α 错误，需同步改为拉丁 A（超出本单元范围）。3) POMC 译名“前阿黑皮素”与通行译名“阿黑皮素原”不同，因全书两处（5763、5843）一致且改动需跨单元协同，本单元未改，建议作者确认。4) “Pulvinar”与“pulvinar nucleus”分列两条但对应同一结构，已在 conflicts 中提出统一建议，未在本单元出 patch 以免与正文多处用法脱节。"
+}

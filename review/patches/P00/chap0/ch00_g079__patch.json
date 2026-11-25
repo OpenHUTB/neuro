@@ -1,0 +1,29 @@
+{
+ "unit_id": "ch00_g079",
+ "applied": [
+  {
+   "unit_id": "ch00_g079",
+   "line_start": 7129,
+   "original": "四甲胺",
+   "replacement": "四甲基铵",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "tetramethylammonium（TMA）是季铵阳离子 (CH3)4N+，中文规范名为“四甲基铵”；“四甲胺”漏掉“基”字，且“胺/铵”混用（胺指中性胺类化合物，铵指季铵盐或季铵离子），化学命名有误。",
+   "basis": "化学命名法：tetramethylammonium → 四甲基铵；同章正文 chap12.tex:336 亦作“四甲胺”，属全书统一问题，需术语 agent 跨章处理",
+   "confidence": 0.82,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch00_g079",
+   "line_start": 7165,
+   "original": "温度性伤害感受器",
+   "replacement": "温度性伤害性感受器",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "nociceptor 全书规范译名为“伤害性感受器”（见 5588 多觉型伤害性感受器、6569 寂静性伤害性感受器），本行“伤害感受器”缺“性”，应统一。",
+   "basis": "术语表内部用法 5588/6569 均作“伤害性感受器”。",
+   "confidence": 0.72,
+   "agent": "terms"
+  }
+ ]
+}

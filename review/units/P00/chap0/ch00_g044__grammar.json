@@ -1,0 +1,11 @@
+{"schema_version":"1.0","unit_id":"ch00_g044","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":3927,"line_end":3927,"original":"光照周期","replacement":"光照期",
+   "category":"术语翻译错误","severity":"minor",
+   "rationale":"light period (LP) 指光—暗周期中的光照时相，通行译名为“光照期”；“光照周期”对应 light cycle（光暗周期）或 photoperiod（光周期），多出“周期”之义，与 LP 原义不符。仅作局部修正，全书是否统一由术语 agent 裁定。",
+   "confidence":0.6,
+   "basis":"英文原文 light period (LP)（PDF 第 87 页图注：exposed to a 6-hour light period (LP) to reset the rhythm）；昼夜节律文献中 light period/dark period 通译“光照期/暗期”，light cycle 才译“光暗周期”。"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"①第 2 章第 536 行把 light period 也译作“光照周期”（6小时的光照周期），故本处术语表的改动若采纳需全书同步，建议术语 agent 统一裁定。②第 3946 行英文缩写“LPR4”系字母倒置，同表第 4008 行同一蛋白作 LRP4，通行基因/蛋白符号亦为 LRP4（LDL receptor-related protein 4）；但英文 PDF 第 1480 页亦印作 LPR4，疑为源书错误，故未改，仅记录。③第 4002 行英文“Louis Ptácˇek”的附加符号（ˇ）位置异常，规范写法应为 Ptáček，疑为排版字符问题，未改。④英文词条大小写不统一（Ligand gating、Ligand-gated channel、Long-term facilitation、Long-term memory 首字母大写，其余小写），属原文体例，未动。⑤第 3930 行 likely gene disrupting 译“可能的基因破坏”，与正文第 2 章、第 62 章“可能的基因破坏（突变）”用法一致，不改。⑥第 3975 行 longitudinal study 译“追踪研究”，为发展心理学通行译法，与第 61、49 章“纵向研究”用语不同，属术语统一问题，不在此处改。⑦第 3941、3954、3973 行为 % 注释，按要求未改动。另：本段其余词条（lidocaine、Lissauer’s tract、local field potential、locus ceruleus、log-likelihood ratio、LTP/LTD 等）未见 8 类错误。"}

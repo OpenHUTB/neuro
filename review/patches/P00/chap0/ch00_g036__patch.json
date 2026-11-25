@@ -1,0 +1,29 @@
+{
+ "unit_id": "ch00_g036",
+ "applied": [
+  {
+   "unit_id": "ch00_g036",
+   "line_start": 3210,
+   "original": "llya Repin",
+   "replacement": "Ilya Repin",
+   "category": "错别字",
+   "severity": "minor",
+   "rationale": "英文词条中画家 Ilya Repin（伊利亚·列宾）的首字母误作小写 l，与小写 l 形近混淆，属英文拼写/形近字错误。",
+   "basis": "Ilya Repin 的标准英文拼写；对应中文词条为伊利亚·列宾",
+   "confidence": 0.95,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch00_g036",
+   "line_start": 3248,
+   "original": "诱导性多功能干细胞",
+   "replacement": "诱导性多能干细胞",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "pluripotent 指“多能性”（可分化出三个胚层的多种细胞类型），干细胞分类中与 multipotent（多潜能/多功能）分属不同层级；译作“多功能”把 pluripotent 误作 multipotent，改变了词条所指。本表第 3239 行同一概念 induced pluripotent stem 已译“多能性”，此处与之不符。",
+   "basis": "pluripotent 与 multipotent 的通行中文译名区分；第 3239 行 induced pluripotent stem 译“诱导的多能性干细胞”",
+   "confidence": 0.85,
+   "agent": "grammar"
+  }
+ ]
+}

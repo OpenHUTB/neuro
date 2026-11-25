@@ -1,0 +1,41 @@
+{"schema_version":"1.0","unit_id":"ch00_g082","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":7420,"line_end":7420,"original":"真负","replacement":"真阴性",
+   "category":"术语错误","severity":"major","rationale":"true negative 的规范译名为“真阴性”；“真负”为截断式误译，且与同表 7427 行 true-positive rate“真阳性率”不对称。",
+   "confidence":0.95,"basis":"统计学/机器学习通行译名（true negative=真阴性）；本表 7427 行 true-positive rate=真阳性率。"},
+  {"id":"g002","line_start":7424,"line_end":7424,"original":"真正","replacement":"真阳性",
+   "category":"术语错误","severity":"major","rationale":"true positive 应译“真阳性”；“真正”在汉语中意为 genuine，属误译，且与 TPR“真阳性率”不统一。",
+   "confidence":0.95,"basis":"统计学/机器学习通行译名（true positive=真阳性）；本表 7427 行 true-positive rate=真阳性率。"},
+  {"id":"g003","line_start":7461,"line_end":7461,"original":"拉扯力","replacement":"单收缩力",
+   "category":"术语错误","severity":"major","rationale":"twitch 在肌肉生理学中指单次刺激诱发的“单收缩”，twitch force 应译“单收缩力”；“拉扯力”是按字面（牵引力）的误译。",
+   "confidence":0.8,"basis":"肌肉生理学通行译名：twitch=单收缩，twitch force=单收缩力。注意 chap31.tex 两处亦作“拉扯力”，需跨单元统一。"},
+  {"id":"g004","line_start":7467,"line_end":7467,"original":"代谢5型谷氨酸受体","replacement":"代谢型谷氨酸受体5",
+   "category":"术语统一","severity":"major","rationale":"英文为 type 5 metabotropic glutamate receptor，中文应按“代谢型谷氨酸受体+编号”构词；现译“代谢5型”把“型”错置于“代谢”之后，且与同表 4343 行 mGluR“代谢型谷氨酸受体”不一致。",
+   "confidence":0.78,"basis":"本表 4343 行 metabotropic glutamate receptor (mGluR)=代谢型谷氨酸受体；药理学通行译名 mGluR5=代谢型谷氨酸受体5。chap62.tex 两处亦作“代谢5型”，需全书统一。"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"斜方体","en":"trapezoid body","source":"glossary","line_start":7381},
+  {"kind":"concept","zh":"三叉神经运动核","en":"trigeminal motor nucleus","source":"glossary","line_start":7388},
+  {"kind":"concept","zh":"三核苷酸重复疾病","en":"triplet repeat diseases","source":"glossary","line_start":7397},
+  {"kind":"abbrev","zh":"酪氨酸激酶(Trk)","en":"tyrosine kinase (Trk)","source":"glossary","line_start":7400},
+  {"kind":"concept","zh":"三突触通路","en":"trisynaptic pathway","source":"glossary","line_start":7407},
+  {"kind":"abbrev","zh":"真负(TN)","en":"true negative (TN)","source":"glossary","line_start":7420},
+  {"kind":"abbrev","zh":"真正(TP)","en":"true positive (TP)","source":"glossary","line_start":7424},
+  {"kind":"abbrev","zh":"真阳性率(TPR)","en":"true-positive rate (TPR)","source":"glossary","line_start":7427},
+  {"kind":"concept","zh":"簇状细胞","en":"Tufted cell","source":"glossary","line_start":7442},
+  {"kind":"concept","zh":"调谐曲线","en":"tuning curve","source":"glossary","line_start":7449},
+  {"kind":"abbrev","zh":"弱内向整流相关的钾离子通道 1 (TREK-1)","en":"TWIK—Related K+ Channel 1 (TREK-1)","source":"glossary","line_start":7458},
+  {"kind":"concept","zh":"拉扯力","en":"twitch force","source":"glossary","line_start":7461},
+  {"kind":"abbrev","zh":"双孔~K+通道(K2P)","en":"Two-pore-domain potassium channel (K2P)","source":"glossary","line_start":7464},
+  {"kind":"abbrev","zh":"代谢5型谷氨酸受体(mGluR5)","en":"type 5 metabotropic glutamate receptor (mGluR5)","source":"glossary","line_start":7467},
+  {"kind":"style","zh":"体例：英文词条在 && 左侧、中文在右；长英文词条用 \\makecell[l]{} 折行；部分中文配百度百科链接；连字符姓氏保留“-”","en":"glossary row format","source":"glossary","line_start":7381}
+ ],
+ "conflicts":[
+  {"en":"true negative (TN)","variants":["真负","真阴性"],"proposed_canonical":"真阴性","basis":"统计学术语；须与同表 true-positive rate“真阳性率”配套，本行“真负”缺“性”。"},
+  {"en":"true positive (TP)","variants":["真正","真阳性"],"proposed_canonical":"真阳性","basis":"统计学术语；“真正”义为 genuine，属误译，与 TPR 词条不一致。"},
+  {"en":"type 5 metabotropic glutamate receptor (mGluR5)","variants":["代谢5型谷氨酸受体","代谢型谷氨酸受体5"],"proposed_canonical":"代谢型谷氨酸受体5","basis":"本表 4343 行 mGluR=代谢型谷氨酸受体；mGluR5 通行译名为“代谢型谷氨酸受体5”；chap62.tex 两处待同步。"},
+  {"en":"twitch force","variants":["拉扯力","单收缩力"],"proposed_canonical":"单收缩力","basis":"twitch=单收缩（肌肉生理学通行译名）；chap31.tex 两处“拉扯力”待同步。"},
+  {"en":"trisynaptic pathway","variants":["三突触通路","三突触回路"],"proposed_canonical":"三突触通路","basis":"英文 pathway=通路；本表及 chap27、chap54 正文均作“三突触通路”（多数），chap05、chap30 作“三突触回路”，建议全书统一为“三突触通路”；本单元不改。"},
+  {"en":"Turk-Browne","variants":["图尔克$\\cdot$布朗","图尔克-布朗"],"proposed_canonical":"图尔克-布朗","basis":"连字符姓氏应保留“-”：本表 231 加西亚-塞拉、982 坎农-巴德、3891 列维-蒙塔尔奇尼、4614 拉米雷斯-埃斯帕扎、6244 哈里斯-瓦里克均如此。本行改动须删除 $\\cdot$ 命令，受“保留 LaTeX 命令”约束未出 patch。"}
+ ],
+ "notes":"本段为术语表 T 字母段（7379–7470 行），英文原文取自 && 左侧，未查 PDF。①真负/真正为截断、误译，已分别改为真阴性/真阳性；两行上方的 % 注释把 TP/TN 解释为“判断为真的正确率/判断为假的正确率”（实为准确率概念），因属注释行不可改动，提请语法/内容 agent 复核。②拉扯力→单收缩力：chap31.tex 两处同误（平均拉扯力、各个运动单位的拉扯力），需跨单元统一。③代谢5型谷氨酸受体→代谢型谷氨酸受体5：chap62.tex 两处同误，需全书统一。④三突触：本表与 chap27/chap54 用“通路”，chap05/chap30 用“回路”，建议统一为“三突触通路”，本单元不改。⑤图尔克$\\cdot$布朗与连字符姓氏体例不符，但改动需删除 $\\cdot$，受 LaTeX 约束未出 patch，已列入 conflicts。⑥核查未改：ACPD“反-”与 chap13 正文一致；双孔~\\ce{K+}通道与 chap08 正文一致（~ 为非断行空格）；TSC=结节性硬化症与 chap58/62 一致；斜方体/斜方体核、滑车神经核、结节乳头核、簇状细胞、调谐曲线等均为标准译名。"}

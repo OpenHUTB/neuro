@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g066",
+  "agent": "grammar",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 5970,
+      "line_end": 5970,
+      "original": "矫正突触",
+      "replacement": "整流突触",
+      "category": "术语翻译错误",
+      "severity": "minor",
+      "rationale": "rectifying 在电生理中意为“整流”，rectifying synapse 指只允许电流单向通过的突触（本章语境为具有电压门控、仅单向传导去极化电流的间隙连接），通行译名为“整流突触”；“矫正突触”把 rectify 按日常义“矫正”直译，与生理学含义不符。",
+      "confidence": 0.85,
+      "basis": "本书第 2583、3678、7458 行 rectifier 均译“整流”；chap11.tex 第 209 行同一术语亦作“矫正突触”（正文层面需术语 agent 全书统一）"
+    },
+    {
+      "id": "g002",
+      "line_start": 5926,
+      "line_end": 5926,
+      "original": "连通分支",
+      "replacement": "交通支",
+      "category": "术语翻译错误",
+      "severity": "minor",
+      "rationale": "Ramus communicantes 即解剖学名词 rami communicantes（交通支），指连接脊髓神经与交感干（或两条神经）的交通支；“连通分支”是图论术语 connected component 的译法，与神经解剖对象不符。行上注释“用于连接另外两个神经的神经”正说明所指为神经交通支。",
+      "confidence": 0.8,
+      "basis": "解剖学通行译名“交通支”（灰交通支、白交通支）；第 5924 行注释"
+    },
+    {
+      "id": "g003",
+      "line_start": 5939,
+      "line_end": 5939,
+      "original": "不定中缝核",
+      "replacement": "中缝隐核",
+      "category": "术语翻译错误",
+      "severity": "minor",
+      "rationale": "obscurus 意为“隐、暗”，nucleus raphe obscurus 的解剖学通行译名为“中缝隐核”；“不定”对应 indistinct/indeterminate，系误译。且本表第 1882 行 dorsal raphe 译“中缝背核”，正文 chap20 第 604 行 nucleus raphe magnus 译“中缝大核”，修饰语均置于“中缝”之后。",
+      "confidence": 0.8,
+      "basis": "Terminologia Anatomica 中文名“中缝隐核”；本表第 1882 行“中缝背核”；chap20.tex 第 604 行“中缝大核”"
+    },
+    {
+      "id": "g004",
+      "line_start": 5943,
+      "line_end": 5943,
+      "original": "苍白中缝核",
+      "replacement": "中缝苍白核",
+      "category": "语序不当",
+      "severity": "minor",
+      "rationale": "nucleus raphe pallidus 的通行译名为“中缝苍白核”，“中缝”为核团家族前缀、“苍白”为修饰语；“苍白中缝核”语序与本表第 1882 行“中缝背核”及正文“中缝大核”的体例不一致。",
+      "confidence": 0.75,
+      "basis": "本表第 1882 行“中缝背核”；chap20.tex 第 604、613 行“中缝大核”"
+    },
+    {
+      "id": "g005",
+      "line_start": 5955,
+      "line_end": 5955,
+      "original": "受体相连突触蛋白",
+      "replacement": "受体相关突触蛋白",
+      "category": "术语翻译错误",
+      "severity": "minor",
+      "rationale": "rapsyn 全称 receptor-associated protein of the synapse，-associated 通行译“相关”，标准中文名为“受体相关突触蛋白”；“相连”对应 connected，与词源含义不符。",
+      "confidence": 0.7,
+      "basis": "本书第 4008 行 receptor-related protein 译“受体相关蛋白”；rapsyn 全称 receptor-associated protein of the synapse"
+    }
+  ],
+  "inventory": [],
+  "conflicts": [],
+  "notes": "本段其余词条未见错别字、成分残缺、搭配不当、句式杂糅、指代不明或标点误用。未提 patch 的疑点记录：①第 5976 行 reaction time 译“响应时间”，心理学通行译名为“反应时”，但正文 chap06、chap25、chap34、chap56 等多处均用“响应时间”，改动词条会造成表与正文不一致，全书统一由术语 agent 裁定；②第 5982 行 recalibrated feedback intention-trained Kalman filter 的缩写“(RF)”与第 5919 行 radiofrequency (RF)、第 5991 行 Receptive Field (RF) 重复，该滤波器通行缩写为 ReFIT-KF，疑为原书如此，改英文缩写需核对原书，未改；③第 5926 行英文 Ramus communicantes 按拉丁语单数应为 Ramus communicans，属英文词条问题，未改动；④第 5988 行 receptive element 译“受体元件”、第 5997 行 receptor potential 译“受体电位”与正文 chap03 第 627 行及 TRP 系列词条一致，未改；⑤第 4862 行 nucleus raphe magnus 译“大中缝核”同属中缝核词序问题，但不在本单元行范围内，仅记录。"
+}

@@ -1,14 +1,15 @@
 {
- "timestamp": "2026-11-24T21:01:38",
+ "timestamp": "2026-11-25T10:39:56",
  "part": "P00",
  "dry_run": false,
- "batch": "p00a",
+ "batch": "p00b",
  "stats": {
-  "patches_proposed": 25,
-  "units_applied": 5,
-  "patches_applied": 21,
-  "conflicts": 2,
-  "missing_result": 165
+  "skipped_already_applied": 5,
+  "patches_proposed": 521,
+  "units_applied": 70,
+  "patches_applied": 270,
+  "conflicts": 7,
+  "bad_json": 1
  },
- "inventory_items": 74
+ "inventory_items": 1221
 }

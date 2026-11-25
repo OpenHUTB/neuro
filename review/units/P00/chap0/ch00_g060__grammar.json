@@ -1,0 +1,21 @@
+{"schema_version":"1.0","unit_id":"ch00_g060","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":5383,"line_end":5383,"original":"苯环利定, 天使尘","replacement":"苯环利定、天使尘",
+   "category":"标点误用","severity":"minor",
+   "rationale":"中文词条内并列两个名称却使用了半角逗号加半角空格，属中英文标点混用；两个并列的中文名称之间应使用顿号。",
+   "confidence":0.88,
+   "basis":"style_rules.md 一.7（标点误用：中英文标点混用、逗号与顿号误用）"},
+  {"id":"g002","line_start":5374,"line_end":5374,"original":"颞骨岩","replacement":"颞骨岩部",
+   "category":"术语翻译错误","severity":"minor",
+   "rationale":"petrous temporal bone 指颞骨的岩部（petrous part of temporal bone），解剖学规范中文名为“颞骨岩部”；现译漏“部”字，名称不完整。",
+   "confidence":0.85,
+   "basis":"第 27 章正文第 20 行作“骨迷路是颞骨岩部内的中空结构”；同表第 5371 行 petrosal ganglion 译“岩神经节”可对照"},
+  {"id":"g003","line_start":5392,"line_end":5392,"original":"苯丙酮尿（苯丙酮尿症）","replacement":"苯丙酮尿症",
+   "category":"术语翻译错误","severity":"minor",
+   "rationale":"phenylketonuria 的通行中文病名为“苯丙酮尿症”；现写法把缺“症”字的不成词简写放在括号外、完整病名放在括号内，语义重复且体例颠倒，应径作“苯丙酮尿症”。",
+   "confidence":0.75,
+   "basis":"第 2 章正文第 745、748、754–761 行均以“苯丙酮尿症”指该病"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"本段为术语表词条（中英对照），逐条核对后其余未见 8 类错误。核对过但按全书一致性未改的条目：①第 5419、5422 行“磷酸肌醇3-激酶”与第 14、46、53 章正文写法一致，是否改为“磷脂酰肌醇3-激酶”属全书术语统一范畴，留术语 agent 处理；②第 5380 行“相位性多巴胺”与第 38 章正文一致，未改；③第 5407 行 PTEN 译“蛋白酪氨酸磷酸酶基因”虽非字面直译，但与第 5570 行 PINK1 条目（“蛋白酪氨酸磷酸酶基因诱导假定激酶1”）及中文文献通行别名一致，建议术语 agent 复核而不在本单元改动；④第 5458 行“寒毛直立”、第 5401 行“菲尼斯·盖奇”、第 5398 行“菲利普·巴德”、第 5377 行“佩塞特妇女”、第 5383 行“苯环利定”均与正文（第 41、42、30、13、43 章）用词一致；⑤第 5422 行英文词条 “phosphoinositide3-kinase” 缺空格，属英文原生排版层面的问题，按惯例不改英文侧，仅记录。"}

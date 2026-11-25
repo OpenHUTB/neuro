@@ -1,0 +1,39 @@
+{"schema_version":"1.0","unit_id":"ch00_g022","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":1938,"line_end":1938,"original":"黑腹果蝇","replacement":"连合管",
+   "category":"terminology-error","severity":"critical","rationale":"ductus reuniens 是内耳蜗管与球囊之间的连合管，与上一条 Drosophila melanogaster（黑腹果蝇）无关，此处系串行复制导致的完全错误译文。","confidence":0.96,"basis":"解剖学通行译名（连合管）；同单元 1935 行已译 黑腹果蝇，属重复串行"},
+  {"id":"g002","line_start":1948,"line_end":1948,"original":"动力肌动蛋白","replacement":"动力蛋白激活蛋白",
+   "category":"terminology-error","severity":"major","rationale":"dynactin 是 dynein 的激活复合物，通行译名为“动力蛋白激活蛋白”；“动力肌动蛋白”会被误读为 actin 类蛋白，与 dynein（动力蛋白，1957 行）也不成体系。","confidence":0.72,"basis":"术语表内部 dynein=动力蛋白 的构词关系；细胞生物学通行译名"},
+  {"id":"g003","line_start":1951,"line_end":1951,"original":"动力肌动蛋白亚单位1","replacement":"动力蛋白激活蛋白亚基1",
+   "category":"terminology-consistency","severity":"major","rationale":"与 g002 保持一致（dynactin→动力蛋白激活蛋白）；同时 subunit 在本表统一作“亚基”（1024 行 催化亚基、4736 行 神经纤丝轻链亚基、6030 行 调节亚基），此处“亚单位”为孤例。","confidence":0.72,"basis":"本文件 1024/4736/6030 行 subunit 均译“亚基”，全表仅此一处“亚单位”"},
+  {"id":"g004","line_start":1975,"line_end":1975,"original":"杜氏营养不良症","replacement":"杜氏肌营养不良症",
+   "category":"terminology-consistency","severity":"major","rationale":"Duchenne 指 Duchenne muscular dystrophy，中文规范名为“杜氏肌营养不良症”，现译漏“肌”字，与 767 行 Becker muscular dystrophy=贝克肌营养不良 的体例不一致。","confidence":0.75,"basis":"本文件 767 行 Becker muscular dystrophy 译法；通行病名"},
+  {"id":"g005","line_start":1987,"line_end":1987,"original":"平面回波成像","replacement":"回波平面成像",
+   "category":"terminology-consistency","severity":"minor","rationale":"EPI（echo planar imaging）的通行中文名为“回波平面成像”，语序与英文 echo-planar 对应；“平面回波成像”属词序倒置的异译。","confidence":0.6,"basis":"影像学通行译名；EPI 中文文献通用写法"},
+  {"id":"g006","line_start":1990,"line_end":1990,"original":"电紧张传输","replacement":"电紧张传递",
+   "category":"terminology-consistency","severity":"minor","rationale":"electrotonic transmission 在神经生理学中通译“电紧张传递/电紧张传导”，“传输”多用于信号与数据领域；本表 2070 行已用“电紧张电位”，宜与神经生理学语域统一。","confidence":0.58,"basis":"神经生理学通行译名；本文件 2070 行 electrotonic potential=电紧张电位"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"连合管","en":"ductus reuniens","source":"glossary","line_start":1938},
+  {"kind":"concept","zh":"动力蛋白激活蛋白","en":"dynactin","source":"glossary","line_start":1948},
+  {"kind":"concept","zh":"动力蛋白激活蛋白亚基1","en":"Dynactin subunit 1","source":"glossary","line_start":1951},
+  {"kind":"concept","zh":"杜氏肌营养不良症","en":"Duchenne (muscular dystrophy)","source":"glossary","line_start":1975},
+  {"kind":"abbrev","zh":"回波平面成像","en":"echo planar imaging (EPI)","source":"glossary","line_start":1987},
+  {"kind":"concept","zh":"电紧张传递","en":"electrotonic transmission","source":"glossary","line_start":1990},
+  {"kind":"concept","zh":"德拉韦综合症","en":"Dravet syndrome","source":"glossary","line_start":1932},
+  {"kind":"concept","zh":"唐氏综合症","en":"Down syndrome","source":"glossary","line_start":1926},
+  {"kind":"concept","zh":"轮替运动障碍","en":"dysdiadochokinesia","source":"glossary","line_start":1966},
+  {"kind":"concept","zh":"肌营养不良蛋白聚糖","en":"dystroglycan","source":"glossary","line_start":1981},
+  {"kind":"concept","zh":"动眼神经副核","en":"Edinger-Westphal nucleus","source":"glossary","line_start":1999},
+  {"kind":"concept","zh":"鞍背","en":"Dorsum sellae","source":"glossary","line_start":1920},
+  {"kind":"concept","zh":"硬脑膜","en":"Dura (mater)","source":"glossary","line_start":1978},
+  {"kind":"symbol","zh":"人名间隔号","en":"$\\cdot$ (e.g. 道格拉斯$\\cdot$科尔曼)","source":"glossary","line_start":1923},
+  {"kind":"style","zh":"英文列首字母大小写","en":"Dynorphin / dynactin / Dura 混用","source":"glossary","line_start":1960}
+ ],
+ "conflicts":[
+  {"en":"Dravet syndrome","variants":["婴儿严重肌阵挛性癫痫","德拉韦综合症"],"proposed_canonical":"德拉韦综合症","basis":"CHANGELOG“综合征→综合症”决策；本表 1926 行 Down syndrome=唐氏综合症 采用“姓氏+综合症”模式，1932 行改为症状描述破坏了命名体例"},
+  {"en":"Ed Evarts / Edward Evarts","variants":["埃德$\\cdot$埃瓦茨","爱德华$\\cdot$埃瓦茨"],"proposed_canonical":"爱德华$\\cdot$埃瓦茨","basis":"1993 行 Ed Evarts 与 2012 行 Edward Evarts 为同一人（Edward V. Evarts），同一人名两种译法与两种英文写法，应合并为“爱德华$\\cdot$埃瓦茨”"},
+  {"en":"dunce gene","variants":["低能学生基因"],"proposed_canonical":"愚钝基因","basis":"dunce 为果蝇学习突变基因，字面义“笨蛋”，译“低能学生”带入非术语的贬义语境，与 dumb gene=哑巴基因 的构词方式也不一致；建议统一为“愚钝基因”"},
+  {"en":"Down syndrome","variants":["唐氏综合症","唐氏综合征"],"proposed_canonical":"唐氏综合症","basis":"按 CHANGELOG 最新决策“综合征→综合症”，本单元已合规；但 1722 行仍并存“丘脑综合征”，全书层面尚需再统一"}
+ ],
+ "notes":"本单元为中英对照表，英文原文在 && 左侧，无需比对 PDF。英文列首字母大小写不统一（Dynorphin、Dura、Doxycycline 大写 vs dynactin、dynein 小写），按规则只改 && 右侧，故仅在 inventory 登记、未提 patch。1932/1945 两行的译名问题列入 conflicts 未提 patch（前者为可接受同义描述，后者涉及译名取舍需编委确认）。"}

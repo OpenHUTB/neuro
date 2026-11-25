@@ -1,0 +1,65 @@
+{
+ "unit_id": "ch00_g058",
+ "applied": [
+  {
+   "unit_id": "ch00_g058",
+   "line_start": 5195,
+   "original": "阵发性去极化漂移",
+   "replacement": "阵发性去极化偏移",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "paroxysmal depolarizing shift (PDS) 中 shift 义为“偏移/转移”，不是“漂移”（drift）；本书第 58 章正文通行译作“阵发性去极化偏移”（chap58.tex 第 303、311、315、320、327、330、507 行），词条译名与正文不符。仅作本词条局部修正。",
+   "basis": "chap58.tex 正文用词；癫痫学通行译名 PDS=阵发性去极化偏移",
+   "confidence": 0.85,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch00_g058",
+   "line_start": 5198,
+   "original": "血氧分压",
+   "replacement": "氧分压",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "本表平行词条 CO$_2$ partial pressure (PCO$_2$) 译“二氧化碳分压”（第 1514 行），此处 partial pressure of oxygen 却译“血氧分压”。“血氧分压”是血液中氧分压的专称（对应 partial pressure of oxygen in blood），且同一单元格内 \\href 的链接目标解码后正是百度百科“氧分压”条目，锚文本与英文词条及链接目标均不一致。",
+   "basis": "第 1514 行 PCO$_2$ 词条译法；第 5198 行 href URL 解码为“氧分压”",
+   "confidence": 0.68,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch00_g058",
+   "line_start": 5210,
+   "original": "patchclamp amplifier",
+   "replacement": "patch-clamp amplifier",
+   "category": "错别字",
+   "severity": "minor",
+   "rationale": "英文词条 patchclamp 漏掉连字符，拼作一个不存在的词；膜片钳的通行英文写法为 patch-clamp，且同表第 7743 行 Voltage-clamp 即用连字符形式，同行中文亦为“膜片钳放大器”。",
+   "basis": "膜片钳的通行英文写法 patch-clamp；第 7743 行 Voltage-clamp 体例",
+   "confidence": 0.78,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch00_g058",
+   "line_start": 5238,
+   "original": "Paul Gaugin",
+   "replacement": "Paul Gauguin",
+   "category": "错别字",
+   "severity": "minor",
+   "rationale": "人名 Paul Gauguin（法国画家，中文通译“高更”）拼写漏掉字母 u，误作 Gaugin；同行中文“高更”可确证所指人物。",
+   "basis": "Gauguin 的通行拼写；同行中文译名“高更”",
+   "confidence": 0.9,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch00_g058",
+   "line_start": 5259,
+   "original": "皮埃尔$\\cdot$保尔$\\cdot$布洛卡",
+   "replacement": "皮埃尔$\\cdot$保罗$\\cdot$布洛卡",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同一对照表内 12 个“Paul X”人名一律译作“保罗$\\cdot$X”（5229-5265 行），正文（chap01:165 保罗·埃尔利希、chap06:728 保罗·劳特布尔、chap07:445 保罗·韦斯等）亦用“保罗”；仅 Broca 条采用俄语式音译“保尔”，与全书对法语 Paul 的统一译法冲突。保留本书既有的“皮埃尔·保罗”姓名次序，仅修正 Paul 的音译。",
+   "basis": "本表第 5229/5232/5235/5238/5241/5244/5247/5250/5253/5256/5262/5265 行；chap01 第 165 行、chap06 第 728 行、chap07 第 445 行等。正文 chap01:241、441 与 chap42:220 的 Broca 仍作“保尔”，需在正文审阅时同步为“保罗”。",
+   "confidence": 0.78,
+   "agent": "terms"
+  }
+ ]
+}

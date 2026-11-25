@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g033",
+  "agent": "grammar",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 2963,
+      "line_end": 2963,
+      "original": "汉斯–卢卡斯$\\cdot$特伯",
+      "replacement": "汉斯$\\cdot$卢卡斯$\\cdot$特伯",
+      "category": "grammar-punctuation",
+      "severity": "minor",
+      "rationale": "本表人名一律用 $\\cdot$ 分隔，此处「汉斯」与「卢卡斯」之间却是一个短破折号（–），既不合体例，又与表示范围的破折号同形；应改为同样的 $\\cdot$。",
+      "confidence": 0.66,
+      "basis": "第 2951「汉斯$\\cdot$阿斯伯格」、2957「汉斯$\\cdot$凯珀斯」等同表写法"
+    }
+  ],
+  "inventory": [],
+  "conflicts": [],
+  "notes": "第 2922 行注释「所以叫毛细胞，是因为这种细胞有一个发状纤维束」与 2924 行译文一致，属既有体例（全书 2 处），不作改动。第 2988 行「热休克蛋白27」与第 2794 行「糖蛋白 130」数字前后空格的写法不一，已在 ch00_g031 记录。"
+}

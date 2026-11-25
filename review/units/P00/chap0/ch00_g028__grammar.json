@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g028",
+  "agent": "grammar",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 2534,
+      "line_end": 2534,
+      "original": "额颞叶痴\\\\呆伴帕金森病17型",
+      "replacement": "额颞叶痴呆\\\\伴帕金森病17型",
+      "category": "grammar-style",
+      "severity": "minor",
+      "rationale": "该单元格用 makecell 分两行，断点落在「痴｜呆」之间，把一个双音节词拆到两行；把断点移到词后（痴 呆 完整留在第一行），仍是两行、仍保留 \\\\，不改变行数与命令集合。",
+      "confidence": 0.62,
+      "basis": "第 2534 行 makecell 内容；本表其余 makecell 断点均在词或短语边界（如 2477 fragile X mental / retardation protein）"
+    }
+  ],
+  "inventory": [],
+  "conflicts": [],
+  "notes": "第 2543–2544 行是同一表格行被拆成两个物理行（&& 功能连接 在 2543，行尾 \\\\ 在 2544）。合并物理行为硬性约束所禁止，故只记录不修改。第 2477 行 fragile X mental retardation protein 译「智力迟钝蛋白」为旧称，现行多用「智力障碍蛋白」，属术语取舍，交术语 agent 判断。"
+}

@@ -1,0 +1,5 @@
+{"schema_version":"1.0","unit_id":"ch00_g024","agent":"grammar","status":"flagged",
+ "patches":[{"id":"g001","line_start":2118,"line_end":2118,"original":"安道尔$\\cdot$图威","replacement":"恩德尔$\\cdot$图尔文","category":"术语翻译错误","severity":"major","rationale":"“Endel”是名（恩德尔），并非国名“安道尔”；“Tulving”通行的中文译名为“图尔文”，此处“图威”为误译。整个姓名应译为“恩德尔·图尔文”。","confidence":0.9,"basis":"术语表英文列 Endel Tulving + 通行音译（记忆心理学家 Endel Tulving）"}],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"仅修正明显人名误译一处；其余词条多为译名取舍，证据不足未作改动。"}

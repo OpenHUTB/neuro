@@ -1,0 +1,31 @@
+{"schema_version":"1.0","unit_id":"ch00_g064","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":5742,"line_end":5742,"original":"催乳素分泌抑制因子","replacement":"催乳素释放抑制激素","category":"terminology-translation","severity":"minor","rationale":"英文为 Prolactin release-inhibiting hormone (PIH)，release 对应“释放”而非“分泌”，hormone 应为“激素”而非“因子”；现行译名把两个成分都译偏，且“激素”与“因子”在内分泌术语中属不同类别。","confidence":0.75,"basis":"英文原词直译（release-inhibiting hormone=释放抑制激素）；生理学通行译名 PIH=催乳素释放抑制激素"},
+  {"id":"g002","line_start":5751,"line_end":5751,"original":"抑制蛋白","replacement":"前纤维蛋白","category":"terminology-conflict","severity":"major","rationale":"profilin 与 arrestin（preface.tex 第 594 行 arrestin && 抑制蛋白）被译为同一中文名“抑制蛋白”，两个不同蛋白共用一个译名会造成概念混淆；profilin 的标准中文名是“前纤维蛋白”（得名于其结合 profilamentous actin）。","confidence":0.85,"basis":"领域通行译名 profilin=前纤维蛋白；与本对照表内 arrestin=抑制蛋白 的冲突（preface.tex 594 行）；chap57 中 profilin-1 亦译“抑制蛋白-1”，需后续全书统一"},
+  {"id":"g003","line_start":5760,"line_end":5760,"original":"神经营养素","replacement":"神经营养素前体","category":"terminology-translation","severity":"major","rationale":"proneurotrophins 是 neurotrophins 的前体（pro- 前缀），译作“神经营养素”丢失“前体”语义，把前体与成熟神经营养素混为一谈，属概念错误。","confidence":0.9,"basis":"英文构词 pro-（前体）+ neurotrophins（神经营养素）；chap20/chap46 正文 neurotrophins 即译“神经营养素”；preface.tex 第 4698 行 neurotrophins (NT) 译“神经营养物质”，存在另一变体"},
+  {"id":"g004","line_start":5817,"line_end":5817,"original":"近端肌强直性肌病","replacement":"近端肌强直性营养不良","category":"terminology-unification","severity":"major","rationale":"dystrophy 意为“营养不良”，本对照表第 4598 行 Myotonic dystrophy 已定为“强直性肌营养不良”；同一词根在本段却译作“肌强直性肌病”（myopathy），前后不一致且把 dystrophy 错译成肌病。","confidence":0.75,"basis":"preface.tex 第 4598 行 Myotonic dystrophy && 强直性肌营养不良；dystrophy=营养不良；近端肌强直性营养不良（PROMM）为通行病名"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"原核生物","en":"prokaryote","source":"glossary","line_start":5739},
+  {"kind":"abbrev","zh":"催乳素释放抑制激素","en":"Prolactin release-inhibiting hormone (PIH)","source":"glossary","line_start":5742},
+  {"kind":"abbrev","zh":"前强啡肽","en":"prodynorphin (PDYN)","source":"glossary","line_start":5745},
+  {"kind":"abbrev","zh":"前脑啡肽","en":"proenkephalin (PENK)","source":"glossary","line_start":5748},
+  {"kind":"concept","zh":"前纤维蛋白","en":"profilin","source":"glossary","line_start":5751},
+  {"kind":"concept","zh":"祖细胞","en":"progenitor cell (P)","source":"glossary","line_start":5754},
+  {"kind":"concept","zh":"神经营养素前体","en":"proneurotrophins","source":"glossary","line_start":5760},
+  {"kind":"abbrev","zh":"前阿黑皮素","en":"proopiomelanocortin (POMC)","source":"glossary","line_start":5763},
+  {"kind":"concept","zh":"本体感觉","en":"proprioception","source":"glossary","line_start":5769},
+  {"kind":"concept","zh":"本体感受器","en":"proprioceptors","source":"glossary","line_start":5772},
+  {"kind":"abbrev","zh":"蛋白激酶A","en":"protein kinase A (PKA)","source":"glossary","line_start":5784},
+  {"kind":"abbrev","zh":"蛋白激酶B","en":"protein kinase B (PKA, Akt)","source":"glossary","line_start":5787},
+  {"kind":"abbrev","zh":"蛋白激酶C","en":"protein kinase C (PKC)","source":"glossary","line_start":5790},
+  {"kind":"abbrev","zh":"蛋白激酶Mζ","en":"protein kinase Mζ (PKMζ)","source":"glossary","line_start":5793},
+  {"kind":"abbrev","zh":"蛋白O-甘露糖基转移酶1","en":"protein-O-mannosyl transferase 1 (POMT1)","source":"glossary","line_start":5796}
+ ],
+ "conflicts":[
+  {"en":"neurotrophins (NT)","variants":["神经营养物质（preface.tex 第 4698 行）","神经营养素（chap20、chap46 正文）"],"proposed_canonical":"神经营养素","basis":"正文 chap20/chap46 统一用“神经营养素”；且需与 neurotrophic factor=神经营养因子 区分，对照表 4698 行“神经营养物质”应另行归并"},
+  {"en":"myotonic dystrophy","variants":["强直性肌营养不良（preface.tex 第 4598 行）","近端肌强直性肌病（preface.tex 第 5817 行，proximal myotonic dystrophy）"],"proposed_canonical":"强直性肌营养不良（proximal myotonic dystrophy 作“近端肌强直性营养不良”）","basis":"dystrophy=营养不良；同一词根在同一对照表内译法不一致"},
+  {"en":"profilin / arrestin","variants":["profilin→抑制蛋白（preface.tex 第 5751 行）","arrestin→抑制蛋白（preface.tex 第 594 行）"],"proposed_canonical":"profilin→前纤维蛋白；arrestin→抑制蛋白","basis":"两个不同蛋白不可共用同一中文名；profilin 通行译名为前纤维蛋白"},
+  {"en":"proteolipid protein (PLP)","variants":["蛋白脂蛋白（preface.tex 第 5805 行）","蛋白脂质蛋白（chap07.tex 第 856 行、chap57.tex 第 522–524 行）"],"proposed_canonical":"蛋白脂蛋白","basis":"README 规定名词以中英对照表为准；正文多数处（chap07 908–917 行）已用“蛋白脂蛋白”，chap07 856 行与 chap57 表格的“蛋白脂质蛋白”应据此统一"}
+ ],
+ "notes":"1) 第 5787 行英文缩写“protein kinase B (PKA, Akt)”中的“PKA”应为“PKB”，属英文原文笔误，按约束未改动左栏，建议在编辑源文件时修正。2) 第 5763 行 proopiomelanocortin 与第 5843 行 pro-opiomelanocortin 为同一术语的两种英文拼写、中文均为“前阿黑皮素”，建议合并条目（5843 行在本单元之外，未处理）。3) protocadherin 全书写作“原钙粘蛋白”，而 cadherin 在 chap26 写作“钙黏蛋白”，存在“粘/黏”字形混用，建议全书体例另行统一。4) 本段英文条目首字母大小写不一致（Prolactin、Projection、Prostaglandin、Prostigmin 大写，其余小写），英文栏不改。5) 术语表 unit 仅抽查明显误译；proposition→主张 与 chap56 正文“对主张…的承诺”用法一致，故不列为冲突。"}

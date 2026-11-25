@@ -1,0 +1,5 @@
+{"schema_version":"1.0","unit_id":"ch00_g086","agent":"grammar","status":"ok",
+ "patches":[],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"本单元 7744–7834 行全部为中英对照表条目（longtable 行），中文栏仅为名词性术语，无完整句子，故成分残缺、语序不当、句式杂糅、指代不明、标点误用等类别无适用对象；逐行核对未发现可安全修正的错别字或搭配不当，故未出 patch。未出 patch 的观察（供术语/体例 agent 参考）：①第 7811 行英文词条作 what/Who，斜杠后 Who 首字母大写，与同行 what 及第 7814、7817 行 where、where/how 的全小写体例不一致，疑为大小写笔误，建议统一为 what/who（英文原词，非中文译文，未出 patch）；②第 7757 行 voluntary movement 译“自主运动”，神经科学语境中“自主”多对应 autonomic，“随意运动”更通行，但同书另有“最大自主收缩”等用法，属全书统一问题；③第 7814 行 where pathway 与第 7817 行 where/how pathway/stream 均译“空间通路”，同一中文对应两个英文条目，且 where/how 的 how 义在中文栏缺失，需术语 agent 裁定是否区分；④第 7784 行 Walter B. Cannon 与第 7787 行 Walter Cannon 为同一人物的重复条目，中文均为“沃尔特$\\cdot$坎农”，属词表重复而非译文错误；⑤第 7827 行 Wilhelm Erb 译“威廉$\\cdot$尔勃”，通行译法多为“埃尔布”（Erb 点、Erb 麻痹），存疑故未改；⑥第 7752 行为 % 注释行，内容为未闭合引号“即细胞间的直接接触，在现有的传播过程中实现。且句子不完整；第 7745、7785 附近注释亦为残句，按硬性约束注释行不得改动，仅记录；⑦第 7781 行 Wallerian degeneration slow (Wlds) 中 Wlds 的上标 s 缺失，属排版问题；⑧第 7754 行 volume transmission 的中文链接指向 cnblogs 博客，与体例“中文链接用百度百科”不符，属体例问题，不在本 agent 8 类范围内。"}

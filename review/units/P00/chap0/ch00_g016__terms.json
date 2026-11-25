@@ -1,0 +1,32 @@
+{"schema_version":"1.0","unit_id":"ch00_g016","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":1443,"line_end":1443,"original":"&& 背景","replacement":"&& 情境",
+   "category":"术语不统一","severity":"minor","rationale":"英文条目 context 在正文中一律译作“情境”（如第34章“情境控制”、第54章“情境 A/B”），而“背景”在正文中固定对应 background（共 94 处），二者混用会使 context 与 background 在术语表中合并为同一中文名，失去区分。将本条目规范为“情境”，与正文用法及英文对应关系一致。",
+   "confidence":0.62,"basis":"正文 context→情境（chap34:475/547、chap42:472、chap54:649 等 16 处），background→背景（全书 94 处）；同一英文不应有两个中文名。"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"复合动作电位","en":"compound action potential","source":"glossary","line_start":1370},
+  {"kind":"abbrev","zh":"复合肌肉动作电位","en":"compound muscle action potential (CMAP)","source":"glossary","line_start":1373},
+  {"kind":"concept","zh":"复合神经动作电位","en":"compound nerve action potential","source":"glossary","line_start":1376},
+  {"kind":"abbrev","zh":"计算机断层扫描","en":"computed tomography (CT)","source":"glossary","line_start":1379},
+  {"kind":"concept","zh":"条件反射","en":"conditioned response (CR)","source":"glossary","line_start":1382},
+  {"kind":"concept","zh":"传导性失语症","en":"conduction aphasia","source":"glossary","line_start":1388},
+  {"kind":"concept","zh":"连接特异性","en":"connectional specificity","source":"glossary","line_start":1394},
+  {"kind":"concept","zh":"康斯坦丁·冯·艾克诺默","en":"Constantin von Economo","source":"glossary","line_start":1398},
+  {"kind":"abbrev","zh":"恒频","en":"constant frequency (CF)","source":"glossary","line_start":1401},
+  {"kind":"concept","zh":"同时发生探测器","en":"coincidence detector","source":"glossary","line_start":1413},
+  {"kind":"concept","zh":"双眼同向运动","en":"conjugate eye movement","source":"glossary","line_start":1420},
+  {"kind":"concept","zh":"联合细胞","en":"conjunctive cell","source":"glossary","line_start":1425},
+  {"kind":"abbrev","zh":"连接蛋白32","en":"connexin-32 (Cx32)","source":"glossary","line_start":1431},
+  {"kind":"concept","zh":"接触蛋白相关蛋白2","en":"contactin-associated protein-like 2 (Caspr2)","source":"glossary","line_start":1440},
+  {"kind":"concept","zh":"情境","en":"context","source":"glossary","line_start":1443}
+ ],
+ "conflicts":[
+  {"en":"Constantin von Economo","variants":["康斯坦丁·冯·艾克诺默","冯·伊克诺莫"],"proposed_canonical":"康斯坦丁·冯·艾克诺默","basis":"本表 1396/1398 行与正文 chap34:141 均作“艾克诺默”，仅第 7766 行“von Economo”条目作“伊克诺莫”；以多数与正文为准。"},
+  {"en":"contactin","variants":["接触蛋白","接触素"],"proposed_canonical":"接触蛋白","basis":"本表 1437 行及 1440 行“接触蛋白相关蛋白2”均用“接触蛋白”，chap07:840 单处作“接触素”，应统一为“接触蛋白”。"},
+  {"en":"contactin-associated protein-like 2 (Caspr2)","variants":["接触蛋白相关蛋白2","接触蛋白相关蛋白样2"],"proposed_canonical":"接触蛋白相关蛋白2","basis":"本表 1440 行与 chap07:838/840 作“接触蛋白相关蛋白2”，chap62:582 作“接触蛋白相关蛋白样2”；前者为多数且为中文文献常见写法，保留本表写法，另处宜回改。"},
+  {"en":"conduction aphasia","variants":["传导性失语症","传导性失语"],"proposed_canonical":"传导性失语症","basis":"本表 1388 行及 chap55:581/583/672 作“传导性失语症”，chap01:512/514/515 作“传导性失语”；与本表布洛卡失语症、韦尼克失语症体例一致，应统一带“症”。"},
+  {"en":"convergence","variants":["汇聚","会聚"],"proposed_canonical":"汇聚","basis":"本表 1455 行及 chap03:306 图注、chap18:493、chap32 多处作“汇聚”；chap04:543、chap23:281、chap32:411/448 作“会聚”，二者混用，宜统一。“发散去极化/会聚”类文献两种写法并存，取本表与正文多数写法。"},
+  {"en":"conjugate eye movement","variants":["双眼同向运动","共轭运动"],"proposed_canonical":"共轭运动","basis":"本表 1418 行注释已记“又称为‘共轭运动’”，chap35:51 正文用“共轭的”；表内条目与本表注释、正文不一致，建议以“共轭运动”为准（“双眼同向运动”可作释义保留）。"}
+ ],
+ "notes":"1) 1379 行 computed tomographic(CT)、1382 行条件反射、1413 行同时发生探测器已由本单元语法 agent 提出修改（CT 全称、conditioned response→条件反应、coincidence detector→重合检测器），为避免重复改动本次不重复列 patch；其中 1382、1413 属术语问题，建议合并采纳。2) 1420 行“双眼同向运动”、1440 行缺“样”、1455 行“汇聚”均属可辩的译名取舍，仅列冲突不改本表。3) 体例：英文列大小写不统一（Congenital myopathy、Congenital adrenal hyperplasia 首字母大写且乱序；Constant-Frequency 双词大写），中文列统一不重复标注缩写（CMAP/CAH/CPAP 等），与全书“缩写须在术语表登记”一致，均未改动。4) 1422 行注释“结膜细胞？”与 conjunctive cell（联合细胞）无关，疑为误留批注，因注释行禁止改动，仅提示。5) 1398 行人名分隔用 $\\cdot$，与 chap34:141 一致，保留。"}

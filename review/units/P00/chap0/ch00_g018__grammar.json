@@ -1,0 +1,5 @@
+{"schema_version":"1.0","unit_id":"ch00_g018","agent":"grammar","status":"ok",
+ "patches":[],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"本小节 1551–1642 行全部位于 preface.tex 第 13 行 \\begin{longtable} 与第 7952 行 \\end{longtable} 之间的表格主体（每行形如 `英文 && 中文 \\\\`，含 \\midrule 与 \\makecell），依据硬性约束“不得改动 longtable 环境内部”，未提出任何行内 patch。逐行通读中文栏后，措辞层面基本与英文对应、无错别字、无成分残缺、无标点误用；仅有两处术语性疑点，因同属表格内部且属术语 agent 职责，仅记录不作修改：1562 行 Cuticular plate→“膜状板”（毛细胞该结构通行译作“角质板/表皮板”）；1617 行 Dab1→“磷脂蛋白受体Dab1”（Dab1 即 Disabled-1 衔接蛋白，非“磷脂蛋白受体”）。"}

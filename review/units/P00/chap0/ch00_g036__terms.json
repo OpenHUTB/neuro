@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g036",
+  "agent": "terms",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 3248,
+      "line_end": 3248,
+      "original": "诱导性多功能干细胞",
+      "replacement": "诱导的多能性干细胞",
+      "category": "term-mistranslation",
+      "severity": "major",
+      "rationale": "induced pluripotent stem cells 的 pluripotent 是「多能性」，指能分化为三个胚层来源的多种细胞；「多功能」对应的是 multipotent（多潜能/多能），改变了词条所指的干细胞层级。本表第 3239 行同一概念的 induced pluripotent stem (iPS) 已译「诱导的多能性干细胞」，全书中该译名也是主流（第 50 章 600–761 行等多处），此处应统一。",
+      "confidence": 0.88,
+      "basis": "第 3239 行 induced pluripotent stem 译「诱导的多能性干细胞」；第 50 章 600、604、605、617、626、628、633、669、761 行均用此译名；pluripotent 与 multipotent 的通行中文区分"
+    },
+    {
+      "id": "g002",
+      "line_start": 3227,
+      "line_end": 3227,
+      "original": "每秒冲激数",
+      "replacement": "每秒冲动数",
+      "category": "term-unification",
+      "severity": "minor",
+      "rationale": "impulse 在神经生理学中的通行译名是「冲动」（全书正文一律作「神经冲动」），而「冲激」是信号处理/物理学的术语（冲激函数），用于描述神经放电率单位不规范。第 3225 行注释表明译者有意区分 impulse 与 pulse，但该区分应体现为「冲动／脉冲」，而非「冲激／脉冲」。",
+      "confidence": 0.72,
+      "basis": "第 3 章 665 行、第 7 章 825/871 行、第 47 章 23 行、第 57 章 452 行、第 15 章 519 行均用「神经冲动」；「冲激」全书仅本表第 3227 行与第 31 章 289 行各 1 处；术语表第 5859 行 pulses per second 译「每秒脉冲数」"
+    }
+  ],
+  "inventory": [
+    {
+      "kind": "concept",
+      "zh": "霍夫曼波",
+      "en": "H-wave",
+      "source": "glossary",
+      "line_start": 3204
+    },
+    {
+      "kind": "abbrev",
+      "zh": "免疫球蛋白",
+      "en": "immunoglobulin (IgE)",
+      "source": "glossary",
+      "line_start": 3216
+    },
+    {
+      "kind": "concept",
+      "zh": "免疫球蛋白超家族",
+      "en": "Immunoglobulin superfamily",
+      "source": "glossary",
+      "line_start": 3219
+    },
+    {
+      "kind": "concept",
+      "zh": "内隐记忆",
+      "en": "implicit memory",
+      "source": "glossary",
+      "line_start": 3222
+    },
+    {
+      "kind": "abbrev",
+      "zh": "每秒冲激数",
+      "en": "impulses per second (ips)",
+      "source": "glossary",
+      "line_start": 3227
+    },
+    {
+      "kind": "concept",
+      "zh": "体外",
+      "en": "In vitro",
+      "source": "glossary",
+      "line_start": 3230
+    },
+    {
+      "kind": "abbrev",
+      "zh": "诱导的多能性干细胞",
+      "en": "induced pluripotent stem (iPS)",
+      "source": "glossary",
+      "line_start": 3239
+    },
+    {
+      "kind": "abbrev",
+      "zh": "诱导性多功能干细胞",
+      "en": "induced pluripotent stem cells (iPSCs)",
+      "source": "glossary",
+      "line_start": 3248
+    },
+    {
+      "kind": "concept",
+      "zh": "小脑下脚",
+      "en": "inferior cerebellar peduncle",
+      "source": "glossary",
+      "line_start": 3254
+    },
+    {
+      "kind": "abbrev",
+      "zh": "下丘",
+      "en": "inferior colliculus (IC)",
+      "source": "glossary",
+      "line_start": 3257
+    },
+    {
+      "kind": "abbrev",
+      "zh": "额下回",
+      "en": "inferior frontal gyrus (IFG)",
+      "source": "glossary",
+      "line_start": 3260
+    },
+    {
+      "kind": "concept",
+      "zh": "下橄榄核",
+      "en": "inferior olive",
+      "source": "glossary",
+      "line_start": 3266
+    },
+    {
+      "kind": "abbrev",
+      "zh": "后下部前额叶皮层",
+      "en": "inferior posterior regions of prefrontal cortex (IPPFC)",
+      "source": "glossary",
+      "line_start": 3269
+    },
+    {
+      "kind": "concept",
+      "zh": "下颞皮层",
+      "en": "inferotemporal cortex",
+      "source": "glossary",
+      "line_start": 3278
+    },
+    {
+      "kind": "abbrev",
+      "zh": "信息传递率",
+      "en": "information transfer rate (ITR)",
+      "source": "glossary",
+      "line_start": 3281
+    }
+  ],
+  "conflicts": [
+    {
+      "en": "induced pluripotent stem (iPS) / induced pluripotent stem cells (iPSCs)",
+      "variants": [
+        "诱导的多能性干细胞（3239）",
+        "诱导性多功能干细胞（3248）"
+      ],
+      "proposed_canonical": "诱导的多能性干细胞",
+      "basis": "同一概念在相邻两行出现两套译名；pluripotent 应译「多能性」而非「多功能」；全书主流译名为「诱导的多能性干细胞」（第 50 章多处），本表第 3239 行亦为此译名"
+    },
+    {
+      "en": "impulses per second (ips) / pulses per second (pps)",
+      "variants": [
+        "每秒冲激数（3227，ips）",
+        "每秒脉冲数（5859，pps）",
+        "每秒冲动数（神经冲动 的通行译法）"
+      ],
+      "proposed_canonical": "每秒冲动数（ips）／每秒脉冲数（pps）",
+      "basis": "两英文词条都表示神经放电率单位，中文本表却用「冲激／脉冲」两套说法；全书正文 impulse 一律作「冲动」（第 3、7、15、47、57 章共 6 处），「冲激」仅见于本表与第 31 章各 1 处；若需保留 impulse 与 pulse 的区分，宜用「冲动／脉冲」"
+    }
+  ],
+  "notes": "①第 3248 行与语法 agent 的 g002 补丁重叠：语法 agent 改作「诱导性多能干细胞」，本单元按术语统一原则取全书主流「诱导的多能性干细胞」，合并时应以本补丁为准。②若采纳 g002（每秒冲动数），第 31 章 289 行「激活率（每秒冲激数）」需同步改为「每秒冲动数」，本次仅限本单元未改。③第 3216 行 immunoglobulin (IgE) 的英文左侧把通用名与亚类缩写 IgE 并列，中文仅作「免疫球蛋白」；若原书词条确指免疫球蛋白 E，宜作「免疫球蛋白E」，因无法核对原书词条形态暂不改。④第 3272、3275 行 inferior rectus 重复登记两条「下直肌」，属表内冗余，删行超出单行 patch 范围，仅记录。⑤第 3210 行英文「llya Repin」应为 Ilya Repin、第 3253 行 \\label{term:inferior_cerebellar_peduncel} 中 peduncel 应为 peduncle，均由语法/LaTeX 侧处理，本 agent 不改命令与英文左侧。⑥霍夫曼波（3204）、下丘（3257）、下颞皮层（3278，符合 CHANGELOG 颞下→下颞）、信息传递率（3281，与第 39 章一致）、后下部前额叶皮层（3269，与第 60 章 273 行一致）均与全书一致，未改动。"
+}

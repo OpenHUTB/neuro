@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g062",
+  "agent": "terms",
+  "status": "ok",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 5555,
+      "line_end": 5555,
+      "original": "预断",
+      "replacement": "预后",
+      "category": "术语翻译错误",
+      "severity": "minor",
+      "rationale": "prognosis 的医学规范译名是“预后”，“预断”不是通行医学译名；本书正文 chap06:676 即作“临床医生对患者的预后判断”，术语表应与之统一。",
+      "confidence": 0.9,
+      "basis": "chap06.tex:676；医学通行译名"
+    },
+    {
+      "id": "g002",
+      "line_start": 5561,
+      "line_end": 5561,
+      "original": "普洛斯的明",
+      "replacement": "新斯的明",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "prostigmine/Prostigmin 与 neostigmine 为同一药物，术语表第 5778 行同一词条作“新斯的明”，chap57:601 正文亦作“新斯的明”；“普洛斯的明”仅为旧商品名音译，造成同一药物两种译名。建议以药典通用名“新斯的明”为唯一规范名，chap15:301 正文的“普洛斯的明”宜同步改。",
+      "confidence": 0.78,
+      "basis": "preface.tex:5778（Prostigmin→新斯的明）；chap57.tex:601；chap15.tex:301 待同步"
+    },
+    {
+      "id": "g003",
+      "line_start": 5597,
+      "line_end": 5597,
+      "original": "桥曲",
+      "replacement": "脑桥曲",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "pontine flexure 的规范解剖学名为“脑桥曲”；本书 pontine 系列均译“脑桥”（5600 脑桥排尿中枢、5629 脑桥核），chap45:274 图注亦作“头曲、脑桥曲和颈曲”，仅 chap45:281 与本行作“桥曲”，属同一术语两种译名。",
+      "confidence": 0.82,
+      "basis": "preface.tex:5600/5629；chap45.tex:274（及 281 待同步）"
+    },
+    {
+      "id": "g004",
+      "line_start": 5570,
+      "line_end": 5570,
+      "original": "蛋白酪氨酸磷酸酶基因",
+      "replacement": "磷酸酶及张力蛋白同源物",
+      "category": "术语翻译错误",
+      "severity": "minor",
+      "rationale": "PTEN 全称为 phosphatase and tensin homolog，规范译名“磷酸酶及张力蛋白同源物”，“蛋白酪氨酸磷酸酶基因”属误译（见本批 g060 单元对 5407 行的修订）。PINK1 名称中 PTEN 部分须随之采用同一译名，故改“PTEN诱导”部分，保留 \\makecell 内原有 \\\\ 换行与“诱导假定激酶1”。注意 chap63 正文多处仍作旧译，采纳本 patch 后需全书同步。",
+      "confidence": 0.7,
+      "basis": "preface.tex:5407 英文全称；g060 对 PTEN 的修订决定；chap63 正文待同步"
+    },
+    {
+      "id": "g005",
+      "line_start": 5623,
+      "line_end": 5623,
+      "original": "突触后密度蛋白95",
+      "replacement": "突触后致密物95",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "postsynaptic density 在本表第 5620 行译“突触后致密物”，本行却译“突触后密度蛋白95”，同一英文术语两种译法；chap13 正文亦多处作“突触后致密物-95”。统一为“突触后致密物95”。",
+      "confidence": 0.88,
+      "basis": "preface.tex:5620；chap13.tex:321/323/333-341"
+    },
+    {
+      "id": "g006",
+      "line_start": 5641,
+      "line_end": 5641,
+      "original": "上颞回后部",
+      "replacement": "颞上回后部",
+      "category": "术语翻译错误",
+      "severity": "minor",
+      "rationale": "superior temporal gyrus 的规范译名为“颞上回”，本表第 6760 行同一术语即作“颞上回”；“上颞回”词序不合解剖学命名，chap55 正文多处使用“颞上回后部”。posterior superior temporal gyri 应译“颞上回后部”。",
+      "confidence": 0.95,
+      "basis": "preface.tex:6760；chap55.tex:418/432/439/440"
+    }
+  ],
+  "inventory": [
+    {"kind": "concept", "zh": "预后", "en": "prognosis", "source": "glossary", "line_start": 5555},
+    {"kind": "concept", "zh": "进行性核上性麻痹", "en": "progressive supranuclear palsy", "source": "glossary", "line_start": 5558},
+    {"kind": "abbrev", "zh": "磷酸酶及张力蛋白同源物诱导假定激酶1", "en": "PTEN-induced putative kinase 1 (PINK1)", "source": "glossary", "line_start": 5570},
+    {"kind": "concept", "zh": "多觉型伤害性感受器", "en": "polymodal nociceptor", "source": "glossary", "line_start": 5588},
+    {"kind": "abbrev", "zh": "脑桥排尿中枢", "en": "pontine micturition center (PMC)", "source": "glossary", "line_start": 5600},
+    {"kind": "abbrev", "zh": "正电子发射断层成像", "en": "positron emission tomography (PET)", "source": "glossary", "line_start": 5603},
+    {"kind": "concept", "zh": "后连合", "en": "posterior commissure", "source": "glossary", "line_start": 5607},
+    {"kind": "abbrev", "zh": "后顶叶皮层", "en": "Posterior Parietal Cortex (PPC)", "source": "glossary", "line_start": 5617},
+    {"kind": "abbrev", "zh": "突触后致密物", "en": "postsynaptic density (PSD)", "source": "glossary", "line_start": 5620},
+    {"kind": "abbrev", "zh": "突触后致密物95", "en": "postsynaptic density 95 (PSD-95)", "source": "glossary", "line_start": 5623},
+    {"kind": "abbrev", "zh": "脑桥核", "en": "pontine nuclei (PN)", "source": "glossary", "line_start": 5629},
+    {"kind": "abbrev", "zh": "桥髓网状结构", "en": "pontomedullary reticular formation (PMRF)", "source": "glossary", "line_start": 5632},
+    {"kind": "abbrev", "zh": "群体向量法", "en": "population vector algorithm (PVA)", "source": "glossary", "line_start": 5635},
+    {"kind": "abbrev", "zh": "正性负性情绪量表", "en": "Positive and Negative Affect Schedule (PANAS)", "source": "glossary", "line_start": 5638},
+    {"kind": "concept", "zh": "颞上回后部", "en": "posterior superior temporal gyri", "source": "glossary", "line_start": 5641}
+  ],
+  "conflicts": [
+    {
+      "en": "prognosis",
+      "variants": ["预断", "预后"],
+      "proposed_canonical": "预后",
+      "basis": "chap06:676 正文作“预后”；“预断”非通行医学译名"
+    },
+    {
+      "en": "prostigmine / Prostigmin",
+      "variants": ["普洛斯的明", "新斯的明"],
+      "proposed_canonical": "新斯的明",
+      "basis": "本表 5561 与 5778 为同一药物的两条目、两种译名；chap57:601 用“新斯的明”，chap15:301 用“普洛斯的明”，建议以药典通用名统一"
+    },
+    {
+      "en": "postsynaptic density / postsynaptic density 95",
+      "variants": ["突触后致密物", "突触后密度", "突触后密度蛋白95"],
+      "proposed_canonical": "突触后致密物（PSD-95 作“突触后致密物95”）",
+      "basis": "本表 5620 与 chap13:302-341 主导用法为“突触后致密物”；chap13:83-84、294 等处“突触后密度”及本表 5623“突触后密度蛋白95”为同术语异写"
+    },
+    {
+      "en": "superior temporal gyrus",
+      "variants": ["上颞回", "颞上回"],
+      "proposed_canonical": "颞上回",
+      "basis": "本表 6760 定义 superior temporal gyrus→颞上回；chap55 多处用“颞上回”；“上颞回”词序不合规范"
+    },
+    {
+      "en": "pontine flexure",
+      "variants": ["桥曲", "脑桥曲"],
+      "proposed_canonical": "脑桥曲",
+      "basis": "chap45:274 图注作“脑桥曲”；本表 5600/5629 的 pontine 均译“脑桥”；chap45:281 的“桥曲”待同步"
+    },
+    {
+      "en": "positron emission tomography (PET)",
+      "variants": ["正电子发射断层成像", "正电子发射断层扫描"],
+      "proposed_canonical": "正电子发射断层成像",
+      "basis": "本表 5603 与 chap20/28/43/55/58/61 等多数正文用“断层成像”，chap06:12、chap37:99、chap42:634、chap44:492、chap52:798 等用“断层扫描”；以全书主导用法为准，本单元无需改动"
+    },
+    {
+      "en": "PTEN (phosphatase and tensin homolog)",
+      "variants": ["蛋白酪氨酸磷酸酶基因", "磷酸酶及张力蛋白同源物"],
+      "proposed_canonical": "磷酸酶及张力蛋白同源物",
+      "basis": "英文全称 phosphatase and tensin homolog；g060 已就 5407 行提出改译，5570 行 PINK1 随之统一，chap63 正文多处旧译需全书同步"
+    }
+  ],
+  "notes": "1) 5632 “桥髓网状结构”虽非最规范（规范作“脑桥延髓网状结构”），但 chap33 正文十余处一致使用“桥髓网状结构”，改动会造成全书不一致，故不改，仅登记。2) 5635 “群体向量法”与 chap39:381-416 一致，algorithm 省略“算法”属全书既定简写，不改。3) 5603 PET“断层成像”为全书主导译名，与 1379/6578 行 CT、SPECT 的“断层扫描”并存属全书性选择，宜由全书统一评估，本单元不改。4) 5614 “后侧核群”译后核群（丘脑 posterior group）存疑，其他译法依据不足，未改。5) 5623 正文写作“突触后致密物-95”，本表按无连字符处理，仅统一“密度→致密物”。6) 5570 采用 g060 的 PTEN 规范译名，但须注意 chap63:251/284/289/309/313/439/445/531/532 尚作旧译；若 g060 的 5407 修订未获采纳，则本 patch 应一并回退。7) 本表英中栏空格/制表符不统一属排版问题，未处理。"
+}

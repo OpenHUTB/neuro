@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g065",
+  "agent": "grammar",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 5856,
+      "line_end": 5856,
+      "original": "胰腺特异转录因子1Α",
+      "replacement": "胰腺特异转录因子1a",
+      "category": "错别字",
+      "severity": "minor",
+      "rationale": "“胰腺特异转录因子1Α”末位字符为希腊大写字母 Α（U+0391），既非拉丁大写 A 也非小写 a，与英文词条 Ptf1a 不符，属于形近字符误用（易被误读为“阿尔法”）。应改为拉丁小写 a，与基因符号 Ptf1a 一致。",
+      "confidence": 0.85,
+      "basis": "术语表英文列作 Ptf1a（末位为拉丁小写 a）；经检索全表仅此行含希腊字母，可确认该字符为误植"
+    }
+  ],
+  "inventory": [],
+  "conflicts": [],
+  "notes": "本段为术语表 longtable 词条，只对可确定的字符误用提出局部修正。其余未改动的疑点记录如下：①第5848行以 % 开头的注释行按体例未改动。②第5843行 pro-opiomelanocortin (POMC) 与第5763行 proopiomelanocortin (POMC) 重复登记同一词条“前阿黑皮素”，属表内冗余，删除整行超出单行 patch 范围，仅记录。③第5862行 Pulvinar 译“丘脑枕”、第5865行 pulvinar nucleus (PL) 译“枕核”，同一丘脑结构出现两种译名，“枕核”宜作“丘脑枕核”，统一与否请术语 agent 裁定，未改。④第5868行 pupillary light reflexes 译“瞳孔光反射”，通行作“瞳孔对光反射”，证据不足以定夺，未改。⑤第5831行 pruritogens 译“致痒素”，-gen 类术语常作“致痒原”，未改。⑥第5913、5916行英文词条“rab”首字母小写，规范基因名作“Rab”（中文列已作 Rab），属英文侧体例，未改。⑦第5877行 Purinergic Receptor P2Y1 (P2ry1) 大小写与缩写不一致，属英文侧体例，未改。"
+}

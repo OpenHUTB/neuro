@@ -1,0 +1,40 @@
+{"schema_version":"1.0","unit_id":"ch00_g059","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":5329,"line_end":5329,"original":"神经结节周围的星状胶质细胞突起","replacement":"郎飞结周围的星形胶质细胞突起",
+   "category":"术语翻译错误","severity":"major",
+   "rationale":"perinodal 指“郎飞结（node of Ranvier）旁的/周围的”，译成“神经结节”会与神经节（ganglion）混淆；本表第4793行 Node of Ranvier 已定为“郎飞结”，应保持一致。另 astroglial 的规范译名为“星形胶质细胞”（全书 122 处作“星形”，仅 6 处作“星状”，本表 2366 行也作“纤维性星形胶质细胞”）。",
+   "confidence":0.85,"basis":"术语表 4793/2366 行；全书“星形胶质细胞/星状胶质细胞”用频"},
+  {"id":"g002","line_start":5335,"line_end":5335,"original":"外周鞘磷脂蛋白22","replacement":"外周髓鞘蛋白22",
+   "category":"术语翻译错误","severity":"major",
+   "rationale":"myelin protein 是“髓鞘蛋白”，鞘磷脂（sphingomyelin）是另一种脂质，现译把 myelin 误作“鞘磷脂”，属概念误译；chap57:504 已出现“外周髓鞘蛋白 22”这一正确写法，chap07:864 也作“髓鞘蛋白”。注：chap07/chap57 正文多处仍作“外周鞘磷脂蛋白22”，需在全书统一时一并替换。",
+   "confidence":0.9,"basis":"术语表英文原文；chap57:504、chap07:864；myelin=髓鞘"},
+  {"id":"g003","line_start":5347,"line_end":5347,"original":"遗传性神经性肌萎缩","replacement":"腓骨肌萎缩症",
+   "category":"术语统一","severity":"major",
+   "rationale":"本行英文明确为 peronial myoatrophy（即 Charcot-Marie-Tooth, CMT），本表第1184行 Charcot-Marie-Tooth disease (CMT) 已定为“腓骨肌萎缩症”，chap57:522 表格也作“腓骨肌萎缩症”；同一缩写 CMT 在本表出现两种病名，应统一为“腓骨肌萎缩症”。注：chap57:488/464 等处正文仍作“遗传性神经性肌萎缩”，需在全书统一时一并处理。",
+   "confidence":0.8,"basis":"术语表 1184 行、chap57:522；本行英文括注 CMT"}
+ ],
+ "inventory":[
+  {"kind":"abbrev","zh":"五聚体配体门控离子通道","en":"pentameric ligand-gated ion channels (pLGIC)","source":"glossary","line_start":5293},
+  {"kind":"abbrev","zh":"多肽 YY","en":"peptide YY (PYY)","source":"glossary","line_start":5296},
+  {"kind":"abbrev","zh":"可能的最大分数百分比","en":"percentage of maximum score possible (POMP)","source":"glossary","line_start":5305},
+  {"kind":"concept","zh":"知觉恒常性","en":"perceptual constancy","source":"glossary","line_start":5308},
+  {"kind":"concept","zh":"感知零点","en":"perceptual null point","source":"glossary","line_start":5311},
+  {"kind":"concept","zh":"穿质通路","en":"perforant pathway","source":"glossary","line_start":5314},
+  {"kind":"abbrev","zh":"中脑导水管周围灰质","en":"periaqueductal gray matter (PAG)","source":"glossary","line_start":5317},
+  {"kind":"concept","zh":"轴周蛋白","en":"Periaxin","source":"glossary","line_start":5320},
+  {"kind":"concept","zh":"郎飞结周围的星形胶质细胞突起","en":"perinodal astroglial processes (PNP)","source":"glossary","line_start":5329},
+  {"kind":"abbrev","zh":"周期基因","en":"Period genes (Per)","source":"glossary","line_start":5332},
+  {"kind":"abbrev","zh":"外周髓鞘蛋白22","en":"peripheral myelin protein 22 (PMP22)","source":"glossary","line_start":5335},
+  {"kind":"concept","zh":"周围神经系统","en":"peripheral nervous system","source":"glossary","line_start":5338},
+  {"kind":"abbrev","zh":"外侧裂周语言区","en":"perisylvian language area (PSL)","source":"glossary","line_start":5344},
+  {"kind":"abbrev","zh":"腓骨肌萎缩症","en":"peronial myoatrophy (Charcot-Marie-Tooth, CMT)","source":"glossary","line_start":5347},
+  {"kind":"style","zh":"人名音译以 $\\cdot$ 分隔名与姓","en":"Peter Agre / Peter Mansfield 等","source":"glossary","line_start":5350}
+ ],
+ "conflicts":[
+  {"en":"peripheral myelin protein 22 (PMP22)","variants":["外周鞘磷脂蛋白22","外周髓鞘蛋白22","外周髓鞘蛋白 22"],"proposed_canonical":"外周髓鞘蛋白22","basis":"myelin=髓鞘，chap57:504、chap07:864 已有“髓鞘蛋白”写法；但 chap07/chap57 正文多数作“鞘磷脂蛋白”，属全书级改动，本单元仅改术语表并登记"},
+  {"en":"Charcot-Marie-Tooth disease (CMT) / peronial myoatrophy","variants":["遗传性神经性肌萎缩","腓骨肌萎缩症"],"proposed_canonical":"腓骨肌萎缩症","basis":"术语表 1184 行与 chap57:522 表格用“腓骨肌萎缩症”；chap57:464/488 等正文用“遗传性神经性肌萎缩”，需全书统一"},
+  {"en":"period (per) gene","variants":["节律基因","周期基因"],"proposed_canonical":"周期基因","basis":"术语表 5332 行 Period genes 与 chap44:327-386 用“周期基因”，且为通行译名；chap02:485-579 正文约 20 处用“节律基因”，两者指同一基因，需全书统一（7232 行 tim gene 的“无节律基因”不属此冲突）"},
+  {"en":"astroglial","variants":["星形胶质细胞","星状胶质细胞"],"proposed_canonical":"星形胶质细胞","basis":"全书“星形胶质细胞”122 处，“星状胶质细胞”仅 6 处（含本表 5329 行及 chap07 两处），术语表 2366 行亦作“星形”"},
+  {"en":"peristimulus time histogram","variants":["刺激时间直方图","周围刺激时间直方图"],"proposed_canonical":"周围刺激时间直方图","basis":"chap24:320/367、chap28:832 图注用“周围刺激时间直方图”，与 peristimulus（围绕刺激）对应；chap24:135/461 与本表 5341 行用“刺激时间直方图”，建议全书统一"}
+ ],
+ "notes":"体例观察：本段人名统一用 $\\cdot$ 分隔，中文栏不附缩写，与全表体例一致。5347 行行末缺表格换行符“\\\\”（其余各行均以 \\\\ 结尾），属 LaTeX 表格格式缺陷，因本 agent 仅可改 && 右侧中文、且命令集合不得变化，故只登记不修改，请语法/格式 agent 处理。5314 行“穿质通路”与 chap54 全书用法一致（虽通行译法多为“穿通通路”），维持原译。5287 行“帕尔贴”（Peltier）与 chap20:530 正文一致，通行写法多为“帕尔帖”，暂不改动。5305 行 POMP 译文“可能的最大分数百分比”可读但欠简洁，未达改译标准，仅登记。"}

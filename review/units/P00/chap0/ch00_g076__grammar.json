@@ -1,0 +1,18 @@
+{"schema_version":"1.0","unit_id":"ch00_g076","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":6833,"line_end":6833,"original":"黑质-纹状体","replacement":"纹状体-黑质",
+   "category":"术语翻译错误","severity":"major",
+   "rationale":"striatonigral 指由纹状体（striatum）投射至黑质（substantia nigra）的纤维/通路，方向是“纹状体→黑质”；现译“黑质-纹状体”恰好把方向颠倒，对应的是 nigrostriatal（黑质纹状体通路），与英文条目不符。",
+   "confidence":0.88,"basis":"解剖学命名惯例：striatonigral 纤维起自纹状体止于黑质，通行译作“纹状体黑质（纤维）”"},
+  {"id":"g002","line_start":6854,"line_end":6854,"original":"近管状延伸杏仁核","replacement":"豆状核下延伸杏仁核",
+   "category":"术语翻译错误","severity":"major",
+   "rationale":"sublenticular 中的 lenticular 指“豆状核”（lentiform/lenticular nucleus 豆状核），“lenticular”同形词易被误读为 lens/tubular 而错译“管状”；sublenticular extended amygdala 通行译法为“豆状核下延伸杏仁核”，现译“近管状”与解剖结构无关。",
+   "confidence":0.85,"basis":"术语对照：lentiform nucleus=豆状核；sublenticular extended amygdala=豆状核下延伸杏仁核"},
+  {"id":"g003","line_start":6891,"line_end":6891,"original":"丘脑黑质","replacement":"丘脑底核-黑质",
+   "category":"术语翻译错误","severity":"minor",
+   "rationale":"subthalamonigral 指丘脑底核（subthalamic nucleus）与黑质之间的连接，现译“丘脑黑质”漏掉“底核”，字面变成“丘脑-黑质”，改变了所涉结构；本表 6888 行已以“丘脑底核”译 subthalamic nucleus，建议与之对应作“丘脑底核-黑质”。",
+   "confidence":0.65,"basis":"英文词素 subthalamo-（丘脑底核）+ nigral（黑质）；与本表 subthalamic nucleus→丘脑底核 保持一致"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"另观察到但不提 patch 的现象（供术语 agent 参考）：(1) 6851 行 Subfornical organ 与 6919 行 subfornical organ (SFO) 重复收录同一条目；(2) 6848 行英文作 subceruleus neuron 而中文译“蓝斑下核”（核=nucleus），与 4874 行 nucleus subceruleus 条目重复，可能是英文条目笔误，难以判定应改哪一侧；(3) 6842 行英文 temporalparietal 疑为 temporoparietal 之误（属英文原文，不作改动）。"}

@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g031",
+  "agent": "grammar",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 2794,
+      "line_end": 2794,
+      "original": "糖蛋白 130",
+      "replacement": "糖蛋白130",
+      "category": "grammar-punctuation",
+      "severity": "minor",
+      "rationale": "中文名词与阿拉伯数字之间不留空格（对照 2988「热休克蛋白27」、3157「类亨廷顿病2型」）；此处单元格内多出一个半角空格，且与同表写法不一致。",
+      "confidence": 0.6,
+      "basis": "第 2988、3157 行同类写法"
+    }
+  ],
+  "inventory": [],
+  "conflicts": [],
+  "notes": "第 2797–2825 行普遍在 && 与中文之间多一个制表符（如 2797 膻味、2800 戈德曼方程、2803 高尔基体）。这是整段重复的排版痕迹，只改其中一行会让区块更不齐，故只记录，供整表清理。第 2788 行 glycipan 在左侧英文中拼写有误（应为 glypican），中文只给了解释「一种蛋白聚糖」而非译名；左栏不可改，记录备查。"
+}

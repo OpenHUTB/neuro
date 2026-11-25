@@ -1,0 +1,35 @@
+{"schema_version":"1.0","unit_id":"ch00_g013","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":1108,"line_end":1108,"original":"{小脑小叶}","replacement":"{小脑叶片}",
+   "category":"术语翻译错误","severity":"major","rationale":"cerebellar folia 指小脑表面的叶片状结构，通行译名为“小脑叶片”；原译“小脑小叶”与同表 cerebellar lobule（小脑小叶）完全重合，造成三个英文词共用一个中文名。","confidence":0.85,"basis":"解剖学通行译名（folia=叶片；lobule=小叶）；同表 1117 行 cerebellar lobule 已用“小脑小叶”"},
+  {"id":"g002","line_start":1111,"line_end":1111,"original":"小脑小叶","replacement":"小脑绒球",
+   "category":"术语翻译错误","severity":"major","rationale":"cerebellar flocculus 是小脑绒球（绒球），不是“小脑小叶”；原译与 folia、lobule 三者混同，属明显误译。","confidence":0.88,"basis":"flocculus 的标准中文解剖名为“绒球/小脑绒球”"},
+  {"id":"g003","line_start":1151,"line_end":1151,"original":"环磷酸腺苷依赖蛋白激酶","replacement":"环磷酸鸟苷依赖蛋白激酶",
+   "category":"术语翻译错误","severity":"critical","rationale":"cGMP 为环磷酸鸟苷（cyclic GMP），cAMP 才是环磷酸腺苷；PKG 即 cGMP 依赖性蛋白激酶，原译把 cGMP 误作 cAMP，属概念性错误。","confidence":0.95,"basis":"缩写 cGMP=cyclic guanosine monophosphate；同表 973/1517 行 cAMP 系列均译“环磷酸腺苷”"},
+  {"id":"g004","line_start":1169,"line_end":1169,"original":"光敏感通道蛋白","replacement":"通道视紫红质2",
+   "category":"术语翻译错误","severity":"major","rationale":"channelrhodopsin-2（ChR2）是视紫红质通道蛋白家族的特定成员，通行译名“通道视紫红质2”；“光敏感通道蛋白”是泛称，丢失了 rhodopsin 与编号 2 的信息。","confidence":0.8,"basis":"optogenetics 文献通行译名 channelrhodopsin=通道视紫红质"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"中枢视觉通路","en":"central visual pathway","source":"glossary","line_start":1098},
+  {"kind":"concept","zh":"着丝粒","en":"centromere","source":"glossary","line_start":1101},
+  {"kind":"concept","zh":"头曲","en":"cephalic flexure","source":"glossary","line_start":1104},
+  {"kind":"concept","zh":"小脑叶片","en":"cerebellar folia","source":"glossary","line_start":1108},
+  {"kind":"concept","zh":"小脑绒球","en":"cerebellar flocculus","source":"glossary","line_start":1111},
+  {"kind":"concept","zh":"小脑小球","en":"cerebellar glomerulus","source":"glossary","line_start":1114},
+  {"kind":"concept","zh":"小脑小叶","en":"cerebellar lobule","source":"glossary","line_start":1117},
+  {"kind":"concept","zh":"小脑脚","en":"cerebellar peduncle","source":"glossary","line_start":1123},
+  {"kind":"abbrev","zh":"桥小脑角区","en":"cerebellopontine angle (CPA)","source":"glossary","line_start":1129},
+  {"kind":"abbrev","zh":"脑淀粉样血管病变","en":"cerebral amyloid angiopathy (CAA)","source":"glossary","line_start":1132},
+  {"kind":"abbrev","zh":"脑脊液","en":"cerebrospinal fluid (CSF)","source":"glossary","line_start":1138},
+  {"kind":"abbrev","zh":"环磷酸鸟苷依赖蛋白激酶","en":"cGMP-dependent protein kinase (PKG)","source":"glossary","line_start":1151},
+  {"kind":"concept","zh":"吊灯细胞","en":"chandelier cell","source":"glossary","line_start":1160},
+  {"kind":"concept","zh":"变化盲","en":"change blindness","source":"glossary","line_start":1163},
+  {"kind":"concept","zh":"通道视紫红质2","en":"channelrhodopsin-2","source":"glossary","line_start":1169}
+ ],
+ "conflicts":[
+  {"en":"cerebellar folia / cerebellar flocculus / cerebellar lobule","variants":["小脑小叶","小脑小叶","小脑小叶"],"proposed_canonical":"小脑叶片 / 小脑绒球 / 小脑小叶","basis":"三个不同解剖结构被同译为“小脑小叶”，读者无法区分；须按 folia=叶片、flocculus=绒球、lobule=小叶 分别定名"},
+  {"en":"Charcot-Marie-Tooth disease (CMT)","variants":["腓骨肌萎缩症","遗传性神经性肌萎缩"],"proposed_canonical":"腓骨肌萎缩症","basis":"本表 1184 行作“腓骨肌萎缩症”，全书 5347 行作“遗传性神经性肌萎缩”，同一疾病两译名；CMT 通行译名为腓骨肌萎缩症"},
+  {"en":"cGMP-dependent protein kinase (PKG)","variants":["环磷酸腺苷依赖蛋白激酶","环磷酸鸟苷依赖蛋白激酶"],"proposed_canonical":"环磷酸鸟苷依赖蛋白激酶","basis":"cGMP 与 cAMP 是两个不同第二信使，本表 973/1517 行 cAMP 译“环磷酸腺苷”，PKG 条目误用同一译名造成同一中文对应两个英文"},
+  {"en":"chaperone / Chaperone proteins","variants":["伴侣蛋白","伴侣蛋白"],"proposed_canonical":"伴侣蛋白","basis":"两条目中文一致但英文首字母大小写不统一，属体例不一致（建议英文统一小写）"}
+ ],
+ "notes":"本单元为中英对照表，英文原文取自 && 左侧，无需核对 PDF。1106/1140 行为注释行，未改动。另注意 1517 行 CREB binding protein (CBP) 中文误作“环磷酸腺苷应答元件结合蛋白”（应为 CBP/ CREB 结合蛋白），不在本单元行范围内，未提 patch，建议后续单元处理。"}

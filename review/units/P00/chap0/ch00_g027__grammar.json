@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g027",
+  "agent": "grammar",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 2418,
+      "line_end": 2418,
+      "original": "震动任务",
+      "replacement": "颤动-振动任务",
+      "category": "grammar-missing-component",
+      "severity": "major",
+      "rationale": "英文为 flutter-vibration task，含 flutter（约 25–50 Hz 的低频颤动）与 vibration（振动）两个并列成分；现译只剩「震动」，丢失了 flutter 这一关键刺激属性，且「震动」不能同时承担两个概念。",
+      "confidence": 0.68,
+      "basis": "第 2418 行英文原词；触觉心理物理学习惯以「颤动」译 flutter"
+    }
+  ],
+  "inventory": [],
+  "conflicts": [],
+  "notes": "第 2412 行 Fluorescent 首字母大写、第 2461 行 forward dynamic 用单数，均为左侧英文的问题，本任务不允许改左栏。术语层面的线状伪足、洛贝平、甲酰化多肽、形式线索等交术语 agent。"
+}

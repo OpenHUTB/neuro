@@ -1,0 +1,35 @@
+{"schema_version":"1.0","unit_id":"ch00_g088","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":7937,"line_end":7937,"original":"肌动蛋白","replacement":"$\\beta$-肌动蛋白",
+   "category":"term-translation","severity":"minor",
+   "rationale":"英文侧为 $\\beta$-actin（β 亚型），中文侧仅作“肌动蛋白”，丢失亚型限定；本表 160 行另有 actin=肌动蛋白，二者会混为一条。同表 7940、7943 的中文列均保留 $\\beta$- 前缀，此处应统一为“$\\beta$-肌动蛋白”。",
+   "confidence":0.8,"basis":"本表 160 行 actin 条目 + 7940/7943 的 $\\beta$- 前缀体例"},
+  {"id":"g002","line_start":7946,"line_end":7946,"original":"$\\gamma$分泌酶","replacement":"$\\gamma$-分泌酶",
+   "category":"term-consistency","severity":"minor",
+   "rationale":"希腊字母前缀与“分泌酶”之间缺连字符，与同表 $\\beta$-内啡肽、$\\beta$-促脂素及正文 chap64 的“$\\gamma$-分泌酶”写法不一致；补连字符统一体例，不改动任何命令。",
+   "confidence":0.9,"basis":"chap64.tex:348/351/359/361 均作 $\\gamma$-分泌酶"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"限制性间脑区","en":"zona limitans intrathalamica (ZLI)","source":"glossary","line_start":7931},
+  {"kind":"concept","zh":"Z 线","en":"Z line","source":"glossary","line_start":7934},
+  {"kind":"concept","zh":"肌动蛋白（β 亚型）","en":"$\\beta$-actin","source":"glossary","line_start":7937},
+  {"kind":"concept","zh":"$\\beta$-内啡肽","en":"$\\beta$-endorphin","source":"glossary","line_start":7940},
+  {"kind":"abbrev","zh":"$\\beta$-END","en":"$\\beta$-endorphin","source":"glossary","line_start":7940},
+  {"kind":"concept","zh":"$\\beta$-促脂素","en":"$\\beta$-lipotropin","source":"glossary","line_start":7943},
+  {"kind":"abbrev","zh":"$\\beta$-LPH","en":"$\\beta$-lipotropin","source":"glossary","line_start":7943},
+  {"kind":"concept","zh":"$\\gamma$分泌酶","en":"$\\gamma$-secretase","source":"glossary","line_start":7946},
+  {"kind":"symbol","zh":"希腊字母 $\\beta$/ $\\gamma$ 作词头","en":"Greek-letter prefix","source":"inferred","line_start":7937},
+  {"kind":"style","zh":"希腊字母词头后用连字符连接中文术语","en":"Greek prefix + hyphen convention","source":"inferred","line_start":7946}
+ ],
+ "conflicts":[
+  {"en":"$\\beta$-actin","variants":["肌动蛋白","β-肌动蛋白"],
+   "proposed_canonical":"β-肌动蛋白",
+   "basis":"本表 160 行 actin 已译“肌动蛋白”，β-actin 为其亚型，须保留 β；同表 7940/7943 中文列均保留 β- 前缀。"},
+  {"en":"$\\gamma$-secretase","variants":["γ分泌酶","γ-分泌酶"],
+   "proposed_canonical":"γ-分泌酶",
+   "basis":"chap64.tex:348/351/359/361 均作“$\\gamma$-分泌酶”；同表 β- 前缀条目亦用连字符，仅本行缺。"},
+  {"en":"zona limitans intrathalamica (ZLI)","variants":["限制性间脑区","间脑限制带"],
+   "proposed_canonical":"间脑限制带",
+   "basis":"zona 意为“带”、limitans 意为“限制”，通行译名为“间脑限制带”；现译“限制性间脑区”以“区”对 zona 且语序倒置。注意 chap45.tex:355/356/365/366 亦作“限制性间脑区”，若采纳需全书同步。"}
+ ],
+ "notes":"1) 本单元为术语表片段，按“只改 && 右侧中文、保留 LaTeX/\\href”约束提出 2 条 patch，均在 [7929,7955] 内。2) ZLI 译名与 chap45 正文 4 处一致，单独改术语表会造成新的不一致，故仅列冲突、不提 patch，建议全书统一时一并处理。3) 7934“Z 线”中拉丁字母与汉字间加空格与全书数字/拉丁字符排版习惯一致，未改。4) 7948–7949 多出空行及 7953–7954 的注释行按约束不得改动，未处理。5) “$\\beta$-促脂素”与通行译名“促脂素”相符，未改。"}

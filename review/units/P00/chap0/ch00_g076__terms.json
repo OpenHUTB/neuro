@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g076",
+  "agent": "terms",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 6833,
+      "line_end": 6833,
+      "original": "黑质-纹状体",
+      "replacement": "纹状体-黑质",
+      "category": "term-translation",
+      "severity": "major",
+      "rationale": "striatonigral 指纹状体→黑质方向的投射，与 nigrostriatal（黑质→纹状体）方向相反；现译“黑质-纹状体”把方向弄反，且与 nigrostriatal 译名撞车。",
+      "confidence": 0.88,
+      "basis": "chap38.tex:169 将 nigrostriatal 投射译为“黑质-纹状体投射”，同一译名不能用于反向通路；striato- 为纹状体的构词成分，nigral 为黑质。"
+    },
+    {
+      "id": "g002",
+      "line_start": 6848,
+      "line_end": 6848,
+      "original": "蓝斑下核",
+      "replacement": "蓝斑下核神经元",
+      "category": "term-translation",
+      "severity": "minor",
+      "rationale": "英文为 subceruleus neuron，现译漏掉 neuron，与第 4874 行 nucleus subceruleus（蓝斑下核）无法区分，词条信息缺失。",
+      "confidence": 0.9,
+      "basis": "chap44.tex:263 同一概念正文作“蓝斑下核神经元”；本表 4874 行已用“蓝斑下核”对应 nucleus subceruleus。"
+    },
+    {
+      "id": "g003",
+      "line_start": 6854,
+      "line_end": 6854,
+      "original": "近管状延伸杏仁核",
+      "replacement": "豆状核下延伸杏仁核",
+      "category": "term-translation",
+      "severity": "major",
+      "rationale": "sublenticular 中的 lenticular 指豆状核（lentiform/lenticular nucleus），并非“管状”；“近管状”是误译，丢失了解剖定位信息。",
+      "confidence": 0.86,
+      "basis": "sublenticular = 豆状核下；extended amygdala = 延伸杏仁核，SLEA 通行译名为“豆状核下延伸杏仁核”。"
+    },
+    {
+      "id": "g004",
+      "line_start": 6891,
+      "line_end": 6891,
+      "original": "丘脑黑质",
+      "replacement": "丘脑底-黑质",
+      "category": "term-consistency",
+      "severity": "minor",
+      "rationale": "subthalamonigral 由 subthalamo-（丘脑底）与 nigral（黑质）构成，“丘脑黑质”漏掉“底”，与本表 6894 行 subthalamus=丘脑底 及全书译法不一致。",
+      "confidence": 0.9,
+      "basis": "chap38.tex:169 作“丘脑底-黑质投射”；本表 6888 行 subthalamic nucleus=丘脑底核、6894 行 subthalamus=丘脑底。"
+    }
+  ],
+  "inventory": [
+    {"kind": "concept", "zh": "纹状体-黑质", "en": "striatonigral", "source": "glossary", "line_start": 6833},
+    {"kind": "concept", "zh": "黑质/中脑腹侧被盖区", "en": "substantia nigra and ventral tegmental area of the midbrain (SN/VTA)", "source": "glossary", "line_start": 6876},
+    {"kind": "abbrev", "zh": "黑质致密部", "en": "substantia nigra pars compacta (SNc, SNpc)", "source": "glossary", "line_start": 6879},
+    {"kind": "abbrev", "zh": "黑质网状部", "en": "substantia nigra pars reticulata (SNr)", "source": "glossary", "line_start": 6882},
+    {"kind": "abbrev", "zh": "丘脑底核", "en": "subthalamic nucleus (STN)", "source": "glossary", "line_start": 6888},
+    {"kind": "concept", "zh": "丘脑底-黑质", "en": "subthalamonigral", "source": "glossary", "line_start": 6891},
+    {"kind": "abbrev", "zh": "豆状核下延伸杏仁核", "en": "sublenticular extended amygdala (SLEA)", "source": "glossary", "line_start": 6854},
+    {"kind": "abbrev", "zh": "穹窿下器", "en": "subfornical organ (SFO)", "source": "glossary", "line_start": 6919},
+    {"kind": "abbrev", "zh": "室下区", "en": "subventricular zone (SVZ)", "source": "glossary", "line_start": 6901},
+    {"kind": "concept", "zh": "蓝斑下核神经元", "en": "subceruleus neuron", "source": "glossary", "line_start": 6848},
+    {"kind": "concept", "zh": "P 物质（肽物质）", "en": "substance P", "source": "glossary", "line_start": 6870},
+    {"kind": "abbrev", "zh": "癫痫突发意外死亡", "en": "sudden unexpected death in epilepsy (SUDEP)", "source": "glossary", "line_start": 6904},
+    {"kind": "abbrev", "zh": "婴儿猝死综合症", "en": "sudden infant death syndrome (SIDS)", "source": "glossary", "line_start": 6907},
+    {"kind": "concept", "zh": "海马下托", "en": "subiculum", "source": "glossary", "line_start": 6857},
+    {"kind": "style", "zh": "术语表体例：英文词条在 && 左、中文在右；长词条用 \\makecell[l]{} 折行；部分中文配 \\href 百度百科链接；综合症（非综合征）", "en": "glossary row format", "source": "glossary", "line_start": 6860}
+  ],
+  "conflicts": [
+    {
+      "en": "striatonigral",
+      "variants": ["黑质-纹状体", "纹状体-黑质"],
+      "proposed_canonical": "纹状体-黑质",
+      "basis": "striatonigral 为纹状体→黑质；书内 nigrostriatal 已译“黑质-纹状体”（chap38.tex:169），两者方向必须区分。"
+    },
+    {
+      "en": "sublenticular extended amygdala (SLEA)",
+      "variants": ["近管状延伸杏仁核", "豆状核下延伸杏仁核"],
+      "proposed_canonical": "豆状核下延伸杏仁核",
+      "basis": "lenticular 指豆状核，sublenticular=豆状核下；“近管状”无解剖学依据。"
+    },
+    {
+      "en": "subthalamonigral",
+      "variants": ["丘脑黑质", "丘脑底-黑质"],
+      "proposed_canonical": "丘脑底-黑质",
+      "basis": "全书 subthalamus=丘脑底（chap33.tex:659、chap38.tex），chap38.tex:169 作“丘脑底-黑质投射”。"
+    },
+    {
+      "en": "subventricular zone (SVZ)",
+      "variants": ["室下区", "脑室下区"],
+      "proposed_canonical": "脑室下区",
+      "basis": "正文 chap46.tex:199/225/458/476 多作“脑室下区”（336 行一处作“室下区”），为标准译名；若统一，3302 行 ISVZ“室下内侧区”、5061 行 OSVZ“室下外侧区”须并改为“脑室下区内侧区/外侧区”（均在本单元 6831–6922 之外，未出 patch）。"
+    },
+    {
+      "en": "substance P",
+      "variants": ["P 物质", "肽物质"],
+      "proposed_canonical": "P 物质",
+      "basis": "P 物质为标准译名，本表以“P 物质（肽物质）”并列两种写法；但正文章03/14/16/20 大量作“肽物质”，属全书级不统一，需跨单元统一后再定（本单元不单独改右侧）。"
+    },
+    {
+      "en": "temporoparietal junction",
+      "variants": ["颞顶联合区", "颞顶叶交界处"],
+      "proposed_canonical": "颞顶联合区",
+      "basis": "本表 6842 行作“颞顶联合区”；chap56.tex:968 作“颞顶叶交界处”，标准译名为颞顶联合区（TPJ）。"
+    }
+  ],
+  "notes": "本段为术语表 S 字母段（6831–6922 行），英文原文取自 && 左侧，未查 PDF。①结构问题：subfornical organ 出现两行（6851“Subfornical organ&&穹窿下器”、6919“subfornical organ (SFO)&&穹窿下器”），建议编辑合并并保留缩写，属去重而非改译，未出 patch。②左侧英文问题不在可改范围：6842“STS-temporalparietal junction”缺空格/连字符（STS 见 6950 行“superior temporal sulcus (STS)”）；6836/6839/6910 英文首字母大小写不统一（Striatum、Striola、Sulcus limitans 与多数小写词条混用）。③经核查保留不改：6839 Striola→弧形微纹、6867 subplate→底板（与 floor plate 同译“底板”为通行做法）、6857 subiculum→海马下托（与 chap04/chap27 一致）、6864 Submodality→亚模态（与 chap04/chap17/chap18 一致）、6904 癫痫突发意外死亡（直译可接受）、6907“综合症”符合 CHANGELOG 最新决策；6876“黑质/中脑腹侧被盖区”与 chap38“黑质致密部/腹侧被盖区”对应 SN/VTA 缩写，可接受。④语料依据均为正文 .tex 行号。"
+}

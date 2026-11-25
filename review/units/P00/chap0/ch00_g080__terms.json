@@ -1,0 +1,36 @@
+{"schema_version":"1.0","unit_id":"ch00_g080","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":7216,"line_end":7216,"original":"促甲状腺素释放激素","replacement":"促甲状腺激素释放激素",
+   "category":"术语统一","severity":"minor","rationale":"同一激素名称在本单元内不一致：7213 行 thyrotropin 译“促甲状腺激素”，而 TRH 译“促甲状腺素释放激素”，漏“激素”二字。标准译名及同类词（CRH→促肾上腺皮质激素释放激素）均作“促甲状腺激素释放激素”。","confidence":0.85,"basis":"7213 行 thyrotropin→促甲状腺激素；术语表 1504 行 corticotropin-releasing hormone→促肾上腺皮质激素释放激素（结构类比）。"},
+  {"id":"g002","line_start":7229,"line_end":7229,"original":"帝姆$\\cdot$布利斯","replacement":"蒂莫西$\\cdot$布利斯",
+   "category":"术语统一","severity":"minor","rationale":"Tim Bliss 与 7241 行 Timothy Bliss 为同一人（LTP 共同发现者），本附表却给出两个中文名；且“帝姆”不是 Tim 的通行音译（通行作“蒂姆”/全名“蒂莫西”）。与该表 7241 行及 7238 行 Timothy 的译法统一为“蒂莫西·布利斯”。","confidence":0.75,"basis":"7241 行 Timothy Bliss→蒂莫西$\\cdot$布利斯；7238 行 Timothy syndrome→蒂莫西综合症；同一人名应采用同一规范译名。"},
+  {"id":"g003","line_start":7247,"line_end":7247,"original":"顶连","replacement":"尖端连接",
+   "category":"术语错误","severity":"minor","rationale":"tip link 在正文中统一译作“尖端连接”（chap26 第 421、422、430、443–449、500–534、619–658 行等十余处均用此译名），附表缩写“顶连”与正文不一致，且非通行术语。","confidence":0.9,"basis":"chap26.tex 全文 tip link 均译“尖端连接”；术语表应服从正文统一用法。"},
+  {"id":"g004","line_start":7268,"line_end":7268,"original":"血管紧张性活动","replacement":"紧张性活动",
+   "category":"术语错误","severity":"major","rationale":"tonic activity 指神经元持续（紧张性）放电/活动，不含“血管”义；“血管紧张性活动”系误译，且与 chap32 第 89 行 tonic→“紧张性活动”的用法冲突。该错误已波及 chap38 正文两处（第 107、431 行，均作“血管紧张性活动”），本行作为附表规范条目应先改正。","confidence":0.88,"basis":"chap32.tex:89 行 tonic→紧张性活动；tonic activity 在神经生理语境为紧张性（持续）活动，vascular 才译“血管的”。"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"促甲状腺激素","en":"Thyrotropin (TSH)","source":"glossary","line_start":7213},
+  {"kind":"concept","zh":"促甲状腺激素释放激素","en":"Thyrotropin-releasing hormone (TRH)","source":"glossary","line_start":7216},
+  {"kind":"concept","zh":"胸腺嘧啶","en":"Thymine (T)","source":"glossary","line_start":7210},
+  {"kind":"concept","zh":"苏氨酸","en":"threonine (Thr)","source":"glossary","line_start":7198},
+  {"kind":"concept","zh":"苏氨酸-286","en":"threonine-286 (Thr286)","source":"glossary","line_start":7201},
+  {"kind":"concept","zh":"三线平分任务","en":"three-line bisection task","source":"glossary","line_start":7204},
+  {"kind":"concept","zh":"抽动","en":"tics","source":"glossary","line_start":7223},
+  {"kind":"concept","zh":"潮气量","en":"tidal volume","source":"glossary","line_start":7226},
+  {"kind":"concept","zh":"蒂莫西·布利斯","en":"Tim Bliss / Timothy Bliss","source":"glossary","line_start":7229},
+  {"kind":"concept","zh":"无节律基因/无节律蛋白","en":"tim gene (tim) / TIM","source":"glossary","line_start":7232},
+  {"kind":"concept","zh":"耳鸣","en":"tinnitus","source":"glossary","line_start":7244},
+  {"kind":"concept","zh":"尖端连接","en":"tip link","source":"glossary","line_start":7247},
+  {"kind":"concept","zh":"紧张性活动","en":"tonic activity","source":"glossary","line_start":7268},
+  {"kind":"concept","zh":"音调拓扑映射","en":"tonotopic map","source":"glossary","line_start":7271},
+  {"kind":"style","zh":"综合症（CHANGELOG 统一体例）","en":"syndrome","source":"glossary","line_start":7238}
+ ],
+ "conflicts":[
+  {"en":"tip link","variants":["顶连","尖端连接"],"proposed_canonical":"尖端连接","basis":"chap26.tex 十余处均译“尖端连接”，附表 7247 行“顶连”与之冲突；tip=尖端、link=连接，为通行译法。"},
+  {"en":"tonic activity","variants":["血管紧张性活动","紧张性活动"],"proposed_canonical":"紧张性活动","basis":"chap32.tex:89 行 tonic→紧张性活动；7268 行及 chap38 第 107、431 行的“血管紧张性活动”系“血管”误加，建议正文另处一并修订。"},
+  {"en":"Tim Bliss / Timothy Bliss（同一人）","variants":["帝姆$\\cdot$布利斯","蒂莫西$\\cdot$布利斯"],"proposed_canonical":"蒂莫西$\\cdot$布利斯","basis":"7229 与 7241 行为同一人；7238 行 Timothy 译“蒂莫西”，应统一；本单元存在两条重复条目，建议后续合并。"},
+  {"en":"Thyrotropin-releasing hormone (TRH)","variants":["促甲状腺素释放激素","促甲状腺激素释放激素"],"proposed_canonical":"促甲状腺激素释放激素","basis":"7213 行 thyrotropin→促甲状腺激素；同类词 CRH（1504 行）译“促肾上腺皮质激素释放激素”，TRH 应保持“激素释放激素”结构。"},
+  {"en":"Susumu Tonegawa / Tonegawa Susumu","variants":["Susumu Tonegawa（6986 行）","Tonegawa Susumu (Tonegawa)（7265 行）"],"proposed_canonical":"Susumu Tonegawa","basis":"同一人名两条重复条目，且本表通行名前姓后体例（Masao Ito、Yasushi Miyashita）；7265 行英文侧不在本任务可改范围（仅可改 && 右侧中文），建议另处合并。"}
+ ],
+ "notes":"本单元为中英对照术语表，英文原文即表格左栏，source 统一记 glossary。已核对：（1）Timothy syndrome/Tourette syndrome/Rett syndrome 均作“综合症”，符合 CHANGELOG“综合征→综合症”决策，不冲突；（2）tonotopic/topographic/visuotopic map（7271、7274、7737 行）统一用“拓扑映射”，内部一致，未改；（3）7259 行英文侧 “Todd paralysisc” 疑为排版衍字（应为 Todd paralysis），因只允许改 && 右侧中文，未改动，建议另处修复；（4）重复条目：Tim Bliss/Timothy Bliss、Tonegawa 两种英文词序、tibialis anterior（7220）与 anterior tibial muscle（518）均为同一概念重复收录，建议后续术语表清理时合并；（5）Thunberg→桑伯格、Torsten Wiesel→托斯坦·威泽尔 等人名音译存在多种通行写法，超出术语错误范围，未作规范。"}

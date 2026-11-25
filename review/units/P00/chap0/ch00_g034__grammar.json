@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g034",
+  "agent": "grammar",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 3032,
+      "line_end": 3032,
+      "original": "（黑-伯反射，黑林-伯鲁反射）",
+      "replacement": "（黑-伯反射、黑林-伯鲁反射）",
+      "category": "grammar-punctuation",
+      "severity": "minor",
+      "rationale": "括号内是两个并列的别名，汉语并列词语之间用顿号而非逗号；此处逗号会被读成对同一别名作补充说明。",
+      "confidence": 0.6,
+      "basis": "第 3032 行；同表并列结构（如 2939「霍尔登$\\cdot$凯弗$\\cdot$哈特兰」外的并列项）均用顿号"
+    }
+  ],
+  "inventory": [],
+  "conflicts": [],
+  "notes": "同一括号内 Hering 先作「黑-伯」又作「黑林-伯鲁」，同一人两种简称并存，属译名统一问题，交术语 agent 定夺（缩略别名与全名别名并列本身可以保留）。第 3085 行 Hoffimann-reflex 的英文拼写有误（Hoffmann），左栏不可改。第 3067 行「高阈值或高压激活」省略了中心语「通道」，但该条本身是对 HVA 通道类别的界定，补字会与 makecell 断行冲突，未出 patch。"
+}

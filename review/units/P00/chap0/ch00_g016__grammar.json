@@ -1,0 +1,11 @@
+{"schema_version":"1.0","unit_id":"ch00_g016","agent":"grammar","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":1379,"line_end":1379,"original":"computed tomographic (CT)","replacement":"computed tomography (CT)",
+   "category":"术语翻译错误","severity":"minor","rationale":"缩写 CT 的标准全称是 computed tomography（计算机断层扫描）。“computed tomographic”是形容词形式，缺少中心词 tomography，与括号内的缩写 (CT) 不对应，属术语条目书写错误。","confidence":0.85,"basis":"CT 通行全称 computed tomography；computed tomographic 仅为定语形式，不能作为独立术语条目。"},
+  {"id":"g002","line_start":1382,"line_end":1382,"original":"条件反射","replacement":"条件反应",
+   "category":"术语翻译错误","severity":"major","rationale":"英文条目为 conditioned response (CR)，指条件刺激引起的反应，通行译名为“条件反应”；“条件反射”对应 conditioned reflex，是另一概念。该表下一行 conditioned stimulus (CS) 译“条件刺激”，此处若作“条件反射”则 CS–CR 这一配对在译名上失去对应关系。","confidence":0.85,"basis":"条件反应（conditioned response, CR）与条件反射（conditioned reflex）为不同术语；经典条件作用中 CS 引发 CR。"},
+  {"id":"g003","line_start":1413,"line_end":1413,"original":"同时发生探测器","replacement":"重合检测器",
+   "category":"搭配不当","severity":"minor","rationale":"coincidence detector 指检测两路输入在极短时间内同时到达的神经元或电路，“同时发生探测器”为逐词直译，“探测器”在汉语中多指仪器装置，与“神经元/回路”搭配不合；神经科学文献通行作“重合检测（器）”。此处仅对该条目作局部修正，不涉及全书统一译名。","confidence":0.6,"basis":"coincidence detection 在神经科学中通行译作“重合检测”，相应结构称“重合检测器”。"}
+ ],
+ "inventory":[],"conflicts":[],
+ "notes":"本小节为术语表中英对照条目（1368–1458 行）。已核对条目内英文与中文的对应关系：1373 CMAP、1376 复合神经动作电位、1388 传导性失语症、1407 CAH、1420 双眼同向运动、1440 接触蛋白相关蛋白2、1449 对侧空间忽视症等均无语法或译名问题。1396、1418、1422–1423 行为 % 注释，未改动；1446 行 \\makecell 内部换行结构保持原样。1398 行人名“艾克诺默”与 1455 行 convergence“汇聚”属译名取舍问题，证据不足，未提出改动。"}

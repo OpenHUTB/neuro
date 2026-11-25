@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g030",
+  "agent": "grammar",
+  "status": "ok",
+  "patches": [],
+  "inventory": [],
+  "conflicts": [],
+  "notes": "本段 2647–2738 共 30 余条，均为「英文 && 中文 \\\\」的规范行式，人名一律用 $\\cdot$，未见错别字、成分残缺、搭配或标点问题。第 2658 行英文 genotypephenotype 缺连字符、第 2723 行 makecell 断行均属左栏或排版层面，不构成中文正文错误。第 2714 行「光滑皮肤」是译名问题，交术语 agent。"
+}

@@ -1,0 +1,22 @@
+{"schema_version":"1.0","unit_id":"ch00_g075","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":6744,"line_end":6744,"original":"布鲁希纳","replacement":"普鲁西纳",
+   "category":"术语翻译错误","severity":"major",
+   "rationale":"Stanley Prusiner（朊病毒发现者、诺贝尔奖得主）通行中文译名为“斯坦利·普鲁西纳”，现译“布鲁希纳”系人名音译错误。仅修正姓氏，不改动“史坦利”的写法（全书名称统一由术语 agent 处理）。",
+   "confidence":0.95,"basis":"通行译名（中文维基百科等均为‘斯坦利·B·普鲁西纳’）"},
+  {"id":"g002","line_start":6757,"line_end":6757,"original":"星形无长突细胞","replacement":"星爆无长突细胞",
+   "category":"术语翻译错误","severity":"minor",
+   "rationale":"starburst amacrine cell 指视网膜中呈“星爆”状树突的无长突细胞，通行译名为“星爆无长突细胞”；“星形”对应 stellate（本表 stellate cell 已译‘星形细胞’），易造成两个不同细胞类型混淆。",
+   "confidence":0.7,"basis":"神经科学通行译法：starburst→星爆，stellate→星形/星状"},
+  {"id":"g003","line_start":6773,"line_end":6773,"original":"阶梯函数","replacement":"陡峭函数",
+   "category":"术语翻译错误","severity":"minor",
+   "rationale":"“阶梯函数/阶跃函数”对应的是 step function；steep function 指变化陡峭的函数，应译“陡峭函数”（或“陡变函数”），此处与英文术语不对应。",
+   "confidence":0.7,"basis":"数学/神经科学术语对照：step function=阶跃（阶梯）函数，steep=陡峭"},
+  {"id":"g004","line_start":6815,"line_end":6815,"original":"刺激响应","replacement":"刺激反应",
+   "category":"术语翻译错误","severity":"minor",
+   "rationale":"stimulus-response 在神经科学中通行译为“刺激-反应”，“response”对应“反应”而非工程学语境的“响应”。",
+   "confidence":0.65,"basis":"领域通行译法：response→反应（如刺激-反应关系）"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"另观察到可供术语 agent 参考的不统一现象（本 agent 不决定）：同一 Stanley 在 6741 作‘斯坦利’、6744/6747 作‘史坦利’；Stephen Kuffler 与 Steven Kuffler 重复收录（实际为同一人 Stephen W. Kuffler）；Sten Grillner 译作‘格瑞那’、Steven McCarroll 译作‘麦卡罗’，音译似有脱漏，因把握不足未提 patch。"}

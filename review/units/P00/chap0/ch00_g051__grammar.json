@@ -1,0 +1,12 @@
+{"schema_version":"1.0","unit_id":"ch00_g051","agent":"grammar","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":4583,"line_end":4583,"original":"mygdala","replacement":"amygdala",
+   "category":"错别字","severity":"major","rationale":"词条英文漏掉首字母 a，\"mygdala\" 并非真实英文词；对应中文\"杏仁核\"正是 amygdala，属漏字型错别字。","confidence":0.97,"basis":"英文单词拼写常识 + 同行中文\"杏仁核\"及本书第 384 行 amygdala 词条佐证"},
+  {"id":"g002","line_start":4601,"line_end":4601,"original":"肌強直蛋白激酶","replacement":"肌强直蛋白激酶",
+   "category":"错别字","severity":"minor","rationale":"\"強\"为繁体字形，与全书简体体例不符（繁简混用）；本书他处均作\"肌强直\"（如第 5653、5817 行）。","confidence":0.95,"basis":"style_rules 一.1 繁简混用；preface.tex 5653/5817 行用字"},
+  {"id":"g003","line_start":4553,"line_end":4553,"original":"蕈体","replacement":"蘑菇体",
+   "category":"术语翻译错误","severity":"major","rationale":"mushroom body 的通行中文译名为\"蘑菇体\"，且本书正文（chap29、chap53 共 5 处）全部使用\"蘑菇体\"，词条\"蕈体\"与正文不一致，读者按词条回查会找不到对应术语。仅作本词条局部修正，不涉及全书统一决策。","confidence":0.8,"basis":"style_rules 一.8；chap29.tex:387/431/433、chap53.tex:646/647 的正文用词"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"1) 修正 g001 后，第 4583 行将与第 384 行既有词条 amygdala; amygdaloid (Am) 重复，是否删除该重复条目需编辑决定，本次不作处理。2) 第 4623 行 nystagmus 按字母序应位于 Nairan/Naja/Nancy 之后靠后位置，词条排序错乱属编排问题，非语法错误，未提 patch。3) 第 4565 行 mustached bat 译\"胡须蝙蝠\"与 chap28 正文一致，虽与通常译名\"髭蝠\"不同，但属全书统一问题，留给术语 agent。"}

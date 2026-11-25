@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g029",
+  "agent": "terms",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 2595,
+      "line_end": 2595,
+      "original": "呕吐反射",
+      "replacement": "咽反射",
+      "category": "term-mistranslation",
+      "severity": "major",
+      "rationale": "gag reflex 是触碰咽后壁引起的「咽反射」，属保护性气道反射；「呕吐反射」是 emetic/vomiting reflex，为另一个反射。",
+      "confidence": 0.7,
+      "basis": "第 2595 行 gag reflex；生理学通行译名"
+    },
+    {
+      "id": "g002",
+      "line_start": 2619,
+      "line_end": 2619,
+      "original": "肠胃反射",
+      "replacement": "胃肠反射",
+      "category": "term-mistranslation",
+      "severity": "minor",
+      "rationale": "gastrointestinal 的顺序是胃→肠，「胃肠」为规范词序；「肠胃」是口语倒序，且与本表其他解剖词序（胃肠）不一致。",
+      "confidence": 0.78,
+      "basis": "第 2619 行 gastrointestinal reflexes；中文解剖学词序惯例"
+    }
+  ],
+  "inventory": [
+    {
+      "kind": "concept",
+      "zh": "肌梭运动系统",
+      "en": "fusimotor system",
+      "source": "glossary",
+      "line_start": 2559
+    },
+    {
+      "kind": "concept",
+      "zh": "未来感受野",
+      "en": "future receptive field (FRF)",
+      "source": "glossary",
+      "line_start": 2562
+    },
+    {
+      "kind": "concept",
+      "zh": "纤维状肌动蛋白",
+      "en": "F-Actin",
+      "source": "glossary",
+      "line_start": 2577
+    },
+    {
+      "kind": "concept",
+      "zh": "G-蛋白偶联受体",
+      "en": "G protein-coupled receptors",
+      "source": "glossary",
+      "line_start": 2580
+    },
+    {
+      "kind": "abbrev",
+      "zh": "G蛋白门控的内向整流钾（缺「通道」）",
+      "en": "G protein-gated inward-rectifier K+ (GIRK)",
+      "source": "glossary",
+      "line_start": 2583
+    },
+    {
+      "kind": "concept",
+      "zh": "γ运动神经元",
+      "en": "gamma motor neuron",
+      "source": "glossary",
+      "line_start": 2586
+    },
+    {
+      "kind": "abbrev",
+      "zh": "γ-氨基丁酸转运蛋白",
+      "en": "GABA transporter (GAT)",
+      "source": "glossary",
+      "line_start": 2589
+    },
+    {
+      "kind": "concept",
+      "zh": "呕吐反射",
+      "en": "gag reflex",
+      "source": "glossary",
+      "line_start": 2595
+    },
+    {
+      "kind": "concept",
+      "zh": "增益场",
+      "en": "gain field",
+      "source": "glossary",
+      "line_start": 2598
+    },
+    {
+      "kind": "concept",
+      "zh": "细胞间隙连接",
+      "en": "gap junction",
+      "source": "glossary",
+      "line_start": 2607
+    },
+    {
+      "kind": "concept",
+      "zh": "间隙连接通道",
+      "en": "gap-junction channel",
+      "source": "glossary",
+      "line_start": 2610
+    },
+    {
+      "kind": "concept",
+      "zh": "肠胃反射",
+      "en": "gastrointestinal reflexes",
+      "source": "glossary",
+      "line_start": 2619
+    },
+    {
+      "kind": "concept",
+      "zh": "凝视诱发性眼震",
+      "en": "gaze-evoked nystagmus",
+      "source": "glossary",
+      "line_start": 2625
+    },
+    {
+      "kind": "abbrev",
+      "zh": "广泛性焦虑障碍",
+      "en": "Generalized anxiety disorder (GAD)",
+      "source": "glossary",
+      "line_start": 2634
+    },
+    {
+      "kind": "abbrev",
+      "zh": "钙瞬变的遗传标记",
+      "en": "genetic markers of calcium transients (GCaMPs)",
+      "source": "glossary",
+      "line_start": 2640
+    }
+  ],
+  "conflicts": [
+    {
+      "en": "GAD",
+      "variants": [
+        "广泛性焦虑障碍（2634）",
+        "谷氨酸脱羧酶（2756）"
+      ],
+      "proposed_canonical": "两义并存时须在缩写后加限定：GAD（焦虑障碍）/GAD67（谷氨酸脱羧酶）",
+      "basis": "同一缩写在同一张对照表中指向疾病与酶两个概念，且 2756 行只写 GAD"
+    },
+    {
+      "en": "gap junction",
+      "variants": [
+        "细胞间隙连接（2607）",
+        "间隙连接（全书 2 处）",
+        "间隙连接通道（2610）"
+      ],
+      "proposed_canonical": "间隙连接",
+      "basis": "同表相邻两行不一致；全书未见「缝隙连接」，故以「间隙连接」为基准而非另立新名"
+    },
+    {
+      "en": "transporter",
+      "variants": [
+        "转运蛋白（2589 GAT、2783 GLYT2，全书 14 处）",
+        "转运体（2777 GLT，全书 4 处）"
+      ],
+      "proposed_canonical": "转运蛋白",
+      "basis": "同一词根在相邻词条内两译，且「转运蛋白」占多数"
+    }
+  ],
+  "notes": "第 2640 行 GCaMPs 的中文「钙瞬变的遗传标记」是按英文 genetic markers 直译，GCaMP 实为遗传编码钙指示剂；因左侧英文本身如此，未出 patch，仅备查。第 2601 行 galanin=甘丙肽、2604 Galen=盖伦 均无误。"
+}

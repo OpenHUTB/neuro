@@ -1,0 +1,65 @@
+{
+ "unit_id": "ch00_g083",
+ "applied": [
+  {
+   "unit_id": "ch00_g083",
+   "line_start": 7479,
+   "original": "泛蛋白水解酶",
+   "replacement": "泛素水解酶",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "ubiquitin 在同表 7476 行译为“泛素”、7482 行 ubiquitin ligase 译为“泛素连接酶”，chap53 正文亦作“泛素水解酶”；“泛蛋白”为旧译且与全书不一致。",
+   "basis": "本表 7476 ubiquitin=泛素、7482 ubiquitin ligase=泛素连接酶；chap53.tex:324“一种泛素水解酶”。",
+   "confidence": 0.95,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch00_g083",
+   "line_start": 7495,
+   "original": "非条件反射",
+   "replacement": "非条件反应",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "英文为 unconditioned response (UR)，response 应译“反应”；“反射”对应 reflex，与同表 7498 行 unconditioned stimulus=非条件刺激不能配对为“刺激-反射”，经典条件作用术语为“非条件反应”。",
+   "basis": "条件作用通行术语：unconditioned response (UR)=非条件（无条件）反应，unconditioned stimulus (US)=非条件刺激；reflex=反射。",
+   "confidence": 0.92,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch00_g083",
+   "line_start": 7519,
+   "original": "使用性行为",
+   "replacement": "使用行为",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "utilization behavior 指额叶损伤后对眼前物品的强迫性抓握使用，通行译法为“使用行为”或“利用行为”；现译“使用性行为”多一“性”字，易被误读为“使用性/性行为”，语义错误。",
+   "basis": "神经心理学通行译名：utilization behavior=使用行为（利用行为）；“-性”非英文构词成分，系衍字。",
+   "confidence": 0.78,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch00_g083",
+   "line_start": 7540,
+   "original": "空泡型氢离子三磷酸腺苷转运酶",
+   "replacement": "空泡型氢离子三磷酸腺苷酶",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "ATPase 即“三磷酸腺苷酶”（本表 200 行 adenosine triphosphatases (ATPase)=三磷酸腺苷酶），译文中“转运”二字无对应英文成分，属误加，使术语变成“转运酶”（transportase）而失真。",
+   "basis": "本表 200 行 ATPase=三磷酸腺苷酶；vacuolar-type H+-ATPase 通译“空泡型（液泡型）H+ 三磷酸腺苷酶/质子泵”。",
+   "confidence": 0.85,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch00_g083",
+   "line_start": 7552,
+   "original": "终板血管器官",
+   "replacement": "终板血管器",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "血管器（organum vasculosum）为脑室周器官的规范译名，本表 6851、6919 行 subfornical organ 均译“穹窿下器”；OVLT 应作“终板血管器”，与同表体例一致。",
+   "basis": "本表 6851/6919 行 subfornical organ=穹窿下器；脑室周器官（circumventricular organs）规范译名用“器”，OVLT=终板血管器。",
+   "confidence": 0.75,
+   "agent": "grammar"
+  }
+ ]
+}

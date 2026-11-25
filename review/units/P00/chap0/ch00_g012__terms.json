@@ -1,0 +1,35 @@
+{"schema_version":"1.0","unit_id":"ch00_g012","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"t001","line_start":1039,"line_end":1039,"original":"凹陷蛋白","replacement":"小窝蛋白",
+   "category":"术语翻译错误","severity":"minor",
+   "rationale":"caveolin 是 caveolae（细胞膜小窝/胞膜窖）的标志蛋白，细胞生物学通行中文名为「小窝蛋白」（亦作「窖蛋白」）。「凹陷蛋白」是照 caveola 字面「凹陷」直译，既非通行译名，也易与 invagination 相关概念混淆，属术语误译。",
+   "confidence":0.7,"basis":"caveolin/caveolae 的细胞生物学通行译名（小窝、小窝蛋白）；本表该词条英文为 Caveolin，仅此一处，无书内异名可依"},
+  {"id":"t002","line_start":1018,"line_end":1018,"original":"酪蛋白-1激酶","replacement":"酪蛋白激酶1",
+   "category":"术语翻译错误","severity":"minor",
+   "rationale":"casein kinase 1（CK1）的规范中文名为「酪蛋白激酶1」，数字 1 是激酶家族编号，应置于「激酶」之后；原译「酪蛋白-1激酶」把 1 附在「酪蛋白」上，读作「酪蛋白-1」这一并不存在的底物，与 ε/δ 同属 CK1 家族的表述相矛盾。",
+   "confidence":0.6,"basis":"casein kinase 1 家族（CK1ε/CK1δ）的通行命名；英文条目 casein-1 kinase epsilon or delta 中 epsilon/delta 即 CK1 的两种亚型"}
+ ],
+ "inventory":[
+  {"kind":"style","zh":"每行一条「英文 && 中文 \\\\」，条目间以 \\midrule 分隔","en":"glossary table row format","source":"glossary","line_start":1006},
+  {"kind":"style","zh":"人名音译以 $\\cdot$ 作间隔号（卡尔$\\cdot$奥尔森、卡尔$\\cdot$韦尼克）","en":"interpunct in transliterated personal names","source":"glossary","line_start":1006},
+  {"kind":"concept","zh":"酪蛋白-1激酶ε或δ","en":"casein-1 kinase epsilon or delta (CK1ε/CK1δ)","source":"glossary","line_start":1018},
+  {"kind":"concept","zh":"分类知觉","en":"categorical perception","source":"glossary","line_start":1030},
+  {"kind":"concept","zh":"连环蛋白","en":"catenin","source":"glossary","line_start":1033},
+  {"kind":"abbrev","zh":"尾核","en":"caudate (CD)","source":"glossary","line_start":1036},
+  {"kind":"concept","zh":"凹陷蛋白","en":"Caveolin","source":"glossary","line_start":1039},
+  {"kind":"abbrev","zh":"大麻素受体","en":"CB1 cannabinoid receptors","source":"glossary","line_start":1045},
+  {"kind":"concept","zh":"抗凋亡基因 / 抗凋亡蛋白","en":"Ced-9 / Ced-9 protein","source":"glossary","line_start":1048},
+  {"kind":"concept","zh":"细胞集合","en":"cell assembly","source":"glossary","line_start":1056},
+  {"kind":"abbrev","zh":"质心","en":"center of mass (CoM)","source":"glossary","line_start":1065},
+  {"kind":"abbrev","zh":"压力中心","en":"center of pressure (CoP)","source":"glossary","line_start":1068},
+  {"kind":"concept","zh":"中枢自主神经网络","en":"central autonomic network","source":"glossary","line_start":1071},
+  {"kind":"abbrev","zh":"中央灰质区","en":"central gray region (CG)","source":"glossary","line_start":1083},
+  {"kind":"abbrev","zh":"中枢神经系统","en":"central nervous system (CNS)","source":"glossary","line_start":1086}
+ ],
+ "conflicts":[
+  {"en":"caveolin","variants":["凹陷蛋白","小窝蛋白","窖蛋白"],"proposed_canonical":"小窝蛋白",
+   "basis":"细胞生物学通行译名；caveolae 译「小窝」，其结构蛋白 caveolin 相应作「小窝蛋白」，「窖蛋白」为可接受别名，「凹陷蛋白」系字面直译，不宜作正名"},
+  {"en":"casein kinase 1 (CK1)","variants":["酪蛋白-1激酶","酪蛋白激酶1"],"proposed_canonical":"酪蛋白激酶1",
+   "basis":"激酶家族命名规则：家族名在前、编号在后（如 protein kinase A=蛋白激酶A），CK1 应作「酪蛋白激酶1」"}
+ ],
+ "notes":"1) 1045 行「大麻素受体」漏译限定成分 CB1，已由本单元 grammar agent 提出（g001），为避免同一行重复 patch 冲突，此处不重复提出，建议采信该条。2) 1036 行「caudate (CD) 尾核」：通行解剖名虽作「尾状核」，但本表 1866、7570 行已统一作「背侧尾核」「腹侧尾核」，「尾核」为书内既定简称，属内部一致，故不作改动，仅备查。3) 1006/1009 行人名间隔号用 $\\cdot$，与中文标点「·」体例略异，但改则须删去 \\cdot，违反「命令集合不变」，故只登记不改。4) 1050–1051 行为 % 注释行（含「所必须的」），按规则不得改动。5) 本段其余条目（carotid sinus、cartwheel cell、Caspase、catalytic subunit、COMT、catenin、cell line、central core disease 等）译名与通行译法一致，未列 patch。"}

@@ -1,0 +1,17 @@
+{
+ "unit_id": "ch00_g018",
+ "applied": [
+  {
+   "unit_id": "ch00_g018",
+   "line_start": 1562,
+   "original": "膜状板",
+   "replacement": "表皮板",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "cuticular plate 指毛细胞顶端由致密肌动蛋白构成的板状结构，中文解剖/生理文献通作“表皮板”（或“角质板”）；“膜状板”把 cuticular（角质/表皮的）误读为“膜状”，改变了所指结构，属明显误译。",
+   "basis": "本行左栏英文 cuticular plate；耳蜗与前庭毛细胞解剖学的通行中文译名（表皮板/角质板），非“膜状板”",
+   "confidence": 0.62,
+   "agent": "terms"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{"schema_version":"1.0","unit_id":"ch00_g061","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":5525,"line_end":5525,"original":"(PP)","replacement":"(PPC)",
+   "category":"术语翻译错误","severity":"minor",
+   "rationale":"词条 posterior parietal cortex 的括注缩写写作 PP，与规范缩写不符：原书正文一律作 posterior parietal cortex (PPC)（英文 PDF pages/851.txt 第 17 行、pages/852.txt 第 39 行、pages/853.txt 第 2 行），且 PP 在原书图 46–5 中已被用作 preplate 的缩写（pages/1182.txt 第 10 行）；同一术语表第 5617 行也另收“Posterior Parietal Cortex (PPC)”一条。括注 PP 易与 preplate 的 PP 混淆，属缩写错误。",
+   "confidence":0.8,
+   "basis":"英文 PDF pages/851.txt 第 17 行、pages/852.txt 第 39 行、pages/853.txt 第 2 行（posterior parietal cortex (PPC)）；pages/1182.txt 第 10 行（PP, preplate）；chap0/preface.tex 第 5617 行同义条目作 Posterior Parietal Cortex (PPC)"}
+ ],
+ "inventory":[],"conflicts":[],
+ "notes":"本段为术语表词条（longtable 内部），patch 只改括号内缩写，未触碰表格分隔符与结构，行号与行数不变。核对过但按规则未改的疑点：①第 5467 行 Piriform cortex 与第 5904 行 pyriform cortex 重复登记，均译“梨状皮层”，建议术语 agent 合并；②第 5525 行 posterior parietal cortex 与第 5617 行 Posterior Parietal Cortex (PPC) 重复，两行仅大小写不同（本单元已把前者括注改为 PPC）；③第 5549 行 primary somatosensory cortex 译“初级体感皮层”，第 5717 行同一词条（括注 S-I, S1）译“初级躯体感觉皮层”，两种译名并存，属全书术语统一范畴；④第 5522 行 posterior column 译“脊髓后柱”，而正文第 4 章第 141、142、217、259–261 行及第 19 章多处以“背柱”对译同一结构（英文 PDF pages/124.txt 第 99 行即 posterior column–medial lemniscus system），是否统一为“背柱”或“后索”由术语 agent 决定；⑤第 5476 行“与Piwi蛋白相作用的核糖核酸”与第 53 章第 382、386、390–411 行正文完全一致，其中“相作用”虽非“相互作用”，属全书已定译法，未改；⑥第 5513 行“正变构调节剂”、第 5510 行“多A尾”、第 5540 行“前皮层板”、第 5531 行“偏好方向”、第 5552 行“优先级映射”均与相应章节正文一致，按“不决定全书统一译名”的约束未动（供术语 agent 复核：positive allosteric modulator 通行译名为“正向变构调节剂”，preplate 在第 46 章第 201、202、294 行另作“前板”）；⑦第 5516 行 posterior belly 译“后腹”，链接目标为“[二腹肌]后腹”，若沿用同表 posterior canal→后半规管 的全称译法宜作“二腹肌后腹”，因英文词条本身简写且无正文用例，未改；⑧第 5473 行 pituitary gland 译“垂体腺”，正文多作“垂体”，可接受，未改；⑨词条排序上第 5500 行 phosphodiesterase（pho-）按字母序应排在 place（pl-）之前，第 5546 行 pre-Bötzinger complex 亦靠后，第 5510 行 poly(A) tail 与第 5506 行 polymorphic layer 的先后按忽略标点的字母序有出入，因不得调整物理行顺序，未动；⑩第 5508 行为 % 注释行，按要求未改动；第 5461 行 Ping Mamiya 不在本单元行范围内。"}

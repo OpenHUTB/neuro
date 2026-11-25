@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g032",
+  "agent": "terms",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 2834,
+      "line_end": 2834,
+      "original": "格氏眼病",
+      "replacement": "格雷夫斯病",
+      "category": "term-mistranslation",
+      "severity": "major",
+      "rationale": "Graves disease 指格雷夫斯病（毒性弥漫性甲状腺肿）；「格氏眼病」是 Graves ophthalmopathy（甲状腺相关眼病），只是该病的一个眼部表现，用它替换疾病名把范围缩小了。",
+      "confidence": 0.64,
+      "basis": "第 2834 行 Graves disease；内分泌学通行译名"
+    },
+    {
+      "id": "g002",
+      "line_start": 2858,
+      "line_end": 2858,
+      "original": "神经生长相关蛋白-43",
+      "replacement": "生长相关蛋白-43",
+      "category": "term-mistranslation",
+      "severity": "minor",
+      "rationale": "growth associated protein 43 即 GAP-43，固定译名「生长相关蛋白-43」，并不含「神经」；加「神经」会与神经生长因子（NGF）混淆。",
+      "confidence": 0.62,
+      "basis": "第 2858 行 growth associated protein 43 (GAP-43)"
+    },
+    {
+      "id": "g003",
+      "line_start": 2871,
+      "line_end": 2871,
+      "original": "生长激素抑制激素",
+      "replacement": "生长抑素",
+      "category": "term-inconsistent",
+      "severity": "major",
+      "rationale": "同一激素在本单元出现两次：2861 行 GIH=生长抑素，2871 行 GIH=生长激素抑制激素，且 2869 行注释写明 somatostatin (SS)。「生长抑素」是该激素的规范名，「生长激素抑制激素」只是字面直译。",
+      "confidence": 0.7,
+      "basis": "第 2861 行同缩写条目；第 2869 行注释 somatostatin"
+    }
+  ],
+  "inventory": [
+    {
+      "kind": "concept",
+      "zh": "格氏眼病",
+      "en": "Graves disease",
+      "source": "glossary",
+      "line_start": 2834
+    },
+    {
+      "kind": "concept",
+      "zh": "重力-惯性加速度",
+      "en": "gravitoinertial acceleration (GIA)",
+      "source": "glossary",
+      "line_start": 2837
+    },
+    {
+      "kind": "concept",
+      "zh": "绿色荧光蛋白",
+      "en": "green fluorescent protein (GFP)",
+      "source": "glossary",
+      "line_start": 2840
+    },
+    {
+      "kind": "concept",
+      "zh": "网格细胞",
+      "en": "grid cell",
+      "source": "glossary",
+      "line_start": 2852
+    },
+    {
+      "kind": "concept",
+      "zh": "网格场",
+      "en": "grid field",
+      "source": "glossary",
+      "line_start": 2855
+    },
+    {
+      "kind": "concept",
+      "zh": "神经生长相关蛋白-43",
+      "en": "growth associated protein 43 (GAP-43)",
+      "source": "glossary",
+      "line_start": 2858
+    },
+    {
+      "kind": "abbrev",
+      "zh": "生长抑素",
+      "en": "Growth hormone release-inhibiting hormone (GIH, GHRIH)",
+      "source": "glossary",
+      "line_start": 2861
+    },
+    {
+      "kind": "concept",
+      "zh": "生长激素-释放激素",
+      "en": "growth hormone-releasing hormone (GHRH)",
+      "source": "glossary",
+      "line_start": 2864
+    },
+    {
+      "kind": "concept",
+      "zh": "生长激素抑制激素",
+      "en": "growth hormone-inhibiting hormone (GIH)",
+      "source": "glossary",
+      "line_start": 2871
+    },
+    {
+      "kind": "concept",
+      "zh": "三磷酸鸟苷结合蛋白",
+      "en": "GTP-binding protein (G protein, GTP)",
+      "source": "glossary",
+      "line_start": 2874
+    },
+    {
+      "kind": "concept",
+      "zh": "鸟苷酸激酶",
+      "en": "guanylate kinase (GK)",
+      "source": "glossary",
+      "line_start": 2883
+    },
+    {
+      "kind": "concept",
+      "zh": "鸟苷酸环化酶",
+      "en": "guanylate cyclase (GC)",
+      "source": "glossary",
+      "line_start": 2889
+    },
+    {
+      "kind": "concept",
+      "zh": "古兰-巴雷综合症",
+      "en": "Guillain-Barré syndrome",
+      "source": "glossary",
+      "line_start": 2892
+    },
+    {
+      "kind": "concept",
+      "zh": "味觉受体",
+      "en": "gustatory receptor",
+      "source": "glossary",
+      "line_start": 2901
+    }
+  ],
+  "conflicts": [
+    {
+      "en": "GIH",
+      "variants": [
+        "生长抑素（2861）",
+        "生长激素抑制激素（2871）"
+      ],
+      "proposed_canonical": "生长抑素（somatostatin, SS）",
+      "basis": "同一缩写两行两译，注释已给出 somatostatin，可唯一确定规范名"
+    },
+    {
+      "en": "GAP-43",
+      "variants": [
+        "神经生长相关蛋白-43（2858）",
+        "生长相关蛋白-43"
+      ],
+      "proposed_canonical": "生长相关蛋白-43",
+      "basis": "与英文 growth associated protein 43 对应，多出的「神经」无来源"
+    },
+    {
+      "en": "Guillain-Barré",
+      "variants": [
+        "古兰-巴雷（2892）",
+        "吉兰-巴雷（通行译名）"
+      ],
+      "proposed_canonical": "吉兰-巴雷综合症",
+      "basis": "通行音译；但本表无第二处可比，未出 patch"
+    }
+  ],
+  "notes": "第 2861 行作 GIH, GHRIH 与 2871 行 GIH 是同一激素的两个英文名，中文应统一（见 patch g003）。第 2883 行 guanylate kinase=鸟苷酸激酶 与 2889 行 guanylate cyclase=鸟苷酸环化酶 区分正确。"
+}

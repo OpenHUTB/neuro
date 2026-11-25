@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_g067",
+  "agent": "grammar",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 6054,
+      "line_end": 6054,
+      "original": "Rescorla Wagner model",
+      "replacement": "Rescorla-Wagner model",
+      "category": "标点误用",
+      "severity": "minor",
+      "rationale": "该模型以 Rescorla 与 Wagner 两人姓氏命名，英文规范写法为 Rescorla-Wagner model，两姓之间须用连字符；本行漏掉连字符，且与本行中文译名“雷斯科拉-瓦格纳模型”已用连字符连接两姓的处理不一致。",
+      "confidence": 0.85,
+      "basis": "Rescorla & Wagner (1972) 条件作用模型的标准英文名 Rescorla-Wagner model；同条中文译名“雷斯科拉-瓦格纳模型”"
+    }
+  ],
+  "inventory": [],
+  "conflicts": [],
+  "notes": "本段为术语表条目，逐条核对 6010–6100 行未见错别字、成分残缺、搭配不当、句式杂糅或指代不明。未提 patch 的疑点记录：①第 6015 行 Reelin 与第 6018 行 reelin protein 重复登记“络丝蛋白”，属表内冗余，删行超出单行 patch 范围，仅记录；②第 6024 行“区域大脑葡萄糖代谢率”虽不及通行译名“局部脑葡萄糖代谢率”，但与本表登记及 chap43 正文（chap43.tex:316）用法一致，是否统一属术语 agent 职责；③第 6063 行“响应神经刺激系统”较“响应性神经刺激系统”少一“性”字，但与 chap58 正文（chap58.tex:423/433/463）一致，未动；④第 6085 行“视网膜映射”、第 6088 行“逆行遗忘”分别为 retinotopic map、retrograde amnesia 的本书固定译法（chap47/chap25 与 chap61 正文同），未按通行译名“视网膜拓扑映射”“逆行性遗忘”改动；⑤第 6042 行英文“Rene Descartes (René Descartes)”重复登记且正字置于括号内，是否精简为“René Descartes”需体例裁定；⑥第 6082 行“Retinal ganglion cells (RGC)”复数词条配单数缩写、第 6048 行英文全大写且缺 (rTMS) 缩写，均属体例问题而非语法错误，未改；⑦第 6021 行“可重入循环”、第 6036 行“中继线”、第 6060 行“响应场”均与 chap38/chap10/chap56 正文用法一致，未动；⑧第 6068 行为 % 注释行，按要求未改动。"
+}
