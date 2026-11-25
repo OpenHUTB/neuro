@@ -3040,5 +3040,59 @@
     "basis": "英文 along the rotational axis of a single canal"
    }
   ]
+ },
+ {
+  "unit_id": "ch33_all",
+  "line_start": 147,
+  "candidates": [
+   {
+    "original": "步伐周期分为摆动阶段",
+    "replacement": "步进周期分为摆动阶段",
+    "agent": "grammar",
+    "basis": "本章术语一致性"
+   },
+   {
+    "original": "步伐周期",
+    "replacement": "步进周期",
+    "agent": "terms",
+    "basis": "术语表 step cycle=步进周期；章内 6 处作步进周期"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch33_all",
+  "line_start": 335,
+  "candidates": [
+   {
+    "original": "谷氨酰胺能激活",
+    "replacement": "谷氨酸能激活",
+    "agent": "grammar",
+    "basis": "神经科学术语"
+   },
+   {
+    "original": "谷氨酰胺能",
+    "replacement": "谷氨酸能",
+    "agent": "terms",
+    "basis": "glutamatergic=谷氨酸能；章内谷氨酸能多处"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch33_all",
+  "line_start": 787,
+  "candidates": [
+   {
+    "original": "新的步循环的开始步骤循环",
+    "replacement": "新的步循环的开始",
+    "agent": "grammar",
+    "basis": "汉语语法；上下文"
+   },
+   {
+    "original": "正在进行的步循环中断和新的步循环的开始步骤循环",
+    "replacement": "正在进行的步进周期中断和新的步进周期开始",
+    "agent": "terms",
+    "basis": "术语表 step cycle=步进周期；同段语义为旧周期中断、新周期开始"
+   }
+  ]
  }
 ]

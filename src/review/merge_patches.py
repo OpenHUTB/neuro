@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 from collections import Counter, defaultdict
 from datetime import datetime
 from pathlib import Path
@@ -31,6 +32,12 @@ CATEGORY_ALIASES = {
     "typo": "错别字", "错别字": "错别字",
 }
 SEVERITIES = {"critical", "major", "minor"}
+_REF_CMD = re.compile(r"\\(label|ref|cite|href|includegraphics|footnote)\s*(\{[^{}]*\})?")
+
+
+def _ref_multiset(text: str) -> Counter:
+    """Multiset of cross-reference-ish commands (name + first brace argument)."""
+    return Counter((m.group(1), m.group(2) or "") for m in _REF_CMD.finditer(text))
 
 
 def repair_invalid_escapes(text: str) -> str:
@@ -215,6 +222,12 @@ def main() -> None:
                 if is_protected(start, unit["protected_ranges"], line, lines):
                     quarantined.append({"unit_id": uid, "reason": "protected", "line_start": start,
                                         "original": old})
+                    continue
+                if _ref_multiset(old) != _ref_multiset(new):
+                    # a patch must never add or remove a cross-reference / citation
+                    quarantined.append({"unit_id": uid, "reason": "ref_cmd_changed",
+                                        "line_start": start, "original": old, "replacement": new})
+                    stats["patch_ref_changed"] += 1
                     continue
                 candidates.append({"unit_id": uid, "line_start": start, "original": old,
                                    "replacement": new, "category": cat,

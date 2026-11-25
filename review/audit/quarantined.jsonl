@@ -1,17 +1,1 @@
-{"unit_id": "ch22_all", "reason": "protected", "line_start": 133, "original": "在杆状细胞中"}
-{"unit_id": "ch22_all", "reason": "protected", "line_start": 626, "original": "与闪烁同步的细胞发放率每秒 20 个脉冲的变化"}
-{"unit_id": "ch22_all", "reason": "protected", "line_start": 749, "original": "虚假重组也可能导致基因复制"}
-{"unit_id": "ch22_all", "reason": "protected", "line_start": 923, "original": "环绕声的负贡献"}
-{"unit_id": "ch22_all", "reason": "protected", "line_start": 923, "original": "环绕声的负贡献"}
-{"unit_id": "ch22_all", "reason": "protected", "line_start": 133, "original": "在杆状细胞中"}
-{"unit_id": "ch22_all", "reason": "protected", "line_start": 558, "original": "\\textit{给光}小型双极细胞和\\textit{撤光}小型双极细胞、\\textit{短波}锥双极细胞和\\textit{杆状双极细胞}"}
-{"unit_id": "ch22_all", "reason": "protected", "line_start": 626, "original": "细胞发放率每秒 20 个脉冲的变化"}
-{"unit_id": "ch23_all", "reason": "protected", "line_start": 163, "original": "具有感受野的神经元除兴奋区外仅显示一个抑制区，可以发出角点（D）存在的信号。"}
-{"unit_id": "ch23_all", "reason": "protected", "line_start": 235, "original": "狭窄的差异范围，因此具有特定的差异偏好"}
-{"unit_id": "ch24_all", "reason": "protected", "line_start": 91, "original": "知觉性失认症"}
-{"unit_id": "ch24_all", "reason": "protected", "line_start": 448, "original": "配对关联"}
-{"unit_id": "ch25_all", "reason": "protected", "line_start": 404, "original": "细胞激发的能量要少得多"}
-{"unit_id": "ch25_all", "reason": "protected", "line_start": 86, "original": "\\textit{扫视}规划的"}
-{"unit_id": "ch26_all", "reason": "protected", "line_start": 362, "original": "在 S 状结肠的陡峭区域内行进"}
-{"unit_id": "ch26_all", "reason": "protected", "line_start": 866, "original": "适度的突触后密度位于"}
-{"unit_id": "ch27_all", "reason": "protected", "line_start": 134, "original": "他们的运动"}
+{"unit_id": "ch33_all", "reason": "ref_cmd_changed", "line_start": 614, "original": "如图~\\ref{fig:33_11}A~所示，\\textit{楔形核}和位于腹侧的", "replacement": "\\textit{楔形核}和位于腹侧的"}

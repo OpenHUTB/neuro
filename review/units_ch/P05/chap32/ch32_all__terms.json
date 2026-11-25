@@ -1,0 +1,921 @@
+{
+ "schema_version": "1.0",
+ "unit_id": "ch32_all",
+ "agent": "terms",
+ "status": "ok",
+ "patches": [
+  {
+   "line_start": 660,
+   "line_end": 660,
+   "original": "节段的本体脊髓神经元调节",
+   "replacement": "节段的脊髓固有神经元调节",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "propriospinal neuron 通行译名为“脊髓固有神经元”，“本体脊髓神经元”系误译，且与第 671、678 行不一致。",
+   "confidence": 0.92,
+   "basis": "英文标题 Propriospinal Neurons in the C3–C4 Segments（pdf 第 3 行）；本章 671/678 行已用“脊髓固有神经元”。",
+   "id": "g001"
+  },
+  {
+   "line_start": 663,
+   "line_end": 663,
+   "original": "被命名为本体脊髓神经元",
+   "replacement": "被命名为脊髓固有神经元",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "命名句须使用规范译名。",
+   "confidence": 0.92,
+   "basis": "英文 Propriospinal Neurons；本章内部对照。",
+   "id": "g002"
+  },
+  {
+   "line_start": 664,
+   "line_end": 664,
+   "original": "C3-C4 本体脊髓神经元还被来自皮层脊髓束的侧枝激活",
+   "replacement": "C3-C4 脊髓固有神经元还被来自皮层脊髓束的侧支激活",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "统一 propriospinal 为“脊髓固有神经元”；collateral 规范作“侧支”。",
+   "confidence": 0.9,
+   "basis": "英文 Propriospinal Neurons；神经解剖学“轴突侧支”。",
+   "id": "g003"
+  },
+  {
+   "line_start": 670,
+   "line_end": 670,
+   "original": "中的本体脊髓神经元介导",
+   "replacement": "中的脊髓固有神经元介导",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "图注中的同一术语须与正文一致。",
+   "confidence": 0.92,
+   "basis": "英文 Propriospinal Neurons；本章内部对照。",
+   "id": "g004"
+  },
+  {
+   "line_start": 672,
+   "line_end": 672,
+   "original": "这些 C3-C4 本体脊髓神经元",
+   "replacement": "这些 C3-C4 脊髓固有神经元",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "同一图注上一行已作“脊髓固有神经元”，此处未改造成同段两名。",
+   "confidence": 0.92,
+   "basis": "本章 671 行“脊髓固有神经元”。",
+   "id": "g005"
+  },
+  {
+   "line_start": 679,
+   "line_end": 679,
+   "original": "C3-C4 本体脊髓神经元存在",
+   "replacement": "C3-C4 脊髓固有神经元存在",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "统一 propriospinal 译名。",
+   "confidence": 0.92,
+   "basis": "英文 Propriospinal Neurons。",
+   "id": "g006"
+  },
+  {
+   "line_start": 684,
+   "line_end": 684,
+   "original": "C3-C4 本体脊髓神经元",
+   "replacement": "C3-C4 脊髓固有神经元",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "统一 propriospinal 译名。",
+   "confidence": 0.92,
+   "basis": "英文 Propriospinal Neurons。",
+   "id": "g007"
+  },
+  {
+   "line_start": 59,
+   "line_end": 59,
+   "original": "肌肉纺锤体的感觉轴突",
+   "replacement": "肌梭的感觉轴突",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "muscle spindle 全章规范译名为“肌梭”，“肌肉纺锤体”为生硬直译。",
+   "confidence": 0.95,
+   "basis": "术语表 muscle spindle=肌梭。",
+   "id": "g008"
+  },
+  {
+   "line_start": 65,
+   "line_end": 65,
+   "original": "调节肌肉纺锤体的敏感性",
+   "replacement": "调节肌梭的敏感性",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "同上。",
+   "confidence": 0.95,
+   "basis": "术语表 muscle spindle=肌梭。",
+   "id": "g009"
+  },
+  {
+   "line_start": 245,
+   "line_end": 245,
+   "original": "调节肌肉纺锤体的敏感性}",
+   "replacement": "调节肌梭的敏感性}",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "小节标题中的 muscle spindle 应统一为“肌梭”。",
+   "confidence": 0.95,
+   "basis": "术语表 muscle spindle=肌梭。",
+   "id": "g010"
+  },
+  {
+   "line_start": 537,
+   "line_end": 537,
+   "original": "来自收缩肌肉纺锤体的",
+   "replacement": "来自收缩中的肌梭的",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "muscle spindle 应作“肌梭”，并补足修饰关系。",
+   "confidence": 0.9,
+   "basis": "术语表 muscle spindle=肌梭。",
+   "id": "g011"
+  },
+  {
+   "line_start": 73,
+   "line_end": 73,
+   "original": "包括核囊纤维",
+   "replacement": "包括核袋纤维",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "nuclear bag fiber 通行译“核袋纤维”，“核囊纤维”与第 313、317 行的“核袋纤维”不一致。",
+   "confidence": 0.92,
+   "basis": "肌梭解剖学通行译名；本章 313 行。",
+   "id": "g012"
+  },
+  {
+   "line_start": 315,
+   "line_end": 315,
+   "original": "II 型感觉轴突支配核链纤维和静袋纤维，形成次级感觉末端。",
+   "replacement": "II 型感觉轴突支配核链纤维和静态核袋纤维，形成次级感觉末梢。",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "“静袋纤维”应为“静态核袋纤维”；sensory ending 统一作“末梢”。",
+   "confidence": 0.9,
+   "basis": "本章 313 行“静态核袋纤维”；术语表“末梢”。",
+   "id": "g013"
+  },
+  {
+   "line_start": 318,
+   "line_end": 318,
+   "original": "支配链状和静态袋状纤维的各种组合",
+   "replacement": "支配核链纤维和静态核袋纤维的各种组合",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "纤维名称须与 313、315 行统一为“核链纤维/静态核袋纤维”。",
+   "confidence": 0.9,
+   "basis": "本章 313 行。",
+   "id": "g014"
+  },
+  {
+   "line_start": 655,
+   "line_end": 655,
+   "original": "而终止于运动神经元的皮质脊髓纤维也有与中间神经元突触相连的侧枝",
+   "replacement": "而终止于运动神经元的皮层脊髓纤维也有与中间神经元突触相连的侧支",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "corticospinal 全章作“皮层脊髓”（术语表 CST=皮层脊髓束），“皮质脊髓”为异名；collateral 作“侧支”。",
+   "confidence": 0.9,
+   "basis": "术语表 corticospinal tract=皮层脊髓束；style_rules 术语以对照表为准。",
+   "id": "g015"
+  },
+  {
+   "line_start": 240,
+   "line_end": 240,
+   "original": "是相互神经支配的基础",
+   "replacement": "是交互神经支配的基础",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "reciprocal innervation 全章应统一为“交互神经支配”，第 550 行即用此译名。",
+   "confidence": 0.9,
+   "basis": "英文 reciprocal innervation（pdf 132 行）；本章 550 行。",
+   "id": "g016"
+  },
+  {
+   "line_start": 584,
+   "line_end": 584,
+   "original": "与拮抗剂的共同收缩",
+   "replacement": "与拮抗肌的共同收缩",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "antagonist 指拮抗肌；“拮抗剂”是药理学概念，与“共同收缩”搭配不当。",
+   "confidence": 0.92,
+   "basis": "肌肉生理学通行译名；本章多处作“拮抗肌”。",
+   "id": "g017"
+  },
+  {
+   "line_start": 348,
+   "line_end": 348,
+   "original": "同源运动神经元的突触抑制（自生抑制）",
+   "replacement": "同名运动神经元的突触抑制（自生性抑制）",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "homonymous 统一作“同名”；autogenetic inhibition 规范作“自生性抑制”。",
+   "confidence": 0.88,
+   "basis": "英文 homonymous muscle；本章 208/353 行“同名”。",
+   "id": "g018"
+  },
+  {
+   "line_start": 354,
+   "line_end": 354,
+   "original": "并不总是抑制同源运动神经元",
+   "replacement": "并不总是抑制同名运动神经元",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "homonymous 应作“同名”，与 353、407 行一致。",
+   "confidence": 0.9,
+   "basis": "本章 353、407 行“同名运动神经元”。",
+   "id": "g019"
+  },
+  {
+   "line_start": 355,
+   "line_end": 355,
+   "original": "可能会激发同源运动神经元",
+   "replacement": "可能会激发同名运动神经元",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "同上。",
+   "confidence": 0.9,
+   "basis": "本章 353、407 行“同名运动神经元”。",
+   "id": "g020"
+  },
+  {
+   "line_start": 352,
+   "line_end": 352,
+   "original": "这种自生抑制是由",
+   "replacement": "这种自生性抑制是由",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "autogenetic inhibition 统一作“自生性抑制”，与 348 行修改一致。",
+   "confidence": 0.8,
+   "basis": "神经生理学通行译名。",
+   "id": "g021"
+  },
+  {
+   "line_start": 88,
+   "line_end": 88,
+   "original": "放电速率的上升增加了初级感觉末梢的动态敏感性",
+   "replacement": "激活率的上升增加了初级感觉末梢的动态敏感性",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "firing rate 按 CHANGELOG 决策统一作“激活率”。",
+   "confidence": 0.9,
+   "basis": "CHANGELOG：发射频率→激活率；术语表 firing rate=激活率。",
+   "id": "g022"
+  },
+  {
+   "line_start": 89,
+   "line_end": 89,
+   "original": "放电速率的上升增加了初级感觉末梢和次级感觉末梢",
+   "replacement": "激活率的上升增加了初级感觉末梢和次级感觉末梢",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "同上。",
+   "confidence": 0.9,
+   "basis": "CHANGELOG：发射频率→激活率。",
+   "id": "g023"
+  },
+  {
+   "line_start": 383,
+   "line_end": 383,
+   "original": "其放电速率增加",
+   "replacement": "其激活率增加",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "图注中 firing rate 同样统一作“激活率”。",
+   "confidence": 0.88,
+   "basis": "CHANGELOG：发射频率→激活率。",
+   "id": "g024"
+  },
+  {
+   "line_start": 448,
+   "line_end": 448,
+   "original": "接收会聚输入",
+   "replacement": "接收汇聚输入",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "convergence 术语表作“汇聚”，本章“会聚/汇聚”混用。",
+   "confidence": 0.8,
+   "basis": "术语表 convergence=汇聚。",
+   "id": "g025"
+  },
+  {
+   "line_start": 465,
+   "line_end": 465,
+   "original": "会聚到反射通路中常见中间神经元",
+   "replacement": "汇聚到反射通路中常见中间神经元",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同上。",
+   "confidence": 0.8,
+   "basis": "术语表 convergence=汇聚。",
+   "id": "g026"
+  },
+  {
+   "line_start": 133,
+   "line_end": 133,
+   "original": "这被称为去大脑准备。",
+   "replacement": "这被称为去大脑标本。",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "preparation 在实验神经生理学中指“标本/制备”，非“准备”。",
+   "confidence": 0.85,
+   "basis": "英文 a decerebrate preparation（pdf 141 行）。",
+   "id": "g027"
+  },
+  {
+   "line_start": 374,
+   "line_end": 374,
+   "original": "对麻醉动物制剂的研究表明",
+   "replacement": "对麻醉动物标本的研究表明",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "preparation 指实验标本，“制剂”为误译。",
+   "confidence": 0.8,
+   "basis": "生理学实验术语 preparation=标本/制备。",
+   "id": "g028"
+  },
+  {
+   "line_start": 778,
+   "line_end": 778,
+   "original": "这与拉伸反射回路中",
+   "replacement": "这与牵张反射回路中",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "stretch reflex 全章统一作“牵张反射”。",
+   "confidence": 0.9,
+   "basis": "术语表 stretch reflex=牵张反射。",
+   "id": "g029"
+  },
+  {
+   "line_start": 271,
+   "line_end": 271,
+   "original": "运动神经元轴突的侧枝有时也会支配梭内纤维",
+   "replacement": "运动神经元轴突的侧支有时也会支配梭内纤维",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "collateral 规范作“侧支”，本章 554/574/583 行已用。",
+   "confidence": 0.85,
+   "basis": "神经解剖学通行作“侧支”。",
+   "id": "g030"
+  },
+  {
+   "line_start": 273,
+   "line_end": 273,
+   "original": "轴突侧枝提供相当于",
+   "replacement": "轴突侧支提供相当于",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同上。",
+   "confidence": 0.85,
+   "basis": "神经解剖学通行作“侧支”。",
+   "id": "g031"
+  },
+  {
+   "line_start": 576,
+   "line_end": 576,
+   "original": "发送侧枝",
+   "replacement": "发送侧支",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同上。",
+   "confidence": 0.85,
+   "basis": "神经解剖学通行作“侧支”。",
+   "id": "g032"
+  },
+  {
+   "line_start": 671,
+   "line_end": 671,
+   "original": "将侧枝输送到",
+   "replacement": "将侧支输送到",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同上。",
+   "confidence": 0.85,
+   "basis": "神经解剖学通行作“侧支”。",
+   "id": "g033"
+  },
+  {
+   "line_start": 673,
+   "line_end": 673,
+   "original": "并将侧枝传送到",
+   "replacement": "并将侧支传送到",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同上。",
+   "confidence": 0.85,
+   "basis": "神经解剖学通行作“侧支”。",
+   "id": "g034"
+  },
+  {
+   "line_start": 77,
+   "line_end": 77,
+   "original": "并作为主要的感觉末端",
+   "replacement": "并作为初级感觉末梢",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "primary ending 指初级感觉末梢，“主要的感觉末端”误译。",
+   "confidence": 0.85,
+   "basis": "本章 84/314 行“初级感觉末梢”；英文 primary ending。",
+   "id": "g035"
+  },
+  {
+   "line_start": 78,
+   "line_end": 78,
+   "original": "中心区域附近的静止袋和链纤维周围盘旋",
+   "replacement": "中心区域附近的静态核袋纤维和核链纤维周围盘旋",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "纤维名称须统一为“静态核袋纤维/核链纤维”。",
+   "confidence": 0.88,
+   "basis": "本章 313 行。",
+   "id": "g036"
+  },
+  {
+   "line_start": 81,
+   "line_end": 81,
+   "original": "动态袋纤维，而静态$ \\gamma $运动神经元则支配静态袋纤维和链纤维",
+   "replacement": "动态核袋纤维，而静态$ \\gamma $运动神经元则支配静态核袋纤维和核链纤维",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "纤维名称与 313 行统一。",
+   "confidence": 0.88,
+   "basis": "本章 313 行。",
+   "id": "g037"
+  },
+  {
+   "line_start": 317,
+   "line_end": 317,
+   "original": "仅支配动态袋纤维",
+   "replacement": "仅支配动态核袋纤维",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "图注中的纤维名称与 313 行统一。",
+   "confidence": 0.88,
+   "basis": "本章 313 行。",
+   "id": "g038"
+  }
+ ],
+ "inventory": [
+  {
+   "kind": "concept",
+   "zh": "脊髓感觉-运动整合",
+   "en": "sensory-motor integration in the spinal cord",
+   "source": "pdf",
+   "line_start": 1
+  },
+  {
+   "kind": "concept",
+   "zh": "牵张反射",
+   "en": "stretch reflex",
+   "source": "glossary",
+   "line_start": 35
+  },
+  {
+   "kind": "concept",
+   "zh": "肌梭",
+   "en": "muscle spindle",
+   "source": "glossary",
+   "line_start": 40
+  },
+  {
+   "kind": "concept",
+   "zh": "梭内肌纤维",
+   "en": "intrafusal fiber",
+   "source": "glossary",
+   "line_start": 53
+  },
+  {
+   "kind": "concept",
+   "zh": "梭外肌纤维",
+   "en": "extrafusal fiber",
+   "source": "glossary",
+   "line_start": 58
+  },
+  {
+   "kind": "concept",
+   "zh": "γ运动神经元",
+   "en": "gamma motor neuron",
+   "source": "glossary",
+   "line_start": 62
+  },
+  {
+   "kind": "concept",
+   "zh": "Ia 纤维",
+   "en": "type Ia afferent fiber",
+   "source": "pdf",
+   "line_start": 40
+  },
+  {
+   "kind": "concept",
+   "zh": "抑制性中间神经元",
+   "en": "inhibitory interneuron",
+   "source": "glossary",
+   "line_start": 239
+  },
+  {
+   "kind": "concept",
+   "zh": "闰绍细胞",
+   "en": "Renshaw cell",
+   "source": "glossary",
+   "line_start": 573
+  },
+  {
+   "kind": "concept",
+   "zh": "交互神经支配",
+   "en": "reciprocal innervation",
+   "source": "pdf",
+   "line_start": 41
+  },
+  {
+   "kind": "concept",
+   "zh": "高尔基腱器官",
+   "en": "Golgi tendon organ",
+   "source": "pdf",
+   "line_start": 346
+  },
+  {
+   "kind": "abbrev",
+   "zh": "兴奋性突触后电位（EPSP）",
+   "en": "excitatory postsynaptic potential",
+   "source": "glossary",
+   "line_start": 185
+  },
+  {
+   "kind": "abbrev",
+   "zh": "抑制性突触后电位（IPSP）",
+   "en": "inhibitory postsynaptic potential",
+   "source": "glossary",
+   "line_start": 187
+  },
+  {
+   "kind": "abbrev",
+   "zh": "肌电图（EMG）",
+   "en": "electromyogram",
+   "source": "glossary",
+   "line_start": 158
+  },
+  {
+   "kind": "concept",
+   "zh": "去大脑标本",
+   "en": "decerebrate preparation",
+   "source": "pdf",
+   "line_start": 133
+  },
+  {
+   "kind": "concept",
+   "zh": "霍夫曼反射",
+   "en": "Hoffmann reflex (H reflex)",
+   "source": "inferred",
+   "line_start": 159
+  },
+  {
+   "kind": "concept",
+   "zh": "运动波",
+   "en": "M wave",
+   "source": "inferred",
+   "line_start": 168
+  },
+  {
+   "kind": "concept",
+   "zh": "激活率",
+   "en": "firing rate",
+   "source": "glossary",
+   "line_start": 88
+  },
+  {
+   "kind": "concept",
+   "zh": "本体感觉",
+   "en": "proprioception",
+   "source": "inferred",
+   "line_start": 711
+  },
+  {
+   "kind": "concept",
+   "zh": "脊髓固有神经元",
+   "en": "propriospinal neuron",
+   "source": "pdf",
+   "line_start": 663
+  },
+  {
+   "kind": "concept",
+   "zh": "脊髓休克",
+   "en": "spinal shock",
+   "source": "inferred",
+   "line_start": 799
+  },
+  {
+   "kind": "concept",
+   "zh": "痉挛",
+   "en": "spasticity",
+   "source": "inferred",
+   "line_start": 766
+  },
+  {
+   "kind": "concept",
+   "zh": "状态依赖性反射逆转",
+   "en": "state-dependent reflex reversal",
+   "source": "inferred",
+   "line_start": 595
+  },
+  {
+   "kind": "concept",
+   "zh": "突触前抑制",
+   "en": "presynaptic inhibition",
+   "source": "inferred",
+   "line_start": 609
+  },
+  {
+   "kind": "concept",
+   "zh": "自生性抑制",
+   "en": "autogenetic inhibition",
+   "source": "inferred",
+   "line_start": 348
+  },
+  {
+   "kind": "concept",
+   "zh": "空间总和",
+   "en": "spatial summation",
+   "source": "glossary",
+   "line_start": 472
+  },
+  {
+   "kind": "abbrev",
+   "zh": "皮层脊髓束（CST）",
+   "en": "corticospinal tract",
+   "source": "glossary",
+   "line_start": 652
+  },
+  {
+   "kind": "concept",
+   "zh": "协同肌",
+   "en": "synergist muscle",
+   "source": "glossary",
+   "line_start": 216
+  },
+  {
+   "kind": "concept",
+   "zh": "拮抗肌",
+   "en": "antagonist muscle",
+   "source": "inferred",
+   "line_start": 41
+  },
+  {
+   "kind": "concept",
+   "zh": "主动肌",
+   "en": "agonist muscle",
+   "source": "inferred",
+   "line_start": 698
+  },
+  {
+   "kind": "concept",
+   "zh": "单突触",
+   "en": "monosynaptic",
+   "source": "pdf",
+   "line_start": 146
+  },
+  {
+   "kind": "concept",
+   "zh": "双突触",
+   "en": "disynaptic",
+   "source": "inferred",
+   "line_start": 188
+  },
+  {
+   "kind": "concept",
+   "zh": "脊髓上中枢",
+   "en": "supraspinal center",
+   "source": "inferred",
+   "line_start": 562
+  },
+  {
+   "kind": "style",
+   "zh": "专有名词以 \\textit{} 包裹",
+   "en": "proper nouns set in italics",
+   "source": "inferred",
+   "line_start": 8
+  },
+  {
+   "kind": "style",
+   "zh": "数字用阿拉伯数字（如“3 个”“2 类”）",
+   "en": "Arabic numerals for counts",
+   "source": "inferred",
+   "line_start": 52
+  },
+  {
+   "kind": "style",
+   "zh": "每句一行，不合并句子",
+   "en": "one sentence per line",
+   "source": "inferred",
+   "line_start": 1
+  }
+ ],
+ "conflicts": [
+  {
+   "en": "Ia afferent fiber",
+   "variants": [
+    "大直径纤维（全章约 69 处）",
+    "Ia（表 32-1）",
+    "I 组纤维"
+   ],
+   "proposed_canonical": "Ia 纤维",
+   "basis": "英文原文为 type Ia sensory axon / Ia inhibitory interneurons（pdf 126、57 行），表 32-1 直接用 Ia；建议全书统一为“Ia 纤维”，仅保留“Ia 抑制性中间神经元”等复合名。"
+  },
+  {
+   "en": "muscle spindle",
+   "variants": [
+    "肌梭",
+    "肌肉纺锤体",
+    "纺锤体",
+    "锭子",
+    "纺锤波",
+    "主轴"
+   ],
+   "proposed_canonical": "肌梭",
+   "basis": "术语表 muscle spindle=肌梭；style_rules 要求同一概念单一译名，其余形式为直译或误译。"
+  },
+  {
+   "en": "propriospinal neuron",
+   "variants": [
+    "本体脊髓神经元",
+    "脊髓固有神经元"
+   ],
+   "proposed_canonical": "脊髓固有神经元",
+   "basis": "英文标题 Propriospinal Neurons in the C3–C4 Segments；propriospinal 通译“脊髓固有”。"
+  },
+  {
+   "en": "Sherrington",
+   "variants": [
+    "谢灵顿",
+    "谢林顿"
+   ],
+   "proposed_canonical": "谢灵顿",
+   "basis": "通行人名译名；本章第 8 行已用“谢灵顿”。"
+  },
+  {
+   "en": "antagonist (muscle)",
+   "variants": [
+    "拮抗肌",
+    "拮抗剂"
+   ],
+   "proposed_canonical": "拮抗肌",
+   "basis": "“拮抗剂”是药理学概念，不能指肌肉；本章多数处作“拮抗肌”。"
+  },
+  {
+   "en": "agonist / prime mover",
+   "variants": [
+    "主动肌",
+    "激动剂",
+    "激动性",
+    "激动",
+    "原动力",
+    "原动机"
+   ],
+   "proposed_canonical": "主动肌",
+   "basis": "肌肉生理学通行译名；本章 698、730 行已用“主动肌”。"
+  },
+  {
+   "en": "reciprocal innervation",
+   "variants": [
+    "交互神经支配",
+    "相互神经支配"
+   ],
+   "proposed_canonical": "交互神经支配",
+   "basis": "英文 reciprocal innervation（pdf 132 行）；本章 550 行即用此译名。"
+  },
+  {
+   "en": "homonymous (muscle)",
+   "variants": [
+    "同名",
+    "同源"
+   ],
+   "proposed_canonical": "同名",
+   "basis": "英文 homonymous；本章 208、212、353、407 行作“同名”。"
+  },
+  {
+   "en": "convergence",
+   "variants": [
+    "汇聚",
+    "会聚"
+   ],
+   "proposed_canonical": "汇聚",
+   "basis": "术语表 convergence=汇聚。"
+  },
+  {
+   "en": "firing rate",
+   "variants": [
+    "激活率",
+    "发射",
+    "发火",
+    "射击频率",
+    "放电速率"
+   ],
+   "proposed_canonical": "激活率",
+   "basis": "CHANGELOG：发射频率→激活率；术语表 firing rate=激活率。"
+  },
+  {
+   "en": "sensory ending",
+   "variants": [
+    "末梢",
+    "末端",
+    "结尾"
+   ],
+   "proposed_canonical": "末梢",
+   "basis": "本章多数处及术语表均用“末梢”（如初级感觉末梢、次级感觉末梢）。"
+  },
+  {
+   "en": "nuclear bag fiber",
+   "variants": [
+    "核袋纤维",
+    "核囊纤维",
+    "袋纤维",
+    "袋状纤维",
+    "静袋纤维",
+    "静止袋"
+   ],
+   "proposed_canonical": "核袋纤维",
+   "basis": "肌梭解剖学通行译名；本章 313 行作“核袋纤维”。"
+  },
+  {
+   "en": "Golgi tendon organ",
+   "variants": [
+    "高尔基肌腱器官",
+    "肌腱器官",
+    "高尔基腱器"
+   ],
+   "proposed_canonical": "高尔基腱器官",
+   "basis": "生理学通行译名；表 32-1 简称“高尔基腱器”，正文宜用全称并在术语表登记。"
+  },
+  {
+   "en": "spinal cord",
+   "variants": [
+    "脊髓",
+    "脊柱"
+   ],
+   "proposed_canonical": "脊髓",
+   "basis": "spine 与 spinal cord 不同；本章语境均为脊髓。"
+  },
+  {
+   "en": "corticospinal",
+   "variants": [
+    "皮层脊髓",
+    "皮质脊髓"
+   ],
+   "proposed_canonical": "皮层脊髓",
+   "basis": "术语表 corticospinal tract=皮层脊髓束；style_rules 要求以中英对照表为准。"
+  },
+  {
+   "en": "disynaptic",
+   "variants": [
+    "双突触",
+    "非突触"
+   ],
+   "proposed_canonical": "双突触",
+   "basis": "延迟约为单突触 2 倍，应为双突触；本章 680 行“非突触通路”亦与经中间神经元传递的事实相反。"
+  },
+  {
+   "en": "motor command",
+   "variants": [
+    "运动命令",
+    "运动指令",
+    "中央指令"
+   ],
+   "proposed_canonical": "运动命令",
+   "basis": "本章 457、589、595 行及节标题作“运动命令”，“指令”为异名。"
+  },
+  {
+   "en": "autogenetic",
+   "variants": [
+    "自生性",
+    "自生",
+    "自源性"
+   ],
+   "proposed_canonical": "自生性",
+   "basis": "autogenetic inhibition/excitation 通行作“自生性抑制/兴奋”。"
+  },
+  {
+   "en": "axon collateral",
+   "variants": [
+    "侧支",
+    "侧枝"
+   ],
+   "proposed_canonical": "侧支",
+   "basis": "神经解剖学通行作“侧支”，本章 554、574、583 行已用。"
+  },
+  {
+   "en": "interneuron",
+   "variants": [
+    "中间神经元",
+    "中间神经"
+   ],
+   "proposed_canonical": "中间神经元",
+   "basis": "“中间神经”为漏字，非规范术语。"
+  }
+ ],
+ "notes": "语法 agent 已覆盖的错误（如第 8 行人名重复，第 41/188/411/422/483/497/519/558/680/816 行等）未重复提出。bare“纺锤体”（25 处）与“大直径纤维”（约 69 处）超出 40 条 patch 上限，仅在 conflicts 中给出统一方案，建议全书批量替换。"
+}

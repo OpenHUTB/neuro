@@ -4866,3 +4866,231 @@
 {"unit_id": "ch27_all", "kind": "abbrev", "zh": "GIA", "en": "gravitoinertial acceleration", "source": "glossary", "line_start": 10}
 {"unit_id": "ch27_all", "kind": "symbol", "zh": "θ 振荡", "en": "theta oscillation", "source": "inferred", "line_start": 703}
 {"unit_id": "ch27_all", "kind": "style", "zh": "每句一行、数字用阿拉伯数字", "en": "one sentence per line; Arabic numerals", "source": "inferred", "line_start": 3}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "听觉处理的中枢神经系统", "en": "Auditory Processing by the Central Nervous System", "source": "pdf", "line_start": 1}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "水平面", "en": "horizontal plane", "source": "glossary", "line_start": 21}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "双耳时间差", "en": "interaural time difference (ITD)", "source": "glossary", "line_start": 23}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "耳间强度差", "en": "interaural intensity difference", "source": "pdf", "line_start": 23}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "声影", "en": "sound shadow", "source": "pdf", "line_start": 60}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "频谱线索", "en": "spectral cue", "source": "pdf", "line_start": 67}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "耳蜗核", "en": "cochlear nucleus (CN)", "source": "glossary", "line_start": 95}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "耳蜗背核", "en": "dorsal cochlear nucleus (DCN)", "source": "glossary", "line_start": 228}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "腹侧耳蜗核", "en": "ventral cochlear nucleus (VCN)", "source": "pdf", "line_start": 162}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "丛细胞", "en": "bushy cell", "source": "inferred", "line_start": 194}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "章鱼细胞", "en": "octopus cell", "source": "inferred", "line_start": 206}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "星形细胞", "en": "stellate cell", "source": "glossary", "line_start": 203}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "梭形细胞", "en": "fusiform cell", "source": "inferred", "line_start": 177}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "颗粒细胞", "en": "granule cell", "source": "glossary", "line_start": 233}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "花萼突触", "en": "calyx of Held", "source": "glossary", "line_start": 197}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "内侧上橄榄", "en": "medial superior olive (MSO)", "source": "glossary", "line_start": 192}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "外侧上橄榄", "en": "lateral superior olive (LSO)", "source": "glossary", "line_start": 193}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "斜方体内侧核", "en": "medial nucleus of the trapezoid body (MNTB)", "source": "glossary", "line_start": 197}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "橄榄耳蜗神经元", "en": "olivocochlear neuron", "source": "inferred", "line_start": 397}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "耳间相位差", "en": "interaural phase difference", "source": "pdf", "line_start": 59}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "锁相", "en": "phase locking", "source": "inferred", "line_start": 303}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "下丘", "en": "inferior colliculus (IC)", "source": "glossary", "line_start": 94}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "内侧膝状体", "en": "medial geniculate body (MGB)", "source": "glossary", "line_start": 535}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "初级听觉皮层", "en": "primary auditory cortex (A1)", "source": "glossary", "line_start": 601}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "音高", "en": "pitch", "source": "pdf", "line_start": 788}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "谐波", "en": "harmonic", "source": "pdf", "line_start": 798}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "基频", "en": "fundamental frequency", "source": "pdf", "line_start": 797}
+{"unit_id": "ch28_all", "kind": "symbol", "zh": "$f_0$（基频）", "en": "f0", "source": "inferred", "line_start": 831}
+{"unit_id": "ch28_all", "kind": "abbrev", "zh": "恒频（CF）", "en": "constant-frequency (CF)", "source": "glossary", "line_start": 880}
+{"unit_id": "ch28_all", "kind": "abbrev", "zh": "调频（FM）", "en": "frequency-modulated (FM)", "source": "glossary", "line_start": 882}
+{"unit_id": "ch28_all", "kind": "abbrev", "zh": "多普勒频移恒频（DSCF）", "en": "Doppler-shifted constant-frequency (DSCF)", "source": "glossary", "line_start": 894}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "时间编码", "en": "temporal code", "source": "pdf", "line_start": 766}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "速率编码", "en": "rate code", "source": "pdf", "line_start": 766}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "背侧流", "en": "dorsal stream", "source": "inferred", "line_start": 702}
+{"unit_id": "ch28_all", "kind": "concept", "zh": "皮层下", "en": "subcortical", "source": "pdf", "line_start": 731}
+{"unit_id": "ch28_all", "kind": "style", "zh": "频率单位用“千赫兹”", "en": "kHz written as 千赫兹", "source": "inferred", "line_start": 855}
+{"unit_id": "ch28_all", "kind": "style", "zh": "专名用 \\textit{} 包裹", "en": "proper terms in italics", "source": "inferred", "line_start": 880}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "嗅觉和味觉：化学感觉", "en": "Smell and Taste: The Chemical Senses", "source": "pdf", "line_start": 1}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "气味剂", "en": "odorant", "source": "glossary", "line_start": 21}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "气味受体", "en": "odorant receptor", "source": "pdf", "line_start": 61}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "嗅觉感觉神经元", "en": "olfactory sensory neuron", "source": "pdf", "line_start": 37}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "嗅上皮", "en": "olfactory epithelium", "source": "glossary", "line_start": 22}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "嗅球", "en": "olfactory bulb (OB)", "source": "glossary", "line_start": 31}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "僧帽细胞", "en": "mitral cell", "source": "glossary", "line_start": 31}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "簇状细胞", "en": "tufted cell", "source": "glossary", "line_start": 31}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "小球", "en": "glomerulus", "source": "pdf", "line_start": 173}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "球周中间神经元", "en": "periglomerular interneuron", "source": "inferred", "line_start": 174}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "颗粒细胞", "en": "granule cell", "source": "glossary", "line_start": 183}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "嗅觉皮层", "en": "olfactory cortex", "source": "glossary", "line_start": 32}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "梨状皮层", "en": "piriform cortex", "source": "glossary", "line_start": 253}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "外侧嗅束", "en": "lateral olfactory tract", "source": "glossary", "line_start": 247}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "前嗅核", "en": "anterior olfactory nucleus", "source": "inferred", "line_start": 249}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "眶额皮层", "en": "orbitofrontal cortex", "source": "inferred", "line_start": 288}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "信息素", "en": "pheromone", "source": "glossary", "line_start": 6}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "犁鼻器", "en": "vomeronasal organ (VNO)", "source": "glossary", "line_start": 325}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "辅助嗅球", "en": "accessory olfactory bulb", "source": "inferred", "line_start": 331}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "犁鼻受体", "en": "vomeronasal receptor type 1/2 (V1R/V2R)", "source": "inferred", "line_start": 335}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "甲酰化多肽受体", "en": "formyl peptide receptors (FPRs)", "source": "glossary", "line_start": 361}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "微量胺相关受体", "en": "trace amine-associated receptors (TAAR)", "source": "glossary", "line_start": 86}
+{"unit_id": "ch29_all", "kind": "abbrev", "zh": "环磷酸腺苷", "en": "cyclic adenosine monophosphate (cAMP)", "source": "glossary", "line_start": 74}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "环核苷酸门控通道", "en": "cyclic nucleotide-gated channel", "source": "inferred", "line_start": 75}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "嗅叶", "en": "olfactory lobe / antennal lobe", "source": "inferred", "line_start": 386}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "蘑菇体", "en": "mushroom body", "source": "inferred", "line_start": 387}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "外侧原脑", "en": "lateral protocerebrum", "source": "inferred", "line_start": 434}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "秀丽隐杆线虫", "en": "Caenorhabditis elegans (C. elegans)", "source": "glossary", "line_start": 441}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "休眠幼虫", "en": "dauer larva", "source": "inferred", "line_start": 487}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "味蕾", "en": "taste bud", "source": "glossary", "line_start": 557}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "味孔", "en": "taste pore", "source": "glossary", "line_start": 581}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "促味剂", "en": "tastant", "source": "pdf", "line_start": 557}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "菌状乳头", "en": "fungiform papilla", "source": "inferred", "line_start": 562}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "轮廓乳头", "en": "circumvallate papilla", "source": "inferred", "line_start": 669}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "鲜味", "en": "umami", "source": "inferred", "line_start": 538}
+{"unit_id": "ch29_all", "kind": "abbrev", "zh": "T1R/T2R 味觉受体", "en": "taste receptor type 1/2 (T1R/T2R)", "source": "inferred", "line_start": 621}
+{"unit_id": "ch29_all", "kind": "abbrev", "zh": "上皮钠通道", "en": "epithelial sodium channel (ENaC)", "source": "inferred", "line_start": 736}
+{"unit_id": "ch29_all", "kind": "abbrev", "zh": "Otopetrin-1", "en": "Otopetrin-1 (Otop1)", "source": "inferred", "line_start": 748}
+{"unit_id": "ch29_all", "kind": "abbrev", "zh": "孤束核", "en": "nucleus of the solitary tract (NST, NTS)", "source": "glossary", "line_start": 600}
+{"unit_id": "ch29_all", "kind": "concept", "zh": "臂旁核", "en": "parabrachial nucleus", "source": "inferred", "line_start": 784}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "感觉运动控制", "en": "sensorimotor control", "source": "pdf", "line_start": 73}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "前馈控制", "en": "feedforward control", "source": "pdf", "line_start": 232}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "反馈控制", "en": "feedback control", "source": "glossary", "line_start": 224}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "开环控制", "en": "open-loop control", "source": "pdf", "line_start": 236}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "闭环控制", "en": "closed-loop control", "source": "inferred", "line_start": 318}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "内部模型", "en": "internal model", "source": "pdf", "line_start": 260}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "前向模型", "en": "forward model", "source": "glossary", "line_start": 432}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "反向模型", "en": "inverse model", "source": "inferred", "line_start": 256}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "传出副本", "en": "efference copy", "source": "glossary", "line_start": 435}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "伴随发送", "en": "corollary discharge", "source": "inferred", "line_start": 435}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "感觉-运动转换", "en": "sensorimotor transformation", "source": "glossary", "line_start": 388}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "本体感觉", "en": "proprioception", "source": "glossary", "line_start": 395}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "肌梭", "en": "muscle spindle", "source": "glossary", "line_start": 203}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "牵张反射", "en": "stretch reflex", "source": "glossary", "line_start": 202}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "感觉模态", "en": "sensory modality", "source": "glossary", "line_start": 140}
+{"unit_id": "ch30_all", "kind": "abbrev", "zh": "中枢模式发生器（CPG）", "en": "central pattern generator (CPG)", "source": "glossary", "line_start": 40}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "眼跳", "en": "saccade", "source": "glossary", "line_start": 296}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "平滑跟踪", "en": "smooth pursuit", "source": "inferred", "line_start": 359}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "主动感知", "en": "active sensing", "source": "glossary", "line_start": 499}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "大小-重量错觉", "en": "size-weight illusion", "source": "glossary", "line_start": 583}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "双重分离", "en": "double dissociation", "source": "inferred", "line_start": 576}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "视性共济失调", "en": "optic ataxia", "source": "inferred", "line_start": 580}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "冗余", "en": "redundancy", "source": "inferred", "line_start": 618}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "运动等效性", "en": "motor equivalence", "source": "inferred", "line_start": 666}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "最佳反馈控制", "en": "optimal feedback control", "source": "inferred", "line_start": 744}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "最小干预原则", "en": "minimum intervention principle", "source": "inferred", "line_start": 775}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "速度-精度权衡", "en": "speed-accuracy tradeoff", "source": "pdf", "line_start": 709}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "运动基元", "en": "motor primitive", "source": "inferred", "line_start": 1025}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "协同作用", "en": "synergy", "source": "pdf", "line_start": 127}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "强化学习", "en": "reinforcement learning", "source": "inferred", "line_start": 979}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "信用分配", "en": "credit assignment", "source": "inferred", "line_start": 987}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "目标误差", "en": "target error", "source": "glossary", "line_start": 835}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "感觉预测误差", "en": "sensory prediction error", "source": "glossary", "line_start": 550}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "帕金森病", "en": "Parkinson disease (PD)", "source": "glossary", "line_start": 56}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "基底神经节", "en": "basal ganglia", "source": "glossary", "line_start": 88}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "后顶叶皮层", "en": "posterior parietal cortex", "source": "glossary", "line_start": 48}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "初级运动皮层", "en": "primary motor cortex (M1)", "source": "glossary", "line_start": 51}
+{"unit_id": "ch30_all", "kind": "symbol", "zh": "增益", "en": "gain", "source": "inferred", "line_start": 330}
+{"unit_id": "ch30_all", "kind": "style", "zh": "模型名用斜体（\\textit{}）", "en": "italicized model names", "source": "inferred", "line_start": 432}
+{"unit_id": "ch30_all", "kind": "style", "zh": "数量用阿拉伯数字（如“2 个过程”）", "en": "Arabic numerals", "source": "inferred", "line_start": 284}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "脊髓感觉-运动整合", "en": "sensory-motor integration in the spinal cord", "source": "pdf", "line_start": 1}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "牵张反射", "en": "stretch reflex", "source": "glossary", "line_start": 35}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "肌梭", "en": "muscle spindle", "source": "glossary", "line_start": 40}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "梭内肌纤维", "en": "intrafusal fiber", "source": "glossary", "line_start": 53}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "梭外肌纤维", "en": "extrafusal fiber", "source": "glossary", "line_start": 58}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "γ运动神经元", "en": "gamma motor neuron", "source": "glossary", "line_start": 62}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "Ia 纤维", "en": "type Ia afferent fiber", "source": "pdf", "line_start": 40}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "抑制性中间神经元", "en": "inhibitory interneuron", "source": "glossary", "line_start": 239}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "闰绍细胞", "en": "Renshaw cell", "source": "glossary", "line_start": 573}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "交互神经支配", "en": "reciprocal innervation", "source": "pdf", "line_start": 41}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "高尔基腱器官", "en": "Golgi tendon organ", "source": "pdf", "line_start": 346}
+{"unit_id": "ch32_all", "kind": "abbrev", "zh": "兴奋性突触后电位（EPSP）", "en": "excitatory postsynaptic potential", "source": "glossary", "line_start": 185}
+{"unit_id": "ch32_all", "kind": "abbrev", "zh": "抑制性突触后电位（IPSP）", "en": "inhibitory postsynaptic potential", "source": "glossary", "line_start": 187}
+{"unit_id": "ch32_all", "kind": "abbrev", "zh": "肌电图（EMG）", "en": "electromyogram", "source": "glossary", "line_start": 158}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "去大脑标本", "en": "decerebrate preparation", "source": "pdf", "line_start": 133}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "霍夫曼反射", "en": "Hoffmann reflex (H reflex)", "source": "inferred", "line_start": 159}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "运动波", "en": "M wave", "source": "inferred", "line_start": 168}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "激活率", "en": "firing rate", "source": "glossary", "line_start": 88}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "本体感觉", "en": "proprioception", "source": "inferred", "line_start": 711}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "脊髓固有神经元", "en": "propriospinal neuron", "source": "pdf", "line_start": 663}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "脊髓休克", "en": "spinal shock", "source": "inferred", "line_start": 799}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "痉挛", "en": "spasticity", "source": "inferred", "line_start": 766}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "状态依赖性反射逆转", "en": "state-dependent reflex reversal", "source": "inferred", "line_start": 595}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "突触前抑制", "en": "presynaptic inhibition", "source": "inferred", "line_start": 609}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "自生性抑制", "en": "autogenetic inhibition", "source": "inferred", "line_start": 348}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "空间总和", "en": "spatial summation", "source": "glossary", "line_start": 472}
+{"unit_id": "ch32_all", "kind": "abbrev", "zh": "皮层脊髓束（CST）", "en": "corticospinal tract", "source": "glossary", "line_start": 652}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "协同肌", "en": "synergist muscle", "source": "glossary", "line_start": 216}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "拮抗肌", "en": "antagonist muscle", "source": "inferred", "line_start": 41}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "主动肌", "en": "agonist muscle", "source": "inferred", "line_start": 698}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "单突触", "en": "monosynaptic", "source": "pdf", "line_start": 146}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "双突触", "en": "disynaptic", "source": "inferred", "line_start": 188}
+{"unit_id": "ch32_all", "kind": "concept", "zh": "脊髓上中枢", "en": "supraspinal center", "source": "inferred", "line_start": 562}
+{"unit_id": "ch32_all", "kind": "style", "zh": "专有名词以 \\textit{} 包裹", "en": "proper nouns set in italics", "source": "inferred", "line_start": 8}
+{"unit_id": "ch32_all", "kind": "style", "zh": "数字用阿拉伯数字（如“3 个”“2 类”）", "en": "Arabic numerals for counts", "source": "inferred", "line_start": 52}
+{"unit_id": "ch32_all", "kind": "style", "zh": "每句一行，不合并句子", "en": "one sentence per line", "source": "inferred", "line_start": 1}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "感觉运动控制", "en": "sensorimotor control", "source": "pdf", "line_start": 73}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "前馈控制", "en": "feedforward control", "source": "pdf", "line_start": 232}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "反馈控制", "en": "feedback control", "source": "glossary", "line_start": 224}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "开环控制", "en": "open-loop control", "source": "pdf", "line_start": 236}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "闭环控制", "en": "closed-loop control", "source": "inferred", "line_start": 318}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "内部模型", "en": "internal model", "source": "pdf", "line_start": 260}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "前向模型", "en": "forward model", "source": "glossary", "line_start": 432}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "反向模型", "en": "inverse model", "source": "inferred", "line_start": 256}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "传出副本", "en": "efference copy", "source": "glossary", "line_start": 435}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "伴随发送", "en": "corollary discharge", "source": "inferred", "line_start": 435}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "感觉-运动转换", "en": "sensorimotor transformation", "source": "glossary", "line_start": 388}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "本体感觉", "en": "proprioception", "source": "glossary", "line_start": 395}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "肌梭", "en": "muscle spindle", "source": "glossary", "line_start": 203}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "牵张反射", "en": "stretch reflex", "source": "glossary", "line_start": 202}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "感觉模态", "en": "sensory modality", "source": "glossary", "line_start": 140}
+{"unit_id": "ch30_all", "kind": "abbrev", "zh": "中枢模式发生器（CPG）", "en": "central pattern generator (CPG)", "source": "glossary", "line_start": 40}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "眼跳", "en": "saccade", "source": "glossary", "line_start": 296}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "平滑跟踪", "en": "smooth pursuit", "source": "inferred", "line_start": 359}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "主动感知", "en": "active sensing", "source": "glossary", "line_start": 499}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "大小-重量错觉", "en": "size-weight illusion", "source": "glossary", "line_start": 583}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "双重分离", "en": "double dissociation", "source": "inferred", "line_start": 576}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "视性共济失调", "en": "optic ataxia", "source": "inferred", "line_start": 580}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "冗余", "en": "redundancy", "source": "inferred", "line_start": 618}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "运动等效性", "en": "motor equivalence", "source": "inferred", "line_start": 666}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "最佳反馈控制", "en": "optimal feedback control", "source": "inferred", "line_start": 744}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "最小干预原则", "en": "minimum intervention principle", "source": "inferred", "line_start": 775}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "速度-精度权衡", "en": "speed-accuracy tradeoff", "source": "pdf", "line_start": 709}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "运动基元", "en": "motor primitive", "source": "inferred", "line_start": 1025}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "协同作用", "en": "synergy", "source": "pdf", "line_start": 127}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "强化学习", "en": "reinforcement learning", "source": "inferred", "line_start": 979}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "信用分配", "en": "credit assignment", "source": "inferred", "line_start": 987}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "目标误差", "en": "target error", "source": "glossary", "line_start": 835}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "感觉预测误差", "en": "sensory prediction error", "source": "glossary", "line_start": 550}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "帕金森病", "en": "Parkinson disease (PD)", "source": "glossary", "line_start": 56}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "基底神经节", "en": "basal ganglia", "source": "glossary", "line_start": 88}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "后顶叶皮层", "en": "posterior parietal cortex", "source": "glossary", "line_start": 48}
+{"unit_id": "ch30_all", "kind": "concept", "zh": "初级运动皮层", "en": "primary motor cortex (M1)", "source": "glossary", "line_start": 51}
+{"unit_id": "ch30_all", "kind": "symbol", "zh": "增益", "en": "gain", "source": "inferred", "line_start": 330}
+{"unit_id": "ch30_all", "kind": "style", "zh": "模型名用斜体（\\textit{}）", "en": "italicized model names", "source": "inferred", "line_start": 432}
+{"unit_id": "ch30_all", "kind": "style", "zh": "数量用阿拉伯数字（如“2 个过程”）", "en": "Arabic numerals", "source": "inferred", "line_start": 284}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "移动", "en": "locomotion", "source": "pdf", "line_start": 1}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "中枢模式发生器", "en": "central pattern generator (CPG)", "source": "glossary", "line_start": 16}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "中脑移动区", "en": "mesencephalic locomotor region (MLR)", "source": "glossary", "line_start": 18}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "脑桥脚核", "en": "pedunculopontine nucleus (PPN)", "source": "glossary", "line_start": 614}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "楔形核", "en": "cuneiform nucleus (CNF)", "source": "glossary", "line_start": 614}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "桥髓网状结构", "en": "pontomedullary reticular formation (PMRF)", "source": "glossary", "line_start": 695}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "前庭外侧核", "en": "lateral vestibular nucleus (LVN)", "source": "glossary", "line_start": 695}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "步进周期", "en": "step cycle", "source": "glossary", "line_start": 146}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "摆动阶段", "en": "swing phase", "source": "glossary", "line_start": 147}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "站立阶段", "en": "stance phase", "source": "inferred", "line_start": 147}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "肢间协调", "en": "interlimb coordination", "source": "glossary", "line_start": 179}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "肌梭", "en": "muscle spindle", "source": "glossary", "line_start": 500}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "高尔基肌腱器官", "en": "Golgi tendon organ", "source": "inferred", "line_start": 500}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "本体感受器", "en": "proprioceptor", "source": "inferred", "line_start": 499}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "肌电图", "en": "electromyogram (EMG)", "source": "glossary", "line_start": 50}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "神经电图", "en": "electroneurogram (ENG)", "source": "inferred", "line_start": 68}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "虚拟移动", "en": "fictive locomotion", "source": "inferred", "line_start": 68}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "连合中间神经元", "en": "commissural interneuron (CIN)", "source": "glossary", "line_start": 282}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "产生节律的屈肌", "en": "rhythm-generating flexor (fR)", "source": "glossary", "line_start": 295}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "产生节律的伸肌", "en": "rhythm-generating extensor (eR)", "source": "glossary", "line_start": 295}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "Ia 抑制性中间神经元", "en": "Ia inhibitory interneuron", "source": "inferred", "line_start": 299}
+{"unit_id": "ch33_all", "kind": "symbol", "zh": "V0_D/V0_V 连合神经元", "en": "V0_D and V0_V commissural neurons", "source": "inferred", "line_start": 304}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "口胃神经节", "en": "stomatogastric ganglion", "source": "inferred", "line_start": 333}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "后顶叶皮层", "en": "posterior parietal cortex (PPC)", "source": "glossary", "line_start": 796}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "运动皮层", "en": "motor cortex", "source": "pdf", "line_start": 765}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "小脑", "en": "cerebellum", "source": "pdf", "line_start": 851}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "基底神经节", "en": "basal ganglia", "source": "glossary", "line_start": 876}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "苍白球内侧部", "en": "globus pallidus internus (GPi)", "source": "inferred", "line_start": 887}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "共济失调", "en": "ataxia", "source": "inferred", "line_start": 852}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "姿势性张力", "en": "postural tone", "source": "inferred", "line_start": 597}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "传出副本", "en": "efference copy", "source": "inferred", "line_start": 863}
+{"unit_id": "ch33_all", "kind": "concept", "zh": "工作记忆", "en": "working memory", "source": "inferred", "line_start": 822}
+{"unit_id": "ch33_all", "kind": "abbrev", "zh": "γ-氨基丁酸", "en": "γ-aminobutyric acid (GABA)", "source": "glossary", "line_start": 356}
+{"unit_id": "ch33_all", "kind": "style", "zh": "阿拉伯数字体例", "en": "Arabic numerals", "source": "inferred", "line_start": 146}
+{"unit_id": "ch33_all", "kind": "style", "zh": "术语斜体", "en": "italicized technical terms", "source": "inferred", "line_start": 16}
