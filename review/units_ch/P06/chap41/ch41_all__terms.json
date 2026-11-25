@@ -1,0 +1,964 @@
+{
+ "schema_version": "1.0",
+ "unit_id": "ch41_all",
+ "agent": "terms",
+ "status": "flagged",
+ "patches": [
+  {
+   "id": "g001",
+   "line_start": 13,
+   "line_end": 13,
+   "original": "自动运动系统不同于控制骨骼肌的躯体运动系统",
+   "replacement": "自主运动系统不同于控制骨骼肌的躯体运动系统",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "autonomic motor system 指自主运动系统，与 somatic motor system（躯体运动系统）相对；译作“自动”会被误读为 automatic（自动的）。",
+   "confidence": 0.95,
+   "basis": "chap41_en_excerpt.txt:78-84（autonomic motor system / somatic motor system）；chap0/preface.tex:648（autonomic nervous system→自主神经系统）"
+  },
+  {
+   "id": "g002",
+   "line_start": 20,
+   "line_end": 20,
+   "original": "跑步、攀登和举重等自动行为",
+   "replacement": "跑步、攀登和举重等随意行为",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "原文为 voluntary actions（随意行为），与后文 autonomic responses 是两回事；此处译“自动”属概念误译。",
+   "confidence": 0.9,
+   "basis": "chap41_en_excerpt.txt:101-104（voluntary actions that have metabolic… consequences）"
+  },
+  {
+   "id": "g003",
+   "line_start": 21,
+   "line_end": 21,
+   "original": "\\textit{自动神经系统}和神经内分泌系统通过心肺驱动",
+   "replacement": "\\textit{自主神经系统}和神经内分泌系统通过心肺驱动",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "autonomic nervous system 的规范译名为“自主神经系统”，全书他章一致使用“自主”。",
+   "confidence": 0.95,
+   "basis": "chap0/preface.tex:648；全书检索：除本章外“自动神经系统”零命中"
+  },
+  {
+   "id": "g004",
+   "line_start": 28,
+   "line_end": 28,
+   "original": "2 个“非自动”运动臂的解剖学和功能组织：\\textit{自动神经系统}",
+   "replacement": "2 个“非随意”运动臂的解剖学和功能组织：\\textit{自主神经系统}",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "原文 its two “involuntary” motor arms—the autonomic and neuroendocrine systems：involuntary 应作“非随意”，autonomic 应作“自主”，原译把两个概念都压成“自动”。",
+   "confidence": 0.9,
+   "basis": "chap41_en_excerpt.txt:117-119"
+  },
+  {
+   "id": "g005",
+   "line_start": 189,
+   "line_end": 189,
+   "original": "自动系统将大脑与生理响应联系起来",
+   "replacement": "自主系统将大脑与生理响应联系起来",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "节标题原文为 The Autonomic System Links the Brain to Physiological Responses，核心术语须改“自主”。",
+   "confidence": 0.95,
+   "basis": "chap41_en_excerpt.txt:46-47"
+  },
+  {
+   "id": "g006",
+   "line_start": 198,
+   "line_end": 198,
+   "original": "自动系统中的内脏运动神经元组成神经节",
+   "replacement": "自主系统中的内脏运动神经元组成神经节",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "小节标题原文 Visceral Motor Neurons in the Autonomic System Are Organized Into Ganglia，“自动系统”系 autonomic 误译。",
+   "confidence": 0.93,
+   "basis": "chap41_en_excerpt.txt:48-49"
+  },
+  {
+   "id": "g007",
+   "line_start": 224,
+   "line_end": 224,
+   "original": "\\textit{自动神经系统}分为 3 个部分",
+   "replacement": "\\textit{自主神经系统}分为 3 个部分",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "autonomic nervous system 全书规范译名为“自主神经系统”，此处为本章对该术语的定义句。",
+   "confidence": 0.95,
+   "basis": "chap0/preface.tex:648"
+  },
+  {
+   "id": "g008",
+   "line_start": 368,
+   "line_end": 368,
+   "original": "乙酰胆碱和去甲肾上腺素是自动运动神经元的主要递质",
+   "replacement": "乙酰胆碱和去甲肾上腺素是自主运动神经元的主要递质",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "小节标题原文 Acetylcholine and Norepinephrine Are the Principal Transmitters of Autonomic Motor Neurons。",
+   "confidence": 0.93,
+   "basis": "chap41_en_excerpt.txt:56-57"
+  },
+  {
+   "id": "g009",
+   "line_start": 436,
+   "line_end": 436,
+   "original": "自动响应涉及自动区域之间的合作",
+   "replacement": "自主响应涉及自主区域之间的合作",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "小节标题原文 Autonomic Responses Involve Cooperation Between the Autonomic Divisions，“自动”系 autonomic 误译。",
+   "confidence": 0.93,
+   "basis": "chap41_en_excerpt.txt:58-59"
+  },
+  {
+   "id": "g010",
+   "line_start": 1306,
+   "line_end": 1306,
+   "original": "1. 下丘脑与自动神经和神经内分泌运动系统",
+   "replacement": "1. 下丘脑与自主神经和神经内分泌运动系统",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "“要点”中同一术语应与正文一致，采用“自主神经”。",
+   "confidence": 0.9,
+   "basis": "chap0/preface.tex:648；本章正文其余处规范化为“自主”"
+  },
+  {
+   "id": "g011",
+   "line_start": 532,
+   "line_end": 532,
+   "original": "\\caption{中央自治网络。",
+   "replacement": "\\caption{中枢自主神经网络。",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "同一结构在本图说明第 533 行作“中枢自动神经网络”、表题作“中央自治网络”，与术语表“中枢自主神经网络”三者不一致，统一为术语表译名。",
+   "confidence": 0.9,
+   "basis": "chap0/preface.tex:1071（central autonomic network→中枢自主神经网络）；chap41.tex:533"
+  },
+  {
+   "id": "g012",
+   "line_start": 507,
+   "line_end": 507,
+   "original": "压力受体反射是调节血压最简单的机制之一",
+   "replacement": "压力感受器反射是调节血压最简单的机制之一",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "baroreceptor reflex 的规范译名为“压力感受性/压力感受器反射”；baroreceptor 是感受器（stretch receptor neuron），不是“受体”。",
+   "confidence": 0.88,
+   "basis": "chap41.tex:517（同一反射的描述“牵张感受器神经元”）；生理学通行译法"
+  },
+  {
+   "id": "g013",
+   "line_start": 516,
+   "line_end": 516,
+   "original": "\\caption{压力受体反射表现为具有增益的负反馈回路。",
+   "replacement": "\\caption{压力感受器反射表现为具有增益的负反馈回路。",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "与 g012 同一术语，图题须一致。",
+   "confidence": 0.88,
+   "basis": "同 g012"
+  },
+  {
+   "id": "g014",
+   "line_start": 563,
+   "line_end": 563,
+   "original": "正如我们在压力受体反射中看到的那样",
+   "replacement": "正如我们在压力感受器反射中看到的那样",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "与 g012 同一术语，正文回指处须一致。",
+   "confidence": 0.88,
+   "basis": "同 g012"
+  },
+  {
+   "id": "g015",
+   "line_start": 839,
+   "line_end": 839,
+   "original": "渗透压由渗透压受体神经元检测",
+   "replacement": "渗透压由渗透压感受器神经元检测",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "osmoreceptor 指渗透压感受器（感觉神经元），中文译“感受器”，与下文“响应渗透压的感觉神经元”相合。",
+   "confidence": 0.87,
+   "basis": "chap41.tex:841（osmoreceptor 定义为响应渗透压的感觉神经元）"
+  },
+  {
+   "id": "g016",
+   "line_start": 846,
+   "line_end": 846,
+   "original": "外周渗透压受体可以预测全身渗透压的变化",
+   "replacement": "外周渗透压感受器可以预测全身渗透压的变化",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "与 g015 同一术语，小标题须一致。",
+   "confidence": 0.87,
+   "basis": "同 g015"
+  },
+  {
+   "id": "g017",
+   "line_start": 854,
+   "line_end": 854,
+   "original": "中枢渗透压受体和传入/传出回路控制水平衡",
+   "replacement": "中枢渗透压感受器和传入/传出回路控制水平衡",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "与 g015 同一术语，小标题须一致。",
+   "confidence": 0.87,
+   "basis": "同 g015"
+  },
+  {
+   "id": "g018",
+   "line_start": 750,
+   "line_end": 750,
+   "original": "通常称为温度受体。",
+   "replacement": "通常称为温度感受器。",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "thermoreceptor 的规范译名为“温度感受器”，此处正是定义句；后文“温度受体神经元”同误。",
+   "confidence": 0.87,
+   "basis": "chap41.tex:760（同一概念）；生理学通行译法"
+  },
+  {
+   "id": "g019",
+   "line_start": 760,
+   "line_end": 760,
+   "original": "温度受体神经元用于检测温度变化的分子传感器",
+   "replacement": "温度感受器神经元用于检测温度变化的分子传感器",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "与 g018 同一术语，须全章统一为“温度感受器”。",
+   "confidence": 0.87,
+   "basis": "同 g018"
+  },
+  {
+   "id": "g020",
+   "line_start": 706,
+   "line_end": 706,
+   "original": "体温由\\textit{正中视前核}中的神经元控制",
+   "replacement": "体温由\\textit{视前正中核}中的神经元控制",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "median preoptic nucleus 本章两种语序并用（“正中视前核”2 处、“视前正中核”18 处），统一为多数用法“视前正中核”。",
+   "confidence": 0.85,
+   "basis": "chap41.tex 全章统计；chap41_en_excerpt.txt:13-14（Median Preoptic Nucleus）"
+  },
+  {
+   "id": "g021",
+   "line_start": 802,
+   "line_end": 802,
+   "original": "由终板、\\textit{正中视前核}和穹隆下器官血管器官中的神经元控制",
+   "replacement": "由终板血管器官、\\textit{视前正中核}和穹窿下器中的神经元控制",
+   "category": "术语统一",
+   "severity": "critical",
+   "rationale": "标题原文为 Vascular Organ of the Lamina Terminalis、Median Preoptic Nucleus、Subfornical Organ 三者并列，原译把“终板血管器官”拆散并与“穹窿下器”杂糅成“穹隆下器官血管器官”，结构无法辨读；“穹隆”亦应作“穹窿”。",
+   "confidence": 0.9,
+   "basis": "chap41_en_excerpt.txt:15-18；glossary_hits_ch41（subfornical organ→穹窿下器；vascular organ of the lamina terminalis→终板血管器官）"
+  },
+  {
+   "id": "g022",
+   "line_start": 678,
+   "line_end": 678,
+   "original": "在中央隆起外部区域的毛细血管环区域中",
+   "replacement": "在正中隆起外部区域的毛细血管环区域中",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "median eminence 全章 11 处作“正中隆起”，此处“中央隆起”为孤例。",
+   "confidence": 0.9,
+   "basis": "chap41.tex 全章统计；glossary_hits_ch41（median eminence→正中隆起）"
+  },
+  {
+   "id": "g023",
+   "line_start": 679,
+   "line_end": 679,
+   "original": "虽然中位隆起在大脑内",
+   "replacement": "虽然正中隆起在大脑内",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "同上，median eminence 的第三种译名“中位隆起”为孤例。",
+   "confidence": 0.9,
+   "basis": "同 g022"
+  },
+  {
+   "id": "g024",
+   "line_start": 670,
+   "line_end": 670,
+   "original": "控制垂体前叶\\textit{促肾上腺皮质激素释放激素}的释放",
+   "replacement": "控制垂体前叶\\textit{促肾上腺皮质激素}的释放",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "CRH 神经元控制的是垂体前叶释放 ACTH（促肾上腺皮质激素），不是释放 CRH 本身；同句后半“促肾上腺皮质激素又控制肾上腺皮质皮质醇”可证，原译自相矛盾。",
+   "confidence": 0.9,
+   "basis": "chap41.tex:670 句内逻辑；下丘脑-垂体-肾上腺轴通名"
+  },
+  {
+   "id": "g025",
+   "line_start": 685,
+   "line_end": 685,
+   "original": "\\caption{释放或抑制垂体前激素释放的下丘脑物质}",
+   "replacement": "\\caption{释放或抑制垂体前叶激素释放的下丘脑物质}",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "表内为垂体前叶激素（anterior pituitary hormones），“垂体前激素”不是规范术语，且与全章“垂体前叶激素”不一致。",
+   "confidence": 0.88,
+   "basis": "chap41.tex:688（表头“垂体前叶激素”）；chap41.tex:603"
+  },
+  {
+   "id": "g026",
+   "line_start": 673,
+   "line_end": 673,
+   "original": "\\textit{生长激素-释放激素}",
+   "replacement": "\\textit{生长激素释放激素}",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "growth hormone-releasing hormone 的规范译名不带连接号；同表（第 694 行）亦作“生长激素-释放激素”，正文应统一为“生长激素释放激素”。",
+   "confidence": 0.88,
+   "basis": "chap41.tex:694；内分泌学通行译名"
+  },
+  {
+   "id": "g027",
+   "line_start": 626,
+   "line_end": 626,
+   "original": "\\textit{促甲状腺素释放激素}",
+   "replacement": "\\textit{促甲状腺激素释放激素}",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "TRH 规范译名为“促甲状腺激素释放激素”，与同句“促肾上腺皮质激素释放激素”构词一致；本章“促甲状腺素/促甲状腺激素”混用。",
+   "confidence": 0.88,
+   "basis": "chap41.tex:691（表内作“促甲状腺激素”）；内分泌学通行译名"
+  },
+  {
+   "id": "g028",
+   "line_start": 669,
+   "line_end": 669,
+   "original": "\\textit{促甲状腺素释放激素}",
+   "replacement": "\\textit{促甲状腺激素释放激素}",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "与 g027 同一术语，正文列举处须一致。",
+   "confidence": 0.88,
+   "basis": "同 g027"
+  },
+  {
+   "id": "g029",
+   "line_start": 612,
+   "line_end": 612,
+   "original": "合成并分泌血管加压素（抗利尿激素）",
+   "replacement": "合成并分泌加压素（抗利尿激素）",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "vasopressin 本章 3 处作“血管加压素”、其余十余处作“加压素”，术语表定为“加压素”，此处为首次定义处应统一。",
+   "confidence": 0.85,
+   "basis": "glossary_hits_ch41（vasopressin→加压素）；chap41.tex 全章统计"
+  },
+  {
+   "id": "g030",
+   "line_start": 836,
+   "line_end": 836,
+   "original": "血管加压素通过增加肾脏对尿液的重吸收",
+   "replacement": "加压素通过增加肾脏对尿液的重吸收",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "与 g029 同一术语，同一小节内须一致。",
+   "confidence": 0.85,
+   "basis": "同 g029"
+  },
+  {
+   "id": "g031",
+   "line_start": 763,
+   "line_end": 763,
+   "original": "TRMP8",
+   "replacement": "TRPM8",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "瞬时受体电位通道 M8 的规范写法为 TRPM8；同句后文即作 TRPM2，可见 TRMP8 为字母错位。",
+   "confidence": 0.93,
+   "basis": "chap41.tex:763 同句 TRPM2；TRP 通道命名通例"
+  },
+  {
+   "id": "g032",
+   "line_start": 778,
+   "line_end": 778,
+   "original": "IA 传入",
+   "replacement": "Ia 传入",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "肌梭初级传入属 Ia 类纤维，规范写法为 Ia（罗马数字 I 加小写 a），本章他处亦作“IA”需统一。",
+   "confidence": 0.75,
+   "basis": "神经科学通行符号；chap41.tex:778 上下文（肌梭传入）"
+  },
+  {
+   "id": "g033",
+   "line_start": 216,
+   "line_end": 216,
+   "original": "由脊髓和脑干中的神经节前神经元控制",
+   "replacement": "由脊髓和脑干中的节前神经元控制",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "preganglionic neuron 全章规范作“节前神经元”（与“节后神经元”相对），“神经节前神经元”为孤例。",
+   "confidence": 0.85,
+   "basis": "glossary_hits_ch41（Preganglionic neurons→节前神经元）；chap41.tex:226"
+  },
+  {
+   "id": "g034",
+   "line_start": 1263,
+   "line_end": 1263,
+   "original": "还表达芳香酶",
+   "replacement": "还表达芳香化酶",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "aromatase 同章图注作“芳香化酶”（第 1273 行），此处“芳香酶”为变体，统一为规范译名。",
+   "confidence": 0.85,
+   "basis": "chap41.tex:1273"
+  },
+  {
+   "id": "g035",
+   "line_start": 1254,
+   "line_end": 1254,
+   "original": "包含更多的孕激素表达神经元",
+   "replacement": "包含更多的孕激素受体表达神经元",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "原文为 progesterone receptor-expressing neurons；第 1283 行作“孕激素受体表达”，此处漏“受体”会被误读为表达孕激素本身。",
+   "confidence": 0.85,
+   "basis": "chap41.tex:1283（孕激素受体表达）"
+  },
+  {
+   "id": "g036",
+   "line_start": 1007,
+   "line_end": 1007,
+   "original": "\\textit{胰高糖素样肽-}1",
+   "replacement": "\\textit{胰高血糖素样肽-}1",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "GLP-1 规范译名为“胰高血糖素样肽-1”，与第 1065 行“胰高血糖素”一致；“胰高糖素”为旧称且本章混用。",
+   "confidence": 0.82,
+   "basis": "chap41.tex:1065；内分泌学通行译名"
+  },
+  {
+   "id": "g037",
+   "line_start": 1030,
+   "line_end": 1030,
+   "original": "\\textit{胰高糖素样肽-}1",
+   "replacement": "\\textit{胰高血糖素样肽-}1",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "与 g036 同一术语，须全章一致。",
+   "confidence": 0.82,
+   "basis": "同 g036"
+  },
+  {
+   "id": "g038",
+   "line_start": 1203,
+   "line_end": 1203,
+   "original": "\\textit{促食欲相关肽}和阿黑皮质素原的下游",
+   "replacement": "\\textit{促食欲相关肽}和前阿黑皮素的下游",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "POMC 全章及术语表作“前阿黑皮素”，此处“阿黑皮质素原”为孤例，且同段方括号内已用“\\textit{前阿黑皮素}”。",
+   "confidence": 0.85,
+   "basis": "glossary_hits_ch41（proopiomelanocortin→前阿黑皮素）；chap41.tex:1203 同句"
+  },
+  {
+   "id": "g039",
+   "line_start": 1052,
+   "line_end": 1052,
+   "original": "\\textit{生长激素释放肽}由胃中的内分泌细胞释放",
+   "replacement": "\\textit{生长素释放肽}由胃中的内分泌细胞释放",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "ghrelin 本章 5 处作“生长素释放肽”、2 处作“生长激素释放肽”，易与 growth hormone-releasing hormone 混淆，统一为“生长素释放肽”。",
+   "confidence": 0.85,
+   "basis": "chap41.tex:995、1009、1010、1055；chap41.tex:1052、1057"
+  },
+  {
+   "id": "g040",
+   "line_start": 1057,
+   "line_end": 1057,
+   "original": "\\textit{生长激素释放肽}的生理意义",
+   "replacement": "\\textit{生长素释放肽}的生理意义",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "与 g039 同一术语，紧邻段落须一致。",
+   "confidence": 0.85,
+   "basis": "同 g039"
+  }
+ ],
+ "inventory": [
+  {
+   "kind": "concept",
+   "zh": "内稳态",
+   "en": "homeostasis",
+   "source": "glossary",
+   "line_start": 9
+  },
+  {
+   "kind": "concept",
+   "zh": "自主运动系统",
+   "en": "autonomic motor system",
+   "source": "pdf",
+   "line_start": 13
+  },
+  {
+   "kind": "concept",
+   "zh": "神经内分泌系统",
+   "en": "neuroendocrine system",
+   "source": "pdf",
+   "line_start": 15
+  },
+  {
+   "kind": "concept",
+   "zh": "躯体运动系统",
+   "en": "somatic motor system",
+   "source": "pdf",
+   "line_start": 13
+  },
+  {
+   "kind": "concept",
+   "zh": "设定点",
+   "en": "set point",
+   "source": "pdf",
+   "line_start": 57
+  },
+  {
+   "kind": "concept",
+   "zh": "稳定点",
+   "en": "settling point",
+   "source": "inferred",
+   "line_start": 70
+  },
+  {
+   "kind": "concept",
+   "zh": "自主神经系统",
+   "en": "autonomic nervous system",
+   "source": "glossary",
+   "line_start": 21
+  },
+  {
+   "kind": "concept",
+   "zh": "节前神经元",
+   "en": "preganglionic neuron",
+   "source": "glossary",
+   "line_start": 226
+  },
+  {
+   "kind": "concept",
+   "zh": "节后神经元",
+   "en": "postganglionic neuron",
+   "source": "glossary",
+   "line_start": 227
+  },
+  {
+   "kind": "concept",
+   "zh": "压力感受器",
+   "en": "baroreceptor",
+   "source": "inferred",
+   "line_start": 507
+  },
+  {
+   "kind": "abbrev",
+   "zh": "孤束核",
+   "en": "nucleus of the solitary tract (NST/NTS)",
+   "source": "glossary",
+   "line_start": 558
+  },
+  {
+   "kind": "concept",
+   "zh": "垂体后叶（神经垂体）",
+   "en": "posterior pituitary (neurohypophysis)",
+   "source": "pdf",
+   "line_start": 600
+  },
+  {
+   "kind": "concept",
+   "zh": "垂体前叶（腺垂体）",
+   "en": "anterior pituitary (adenohypophysis)",
+   "source": "pdf",
+   "line_start": 603
+  },
+  {
+   "kind": "concept",
+   "zh": "正中隆起",
+   "en": "median eminence",
+   "source": "glossary",
+   "line_start": 604
+  },
+  {
+   "kind": "concept",
+   "zh": "加压素",
+   "en": "vasopressin (VAS)",
+   "source": "glossary",
+   "line_start": 602
+  },
+  {
+   "kind": "concept",
+   "zh": "催产素",
+   "en": "oxytocin (OXY)",
+   "source": "glossary",
+   "line_start": 602
+  },
+  {
+   "kind": "abbrev",
+   "zh": "下丘脑室旁核",
+   "en": "paraventricular nucleus of the hypothalamus (PVH)",
+   "source": "glossary",
+   "line_start": 610
+  },
+  {
+   "kind": "concept",
+   "zh": "视上核",
+   "en": "supraoptic nucleus (SON)",
+   "source": "inferred",
+   "line_start": 610
+  },
+  {
+   "kind": "concept",
+   "zh": "促肾上腺皮质激素释放激素",
+   "en": "corticotropin-releasing hormone (CRH)",
+   "source": "glossary",
+   "line_start": 669
+  },
+  {
+   "kind": "concept",
+   "zh": "正中视前核/视前正中核",
+   "en": "median preoptic nucleus (MnPO)",
+   "source": "pdf",
+   "line_start": 706
+  },
+  {
+   "kind": "concept",
+   "zh": "棕色脂肪组织",
+   "en": "brown adipose tissue (BAT)",
+   "source": "glossary",
+   "line_start": 194
+  },
+  {
+   "kind": "concept",
+   "zh": "解偶联蛋白1",
+   "en": "uncoupling protein 1 (UCP1)",
+   "source": "inferred",
+   "line_start": 720
+  },
+  {
+   "kind": "symbol",
+   "zh": "TRPM8",
+   "en": "TRPM8 channel",
+   "source": "inferred",
+   "line_start": 763
+  },
+  {
+   "kind": "concept",
+   "zh": "温度感受器",
+   "en": "thermoreceptor",
+   "source": "inferred",
+   "line_start": 750
+  },
+  {
+   "kind": "concept",
+   "zh": "渗透压感受器",
+   "en": "osmoreceptor",
+   "source": "inferred",
+   "line_start": 841
+  },
+  {
+   "kind": "concept",
+   "zh": "终板血管器官",
+   "en": "vascular organ of the lamina terminalis (OVLT)",
+   "source": "glossary",
+   "line_start": 857
+  },
+  {
+   "kind": "concept",
+   "zh": "穹窿下器",
+   "en": "subfornical organ (SFO)",
+   "source": "glossary",
+   "line_start": 857
+  },
+  {
+   "kind": "concept",
+   "zh": "血管紧张素II",
+   "en": "angiotensin II (ANG II)",
+   "source": "glossary",
+   "line_start": 859
+  },
+  {
+   "kind": "concept",
+   "zh": "弓状核",
+   "en": "arcuate nucleus (ARC)",
+   "source": "glossary",
+   "line_start": 924
+  },
+  {
+   "kind": "concept",
+   "zh": "瘦素",
+   "en": "leptin",
+   "source": "inferred",
+   "line_start": 931
+  },
+  {
+   "kind": "concept",
+   "zh": "生长素释放肽",
+   "en": "ghrelin",
+   "source": "inferred",
+   "line_start": 995
+  },
+  {
+   "kind": "concept",
+   "zh": "前阿黑皮素",
+   "en": "proopiomelanocortin (POMC)",
+   "source": "glossary",
+   "line_start": 1016
+  },
+  {
+   "kind": "concept",
+   "zh": "促食欲相关肽（刺鼠相关肽）",
+   "en": "agouti-related peptide (AgRP)",
+   "source": "glossary",
+   "line_start": 1016
+  },
+  {
+   "kind": "concept",
+   "zh": "黑素皮质素受体4",
+   "en": "melanocortin 4 receptor (MC4R)",
+   "source": "inferred",
+   "line_start": 1017
+  },
+  {
+   "kind": "abbrev",
+   "zh": "胆囊收缩素",
+   "en": "cholecystokinin (CCK)",
+   "source": "inferred",
+   "line_start": 1006
+  },
+  {
+   "kind": "concept",
+   "zh": "胰高血糖素样肽-1",
+   "en": "glucagon-like peptide-1 (GLP-1)",
+   "source": "inferred",
+   "line_start": 1007
+  },
+  {
+   "kind": "concept",
+   "zh": "性二态",
+   "en": "sexually dimorphic",
+   "source": "inferred",
+   "line_start": 1242
+  },
+  {
+   "kind": "concept",
+   "zh": "下丘脑腹内侧核的腹侧侧面",
+   "en": "ventrolateral aspect of the ventromedial hypothalamic nucleus (vlVMH)",
+   "source": "glossary",
+   "line_start": 1253
+  },
+  {
+   "kind": "concept",
+   "zh": "芳香化酶",
+   "en": "aromatase",
+   "source": "inferred",
+   "line_start": 1263
+  },
+  {
+   "kind": "style",
+   "zh": "专有名词与人名用\\textit{}并加间隔号",
+   "en": "italicized proper nouns",
+   "source": "inferred",
+   "line_start": 37
+  }
+ ],
+ "conflicts": [
+  {
+   "en": "autonomic (nervous system / motor system / response)",
+   "variants": [
+    "自动神经系统",
+    "自动运动系统",
+    "自动神经",
+    "中央自治网络",
+    "中枢自动神经网络",
+    "自主神经系统"
+   ],
+   "proposed_canonical": "自主（自主神经系统、自主运动系统、自主神经、中枢自主神经网络）",
+   "basis": "autonomic 与 automatic 是两个概念；chap0/preface.tex:648、1071 已定为“自主”，全书其他章一律“自主”，仅本章用“自动”，共 83 行受影响"
+  },
+  {
+   "en": "voluntary / involuntary",
+   "variants": [
+    "自动行为",
+    "非自动运动臂",
+    "自动的行为响应",
+    "非自动热调节"
+   ],
+   "proposed_canonical": "随意 / 非随意",
+   "basis": "chap41_en_excerpt.txt:101-104、117-119 原文为 voluntary actions、involuntary motor arms；“自动”应仅对应 autonomic/automatic"
+  },
+  {
+   "en": "baroreceptor",
+   "variants": [
+    "压力受体",
+    "压力传感器",
+    "压力感受器"
+   ],
+   "proposed_canonical": "压力感受器（压力感受器反射）",
+   "basis": "baroreceptor 为牵张感受器神经元，非受体蛋白；chap41.tex:517 已称“牵张感受器神经元”"
+  },
+  {
+   "en": "osmoreceptor",
+   "variants": [
+    "渗透压受体",
+    "渗透压感受器"
+   ],
+   "proposed_canonical": "渗透压感受器",
+   "basis": "chap41.tex:841 定义为“响应渗透压的感觉神经元”，应为感受器；全章 9 处“受体”"
+  },
+  {
+   "en": "thermoreceptor",
+   "variants": [
+    "温度受体",
+    "热受体",
+    "温度感受器"
+   ],
+   "proposed_canonical": "温度感受器",
+   "basis": "定义句 chap41.tex:750；冷/暖感受器可另作“冷感受器/暖感受器”，不宜作“热受体”"
+  },
+  {
+   "en": "median preoptic nucleus",
+   "variants": [
+    "正中视前核",
+    "视前正中核"
+   ],
+   "proposed_canonical": "视前正中核",
+   "basis": "全章 18:2；节标题 chap41.tex:706、802 为少数用法"
+  },
+  {
+   "en": "subfornical organ",
+   "variants": [
+    "穹窿下器",
+    "穹隆下器官",
+    "穹隆下器"
+   ],
+   "proposed_canonical": "穹窿下器",
+   "basis": "glossary_hits_ch41；chap41.tex:802 标题误作“穹隆下器官血管器官”"
+  },
+  {
+   "en": "median eminence",
+   "variants": [
+    "正中隆起",
+    "中央隆起",
+    "中位隆起"
+   ],
+   "proposed_canonical": "正中隆起",
+   "basis": "glossary_hits_ch41；全章 11:1:1"
+  },
+  {
+   "en": "vasopressin",
+   "variants": [
+    "加压素",
+    "血管加压素"
+   ],
+   "proposed_canonical": "加压素",
+   "basis": "glossary_hits_ch41（vasopressin→加压素）；全章 13:3"
+  },
+  {
+   "en": "thyrotropin-releasing hormone",
+   "variants": [
+    "促甲状腺素释放激素",
+    "促甲状腺激素释放激素"
+   ],
+   "proposed_canonical": "促甲状腺激素释放激素",
+   "basis": "与“促肾上腺皮质激素释放激素”构词一致；同表已用“促甲状腺激素”"
+  },
+  {
+   "en": "growth hormone-releasing hormone",
+   "variants": [
+    "生长激素-释放激素",
+    "生长激素释放激素"
+   ],
+   "proposed_canonical": "生长激素释放激素",
+   "basis": "规范译名不带连接号"
+  },
+  {
+   "en": "proopiomelanocortin (POMC)",
+   "variants": [
+    "前阿黑皮素",
+    "阿黑皮质素原"
+   ],
+   "proposed_canonical": "前阿黑皮素",
+   "basis": "glossary_hits_ch41；全章 20:1"
+  },
+  {
+   "en": "ghrelin",
+   "variants": [
+    "生长素释放肽",
+    "生长激素释放肽"
+   ],
+   "proposed_canonical": "生长素释放肽",
+   "basis": "全章 5:2；后者易与 GHRH 混淆"
+  },
+  {
+   "en": "aromatase",
+   "variants": [
+    "芳香化酶",
+    "芳香酶"
+   ],
+   "proposed_canonical": "芳香化酶",
+   "basis": "chap41.tex:1273 图注用法；生物化学通行译名"
+  },
+  {
+   "en": "progesterone receptor",
+   "variants": [
+    "孕激素表达神经元",
+    "孕激素受体表达神经元"
+   ],
+   "proposed_canonical": "孕激素受体表达神经元",
+   "basis": "chap41.tex:1283 同一结构表述"
+  },
+  {
+   "en": "glucagon-like peptide-1",
+   "variants": [
+    "胰高糖素样肽-1",
+    "胰高血糖素样肽-1"
+   ],
+   "proposed_canonical": "胰高血糖素样肽-1",
+   "basis": "与 chap41.tex:1065“胰高血糖素”一致"
+  },
+  {
+   "en": "anterior pituitary hormone",
+   "variants": [
+    "垂体前激素",
+    "垂体前叶激素"
+   ],
+   "proposed_canonical": "垂体前叶激素",
+   "basis": "chap41.tex:603、688"
+  },
+  {
+   "en": "central autonomic network",
+   "variants": [
+    "中央自治网络",
+    "中枢自动神经网络",
+    "中枢自主神经网络"
+   ],
+   "proposed_canonical": "中枢自主神经网络",
+   "basis": "chap0/preface.tex:1071；chap41.tex:532 与 533 同图内即不一致"
+  },
+  {
+   "en": "amylin",
+   "variants": [
+    "胰岛淀粉样多肽",
+    "胰淀素"
+   ],
+   "proposed_canonical": "胰岛淀粉样多肽（首次出现后可用“胰淀素”）",
+   "basis": "chap41.tex:1047-1049 相邻两句混用，需在同一段内择一"
+  },
+  {
+   "en": "preganglionic neuron",
+   "variants": [
+    "节前神经元",
+    "神经节前神经元"
+   ],
+   "proposed_canonical": "节前神经元",
+   "basis": "glossary_hits_ch41；chap41.tex:226"
+  }
+ ],
+ "notes": "1) 本章最严重的问题是 autonomic 系统性误译为“自动”，全章共 83 行含“自动”，本文件只能按 40 条上限给出节标题、图题、定义句等代表性 patch，其余同类出现处需以同一映射（自动神经系统→自主神经系统、自动运动系统→自主运动系统、自动神经→自主神经、中枢自动神经网络→中枢自主神经网络）整章替换。2) “压力/渗透压/温度受体”三类感受器误译同样散布多处，patch 只覆盖定义句与小标题，剩余occurrence 需按 受体→感受器 统一。3) 表格（tabular）内部按硬性约束未改动，故 tab:41_1、tab:41_2、tab:41_3 内的“血管加压素”“促甲状腺素释放激素”“生长激素-释放激素”等未列入 patch，仅记入 conflicts。4) 未删除或新增任何 \\ref \\label \\cite \\href \\footnote 命令。"
+}

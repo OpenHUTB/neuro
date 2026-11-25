@@ -1,0 +1,858 @@
+{
+ "schema_version": "1.0",
+ "unit_id": "ch42_all",
+ "agent": "terms",
+ "status": "flagged",
+ "patches": [
+  {
+   "id": "g001",
+   "line_start": 56,
+   "line_end": 56,
+   "original": "自动响应",
+   "replacement": "自主响应",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "英文为 autonomic responses，指自主神经系统的响应；“自动响应”是 automatic response 的误译，且本章第 57、290 行同类语境均指自主神经活动。",
+   "confidence": 0.96,
+   "basis": "英文摘录第 72–73 行 autonomic responses；第 41 章自主神经系统"
+  },
+  {
+   "id": "g002",
+   "line_start": 57,
+   "line_end": 57,
+   "original": "交感神经自动觉醒",
+   "replacement": "交感神经自主唤醒",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "英文为 sympathetic autonomic arousal；“autonomic”应译“自主”而非“自动”，“arousal”本章统一译“唤醒”，不译“觉醒”。",
+   "confidence": 0.92,
+   "basis": "英文摘录第 76 行 sympathetic autonomic arousal；本章 arousal 均译“唤醒”"
+  },
+  {
+   "id": "g003",
+   "line_start": 57,
+   "line_end": 57,
+   "original": "皮肤电流响应（也称为皮肤电导响应）",
+   "replacement": "皮肤电反应（也称为皮肤电导响应）",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "英文为 galvanic skin response（又称 skin conductance response）；galvanic skin response 的规范译名是“皮肤电反应”，“皮肤电流响应”不是通行术语。",
+   "confidence": 0.9,
+   "basis": "英文摘录第 74–76 行；生理学通行译名"
+  },
+  {
+   "id": "g004",
+   "line_start": 59,
+   "line_end": 59,
+   "original": "例如皮肤电流响应",
+   "replacement": "例如皮肤电导响应",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同段第 57 行已给出规范异名“皮肤电导响应”，此处应统一，避免同一指标三种称法。",
+   "confidence": 0.88,
+   "basis": "本章第 57、95 行；英文 skin conductance response"
+  },
+  {
+   "id": "g005",
+   "line_start": 95,
+   "line_end": 95,
+   "original": "皮肤电流响应、瞳孔直径",
+   "replacement": "皮肤电导响应、瞳孔直径",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "与第 57 行规范名“皮肤电导响应”统一，本章不再使用“皮肤电流响应”。",
+   "confidence": 0.88,
+   "basis": "本章第 57 行；英文 skin conductance response"
+  },
+  {
+   "id": "g006",
+   "line_start": 73,
+   "line_end": 73,
+   "original": "荷尔蒙测量",
+   "replacement": "激素测量",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "本章第 75、77、291 行均用“激素”，“荷尔蒙”为音译且仅见于本框，应统一为“激素”。",
+   "confidence": 0.95,
+   "basis": "本章第 75、77 行“激素/应激激素”；术语表 hormone 相关条目"
+  },
+  {
+   "id": "g007",
+   "line_start": 74,
+   "line_end": 74,
+   "original": "荷尔蒙对情绪",
+   "replacement": "激素对情绪",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同上，同一段落内“荷尔蒙/激素”混用，统一为“激素”。",
+   "confidence": 0.95,
+   "basis": "本章第 75、77 行；术语统一"
+  },
+  {
+   "id": "g008",
+   "line_start": 122,
+   "line_end": 122,
+   "original": "荷尔蒙释放",
+   "replacement": "激素释放",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "图 42-1 说明中“hormone release”应作“激素释放”，与本章他处“激素”一致。",
+   "confidence": 0.95,
+   "basis": "本章第 110 行“激素的分泌”；术语统一"
+  },
+  {
+   "id": "g009",
+   "line_start": 176,
+   "line_end": 176,
+   "original": "虚假的愤怒",
+   "replacement": "假怒",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "英文为 sham rage，是坎农实验的固定术语，通行译名为“假怒”；“虚假的愤怒”不是学科术语，且图 42-3 标题同误。",
+   "confidence": 0.95,
+   "basis": "神经科学通行译名 sham rage=假怒；第 182、183 行同词"
+  },
+  {
+   "id": "g010",
+   "line_start": 182,
+   "line_end": 182,
+   "original": "虚假的愤怒",
+   "replacement": "假怒",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "图 42-3 标题中的 sham rage 应与正文统一为“假怒”。",
+   "confidence": 0.95,
+   "basis": "同第 176 行；sham rage 通行译名"
+  },
+  {
+   "id": "g011",
+   "line_start": 183,
+   "line_end": 183,
+   "original": "虚假的愤怒",
+   "replacement": "假怒",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "图注中再次出现 sham rage，统一为“假怒”，保证图题、图注、正文一致。",
+   "confidence": 0.95,
+   "basis": "同第 176、182 行"
+  },
+  {
+   "id": "g012",
+   "line_start": 201,
+   "line_end": 201,
+   "original": "前丘脑",
+   "replacement": "丘脑前部",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "英文为 anterior thalamus，指丘脑前部；第 164 行已译“丘脑前部”，“前丘脑”易被误读为独立结构。",
+   "confidence": 0.9,
+   "basis": "本章第 164 行“丘脑前部”；英文 anterior thalamus"
+  },
+  {
+   "id": "g013",
+   "line_start": 220,
+   "line_end": 220,
+   "original": "保尔$\\cdot$布洛卡",
+   "replacement": "保罗$\\cdot$布洛卡",
+   "category": "体例统一",
+   "severity": "minor",
+   "rationale": "同一人名 Paul Broca 在本章作“布洛卡”，但名字部分“保尔/保罗”不一致；全书 Paul 均作“保罗”（如“保罗·布西”），应统一。",
+   "confidence": 0.88,
+   "basis": "本章第 214 行“保罗$\\cdot$布西”；人名转写体例"
+  },
+  {
+   "id": "g014",
+   "line_start": 260,
+   "line_end": 260,
+   "original": "后天恐惧",
+   "replacement": "习得性恐惧",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "英文标题为 learned fear，本章第 334 行已用“习得性恐惧”，第 341 行用“习得恐惧”；“后天恐惧”不是规范术语，应统一为“习得性恐惧”。",
+   "confidence": 0.92,
+   "basis": "英文摘录标题 Learned and Innate Fear；本章第 334 行"
+  },
+  {
+   "id": "g015",
+   "line_start": 272,
+   "line_end": 272,
+   "original": "侧核和中央核",
+   "replacement": "外侧核和中央核",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "英文为 lateral nucleus，本章第 274–276、286、296 行均作“外侧核”，仅部分行简作“侧核”，应统一为“外侧核”。",
+   "confidence": 0.93,
+   "basis": "本章第 274–276 行“外侧核”；英文 lateral nucleus"
+  },
+  {
+   "id": "g016",
+   "line_start": 278,
+   "line_end": 278,
+   "original": "侧核和中央核通过杏仁核内的几个局部环路连接，包括与基底块和层间块",
+   "replacement": "外侧核和中央核通过杏仁核内的几个局部环路连接，包括与基底核和嵌入核",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "同一句内兼有“侧核/基底块/层间块”三种非规范写法；图 42-5 图注第 288 行已作“基底核和嵌入核”，应据此统一。",
+   "confidence": 0.9,
+   "basis": "本章第 288 行“基底核和嵌入核”；英文 lateral/basal/intercalated nuclei"
+  },
+  {
+   "id": "g017",
+   "line_start": 289,
+   "line_end": 289,
+   "original": "中央灰质区",
+   "replacement": "导水管周围灰质",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "图注所述为 periaqueductal gray（PAG），本章第 315、334、518、584、645 行均译“导水管周围灰质”；“中央灰质区”是另一结构名，易致混淆。",
+   "confidence": 0.92,
+   "basis": "本章第 315、334、645 行；英文 periaqueductal gray"
+  },
+  {
+   "id": "g018",
+   "line_start": 290,
+   "line_end": 290,
+   "original": "控制自动响应",
+   "replacement": "控制自主响应",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "图注中“autonomic responses”应作“自主响应”，与第 56 行同类误译一并修正。",
+   "confidence": 0.95,
+   "basis": "英文 autonomic responses；本章第 56 行"
+  },
+  {
+   "id": "g019",
+   "line_start": 291,
+   "line_end": 291,
+   "original": "下丘脑室旁",
+   "replacement": "下丘脑室旁核",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "英文为 paraventricular hypothalamus/nucleus，规范解剖名为“下丘脑室旁核”，脱“核”字会被误读为区域而非核团。",
+   "confidence": 0.9,
+   "basis": "英文 paraventricular nucleus；神经解剖学通行译名"
+  },
+  {
+   "id": "g020",
+   "line_start": 303,
+   "line_end": 303,
+   "original": "侧核被认为是恐惧调节过程中突触变化的部位",
+   "replacement": "外侧核被认为是恐惧条件反射过程中突触变化的部位",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "英文 fear conditioning 本章统一译“恐惧条件反射”，此处误作“恐惧调节”；同时“侧核”应统一为“外侧核”。",
+   "confidence": 0.93,
+   "basis": "本章第 262、267、272 行“恐惧条件反射”；英文 fear conditioning"
+  },
+  {
+   "id": "g021",
+   "line_start": 304,
+   "line_end": 304,
+   "original": "信号集中在侧核的神经元上",
+   "replacement": "信号集中在外侧核的神经元上",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "与本章“外侧核”统一，避免同一核团两种简称。",
+   "confidence": 0.92,
+   "basis": "本章第 274–276 行"
+  },
+  {
+   "id": "g022",
+   "line_start": 308,
+   "line_end": 308,
+   "original": "通过从侧核传输",
+   "replacement": "通过从外侧核传输",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同上，lateral nucleus 统一为“外侧核”。",
+   "confidence": 0.92,
+   "basis": "本章第 274–276 行"
+  },
+  {
+   "id": "g023",
+   "line_start": 316,
+   "line_end": 316,
+   "original": "鼻腔",
+   "replacement": "岛叶",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "英文为 insular cortex（岛叶皮层），与“前额叶、感觉皮层”并列；“鼻腔”是 insular 与 nasal 形近导致的严重误译，完全改变解剖学含义。",
+   "confidence": 0.97,
+   "basis": "英文 insular cortex；本章第 522、566、636 行“岛叶皮层”"
+  },
+  {
+   "id": "g024",
+   "line_start": 316,
+   "line_end": 316,
+   "original": "辅助基底核",
+   "replacement": "副基底核",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "英文 accessory basal nucleus，本章第 309 行已作“副基底核”，应统一。",
+   "confidence": 0.9,
+   "basis": "本章第 309 行“副基底核”；英文 accessory basal nucleus"
+  },
+  {
+   "id": "g025",
+   "line_start": 319,
+   "line_end": 319,
+   "original": "羟色氨",
+   "replacement": "羟色胺",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "serotonin 的规范中文名为“5-羟色胺”，“羟色氨”是错字，指代错误的化学物质。",
+   "confidence": 0.97,
+   "basis": "英文 serotonergic；药理学通行译名 5-羟色胺"
+  },
+  {
+   "id": "g026",
+   "line_start": 336,
+   "line_end": 336,
+   "original": "上丘脑",
+   "replacement": "上丘",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "英文为 superior colliculus，规范译名“上丘”；“上丘脑”对应 epithalamus，是完全不同的结构，且与本章术语表“下丘=inferior colliculus”的构词不一致。",
+   "confidence": 0.96,
+   "basis": "术语表 inferior colliculus=下丘；英文 superior colliculus"
+  },
+  {
+   "id": "g027",
+   "line_start": 353,
+   "line_end": 353,
+   "original": "外部感受刺激和内部感受刺激",
+   "replacement": "外感受刺激和内感受刺激",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "英文为 exteroceptive and interoceptive stimuli，规范术语是“外感受/内感受”；本章第 379、380 行已用“内感受性/外感受”。",
+   "confidence": 0.92,
+   "basis": "本章第 379–380 行；英文 exteroceptive/interoceptive"
+  },
+  {
+   "id": "g028",
+   "line_start": 493,
+   "line_end": 493,
+   "original": "控制对象",
+   "replacement": "对照受试者",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "英文为 control subject，指实验对照组受试者；“控制对象”是 control object 的误译，且同图注第 497 行已用“对照组”。",
+   "confidence": 0.95,
+   "basis": "英文 control subject；本章第 497 行“对照组”"
+  },
+  {
+   "id": "g029",
+   "line_start": 564,
+   "line_end": 564,
+   "original": "基本情绪的感觉",
+   "replacement": "基本情绪的感受",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "此处 feelings 指有意识的情感体验，本章开头即区分 emotions 与 feelings，统一译“感受”；“感觉”对应 sensation，会与身体感觉混淆。",
+   "confidence": 0.93,
+   "basis": "英文摘录第 34 行 distinguish between emotions and feelings；本章第 19 行"
+  },
+  {
+   "id": "g030",
+   "line_start": 568,
+   "line_end": 568,
+   "original": "产生感觉状态",
+   "replacement": "产生感受状态",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "此处指 feeling states（情感体验状态），非 sensory states；应作“感受状态”，与本章 feelings=感受 的用法一致。",
+   "confidence": 0.9,
+   "basis": "本章第 19、628 行；英文 feelings"
+  },
+  {
+   "id": "g031",
+   "line_start": 589,
+   "line_end": 589,
+   "original": "显性和隐性情绪学习",
+   "replacement": "外显和内隐情绪学习",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "本章第 398–405 行统一用“内隐学习/外显学习”，此处“显性/隐性”为另一套译名，应统一。",
+   "confidence": 0.93,
+   "basis": "本章第 398–405 行；英文 implicit/explicit"
+  },
+  {
+   "id": "g032",
+   "line_start": 590,
+   "line_end": 590,
+   "original": "明确的行为控制",
+   "replacement": "外显行为控制",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "英文为 explicit behavioral control，explicit 在本章统一译“外显”；“明确的”是日常义，不能表达外显/内隐的对立。",
+   "confidence": 0.9,
+   "basis": "本章第 399、403–405 行“外显”；英文 explicit"
+  },
+  {
+   "id": "g033",
+   "line_start": 626,
+   "line_end": 626,
+   "original": "感觉的神经相关性",
+   "replacement": "感受的神经相关性",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "小节标题英文为 Neural Correlates of Feelings；本章 feelings 一律译“感受”，此处误作“感觉”，与该小节主题不符。",
+   "confidence": 0.96,
+   "basis": "英文摘录第 51–52 行；本章第 19 行"
+  },
+  {
+   "id": "g034",
+   "line_start": 628,
+   "line_end": 628,
+   "original": "被称为感觉",
+   "replacement": "被称为感受",
+   "category": "术语翻译错误",
+   "severity": "critical",
+   "rationale": "原文为 The conscious experience of emotion is commonly referred to as feelings；本章核心概念区分 emotion 与 feelings，此处把 feelings 译成“感觉”会与 sensation 混淆，属关键术语错误。",
+   "confidence": 0.97,
+   "basis": "英文摘录第 34、52 行；本章第 19 行“情绪和感受”"
+  },
+  {
+   "id": "g035",
+   "line_start": 629,
+   "line_end": 629,
+   "original": "感觉的神经相关性",
+   "replacement": "感受的神经相关性",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "紧接第 628 行的定义，仍指 feelings 的神经相关性，应统一为“感受”。",
+   "confidence": 0.95,
+   "basis": "同第 626、628 行"
+  },
+  {
+   "id": "g036",
+   "line_start": 655,
+   "line_end": 655,
+   "original": "主体",
+   "replacement": "受试者",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "图注中 subject 指实验受试者，本章第 642–646 行均用“受试者”；“主体”是 subject 的哲学义误用。",
+   "confidence": 0.9,
+   "basis": "本章第 642–646 行“受试者”；英文 subject"
+  },
+  {
+   "id": "g037",
+   "line_start": 657,
+   "line_end": 657,
+   "original": "主体",
+   "replacement": "受试者",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同上，实验情境中的 subject 统一译“受试者”。",
+   "confidence": 0.9,
+   "basis": "本章第 642–646 行"
+  },
+  {
+   "id": "g038",
+   "line_start": 662,
+   "line_end": 662,
+   "original": "下缘区",
+   "replacement": "膝下区",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "英文为 subgenual region（前扣带皮层膝下区，Brodmann 25 区）；“下缘区”是字面误译，不是解剖学术语。",
+   "confidence": 0.92,
+   "basis": "英文 subgenual anterior cingulate cortex；Brodmann 25 区"
+  },
+  {
+   "id": "g039",
+   "line_start": 678,
+   "line_end": 678,
+   "original": "椎板 I",
+   "replacement": "I 层",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "英文为 lamina I（脊髓后角 I 层）；“椎板”指 vertebral lamina，是骨性结构，完全误译，且第 677 行已用“脊髓后角 I 层”。",
+   "confidence": 0.95,
+   "basis": "本章第 677 行“脊髓后角 I 层”；英文 lamina I"
+  },
+  {
+   "id": "g040",
+   "line_start": 734,
+   "line_end": 734,
+   "original": "腹侧前额叶皮层",
+   "replacement": "腹内侧前额叶皮层",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "英文为 ventromedial prefrontal cortex，本章其余各处均译“腹内侧前额叶皮层”；“腹侧前额叶皮层”缺少“内侧”，所指区域不同。",
+   "confidence": 0.94,
+   "basis": "本章第 522、581、587、601–603 行“腹内侧前额叶皮层”"
+  }
+ ],
+ "inventory": [
+  {
+   "kind": "concept",
+   "zh": "情绪",
+   "en": "emotion",
+   "source": "pdf",
+   "line_start": 1
+  },
+  {
+   "kind": "concept",
+   "zh": "感受",
+   "en": "feelings",
+   "source": "pdf",
+   "line_start": 19
+  },
+  {
+   "kind": "concept",
+   "zh": "核心情感",
+   "en": "core affect",
+   "source": "pdf",
+   "line_start": 10
+  },
+  {
+   "kind": "concept",
+   "zh": "效价",
+   "en": "valence",
+   "source": "pdf",
+   "line_start": 10
+  },
+  {
+   "kind": "concept",
+   "zh": "唤醒",
+   "en": "arousal",
+   "source": "pdf",
+   "line_start": 10
+  },
+  {
+   "kind": "concept",
+   "zh": "情绪调节",
+   "en": "emotion regulation",
+   "source": "pdf",
+   "line_start": 453
+  },
+  {
+   "kind": "concept",
+   "zh": "恐惧消退",
+   "en": "extinction",
+   "source": "pdf",
+   "line_start": 444
+  },
+  {
+   "kind": "concept",
+   "zh": "非条件刺激",
+   "en": "unconditioned stimulus",
+   "source": "glossary",
+   "line_start": 104
+  },
+  {
+   "kind": "concept",
+   "zh": "条件刺激",
+   "en": "conditioned stimulus",
+   "source": "glossary",
+   "line_start": 262
+  },
+  {
+   "kind": "concept",
+   "zh": "恐惧条件反射",
+   "en": "fear conditioning",
+   "source": "pdf",
+   "line_start": 262
+  },
+  {
+   "kind": "concept",
+   "zh": "假怒",
+   "en": "sham rage",
+   "source": "inferred",
+   "line_start": 176
+  },
+  {
+   "kind": "concept",
+   "zh": "边缘系统",
+   "en": "limbic system",
+   "source": "inferred",
+   "line_start": 221
+  },
+  {
+   "kind": "concept",
+   "zh": "内脏脑",
+   "en": "visceral brain",
+   "source": "inferred",
+   "line_start": 219
+  },
+  {
+   "kind": "concept",
+   "zh": "杏仁核",
+   "en": "amygdala",
+   "source": "glossary",
+   "line_start": 216
+  },
+  {
+   "kind": "concept",
+   "zh": "外侧核",
+   "en": "lateral nucleus",
+   "source": "inferred",
+   "line_start": 272
+  },
+  {
+   "kind": "concept",
+   "zh": "中央核",
+   "en": "central nucleus",
+   "source": "glossary",
+   "line_start": 272
+  },
+  {
+   "kind": "concept",
+   "zh": "基底核",
+   "en": "basal nucleus",
+   "source": "inferred",
+   "line_start": 278
+  },
+  {
+   "kind": "concept",
+   "zh": "嵌入核",
+   "en": "intercalated nucleus",
+   "source": "inferred",
+   "line_start": 288
+  },
+  {
+   "kind": "concept",
+   "zh": "导水管周围灰质",
+   "en": "periaqueductal gray",
+   "source": "inferred",
+   "line_start": 289
+  },
+  {
+   "kind": "concept",
+   "zh": "上丘",
+   "en": "superior colliculus",
+   "source": "inferred",
+   "line_start": 336
+  },
+  {
+   "kind": "concept",
+   "zh": "脑岛",
+   "en": "insula",
+   "source": "glossary",
+   "line_start": 522
+  },
+  {
+   "kind": "concept",
+   "zh": "膝下区",
+   "en": "subgenual region",
+   "source": "inferred",
+   "line_start": 662
+  },
+  {
+   "kind": "concept",
+   "zh": "内隐记忆",
+   "en": "implicit memory",
+   "source": "inferred",
+   "line_start": 398
+  },
+  {
+   "kind": "concept",
+   "zh": "外显记忆",
+   "en": "explicit memory",
+   "source": "inferred",
+   "line_start": 399
+  },
+  {
+   "kind": "concept",
+   "zh": "稳态",
+   "en": "homeostasis",
+   "source": "pdf",
+   "line_start": 668
+  },
+  {
+   "kind": "abbrev",
+   "zh": "功能性核磁共振成像",
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "source": "glossary",
+   "line_start": 210
+  },
+  {
+   "kind": "abbrev",
+   "zh": "创伤后应激障碍",
+   "en": "posttraumatic stress disorder (PTSD)",
+   "source": "glossary",
+   "line_start": 445
+  },
+  {
+   "kind": "abbrev",
+   "zh": "肌电图",
+   "en": "electromyogram (EMG)",
+   "source": "glossary",
+   "line_start": 58
+  },
+  {
+   "kind": "abbrev",
+   "zh": "正性负性情绪量表",
+   "en": "Positive and Negative Affect Schedule (PANAS)",
+   "source": "glossary",
+   "line_start": 43
+  },
+  {
+   "kind": "abbrev",
+   "zh": "条件刺激/非条件刺激",
+   "en": "conditioned stimulus (CS)/unconditioned stimulus (US)",
+   "source": "glossary",
+   "line_start": 262
+  },
+  {
+   "kind": "symbol",
+   "zh": "二氧化碳",
+   "en": "CO2",
+   "source": "inferred",
+   "line_start": 372
+  },
+  {
+   "kind": "style",
+   "zh": "阿拉伯数字（2 个维度、3 个生理系统、3 个方面）",
+   "en": "Arabic numerals",
+   "source": "inferred",
+   "line_start": 10
+  },
+  {
+   "kind": "style",
+   "zh": "每句一行",
+   "en": "one sentence per line",
+   "source": "inferred",
+   "line_start": 3
+  },
+  {
+   "kind": "style",
+   "zh": "专有名词用斜体包裹",
+   "en": "italicized proper names",
+   "source": "inferred",
+   "line_start": 18
+  },
+  {
+   "kind": "style",
+   "zh": "正文用中文全称、不用英文缩写",
+   "en": "Chinese full terms instead of abbreviations",
+   "source": "inferred",
+   "line_start": 210
+  }
+ ],
+ "conflicts": [
+  {
+   "en": "feelings",
+   "variants": ["感受", "感觉"],
+   "proposed_canonical": "感受",
+   "basis": "本章第 19 行明确区分情绪与感受；英文摘录第 34 行 distinguish between emotions and feelings。"
+  },
+  {
+   "en": "autonomic",
+   "variants": ["自主", "自动"],
+   "proposed_canonical": "自主",
+   "basis": "autonomic nervous system 通行译名为“自主神经系统”；第 56、57、290 行误作“自动”。"
+  },
+  {
+   "en": "sham rage",
+   "variants": ["虚假的愤怒", "假怒"],
+   "proposed_canonical": "假怒",
+   "basis": "坎农经典实验术语，神经科学通行译名为“假怒”。"
+  },
+  {
+   "en": "lateral nucleus (of amygdala)",
+   "variants": ["侧核", "外侧核"],
+   "proposed_canonical": "外侧核",
+   "basis": "本章第 274–276、286、296 行均作“外侧核”。"
+  },
+  {
+   "en": "basal nucleus / intercalated nucleus",
+   "variants": ["基底块", "基底核", "层间块", "嵌入核"],
+   "proposed_canonical": "基底核/嵌入核",
+   "basis": "第 288 行图注已用“基底核和嵌入核”；“块”不是核团术语。"
+  },
+  {
+   "en": "accessory basal nucleus",
+   "variants": ["副基底核", "辅助基底核"],
+   "proposed_canonical": "副基底核",
+   "basis": "第 309 行已作“副基底核”。"
+  },
+  {
+   "en": "periaqueductal gray",
+   "variants": ["中央灰质区", "导水管周围灰质"],
+   "proposed_canonical": "导水管周围灰质",
+   "basis": "本章第 315、334、518、584、645 行统一使用“导水管周围灰质”。"
+  },
+  {
+   "en": "insula",
+   "variants": ["脑岛", "岛叶", "岛叶皮层"],
+   "proposed_canonical": "脑岛",
+   "basis": "术语表 insula=脑岛；但本章多数行作“岛叶皮层”，建议后续统一为“脑岛皮层”或“脑岛”。"
+  },
+  {
+   "en": "startle response/reflex",
+   "variants": ["惊吓响应", "惊吓反射", "吃惊"],
+   "proposed_canonical": "惊吓响应",
+   "basis": "本章 response 统一译“响应”，startle 宜统一作“惊吓响应”；第 264 行“吃惊”为口语。"
+  },
+  {
+   "en": "valence",
+   "variants": ["正价/负价", "正向/负向", "积极/消极", "正性/负性"],
+   "proposed_canonical": "正效价/负效价",
+   "basis": "第 10 行已确立 valence=效价；正负价宜作“正效价/负效价”，与“正性负性情绪量表”区分。"
+  },
+  {
+   "en": "unconditioned",
+   "variants": ["非条件", "无条件"],
+   "proposed_canonical": "非条件",
+   "basis": "术语表 unconditioned stimulus=非条件刺激；第 326 行“无条件信号”与之不一致。"
+  },
+  {
+   "en": "learned fear",
+   "variants": ["后天恐惧", "习得恐惧", "习得性恐惧"],
+   "proposed_canonical": "习得性恐惧",
+   "basis": "第 334 行已用“习得性恐惧”；英文 learned fear。"
+  },
+  {
+   "en": "implicit/explicit",
+   "variants": ["内隐/外显", "隐性/显性", "明确"],
+   "proposed_canonical": "内隐/外显",
+   "basis": "本章第 398–405 行统一用“内隐/外显”；第 589、590 行混入“隐性/显性/明确”。"
+  },
+  {
+   "en": "cingulate cortex",
+   "variants": ["扣带皮层", "扣带回皮层"],
+   "proposed_canonical": "扣带皮层",
+   "basis": "第 163、164、201、203、240 行作“扣带皮层”，第 522、636、662 行作“扣带回皮层”。"
+  },
+  {
+   "en": "somatosensory cortex",
+   "variants": ["体感皮层", "躯体感觉皮层"],
+   "proposed_canonical": "躯体感觉皮层",
+   "basis": "术语表 secondary somatosensory cortex=次级躯体感觉皮层；本章“体感皮层”与“躯体感觉皮层”并存。"
+  },
+  {
+   "en": "stress",
+   "variants": ["压力", "应激"],
+   "proposed_canonical": "应激",
+   "basis": "第 76 行“评估压力”，第 77、291、445 行“应激激素/创伤后应激障碍”，学术语境宜统一为“应激”。"
+  },
+  {
+   "en": "empathy",
+   "variants": ["移情", "同理心"],
+   "proposed_canonical": "共情",
+   "basis": "第 561 行“移情”、第 683 行“同理心”指同一概念，通行译名为“共情”。"
+  },
+  {
+   "en": "hormone",
+   "variants": ["荷尔蒙", "激素"],
+   "proposed_canonical": "激素",
+   "basis": "本章第 75、77、291 行用“激素”，第 73、74、122 行用音译“荷尔蒙”。"
+  },
+  {
+   "en": "homeostasis",
+   "variants": ["内稳态", "稳态"],
+   "proposed_canonical": "稳态",
+   "basis": "第 668 行标题“内稳态”，第 676、686 行作“稳态”。"
+  },
+  {
+   "en": "subject (experimental)",
+   "variants": ["主体", "受试者"],
+   "proposed_canonical": "受试者",
+   "basis": "第 642–646 行均用“受试者”，第 655、657 行图注误作“主体”。"
+  }
+ ],
+ "notes": "本章共 737 行，已按 300 行分窗全部读完。正文几乎不使用英文缩写，均以中文全称呈现；fMRI/PTSD/EMG/PANAS 等缩写仅见于术语表。patches 控制在 40 条，优先处理误译与关键术语；岛叶/脑岛、体感/躯体感觉、扣带/扣带回、移情/同理心、内稳态/稳态及 startle 系列因涉及行数过多，暂列入 conflicts 供后续统一。所有 patch 均未增删 LaTeX 命令，仅改中文词或词内单字。"
+}

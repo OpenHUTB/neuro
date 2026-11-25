@@ -4402,5 +4402,599 @@
     "basis": "第442、449、451行“脉冲计数”；全章“脉冲”"
    }
   ]
+ },
+ {
+  "unit_id": "ch40_all",
+  "line_start": 244,
+  "candidates": [
+   {
+    "original": "，脑干的外侧角在桥脑、延髓和小脑的交界处",
+    "replacement": "，即脑干外侧角、脑桥、延髓和小脑的交界处",
+    "agent": "grammar",
+    "basis": "汉语语法"
+   },
+   {
+    "original": "小脑桥脑角出脑干",
+    "replacement": "小脑脑桥角出脑干",
+    "agent": "terms",
+    "basis": "本章第373行“脑桥中部”；第386行“脑桥延髓交界处”"
+   },
+   {
+    "original": "在桥脑、延髓",
+    "replacement": "在脑桥、延髓",
+    "agent": "terms",
+    "basis": "本章第373、386行“脑桥”；glossary_hits_ch40_all.json pons 相关条目"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch40_all",
+  "line_start": 270,
+  "candidates": [
+   {
+    "original": "（基底板）",
+    "replacement": "（基板）",
+    "agent": "grammar",
+    "basis": "本章内部一致性"
+   },
+   {
+    "original": "腹侧运动部分（基底板）",
+    "replacement": "腹侧运动部分（基板）",
+    "agent": "terms",
+    "basis": "本章第261行“基板（腹侧）”；第262行“基板形成腹角的运动组件”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch40_all",
+  "line_start": 327,
+  "candidates": [
+   {
+    "original": "\\textit{外旋神经核}",
+    "replacement": "\\textit{外展神经核}",
+    "agent": "grammar",
+    "basis": "解剖学命名；本章第136行"
+   },
+   {
+    "original": "\\textit{外旋神经核}周围",
+    "replacement": "\\textit{外展神经核}周围",
+    "agent": "terms",
+    "basis": "本章第136行“外展神经（VI）”；第470行同指 N. VI"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch40_all",
+  "line_start": 650,
+  "candidates": [
+   {
+    "original": "5\\textit{-羟色氨能神经元}",
+    "replacement": "5\\textit{-羟色胺能神经元}",
+    "agent": "grammar",
+    "basis": "神经化学命名"
+   },
+   {
+    "original": "羟色氨能",
+    "replacement": "羟色胺能",
+    "agent": "terms",
+    "basis": "本章第666、1001、1037行作“5-羟色胺”；化学命名规范"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch41_all",
+  "line_start": 21,
+  "candidates": [
+   {
+    "original": "这些需求由\\textit{自动神经系统}和神经内分泌系统通过心肺驱动、心输出量、局部血流、散热和燃料动员的变化自动满足这些需求。",
+    "replacement": "自动神经系统和神经内分泌系统通过心肺驱动、心输出量、局部血流、散热和燃料动员的变化，自动满足这些需求。",
+    "agent": "grammar",
+    "basis": "汉语语法：避免同句重复宾语"
+   },
+   {
+    "original": "\\textit{自动神经系统}和神经内分泌系统通过心肺驱动",
+    "replacement": "\\textit{自主神经系统}和神经内分泌系统通过心肺驱动",
+    "agent": "terms",
+    "basis": "chap0/preface.tex:648；全书检索：除本章外“自动神经系统”零命中"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch41_all",
+  "line_start": 532,
+  "candidates": [
+   {
+    "original": "中央自治网络",
+    "replacement": "中枢自动神经网络",
+    "agent": "grammar",
+    "basis": "章内术语与图注上下文"
+   },
+   {
+    "original": "\\caption{中央自治网络。",
+    "replacement": "\\caption{中枢自主神经网络。",
+    "agent": "terms",
+    "basis": "chap0/preface.tex:1071（central autonomic network→中枢自主神经网络）；chap41.tex:533"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch41_all",
+  "line_start": 670,
+  "candidates": [
+   {
+    "original": "控制垂体前叶\\textit{促肾上腺皮质激素释放激素}的释放，\\textit{促肾上腺皮质激素}又控制",
+    "replacement": "控制垂体前叶\\textit{促肾上腺皮质激素}的释放，后者又控制",
+    "agent": "grammar",
+    "basis": "下丘脑-垂体-肾上腺轴"
+   },
+   {
+    "original": "控制垂体前叶\\textit{促肾上腺皮质激素释放激素}的释放",
+    "replacement": "控制垂体前叶\\textit{促肾上腺皮质激素}的释放",
+    "agent": "terms",
+    "basis": "chap41.tex:670 句内逻辑；下丘脑-垂体-肾上腺轴通名"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch41_all",
+  "line_start": 678,
+  "candidates": [
+   {
+    "original": "在中央隆起外部区域的毛细血管环区域中，轴突末梢释放各种促生理性降压因子。",
+    "replacement": "在正中隆起外部区域的毛细血管丛中，轴突末梢释放各种释放因子。",
+    "agent": "grammar",
+    "basis": "上下文与神经内分泌术语"
+   },
+   {
+    "original": "在中央隆起外部区域的毛细血管环区域中",
+    "replacement": "在正中隆起外部区域的毛细血管环区域中",
+    "agent": "terms",
+    "basis": "chap41.tex 全章统计；glossary_hits_ch41（median eminence→正中隆起）"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch41_all",
+  "line_start": 685,
+  "candidates": [
+   {
+    "original": "释放或抑制垂体前激素释放",
+    "replacement": "释放或抑制垂体前叶激素释放",
+    "agent": "grammar",
+    "basis": "表题与正文一致"
+   },
+   {
+    "original": "\\caption{释放或抑制垂体前激素释放的下丘脑物质}",
+    "replacement": "\\caption{释放或抑制垂体前叶激素释放的下丘脑物质}",
+    "agent": "terms",
+    "basis": "chap41.tex:688（表头“垂体前叶激素”）；chap41.tex:603"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch41_all",
+  "line_start": 763,
+  "candidates": [
+   {
+    "original": "TRMP8 通道",
+    "replacement": "TRPM8 通道",
+    "agent": "grammar",
+    "basis": "离子通道规范名称"
+   },
+   {
+    "original": "TRMP8",
+    "replacement": "TRPM8",
+    "agent": "terms",
+    "basis": "chap41.tex:763 同句 TRPM2；TRP 通道命名通例"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch42_all",
+  "line_start": 56,
+  "candidates": [
+   {
+    "original": "这些措施包括自动响应",
+    "replacement": "这些测量指标包括自主响应",
+    "agent": "grammar",
+    "basis": "measures 的上下文（第 55、57 行均为“测量方法”）"
+   },
+   {
+    "original": "自动响应",
+    "replacement": "自主响应",
+    "agent": "terms",
+    "basis": "英文摘录第 72–73 行 autonomic responses；第 41 章自主神经系统"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch42_all",
+  "line_start": 220,
+  "candidates": [
+   {
+    "original": "保尔",
+    "replacement": "保罗",
+    "agent": "grammar",
+    "basis": "专名译名一致性"
+   },
+   {
+    "original": "保尔$\\cdot$布洛卡",
+    "replacement": "保罗$\\cdot$布洛卡",
+    "agent": "terms",
+    "basis": "本章第 214 行“保罗$\\cdot$布西”；人名转写体例"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch42_all",
+  "line_start": 303,
+  "candidates": [
+   {
+    "original": "恐惧调节过程",
+    "replacement": "恐惧条件反射过程",
+    "agent": "grammar",
+    "basis": "第 262、267 行“恐惧条件反射”"
+   },
+   {
+    "original": "侧核被认为是恐惧调节过程中突触变化的部位",
+    "replacement": "外侧核被认为是恐惧条件反射过程中突触变化的部位",
+    "agent": "terms",
+    "basis": "本章第 262、267、272 行“恐惧条件反射”；英文 fear conditioning"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch42_all",
+  "line_start": 316,
+  "candidates": [
+   {
+    "original": "前额叶、鼻腔和感觉皮层",
+    "replacement": "前额叶、岛叶和感觉皮层",
+    "agent": "grammar",
+    "basis": "解剖学事实与本章“岛叶皮层”用法"
+   },
+   {
+    "original": "鼻腔",
+    "replacement": "岛叶",
+    "agent": "terms",
+    "basis": "英文 insular cortex；本章第 522、566、636 行“岛叶皮层”"
+   },
+   {
+    "original": "辅助基底核",
+    "replacement": "副基底核",
+    "agent": "terms",
+    "basis": "本章第 309 行“副基底核”；英文 accessory basal nucleus"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch42_all",
+  "line_start": 336,
+  "candidates": [
+   {
+    "original": "老鼠的上丘脑参与检测空中捕食者",
+    "replacement": "老鼠的上丘参与检测空中捕食者",
+    "agent": "grammar",
+    "basis": "解剖学事实"
+   },
+   {
+    "original": "上丘脑",
+    "replacement": "上丘",
+    "agent": "terms",
+    "basis": "术语表 inferior colliculus=下丘；英文 superior colliculus"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch42_all",
+  "line_start": 655,
+  "candidates": [
+   {
+    "original": "当捕食者靠近主体时",
+    "replacement": "当捕食者靠近受试者时",
+    "agent": "grammar",
+    "basis": "第 653 行“受试者”"
+   },
+   {
+    "original": "主体",
+    "replacement": "受试者",
+    "agent": "terms",
+    "basis": "本章第 642–646 行“受试者”；英文 subject"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch42_all",
+  "line_start": 678,
+  "candidates": [
+   {
+    "original": "从椎板 I 和三叉神经核投射",
+    "replacement": "从板层 I 和三叉神经核投射",
+    "agent": "grammar",
+    "basis": "第 677 行“脊髓后角 I 层”"
+   },
+   {
+    "original": "椎板 I",
+    "replacement": "I 层",
+    "agent": "terms",
+    "basis": "本章第 677 行“脊髓后角 I 层”；英文 lamina I"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch44_all",
+  "line_start": 65,
+  "candidates": [
+   {
+    "original": "纺锤体活动减弱",
+    "replacement": "纺锤波活动减弱",
+    "agent": "grammar",
+    "basis": "神经科学通行译法"
+   },
+   {
+    "original": "纺锤体活动",
+    "replacement": "纺锤波活动",
+    "agent": "terms",
+    "basis": "英文摘录“sleep spindles…spindle activity wanes”；本章第52行定义“睡眠纺锤波”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch44_all",
+  "line_start": 103,
+  "candidates": [
+   {
+    "original": "自动调节发生改变",
+    "replacement": "自主神经调节发生改变",
+    "agent": "grammar",
+    "basis": "生理学语境"
+   },
+   {
+    "original": "自动调节",
+    "replacement": "自主神经调节",
+    "agent": "terms",
+    "basis": "上下文第102—104行（体温、心率、血压）；autonomic regulation 通行译法"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch44_all",
+  "line_start": 140,
+  "candidates": [
+   {
+    "original": "中缝背侧和中缝中的5\\textit{-羟色氨}能神经元",
+    "replacement": "中缝背核和中缝核中的5\\textit{-羟色胺}能神经元",
+    "agent": "grammar",
+    "basis": "神经解剖学与神经递质通行译名"
+   },
+   {
+    "original": "羟色氨",
+    "replacement": "羟色胺",
+    "agent": "terms",
+    "basis": "通行化学命名；本章第152行“5-羟色胺”"
+   },
+   {
+    "original": "中缝背侧",
+    "replacement": "中缝背核",
+    "agent": "terms",
+    "basis": "本章第152、273行；dorsal raphe nucleus 通行译名"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch44_all",
+  "line_start": 250,
+  "candidates": [
+   {
+    "original": "使运动神经元极化",
+    "replacement": "使运动神经元超极化",
+    "agent": "grammar",
+    "basis": "神经生理学"
+   },
+   {
+    "original": "阻止个体实现他梦中所想",
+    "replacement": "阻止个体将梦中所想付诸行动",
+    "agent": "grammar",
+    "basis": "上下文语义"
+   },
+   {
+    "original": "运动神经元极化",
+    "replacement": "运动神经元超极化",
+    "agent": "terms",
+    "basis": "本章第263行“使运动神经元深度超极化”；英文 hyperpolarize"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch44_all",
+  "line_start": 255,
+  "candidates": [
+   {
+    "original": "食欲能神经元的缺失会导致",
+    "replacement": "食欲素能神经元的缺失会导致",
+    "agent": "grammar",
+    "basis": "术语完整性"
+   },
+   {
+    "original": "食欲能神经元",
+    "replacement": "食欲素能神经元",
+    "agent": "terms",
+    "basis": "本章第154行"
+   },
+   {
+    "original": "背侧下区域",
+    "replacement": "亚侧背区",
+    "agent": "terms",
+    "basis": "本章第248行“在啮齿动物中称为亚侧背区”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch44_all",
+  "line_start": 267,
+  "candidates": [
+   {
+    "original": "蓝核下区域依次接收",
+    "replacement": "蓝斑下区域反过来接收",
+    "agent": "grammar",
+    "basis": "解剖学命名与上下文"
+   },
+   {
+    "original": "蓝核下区域",
+    "replacement": "蓝斑下区",
+    "agent": "terms",
+    "basis": "本章第248行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch44_all",
+  "line_start": 273,
+  "candidates": [
+   {
+    "original": "5\\textit{-羟色氨}能的中缝背核",
+    "replacement": "5\\textit{-羟色胺}能的中缝背核",
+    "agent": "grammar",
+    "basis": "神经递质通行译名"
+   },
+   {
+    "original": "羟色氨",
+    "replacement": "羟色胺",
+    "agent": "terms",
+    "basis": "本章第152行；通行化学命名"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch44_all",
+  "line_start": 569,
+  "candidates": [
+   {
+    "original": "\\textit{促食欲素能神经元}促进觉醒",
+    "replacement": "\\textit{食欲素能神经元}促进觉醒",
+    "agent": "grammar",
+    "basis": "神经科学术语"
+   },
+   {
+    "original": "促食欲素能神经元",
+    "replacement": "食欲素能神经元",
+    "agent": "terms",
+    "basis": "第154、167行“食欲素能神经元”；orexinergic 构词"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch44_all",
+  "line_start": 570,
+  "candidates": [
+   {
+    "original": "失去食欲神经元的人和动物",
+    "replacement": "失去食欲素神经元的人和动物",
+    "agent": "grammar",
+    "basis": "术语完整性"
+   },
+   {
+    "original": "在不适当的时候突破 白天的时间",
+    "replacement": "在不适当的时候侵入清醒期",
+    "agent": "grammar",
+    "basis": "上下文语义"
+   },
+   {
+    "original": "食欲神经元",
+    "replacement": "食欲素神经元",
+    "agent": "terms",
+    "basis": "本章第715行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch44_all",
+  "line_start": 573,
+  "candidates": [
+   {
+    "original": "可以认为食欲神经元的缺失会破坏",
+    "replacement": "可以认为食欲素神经元的缺失会破坏",
+    "agent": "grammar",
+    "basis": "术语完整性"
+   },
+   {
+    "original": "食欲神经元",
+    "replacement": "食欲素神经元",
+    "agent": "terms",
+    "basis": "本章第715行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch44_all",
+  "line_start": 576,
+  "candidates": [
+   {
+    "original": "但嗜睡症患者经常",
+    "replacement": "但发作性睡病患者经常",
+    "agent": "grammar",
+    "basis": "本章上下文"
+   },
+   {
+    "original": "嗜睡症患者",
+    "replacement": "发作性睡病患者",
+    "agent": "terms",
+    "basis": "本章第538、541、546、574行“发作性睡病”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch44_all",
+  "line_start": 588,
+  "candidates": [
+   {
+    "original": "猝倒通常对5\\textit{-羟色氨}或去甲肾上腺素再摄取抑制剂",
+    "replacement": "猝倒通常对5\\textit{-羟色胺}或去甲肾上腺素再摄取抑制剂",
+    "agent": "grammar",
+    "basis": "神经递质通行译名"
+   },
+   {
+    "original": "羟色氨",
+    "replacement": "羟色胺",
+    "agent": "terms",
+    "basis": "本章第152行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch44_all",
+  "line_start": 707,
+  "candidates": [
+   {
+    "original": "5\\textit{-羟色氨}和组胺",
+    "replacement": "5\\textit{-羟色胺}和组胺",
+    "agent": "grammar",
+    "basis": "神经递质通行译名"
+   },
+   {
+    "original": "羟色氨",
+    "replacement": "羟色胺",
+    "agent": "terms",
+    "basis": "本章第152行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch44_all",
+  "line_start": 714,
+  "candidates": [
+   {
+    "original": "如5\\textit{-羟色氨}和去甲肾上腺素",
+    "replacement": "如5\\textit{-羟色胺}和去甲肾上腺素",
+    "agent": "grammar",
+    "basis": "神经递质通行译名"
+   },
+   {
+    "original": "羟色氨",
+    "replacement": "羟色胺",
+    "agent": "terms",
+    "basis": "本章第152行"
+   }
+  ]
  }
 ]

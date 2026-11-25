@@ -5328,3 +5328,189 @@
 {"unit_id": "ch39_all", "kind": "concept", "zh": "胶质瘢痕", "en": "glial scar", "source": "glossary", "line_start": 674}
 {"unit_id": "ch39_all", "kind": "concept", "zh": "神经伦理", "en": "neuroethics", "source": "pdf", "line_start": 666}
 {"unit_id": "ch39_all", "kind": "style", "zh": "专有名词与核心概念用斜体", "en": "italics for technical terms", "source": "inferred", "line_start": 10}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "脑干", "en": "brain stem (BS)", "source": "glossary", "line_start": 56}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "颅神经", "en": "cranial nerve", "source": "glossary", "line_start": 83}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "脊神经", "en": "spinal nerve", "source": "inferred", "line_start": 83}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "三叉神经", "en": "trigeminal nerve (V)", "source": "glossary", "line_start": 144}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "面神经", "en": "facial nerve (VII)", "source": "inferred", "line_start": 173}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "前庭蜗神经", "en": "vestibulocochlear nerve (VIII)", "source": "inferred", "line_start": 119}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "外展神经", "en": "abducens nerve (VI)", "source": "inferred", "line_start": 136}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "菱脑节", "en": "rhombomere", "source": "glossary", "line_start": 287}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "翼板", "en": "alar plate", "source": "inferred", "line_start": 261}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "基板", "en": "basal plate", "source": "inferred", "line_start": 262}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "界沟", "en": "sulcus limitans", "source": "inferred", "line_start": 261}
+{"unit_id": "ch40_all", "kind": "abbrev", "zh": "孤束核", "en": "nucleus of the solitary tract (NST, NTS)", "source": "glossary", "line_start": 396}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "疑核", "en": "nucleus ambiguus", "source": "glossary", "line_start": 434}
+{"unit_id": "ch40_all", "kind": "abbrev", "zh": "蓝斑", "en": "locus ceruleus (LC)", "source": "glossary", "line_start": 760}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "中缝核", "en": "raphe nuclei", "source": "glossary", "line_start": 765}
+{"unit_id": "ch40_all", "kind": "abbrev", "zh": "去甲肾上腺素", "en": "norepinephrine (NE)", "source": "glossary", "line_start": 742}
+{"unit_id": "ch40_all", "kind": "abbrev", "zh": "5-羟色胺", "en": "5-hydroxytryptamine (5-HT)", "source": "inferred", "line_start": 815}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "多巴胺", "en": "dopamine", "source": "inferred", "line_start": 742}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "组胺", "en": "histamine", "source": "inferred", "line_start": 743}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "胆碱能", "en": "cholinergic", "source": "glossary", "line_start": 774}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "单胺能", "en": "monoaminergic", "source": "inferred", "line_start": 723}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "模式发生器", "en": "pattern generator", "source": "inferred", "line_start": 500}
+{"unit_id": "ch40_all", "kind": "abbrev", "zh": "快速眼动", "en": "rapid eye movement (REM)", "source": "glossary", "line_start": 683}
+{"unit_id": "ch40_all", "kind": "abbrev", "zh": "婴儿猝死综合症", "en": "sudden infant death syndrome (SIDS)", "source": "glossary", "line_start": 877}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "前包钦格复合体", "en": "pre-Bötzinger complex", "source": "inferred", "line_start": 621}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "潮式呼吸", "en": "Cheyne-Stokes respiration", "source": "inferred", "line_start": 670}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "过度换气", "en": "hyperventilation", "source": "inferred", "line_start": 717}
+{"unit_id": "ch40_all", "kind": "symbol", "zh": "二氧化碳分压", "en": "CO2 partial pressure (PCO2)", "source": "glossary", "line_start": 647}
+{"unit_id": "ch40_all", "kind": "symbol", "zh": "血氧饱和度", "en": "oxygen saturation (SaO2)", "source": "glossary", "line_start": 682}
+{"unit_id": "ch40_all", "kind": "concept", "zh": "自主神经系统", "en": "autonomic nervous system", "source": "inferred", "line_start": 37}
+{"unit_id": "ch40_all", "kind": "style", "zh": "颅神经以罗马数字 I–XII 按头尾顺序编号", "en": "cranial nerves numbered I–XII in rostrocaudal sequence", "source": "inferred", "line_start": 92}
+{"unit_id": "ch40_all", "kind": "style", "zh": "专有名词用 \\textit{} 包裹", "en": "proper nouns in italics", "source": "inferred", "line_start": 35}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "内稳态", "en": "homeostasis", "source": "glossary", "line_start": 9}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "自主运动系统", "en": "autonomic motor system", "source": "pdf", "line_start": 13}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "神经内分泌系统", "en": "neuroendocrine system", "source": "pdf", "line_start": 15}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "躯体运动系统", "en": "somatic motor system", "source": "pdf", "line_start": 13}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "设定点", "en": "set point", "source": "pdf", "line_start": 57}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "稳定点", "en": "settling point", "source": "inferred", "line_start": 70}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "自主神经系统", "en": "autonomic nervous system", "source": "glossary", "line_start": 21}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "节前神经元", "en": "preganglionic neuron", "source": "glossary", "line_start": 226}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "节后神经元", "en": "postganglionic neuron", "source": "glossary", "line_start": 227}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "压力感受器", "en": "baroreceptor", "source": "inferred", "line_start": 507}
+{"unit_id": "ch41_all", "kind": "abbrev", "zh": "孤束核", "en": "nucleus of the solitary tract (NST/NTS)", "source": "glossary", "line_start": 558}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "垂体后叶（神经垂体）", "en": "posterior pituitary (neurohypophysis)", "source": "pdf", "line_start": 600}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "垂体前叶（腺垂体）", "en": "anterior pituitary (adenohypophysis)", "source": "pdf", "line_start": 603}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "正中隆起", "en": "median eminence", "source": "glossary", "line_start": 604}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "加压素", "en": "vasopressin (VAS)", "source": "glossary", "line_start": 602}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "催产素", "en": "oxytocin (OXY)", "source": "glossary", "line_start": 602}
+{"unit_id": "ch41_all", "kind": "abbrev", "zh": "下丘脑室旁核", "en": "paraventricular nucleus of the hypothalamus (PVH)", "source": "glossary", "line_start": 610}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "视上核", "en": "supraoptic nucleus (SON)", "source": "inferred", "line_start": 610}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "促肾上腺皮质激素释放激素", "en": "corticotropin-releasing hormone (CRH)", "source": "glossary", "line_start": 669}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "正中视前核/视前正中核", "en": "median preoptic nucleus (MnPO)", "source": "pdf", "line_start": 706}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "棕色脂肪组织", "en": "brown adipose tissue (BAT)", "source": "glossary", "line_start": 194}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "解偶联蛋白1", "en": "uncoupling protein 1 (UCP1)", "source": "inferred", "line_start": 720}
+{"unit_id": "ch41_all", "kind": "symbol", "zh": "TRPM8", "en": "TRPM8 channel", "source": "inferred", "line_start": 763}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "温度感受器", "en": "thermoreceptor", "source": "inferred", "line_start": 750}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "渗透压感受器", "en": "osmoreceptor", "source": "inferred", "line_start": 841}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "终板血管器官", "en": "vascular organ of the lamina terminalis (OVLT)", "source": "glossary", "line_start": 857}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "穹窿下器", "en": "subfornical organ (SFO)", "source": "glossary", "line_start": 857}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "血管紧张素II", "en": "angiotensin II (ANG II)", "source": "glossary", "line_start": 859}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "弓状核", "en": "arcuate nucleus (ARC)", "source": "glossary", "line_start": 924}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "瘦素", "en": "leptin", "source": "inferred", "line_start": 931}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "生长素释放肽", "en": "ghrelin", "source": "inferred", "line_start": 995}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "前阿黑皮素", "en": "proopiomelanocortin (POMC)", "source": "glossary", "line_start": 1016}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "促食欲相关肽（刺鼠相关肽）", "en": "agouti-related peptide (AgRP)", "source": "glossary", "line_start": 1016}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "黑素皮质素受体4", "en": "melanocortin 4 receptor (MC4R)", "source": "inferred", "line_start": 1017}
+{"unit_id": "ch41_all", "kind": "abbrev", "zh": "胆囊收缩素", "en": "cholecystokinin (CCK)", "source": "inferred", "line_start": 1006}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "胰高血糖素样肽-1", "en": "glucagon-like peptide-1 (GLP-1)", "source": "inferred", "line_start": 1007}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "性二态", "en": "sexually dimorphic", "source": "inferred", "line_start": 1242}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "下丘脑腹内侧核的腹侧侧面", "en": "ventrolateral aspect of the ventromedial hypothalamic nucleus (vlVMH)", "source": "glossary", "line_start": 1253}
+{"unit_id": "ch41_all", "kind": "concept", "zh": "芳香化酶", "en": "aromatase", "source": "inferred", "line_start": 1263}
+{"unit_id": "ch41_all", "kind": "style", "zh": "专有名词与人名用\\textit{}并加间隔号", "en": "italicized proper nouns", "source": "inferred", "line_start": 37}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "情绪", "en": "emotion", "source": "pdf", "line_start": 1}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "感受", "en": "feelings", "source": "pdf", "line_start": 19}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "核心情感", "en": "core affect", "source": "pdf", "line_start": 10}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "效价", "en": "valence", "source": "pdf", "line_start": 10}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "唤醒", "en": "arousal", "source": "pdf", "line_start": 10}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "情绪调节", "en": "emotion regulation", "source": "pdf", "line_start": 453}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "恐惧消退", "en": "extinction", "source": "pdf", "line_start": 444}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "非条件刺激", "en": "unconditioned stimulus", "source": "glossary", "line_start": 104}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "条件刺激", "en": "conditioned stimulus", "source": "glossary", "line_start": 262}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "恐惧条件反射", "en": "fear conditioning", "source": "pdf", "line_start": 262}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "假怒", "en": "sham rage", "source": "inferred", "line_start": 176}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "边缘系统", "en": "limbic system", "source": "inferred", "line_start": 221}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "内脏脑", "en": "visceral brain", "source": "inferred", "line_start": 219}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "杏仁核", "en": "amygdala", "source": "glossary", "line_start": 216}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "外侧核", "en": "lateral nucleus", "source": "inferred", "line_start": 272}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "中央核", "en": "central nucleus", "source": "glossary", "line_start": 272}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "基底核", "en": "basal nucleus", "source": "inferred", "line_start": 278}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "嵌入核", "en": "intercalated nucleus", "source": "inferred", "line_start": 288}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "导水管周围灰质", "en": "periaqueductal gray", "source": "inferred", "line_start": 289}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "上丘", "en": "superior colliculus", "source": "inferred", "line_start": 336}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "脑岛", "en": "insula", "source": "glossary", "line_start": 522}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "膝下区", "en": "subgenual region", "source": "inferred", "line_start": 662}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "内隐记忆", "en": "implicit memory", "source": "inferred", "line_start": 398}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "外显记忆", "en": "explicit memory", "source": "inferred", "line_start": 399}
+{"unit_id": "ch42_all", "kind": "concept", "zh": "稳态", "en": "homeostasis", "source": "pdf", "line_start": 668}
+{"unit_id": "ch42_all", "kind": "abbrev", "zh": "功能性核磁共振成像", "en": "functional magnetic resonance imaging (fMRI)", "source": "glossary", "line_start": 210}
+{"unit_id": "ch42_all", "kind": "abbrev", "zh": "创伤后应激障碍", "en": "posttraumatic stress disorder (PTSD)", "source": "glossary", "line_start": 445}
+{"unit_id": "ch42_all", "kind": "abbrev", "zh": "肌电图", "en": "electromyogram (EMG)", "source": "glossary", "line_start": 58}
+{"unit_id": "ch42_all", "kind": "abbrev", "zh": "正性负性情绪量表", "en": "Positive and Negative Affect Schedule (PANAS)", "source": "glossary", "line_start": 43}
+{"unit_id": "ch42_all", "kind": "abbrev", "zh": "条件刺激/非条件刺激", "en": "conditioned stimulus (CS)/unconditioned stimulus (US)", "source": "glossary", "line_start": 262}
+{"unit_id": "ch42_all", "kind": "symbol", "zh": "二氧化碳", "en": "CO2", "source": "inferred", "line_start": 372}
+{"unit_id": "ch42_all", "kind": "style", "zh": "阿拉伯数字（2 个维度、3 个生理系统、3 个方面）", "en": "Arabic numerals", "source": "inferred", "line_start": 10}
+{"unit_id": "ch42_all", "kind": "style", "zh": "每句一行", "en": "one sentence per line", "source": "inferred", "line_start": 3}
+{"unit_id": "ch42_all", "kind": "style", "zh": "专有名词用斜体包裹", "en": "italicized proper names", "source": "inferred", "line_start": 18}
+{"unit_id": "ch42_all", "kind": "style", "zh": "正文用中文全称、不用英文缩写", "en": "Chinese full terms instead of abbreviations", "source": "inferred", "line_start": 210}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "动机状态", "en": "motivational state", "source": "pdf", "line_start": 12}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "奖励", "en": "reward", "source": "pdf", "line_start": 60}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "奖励回路", "en": "reward circuitry", "source": "pdf", "line_start": 58}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "激励刺激", "en": "incentive stimulus", "source": "pdf", "line_start": 34}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "调节性需求", "en": "regulatory needs", "source": "pdf", "line_start": 42}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "非调节性需求", "en": "nonregulatory needs", "source": "pdf", "line_start": 42}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "大脑刺激奖励", "en": "brain stimulation reward", "source": "pdf", "line_start": 84}
+{"unit_id": "ch43_all", "kind": "abbrev", "zh": "腹侧被盖区", "en": "ventral tegmental area (VTA)", "source": "inferred", "line_start": 111}
+{"unit_id": "ch43_all", "kind": "abbrev", "zh": "伏隔核", "en": "nucleus accumbens (NAcc)", "source": "glossary", "line_start": 112}
+{"unit_id": "ch43_all", "kind": "abbrev", "zh": "纹状体", "en": "striatum (STR)", "source": "glossary", "line_start": 112}
+{"unit_id": "ch43_all", "kind": "abbrev", "zh": "γ-氨基丁酸", "en": "γ-aminobutyric acid (GABA)", "source": "glossary", "line_start": 118}
+{"unit_id": "ch43_all", "kind": "abbrev", "zh": "腹侧苍白球", "en": "ventral pallidum (VP)", "source": "glossary", "line_start": 145}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "奖励预测误差", "en": "reward prediction error", "source": "inferred", "line_start": 163}
+{"unit_id": "ch43_all", "kind": "abbrev", "zh": "条件刺激", "en": "conditioned stimulus (CS)", "source": "glossary", "line_start": 168}
+{"unit_id": "ch43_all", "kind": "abbrev", "zh": "正电子发射断层成像", "en": "positron emission tomography (PET)", "source": "glossary", "line_start": 310}
+{"unit_id": "ch43_all", "kind": "abbrev", "zh": "功能性核磁共振成像", "en": "functional magnetic resonance imaging (fMRI)", "source": "glossary", "line_start": 187}
+{"unit_id": "ch43_all", "kind": "abbrev", "zh": "区域大脑葡萄糖代谢率", "en": "regional cerebral metabolic rate for glucose (rCMRglc)", "source": "glossary", "line_start": 316}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "滥用药物", "en": "drugs of abuse", "source": "pdf", "line_start": 211}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "自我给药", "en": "self-administration", "source": "inferred", "line_start": 235}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "条件性位置偏好", "en": "conditioned place preference", "source": "inferred", "line_start": 253}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "运动致敏", "en": "locomotor sensitization", "source": "inferred", "line_start": 259}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "颅内自我刺激", "en": "intracranial self-stimulation", "source": "inferred", "line_start": 264}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "渐进比例程序", "en": "progressive ratio schedule", "source": "inferred", "line_start": 246}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "断点", "en": "break point", "source": "inferred", "line_start": 248}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "耐受", "en": "tolerance", "source": "inferred", "line_start": 347}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "致敏", "en": "sensitization", "source": "inferred", "line_start": 348}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "依赖", "en": "dependence", "source": "inferred", "line_start": 349}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "戒断", "en": "withdrawal", "source": "inferred", "line_start": 350}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "复发", "en": "relapse", "source": "inferred", "line_start": 358}
+{"unit_id": "ch43_all", "kind": "abbrev", "zh": "环磷酸腺苷", "en": "cyclic adenosine monophosphate (cAMP)", "source": "glossary", "line_start": 384}
+{"unit_id": "ch43_all", "kind": "abbrev", "zh": "环磷酸腺苷应答元件结合蛋白", "en": "cAMP response element binding protein (CREB)", "source": "glossary", "line_start": 384}
+{"unit_id": "ch43_all", "kind": "abbrev", "zh": "CREB 结合蛋白", "en": "CREB binding protein (CBP)", "source": "glossary", "line_start": 437}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "ΔFosB", "en": "ΔFosB", "source": "inferred", "line_start": 410}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "长时程抑制", "en": "long-term depression (LTD)", "source": "glossary", "line_start": 464}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "长时程增强", "en": "long-term potentiation (LTP)", "source": "glossary", "line_start": 464}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "全细胞可塑性", "en": "whole-cell plasticity", "source": "inferred", "line_start": 451}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "沉默突触", "en": "silent synapse", "source": "inferred", "line_start": 474}
+{"unit_id": "ch43_all", "kind": "concept", "zh": "自然成瘾", "en": "natural addiction", "source": "pdf", "line_start": 507}
+{"unit_id": "ch43_all", "kind": "style", "zh": "每句一行", "en": "one sentence per line", "source": "pdf", "line_start": 8}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "睡眠", "en": "sleep", "source": "pdf", "line_start": 1}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "觉醒", "en": "arousal; wakefulness", "source": "glossary", "line_start": 113}
+{"unit_id": "ch44_all", "kind": "abbrev", "zh": "快速眼动睡眠（REM）", "en": "rapid eye movement (REM) sleep", "source": "glossary", "line_start": 23}
+{"unit_id": "ch44_all", "kind": "abbrev", "zh": "非快速眼动睡眠（NREM）", "en": "non-REM sleep", "source": "pdf", "line_start": 44}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "多导睡眠图", "en": "polysomnogram", "source": "glossary", "line_start": 13}
+{"unit_id": "ch44_all", "kind": "abbrev", "zh": "脑电图（EEG）", "en": "electroencephalogram (EEG)", "source": "glossary", "line_start": 14}
+{"unit_id": "ch44_all", "kind": "abbrev", "zh": "眼电图（EOG）", "en": "electro-oculogram (EOG)", "source": "glossary", "line_start": 14}
+{"unit_id": "ch44_all", "kind": "abbrev", "zh": "肌电图（EMG）", "en": "electromyogram (EMG)", "source": "glossary", "line_start": 14}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "肌张力", "en": "muscle tone", "source": "glossary", "line_start": 14}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "睡眠纺锤波", "en": "sleep spindle", "source": "pdf", "line_start": 52}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "K 复合波", "en": "K-complex", "source": "pdf", "line_start": 31}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "慢波振荡", "en": "slow oscillation", "source": "pdf", "line_start": 72}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "丘脑网状核", "en": "reticular nucleus of the thalamus", "source": "pdf", "line_start": 62}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "中继神经元", "en": "relay neuron", "source": "pdf", "line_start": 62}
+{"unit_id": "ch44_all", "kind": "abbrev", "zh": "蓝斑（LC）", "en": "locus ceruleus (LC)", "source": "glossary", "line_start": 140}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "中缝背核", "en": "dorsal raphe nucleus", "source": "inferred", "line_start": 152}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "食欲素", "en": "orexin", "source": "glossary", "line_start": 141}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "下丘脑分泌素", "en": "hypocretin", "source": "inferred", "line_start": 552}
+{"unit_id": "ch44_all", "kind": "abbrev", "zh": "腹外侧视前核（VLPO）", "en": "ventrolateral preoptic nucleus (VLPO)", "source": "glossary", "line_start": 207}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "正中视前核", "en": "median preoptic nucleus", "source": "inferred", "line_start": 211}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "面旁区", "en": "parafacial zone", "source": "inferred", "line_start": 214}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "臂旁核", "en": "parabrachial nucleus", "source": "inferred", "line_start": 148}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "脑桥脚核（PPN）", "en": "pedunculopontine nucleus (PPN)", "source": "inferred", "line_start": 148}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "乳头体上核", "en": "supramammillary nucleus", "source": "inferred", "line_start": 150}
+{"unit_id": "ch44_all", "kind": "abbrev", "zh": "外侧下丘脑（LH）", "en": "lateral hypothalamus (LH)", "source": "glossary", "line_start": 154}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "蓝斑下区", "en": "subcoeruleus area", "source": "inferred", "line_start": 248}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "亚侧背区", "en": "sublaterodorsal area", "source": "inferred", "line_start": 248}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "触发器开关", "en": "flip-flop switch", "source": "inferred", "line_start": 219}
+{"unit_id": "ch44_all", "kind": "abbrev", "zh": "视交叉上核（SCN）", "en": "suprachiasmatic nucleus (SCN)", "source": "inferred", "line_start": 310}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "增强盒", "en": "E-box", "source": "glossary", "line_start": 326}
+{"unit_id": "ch44_all", "kind": "abbrev", "zh": "时钟蛋白（CLOCK）", "en": "CLOCK protein", "source": "glossary", "line_start": 326}
+{"unit_id": "ch44_all", "kind": "abbrev", "zh": "周期基因（Per）", "en": "Period gene (Per)", "source": "glossary", "line_start": 327}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "隐花色素基因（Cry）", "en": "cryptochrome gene (Cry)", "source": "inferred", "line_start": 327}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "褪黑激素", "en": "melatonin", "source": "inferred", "line_start": 396}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "发作性睡病", "en": "narcolepsy", "source": "inferred", "line_start": 538}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "猝倒", "en": "cataplexy", "source": "inferred", "line_start": 548}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "异态睡眠", "en": "parasomnia", "source": "glossary", "line_start": 627}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "不宁腿综合症", "en": "restless legs syndrome", "source": "inferred", "line_start": 610}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "睡眠呼吸暂停", "en": "sleep apnea", "source": "glossary", "line_start": 505}
+{"unit_id": "ch44_all", "kind": "concept", "zh": "β-淀粉样蛋白", "en": "amyloid-β", "source": "inferred", "line_start": 675}
