@@ -1,0 +1,289 @@
+{
+ "unit_id": "ch64_all",
+ "entries": [
+  {
+   "en": "Alois Alzheimer",
+   "zh": "阿尔茨海默",
+   "abbrev": [],
+   "source_line": 328
+  },
+  {
+   "en": "Alzheimer disease (AD)",
+   "zh": "阿尔茨海默病",
+   "abbrev": [
+    "AD"
+   ],
+   "source_line": 338
+  },
+  {
+   "en": "amyloid precursor protein (APP)",
+   "zh": "淀粉样前体蛋白",
+   "abbrev": [
+    "APP"
+   ],
+   "source_line": 393
+  },
+  {
+   "en": "patch",
+   "zh": "斑块",
+   "abbrev": [],
+   "source_line": 5207
+  },
+  {
+   "en": "apolipoprotein E (ApoE, APOE)",
+   "zh": "载脂蛋白E",
+   "abbrev": [
+    "ApoE, APOE"
+   ],
+   "source_line": 551
+  },
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "-secretase",
+   "zh": "分泌酶",
+   "abbrev": [],
+   "source_line": 7946
+  },
+  {
+   "en": "protofibrils",
+   "zh": "原纤维",
+   "abbrev": [],
+   "source_line": 5564
+  },
+  {
+   "en": "mild cognitive impairment (MCI)",
+   "zh": "轻度认知损伤",
+   "abbrev": [
+    "MCI"
+   ],
+   "source_line": 4415
+  },
+  {
+   "en": "alleles",
+   "zh": "等位基因",
+   "abbrev": [],
+   "source_line": 316
+  },
+  {
+   "en": "glial cell (G)",
+   "zh": "胶质细胞",
+   "abbrev": [
+    "G"
+   ],
+   "source_line": 2720
+  },
+  {
+   "en": "autosomal dominant (AD)",
+   "zh": "常染色体显性",
+   "abbrev": [
+    "AD"
+   ],
+   "source_line": 660
+  },
+  {
+   "en": "choline (Ch)",
+   "zh": "胆碱",
+   "abbrev": [
+    "Ch"
+   ],
+   "source_line": 1229
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "Down syndrome",
+   "zh": "唐氏综合症",
+   "abbrev": [],
+   "source_line": 1926
+  },
+  {
+   "en": "episodic memory",
+   "zh": "情景记忆",
+   "abbrev": [],
+   "source_line": 2177
+  },
+  {
+   "en": "frontotemporal dementia",
+   "zh": "额颞痴呆",
+   "abbrev": [],
+   "source_line": 2531
+  },
+  {
+   "en": "chronic traumatic encephalopathy (CTE)",
+   "zh": "慢性创伤性脑病",
+   "abbrev": [
+    "CTE"
+   ],
+   "source_line": 1268
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "Presenilin-1 (PS1)",
+   "zh": "早老蛋白-1",
+   "abbrev": [
+    "PS1"
+   ],
+   "source_line": 5689
+  },
+  {
+   "en": "entorhinal cortex (Ent)",
+   "zh": "内嗅皮层",
+   "abbrev": [
+    "Ent"
+   ],
+   "source_line": 2150
+  },
+  {
+   "en": "rapid eye movement (REM)",
+   "zh": "快速眼动",
+   "abbrev": [
+    "REM"
+   ],
+   "source_line": 5946
+  },
+  {
+   "en": "Interstitial fluid (ISF)",
+   "zh": "间质液",
+   "abbrev": [
+    "ISF"
+   ],
+   "source_line": 3368
+  },
+  {
+   "en": "forebrain",
+   "zh": "前脑",
+   "abbrev": [],
+   "source_line": 2440
+  },
+  {
+   "en": "US Food and Drug Administration (FDA)",
+   "zh": "美国食品和药物管理局",
+   "abbrev": [
+    "FDA"
+   ],
+   "source_line": 7513
+  },
+  {
+   "en": "positron emission tomography (PET)",
+   "zh": "正电子发射断层成像",
+   "abbrev": [
+    "PET"
+   ],
+   "source_line": 5603
+  },
+  {
+   "en": "Pittsburgh compound B",
+   "zh": "匹兹堡化合物B",
+   "abbrev": [],
+   "source_line": 5470
+  },
+  {
+   "en": "microtubule-associated proteins (MAPs)",
+   "zh": "微管相关蛋白",
+   "abbrev": [
+    "MAPs"
+   ],
+   "source_line": 4385
+  },
+  {
+   "en": "Lewy body dementia",
+   "zh": "路易体痴呆",
+   "abbrev": [],
+   "source_line": 3909
+  },
+  {
+   "en": "schizophrenia",
+   "zh": "精神分裂症",
+   "abbrev": [],
+   "source_line": 6448
+  },
+  {
+   "en": "medial temporal (MT)",
+   "zh": "内侧颞叶",
+   "abbrev": [
+    "MT"
+   ],
+   "source_line": 4262
+  },
+  {
+   "en": "Parkinson disease (PD)",
+   "zh": "帕金森病",
+   "abbrev": [
+    "PD"
+   ],
+   "source_line": 5192
+  },
+  {
+   "en": "per gene (per)",
+   "zh": "节律基因",
+   "abbrev": [
+    "per"
+   ],
+   "source_line": 5302
+  },
+  {
+   "en": "sirtuins",
+   "zh": "乙酰化酶",
+   "abbrev": [],
+   "source_line": 6581
+  },
+  {
+   "en": "Baptists",
+   "zh": "浸礼宗",
+   "abbrev": [],
+   "source_line": 717
+  },
+  {
+   "en": "cerebrospinal fluid (CSF)",
+   "zh": "脑脊液",
+   "abbrev": [
+    "CSF"
+   ],
+   "source_line": 1138
+  },
+  {
+   "en": "memantine",
+   "zh": "美金刚",
+   "abbrev": [],
+   "source_line": 4304
+  },
+  {
+   "en": "Striatum (STR)",
+   "zh": "纹状体",
+   "abbrev": [
+    "STR"
+   ],
+   "source_line": 6836
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "transmitter",
+   "zh": "递质",
+   "abbrev": [],
+   "source_line": 7363
+  }
+ ]
+}

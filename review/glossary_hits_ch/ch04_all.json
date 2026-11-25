@@ -1,0 +1,277 @@
+{
+ "unit_id": "ch04_all",
+ "entries": [
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "hippocampal formation",
+   "zh": "海马体结构",
+   "abbrev": [],
+   "source_line": 3076
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "motor neurons (MN)",
+   "zh": "运动神经元",
+   "abbrev": [
+    "MN"
+   ],
+   "source_line": 4496
+  },
+  {
+   "en": "Somatosensory cortex",
+   "zh": "体感皮层",
+   "abbrev": [],
+   "source_line": 6660
+  },
+  {
+   "en": "dorsal root ganglion (DRG)",
+   "zh": "背根神经节",
+   "abbrev": [
+    "DRG"
+   ],
+   "source_line": 1885
+  },
+  {
+   "en": "brain stem (BS)",
+   "zh": "脑干",
+   "abbrev": [
+    "BS"
+   ],
+   "source_line": 884
+  },
+  {
+   "en": "basal ganglia",
+   "zh": "基底神经节",
+   "abbrev": [],
+   "source_line": 720
+  },
+  {
+   "en": "entorhinal cortex (Ent)",
+   "zh": "内嗅皮层",
+   "abbrev": [
+    "Ent"
+   ],
+   "source_line": 2150
+  },
+  {
+   "en": "primary somatosensory cortex",
+   "zh": "初级体感皮层",
+   "abbrev": [],
+   "source_line": 5549
+  },
+  {
+   "en": "cornu Ammonis (CA)",
+   "zh": "阿蒙角",
+   "abbrev": [
+    "CA"
+   ],
+   "source_line": 1461
+  },
+  {
+   "en": "fiber tract",
+   "zh": "纤维束",
+   "abbrev": [],
+   "source_line": 2357
+  },
+  {
+   "en": "lateral geniculate nucleus (LGN)",
+   "zh": "外侧膝状体核",
+   "abbrev": [
+    "LGN"
+   ],
+   "source_line": 3789
+  },
+  {
+   "en": "ventral posterior lateral nucleus",
+   "zh": "腹后外侧核",
+   "abbrev": [],
+   "source_line": 7588
+  },
+  {
+   "en": "explicit memory",
+   "zh": "外显记忆",
+   "abbrev": [],
+   "source_line": 2249
+  },
+  {
+   "en": "proprioception",
+   "zh": "本体感觉",
+   "abbrev": [],
+   "source_line": 5769
+  },
+  {
+   "en": "ventral posterior lateral (VPL)",
+   "zh": "腹后外侧",
+   "abbrev": [
+    "VPL"
+   ],
+   "source_line": 7585
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "corticospinal tract (CST)",
+   "zh": "皮层脊髓束",
+   "abbrev": [
+    "CST"
+   ],
+   "source_line": 1492
+  },
+  {
+   "en": "pyramidal cell",
+   "zh": "锥体细胞",
+   "abbrev": [],
+   "source_line": 5889
+  },
+  {
+   "en": "Gracile fascicle",
+   "zh": "薄束",
+   "abbrev": [],
+   "source_line": 2825
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "primary motor cortex (M1)",
+   "zh": "初级运动皮层",
+   "abbrev": [
+    "M1"
+   ],
+   "source_line": 5714
+  },
+  {
+   "en": "subiculum",
+   "zh": "海马下托",
+   "abbrev": [],
+   "source_line": 6857
+  },
+  {
+   "en": "parietal areas (PE)",
+   "zh": "顶叶",
+   "abbrev": [
+    "PE"
+   ],
+   "source_line": 5174
+  },
+  {
+   "en": "peripheral nervous system",
+   "zh": "周围神经系统",
+   "abbrev": [],
+   "source_line": 5338
+  },
+  {
+   "en": "sympathetic nervous system (SNS)",
+   "zh": "交感神经系统",
+   "abbrev": [
+    "SNS"
+   ],
+   "source_line": 6996
+  },
+  {
+   "en": "V1",
+   "zh": "初级视觉皮层",
+   "abbrev": [],
+   "source_line": 7528
+  },
+  {
+   "en": "granule cell",
+   "zh": "颗粒细胞",
+   "abbrev": [],
+   "source_line": 2828
+  },
+  {
+   "en": "motor system",
+   "zh": "运动系统",
+   "abbrev": [],
+   "source_line": 4508
+  },
+  {
+   "en": "anterior lateral (AL)",
+   "zh": "前外侧",
+   "abbrev": [
+    "AL"
+   ],
+   "source_line": 494
+  },
+  {
+   "en": "mygdala",
+   "zh": "杏仁核",
+   "abbrev": [],
+   "source_line": 4583
+  },
+  {
+   "en": "spinal nerves",
+   "zh": "脊神经",
+   "abbrev": [],
+   "source_line": 6697
+  },
+  {
+   "en": "arousal",
+   "zh": "觉醒",
+   "abbrev": [],
+   "source_line": 591
+  },
+  {
+   "en": "epicritic system",
+   "zh": "精细觉系统",
+   "abbrev": [],
+   "source_line": 2162
+  },
+  {
+   "en": "medial temporal (MT)",
+   "zh": "内侧颞叶",
+   "abbrev": [
+    "MT"
+   ],
+   "source_line": 4262
+  },
+  {
+   "en": "sensory modality",
+   "zh": "感觉模态",
+   "abbrev": [],
+   "source_line": 6480
+  },
+  {
+   "en": "voluntary movement",
+   "zh": "自主运动",
+   "abbrev": [],
+   "source_line": 7757
+  },
+  {
+   "en": "dentate gyrus (DG)",
+   "zh": "齿状回",
+   "abbrev": [
+    "DG"
+   ],
+   "source_line": 1746
+  }
+ ]
+}

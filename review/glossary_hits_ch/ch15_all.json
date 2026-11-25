@@ -1,0 +1,285 @@
+{
+ "unit_id": "ch15_all",
+ "entries": [
+  {
+   "en": "transmitter",
+   "zh": "递质",
+   "abbrev": [],
+   "source_line": 7363
+  },
+  {
+   "en": "action potential (AP)",
+   "zh": "动作电位",
+   "abbrev": [
+    "AP"
+   ],
+   "source_line": 163
+  },
+  {
+   "en": "susceptibility factor",
+   "zh": "敏感因子",
+   "abbrev": [],
+   "source_line": 6983
+  },
+  {
+   "en": "Presynaptic terminal",
+   "zh": "突触前末梢",
+   "abbrev": [],
+   "source_line": 5698
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "synaptotagmin",
+   "zh": "突触结合蛋白",
+   "abbrev": [],
+   "source_line": 7017
+  },
+  {
+   "en": "potential postsynaptic",
+   "zh": "突触后电位",
+   "abbrev": [],
+   "source_line": 5656
+  },
+  {
+   "en": "plasma membrane",
+   "zh": "细胞质膜",
+   "abbrev": [],
+   "source_line": 5488
+  },
+  {
+   "en": "Excitatory PostSynaptic Potential (EPSP)",
+   "zh": "兴奋性突触后电位",
+   "abbrev": [
+    "EPSP"
+   ],
+   "source_line": 2234
+  },
+  {
+   "en": "choline (Ch)",
+   "zh": "胆碱",
+   "abbrev": [
+    "Ch"
+   ],
+   "source_line": 1229
+  },
+  {
+   "en": "toxins",
+   "zh": "毒素",
+   "abbrev": [],
+   "source_line": 7286
+  },
+  {
+   "en": "rab-interacting molecules (RIMs)",
+   "zh": "Rab相互作用分子",
+   "abbrev": [
+    "RIMs"
+   ],
+   "source_line": 5913
+  },
+  {
+   "en": "excitatory postsynaptic currents (EPSCs)",
+   "zh": "兴奋性突触后电流",
+   "abbrev": [
+    "EPSCs"
+   ],
+   "source_line": 2231
+  },
+  {
+   "en": "intensity (I)",
+   "zh": "强度",
+   "abbrev": [
+    "I"
+   ],
+   "source_line": 3333
+  },
+  {
+   "en": "tetrodotoxin (TTX)",
+   "zh": "河豚毒素",
+   "abbrev": [
+    "TTX"
+   ],
+   "source_line": 7137
+  },
+  {
+   "en": "targetmembrane SNAREs (t-SNAREs)",
+   "zh": "靶膜可溶性N-乙基马来酰亚胺敏感因子附着受体",
+   "abbrev": [
+    "t-SNAREs"
+   ],
+   "source_line": 7058
+  },
+  {
+   "en": "soluble N-ethylmaleimide-sensitive factor attachment receptors (SNAREs)",
+   "zh": "可溶性N-乙基马来酰亚胺敏感因子附着受体",
+   "abbrev": [
+    "SNAREs"
+   ],
+   "source_line": 6657
+  },
+  {
+   "en": "adenosine triphosphate (ATP)",
+   "zh": "三磷酸腺苷",
+   "abbrev": [
+    "ATP"
+   ],
+   "source_line": 203
+  },
+  {
+   "en": "Mast cell",
+   "zh": "肥大细胞",
+   "abbrev": [],
+   "source_line": 4143
+  },
+  {
+   "en": "synaptic cleft",
+   "zh": "突触间隙",
+   "abbrev": [],
+   "source_line": 7005
+  },
+  {
+   "en": "tetanus",
+   "zh": "强直刺激",
+   "abbrev": [],
+   "source_line": 7120
+  },
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "rab-interacting molecules binding protein (RIM-BP)",
+   "zh": "Rab相互作用分子结合蛋白",
+   "abbrev": [
+    "RIM-BP"
+   ],
+   "source_line": 5916
+  },
+  {
+   "en": "central neuron",
+   "zh": "中枢神经元",
+   "abbrev": [],
+   "source_line": 1089
+  },
+  {
+   "en": "Calyx of Held",
+   "zh": "花萼突触",
+   "abbrev": [],
+   "source_line": 964
+  },
+  {
+   "en": "Voltage-clamp",
+   "zh": "电压钳",
+   "abbrev": [],
+   "source_line": 7743
+  },
+  {
+   "en": "N-ethylmaleimide-sensitive fusion protein (NSF)",
+   "zh": "N-乙基顺丁烯二酰亚胺敏感性的融合蛋白",
+   "abbrev": [
+    "NSF"
+   ],
+   "source_line": 4880
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "-aminobutyric acid (GABA)",
+   "zh": "-氨基丁酸",
+   "abbrev": [
+    "GABA"
+   ],
+   "source_line": 73
+  },
+  {
+   "en": "axo-axonic synapse",
+   "zh": "轴–轴突触",
+   "abbrev": [],
+   "source_line": 685
+  },
+  {
+   "en": "synaptotagmin-1 (syt1)",
+   "zh": "突触结合蛋白1",
+   "abbrev": [
+    "syt1"
+   ],
+   "source_line": 7020
+  },
+  {
+   "en": "noradrenaline",
+   "zh": "去甲肾上腺素",
+   "abbrev": [],
+   "source_line": 4820
+  },
+  {
+   "en": "norepinephrine (NE)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NE"
+   ],
+   "source_line": 4829
+  },
+  {
+   "en": "Normetanephrine (NM)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NM"
+   ],
+   "source_line": 4835
+  },
+  {
+   "en": "long-term potentiation (LTP)",
+   "zh": "长时程增强",
+   "abbrev": [
+    "LTP"
+   ],
+   "source_line": 3993
+  },
+  {
+   "en": "SM protein",
+   "zh": "血清粘蛋白",
+   "abbrev": [],
+   "source_line": 6623
+  },
+  {
+   "en": "Climbing fiber (CF)",
+   "zh": "攀缘纤维",
+   "abbrev": [
+    "CF"
+   ],
+   "source_line": 1292
+  },
+  {
+   "en": "wild-type",
+   "zh": "野生型",
+   "abbrev": [],
+   "source_line": 7823
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "In vitro",
+   "zh": "体外",
+   "abbrev": [],
+   "source_line": 3230
+  }
+ ]
+}

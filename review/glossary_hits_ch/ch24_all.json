@@ -1,0 +1,269 @@
+{
+ "unit_id": "ch24_all",
+ "entries": [
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "inferotemporal cortex",
+   "zh": "下颞皮层",
+   "abbrev": [],
+   "source_line": 3278
+  },
+  {
+   "en": "prefrontal cortex (F46)",
+   "zh": "前额叶皮层",
+   "abbrev": [
+    "F46"
+   ],
+   "source_line": 5670
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "perceptual constancy",
+   "zh": "知觉恒常性",
+   "abbrev": [],
+   "source_line": 5308
+  },
+  {
+   "en": "viewpoint invariance",
+   "zh": "视角不变性",
+   "abbrev": [],
+   "source_line": 7701
+  },
+  {
+   "en": "lateral view",
+   "zh": "侧视图",
+   "abbrev": [],
+   "source_line": 3846
+  },
+  {
+   "en": "peristimulus time histogram",
+   "zh": "刺激时间直方图",
+   "abbrev": [],
+   "source_line": 5341
+  },
+  {
+   "en": "V1",
+   "zh": "初级视觉皮层",
+   "abbrev": [],
+   "source_line": 7528
+  },
+  {
+   "en": "prosopagnosia",
+   "zh": "面孔失认症",
+   "abbrev": [],
+   "source_line": 5781
+  },
+  {
+   "en": "size constancy",
+   "zh": "大小恒常性",
+   "abbrev": [],
+   "source_line": 6587
+  },
+  {
+   "en": "medial temporal (MT)",
+   "zh": "内侧颞叶",
+   "abbrev": [
+    "MT"
+   ],
+   "source_line": 4262
+  },
+  {
+   "en": "visual experience",
+   "zh": "视觉经验",
+   "abbrev": [],
+   "source_line": 7722
+  },
+  {
+   "en": "firing rate",
+   "zh": "激活率",
+   "abbrev": [],
+   "source_line": 2384
+  },
+  {
+   "en": "hypercolumn",
+   "zh": "皮层柱",
+   "abbrev": [],
+   "source_line": 3166
+  },
+  {
+   "en": "mygdala",
+   "zh": "杏仁核",
+   "abbrev": [],
+   "source_line": 4583
+  },
+  {
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "zh": "功能性核磁共振成像",
+   "abbrev": [
+    "fMRI"
+   ],
+   "source_line": 2550
+  },
+  {
+   "en": "form-cue invariance",
+   "zh": "形式线索不变性",
+   "abbrev": [],
+   "source_line": 2455
+  },
+  {
+   "en": "Apperceptive agnosia",
+   "zh": "统觉性失认症",
+   "abbrev": [],
+   "source_line": 548
+  },
+  {
+   "en": "action potential (AP)",
+   "zh": "动作电位",
+   "abbrev": [
+    "AP"
+   ],
+   "source_line": 163
+  },
+  {
+   "en": "entorhinal cortex (Ent)",
+   "zh": "内嗅皮层",
+   "abbrev": [
+    "Ent"
+   ],
+   "source_line": 2150
+  },
+  {
+   "en": "anterior lateral (AL)",
+   "zh": "前外侧",
+   "abbrev": [
+    "AL"
+   ],
+   "source_line": 494
+  },
+  {
+   "en": "anterior medial",
+   "zh": "前内侧",
+   "abbrev": [],
+   "source_line": 515
+  },
+  {
+   "en": "fixation point",
+   "zh": "注视点",
+   "abbrev": [],
+   "source_line": 2387
+  },
+  {
+   "en": "medial lateral (ML)",
+   "zh": "中外侧",
+   "abbrev": [
+    "ML"
+   ],
+   "source_line": 4220
+  },
+  {
+   "en": "Receptive Field (RF)",
+   "zh": "感受野",
+   "abbrev": [
+    "RF"
+   ],
+   "source_line": 5991
+  },
+  {
+   "en": "convergence",
+   "zh": "汇聚",
+   "abbrev": [],
+   "source_line": 1455
+  },
+  {
+   "en": "patch",
+   "zh": "斑块",
+   "abbrev": [],
+   "source_line": 5207
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  },
+  {
+   "en": "Chippendale side chair",
+   "zh": "奇彭代尔式侧椅",
+   "abbrev": [],
+   "source_line": 1223
+  },
+  {
+   "en": "delayed-match-to-sample (DMS)",
+   "zh": "延迟样本匹配",
+   "abbrev": [
+    "DMS"
+   ],
+   "source_line": 1734
+  },
+  {
+   "en": "paired-association task",
+   "zh": "配对偶联任务",
+   "abbrev": [],
+   "source_line": 5103
+  },
+  {
+   "en": "superior temporal polysensory area (STP)",
+   "zh": "上颞多感觉区",
+   "abbrev": [
+    "STP"
+   ],
+   "source_line": 6946
+  },
+  {
+   "en": "V2",
+   "zh": "二级视觉皮层",
+   "abbrev": [],
+   "source_line": 7531
+  },
+  {
+   "en": "hippocampal formation",
+   "zh": "海马体结构",
+   "abbrev": [],
+   "source_line": 3076
+  },
+  {
+   "en": "local neuron",
+   "zh": "局部神经元",
+   "abbrev": [],
+   "source_line": 3959
+  },
+  {
+   "en": "Logothetis",
+   "zh": "洛戈塞蒂斯",
+   "abbrev": [],
+   "source_line": 3968
+  },
+  {
+   "en": "Molecular Genetics",
+   "zh": "分子遗传学",
+   "abbrev": [],
+   "source_line": 4460
+  },
+  {
+   "en": "associative learning",
+   "zh": "联想学习",
+   "abbrev": [],
+   "source_line": 621
+  }
+ ]
+}

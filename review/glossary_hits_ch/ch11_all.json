@@ -1,0 +1,271 @@
+{
+ "unit_id": "ch11_all",
+ "entries": [
+  {
+   "en": "transmitter",
+   "zh": "递质",
+   "abbrev": [],
+   "source_line": 7363
+  },
+  {
+   "en": "gap-junction channel",
+   "zh": "间隙连接通道",
+   "abbrev": [],
+   "source_line": 2610
+  },
+  {
+   "en": "action potential (AP)",
+   "zh": "动作电位",
+   "abbrev": [
+    "AP"
+   ],
+   "source_line": 163
+  },
+  {
+   "en": "synaptic cleft",
+   "zh": "突触间隙",
+   "abbrev": [],
+   "source_line": 7005
+  },
+  {
+   "en": "Presynaptic terminal",
+   "zh": "突触前末梢",
+   "abbrev": [],
+   "source_line": 5698
+  },
+  {
+   "en": "glial cell (G)",
+   "zh": "胶质细胞",
+   "abbrev": [
+    "G"
+   ],
+   "source_line": 2720
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "choline (Ch)",
+   "zh": "胆碱",
+   "abbrev": [
+    "Ch"
+   ],
+   "source_line": 1229
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "motor neurons (MN)",
+   "zh": "运动神经元",
+   "abbrev": [
+    "MN"
+   ],
+   "source_line": 4496
+  },
+  {
+   "en": "cyclic adenosine monophosphate (cAMP)",
+   "zh": "环磷酸腺苷",
+   "abbrev": [
+    "cAMP"
+   ],
+   "source_line": 1568
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "Ligand gating",
+   "zh": "配体门控",
+   "abbrev": [],
+   "source_line": 3921
+  },
+  {
+   "en": "Schwann cell",
+   "zh": "施旺细胞",
+   "abbrev": [],
+   "source_line": 6451
+  },
+  {
+   "en": "potential postsynaptic",
+   "zh": "突触后电位",
+   "abbrev": [],
+   "source_line": 5656
+  },
+  {
+   "en": "skeletal muscle",
+   "zh": "骨骼肌",
+   "abbrev": [],
+   "source_line": 6599
+  },
+  {
+   "en": "intensity (I)",
+   "zh": "强度",
+   "abbrev": [
+    "I"
+   ],
+   "source_line": 3333
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "Ligand-gated channel",
+   "zh": "配体门控通道",
+   "abbrev": [],
+   "source_line": 3924
+  },
+  {
+   "en": "peripheral nervous system",
+   "zh": "周围神经系统",
+   "abbrev": [],
+   "source_line": 5338
+  },
+  {
+   "en": "cone cell",
+   "zh": "视锥细胞",
+   "abbrev": [],
+   "source_line": 1404
+  },
+  {
+   "en": "rod cell",
+   "zh": "视杆细胞",
+   "abbrev": [],
+   "source_line": 6235
+  },
+  {
+   "en": "sensor molecule",
+   "zh": "受体分子",
+   "abbrev": [],
+   "source_line": 6418
+  },
+  {
+   "en": "sensory threshold",
+   "zh": "受体分子",
+   "abbrev": [],
+   "source_line": 6424
+  },
+  {
+   "en": "lateral view",
+   "zh": "侧视图",
+   "abbrev": [],
+   "source_line": 3846
+  },
+  {
+   "en": "Receptive Field (RF)",
+   "zh": "感受野",
+   "abbrev": [
+    "RF"
+   ],
+   "source_line": 5991
+  },
+  {
+   "en": "Aplysia",
+   "zh": "海兔",
+   "abbrev": [],
+   "source_line": 545
+  },
+  {
+   "en": "GTP-bindingprotein (G protein, GTP, Guanosine triphosphate)",
+   "zh": "三磷酸鸟苷结合蛋白",
+   "abbrev": [],
+   "source_line": 2874
+  },
+  {
+   "en": "peronial myoatrophy (Charcot-Marie-Tooth, CMT)",
+   "zh": "遗传性神经性肌萎缩",
+   "abbrev": [],
+   "source_line": 5347
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "adenylyl cyclase",
+   "zh": "腺苷酸环化酶",
+   "abbrev": [],
+   "source_line": 209
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "heterosynaptic plasticity",
+   "zh": "异突触可塑性",
+   "abbrev": [],
+   "source_line": 3050
+  },
+  {
+   "en": "homosynaptic plasticity",
+   "zh": "同突触可塑性",
+   "abbrev": [],
+   "source_line": 3100
+  },
+  {
+   "en": "noradrenaline",
+   "zh": "去甲肾上腺素",
+   "abbrev": [],
+   "source_line": 4820
+  },
+  {
+   "en": "norepinephrine (NE)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NE"
+   ],
+   "source_line": 4829
+  },
+  {
+   "en": "Normetanephrine (NM)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NM"
+   ],
+   "source_line": 4835
+  },
+  {
+   "en": "adenosine triphosphate (ATP)",
+   "zh": "三磷酸腺苷",
+   "abbrev": [
+    "ATP"
+   ],
+   "source_line": 203
+  },
+  {
+   "en": "electrotonic transmission",
+   "zh": "电紧张传输",
+   "abbrev": [],
+   "source_line": 1990
+  },
+  {
+   "en": "Purkinje cell (PC)",
+   "zh": "浦肯野细胞",
+   "abbrev": [
+    "PC"
+   ],
+   "source_line": 5874
+  }
+ ]
+}

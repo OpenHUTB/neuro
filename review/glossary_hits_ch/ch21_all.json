@@ -1,0 +1,281 @@
+{
+ "unit_id": "ch21_all",
+ "entries": [
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "Receptive Field (RF)",
+   "zh": "感受野",
+   "abbrev": [
+    "RF"
+   ],
+   "source_line": 5991
+  },
+  {
+   "en": "V1",
+   "zh": "初级视觉皮层",
+   "abbrev": [],
+   "source_line": 7528
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "Retinal ganglion cells (RGC)",
+   "zh": "视网膜神经节细胞",
+   "abbrev": [
+    "RGC"
+   ],
+   "source_line": 6082
+  },
+  {
+   "en": "context",
+   "zh": "背景",
+   "abbrev": [],
+   "source_line": 1443
+  },
+  {
+   "en": "Koniocellular",
+   "zh": "粒状",
+   "abbrev": [],
+   "source_line": 3726
+  },
+  {
+   "en": "parietal areas (PE)",
+   "zh": "顶叶",
+   "abbrev": [
+    "PE"
+   ],
+   "source_line": 5174
+  },
+  {
+   "en": "optic nerve",
+   "zh": "视神经",
+   "abbrev": [],
+   "source_line": 5003
+  },
+  {
+   "en": "lateral geniculate nucleus (LGN)",
+   "zh": "外侧膝状体核",
+   "abbrev": [
+    "LGN"
+   ],
+   "source_line": 3789
+  },
+  {
+   "en": "V2",
+   "zh": "二级视觉皮层",
+   "abbrev": [],
+   "source_line": 7531
+  },
+  {
+   "en": "intraparietal sulcus (IPS)",
+   "zh": "顶内沟",
+   "abbrev": [
+    "IPS"
+   ],
+   "source_line": 3430
+  },
+  {
+   "en": "optic chiasm (OC)",
+   "zh": "视交叉",
+   "abbrev": [
+    "OC"
+   ],
+   "source_line": 4997
+  },
+  {
+   "en": "superior colliculus (SC)",
+   "zh": "上丘",
+   "abbrev": [
+    "SC"
+   ],
+   "source_line": 6928
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "ocular motor nerve",
+   "zh": "动眼神经",
+   "abbrev": [],
+   "source_line": 4904
+  },
+  {
+   "en": "intensity (I)",
+   "zh": "强度",
+   "abbrev": [
+    "I"
+   ],
+   "source_line": 3333
+  },
+  {
+   "en": "pyramidal neurons",
+   "zh": "锥体神经元",
+   "abbrev": [],
+   "source_line": 5898
+  },
+  {
+   "en": "action potential (AP)",
+   "zh": "动作电位",
+   "abbrev": [
+    "AP"
+   ],
+   "source_line": 163
+  },
+  {
+   "en": "medial temporal (MT)",
+   "zh": "内侧颞叶",
+   "abbrev": [
+    "MT"
+   ],
+   "source_line": 4262
+  },
+  {
+   "en": "preferred direction",
+   "zh": "偏好方向",
+   "abbrev": [],
+   "source_line": 5531
+  },
+  {
+   "en": "pyramidal cell",
+   "zh": "锥体细胞",
+   "abbrev": [],
+   "source_line": 5889
+  },
+  {
+   "en": "firing rate",
+   "zh": "激活率",
+   "abbrev": [],
+   "source_line": 2384
+  },
+  {
+   "en": "convergence",
+   "zh": "汇聚",
+   "abbrev": [],
+   "source_line": 1455
+  },
+  {
+   "en": "patch",
+   "zh": "斑块",
+   "abbrev": [],
+   "source_line": 5207
+  },
+  {
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "zh": "功能性核磁共振成像",
+   "abbrev": [
+    "fMRI"
+   ],
+   "source_line": 2550
+  },
+  {
+   "en": "Presenilin-1 (PS1)",
+   "zh": "早老蛋白-1",
+   "abbrev": [
+    "PS1"
+   ],
+   "source_line": 5689
+  },
+  {
+   "en": "inferotemporal cortex",
+   "zh": "下颞皮层",
+   "abbrev": [],
+   "source_line": 3278
+  },
+  {
+   "en": "stellate cell",
+   "zh": "星形细胞",
+   "abbrev": [],
+   "source_line": 6779
+  },
+  {
+   "en": "visual primitives",
+   "zh": "视觉元素",
+   "abbrev": [],
+   "source_line": 7725
+  },
+  {
+   "en": "corpus callosum",
+   "zh": "胼胝体",
+   "abbrev": [],
+   "source_line": 1473
+  },
+  {
+   "en": "Pretectum",
+   "zh": "前顶盖",
+   "abbrev": [],
+   "source_line": 5701
+  },
+  {
+   "en": "Striatum (STR)",
+   "zh": "纹状体",
+   "abbrev": [
+    "STR"
+   ],
+   "source_line": 6836
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "brain stem (BS)",
+   "zh": "脑干",
+   "abbrev": [
+    "BS"
+   ],
+   "source_line": 884
+  },
+  {
+   "en": "In vitro",
+   "zh": "体外",
+   "abbrev": [],
+   "source_line": 3230
+  },
+  {
+   "en": "opposite direction (OD)",
+   "zh": "反向",
+   "abbrev": [
+    "OD"
+   ],
+   "source_line": 4994
+  },
+  {
+   "en": "pulvinar nucleus (PL)",
+   "zh": "枕核",
+   "abbrev": [
+    "PL"
+   ],
+   "source_line": 5865
+  },
+  {
+   "en": "paramedian pontine reticular formation (PPRF)",
+   "zh": "脑桥旁正中网状结构",
+   "abbrev": [
+    "PPRF"
+   ],
+   "source_line": 5134
+  },
+  {
+   "en": "Edinger-Westphal nucleus",
+   "zh": "动眼神经副核",
+   "abbrev": [],
+   "source_line": 1999
+  }
+ ]
+}

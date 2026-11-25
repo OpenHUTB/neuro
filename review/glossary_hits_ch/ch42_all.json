@@ -1,0 +1,291 @@
+{
+ "unit_id": "ch42_all",
+ "entries": [
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "mygdala",
+   "zh": "杏仁核",
+   "abbrev": [],
+   "source_line": 4583
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "hypothalamus (HT)",
+   "zh": "下丘脑",
+   "abbrev": [
+    "HT"
+   ],
+   "source_line": 3194
+  },
+  {
+   "en": "inferior colliculus (IC)",
+   "zh": "下丘",
+   "abbrev": [
+    "IC"
+   ],
+   "source_line": 3257
+  },
+  {
+   "en": "conditioned stimulus (CS)",
+   "zh": "条件刺激",
+   "abbrev": [
+    "CS"
+   ],
+   "source_line": 1385
+  },
+  {
+   "en": "prefrontal cortex (F46)",
+   "zh": "前额叶皮层",
+   "abbrev": [
+    "F46"
+   ],
+   "source_line": 5670
+  },
+  {
+   "en": "unconditioned stimulus (US)",
+   "zh": "非条件刺激",
+   "abbrev": [
+    "US"
+   ],
+   "source_line": 7498
+  },
+  {
+   "en": "medial frontal cortex (mF10)",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [
+    "mF10"
+   ],
+   "source_line": 4204
+  },
+  {
+   "en": "medial prefrontal cortex",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [],
+   "source_line": 4232
+  },
+  {
+   "en": "brain stem (BS)",
+   "zh": "脑干",
+   "abbrev": [
+    "BS"
+   ],
+   "source_line": 884
+  },
+  {
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "zh": "功能性核磁共振成像",
+   "abbrev": [
+    "fMRI"
+   ],
+   "source_line": 2550
+  },
+  {
+   "en": "conditioned response (CR)",
+   "zh": "条件反射",
+   "abbrev": [
+    "CR"
+   ],
+   "source_line": 1382
+  },
+  {
+   "en": "MacLean",
+   "zh": "麦克莱恩",
+   "abbrev": [],
+   "source_line": 4044
+  },
+  {
+   "en": "Cannon-Bard",
+   "zh": "坎农-巴德",
+   "abbrev": [],
+   "source_line": 982
+  },
+  {
+   "en": "central nucleus",
+   "zh": "中央核",
+   "abbrev": [],
+   "source_line": 1092
+  },
+  {
+   "en": "basal ganglia nuclei",
+   "zh": "基底核",
+   "abbrev": [],
+   "source_line": 723
+  },
+  {
+   "en": "Somatosensory cortex",
+   "zh": "体感皮层",
+   "abbrev": [],
+   "source_line": 6660
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "meta-analyses",
+   "zh": "荟萃分析",
+   "abbrev": [],
+   "source_line": 4340
+  },
+  {
+   "en": "insula (Ins)",
+   "zh": "脑岛",
+   "abbrev": [
+    "Ins"
+   ],
+   "source_line": 3318
+  },
+  {
+   "en": "intensity (I)",
+   "zh": "强度",
+   "abbrev": [
+    "I"
+   ],
+   "source_line": 3333
+  },
+  {
+   "en": "Pavlovian conditioning",
+   "zh": "巴甫洛夫条件反射",
+   "abbrev": [],
+   "source_line": 5268
+  },
+  {
+   "en": "Positive and Negative Affect Schedule (PANAS)",
+   "zh": "正性负性情绪量表",
+   "abbrev": [
+    "PANAS"
+   ],
+   "source_line": 5638
+  },
+  {
+   "en": "secondary somatosensory cortex (S-II, S2)",
+   "zh": "次级躯体感觉皮层",
+   "abbrev": [
+    "S-II, S2"
+   ],
+   "source_line": 6398
+  },
+  {
+   "en": "ventromedial hypothalamus (VMH)",
+   "zh": "腹内侧下丘脑",
+   "abbrev": [
+    "VMH"
+   ],
+   "source_line": 7641
+  },
+  {
+   "en": "medial amygdala (MeA)",
+   "zh": "内侧杏仁核",
+   "abbrev": [
+    "MeA"
+   ],
+   "source_line": 4195
+  },
+  {
+   "en": "associative learning",
+   "zh": "联想学习",
+   "abbrev": [],
+   "source_line": 621
+  },
+  {
+   "en": "experience sampling",
+   "zh": "经验采样",
+   "abbrev": [],
+   "source_line": 2246
+  },
+  {
+   "en": "motor system",
+   "zh": "运动系统",
+   "abbrev": [],
+   "source_line": 4508
+  },
+  {
+   "en": "trigeminal nerve",
+   "zh": "三叉神经",
+   "abbrev": [],
+   "source_line": 7391
+  },
+  {
+   "en": "electromyogram (EMG)",
+   "zh": "肌电图",
+   "abbrev": [
+    "EMG"
+   ],
+   "source_line": 2057
+  },
+  {
+   "en": "percentage of maximum score possible (POMP)",
+   "zh": "可能的最大分数百分比",
+   "abbrev": [
+    "POMP"
+   ],
+   "source_line": 5305
+  },
+  {
+   "en": "dorsolateral prefrontal cortex (DLPFC, F9)",
+   "zh": "背外侧前额叶皮层",
+   "abbrev": [
+    "DLPFC, F9"
+   ],
+   "source_line": 1891
+  },
+  {
+   "en": "dorsomedial prefrontal cortex (DMPFC)",
+   "zh": "背内侧前额叶皮层",
+   "abbrev": [
+    "DMPFC"
+   ],
+   "source_line": 1897
+  },
+  {
+   "en": "noradrenergic (NA)",
+   "zh": "去甲肾上腺素能",
+   "abbrev": [
+    "NA"
+   ],
+   "source_line": 4823
+  },
+  {
+   "en": "posttraumatic stress disorder (PTSD)",
+   "zh": "创伤后应激障碍",
+   "abbrev": [
+    "PTSD"
+   ],
+   "source_line": 5650
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "noradrenaline",
+   "zh": "去甲肾上腺素",
+   "abbrev": [],
+   "source_line": 4820
+  }
+ ]
+}

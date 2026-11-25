@@ -1,0 +1,287 @@
+{
+ "unit_id": "ch47_all",
+ "entries": [
+  {
+   "en": "Ephrins",
+   "zh": "轴突导向因子",
+   "abbrev": [],
+   "source_line": 2159
+  },
+  {
+   "en": "Netrin",
+   "zh": "轴突导向因子",
+   "abbrev": [],
+   "source_line": 4662
+  },
+  {
+   "en": "floor plate (FP)",
+   "zh": "底板",
+   "abbrev": [
+    "FP"
+   ],
+   "source_line": 2403
+  },
+  {
+   "en": "subplate (SP)",
+   "zh": "底板",
+   "abbrev": [
+    "SP"
+   ],
+   "source_line": 6867
+  },
+  {
+   "en": "-actin",
+   "zh": "肌动蛋白",
+   "abbrev": [],
+   "source_line": 7937
+  },
+  {
+   "en": "optic chiasm (OC)",
+   "zh": "视交叉",
+   "abbrev": [
+    "OC"
+   ],
+   "source_line": 4997
+  },
+  {
+   "en": "optic nerve",
+   "zh": "视神经",
+   "abbrev": [],
+   "source_line": 5003
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "Retinal ganglion cells (RGC)",
+   "zh": "视网膜神经节细胞",
+   "abbrev": [
+    "RGC"
+   ],
+   "source_line": 6082
+  },
+  {
+   "en": "deleted in colon cancer (DCC)",
+   "zh": "结直肠癌缺失",
+   "abbrev": [
+    "DCC"
+   ],
+   "source_line": 1737
+  },
+  {
+   "en": "retinotopic map",
+   "zh": "视网膜映射",
+   "abbrev": [],
+   "source_line": 6085
+  },
+  {
+   "en": "microtubule-associated proteins (MAPs)",
+   "zh": "微管相关蛋白",
+   "abbrev": [
+    "MAPs"
+   ],
+   "source_line": 4385
+  },
+  {
+   "en": "protocadherin (Pcdh)",
+   "zh": "原钙粘蛋白",
+   "abbrev": [
+    "Pcdh"
+   ],
+   "source_line": 5811
+  },
+  {
+   "en": "immunoglobulin (IgE)",
+   "zh": "免疫球蛋白",
+   "abbrev": [
+    "IgE"
+   ],
+   "source_line": 3216
+  },
+  {
+   "en": "The processes of neuron",
+   "zh": "神经元突起",
+   "abbrev": [],
+   "source_line": 7152
+  },
+  {
+   "en": "central nucleus",
+   "zh": "中央核",
+   "abbrev": [],
+   "source_line": 1092
+  },
+  {
+   "en": "Pretectum",
+   "zh": "前顶盖",
+   "abbrev": [],
+   "source_line": 5701
+  },
+  {
+   "en": "commissural neuron",
+   "zh": "连合神经元",
+   "abbrev": [],
+   "source_line": 1341
+  },
+  {
+   "en": "pyramidal neurons",
+   "zh": "锥体神经元",
+   "abbrev": [],
+   "source_line": 5898
+  },
+  {
+   "en": "myosin",
+   "zh": "肌球蛋白",
+   "abbrev": [],
+   "source_line": 4592
+  },
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "superior colliculus (SC)",
+   "zh": "上丘",
+   "abbrev": [
+    "SC"
+   ],
+   "source_line": 6928
+  },
+  {
+   "en": "bone morphogenetic protein (BMP)",
+   "zh": "骨形态发生蛋白",
+   "abbrev": [
+    "BMP"
+   ],
+   "source_line": 851
+  },
+  {
+   "en": "lateral geniculate nucleus (LGN)",
+   "zh": "外侧膝状体核",
+   "abbrev": [
+    "LGN"
+   ],
+   "source_line": 3789
+  },
+  {
+   "en": "cyclic adenosine monophosphate (cAMP)",
+   "zh": "环磷酸腺苷",
+   "abbrev": [
+    "cAMP"
+   ],
+   "source_line": 1568
+  },
+  {
+   "en": "tyrosine kinase (Trk)",
+   "zh": "酪氨酸激酶",
+   "abbrev": [
+    "Trk"
+   ],
+   "source_line": 7400
+  },
+  {
+   "en": "tyrosine kinases (trk)",
+   "zh": "酪氨酸激酶",
+   "abbrev": [
+    "trk"
+   ],
+   "source_line": 7473
+  },
+  {
+   "en": "glial cell (G)",
+   "zh": "胶质细胞",
+   "abbrev": [
+    "G"
+   ],
+   "source_line": 2720
+  },
+  {
+   "en": "tubulin",
+   "zh": "微管蛋白",
+   "abbrev": [],
+   "source_line": 7439
+  },
+  {
+   "en": "tyrosine (Tyr)",
+   "zh": "酪氨酸",
+   "abbrev": [
+    "Tyr"
+   ],
+   "source_line": 7470
+  },
+  {
+   "en": "Immunoglobulin superfamily",
+   "zh": "免疫球蛋白超家族",
+   "abbrev": [],
+   "source_line": 3219
+  },
+  {
+   "en": "Caenorhabditis elegans (C. elegans)",
+   "zh": "秀丽隐杆线虫",
+   "abbrev": [
+    "C. elegans"
+   ],
+   "source_line": 946
+  },
+  {
+   "en": "messenger Ribonucleic Acid (mRNA)",
+   "zh": "信使核糖核酸",
+   "abbrev": [
+    "mRNA"
+   ],
+   "source_line": 4334
+  },
+  {
+   "en": "catenin",
+   "zh": "连环蛋白",
+   "abbrev": [],
+   "source_line": 1033
+  },
+  {
+   "en": "Ribonucleic Acid",
+   "zh": "核糖核酸",
+   "abbrev": [],
+   "source_line": 6124
+  },
+  {
+   "en": "Sonic Hedgehog Protein (Shh)",
+   "zh": "音猬蛋白",
+   "abbrev": [
+    "Shh"
+   ],
+   "source_line": 6673
+  },
+  {
+   "en": "transcription factors",
+   "zh": "转录因子",
+   "abbrev": [],
+   "source_line": 7310
+  },
+  {
+   "en": "Plexin",
+   "zh": "丛蛋白",
+   "abbrev": [],
+   "source_line": 5497
+  },
+  {
+   "en": "progenitor cell (P)",
+   "zh": "祖细胞",
+   "abbrev": [
+    "P"
+   ],
+   "source_line": 5754
+  }
+ ]
+}

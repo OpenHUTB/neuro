@@ -1,0 +1,275 @@
+{
+ "unit_id": "ch29_all",
+ "entries": [
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "olfactory bulb (OB)",
+   "zh": "嗅球",
+   "abbrev": [
+    "OB"
+   ],
+   "source_line": 4935
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "vasopressin receptors (V1a)",
+   "zh": "血管加压素受体",
+   "abbrev": [
+    "V1a"
+   ],
+   "source_line": 7564
+  },
+  {
+   "en": "vasopressin (VAS)",
+   "zh": "加压素",
+   "abbrev": [
+    "VAS"
+   ],
+   "source_line": 7558
+  },
+  {
+   "en": "Taste bud",
+   "zh": "味蕾",
+   "abbrev": [],
+   "source_line": 7061
+  },
+  {
+   "en": "olfactory cortex",
+   "zh": "嗅觉皮层",
+   "abbrev": [],
+   "source_line": 4938
+  },
+  {
+   "en": "olfactory epithelium",
+   "zh": "嗅上皮",
+   "abbrev": [],
+   "source_line": 4941
+  },
+  {
+   "en": "Odorant",
+   "zh": "气味剂",
+   "abbrev": [],
+   "source_line": 4920
+  },
+  {
+   "en": "pheromone",
+   "zh": "信息素",
+   "abbrev": [],
+   "source_line": 5395
+  },
+  {
+   "en": "gustatory receptor",
+   "zh": "味觉受体",
+   "abbrev": [],
+   "source_line": 2901
+  },
+  {
+   "en": "Mitral cell",
+   "zh": "僧帽细胞",
+   "abbrev": [],
+   "source_line": 4442
+  },
+  {
+   "en": "Mitral cell",
+   "zh": "僧帽细胞",
+   "abbrev": [],
+   "source_line": 4445
+  },
+  {
+   "en": "relay neuron",
+   "zh": "中继神经元",
+   "abbrev": [],
+   "source_line": 6039
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "Vomeronasal organ (VNO)",
+   "zh": "犁鼻器",
+   "abbrev": [
+    "VNO"
+   ],
+   "source_line": 7760
+  },
+  {
+   "en": "Caenorhabditis elegans (C. elegans)",
+   "zh": "秀丽隐杆线虫",
+   "abbrev": [
+    "C. elegans"
+   ],
+   "source_line": 946
+  },
+  {
+   "en": "pyramidal neurons",
+   "zh": "锥体神经元",
+   "abbrev": [],
+   "source_line": 5898
+  },
+  {
+   "en": "Piriform cortex",
+   "zh": "梨状皮层",
+   "abbrev": [],
+   "source_line": 5467
+  },
+  {
+   "en": "pyriform cortex",
+   "zh": "梨状皮层",
+   "abbrev": [],
+   "source_line": 5904
+  },
+  {
+   "en": "mygdala",
+   "zh": "杏仁核",
+   "abbrev": [],
+   "source_line": 4583
+  },
+  {
+   "en": "Tufted cell",
+   "zh": "簇状细胞",
+   "abbrev": [],
+   "source_line": 7442
+  },
+  {
+   "en": "hypothalamus (HT)",
+   "zh": "下丘脑",
+   "abbrev": [
+    "HT"
+   ],
+   "source_line": 3194
+  },
+  {
+   "en": "Microvilli",
+   "zh": "微绒毛",
+   "abbrev": [],
+   "source_line": 4400
+  },
+  {
+   "en": "inferior colliculus (IC)",
+   "zh": "下丘",
+   "abbrev": [
+    "IC"
+   ],
+   "source_line": 3257
+  },
+  {
+   "en": "genome",
+   "zh": "基因组",
+   "abbrev": [],
+   "source_line": 2652
+  },
+  {
+   "en": "action potential (AP)",
+   "zh": "动作电位",
+   "abbrev": [
+    "AP"
+   ],
+   "source_line": 163
+  },
+  {
+   "en": "Taste pore",
+   "zh": "味孔",
+   "abbrev": [],
+   "source_line": 7064
+  },
+  {
+   "en": "trace amine-associated receptors (TAAR)",
+   "zh": "微量胺相关受体",
+   "abbrev": [
+    "TAAR"
+   ],
+   "source_line": 7289
+  },
+  {
+   "en": "GABAergic",
+   "zh": "-氨基丁酸能",
+   "abbrev": [],
+   "source_line": 2592
+  },
+  {
+   "en": "-aminobutyric acid (GABA)",
+   "zh": "-氨基丁酸",
+   "abbrev": [
+    "GABA"
+   ],
+   "source_line": 73
+  },
+  {
+   "en": "inosine monophosphate (IMP)",
+   "zh": "肌苷一磷酸",
+   "abbrev": [
+    "IMP"
+   ],
+   "source_line": 3405
+  },
+  {
+   "en": "granule cell",
+   "zh": "颗粒细胞",
+   "abbrev": [],
+   "source_line": 2828
+  },
+  {
+   "en": "Ribonucleic Acid",
+   "zh": "核糖核酸",
+   "abbrev": [],
+   "source_line": 6124
+  },
+  {
+   "en": "nucleus of the solitary tract (NST, NTS)",
+   "zh": "孤束核",
+   "abbrev": [
+    "NST, NTS"
+   ],
+   "source_line": 4856
+  },
+  {
+   "en": "solitary nucleus",
+   "zh": "孤束核",
+   "abbrev": [],
+   "source_line": 6654
+  },
+  {
+   "en": "olfactory tract",
+   "zh": "嗅束",
+   "abbrev": [],
+   "source_line": 4950
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "formyl peptide-related receptors (FPRs)",
+   "zh": "甲酰化多肽受体",
+   "abbrev": [
+    "FPRs"
+   ],
+   "source_line": 2452
+  },
+  {
+   "en": "cyclic adenosine monophosphate (cAMP)",
+   "zh": "环磷酸腺苷",
+   "abbrev": [
+    "cAMP"
+   ],
+   "source_line": 1568
+  }
+ ]
+}

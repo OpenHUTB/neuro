@@ -1,0 +1,279 @@
+{
+ "unit_id": "ch25_all",
+ "entries": [
+  {
+   "en": "saccadic",
+   "zh": "眼跳",
+   "abbrev": [],
+   "source_line": 6317
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "Receptive Field (RF)",
+   "zh": "感受野",
+   "abbrev": [
+    "RF"
+   ],
+   "source_line": 5991
+  },
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "parietal areas (PE)",
+   "zh": "顶叶",
+   "abbrev": [
+    "PE"
+   ],
+   "source_line": 5174
+  },
+  {
+   "en": "corollary discharge",
+   "zh": "伴随发送",
+   "abbrev": [],
+   "source_line": 1464
+  },
+  {
+   "en": "fixation point",
+   "zh": "注视点",
+   "abbrev": [],
+   "source_line": 2387
+  },
+  {
+   "en": "superior colliculus (SC)",
+   "zh": "上丘",
+   "abbrev": [
+    "SC"
+   ],
+   "source_line": 6928
+  },
+  {
+   "en": "lateral intraparietal area (LIP)",
+   "zh": "侧顶叶",
+   "abbrev": [
+    "LIP"
+   ],
+   "source_line": 3801
+  },
+  {
+   "en": "proprioception",
+   "zh": "本体感觉",
+   "abbrev": [],
+   "source_line": 5769
+  },
+  {
+   "en": "Frontal Eye Field (FEF)",
+   "zh": "额叶视区",
+   "abbrev": [
+    "FEF"
+   ],
+   "source_line": 2519
+  },
+  {
+   "en": "motor system",
+   "zh": "运动系统",
+   "abbrev": [],
+   "source_line": 4508
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "priority map",
+   "zh": "优先级映射",
+   "abbrev": [],
+   "source_line": 5552
+  },
+  {
+   "en": "ocular motor nerve",
+   "zh": "动眼神经",
+   "abbrev": [],
+   "source_line": 4904
+  },
+  {
+   "en": "premotor cortex",
+   "zh": "前运动皮层",
+   "abbrev": [],
+   "source_line": 5537
+  },
+  {
+   "en": "intraparietal sulcus (IPS)",
+   "zh": "顶内沟",
+   "abbrev": [
+    "IPS"
+   ],
+   "source_line": 3430
+  },
+  {
+   "en": "ventral intraparietal area (VIP)",
+   "zh": "顶内沟腹侧区",
+   "abbrev": [
+    "VIP"
+   ],
+   "source_line": 7576
+  },
+  {
+   "en": "medial intraparietal area (MIP)",
+   "zh": "内顶叶内区",
+   "abbrev": [
+    "MIP"
+   ],
+   "source_line": 4217
+  },
+  {
+   "en": "Somatosensory cortex",
+   "zh": "体感皮层",
+   "abbrev": [],
+   "source_line": 6660
+  },
+  {
+   "en": "gain field",
+   "zh": "增益场",
+   "abbrev": [],
+   "source_line": 2598
+  },
+  {
+   "en": "Striatum (STR)",
+   "zh": "纹状体",
+   "abbrev": [
+    "STR"
+   ],
+   "source_line": 6836
+  },
+  {
+   "en": "V1",
+   "zh": "初级视觉皮层",
+   "abbrev": [],
+   "source_line": 7528
+  },
+  {
+   "en": "reaction time",
+   "zh": "响应时间",
+   "abbrev": [],
+   "source_line": 5976
+  },
+  {
+   "en": "visual cue",
+   "zh": "视觉提示",
+   "abbrev": [],
+   "source_line": 7716
+  },
+  {
+   "en": "anterior intraparietal area (AIP)",
+   "zh": "前顶叶",
+   "abbrev": [
+    "AIP"
+   ],
+   "source_line": 491
+  },
+  {
+   "en": "change blindness",
+   "zh": "变化盲",
+   "abbrev": [],
+   "source_line": 1163
+  },
+  {
+   "en": "bimodal neuron",
+   "zh": "双模态神经元",
+   "abbrev": [],
+   "source_line": 820
+  },
+  {
+   "en": "current receptive field (CRF)",
+   "zh": "当前感受野",
+   "abbrev": [
+    "CRF"
+   ],
+   "source_line": 1556
+  },
+  {
+   "en": "future receptive field (FRF)",
+   "zh": "未来感受野",
+   "abbrev": [
+    "FRF"
+   ],
+   "source_line": 2562
+  },
+  {
+   "en": "inferotemporal cortex",
+   "zh": "下颞皮层",
+   "abbrev": [],
+   "source_line": 3278
+  },
+  {
+   "en": "perceptual null point",
+   "zh": "感知零点",
+   "abbrev": [],
+   "source_line": 5311
+  },
+  {
+   "en": "supplementary motor cortex (SMC)",
+   "zh": "辅助运动皮层",
+   "abbrev": [
+    "SMC"
+   ],
+   "source_line": 6968
+  },
+  {
+   "en": "V2",
+   "zh": "二级视觉皮层",
+   "abbrev": [],
+   "source_line": 7531
+  },
+  {
+   "en": "V4",
+   "zh": "四级视觉皮层",
+   "abbrev": [],
+   "source_line": 7537
+  },
+  {
+   "en": "posterior parietal cortex (PP)",
+   "zh": "后顶叶皮层",
+   "abbrev": [
+    "PP"
+   ],
+   "source_line": 5525
+  },
+  {
+   "en": "Posterior Parietal Cortex (PPC)",
+   "zh": "后顶叶皮层",
+   "abbrev": [
+    "PPC"
+   ],
+   "source_line": 5617
+  },
+  {
+   "en": "prefrontal cortex (F46)",
+   "zh": "前额叶皮层",
+   "abbrev": [
+    "F46"
+   ],
+   "source_line": 5670
+  },
+  {
+   "en": "proprioceptors",
+   "zh": "本体感受器",
+   "abbrev": [],
+   "source_line": 5772
+  },
+  {
+   "en": "relay neuron",
+   "zh": "中继神经元",
+   "abbrev": [],
+   "source_line": 6039
+  }
+ ]
+}

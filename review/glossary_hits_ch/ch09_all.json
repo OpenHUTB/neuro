@@ -1,0 +1,269 @@
+{
+ "unit_id": "ch09_all",
+ "entries": [
+  {
+   "en": "action potential (AP)",
+   "zh": "动作电位",
+   "abbrev": [
+    "AP"
+   ],
+   "source_line": 163
+  },
+  {
+   "en": "adenosine triphosphate (ATP)",
+   "zh": "三磷酸腺苷",
+   "abbrev": [
+    "ATP"
+   ],
+   "source_line": 203
+  },
+  {
+   "en": "Goldman equation",
+   "zh": "戈德曼方程",
+   "abbrev": [],
+   "source_line": 2800
+  },
+  {
+   "en": "active transport",
+   "zh": "主动运输",
+   "abbrev": [],
+   "source_line": 169
+  },
+  {
+   "en": "glial cell (G)",
+   "zh": "胶质细胞",
+   "abbrev": [
+    "G"
+   ],
+   "source_line": 2720
+  },
+  {
+   "en": "myelinated axon",
+   "zh": "有髓轴突",
+   "abbrev": [],
+   "source_line": 4574
+  },
+  {
+   "en": "Ernst equation",
+   "zh": "能斯特方程",
+   "abbrev": [],
+   "source_line": 2195
+  },
+  {
+   "en": "Nernst Equation",
+   "zh": "能斯特方程",
+   "abbrev": [],
+   "source_line": 4656
+  },
+  {
+   "en": "nicotinic receptor (nic)",
+   "zh": "烟碱受体",
+   "abbrev": [
+    "nic"
+   ],
+   "source_line": 4772
+  },
+  {
+   "en": "Receptor potential",
+   "zh": "受体电位",
+   "abbrev": [],
+   "source_line": 5997
+  },
+  {
+   "en": "electromotive force (EMF)",
+   "zh": "电动势",
+   "abbrev": [
+    "EMF"
+   ],
+   "source_line": 2060
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "Primary active transport",
+   "zh": "初级主动运输",
+   "abbrev": [],
+   "source_line": 5707
+  },
+  {
+   "en": "Secondary active transport",
+   "zh": "次级主动运输",
+   "abbrev": [],
+   "source_line": 6390
+  },
+  {
+   "en": "-aminobutyric acid (GABA)",
+   "zh": "-氨基丁酸",
+   "abbrev": [
+    "GABA"
+   ],
+   "source_line": 73
+  },
+  {
+   "en": "The processes of neuron",
+   "zh": "神经元突起",
+   "abbrev": [],
+   "source_line": 7152
+  },
+  {
+   "en": "Node of Ranvier",
+   "zh": "郎飞结",
+   "abbrev": [],
+   "source_line": 4793
+  },
+  {
+   "en": "Trigger zone",
+   "zh": "触发区",
+   "abbrev": [],
+   "source_line": 7394
+  },
+  {
+   "en": "adenosine triphosphatases (ATPase)",
+   "zh": "三磷酸腺苷酶",
+   "abbrev": [
+    "ATPase"
+   ],
+   "source_line": 200
+  },
+  {
+   "en": "dystonia",
+   "zh": "肌张力障碍",
+   "abbrev": [],
+   "source_line": 1972
+  },
+  {
+   "en": "electrotonic potential",
+   "zh": "电紧张电位",
+   "abbrev": [],
+   "source_line": 2070
+  },
+  {
+   "en": "membrane time constant",
+   "zh": "膜时间常数",
+   "abbrev": [],
+   "source_line": 4391
+  },
+  {
+   "en": "saltatory conduction",
+   "zh": "跳跃式传导",
+   "abbrev": [],
+   "source_line": 6336
+  },
+  {
+   "en": "kiloDalton (kD)",
+   "zh": "千道尔顿",
+   "abbrev": [
+    "kD"
+   ],
+   "source_line": 3699
+  },
+  {
+   "en": "Ligand gating",
+   "zh": "配体门控",
+   "abbrev": [],
+   "source_line": 3921
+  },
+  {
+   "en": "Parkinson disease (PD)",
+   "zh": "帕金森病",
+   "abbrev": [
+    "PD"
+   ],
+   "source_line": 5192
+  },
+  {
+   "en": "plasma membrane",
+   "zh": "细胞质膜",
+   "abbrev": [],
+   "source_line": 5488
+  },
+  {
+   "en": "initial segment",
+   "zh": "起始段",
+   "abbrev": [],
+   "source_line": 3293
+  },
+  {
+   "en": "muscle tone",
+   "zh": "肌张力",
+   "abbrev": [],
+   "source_line": 4547
+  },
+  {
+   "en": "recruitment",
+   "zh": "募集",
+   "abbrev": [],
+   "source_line": 6009
+  },
+  {
+   "en": "transmitter",
+   "zh": "递质",
+   "abbrev": [],
+   "source_line": 7363
+  },
+  {
+   "en": "compound action potentials",
+   "zh": "复合动作电位",
+   "abbrev": [],
+   "source_line": 1370
+  },
+  {
+   "en": "Ligand-gated channel",
+   "zh": "配体门控通道",
+   "abbrev": [],
+   "source_line": 3924
+  },
+  {
+   "en": "Multiple sclerosis",
+   "zh": "多发性硬化",
+   "abbrev": [],
+   "source_line": 4535
+  },
+  {
+   "en": "amino terminus (H_2N)",
+   "zh": "氨基末端",
+   "abbrev": [
+    "H_2N"
+   ],
+   "source_line": 359
+  },
+  {
+   "en": "bulk concentration",
+   "zh": "本体浓度",
+   "abbrev": [],
+   "source_line": 923
+  },
+  {
+   "en": "carboxy terminus (COOH)",
+   "zh": "羧基末端",
+   "abbrev": [
+    "COOH"
+   ],
+   "source_line": 1000
+  },
+  {
+   "en": "Endoplasmic reticulum",
+   "zh": "内质网",
+   "abbrev": [],
+   "source_line": 2124
+  },
+  {
+   "en": "muscle fiber",
+   "zh": "肌纤维",
+   "abbrev": [],
+   "source_line": 4541
+  }
+ ]
+}

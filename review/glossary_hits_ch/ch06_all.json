@@ -1,0 +1,293 @@
+{
+ "unit_id": "ch06_all",
+ "entries": [
+  {
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "zh": "功能性核磁共振成像",
+   "abbrev": [
+    "fMRI"
+   ],
+   "source_line": 2550
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "Boold Oxygen-Level Dependent (BOLD)",
+   "zh": "血氧水平依赖",
+   "abbrev": [
+    "BOLD"
+   ],
+   "source_line": 860
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "regions of interest (ROI)",
+   "zh": "感兴趣区域",
+   "abbrev": [
+    "ROI"
+   ],
+   "source_line": 6027
+  },
+  {
+   "en": "fusiform gyrus (FG)",
+   "zh": "梭状回",
+   "abbrev": [
+    "FG"
+   ],
+   "source_line": 2556
+  },
+  {
+   "en": "radiofrequency (RF)",
+   "zh": "射频",
+   "abbrev": [
+    "RF"
+   ],
+   "source_line": 5919
+  },
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "Striatum (STR)",
+   "zh": "纹状体",
+   "abbrev": [
+    "STR"
+   ],
+   "source_line": 6836
+  },
+  {
+   "en": "opposite direction (OD)",
+   "zh": "反向",
+   "abbrev": [
+    "OD"
+   ],
+   "source_line": 4994
+  },
+  {
+   "en": "per gene (per)",
+   "zh": "节律基因",
+   "abbrev": [
+    "per"
+   ],
+   "source_line": 5302
+  },
+  {
+   "en": "multivariate pattern analysis (MVPA)",
+   "zh": "多元模式分析",
+   "abbrev": [
+    "MVPA"
+   ],
+   "source_line": 4538
+  },
+  {
+   "en": "intensity (I)",
+   "zh": "强度",
+   "abbrev": [
+    "I"
+   ],
+   "source_line": 3333
+  },
+  {
+   "en": "echo planar imaging (EPI)",
+   "zh": "平面回波成像",
+   "abbrev": [
+    "EPI"
+   ],
+   "source_line": 1987
+  },
+  {
+   "en": "fusiform face area (FFA)",
+   "zh": "梭状回面孔区",
+   "abbrev": [
+    "FFA"
+   ],
+   "source_line": 2553
+  },
+  {
+   "en": "visual cue",
+   "zh": "视觉提示",
+   "abbrev": [],
+   "source_line": 7716
+  },
+  {
+   "en": "reward prediction error (RPE)",
+   "zh": "奖励预测误差",
+   "abbrev": [
+    "RPE"
+   ],
+   "source_line": 6106
+  },
+  {
+   "en": "cell death (ced)",
+   "zh": "细胞死亡",
+   "abbrev": [
+    "ced"
+   ],
+   "source_line": 1059
+  },
+  {
+   "en": "prosopagnosia",
+   "zh": "面孔失认症",
+   "abbrev": [],
+   "source_line": 5781
+  },
+  {
+   "en": "glial cell (G)",
+   "zh": "胶质细胞",
+   "abbrev": [
+    "G"
+   ],
+   "source_line": 2720
+  },
+  {
+   "en": "parietal areas (PE)",
+   "zh": "顶叶",
+   "abbrev": [
+    "PE"
+   ],
+   "source_line": 5174
+  },
+  {
+   "en": "Larmor frequency",
+   "zh": "拉莫尔频率",
+   "abbrev": [],
+   "source_line": 3774
+  },
+  {
+   "en": "prefrontal cortex (F46)",
+   "zh": "前额叶皮层",
+   "abbrev": [
+    "F46"
+   ],
+   "source_line": 5670
+  },
+  {
+   "en": "recruitment",
+   "zh": "募集",
+   "abbrev": [],
+   "source_line": 6009
+  },
+  {
+   "en": "Montreal Neurological Institute space (MNI)",
+   "zh": "蒙特利尔神经研究所空间",
+   "abbrev": [
+    "MNI"
+   ],
+   "source_line": 4469
+  },
+  {
+   "en": "medial frontal cortex (mF10)",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [
+    "mF10"
+   ],
+   "source_line": 4204
+  },
+  {
+   "en": "medial prefrontal cortex",
+   "zh": "内侧前额叶皮层",
+   "abbrev": [],
+   "source_line": 4232
+  },
+  {
+   "en": "representational similarity analysis (RSA)",
+   "zh": "表征相似性分析",
+   "abbrev": [
+    "RSA"
+   ],
+   "source_line": 6051
+  },
+  {
+   "en": "Talairach space",
+   "zh": "塔莱拉什空间",
+   "abbrev": [],
+   "source_line": 7042
+  },
+  {
+   "en": "autobiographical memory",
+   "zh": "自传式记忆",
+   "abbrev": [],
+   "source_line": 645
+  },
+  {
+   "en": "Ernst equation",
+   "zh": "能斯特方程",
+   "abbrev": [],
+   "source_line": 2195
+  },
+  {
+   "en": "Larmor equation",
+   "zh": "拉莫尔方程",
+   "abbrev": [],
+   "source_line": 3759
+  },
+  {
+   "en": "Nernst Equation",
+   "zh": "能斯特方程",
+   "abbrev": [],
+   "source_line": 4656
+  },
+  {
+   "en": "schizophrenia",
+   "zh": "精神分裂症",
+   "abbrev": [],
+   "source_line": 6448
+  },
+  {
+   "en": "Transcranial magnetic stimulation (TMS)",
+   "zh": "经颅磁刺激",
+   "abbrev": [
+    "TMS"
+   ],
+   "source_line": 7304
+  },
+  {
+   "en": "action potential (AP)",
+   "zh": "动作电位",
+   "abbrev": [
+    "AP"
+   ],
+   "source_line": 163
+  },
+  {
+   "en": "conscious awareness",
+   "zh": "意识觉知",
+   "abbrev": [],
+   "source_line": 1434
+  },
+  {
+   "en": "episodic memory",
+   "zh": "情景记忆",
+   "abbrev": [],
+   "source_line": 2177
+  },
+  {
+   "en": "medial temporal (MT)",
+   "zh": "内侧颞叶",
+   "abbrev": [
+    "MT"
+   ],
+   "source_line": 4262
+  },
+  {
+   "en": "reaction time",
+   "zh": "响应时间",
+   "abbrev": [],
+   "source_line": 5976
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "unit_id": "ch26_all",
+ "entries": [
+  {
+   "en": "hair cell",
+   "zh": "毛细胞",
+   "abbrev": [],
+   "source_line": 2927
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "fiber tract",
+   "zh": "纤维束",
+   "abbrev": [],
+   "source_line": 2357
+  },
+  {
+   "en": "Corti's organ",
+   "zh": "柯蒂氏器",
+   "abbrev": [],
+   "source_line": 1501
+  },
+  {
+   "en": "Receptor potential",
+   "zh": "受体电位",
+   "abbrev": [],
+   "source_line": 5997
+  },
+  {
+   "en": "myosin",
+   "zh": "肌球蛋白",
+   "abbrev": [],
+   "source_line": 4592
+  },
+  {
+   "en": "otoacoustic emissions",
+   "zh": "耳声发射",
+   "abbrev": [],
+   "source_line": 5046
+  },
+  {
+   "en": "sound-pressure level (SPL)",
+   "zh": "声压级",
+   "abbrev": [
+    "SPL"
+   ],
+   "source_line": 6676
+  },
+  {
+   "en": "Scala vestibuli",
+   "zh": "前庭阶",
+   "abbrev": [],
+   "source_line": 6375
+  },
+  {
+   "en": "-actin",
+   "zh": "肌动蛋白",
+   "abbrev": [],
+   "source_line": 7937
+  },
+  {
+   "en": "intensity (I)",
+   "zh": "强度",
+   "abbrev": [
+    "I"
+   ],
+   "source_line": 3333
+  },
+  {
+   "en": "transmitter",
+   "zh": "递质",
+   "abbrev": [],
+   "source_line": 7363
+  },
+  {
+   "en": "pure tone",
+   "zh": "纯音",
+   "abbrev": [],
+   "source_line": 5871
+  },
+  {
+   "en": "Scala tympani",
+   "zh": "鼓阶",
+   "abbrev": [],
+   "source_line": 6372
+  },
+  {
+   "en": "action potential (AP)",
+   "zh": "动作电位",
+   "abbrev": [
+    "AP"
+   ],
+   "source_line": 163
+  },
+  {
+   "en": "ossicles",
+   "zh": "听小骨",
+   "abbrev": [],
+   "source_line": 5040
+  },
+  {
+   "en": "round window",
+   "zh": "圆窗",
+   "abbrev": [],
+   "source_line": 6287
+  },
+  {
+   "en": "transmembrane inner-ear-expressed gene (TMIE)",
+   "zh": "跨膜内耳表达基因",
+   "abbrev": [
+    "TMIE"
+   ],
+   "source_line": 7360
+  },
+  {
+   "en": "In vitro",
+   "zh": "体外",
+   "abbrev": [],
+   "source_line": 3230
+  },
+  {
+   "en": "tinnitus",
+   "zh": "耳鸣",
+   "abbrev": [],
+   "source_line": 7244
+  },
+  {
+   "en": "protocadherin (Pcdh)",
+   "zh": "原钙粘蛋白",
+   "abbrev": [
+    "Pcdh"
+   ],
+   "source_line": 5811
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "sensorineural hearing loss",
+   "zh": "感音神经性聋",
+   "abbrev": [],
+   "source_line": 6421
+  },
+  {
+   "en": "firing rate",
+   "zh": "激活率",
+   "abbrev": [],
+   "source_line": 2384
+  },
+  {
+   "en": "Deiters's cell",
+   "zh": "戴特氏细胞",
+   "abbrev": [],
+   "source_line": 1716
+  },
+  {
+   "en": "mechanoelectrical transduction",
+   "zh": "机电转导",
+   "abbrev": [],
+   "source_line": 4186
+  },
+  {
+   "en": "plasma membrane",
+   "zh": "细胞质膜",
+   "abbrev": [],
+   "source_line": 5488
+  },
+  {
+   "en": "stimulus-response (S-R)",
+   "zh": "刺激响应",
+   "abbrev": [
+    "S-R"
+   ],
+   "source_line": 6815
+  },
+  {
+   "en": "kinocilium",
+   "zh": "动纤毛",
+   "abbrev": [],
+   "source_line": 3705
+  },
+  {
+   "en": "protofibrils",
+   "zh": "原纤维",
+   "abbrev": [],
+   "source_line": 5564
+  },
+  {
+   "en": "prestin",
+   "zh": "快蛋白",
+   "abbrev": [],
+   "source_line": 5692
+  },
+  {
+   "en": "Reissner's membrane",
+   "zh": "前庭膜",
+   "abbrev": [],
+   "source_line": 6033
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "choline (Ch)",
+   "zh": "胆碱",
+   "abbrev": [
+    "Ch"
+   ],
+   "source_line": 1229
+  },
+  {
+   "en": "Usher syndrome",
+   "zh": "遗传性耳聋-色素性视网膜炎综合症",
+   "abbrev": [],
+   "source_line": 7516
+  },
+  {
+   "en": "adenosine triphosphate (ATP)",
+   "zh": "三磷酸腺苷",
+   "abbrev": [
+    "ATP"
+   ],
+   "source_line": 203
+  },
+  {
+   "en": "afferent neuron",
+   "zh": "传入神经元",
+   "abbrev": [],
+   "source_line": 246
+  },
+  {
+   "en": "dynamical systems",
+   "zh": "动力系统",
+   "abbrev": [],
+   "source_line": 1954
+  },
+  {
+   "en": "per gene (per)",
+   "zh": "节律基因",
+   "abbrev": [
+    "per"
+   ],
+   "source_line": 5302
+  },
+  {
+   "en": "Ribonucleic Acid",
+   "zh": "核糖核酸",
+   "abbrev": [],
+   "source_line": 6124
+  }
+ ]
+}

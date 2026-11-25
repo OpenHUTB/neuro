@@ -1,0 +1,279 @@
+{
+ "unit_id": "ch17_all",
+ "entries": [
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "intensity (I)",
+   "zh": "强度",
+   "abbrev": [
+    "I"
+   ],
+   "source_line": 3333
+  },
+  {
+   "en": "action potential (AP)",
+   "zh": "动作电位",
+   "abbrev": [
+    "AP"
+   ],
+   "source_line": 163
+  },
+  {
+   "en": "Receptive Field (RF)",
+   "zh": "感受野",
+   "abbrev": [
+    "RF"
+   ],
+   "source_line": 5991
+  },
+  {
+   "en": "cone cell",
+   "zh": "视锥细胞",
+   "abbrev": [],
+   "source_line": 1404
+  },
+  {
+   "en": "firing rate",
+   "zh": "激活率",
+   "abbrev": [],
+   "source_line": 2384
+  },
+  {
+   "en": "hair cell",
+   "zh": "毛细胞",
+   "abbrev": [],
+   "source_line": 2927
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "Receptor potential",
+   "zh": "受体电位",
+   "abbrev": [],
+   "source_line": 5997
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "receiver operating characteristic (ROC)",
+   "zh": "受试者工作特征",
+   "abbrev": [
+    "ROC"
+   ],
+   "source_line": 5985
+  },
+  {
+   "en": "relay neuron",
+   "zh": "中继神经元",
+   "abbrev": [],
+   "source_line": 6039
+  },
+  {
+   "en": "Area Under Curve (AUC)",
+   "zh": "曲线下面积",
+   "abbrev": [
+    "AUC"
+   ],
+   "source_line": 563
+  },
+  {
+   "en": "rod cell",
+   "zh": "视杆细胞",
+   "abbrev": [],
+   "source_line": 6235
+  },
+  {
+   "en": "Plato",
+   "zh": "柏拉图",
+   "abbrev": [],
+   "source_line": 5491
+  },
+  {
+   "en": "parietal areas (PE)",
+   "zh": "顶叶",
+   "abbrev": [
+    "PE"
+   ],
+   "source_line": 5174
+  },
+  {
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "zh": "功能性核磁共振成像",
+   "abbrev": [
+    "fMRI"
+   ],
+   "source_line": 2550
+  },
+  {
+   "en": "V1",
+   "zh": "初级视觉皮层",
+   "abbrev": [],
+   "source_line": 7528
+  },
+  {
+   "en": "Grendel",
+   "zh": "格伦德尔",
+   "abbrev": [],
+   "source_line": 2849
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "central neuron",
+   "zh": "中枢神经元",
+   "abbrev": [],
+   "source_line": 1089
+  },
+  {
+   "en": "false-positive rate (FPR)",
+   "zh": "假阳性率",
+   "abbrev": [
+    "FPR"
+   ],
+   "source_line": 2319
+  },
+  {
+   "en": "proprioception",
+   "zh": "本体感觉",
+   "abbrev": [],
+   "source_line": 5769
+  },
+  {
+   "en": "rapidly adapting (RA)",
+   "zh": "快适应",
+   "abbrev": [
+    "RA"
+   ],
+   "source_line": 5949
+  },
+  {
+   "en": "slowly adapting (SA)",
+   "zh": "慢适应",
+   "abbrev": [
+    "SA"
+   ],
+   "source_line": 6611
+  },
+  {
+   "en": "brain stem (BS)",
+   "zh": "脑干",
+   "abbrev": [
+    "BS"
+   ],
+   "source_line": 884
+  },
+  {
+   "en": "context",
+   "zh": "背景",
+   "abbrev": [],
+   "source_line": 1443
+  },
+  {
+   "en": "Retinal ganglion cells (RGC)",
+   "zh": "视网膜神经节细胞",
+   "abbrev": [
+    "RGC"
+   ],
+   "source_line": 6082
+  },
+  {
+   "en": "per gene (per)",
+   "zh": "节律基因",
+   "abbrev": [
+    "per"
+   ],
+   "source_line": 5302
+  },
+  {
+   "en": "sensory modality",
+   "zh": "感觉模态",
+   "abbrev": [],
+   "source_line": 6480
+  },
+  {
+   "en": "topographic map",
+   "zh": "拓扑映射",
+   "abbrev": [],
+   "source_line": 7274
+  },
+  {
+   "en": "Fechner",
+   "zh": "费希纳",
+   "abbrev": [],
+   "source_line": 2342
+  },
+  {
+   "en": "left hemisphere (LH)",
+   "zh": "左半球",
+   "abbrev": [
+    "LH"
+   ],
+   "source_line": 3885
+  },
+  {
+   "en": "Odorant",
+   "zh": "气味剂",
+   "abbrev": [],
+   "source_line": 4920
+  },
+  {
+   "en": "right hemisphere (RH)",
+   "zh": "右半球",
+   "abbrev": [
+    "RH"
+   ],
+   "source_line": 6172
+  },
+  {
+   "en": "Burke",
+   "zh": "伯克",
+   "abbrev": [],
+   "source_line": 929
+  },
+  {
+   "en": "convergence",
+   "zh": "汇聚",
+   "abbrev": [],
+   "source_line": 1455
+  },
+  {
+   "en": "muscle spindle",
+   "zh": "肌梭",
+   "abbrev": [],
+   "source_line": 4544
+  },
+  {
+   "en": "Weber",
+   "zh": "韦伯",
+   "abbrev": [],
+   "source_line": 7799
+  }
+ ]
+}

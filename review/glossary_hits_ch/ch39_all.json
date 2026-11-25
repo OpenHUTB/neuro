@@ -1,0 +1,289 @@
+{
+ "unit_id": "ch39_all",
+ "entries": [
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "premotor cortex",
+   "zh": "前运动皮层",
+   "abbrev": [],
+   "source_line": 5537
+  },
+  {
+   "en": "action potential (AP)",
+   "zh": "动作电位",
+   "abbrev": [
+    "AP"
+   ],
+   "source_line": 163
+  },
+  {
+   "en": "deep brain stimulation (DBS)",
+   "zh": "深部脑刺激",
+   "abbrev": [
+    "DBS"
+   ],
+   "source_line": 1704
+  },
+  {
+   "en": "information transfer rate (ITR)",
+   "zh": "信息传递率",
+   "abbrev": [
+    "ITR"
+   ],
+   "source_line": 3281
+  },
+  {
+   "en": "primary motor cortex (M1)",
+   "zh": "初级运动皮层",
+   "abbrev": [
+    "M1"
+   ],
+   "source_line": 5714
+  },
+  {
+   "en": "recalibrated feedback intention-trained Kalman filter (RF)",
+   "zh": "重新校准反馈意图训练卡尔曼滤波器",
+   "abbrev": [
+    "RF"
+   ],
+   "source_line": 5982
+  },
+  {
+   "en": "Intracortical electrodes",
+   "zh": "皮层内电极",
+   "abbrev": [],
+   "source_line": 3396
+  },
+  {
+   "en": "electrocorticography (ECoG)",
+   "zh": "脑皮层电图",
+   "abbrev": [
+    "ECoG"
+   ],
+   "source_line": 2051
+  },
+  {
+   "en": "electroencephalogram (EEG)",
+   "zh": "脑电图",
+   "abbrev": [
+    "EEG"
+   ],
+   "source_line": 2054
+  },
+  {
+   "en": "Kalman filter decoding movement velocity (V-KF)",
+   "zh": "解码运动速度卡尔曼滤波器",
+   "abbrev": [
+    "V-KF"
+   ],
+   "source_line": 3657
+  },
+  {
+   "en": "dorsal premotor cortex (PMd)",
+   "zh": "背侧前运动皮层",
+   "abbrev": [
+    "PMd"
+   ],
+   "source_line": 1879
+  },
+  {
+   "en": "population vector algorithm (PVA)",
+   "zh": "群体向量法",
+   "abbrev": [
+    "PVA"
+   ],
+   "source_line": 5635
+  },
+  {
+   "en": "neural decoding",
+   "zh": "神经解码",
+   "abbrev": [],
+   "source_line": 4721
+  },
+  {
+   "en": "Parkinson disease (PD)",
+   "zh": "帕金森病",
+   "abbrev": [
+    "PD"
+   ],
+   "source_line": 5192
+  },
+  {
+   "en": "Somatosensory cortex",
+   "zh": "体感皮层",
+   "abbrev": [],
+   "source_line": 6660
+  },
+  {
+   "en": "amyotrophic lateral sclerosis (ALS), Lou Gehrig disease",
+   "zh": "肌萎缩侧索硬化",
+   "abbrev": [
+    "ALS"
+   ],
+   "source_line": 396
+  },
+  {
+   "en": "primary somatosensory cortex",
+   "zh": "初级体感皮层",
+   "abbrev": [],
+   "source_line": 5549
+  },
+  {
+   "en": "motor system",
+   "zh": "运动系统",
+   "abbrev": [],
+   "source_line": 4508
+  },
+  {
+   "en": "proprioception",
+   "zh": "本体感觉",
+   "abbrev": [],
+   "source_line": 5769
+  },
+  {
+   "en": "firing rate",
+   "zh": "激活率",
+   "abbrev": [],
+   "source_line": 2384
+  },
+  {
+   "en": "Striatum (STR)",
+   "zh": "纹状体",
+   "abbrev": [
+    "STR"
+   ],
+   "source_line": 6836
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "optimal linear estimator (OLE)",
+   "zh": "最佳线性估计器",
+   "abbrev": [
+    "OLE"
+   ],
+   "source_line": 5006
+  },
+  {
+   "en": "preferred direction",
+   "zh": "偏好方向",
+   "abbrev": [],
+   "source_line": 5531
+  },
+  {
+   "en": "parietal areas (PE)",
+   "zh": "顶叶",
+   "abbrev": [
+    "PE"
+   ],
+   "source_line": 5174
+  },
+  {
+   "en": "Extended Kalman Filter (EKF)",
+   "zh": "扩展卡尔曼滤波器",
+   "abbrev": [
+    "EKF"
+   ],
+   "source_line": 2252
+  },
+  {
+   "en": "penetrating intracortical electrode",
+   "zh": "穿透性皮层内电极",
+   "abbrev": [],
+   "source_line": 5290
+  },
+  {
+   "en": "Retinal ganglion cells (RGC)",
+   "zh": "视网膜神经节细胞",
+   "abbrev": [
+    "RGC"
+   ],
+   "source_line": 6082
+  },
+  {
+   "en": "Alzheimer disease (AD)",
+   "zh": "阿尔茨海默病",
+   "abbrev": [
+    "AD"
+   ],
+   "source_line": 338
+  },
+  {
+   "en": "Alois Alzheimer",
+   "zh": "阿尔茨海默",
+   "abbrev": [],
+   "source_line": 328
+  },
+  {
+   "en": "dystonia",
+   "zh": "肌张力障碍",
+   "abbrev": [],
+   "source_line": 1972
+  },
+  {
+   "en": "medial intraparietal area (MIP)",
+   "zh": "内顶叶内区",
+   "abbrev": [
+    "MIP"
+   ],
+   "source_line": 4217
+  },
+  {
+   "en": "Parietal reach region (PRR)",
+   "zh": "顶叶到达区",
+   "abbrev": [
+    "PRR"
+   ],
+   "source_line": 5177
+  },
+  {
+   "en": "emotional valence",
+   "zh": "情绪效价",
+   "abbrev": [],
+   "source_line": 2112
+  },
+  {
+   "en": "feedback control",
+   "zh": "反馈控制",
+   "abbrev": [],
+   "source_line": 2345
+  },
+  {
+   "en": "Glial scar",
+   "zh": "胶质瘢痕",
+   "abbrev": [],
+   "source_line": 2726
+  },
+  {
+   "en": "major depression",
+   "zh": "重性抑郁",
+   "abbrev": [],
+   "source_line": 4077
+  },
+  {
+   "en": "subthalamic nucleus (STN)",
+   "zh": "丘脑底核",
+   "abbrev": [
+    "STN"
+   ],
+   "source_line": 6888
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "unit_id": "ch23_all",
+ "entries": [
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "Receptive Field (RF)",
+   "zh": "感受野",
+   "abbrev": [
+    "RF"
+   ],
+   "source_line": 5991
+  },
+  {
+   "en": "V1",
+   "zh": "初级视觉皮层",
+   "abbrev": [],
+   "source_line": 7528
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "context",
+   "zh": "背景",
+   "abbrev": [],
+   "source_line": 1443
+  },
+  {
+   "en": "V2",
+   "zh": "二级视觉皮层",
+   "abbrev": [],
+   "source_line": 7531
+  },
+  {
+   "en": "V4",
+   "zh": "四级视觉皮层",
+   "abbrev": [],
+   "source_line": 7537
+  },
+  {
+   "en": "medial temporal (MT)",
+   "zh": "内侧颞叶",
+   "abbrev": [
+    "MT"
+   ],
+   "source_line": 4262
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "intensity (I)",
+   "zh": "强度",
+   "abbrev": [
+    "I"
+   ],
+   "source_line": 3333
+  },
+  {
+   "en": "Retinal ganglion cells (RGC)",
+   "zh": "视网膜神经节细胞",
+   "abbrev": [
+    "RGC"
+   ],
+   "source_line": 6082
+  },
+  {
+   "en": "three-line bisection task",
+   "zh": "三线平分任务",
+   "abbrev": [],
+   "source_line": 7204
+  },
+  {
+   "en": "visual discrimination",
+   "zh": "视觉辨别",
+   "abbrev": [],
+   "source_line": 7719
+  },
+  {
+   "en": "visual primitives",
+   "zh": "视觉元素",
+   "abbrev": [],
+   "source_line": 7725
+  },
+  {
+   "en": "V3",
+   "zh": "三级视觉皮层",
+   "abbrev": [],
+   "source_line": 7534
+  },
+  {
+   "en": "Vernier task",
+   "zh": "装游标的任务",
+   "abbrev": [],
+   "source_line": 7650
+  },
+  {
+   "en": "pyramidal neurons",
+   "zh": "锥体神经元",
+   "abbrev": [],
+   "source_line": 5898
+  },
+  {
+   "en": "schizophrenia",
+   "zh": "精神分裂症",
+   "abbrev": [],
+   "source_line": 6448
+  },
+  {
+   "en": "action potential (AP)",
+   "zh": "动作电位",
+   "abbrev": [
+    "AP"
+   ],
+   "source_line": 163
+  },
+  {
+   "en": "per gene (per)",
+   "zh": "节律基因",
+   "abbrev": [
+    "per"
+   ],
+   "source_line": 5302
+  },
+  {
+   "en": "pyramidal cell",
+   "zh": "锥体细胞",
+   "abbrev": [],
+   "source_line": 5889
+  },
+  {
+   "en": "visual experience",
+   "zh": "视觉经验",
+   "abbrev": [],
+   "source_line": 7722
+  },
+  {
+   "en": "change blindness",
+   "zh": "变化盲",
+   "abbrev": [],
+   "source_line": 1163
+  },
+  {
+   "en": "optic nerve",
+   "zh": "视神经",
+   "abbrev": [],
+   "source_line": 5003
+  },
+  {
+   "en": "Striatum (STR)",
+   "zh": "纹状体",
+   "abbrev": [
+    "STR"
+   ],
+   "source_line": 6836
+  },
+  {
+   "en": "convergence",
+   "zh": "汇聚",
+   "abbrev": [],
+   "source_line": 1455
+  },
+  {
+   "en": "parietal areas (PE)",
+   "zh": "顶叶",
+   "abbrev": [
+    "PE"
+   ],
+   "source_line": 5174
+  },
+  {
+   "en": "patch",
+   "zh": "斑块",
+   "abbrev": [],
+   "source_line": 5207
+  }
+ ]
+}

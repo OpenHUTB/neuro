@@ -1,0 +1,281 @@
+{
+ "unit_id": "ch38_all",
+ "entries": [
+  {
+   "en": "basal ganglia",
+   "zh": "基底神经节",
+   "abbrev": [],
+   "source_line": 720
+  },
+  {
+   "en": "Striatum (STR)",
+   "zh": "纹状体",
+   "abbrev": [
+    "STR"
+   ],
+   "source_line": 6836
+  },
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "globus pallidus (GP)",
+   "zh": "苍白球",
+   "abbrev": [
+    "GP"
+   ],
+   "source_line": 2738
+  },
+  {
+   "en": "subthalamus",
+   "zh": "丘脑底",
+   "abbrev": [],
+   "source_line": 6894
+  },
+  {
+   "en": "basal ganglia nuclei",
+   "zh": "基底核",
+   "abbrev": [],
+   "source_line": 723
+  },
+  {
+   "en": "brain stem (BS)",
+   "zh": "脑干",
+   "abbrev": [
+    "BS"
+   ],
+   "source_line": 884
+  },
+  {
+   "en": "-aminobutyric acid (GABA)",
+   "zh": "-氨基丁酸",
+   "abbrev": [
+    "GABA"
+   ],
+   "source_line": 73
+  },
+  {
+   "en": "reentrant loop",
+   "zh": "可重入循环",
+   "abbrev": [],
+   "source_line": 6021
+  },
+  {
+   "en": "GABAergic",
+   "zh": "-氨基丁酸能",
+   "abbrev": [],
+   "source_line": 2592
+  },
+  {
+   "en": "subthalamic nucleus (STN)",
+   "zh": "丘脑底核",
+   "abbrev": [
+    "STN"
+   ],
+   "source_line": 6888
+  },
+  {
+   "en": "schizophrenia",
+   "zh": "精神分裂症",
+   "abbrev": [],
+   "source_line": 6448
+  },
+  {
+   "en": "substantia nigra pars reticulata (SNr)",
+   "zh": "黑质网状部",
+   "abbrev": [
+    "SNr"
+   ],
+   "source_line": 6882
+  },
+  {
+   "en": "Parkinson disease (PD)",
+   "zh": "帕金森病",
+   "abbrev": [
+    "PD"
+   ],
+   "source_line": 5192
+  },
+  {
+   "en": "external globus pallidus (GPe)",
+   "zh": "外侧苍白球",
+   "abbrev": [
+    "GPe"
+   ],
+   "source_line": 2267
+  },
+  {
+   "en": "internal segment of the globus pallidus (GPi)",
+   "zh": "内侧苍白球",
+   "abbrev": [
+    "GPi"
+   ],
+   "source_line": 3384
+  },
+  {
+   "en": "phasic dopamine",
+   "zh": "相位性多巴胺",
+   "abbrev": [],
+   "source_line": 5380
+  },
+  {
+   "en": "substantia nigra pars compacta (SNc, SNpc)",
+   "zh": "黑质致密部",
+   "abbrev": [
+    "SNc, SNpc"
+   ],
+   "source_line": 6879
+  },
+  {
+   "en": "thalamic relay",
+   "zh": "丘脑中继",
+   "abbrev": [],
+   "source_line": 7140
+  },
+  {
+   "en": "obsessive-compulsive disorder",
+   "zh": "强迫症",
+   "abbrev": [],
+   "source_line": 4895
+  },
+  {
+   "en": "mygdala",
+   "zh": "杏仁核",
+   "abbrev": [],
+   "source_line": 4583
+  },
+  {
+   "en": "superior colliculus (SC)",
+   "zh": "上丘",
+   "abbrev": [
+    "SC"
+   ],
+   "source_line": 6928
+  },
+  {
+   "en": "pedunculopontine nucleus (PPN)",
+   "zh": "脑桥脚核",
+   "abbrev": [
+    "PPN"
+   ],
+   "source_line": 5277
+  },
+  {
+   "en": "choline (Ch)",
+   "zh": "胆碱",
+   "abbrev": [
+    "Ch"
+   ],
+   "source_line": 1229
+  },
+  {
+   "en": "Huntington",
+   "zh": "亨廷顿病",
+   "abbrev": [],
+   "source_line": 3154
+  },
+  {
+   "en": "transmitter",
+   "zh": "递质",
+   "abbrev": [],
+   "source_line": 7363
+  },
+  {
+   "en": "reward prediction error (RPE)",
+   "zh": "奖励预测误差",
+   "abbrev": [
+    "RPE"
+   ],
+   "source_line": 6106
+  },
+  {
+   "en": "Tourette syndrome",
+   "zh": "图雷特综合症",
+   "abbrev": [],
+   "source_line": 7283
+  },
+  {
+   "en": "Rett syndrome",
+   "zh": "雷特综合症",
+   "abbrev": [],
+   "source_line": 6100
+  },
+  {
+   "en": "motor system",
+   "zh": "运动系统",
+   "abbrev": [],
+   "source_line": 4508
+  },
+  {
+   "en": "Attention deficit hyperactivity disorder (ADHD)",
+   "zh": "注意缺陷多动障碍",
+   "abbrev": [
+    "ADHD"
+   ],
+   "source_line": 630
+  },
+  {
+   "en": "tonic activity",
+   "zh": "血管紧张性活动",
+   "abbrev": [],
+   "source_line": 7268
+  },
+  {
+   "en": "dorsolateral striatum (DLS)",
+   "zh": "背外侧纹状体",
+   "abbrev": [
+    "DLS"
+   ],
+   "source_line": 1894
+  },
+  {
+   "en": "rostromedial tegmentum (RTM)",
+   "zh": "嘴内侧被盖区",
+   "abbrev": [
+    "RTM"
+   ],
+   "source_line": 3855
+  },
+  {
+   "en": "efference copy",
+   "zh": "传出副本",
+   "abbrev": [],
+   "source_line": 2036
+  },
+  {
+   "en": "emergent property",
+   "zh": "涌现特性",
+   "abbrev": [],
+   "source_line": 2088
+  },
+  {
+   "en": "intrinsic reinforcement",
+   "zh": "内在强化",
+   "abbrev": [],
+   "source_line": 3445
+  },
+  {
+   "en": "topographic map",
+   "zh": "拓扑映射",
+   "abbrev": [],
+   "source_line": 7274
+  }
+ ]
+}

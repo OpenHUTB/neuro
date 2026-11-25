@@ -1,0 +1,277 @@
+{
+ "unit_id": "ch55_all",
+ "entries": [
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "Broca’s aphasia",
+   "zh": "布洛卡失语症",
+   "abbrev": [],
+   "source_line": 896
+  },
+  {
+   "en": "left hemisphere (LH)",
+   "zh": "左半球",
+   "abbrev": [
+    "LH"
+   ],
+   "source_line": 3885
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "Wernicke's aphasia",
+   "zh": "韦尼克失语症",
+   "abbrev": [],
+   "source_line": 7808
+  },
+  {
+   "en": "Magnetoencephalography (MEG)",
+   "zh": "脑磁图",
+   "abbrev": [
+    "MEG"
+   ],
+   "source_line": 4053
+  },
+  {
+   "en": "conduction aphasia",
+   "zh": "传导性失语症",
+   "abbrev": [],
+   "source_line": 1388
+  },
+  {
+   "en": "superior temporal gyrus",
+   "zh": "颞上回",
+   "abbrev": [],
+   "source_line": 6760
+  },
+  {
+   "en": "parietal areas (PE)",
+   "zh": "顶叶",
+   "abbrev": [
+    "PE"
+   ],
+   "source_line": 5174
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "morpheme",
+   "zh": "词素",
+   "abbrev": [],
+   "source_line": 4475
+  },
+  {
+   "en": "diffusion tensor imaging (DTI)",
+   "zh": "弥散张量成像",
+   "abbrev": [
+    "DTI"
+   ],
+   "source_line": 1812
+  },
+  {
+   "en": "right hemisphere (RH)",
+   "zh": "右半球",
+   "abbrev": [
+    "RH"
+   ],
+   "source_line": 6172
+  },
+  {
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "zh": "功能性核磁共振成像",
+   "abbrev": [
+    "fMRI"
+   ],
+   "source_line": 2550
+  },
+  {
+   "en": "premotor cortex",
+   "zh": "前运动皮层",
+   "abbrev": [],
+   "source_line": 5537
+  },
+  {
+   "en": "B. F. Skinner",
+   "zh": "斯金纳",
+   "abbrev": [],
+   "source_line": 942
+  },
+  {
+   "en": "electroencephalogram (EEG)",
+   "zh": "脑电图",
+   "abbrev": [
+    "EEG"
+   ],
+   "source_line": 2054
+  },
+  {
+   "en": "inferior frontal gyrus (IFG)",
+   "zh": "额下回",
+   "abbrev": [
+    "IFG"
+   ],
+   "source_line": 3260
+  },
+  {
+   "en": "Inferior frontal gyrus",
+   "zh": "额下回",
+   "abbrev": [],
+   "source_line": 3399
+  },
+  {
+   "en": "transitional probability",
+   "zh": "转移概率",
+   "abbrev": [],
+   "source_line": 7346
+  },
+  {
+   "en": "fiber tract",
+   "zh": "纤维束",
+   "abbrev": [],
+   "source_line": 2357
+  },
+  {
+   "en": "insula (Ins)",
+   "zh": "脑岛",
+   "abbrev": [
+    "Ins"
+   ],
+   "source_line": 3318
+  },
+  {
+   "en": "Ameslan (ASL)",
+   "zh": "美国手语",
+   "abbrev": [
+    "ASL"
+   ],
+   "source_line": 352
+  },
+  {
+   "en": "context",
+   "zh": "背景",
+   "abbrev": [],
+   "source_line": 1443
+  },
+  {
+   "en": "-aminobutyric acid (GABA)",
+   "zh": "-氨基丁酸",
+   "abbrev": [
+    "GABA"
+   ],
+   "source_line": 73
+  },
+  {
+   "en": "basal ganglia",
+   "zh": "基底神经节",
+   "abbrev": [],
+   "source_line": 720
+  },
+  {
+   "en": "formant frequencies",
+   "zh": "共振峰频率",
+   "abbrev": [],
+   "source_line": 2446
+  },
+  {
+   "en": "prefrontal cortex (F46)",
+   "zh": "前额叶皮层",
+   "abbrev": [
+    "F46"
+   ],
+   "source_line": 5670
+  },
+  {
+   "en": "supplementary motor area (SMA)",
+   "zh": "辅助运动区",
+   "abbrev": [
+    "SMA"
+   ],
+   "source_line": 6965
+  },
+  {
+   "en": "tractography",
+   "zh": "纤维束成像",
+   "abbrev": [],
+   "source_line": 7292
+  },
+  {
+   "en": "nativist",
+   "zh": "先天论者",
+   "abbrev": [],
+   "source_line": 4629
+  },
+  {
+   "en": "superior longitudinal fasciculus",
+   "zh": "上纵束",
+   "abbrev": [],
+   "source_line": 6934
+  },
+  {
+   "en": "transcortical motor aphasia",
+   "zh": "经皮层运动型失语症",
+   "abbrev": [],
+   "source_line": 7301
+  },
+  {
+   "en": "global aphasia",
+   "zh": "全面性失语症",
+   "abbrev": [],
+   "source_line": 2732
+  },
+  {
+   "en": "transcortical aphasias",
+   "zh": "经皮层失语症",
+   "abbrev": [],
+   "source_line": 7298
+  },
+  {
+   "en": "Verbal Behavior",
+   "zh": "《语言行为》",
+   "abbrev": [],
+   "source_line": 7644
+  },
+  {
+   "en": "Sylvian fissure",
+   "zh": "外侧裂",
+   "abbrev": [],
+   "source_line": 6916
+  },
+  {
+   "en": "temporal pole",
+   "zh": "颞极",
+   "abbrev": [],
+   "source_line": 7099
+  },
+  {
+   "en": "catechol-O-methyltransferase (COMT)",
+   "zh": "儿茶酚氧位甲基转移酶",
+   "abbrev": [
+    "COMT"
+   ],
+   "source_line": 1027
+  },
+  {
+   "en": "positron emission tomography (PET)",
+   "zh": "正电子发射断层成像",
+   "abbrev": [
+    "PET"
+   ],
+   "source_line": 5603
+  }
+ ]
+}

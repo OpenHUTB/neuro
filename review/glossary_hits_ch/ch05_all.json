@@ -1,0 +1,283 @@
+{
+ "unit_id": "ch05_all",
+ "entries": [
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "granule cell",
+   "zh": "颗粒细胞",
+   "abbrev": [],
+   "source_line": 2828
+  },
+  {
+   "en": "Purkinje cell (PC)",
+   "zh": "浦肯野细胞",
+   "abbrev": [
+    "PC"
+   ],
+   "source_line": 5874
+  },
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "conditioned stimulus (CS)",
+   "zh": "条件刺激",
+   "abbrev": [
+    "CS"
+   ],
+   "source_line": 1385
+  },
+  {
+   "en": "place cell",
+   "zh": "位置细胞",
+   "abbrev": [],
+   "source_line": 5482
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "unconditioned stimulus (US)",
+   "zh": "非条件刺激",
+   "abbrev": [
+    "US"
+   ],
+   "source_line": 7498
+  },
+  {
+   "en": "action potential (AP)",
+   "zh": "动作电位",
+   "abbrev": [
+    "AP"
+   ],
+   "source_line": 163
+  },
+  {
+   "en": "Climbing fiber (CF)",
+   "zh": "攀缘纤维",
+   "abbrev": [
+    "CF"
+   ],
+   "source_line": 1292
+  },
+  {
+   "en": "ocular motor nerve",
+   "zh": "动眼神经",
+   "abbrev": [],
+   "source_line": 4904
+  },
+  {
+   "en": "firing rate",
+   "zh": "激活率",
+   "abbrev": [],
+   "source_line": 2384
+  },
+  {
+   "en": "convergence",
+   "zh": "汇聚",
+   "abbrev": [],
+   "source_line": 1455
+  },
+  {
+   "en": "intensity (I)",
+   "zh": "强度",
+   "abbrev": [
+    "I"
+   ],
+   "source_line": 3333
+  },
+  {
+   "en": "V1",
+   "zh": "初级视觉皮层",
+   "abbrev": [],
+   "source_line": 7528
+  },
+  {
+   "en": "cornu Ammonis (CA)",
+   "zh": "阿蒙角",
+   "abbrev": [
+    "CA"
+   ],
+   "source_line": 1461
+  },
+  {
+   "en": "Receptive Field (RF)",
+   "zh": "感受野",
+   "abbrev": [
+    "RF"
+   ],
+   "source_line": 5991
+  },
+  {
+   "en": "brain stem (BS)",
+   "zh": "脑干",
+   "abbrev": [
+    "BS"
+   ],
+   "source_line": 884
+  },
+  {
+   "en": "conditioned response (CR)",
+   "zh": "条件反射",
+   "abbrev": [
+    "CR"
+   ],
+   "source_line": 1382
+  },
+  {
+   "en": "Mossy fiber",
+   "zh": "苔藓纤维",
+   "abbrev": [],
+   "source_line": 4488
+  },
+  {
+   "en": "rhodopsin (R)",
+   "zh": "视紫红质",
+   "abbrev": [
+    "R"
+   ],
+   "source_line": 6112
+  },
+  {
+   "en": "actuator",
+   "zh": "执行器",
+   "abbrev": [],
+   "source_line": 182
+  },
+  {
+   "en": "place field",
+   "zh": "位置场",
+   "abbrev": [],
+   "source_line": 5485
+  },
+  {
+   "en": "opposite direction (OD)",
+   "zh": "反向",
+   "abbrev": [
+    "OD"
+   ],
+   "source_line": 4994
+  },
+  {
+   "en": "integrator circuits",
+   "zh": "整合器回路",
+   "abbrev": [],
+   "source_line": 3327
+  },
+  {
+   "en": "long-term depression (LTD)",
+   "zh": "长时程抑制",
+   "abbrev": [
+    "LTD"
+   ],
+   "source_line": 3984
+  },
+  {
+   "en": "membrane time constant",
+   "zh": "膜时间常数",
+   "abbrev": [],
+   "source_line": 4391
+  },
+  {
+   "en": "cognitive map",
+   "zh": "认知地图",
+   "abbrev": [],
+   "source_line": 1332
+  },
+  {
+   "en": "inferotemporal cortex",
+   "zh": "下颞皮层",
+   "abbrev": [],
+   "source_line": 3278
+  },
+  {
+   "en": "Parallel fiber (PF)",
+   "zh": "平行纤维",
+   "abbrev": [
+    "PF"
+   ],
+   "source_line": 5131
+  },
+  {
+   "en": "context",
+   "zh": "背景",
+   "abbrev": [],
+   "source_line": 1443
+  },
+  {
+   "en": "designer receptors exclusively activated by designer drugs (DREADDs)",
+   "zh": "设计药物激活的设计受体",
+   "abbrev": [
+    "DREADDs"
+   ],
+   "source_line": 1773
+  },
+  {
+   "en": "genetically encoded voltage indicators (GEVIs)",
+   "zh": "基因编码的电压指示剂",
+   "abbrev": [
+    "GEVIs"
+   ],
+   "source_line": 2643
+  },
+  {
+   "en": "delay eyeblink conditioning",
+   "zh": "延迟性眨眼条件反射",
+   "abbrev": [],
+   "source_line": 1731
+  },
+  {
+   "en": "Retinal ganglion cells (RGC)",
+   "zh": "视网膜神经节细胞",
+   "abbrev": [
+    "RGC"
+   ],
+   "source_line": 6082
+  },
+  {
+   "en": "archaerhodopsin",
+   "zh": "古细菌视紫红质",
+   "abbrev": [],
+   "source_line": 560
+  },
+  {
+   "en": "gaze-evoked nystagmus",
+   "zh": "凝视诱发性眼震",
+   "abbrev": [],
+   "source_line": 2625
+  },
+  {
+   "en": "halorhodopsin",
+   "zh": "嗜盐菌视紫红质",
+   "abbrev": [],
+   "source_line": 2945
+  },
+  {
+   "en": "eyelid conditioning",
+   "zh": "眼睑条件反射",
+   "abbrev": [],
+   "source_line": 2298
+  },
+  {
+   "en": "lateral geniculate nucleus (LGN)",
+   "zh": "外侧膝状体核",
+   "abbrev": [
+    "LGN"
+   ],
+   "source_line": 3789
+  }
+ ]
+}

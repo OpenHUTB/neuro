@@ -1,0 +1,291 @@
+{
+ "unit_id": "ch63_all",
+ "entries": [
+  {
+   "en": "glutamine (Gln)",
+   "zh": "谷氨酰胺",
+   "abbrev": [
+    "Gln"
+   ],
+   "source_line": 2771
+  },
+  {
+   "en": "Parkinson disease (PD)",
+   "zh": "帕金森病",
+   "abbrev": [
+    "PD"
+   ],
+   "source_line": 5192
+  },
+  {
+   "en": "Adenine (A)",
+   "zh": "腺嘌呤",
+   "abbrev": [
+    "A"
+   ],
+   "source_line": 191
+  },
+  {
+   "en": "cytosine (C)",
+   "zh": "胞嘧啶",
+   "abbrev": [
+    "C"
+   ],
+   "source_line": 1605
+  },
+  {
+   "en": "Guanine (G)",
+   "zh": "鸟嘌呤",
+   "abbrev": [
+    "G"
+   ],
+   "source_line": 2877
+  },
+  {
+   "en": "cytosine-adenine-guanine (CAG)",
+   "zh": "胞嘧啶-腺嘌呤-鸟嘌呤",
+   "abbrev": [
+    "CAG"
+   ],
+   "source_line": 1608
+  },
+  {
+   "en": "autosomal dominant (AD)",
+   "zh": "常染色体显性",
+   "abbrev": [
+    "AD"
+   ],
+   "source_line": 660
+  },
+  {
+   "en": "Huntington",
+   "zh": "亨廷顿病",
+   "abbrev": [],
+   "source_line": 3154
+  },
+  {
+   "en": "huntingtin",
+   "zh": "亨廷顿蛋白",
+   "abbrev": [],
+   "source_line": 3151
+  },
+  {
+   "en": "ubiquitin",
+   "zh": "泛素",
+   "abbrev": [],
+   "source_line": 7476
+  },
+  {
+   "en": "Ribonucleic Acid",
+   "zh": "核糖核酸",
+   "abbrev": [],
+   "source_line": 6124
+  },
+  {
+   "en": "Purkinje cell (PC)",
+   "zh": "浦肯野细胞",
+   "abbrev": [
+    "PC"
+   ],
+   "source_line": 5874
+  },
+  {
+   "en": "autosomal recessive (AR)",
+   "zh": "常染色体隐性",
+   "abbrev": [
+    "AR"
+   ],
+   "source_line": 666
+  },
+  {
+   "en": "dystonia",
+   "zh": "肌张力障碍",
+   "abbrev": [],
+   "source_line": 1972
+  },
+  {
+   "en": "muscle tone",
+   "zh": "肌张力",
+   "abbrev": [],
+   "source_line": 4547
+  },
+  {
+   "en": "wild-type",
+   "zh": "野生型",
+   "abbrev": [],
+   "source_line": 7823
+  },
+  {
+   "en": "Ataxin-1 (ATXN1)",
+   "zh": "共济失调蛋白-1",
+   "abbrev": [
+    "ATXN1"
+   ],
+   "source_line": 624
+  },
+  {
+   "en": "globus pallidus (GP)",
+   "zh": "苍白球",
+   "abbrev": [
+    "GP"
+   ],
+   "source_line": 2738
+  },
+  {
+   "en": "tyrosine (Tyr)",
+   "zh": "酪氨酸",
+   "abbrev": [
+    "Tyr"
+   ],
+   "source_line": 7470
+  },
+  {
+   "en": "PTEN-induced putative kinase 1 (PINK1)",
+   "zh": "蛋白酪氨酸磷酸酶基因诱导假定激酶1",
+   "abbrev": [
+    "PINK1"
+   ],
+   "source_line": 5570
+  },
+  {
+   "en": "Phosphatase and tensin homolog (PTEN)",
+   "zh": "蛋白酪氨酸磷酸酶基因",
+   "abbrev": [
+    "PTEN"
+   ],
+   "source_line": 5407
+  },
+  {
+   "en": "spinobulbar muscular atrophy (SBMA)",
+   "zh": "脊髓延髓肌萎缩症",
+   "abbrev": [
+    "SBMA"
+   ],
+   "source_line": 6718
+  },
+  {
+   "en": "DeoxyriboNucleic Acid (DNA)",
+   "zh": "脱氧核糖核酸",
+   "abbrev": [
+    "DNA"
+   ],
+   "source_line": 1758
+  },
+  {
+   "en": "alleles",
+   "zh": "等位基因",
+   "abbrev": [],
+   "source_line": 316
+  },
+  {
+   "en": "Striatum (STR)",
+   "zh": "纹状体",
+   "abbrev": [
+    "STR"
+   ],
+   "source_line": 6836
+  },
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "antisense oligonucleotides (ASO, ASOs)",
+   "zh": "反义寡核苷酸",
+   "abbrev": [
+    "ASO, ASOs"
+   ],
+   "source_line": 500
+  },
+  {
+   "en": "Chorea-acanthocytosis",
+   "zh": "舞蹈病",
+   "abbrev": [],
+   "source_line": 1250
+  },
+  {
+   "en": "dentate nucleus",
+   "zh": "齿状核",
+   "abbrev": [],
+   "source_line": 1749
+  },
+  {
+   "en": "dentatorubro-pallidoluysian atrophy (DRPLA)",
+   "zh": "齿状核红核苍白球路易体萎缩症",
+   "abbrev": [
+    "DRPLA"
+   ],
+   "source_line": 1755
+  },
+  {
+   "en": "messenger Ribonucleic Acid (mRNA)",
+   "zh": "信使核糖核酸",
+   "abbrev": [
+    "mRNA"
+   ],
+   "source_line": 4334
+  },
+  {
+   "en": "Caspase",
+   "zh": "半胱天冬酶",
+   "abbrev": [],
+   "source_line": 1021
+  },
+  {
+   "en": "locus",
+   "zh": "基因座",
+   "abbrev": [],
+   "source_line": 3962
+  },
+  {
+   "en": "Machado-Joseph disease",
+   "zh": "马查多-约瑟夫病",
+   "abbrev": [],
+   "source_line": 4041
+  },
+  {
+   "en": "triplet repeat diseases",
+   "zh": "三核苷酸重复疾病",
+   "abbrev": [],
+   "source_line": 7397
+  },
+  {
+   "en": "amyotrophic lateral sclerosis (ALS), Lou Gehrig disease",
+   "zh": "肌萎缩侧索硬化",
+   "abbrev": [
+    "ALS"
+   ],
+   "source_line": 396
+  },
+  {
+   "en": "Alzheimer disease (AD)",
+   "zh": "阿尔茨海默病",
+   "abbrev": [
+    "AD"
+   ],
+   "source_line": 338
+  },
+  {
+   "en": "Alois Alzheimer",
+   "zh": "阿尔茨海默",
+   "abbrev": [],
+   "source_line": 328
+  },
+  {
+   "en": "cell death (ced)",
+   "zh": "细胞死亡",
+   "abbrev": [
+    "ced"
+   ],
+   "source_line": 1059
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  }
+ ]
+}

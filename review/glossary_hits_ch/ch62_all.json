@@ -1,0 +1,285 @@
+{
+ "unit_id": "ch62_all",
+ "entries": [
+  {
+   "en": "autism spectrum disorder (ASD)",
+   "zh": "孤独症谱系障碍",
+   "abbrev": [
+    "ASD"
+   ],
+   "source_line": 639
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "genome",
+   "zh": "基因组",
+   "abbrev": [],
+   "source_line": 2652
+  },
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "Rett syndrome",
+   "zh": "雷特综合症",
+   "abbrev": [],
+   "source_line": 6100
+  },
+  {
+   "en": "Williams syndrome",
+   "zh": "威廉综合症",
+   "abbrev": [],
+   "source_line": 7852
+  },
+  {
+   "en": "de novo mutation",
+   "zh": "新生突变",
+   "abbrev": [],
+   "source_line": 1688
+  },
+  {
+   "en": "copy number variation (CNV)",
+   "zh": "拷贝数变异",
+   "abbrev": [
+    "CNV"
+   ],
+   "source_line": 1452
+  },
+  {
+   "en": "Angelman Syndrome",
+   "zh": "天使综合症",
+   "abbrev": [],
+   "source_line": 447
+  },
+  {
+   "en": "Ribonucleic Acid",
+   "zh": "核糖核酸",
+   "abbrev": [],
+   "source_line": 6124
+  },
+  {
+   "en": "MECP2 duplication syndrome (MDS)",
+   "zh": "甲基-CpG结合蛋白重复综合症",
+   "abbrev": [
+    "MDS"
+   ],
+   "source_line": 4192
+  },
+  {
+   "en": "methyl-CpG-binding protein-2 (MECP2)",
+   "zh": "甲基-CpG结合蛋白",
+   "abbrev": [
+    "MECP2"
+   ],
+   "source_line": 4352
+  },
+  {
+   "en": "Intelligence Quotient (IQ)",
+   "zh": "智商",
+   "abbrev": [
+    "IQ"
+   ],
+   "source_line": 3433
+  },
+  {
+   "en": "alleles",
+   "zh": "等位基因",
+   "abbrev": [],
+   "source_line": 316
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "DeoxyriboNucleic Acid (DNA)",
+   "zh": "脱氧核糖核酸",
+   "abbrev": [
+    "DNA"
+   ],
+   "source_line": 1758
+  },
+  {
+   "en": "Neuroligins (NLs)",
+   "zh": "神经连接蛋白",
+   "abbrev": [
+    "NLs"
+   ],
+   "source_line": 4689
+  },
+  {
+   "en": "schizophrenia",
+   "zh": "精神分裂症",
+   "abbrev": [],
+   "source_line": 6448
+  },
+  {
+   "en": "genome-wide association studies (GWAS)",
+   "zh": "全基因组关联研究",
+   "abbrev": [
+    "GWAS"
+   ],
+   "source_line": 2655
+  },
+  {
+   "en": "Sally-Anne test",
+   "zh": "萨莉-安妮测试",
+   "abbrev": [],
+   "source_line": 6333
+  },
+  {
+   "en": "Purkinje cell (PC)",
+   "zh": "浦肯野细胞",
+   "abbrev": [
+    "PC"
+   ],
+   "source_line": 5874
+  },
+  {
+   "en": "mygdala",
+   "zh": "杏仁核",
+   "abbrev": [],
+   "source_line": 4583
+  },
+  {
+   "en": "Striatum (STR)",
+   "zh": "纹状体",
+   "abbrev": [
+    "STR"
+   ],
+   "source_line": 6836
+  },
+  {
+   "en": "brain derived neurotrophic factor (BDNF)",
+   "zh": "脑源性神经营养因子",
+   "abbrev": [
+    "BDNF"
+   ],
+   "source_line": 878
+  },
+  {
+   "en": "measles-mumps-rubella (MMR)",
+   "zh": "麻疹-腮腺炎-风疹",
+   "abbrev": [
+    "MMR"
+   ],
+   "source_line": 4180
+  },
+  {
+   "en": "savant syndrome",
+   "zh": "学者综合症",
+   "abbrev": [],
+   "source_line": 6366
+  },
+  {
+   "en": "In vitro",
+   "zh": "体外",
+   "abbrev": [],
+   "source_line": 3230
+  },
+  {
+   "en": "Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5)",
+   "zh": "《精神疾病诊断和统计手册（第五版）》",
+   "abbrev": [
+    "DSM-5"
+   ],
+   "source_line": 1800
+  },
+  {
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "zh": "功能性核磁共振成像",
+   "abbrev": [
+    "fMRI"
+   ],
+   "source_line": 2550
+  },
+  {
+   "en": "type 5 metabotropic glutamate receptor (mGluR5)",
+   "zh": "代谢5型谷氨酸受体",
+   "abbrev": [
+    "mGluR5"
+   ],
+   "source_line": 7467
+  },
+  {
+   "en": "neuroligin 4X (NLGN4X)",
+   "zh": "神经连接蛋白4X",
+   "abbrev": [
+    "NLGN4X"
+   ],
+   "source_line": 4686
+  },
+  {
+   "en": "Asperger syndrome",
+   "zh": "阿斯伯格综合症",
+   "abbrev": [],
+   "source_line": 618
+  },
+  {
+   "en": "indel",
+   "zh": "插入缺失突变",
+   "abbrev": [],
+   "source_line": 3245
+  },
+  {
+   "en": "lateral geniculate nucleus (LGN)",
+   "zh": "外侧膝状体核",
+   "abbrev": [
+    "LGN"
+   ],
+   "source_line": 3789
+  },
+  {
+   "en": "messenger Ribonucleic Acid (mRNA)",
+   "zh": "信使核糖核酸",
+   "abbrev": [
+    "mRNA"
+   ],
+   "source_line": 4334
+  },
+  {
+   "en": "mind bindness",
+   "zh": "心智失明",
+   "abbrev": [],
+   "source_line": 4421
+  },
+  {
+   "en": "orbital frontal cortex (OFC, OF11)",
+   "zh": "眶额皮层",
+   "abbrev": [
+    "OFC, OF11"
+   ],
+   "source_line": 5012
+  },
+  {
+   "en": "theory of mind",
+   "zh": "心智理论",
+   "abbrev": [],
+   "source_line": 7162
+  },
+  {
+   "en": "polymorphism",
+   "zh": "多态性",
+   "abbrev": [],
+   "source_line": 5591
+  },
+  {
+   "en": "convergence",
+   "zh": "汇聚",
+   "abbrev": [],
+   "source_line": 1455
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "unit_id": "ch16_all",
+ "entries": [
+  {
+   "en": "transmitter",
+   "zh": "递质",
+   "abbrev": [],
+   "source_line": 7363
+  },
+  {
+   "en": "choline (Ch)",
+   "zh": "胆碱",
+   "abbrev": [
+    "Ch"
+   ],
+   "source_line": 1229
+  },
+  {
+   "en": "noradrenaline",
+   "zh": "去甲肾上腺素",
+   "abbrev": [],
+   "source_line": 4820
+  },
+  {
+   "en": "norepinephrine (NE)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NE"
+   ],
+   "source_line": 4829
+  },
+  {
+   "en": "Normetanephrine (NM)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NM"
+   ],
+   "source_line": 4835
+  },
+  {
+   "en": "-aminobutyric acid (GABA)",
+   "zh": "-氨基丁酸",
+   "abbrev": [
+    "GABA"
+   ],
+   "source_line": 73
+  },
+  {
+   "en": "tyrosine (Tyr)",
+   "zh": "酪氨酸",
+   "abbrev": [
+    "Tyr"
+   ],
+   "source_line": 7470
+  },
+  {
+   "en": "adenosine triphosphate (ATP)",
+   "zh": "三磷酸腺苷",
+   "abbrev": [
+    "ATP"
+   ],
+   "source_line": 203
+  },
+  {
+   "en": "vesicular monoamine transporter (VMAT2)",
+   "zh": "囊泡单胺转运蛋白",
+   "abbrev": [
+    "VMAT2"
+   ],
+   "source_line": 7677
+  },
+  {
+   "en": "plasma membrane",
+   "zh": "细胞质膜",
+   "abbrev": [],
+   "source_line": 5488
+  },
+  {
+   "en": "Ribonucleic Acid",
+   "zh": "核糖核酸",
+   "abbrev": [],
+   "source_line": 6124
+  },
+  {
+   "en": "synaptic cleft",
+   "zh": "突触间隙",
+   "abbrev": [],
+   "source_line": 7005
+  },
+  {
+   "en": "Glycine (Gly)",
+   "zh": "甘氨酸",
+   "abbrev": [
+    "Gly"
+   ],
+   "source_line": 2780
+  },
+  {
+   "en": "glutamine (Gln)",
+   "zh": "谷氨酰胺",
+   "abbrev": [
+    "Gln"
+   ],
+   "source_line": 2771
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "glutamate decarboxylase (GAD)",
+   "zh": "谷氨酸脱羧酶",
+   "abbrev": [
+    "GAD"
+   ],
+   "source_line": 2756
+  },
+  {
+   "en": "cyclic adenosine monophosphate (cAMP)",
+   "zh": "环磷酸腺苷",
+   "abbrev": [
+    "cAMP"
+   ],
+   "source_line": 1568
+  },
+  {
+   "en": "glial cell (G)",
+   "zh": "胶质细胞",
+   "abbrev": [
+    "G"
+   ],
+   "source_line": 2720
+  },
+  {
+   "en": "tryptophan (Trp)",
+   "zh": "色氨酸",
+   "abbrev": [
+    "Trp"
+   ],
+   "source_line": 7430
+  },
+  {
+   "en": "Fluorescent false neurotransmitter (FFN)",
+   "zh": "荧光假神经递质",
+   "abbrev": [
+    "FFN"
+   ],
+   "source_line": 2412
+  },
+  {
+   "en": "messenger Ribonucleic Acid (mRNA)",
+   "zh": "信使核糖核酸",
+   "abbrev": [
+    "mRNA"
+   ],
+   "source_line": 4334
+  },
+  {
+   "en": "Dynorphin",
+   "zh": "强啡肽",
+   "abbrev": [],
+   "source_line": 1960
+  },
+  {
+   "en": "vesicular glutamate transporter (V-GluT, VGlut)",
+   "zh": "囊泡谷氨酸转运蛋白",
+   "abbrev": [
+    "V-GluT, VGlut"
+   ],
+   "source_line": 7671
+  },
+  {
+   "en": "l-dihydroxyphenylalanine (l-DOPA)",
+   "zh": "l-多巴",
+   "abbrev": [
+    "l-DOPA"
+   ],
+   "source_line": 4035
+  },
+  {
+   "en": "neurotransmitter sodium symporter (NSS)",
+   "zh": "神经递质钠转运体",
+   "abbrev": [
+    "NSS"
+   ],
+   "source_line": 4692
+  },
+  {
+   "en": "acetylcholinesterase (AChE)",
+   "zh": "乙酰胆碱酯酶",
+   "abbrev": [
+    "AChE"
+   ],
+   "source_line": 147
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "green fluorescent protein (GFP)",
+   "zh": "绿色荧光蛋白",
+   "abbrev": [
+    "GFP"
+   ],
+   "source_line": 2840
+  },
+  {
+   "en": "proopiomelanocortin (POMC)",
+   "zh": "前阿黑皮素",
+   "abbrev": [
+    "POMC"
+   ],
+   "source_line": 5763
+  },
+  {
+   "en": "pro-opiomelanocortin (POMC)",
+   "zh": "前阿黑皮素",
+   "abbrev": [
+    "POMC"
+   ],
+   "source_line": 5843
+  },
+  {
+   "en": "Endorphin",
+   "zh": "内啡肽",
+   "abbrev": [],
+   "source_line": 2127
+  },
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "cAMP response element (CRE)",
+   "zh": "环磷酸腺苷应答元件",
+   "abbrev": [
+    "CRE"
+   ],
+   "source_line": 970
+  },
+  {
+   "en": "-melanocyte-stimulating hormone (-MSH)",
+   "zh": "-黑素细胞刺激素",
+   "abbrev": [
+    "-MSH"
+   ],
+   "source_line": 70
+  },
+  {
+   "en": "dopamine transporter (DAT)",
+   "zh": "多巴胺转运蛋白",
+   "abbrev": [
+    "DAT"
+   ],
+   "source_line": 1854
+  },
+  {
+   "en": "neural apparatus",
+   "zh": "神经组织",
+   "abbrev": [],
+   "source_line": 4665
+  },
+  {
+   "en": "-endorphin (-END)",
+   "zh": "-内啡肽",
+   "abbrev": [
+    "-END"
+   ],
+   "source_line": 7940
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "opposite direction (OD)",
+   "zh": "反向",
+   "abbrev": [
+    "OD"
+   ],
+   "source_line": 4994
+  },
+  {
+   "en": "pteridine (Pt)",
+   "zh": "蝶啶",
+   "abbrev": [
+    "Pt"
+   ],
+   "source_line": 5853
+  }
+ ]
+}

@@ -1,6 +1,7 @@
 """Print review progress per part and list units still missing results."""
 from __future__ import annotations
 
+import argparse
 import json
 from pathlib import Path
 
@@ -9,12 +10,17 @@ OUT = ROOT / "review"
 
 
 def main() -> None:
-    manifest = json.loads((OUT / "manifest.json").read_text(encoding="utf-8"))
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--chapter", action="store_true", help="report on the chapter-level manifest")
+    args = ap.parse_args()
+    mpath = OUT / ("manifest_chapter.json" if args.chapter else "manifest.json")
+    uroot = OUT / ("units_ch" if args.chapter else "units")
+    manifest = json.loads(mpath.read_text(encoding="utf-8"))
     parts: dict[str, dict] = {}
     for u in manifest:
         p = parts.setdefault(u["part_id"], {"units": 0, "done": 0, "missing": []})
         p["units"] += 1
-        d = OUT / "units" / u["part_id"] / u["chapter"]
+        d = uroot / u["part_id"] / u["chapter"]
         ok = (d / f"{u['unit_id']}__grammar.json").exists() and (d / f"{u['unit_id']}__terms.json").exists()
         if ok:
             p["done"] += 1

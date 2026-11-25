@@ -1,0 +1,291 @@
+{
+ "unit_id": "ch13_all",
+ "entries": [
+  {
+   "en": "N-Methyl-D-Aspartate (NMDA)",
+   "zh": "N-甲基-D-天冬氨酸 (NMDA)",
+   "abbrev": [
+    "NMDA"
+   ],
+   "source_line": 4886
+  },
+  {
+   "en": "potential postsynaptic",
+   "zh": "突触后电位",
+   "abbrev": [],
+   "source_line": 5656
+  },
+  {
+   "en": "action potential (AP)",
+   "zh": "动作电位",
+   "abbrev": [
+    "AP"
+   ],
+   "source_line": 163
+  },
+  {
+   "en": "Excitatory PostSynaptic Potential (EPSP)",
+   "zh": "兴奋性突触后电位",
+   "abbrev": [
+    "EPSP"
+   ],
+   "source_line": 2234
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "gamma motor neuron",
+   "zh": "运动神经元",
+   "abbrev": [],
+   "source_line": 2586
+  },
+  {
+   "en": "motor neurons (MN)",
+   "zh": "运动神经元",
+   "abbrev": [
+    "MN"
+   ],
+   "source_line": 4496
+  },
+  {
+   "en": "-aminobutyric acid (GABA)",
+   "zh": "-氨基丁酸",
+   "abbrev": [
+    "GABA"
+   ],
+   "source_line": 73
+  },
+  {
+   "en": "inhibitory postsynaptic potential (IPSP)",
+   "zh": "抑制性突触后电位",
+   "abbrev": [
+    "IPSP"
+   ],
+   "source_line": 3290
+  },
+  {
+   "en": "Glycine (Gly)",
+   "zh": "甘氨酸",
+   "abbrev": [
+    "Gly"
+   ],
+   "source_line": 2780
+  },
+  {
+   "en": "transmitter",
+   "zh": "递质",
+   "abbrev": [],
+   "source_line": 7363
+  },
+  {
+   "en": "postsynaptic density (PSD)",
+   "zh": "突触后致密物",
+   "abbrev": [
+    "PSD"
+   ],
+   "source_line": 5620
+  },
+  {
+   "en": "Trigger zone",
+   "zh": "触发区",
+   "abbrev": [],
+   "source_line": 7394
+  },
+  {
+   "en": "long-term potentiation (LTP)",
+   "zh": "长时程增强",
+   "abbrev": [
+    "LTP"
+   ],
+   "source_line": 3993
+  },
+  {
+   "en": "choline (Ch)",
+   "zh": "胆碱",
+   "abbrev": [
+    "Ch"
+   ],
+   "source_line": 1229
+  },
+  {
+   "en": "amino terminus (H_2N)",
+   "zh": "氨基末端",
+   "abbrev": [
+    "H_2N"
+   ],
+   "source_line": 359
+  },
+  {
+   "en": "central neuron",
+   "zh": "中枢神经元",
+   "abbrev": [],
+   "source_line": 1089
+  },
+  {
+   "en": "initial segment",
+   "zh": "起始段",
+   "abbrev": [],
+   "source_line": 3293
+  },
+  {
+   "en": "extensor",
+   "zh": "伸肌",
+   "abbrev": [],
+   "source_line": 2258
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "excitatory postsynaptic currents (EPSCs)",
+   "zh": "兴奋性突触后电流",
+   "abbrev": [
+    "EPSCs"
+   ],
+   "source_line": 2231
+  },
+  {
+   "en": "Presynaptic terminal",
+   "zh": "突触前末梢",
+   "abbrev": [],
+   "source_line": 5698
+  },
+  {
+   "en": "Kainate",
+   "zh": "红藻氨酸",
+   "abbrev": [],
+   "source_line": 3660
+  },
+  {
+   "en": "opposite direction (OD)",
+   "zh": "反向",
+   "abbrev": [
+    "OD"
+   ],
+   "source_line": 4994
+  },
+  {
+   "en": "GABAergic",
+   "zh": "-氨基丁酸能",
+   "abbrev": [],
+   "source_line": 2592
+  },
+  {
+   "en": "intensity (I)",
+   "zh": "强度",
+   "abbrev": [
+    "I"
+   ],
+   "source_line": 3333
+  },
+  {
+   "en": "inhibitory interneuron",
+   "zh": "抑制性中间神经元",
+   "abbrev": [],
+   "source_line": 3287
+  },
+  {
+   "en": "adenosine triphosphate (ATP)",
+   "zh": "三磷酸腺苷",
+   "abbrev": [
+    "ATP"
+   ],
+   "source_line": 203
+  },
+  {
+   "en": "benzodiazepines",
+   "zh": "苯二氮卓类",
+   "abbrev": [],
+   "source_line": 799
+  },
+  {
+   "en": "tetanus",
+   "zh": "强直刺激",
+   "abbrev": [],
+   "source_line": 7120
+  },
+  {
+   "en": "Arginine (Arg)",
+   "zh": "精氨酸",
+   "abbrev": [
+    "Arg"
+   ],
+   "source_line": 582
+  },
+  {
+   "en": "cornu Ammonis (CA)",
+   "zh": "阿蒙角",
+   "abbrev": [
+    "CA"
+   ],
+   "source_line": 1461
+  },
+  {
+   "en": "metabotropic glutamate receptor (mGluR)",
+   "zh": "代谢型谷氨酸受体",
+   "abbrev": [
+    "mGluR"
+   ],
+   "source_line": 4343
+  },
+  {
+   "en": "schizophrenia",
+   "zh": "精神分裂症",
+   "abbrev": [],
+   "source_line": 6448
+  },
+  {
+   "en": "carboxy terminus (COOH)",
+   "zh": "羧基末端",
+   "abbrev": [
+    "COOH"
+   ],
+   "source_line": 1000
+  },
+  {
+   "en": "quadriceps (QUAD)",
+   "zh": "股四头肌",
+   "abbrev": [
+    "QUAD"
+   ],
+   "source_line": 5907
+  },
+  {
+   "en": "pyramidal neurons",
+   "zh": "锥体神经元",
+   "abbrev": [],
+   "source_line": 5898
+  },
+  {
+   "en": "basket cell",
+   "zh": "篮状细胞",
+   "abbrev": [],
+   "source_line": 751
+  },
+  {
+   "en": "chandelier cell",
+   "zh": "吊灯细胞",
+   "abbrev": [],
+   "source_line": 1160
+  },
+  {
+   "en": "glutamine (Gln)",
+   "zh": "谷氨酰胺",
+   "abbrev": [
+    "Gln"
+   ],
+   "source_line": 2771
+  }
+ ]
+}

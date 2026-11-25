@@ -1,0 +1,299 @@
+{
+ "unit_id": "ch61_all",
+ "entries": [
+  {
+   "en": "major depression",
+   "zh": "重性抑郁",
+   "abbrev": [],
+   "source_line": 4077
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "noradrenaline",
+   "zh": "去甲肾上腺素",
+   "abbrev": [],
+   "source_line": 4820
+  },
+  {
+   "en": "norepinephrine (NE)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NE"
+   ],
+   "source_line": 4829
+  },
+  {
+   "en": "Normetanephrine (NM)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NM"
+   ],
+   "source_line": 4835
+  },
+  {
+   "en": "major depressive disorder",
+   "zh": "重性抑郁障碍",
+   "abbrev": [],
+   "source_line": 4080
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "monoamine oxidase (MAO)",
+   "zh": "单胺氧化酶",
+   "abbrev": [
+    "MAO"
+   ],
+   "source_line": 4463
+  },
+  {
+   "en": "posttraumatic stress disorder (PTSD)",
+   "zh": "创伤后应激障碍",
+   "abbrev": [
+    "PTSD"
+   ],
+   "source_line": 5650
+  },
+  {
+   "en": "mygdala",
+   "zh": "杏仁核",
+   "abbrev": [],
+   "source_line": 4583
+  },
+  {
+   "en": "transmitter",
+   "zh": "递质",
+   "abbrev": [],
+   "source_line": 7363
+  },
+  {
+   "en": "prefrontal cortex (F46)",
+   "zh": "前额叶皮层",
+   "abbrev": [
+    "F46"
+   ],
+   "source_line": 5670
+  },
+  {
+   "en": "hypothalamus (HT)",
+   "zh": "下丘脑",
+   "abbrev": [
+    "HT"
+   ],
+   "source_line": 3194
+  },
+  {
+   "en": "inferior colliculus (IC)",
+   "zh": "下丘",
+   "abbrev": [
+    "IC"
+   ],
+   "source_line": 3257
+  },
+  {
+   "en": "anterior cingulate cortex (ACC)",
+   "zh": "前扣带皮层",
+   "abbrev": [
+    "ACC"
+   ],
+   "source_line": 482
+  },
+  {
+   "en": "corticotropin-releasing hormone (CRH)",
+   "zh": "促肾上腺皮质激素释放激素",
+   "abbrev": [
+    "CRH"
+   ],
+   "source_line": 1504
+  },
+  {
+   "en": "noradrenergic (NA)",
+   "zh": "去甲肾上腺素能",
+   "abbrev": [
+    "NA"
+   ],
+   "source_line": 4823
+  },
+  {
+   "en": "hypothalamic–pituitary–adrenal (HPA)",
+   "zh": "下丘脑-垂体-肾上腺",
+   "abbrev": [
+    "HPA"
+   ],
+   "source_line": 3191
+  },
+  {
+   "en": "sympathetic nervous system (SNS)",
+   "zh": "交感神经系统",
+   "abbrev": [
+    "SNS"
+   ],
+   "source_line": 6996
+  },
+  {
+   "en": "brain stem (BS)",
+   "zh": "脑干",
+   "abbrev": [
+    "BS"
+   ],
+   "source_line": 884
+  },
+  {
+   "en": "positron emission tomography (PET)",
+   "zh": "正电子发射断层成像",
+   "abbrev": [
+    "PET"
+   ],
+   "source_line": 5603
+  },
+  {
+   "en": "tryptophan (Trp)",
+   "zh": "色氨酸",
+   "abbrev": [
+    "Trp"
+   ],
+   "source_line": 7430
+  },
+  {
+   "en": "forebrain",
+   "zh": "前脑",
+   "abbrev": [],
+   "source_line": 2440
+  },
+  {
+   "en": "polygenic risk scores (PRS)",
+   "zh": "多基因风险评分",
+   "abbrev": [
+    "PRS"
+   ],
+   "source_line": 5579
+  },
+  {
+   "en": "electroconvulsive therapy (ECT)",
+   "zh": "电痉挛疗法",
+   "abbrev": [
+    "ECT"
+   ],
+   "source_line": 2048
+  },
+  {
+   "en": "Parkinson disease (PD)",
+   "zh": "帕金森病",
+   "abbrev": [
+    "PD"
+   ],
+   "source_line": 5192
+  },
+  {
+   "en": "genome",
+   "zh": "基因组",
+   "abbrev": [],
+   "source_line": 2652
+  },
+  {
+   "en": "raphe nuclei",
+   "zh": "中缝核",
+   "abbrev": [],
+   "source_line": 5935
+  },
+  {
+   "en": "locus ceruleus (LC)",
+   "zh": "蓝斑",
+   "abbrev": [
+    "LC"
+   ],
+   "source_line": 3965
+  },
+  {
+   "en": "Brodmann area (Cg25)",
+   "zh": "布罗德曼 25 区",
+   "abbrev": [
+    "Cg25"
+   ],
+   "source_line": 899
+  },
+  {
+   "en": "5-hydroxytryptophan (5-hydroxytryptamine, 5-HT)",
+   "zh": "5-羟色氨",
+   "abbrev": [],
+   "source_line": 48
+  },
+  {
+   "en": "deep brain stimulation (DBS)",
+   "zh": "深部脑刺激",
+   "abbrev": [
+    "DBS"
+   ],
+   "source_line": 1704
+  },
+  {
+   "en": "alleles",
+   "zh": "等位基因",
+   "abbrev": [],
+   "source_line": 316
+  },
+  {
+   "en": "Nucleus accumbens (NAcc)",
+   "zh": "伏隔核",
+   "abbrev": [
+    "NAcc"
+   ],
+   "source_line": 4847
+  },
+  {
+   "en": "intensity (I)",
+   "zh": "强度",
+   "abbrev": [
+    "I"
+   ],
+   "source_line": 3333
+  },
+  {
+   "en": "norepinephrine transporter (NET)",
+   "zh": "去甲肾上腺素转运蛋白",
+   "abbrev": [
+    "NET"
+   ],
+   "source_line": 4832
+  },
+  {
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "zh": "功能性核磁共振成像",
+   "abbrev": [
+    "fMRI"
+   ],
+   "source_line": 2550
+  },
+  {
+   "en": "DeoxyriboNucleic Acid (DNA)",
+   "zh": "脱氧核糖核酸",
+   "abbrev": [
+    "DNA"
+   ],
+   "source_line": 1758
+  },
+  {
+   "en": "mental disorder",
+   "zh": "精神障碍",
+   "abbrev": [],
+   "source_line": 4310
+  }
+ ]
+}

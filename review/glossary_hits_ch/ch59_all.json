@@ -1,0 +1,277 @@
+{
+ "unit_id": "ch59_all",
+ "entries": [
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "hysteria",
+   "zh": "癔症",
+   "abbrev": [],
+   "source_line": 3197
+  },
+  {
+   "en": "fusiform gyrus (FG)",
+   "zh": "梭状回",
+   "abbrev": [
+    "FG"
+   ],
+   "source_line": 2556
+  },
+  {
+   "en": "parietal areas (PE)",
+   "zh": "顶叶",
+   "abbrev": [
+    "PE"
+   ],
+   "source_line": 5174
+  },
+  {
+   "en": "unilateral neglect",
+   "zh": "单侧忽视",
+   "abbrev": [],
+   "source_line": 7504
+  },
+  {
+   "en": "inferotemporal cortex",
+   "zh": "下颞皮层",
+   "abbrev": [],
+   "source_line": 3278
+  },
+  {
+   "en": "fusiform face area (FFA)",
+   "zh": "梭状回面孔区",
+   "abbrev": [
+    "FFA"
+   ],
+   "source_line": 2553
+  },
+  {
+   "en": "schizophrenia",
+   "zh": "精神分裂症",
+   "abbrev": [],
+   "source_line": 6448
+  },
+  {
+   "en": "mental disorder",
+   "zh": "精神障碍",
+   "abbrev": [],
+   "source_line": 4310
+  },
+  {
+   "en": "change blindness",
+   "zh": "变化盲",
+   "abbrev": [],
+   "source_line": 1163
+  },
+  {
+   "en": "Necker cube",
+   "zh": "内克尔立方体",
+   "abbrev": [],
+   "source_line": 4638
+  },
+  {
+   "en": "form agnosia",
+   "zh": "形状失认症",
+   "abbrev": [],
+   "source_line": 2443
+  },
+  {
+   "en": "Transcranial magnetic stimulation (TMS)",
+   "zh": "经颅磁刺激",
+   "abbrev": [
+    "TMS"
+   ],
+   "source_line": 7304
+  },
+  {
+   "en": "conditioned stimulus (CS)",
+   "zh": "条件刺激",
+   "abbrev": [
+    "CS"
+   ],
+   "source_line": 1385
+  },
+  {
+   "en": "episodic memory",
+   "zh": "情景记忆",
+   "abbrev": [],
+   "source_line": 2177
+  },
+  {
+   "en": "medial temporal (MT)",
+   "zh": "内侧颞叶",
+   "abbrev": [
+    "MT"
+   ],
+   "source_line": 4262
+  },
+  {
+   "en": "motor system",
+   "zh": "运动系统",
+   "abbrev": [],
+   "source_line": 4508
+  },
+  {
+   "en": "parahippocampal cortex (PHC)",
+   "zh": "海马旁回",
+   "abbrev": [
+    "PHC"
+   ],
+   "source_line": 5122
+  },
+  {
+   "en": "parahippocampal place area (PPA)",
+   "zh": "海马旁回",
+   "abbrev": [
+    "PPA"
+   ],
+   "source_line": 5125
+  },
+  {
+   "en": "parahippocampal gyrus (Ph)",
+   "zh": "海马旁回",
+   "abbrev": [
+    "Ph"
+   ],
+   "source_line": 5128
+  },
+  {
+   "en": "electroencephalogram (EEG)",
+   "zh": "脑电图",
+   "abbrev": [
+    "EEG"
+   ],
+   "source_line": 2054
+  },
+  {
+   "en": "intensity (I)",
+   "zh": "强度",
+   "abbrev": [
+    "I"
+   ],
+   "source_line": 3333
+  },
+  {
+   "en": "autonomic nervous system",
+   "zh": "自主神经系统",
+   "abbrev": [],
+   "source_line": 648
+  },
+  {
+   "en": "V1",
+   "zh": "初级视觉皮层",
+   "abbrev": [],
+   "source_line": 7528
+  },
+  {
+   "en": "V2",
+   "zh": "二级视觉皮层",
+   "abbrev": [],
+   "source_line": 7531
+  },
+  {
+   "en": "Capgras Sydrome",
+   "zh": "替身综合症",
+   "abbrev": [],
+   "source_line": 991
+  },
+  {
+   "en": "dystonia",
+   "zh": "肌张力障碍",
+   "abbrev": [],
+   "source_line": 1972
+  },
+  {
+   "en": "hysterical amnesia",
+   "zh": "癔症性遗忘",
+   "abbrev": [],
+   "source_line": 3200
+  },
+  {
+   "en": "neural correlate",
+   "zh": "神经相关物",
+   "abbrev": [],
+   "source_line": 4668
+  },
+  {
+   "en": "prefrontal cortex (F46)",
+   "zh": "前额叶皮层",
+   "abbrev": [
+    "F46"
+   ],
+   "source_line": 5670
+  },
+  {
+   "en": "unconditioned stimulus (US)",
+   "zh": "非条件刺激",
+   "abbrev": [
+    "US"
+   ],
+   "source_line": 7498
+  },
+  {
+   "en": "proprioception",
+   "zh": "本体感觉",
+   "abbrev": [],
+   "source_line": 5769
+  },
+  {
+   "en": "reaction time",
+   "zh": "响应时间",
+   "abbrev": [],
+   "source_line": 5976
+  },
+  {
+   "en": "stimulus-response (S-R)",
+   "zh": "刺激响应",
+   "abbrev": [
+    "S-R"
+   ],
+   "source_line": 6815
+  },
+  {
+   "en": "voluntary movement",
+   "zh": "自主运动",
+   "abbrev": [],
+   "source_line": 7757
+  },
+  {
+   "en": "B. F. Skinner",
+   "zh": "斯金纳",
+   "abbrev": [],
+   "source_line": 942
+  },
+  {
+   "en": "Fechner",
+   "zh": "费希纳",
+   "abbrev": [],
+   "source_line": 2342
+  },
+  {
+   "en": "lateral intraparietal area (LIP)",
+   "zh": "侧顶叶",
+   "abbrev": [
+    "LIP"
+   ],
+   "source_line": 3801
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "unit_id": "ch10_all",
+ "entries": [
+  {
+   "en": "action potential (AP)",
+   "zh": "动作电位",
+   "abbrev": [
+    "AP"
+   ],
+   "source_line": 163
+  },
+  {
+   "en": "Voltage-clamp",
+   "zh": "电压钳",
+   "abbrev": [],
+   "source_line": 7743
+  },
+  {
+   "en": "cortical; cortex",
+   "zh": "皮层",
+   "abbrev": [],
+   "source_line": 1483
+  },
+  {
+   "en": "stimulus (S)",
+   "zh": "刺激",
+   "abbrev": [
+    "S"
+   ],
+   "source_line": 6812
+  },
+  {
+   "en": "toxins",
+   "zh": "毒素",
+   "abbrev": [],
+   "source_line": 7286
+  },
+  {
+   "en": "hyperpolarization-activated cyclic nucleotide-gated channel (HCN)",
+   "zh": "超极化激活环核苷酸门控阳离子通道",
+   "abbrev": [
+    "HCN"
+   ],
+   "source_line": 3169
+  },
+  {
+   "en": "all-or-none",
+   "zh": "全有或全无",
+   "abbrev": [],
+   "source_line": 319
+  },
+  {
+   "en": "pyramidal neurons",
+   "zh": "锥体神经元",
+   "abbrev": [],
+   "source_line": 5898
+  },
+  {
+   "en": "leakage current",
+   "zh": "泄漏电流",
+   "abbrev": [],
+   "source_line": 3870
+  },
+  {
+   "en": "tetrodotoxin (TTX)",
+   "zh": "河豚毒素",
+   "abbrev": [
+    "TTX"
+   ],
+   "source_line": 7137
+  },
+  {
+   "en": "act",
+   "zh": "行为",
+   "abbrev": [],
+   "source_line": 156
+  },
+  {
+   "en": "transmitter",
+   "zh": "递质",
+   "abbrev": [],
+   "source_line": 7363
+  },
+  {
+   "en": "GABAergic",
+   "zh": "-氨基丁酸能",
+   "abbrev": [],
+   "source_line": 2592
+  },
+  {
+   "en": "-aminobutyric acid (GABA)",
+   "zh": "-氨基丁酸",
+   "abbrev": [
+    "GABA"
+   ],
+   "source_line": 73
+  },
+  {
+   "en": "initial segment",
+   "zh": "起始段",
+   "abbrev": [],
+   "source_line": 3293
+  },
+  {
+   "en": "messenger Ribonucleic Acid (mRNA)",
+   "zh": "信使核糖核酸",
+   "abbrev": [
+    "mRNA"
+   ],
+   "source_line": 4334
+  },
+  {
+   "en": "patchclamp amplifier",
+   "zh": "膜片钳放大器",
+   "abbrev": [],
+   "source_line": 5210
+  },
+  {
+   "en": "central neuron",
+   "zh": "中枢神经元",
+   "abbrev": [],
+   "source_line": 1089
+  },
+  {
+   "en": "low voltage activated (LVA)",
+   "zh": "低电压激活",
+   "abbrev": [
+    "LVA"
+   ],
+   "source_line": 4005
+  },
+  {
+   "en": "Ribonucleic Acid",
+   "zh": "核糖核酸",
+   "abbrev": [],
+   "source_line": 6124
+  },
+  {
+   "en": "firing rate",
+   "zh": "激活率",
+   "abbrev": [],
+   "source_line": 2384
+  },
+  {
+   "en": "choline (Ch)",
+   "zh": "胆碱",
+   "abbrev": [
+    "Ch"
+   ],
+   "source_line": 1229
+  },
+  {
+   "en": "dorsal root ganglion (DRG)",
+   "zh": "背根神经节",
+   "abbrev": [
+    "DRG"
+   ],
+   "source_line": 1885
+  },
+  {
+   "en": "pacemaker potential",
+   "zh": "起搏电位",
+   "abbrev": [],
+   "source_line": 5094
+  },
+  {
+   "en": "Arginine (Arg)",
+   "zh": "精氨酸",
+   "abbrev": [
+    "Arg"
+   ],
+   "source_line": 582
+  },
+  {
+   "en": "hypothalamus (HT)",
+   "zh": "下丘脑",
+   "abbrev": [
+    "HT"
+   ],
+   "source_line": 3194
+  },
+  {
+   "en": "optic chiasm (OC)",
+   "zh": "视交叉",
+   "abbrev": [
+    "OC"
+   ],
+   "source_line": 4997
+  },
+  {
+   "en": "tetraethylammonium (TEA)",
+   "zh": "四乙胺",
+   "abbrev": [
+    "TEA"
+   ],
+   "source_line": 7081
+  },
+  {
+   "en": "Trigger zone",
+   "zh": "触发区",
+   "abbrev": [],
+   "source_line": 7394
+  },
+  {
+   "en": "inferior colliculus (IC)",
+   "zh": "下丘",
+   "abbrev": [
+    "IC"
+   ],
+   "source_line": 3257
+  },
+  {
+   "en": "splicing",
+   "zh": "剪接",
+   "abbrev": [],
+   "source_line": 6725
+  },
+  {
+   "en": "Dravet syndrome",
+   "zh": "婴儿严重肌阵挛性癫痫",
+   "abbrev": [],
+   "source_line": 1932
+  },
+  {
+   "en": "high-threshold or high-voltage activated (HVA)",
+   "zh": "高阈值或高压激活",
+   "abbrev": [
+    "HVA"
+   ],
+   "source_line": 3067
+  },
+  {
+   "en": "Neuropathic pain",
+   "zh": "神经病理性疼痛",
+   "abbrev": [],
+   "source_line": 4751
+  },
+  {
+   "en": "central nervous system (CNS)",
+   "zh": "中枢神经系统",
+   "abbrev": [
+    "CNS"
+   ],
+   "source_line": 1086
+  },
+  {
+   "en": "noradrenaline",
+   "zh": "去甲肾上腺素",
+   "abbrev": [],
+   "source_line": 4820
+  },
+  {
+   "en": "norepinephrine (NE)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NE"
+   ],
+   "source_line": 4829
+  },
+  {
+   "en": "Normetanephrine (NM)",
+   "zh": "去甲肾上腺素",
+   "abbrev": [
+    "NM"
+   ],
+   "source_line": 4835
+  },
+  {
+   "en": "peripheral nervous system",
+   "zh": "周围神经系统",
+   "abbrev": [],
+   "source_line": 5338
+  },
+  {
+   "en": "channelopathies",
+   "zh": "离子通道病",
+   "abbrev": [],
+   "source_line": 1166
+  }
+ ]
+}
