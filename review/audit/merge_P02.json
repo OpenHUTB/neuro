@@ -1,14 +1,14 @@
 {
- "timestamp": "2026-11-25T12:06:21",
+ "timestamp": "2026-11-25T14:18:53",
  "part": "P02",
  "dry_run": false,
- "batch": "p02a",
+ "batch": "land-1418",
  "stats": {
-  "patches_proposed": 964,
-  "units_applied": 59,
-  "patches_applied": 524,
-  "conflicts": 50,
-  "bad_json": 1
+  "skipped_already_applied": 60,
+  "patches_proposed": 8,
+  "conflicts": 1,
+  "units_applied": 1,
+  "patches_applied": 5
  },
- "inventory_items": 883
+ "inventory_items": 13
 }

@@ -28,5 +28,23 @@
     "basis": "本段第 369、371、388 行均用“单个（通道）”；英文 individual"
    }
   ]
+ },
+ {
+  "unit_id": "ch10_s004",
+  "line_start": 557,
+  "candidates": [
+   {
+    "original": "鱿鱼轴突异常简单",
+    "replacement": "乌贼轴突异常简单",
+    "agent": "grammar",
+    "basis": "上下文第 555、564 行“乌贼轴突”"
+   },
+   {
+    "original": "鱿鱼轴突",
+    "replacement": "乌贼轴突",
+    "agent": "terms",
+    "basis": "内部一致性（555/564行）+ 通行译名 squid=乌贼，squid giant axon=乌贼巨轴突；PDF 摘要 'the giant axon of the squid'"
+   }
+  ]
  }
 ]

@@ -21,11 +21,35 @@ CATEGORIES = {"错别字", "成分残缺", "搭配不当", "语序不当", "句�
 SEVERITIES = {"critical", "major", "minor"}
 
 
+def repair_invalid_escapes(text: str) -> str:
+    """Double backslashes that start an invalid JSON escape (e.g. \\ce{}, \\gamma).
+
+    Walks the decoder's own error positions instead of regex-scanning, because a
+    naive scan would also break legitimate ``\\\\`` pairs.
+    """
+    for _ in range(300):
+        try:
+            json.loads(text)
+            return text
+        except json.JSONDecodeError as exc:
+            pos = exc.pos
+            if text[pos:pos + 1] != "\\":
+                raise
+            text = text[:pos] + "\\" + text[pos:]
+    return text
+
+
 def load_json(path: Path):
     text = path.read_text(encoding="utf-8").strip()
     if text.startswith("```"):
         text = text.split("\n", 1)[1].rsplit("```", 1)[0].strip()
-    return json.loads(text)
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        fixed = repair_invalid_escapes(text)
+        data = json.loads(fixed)
+        path.write_text(fixed, encoding="utf-8")
+        return data
 
 
 def read_lines(path: Path) -> list[str]:
@@ -88,10 +112,16 @@ def main() -> None:
     ap.add_argument("--allow-partial", action="store_true")
     ap.add_argument("--batch", default="", help="free-form batch tag for logs")
     ap.add_argument("--force", action="store_true", help="reprocess already-applied units")
+    ap.add_argument("--manifest", default=None, help="manifest path (default review/manifest.json)")
+    ap.add_argument("--units-root", default=None, help="unit JSON root (default review/units)")
     args = ap.parse_args()
 
-    manifest = load_json(OUT / "manifest.json")
+    manifest_path = Path(args.manifest) if args.manifest else OUT / "manifest.json"
+    units_root = Path(args.units_root) if args.units_root else OUT / "units"
+    manifest = load_json(manifest_path)
     units = [u for u in manifest if not args.part or u["part_id"] == args.part]
+    processed_uids = {u["unit_id"] for u in units}
+    evaluated_uids: set[str] = set()
     quarantined: list[dict] = []
     conflicts: list[dict] = []
     rejected: list[dict] = []
@@ -112,7 +142,7 @@ def main() -> None:
             continue
         results = []
         for agent in ("grammar", "terms"):
-            p = OUT / "units" / unit["part_id"] / unit["chapter"] / f"{uid}__{agent}.json"
+            p = units_root / unit["part_id"] / unit["chapter"] / f"{uid}__{agent}.json"
             if not p.exists():
                 stats["missing_result"] += 1
                 continue
@@ -131,6 +161,7 @@ def main() -> None:
                 inventory.append({"unit_id": uid, **item})
         if not results or (len(results) < 2 and not args.allow_partial):
             continue
+        evaluated_uids.add(uid)
 
         rel = ("chap0/preface.tex" if unit["chapter"] == "chap0"
                else unit["chapter"] + "/" + unit["chapter"] + ".tex")
@@ -258,10 +289,32 @@ def main() -> None:
     (OUT / "audit").mkdir(parents=True, exist_ok=True)
     applied_units_path.write_text(json.dumps(sorted(applied_units), ensure_ascii=False, indent=0),
                                   encoding="utf-8")
-    (OUT / "global" / "inventory.jsonl").write_text(
-        "\n".join(json.dumps(x, ensure_ascii=False) for x in inventory), encoding="utf-8")
-    (OUT / "global" / "conflicts.json").write_text(
-        json.dumps(conflicts, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    # inventory + conflicts are cumulative: drop rows of units (re)evaluated in
+    # this run, keep every other unit's rows intact, then append the new ones.
+    inv_path = OUT / "global" / "inventory.jsonl"
+    old_inv: list[dict] = []
+    if inv_path.exists():
+        for line in inv_path.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if line:
+                try:
+                    old_inv.append(json.loads(line))
+                except Exception:
+                    pass
+    merged_inv = [x for x in old_inv if x.get("unit_id") not in evaluated_uids] + inventory
+    inv_path.write_text("\n".join(json.dumps(x, ensure_ascii=False) for x in merged_inv),
+                        encoding="utf-8")
+
+    conf_path = OUT / "global" / "conflicts.json"
+    old_conf: list[dict] = []
+    if conf_path.exists():
+        try:
+            old_conf = json.loads(conf_path.read_text(encoding="utf-8"))
+        except Exception:
+            old_conf = []
+    merged_conf = [x for x in old_conf if x.get("unit_id") not in evaluated_uids] + conflicts
+    conf_path.write_text(json.dumps(merged_conf, ensure_ascii=False, indent=1), encoding="utf-8")
     (OUT / "audit" / "quarantined.jsonl").write_text(
         "\n".join(json.dumps(x, ensure_ascii=False) for x in quarantined), encoding="utf-8")
     (OUT / "audit" / "rejected.jsonl").write_text(

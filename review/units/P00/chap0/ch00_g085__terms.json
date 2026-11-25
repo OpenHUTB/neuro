@@ -21,7 +21,7 @@
   {"kind":"abbrev","zh":"斜角带垂直支 (DBv)","en":"vertical limb of the diagonal band (DBv)","source":"glossary","line_start":7659},
   {"kind":"concept","zh":"垂直经线（建议改“垂直子午线”）","en":"vertical meridian","source":"glossary","line_start":7662},
   {"kind":"abbrev","zh":"囊泡乙酰胆碱转运蛋白 (VAChT)","en":"vesicular ACh transporter (VAChT)","source":"glossary","line_start":7665},
-  {"kind":"abbrev","zh":"囊泡$\gamma$-氨基丁酸转运蛋白 (VGAT)","en":"Vesicular GABA Transporter (VGAT)","source":"glossary","line_start":7668},
+  {"kind":"abbrev","zh":"囊泡$\\gamma$-氨基丁酸转运蛋白 (VGAT)","en":"Vesicular GABA Transporter (VGAT)","source":"glossary","line_start":7668},
   {"kind":"abbrev","zh":"囊泡谷氨酸转运蛋白 (V-GluT, VGlut)","en":"vesicular glutamate transporter (V-GluT, VGlut)","source":"glossary","line_start":7671},
   {"kind":"abbrev","zh":"囊泡谷氨酸转运蛋白2型 (VGLUT2)","en":"vesicular glutamate transporter 2 (VGLUT2)","source":"glossary","line_start":7674},
   {"kind":"abbrev","zh":"囊泡单胺转运蛋白 (VMAT2)","en":"vesicular monoamine transporter (VMAT2)","source":"glossary","line_start":7677},

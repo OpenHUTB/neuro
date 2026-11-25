@@ -1,13 +1,10 @@
 {
- "timestamp": "2026-11-24T20:31:17",
+ "timestamp": "2026-11-25T14:18:52",
  "part": "P01",
  "dry_run": false,
- "batch": "p01final",
+ "batch": "land-1418",
  "stats": {
-  "patches_proposed": 1255,
-  "units_applied": 86,
-  "patches_applied": 738,
-  "conflicts": 39
+  "skipped_already_applied": 86
  },
- "inventory_items": 1276
+ "inventory_items": 0
 }
