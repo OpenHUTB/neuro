@@ -245,458 +245,783 @@
  "by_chapter": [
   {
    "chapter": "chap0",
+   "chapter_title": "专用名词中英对照表",
+   "part_id": "P00",
    "units": 88,
    "tokens_total": 95352,
+   "tokens_share_pct": 4.79,
    "tokens_mean": 1083.5,
-   "tokens_max": 2037
+   "tokens_median": 1062.0,
+   "tokens_max": 2037,
+   "chars": 178495
   },
   {
    "chapter": "chap01",
+   "chapter_title": "大脑和行为",
+   "part_id": "P01",
    "units": 6,
    "tokens_total": 26048,
+   "tokens_share_pct": 1.31,
    "tokens_mean": 4341.3,
-   "tokens_max": 7715
+   "tokens_median": 4203.5,
+   "tokens_max": 7715,
+   "chars": 25639
   },
   {
    "chapter": "chap02",
+   "chapter_title": "基因和行为",
+   "part_id": "P01",
    "units": 19,
    "tokens_total": 38345,
+   "tokens_share_pct": 1.92,
    "tokens_mean": 2018.2,
-   "tokens_max": 9792
+   "tokens_median": 1479,
+   "tokens_max": 9792,
+   "chars": 36741
   },
   {
    "chapter": "chap03",
+   "chapter_title": "神经细胞、神经回路与行为",
+   "part_id": "P01",
    "units": 15,
    "tokens_total": 23221,
+   "tokens_share_pct": 1.17,
    "tokens_mean": 1548.1,
-   "tokens_max": 6357
+   "tokens_median": 953,
+   "tokens_max": 6357,
+   "chars": 21945
   },
   {
    "chapter": "chap04",
+   "chapter_title": "神经回路介导行为的神经解剖学基础",
+   "part_id": "P01",
    "units": 17,
    "tokens_total": 22824,
+   "tokens_share_pct": 1.15,
    "tokens_mean": 1342.6,
-   "tokens_max": 5185
+   "tokens_median": 862,
+   "tokens_max": 5185,
+   "chars": 22485
   },
   {
    "chapter": "chap05",
+   "chapter_title": "行为调节神经回路的计算基础",
+   "part_id": "P01",
    "units": 13,
    "tokens_total": 17063,
+   "tokens_share_pct": 0.86,
    "tokens_mean": 1312.5,
-   "tokens_max": 3018
+   "tokens_median": 1226,
+   "tokens_max": 3018,
+   "chars": 16973
   },
   {
    "chapter": "chap06",
+   "chapter_title": "成像与行为",
+   "part_id": "P01",
    "units": 16,
    "tokens_total": 25707,
+   "tokens_share_pct": 1.29,
    "tokens_mean": 1606.7,
-   "tokens_max": 3879
+   "tokens_median": 1258.5,
+   "tokens_max": 3879,
+   "chars": 29404
   },
   {
    "chapter": "chap07",
+   "chapter_title": "神经系统的细胞",
+   "part_id": "P02",
    "units": 16,
    "tokens_total": 41032,
+   "tokens_share_pct": 2.06,
    "tokens_mean": 2564.5,
-   "tokens_max": 6190
+   "tokens_median": 2055.0,
+   "tokens_max": 6190,
+   "chars": 37080
   },
   {
    "chapter": "chap08",
+   "chapter_title": "离子通道",
+   "part_id": "P02",
    "units": 11,
    "tokens_total": 28799,
+   "tokens_share_pct": 1.45,
    "tokens_mean": 2618.1,
-   "tokens_max": 4355
+   "tokens_median": 2425,
+   "tokens_max": 4355,
+   "chars": 28637
   },
   {
    "chapter": "chap09",
+   "chapter_title": "膜电位和神经元的被动电特性",
+   "part_id": "P02",
    "units": 16,
    "tokens_total": 30555,
+   "tokens_share_pct": 1.53,
    "tokens_mean": 1909.7,
-   "tokens_max": 6338
+   "tokens_median": 1469.0,
+   "tokens_max": 6338,
+   "chars": 34201
   },
   {
    "chapter": "chap10",
+   "chapter_title": "传播信号：动作电位",
+   "part_id": "P02",
    "units": 18,
    "tokens_total": 31920,
+   "tokens_share_pct": 1.6,
    "tokens_mean": 1773.3,
-   "tokens_max": 6292
+   "tokens_median": 1071.0,
+   "tokens_max": 6292,
+   "chars": 33944
   },
   {
    "chapter": "chap11",
+   "chapter_title": "突触传递概述",
+   "part_id": "P03",
    "units": 11,
    "tokens_total": 17158,
+   "tokens_share_pct": 0.86,
    "tokens_mean": 1559.8,
-   "tokens_max": 2598
+   "tokens_median": 1468,
+   "tokens_max": 2598,
+   "chars": 16412
   },
   {
    "chapter": "chap12",
+   "chapter_title": "直接门控传输：神经肌肉突触",
+   "part_id": "P03",
    "units": 13,
    "tokens_total": 25531,
+   "tokens_share_pct": 1.28,
    "tokens_mean": 1963.9,
-   "tokens_max": 4026
+   "tokens_median": 1344,
+   "tokens_max": 4026,
+   "chars": 27472
   },
   {
    "chapter": "chap13",
+   "chapter_title": "中枢神经系统的突触整合",
+   "part_id": "P03",
    "units": 19,
    "tokens_total": 39526,
+   "tokens_share_pct": 1.98,
    "tokens_mean": 2080.3,
-   "tokens_max": 4356
+   "tokens_median": 1865,
+   "tokens_max": 4356,
+   "chars": 38524
   },
   {
    "chapter": "chap14",
+   "chapter_title": "突触传递和神经元兴奋性的调节：第二信使",
+   "part_id": "P03",
    "units": 19,
    "tokens_total": 32715,
+   "tokens_share_pct": 1.64,
    "tokens_mean": 1721.8,
-   "tokens_max": 4961
+   "tokens_median": 1436,
+   "tokens_max": 4961,
+   "chars": 31017
   },
   {
    "chapter": "chap15",
+   "chapter_title": "递质释放",
+   "part_id": "P03",
    "units": 20,
    "tokens_total": 49400,
+   "tokens_share_pct": 2.48,
    "tokens_mean": 2470,
-   "tokens_max": 6169
+   "tokens_median": 2229.0,
+   "tokens_max": 6169,
+   "chars": 47323
   },
   {
    "chapter": "chap16",
+   "chapter_title": "神经递质",
+   "part_id": "P03",
    "units": 13,
    "tokens_total": 33763,
+   "tokens_share_pct": 1.69,
    "tokens_mean": 2597.2,
-   "tokens_max": 8826
+   "tokens_median": 1470,
+   "tokens_max": 8826,
+   "chars": 30374
   },
   {
    "chapter": "chap17",
+   "chapter_title": "感觉编码",
+   "part_id": "P04",
    "units": 15,
    "tokens_total": 32288,
+   "tokens_share_pct": 1.62,
    "tokens_mean": 2152.5,
-   "tokens_max": 5994
+   "tokens_median": 1522,
+   "tokens_max": 5994,
+   "chars": 31595
   },
   {
    "chapter": "chap18",
+   "chapter_title": "体感系统的受体",
+   "part_id": "P04",
    "units": 15,
    "tokens_total": 38025,
+   "tokens_share_pct": 1.91,
    "tokens_mean": 2535,
-   "tokens_max": 5797
+   "tokens_median": 2486,
+   "tokens_max": 5797,
+   "chars": 36081
   },
   {
    "chapter": "chap19",
+   "chapter_title": "触觉",
+   "part_id": "P04",
    "units": 18,
    "tokens_total": 39967,
+   "tokens_share_pct": 2.01,
    "tokens_mean": 2220.4,
-   "tokens_max": 4857
+   "tokens_median": 1998.5,
+   "tokens_max": 4857,
+   "chars": 38861
   },
   {
    "chapter": "chap20",
+   "chapter_title": "痛觉",
+   "part_id": "P04",
    "units": 15,
    "tokens_total": 28938,
+   "tokens_share_pct": 1.45,
    "tokens_mean": 1929.2,
-   "tokens_max": 5456
+   "tokens_median": 1530,
+   "tokens_max": 5456,
+   "chars": 26286
   },
   {
    "chapter": "chap21",
+   "chapter_title": "视觉处理的构建本质",
+   "part_id": "P04",
    "units": 9,
    "tokens_total": 23740,
+   "tokens_share_pct": 1.19,
    "tokens_mean": 2637.8,
-   "tokens_max": 4228
+   "tokens_median": 2814,
+   "tokens_max": 4228,
+   "chars": 23050
   },
   {
    "chapter": "chap22",
+   "chapter_title": "低层视觉处理：视网膜",
+   "part_id": "P04",
    "units": 27,
    "tokens_total": 29324,
+   "tokens_share_pct": 1.47,
    "tokens_mean": 1086.1,
-   "tokens_max": 2445
+   "tokens_median": 926,
+   "tokens_max": 2445,
+   "chars": 28100
   },
   {
    "chapter": "chap23",
+   "chapter_title": "中层视觉处理和视觉元素",
+   "part_id": "P04",
    "units": 12,
    "tokens_total": 18273,
+   "tokens_share_pct": 0.92,
    "tokens_mean": 1522.8,
-   "tokens_max": 4247
+   "tokens_median": 1392.5,
+   "tokens_max": 4247,
+   "chars": 18124
   },
   {
    "chapter": "chap24",
+   "chapter_title": "高层视觉处理：从视觉到认知",
+   "part_id": "P04",
    "units": 14,
    "tokens_total": 17473,
+   "tokens_share_pct": 0.88,
    "tokens_mean": 1248.1,
-   "tokens_max": 4237
+   "tokens_median": 1185.5,
+   "tokens_max": 4237,
+   "chars": 17655
   },
   {
    "chapter": "chap25",
+   "chapter_title": "注意力和动作的视觉处理",
+   "part_id": "P04",
    "units": 7,
    "tokens_total": 15143,
+   "tokens_share_pct": 0.76,
    "tokens_mean": 2163.3,
-   "tokens_max": 5275
+   "tokens_median": 1337,
+   "tokens_max": 5275,
+   "chars": 16299
   },
   {
    "chapter": "chap26",
+   "chapter_title": "耳蜗的听觉处理",
+   "part_id": "P04",
    "units": 23,
    "tokens_total": 36460,
+   "tokens_share_pct": 1.83,
    "tokens_mean": 1585.2,
-   "tokens_max": 3253
+   "tokens_median": 1947,
+   "tokens_max": 3253,
+   "chars": 33577
   },
   {
    "chapter": "chap27",
+   "chapter_title": "前庭系统",
+   "part_id": "P04",
    "units": 22,
    "tokens_total": 25225,
+   "tokens_share_pct": 1.27,
    "tokens_mean": 1146.6,
-   "tokens_max": 2959
+   "tokens_median": 1043.0,
+   "tokens_max": 2959,
+   "chars": 24025
   },
   {
    "chapter": "chap28",
+   "chapter_title": "听觉处理的中枢神经系统",
+   "part_id": "P04",
    "units": 25,
    "tokens_total": 34684,
+   "tokens_share_pct": 1.74,
    "tokens_mean": 1387.4,
-   "tokens_max": 3356
+   "tokens_median": 1223,
+   "tokens_max": 3356,
+   "chars": 31537
   },
   {
    "chapter": "chap29",
+   "chapter_title": "嗅觉和味觉：化学感觉",
+   "part_id": "P04",
    "units": 23,
    "tokens_total": 27776,
+   "tokens_share_pct": 1.39,
    "tokens_mean": 1207.7,
-   "tokens_max": 5531
+   "tokens_median": 987,
+   "tokens_max": 5531,
+   "chars": 25241
   },
   {
    "chapter": "chap30",
+   "chapter_title": "感觉运动控制原理",
+   "part_id": "P05",
    "units": 19,
    "tokens_total": 30519,
+   "tokens_share_pct": 1.53,
    "tokens_mean": 1606.3,
-   "tokens_max": 4558
+   "tokens_median": 1510,
+   "tokens_max": 4558,
+   "chars": 30724
   },
   {
    "chapter": "chap31",
+   "chapter_title": "运动单位和肌肉动作",
+   "part_id": "P05",
    "units": 17,
    "tokens_total": 26874,
+   "tokens_share_pct": 1.35,
    "tokens_mean": 1580.8,
-   "tokens_max": 3265
+   "tokens_median": 1465,
+   "tokens_max": 3265,
+   "chars": 26248
   },
   {
    "chapter": "chap32",
+   "chapter_title": "脊髓中的感觉-运动整合",
+   "part_id": "P05",
    "units": 24,
    "tokens_total": 26680,
+   "tokens_share_pct": 1.34,
    "tokens_mean": 1111.7,
-   "tokens_max": 3488
+   "tokens_median": 627.5,
+   "tokens_max": 3488,
+   "chars": 25651
   },
   {
    "chapter": "chap33",
+   "chapter_title": "移动",
+   "part_id": "P05",
    "units": 19,
    "tokens_total": 35315,
+   "tokens_share_pct": 1.77,
    "tokens_mean": 1858.7,
-   "tokens_max": 7631
+   "tokens_median": 1476,
+   "tokens_max": 7631,
+   "chars": 33941
   },
   {
    "chapter": "chap34",
+   "chapter_title": "运动皮层的自主运动",
+   "part_id": "P05",
    "units": 27,
    "tokens_total": 55923,
+   "tokens_share_pct": 2.81,
    "tokens_mean": 2071.2,
-   "tokens_max": 8003
+   "tokens_median": 1844,
+   "tokens_max": 8003,
+   "chars": 54479
   },
   {
    "chapter": "chap35",
+   "chapter_title": "凝视的控制",
+   "part_id": "P05",
    "units": 22,
    "tokens_total": 26821,
+   "tokens_share_pct": 1.35,
    "tokens_mean": 1219.1,
-   "tokens_max": 4176
+   "tokens_median": 698.0,
+   "tokens_max": 4176,
+   "chars": 26726
   },
   {
    "chapter": "chap36",
+   "chapter_title": "姿态",
+   "part_id": "P05",
    "units": 22,
    "tokens_total": 28466,
+   "tokens_share_pct": 1.43,
    "tokens_mean": 1293.9,
-   "tokens_max": 5686
+   "tokens_median": 888.5,
+   "tokens_max": 5686,
+   "chars": 26900
   },
   {
    "chapter": "chap37",
+   "chapter_title": "小脑",
+   "part_id": "P05",
    "units": 22,
    "tokens_total": 26831,
+   "tokens_share_pct": 1.35,
    "tokens_mean": 1219.6,
-   "tokens_max": 4296
+   "tokens_median": 1098.0,
+   "tokens_max": 4296,
+   "chars": 25321
   },
   {
    "chapter": "chap38",
+   "chapter_title": "基底神经节",
+   "part_id": "P05",
    "units": 36,
    "tokens_total": 26811,
+   "tokens_share_pct": 1.35,
    "tokens_mean": 744.8,
-   "tokens_max": 2105
+   "tokens_median": 666.0,
+   "tokens_max": 2105,
+   "chars": 26144
   },
   {
    "chapter": "chap39",
+   "chapter_title": "脑机接口",
+   "part_id": "P05",
    "units": 19,
    "tokens_total": 23252,
+   "tokens_share_pct": 1.17,
    "tokens_mean": 1223.8,
-   "tokens_max": 2743
+   "tokens_median": 982,
+   "tokens_max": 2743,
+   "chars": 22735
   },
   {
    "chapter": "chap40",
+   "chapter_title": "脑干",
+   "part_id": "P06",
    "units": 21,
    "tokens_total": 39441,
+   "tokens_share_pct": 1.98,
    "tokens_mean": 1878.1,
-   "tokens_max": 5164
+   "tokens_median": 1395,
+   "tokens_max": 5164,
+   "chars": 35391
   },
   {
    "chapter": "chap41",
+   "chapter_title": "下丘脑：生存的自动控制、激素控制和行为控制",
+   "part_id": "P06",
    "units": 27,
    "tokens_total": 46632,
+   "tokens_share_pct": 2.34,
    "tokens_mean": 1727.1,
-   "tokens_max": 11558
+   "tokens_median": 959,
+   "tokens_max": 11558,
+   "chars": 42833
   },
   {
    "chapter": "chap42",
+   "chapter_title": "情感",
+   "part_id": "P06",
    "units": 13,
    "tokens_total": 25931,
+   "tokens_share_pct": 1.3,
    "tokens_mean": 1994.7,
-   "tokens_max": 4312
+   "tokens_median": 1567,
+   "tokens_max": 4312,
+   "chars": 24304
   },
   {
    "chapter": "chap43",
+   "chapter_title": "动机、奖励和上瘾状态",
+   "part_id": "P06",
    "units": 13,
    "tokens_total": 20386,
+   "tokens_share_pct": 1.02,
    "tokens_mean": 1568.2,
-   "tokens_max": 3670
+   "tokens_median": 1514,
+   "tokens_max": 3670,
+   "chars": 18708
   },
   {
    "chapter": "chap44",
+   "chapter_title": "睡眠和觉醒",
+   "part_id": "P06",
    "units": 21,
    "tokens_total": 29435,
+   "tokens_share_pct": 1.48,
    "tokens_mean": 1401.7,
-   "tokens_max": 3933
+   "tokens_median": 1126,
+   "tokens_max": 3933,
+   "chars": 26466
   },
   {
    "chapter": "chap45",
+   "chapter_title": "神经系统的塑造",
+   "part_id": "P07",
    "units": 21,
    "tokens_total": 30932,
+   "tokens_share_pct": 1.55,
    "tokens_mean": 1473.0,
-   "tokens_max": 3925
+   "tokens_median": 1410,
+   "tokens_max": 3925,
+   "chars": 29652
   },
   {
    "chapter": "chap46",
+   "chapter_title": "神经细胞的分化与存活",
+   "part_id": "P07",
    "units": 18,
    "tokens_total": 29615,
+   "tokens_share_pct": 1.49,
    "tokens_mean": 1645.3,
-   "tokens_max": 3949
+   "tokens_median": 1462.0,
+   "tokens_max": 3949,
+   "chars": 27519
   },
   {
    "chapter": "chap47",
+   "chapter_title": "轴突的生长和引导",
+   "part_id": "P07",
    "units": 12,
    "tokens_total": 25006,
+   "tokens_share_pct": 1.26,
    "tokens_mean": 2083.8,
-   "tokens_max": 4194
+   "tokens_median": 2227.0,
+   "tokens_max": 4194,
+   "chars": 24117
   },
   {
    "chapter": "chap48",
+   "chapter_title": "突触的形成和消除",
+   "part_id": "P07",
    "units": 16,
    "tokens_total": 29979,
+   "tokens_share_pct": 1.5,
    "tokens_mean": 1873.7,
-   "tokens_max": 3552
+   "tokens_median": 1931.5,
+   "tokens_max": 3552,
+   "chars": 27550
   },
   {
    "chapter": "chap49",
+   "chapter_title": "经验和突触连接的细化",
+   "part_id": "P07",
    "units": 21,
    "tokens_total": 27812,
+   "tokens_share_pct": 1.4,
    "tokens_mean": 1324.4,
-   "tokens_max": 3737
+   "tokens_median": 1274,
+   "tokens_max": 3737,
+   "chars": 26411
   },
   {
    "chapter": "chap50",
+   "chapter_title": "受损大脑的修复",
+   "part_id": "P07",
    "units": 18,
    "tokens_total": 24635,
+   "tokens_share_pct": 1.24,
    "tokens_mean": 1368.6,
-   "tokens_max": 3503
+   "tokens_median": 1139.0,
+   "tokens_max": 3503,
+   "chars": 22807
   },
   {
    "chapter": "chap51",
+   "chapter_title": "神经系统的性别分化",
+   "part_id": "P07",
    "units": 17,
    "tokens_total": 29269,
+   "tokens_share_pct": 1.47,
    "tokens_mean": 1721.7,
-   "tokens_max": 3473
+   "tokens_median": 1502,
+   "tokens_max": 3473,
+   "chars": 28399
   },
   {
    "chapter": "chap52",
+   "chapter_title": "学习和记忆",
+   "part_id": "P08",
    "units": 16,
    "tokens_total": 27998,
+   "tokens_share_pct": 1.41,
    "tokens_mean": 1749.9,
-   "tokens_max": 3775
+   "tokens_median": 1837.0,
+   "tokens_max": 3775,
+   "chars": 27281
   },
   {
    "chapter": "chap53",
+   "chapter_title": "内隐记忆的细胞机制和个性的生物基础",
+   "part_id": "P08",
    "units": 15,
    "tokens_total": 35703,
+   "tokens_share_pct": 1.79,
    "tokens_mean": 2380.2,
-   "tokens_max": 5809
+   "tokens_median": 2463,
+   "tokens_max": 5809,
+   "chars": 34118
   },
   {
    "chapter": "chap54",
+   "chapter_title": "海马体和外显记忆存储的神经基础",
+   "part_id": "P08",
    "units": 19,
    "tokens_total": 41179,
+   "tokens_share_pct": 2.07,
    "tokens_mean": 2167.3,
-   "tokens_max": 5951
+   "tokens_median": 1567,
+   "tokens_max": 5951,
+   "chars": 40339
   },
   {
    "chapter": "chap55",
+   "chapter_title": "语言",
+   "part_id": "P08",
    "units": 23,
    "tokens_total": 27750,
+   "tokens_share_pct": 1.39,
    "tokens_mean": 1206.5,
-   "tokens_max": 2783
+   "tokens_median": 922,
+   "tokens_max": 2783,
+   "chars": 28248
   },
   {
    "chapter": "chap56",
+   "chapter_title": "决策和意识",
+   "part_id": "P08",
    "units": 12,
    "tokens_total": 34213,
+   "tokens_share_pct": 1.72,
    "tokens_mean": 2851.1,
-   "tokens_max": 5127
+   "tokens_median": 2486.0,
+   "tokens_max": 5127,
+   "chars": 33412
   },
   {
    "chapter": "chap57",
+   "chapter_title": "周围神经和运动单位疾病",
+   "part_id": "P09",
    "units": 14,
    "tokens_total": 36897,
+   "tokens_share_pct": 1.85,
    "tokens_mean": 2635.5,
-   "tokens_max": 7161
+   "tokens_median": 2652.5,
+   "tokens_max": 7161,
+   "chars": 33789
   },
   {
    "chapter": "chap58",
+   "chapter_title": "癫痫发作和癫痫",
+   "part_id": "P09",
    "units": 18,
    "tokens_total": 32038,
+   "tokens_share_pct": 1.61,
    "tokens_mean": 1779.9,
-   "tokens_max": 4869
+   "tokens_median": 1435.0,
+   "tokens_max": 4869,
+   "chars": 29725
   },
   {
    "chapter": "chap59",
+   "chapter_title": "有意识和无意识的心理过程障碍",
+   "part_id": "P09",
    "units": 9,
    "tokens_total": 17299,
+   "tokens_share_pct": 0.87,
    "tokens_mean": 1922.1,
-   "tokens_max": 3608
+   "tokens_median": 1656,
+   "tokens_max": 3608,
+   "chars": 16959
   },
   {
    "chapter": "chap60",
+   "chapter_title": "精神分裂症的思想障碍和意志障碍",
+   "part_id": "P09",
    "units": 10,
    "tokens_total": 16888,
+   "tokens_share_pct": 0.85,
    "tokens_mean": 1688.8,
-   "tokens_max": 3677
+   "tokens_median": 1461.0,
+   "tokens_max": 3677,
+   "chars": 14653
   },
   {
    "chapter": "chap61",
+   "chapter_title": "情绪障碍和焦虑",
+   "part_id": "P09",
    "units": 20,
    "tokens_total": 32826,
+   "tokens_share_pct": 1.65,
    "tokens_mean": 1641.3,
-   "tokens_max": 6064
+   "tokens_median": 1015.5,
+   "tokens_max": 6064,
+   "chars": 28409
   },
   {
    "chapter": "chap62",
+   "chapter_title": "影响社会认知的障碍：孤独症谱系障碍",
+   "part_id": "P09",
    "units": 20,
    "tokens_total": 26383,
+   "tokens_share_pct": 1.32,
    "tokens_mean": 1319.2,
-   "tokens_max": 5018
+   "tokens_median": 1248.5,
+   "tokens_max": 5018,
+   "chars": 23484
   },
   {
    "chapter": "chap63",
+   "chapter_title": "神经系统退行性疾病的遗传机制",
+   "part_id": "P09",
    "units": 16,
    "tokens_total": 24011,
+   "tokens_share_pct": 1.21,
    "tokens_mean": 1500.7,
-   "tokens_max": 5074
+   "tokens_median": 1051.0,
+   "tokens_max": 5074,
+   "chars": 20999
   },
   {
    "chapter": "chap64",
+   "chapter_title": "大脑老化",
+   "part_id": "P09",
    "units": 10,
    "tokens_total": 25957,
+   "tokens_share_pct": 1.3,
    "tokens_mean": 2595.7,
-   "tokens_max": 5016
+   "tokens_median": 2261.5,
+   "tokens_max": 5016,
+   "chars": 25253
   }
  ],
  "top20": [
@@ -704,6 +1029,7 @@
    "unit_id": "ch41_s007_ss003",
    "part_id": "P06",
    "chapter": "chap41",
+   "chapter_title": "下丘脑：生存的自动控制、激素控制和行为控制",
    "level": "subsection",
    "heading": "能量平衡和相关的饥饿驱动由弓状核中的神经元控制",
    "lines": 314,
@@ -718,6 +1044,7 @@
    "unit_id": "ch02_s005_ss001",
    "part_id": "P01",
    "chapter": "chap02",
+   "chapter_title": "基因和行为",
    "level": "subsection",
    "heading": "textit{转录振荡}调节果蝇、小鼠和人类的昼夜节律",
    "lines": 300,
@@ -732,6 +1059,7 @@
    "unit_id": "ch16_s003",
    "part_id": "P03",
    "chapter": "chap16",
+   "chapter_title": "神经递质",
    "level": "section",
    "heading": "小分子递质被主动吸收到囊泡中",
    "lines": 209,
@@ -746,6 +1074,7 @@
    "unit_id": "ch34_s004_ss003",
    "part_id": "P05",
    "chapter": "chap34",
+   "chapter_title": "运动皮层的自主运动",
    "level": "subsection",
    "heading": "初级运动皮层的活动反映了运动输出的许多时空特征",
    "lines": 210,
@@ -760,6 +1089,7 @@
    "unit_id": "ch01_s003",
    "part_id": "P01",
    "chapter": "chap01",
+   "chapter_title": "大脑和行为",
    "level": "section",
    "heading": "认知能力局部化的第一个有力证据来自语言障碍研究",
    "lines": 228,
@@ -774,6 +1104,7 @@
    "unit_id": "ch33_s002_ss002",
    "part_id": "P05",
    "chapter": "chap33",
+   "chapter_title": "移动",
    "level": "subsection",
    "heading": "脊髓的移动网络被组织成节律生成回路和模式发生回路",
    "lines": 217,
@@ -788,6 +1119,7 @@
    "unit_id": "ch57_s004_ss002",
    "part_id": "P09",
    "chapter": "chap57",
+   "chapter_title": "周围神经和运动单位疾病",
    "level": "subsection",
    "heading": "肌肉萎缩症是最常见的遗传性肌病",
    "lines": 177,
@@ -802,6 +1134,7 @@
    "unit_id": "ch03_s001_ss001",
    "part_id": "P01",
    "chapter": "chap03",
+   "chapter_title": "神经细胞、神经回路与行为",
    "level": "subsection",
    "heading": "textit{神经细胞}是神经系统的信号单元",
    "lines": 190,
@@ -816,6 +1149,7 @@
    "unit_id": "ch09_s005",
    "part_id": "P02",
    "chapter": "chap09",
+   "chapter_title": "膜电位和神经元的被动电特性",
    "level": "section",
    "heading": "神经元的功能特性可以表示为等效回路",
    "lines": 237,
@@ -830,6 +1164,7 @@
    "unit_id": "ch16_s002_ss002",
    "part_id": "P03",
    "chapter": "chap16",
+   "chapter_title": "神经递质",
    "level": "subsection",
    "heading": "生物胺递质",
    "lines": 174,
@@ -844,6 +1179,7 @@
    "unit_id": "ch10_s001_ss001",
    "part_id": "P02",
    "chapter": "chap10",
+   "chapter_title": "传播信号：动作电位",
    "level": "subsection",
    "heading": "使用电压钳记录通过电压门控通道的钠电流和钾电流",
    "lines": 202,
@@ -858,6 +1194,7 @@
    "unit_id": "ch07_s006_ss001",
    "part_id": "P02",
    "chapter": "chap07",
+   "chapter_title": "神经系统的细胞",
    "level": "subsection",
    "heading": "胶质细胞形成轴突的绝缘鞘",
    "lines": 167,
@@ -872,6 +1209,7 @@
    "unit_id": "ch15_s003",
    "part_id": "P03",
    "chapter": "chap15",
+   "chapter_title": "递质释放",
    "level": "section",
    "heading": "递质以量子单位释放",
    "lines": 169,
@@ -886,6 +1224,7 @@
    "unit_id": "ch61_s006_ss001",
    "part_id": "P09",
    "chapter": "chap61",
+   "chapter_title": "情绪障碍和焦虑",
    "level": "subsection",
    "heading": "目前的抗抑郁药物影响单胺能神经系统",
    "lines": 156,
@@ -900,6 +1239,7 @@
    "unit_id": "ch17_pre",
    "part_id": "P04",
    "chapter": "chap17",
+   "chapter_title": "感觉编码",
    "level": "preamble",
    "heading": "（章首导言）",
    "lines": 189,
@@ -914,6 +1254,7 @@
    "unit_id": "ch54_s001_ss006",
    "part_id": "P08",
    "chapter": "chap54",
+   "chapter_title": "海马体和外显记忆存储的神经基础",
    "level": "subsection",
    "heading": "空间记忆取决于textit{长时程增强}",
    "lines": 147,
@@ -928,6 +1269,7 @@
    "unit_id": "ch53_s004",
    "part_id": "P08",
    "chapter": "chap53",
+   "chapter_title": "内隐记忆的细胞机制和个性的生物基础",
    "level": "section",
    "heading": "哺乳动物的威胁学习记忆涉及杏仁核",
    "lines": 158,
@@ -942,6 +1284,7 @@
    "unit_id": "ch18_s003_ss002",
    "part_id": "P04",
    "chapter": "chap18",
+   "chapter_title": "体感系统的受体",
    "level": "subsection",
    "heading": "专门的末梢器官有助于机械感觉",
    "lines": 131,
@@ -956,6 +1299,7 @@
    "unit_id": "ch36_s002_ss001",
    "part_id": "P05",
    "chapter": "chap36",
+   "chapter_title": "姿态",
    "level": "subsection",
    "heading": "自动姿态响应可补偿突然的干扰",
    "lines": 173,
@@ -970,6 +1314,7 @@
    "unit_id": "ch07_s002",
    "part_id": "P02",
    "chapter": "chap07",
+   "chapter_title": "神经系统的细胞",
    "level": "section",
    "heading": "细胞骨架决定细胞形状",
    "lines": 170,
@@ -986,6 +1331,7 @@
    "unit_id": "ch05_s001",
    "part_id": "P01",
    "chapter": "chap05",
+   "chapter_title": "行为调节神经回路的计算基础",
    "level": "section",
    "heading": "神经放电模式提供信息编码",
    "lines": 3,
@@ -1000,6 +1346,7 @@
    "unit_id": "ch29_s004",
    "part_id": "P04",
    "chapter": "chap29",
+   "chapter_title": "嗅觉和味觉：化学感觉",
    "level": "section",
    "heading": "味觉系统控制味觉",
    "lines": 3,
@@ -1014,6 +1361,7 @@
    "unit_id": "ch31_s001",
    "part_id": "P05",
    "chapter": "chap31",
+   "chapter_title": "运动单位和肌肉动作",
    "level": "section",
    "heading": "运动单位是运动控制的基本单位",
    "lines": 3,
@@ -1028,6 +1376,7 @@
    "unit_id": "ch29_s003",
    "part_id": "P04",
    "chapter": "chap29",
+   "chapter_title": "嗅觉和味觉：化学感觉",
    "level": "section",
    "heading": "气味引发特征性先天行为",
    "lines": 3,
@@ -1042,6 +1391,7 @@
    "unit_id": "ch22_s001",
    "part_id": "P04",
    "chapter": "chap22",
+   "chapter_title": "低层视觉处理：视网膜",
    "level": "section",
    "heading": "感光层对视觉图像进行采样",
    "lines": 3,
@@ -1056,6 +1406,7 @@
    "unit_id": "ch23_s004",
    "part_id": "P04",
    "chapter": "chap23",
+   "chapter_title": "中层视觉处理和视觉元素",
    "level": "section",
    "heading": "上下文决定视觉刺激的感知",
    "lines": 3,
@@ -1070,6 +1421,7 @@
    "unit_id": "ch26_s007",
    "part_id": "P04",
    "chapter": "chap26",
+   "chapter_title": "耳蜗的听觉处理",
    "level": "section",
    "heading": "听觉信息最初通过耳蜗神经流动",
    "lines": 3,
@@ -1084,6 +1436,7 @@
    "unit_id": "ch28_s006",
    "part_id": "P04",
    "chapter": "chap28",
+   "chapter_title": "听觉处理的中枢神经系统",
    "level": "section",
    "heading": "大脑皮层形成复杂的声音表示",
    "lines": 4,
@@ -1098,6 +1451,7 @@
    "unit_id": "ch35_s001",
    "part_id": "P05",
    "chapter": "chap35",
+   "chapter_title": "凝视的控制",
    "level": "section",
    "heading": "眼球被 6 块眼外肌所移动",
    "lines": 3,
@@ -1112,6 +1466,7 @@
    "unit_id": "ch55_s003",
    "part_id": "P08",
    "chapter": "chap55",
+   "chapter_title": "语言",
    "level": "section",
    "heading": "一种新的语言神经基础模型已经出现",
    "lines": 3,

@@ -26,6 +26,7 @@ MANIFEST = REVIEW / "manifest.json"
 OUT_MD = REVIEW / "reports" / "token_stats.md"
 OUT_JSON = REVIEW / "reports" / "token_stats.json"
 OUT_CSV = REVIEW / "reports" / "token_stats.csv"
+OUT_CH_CSV = REVIEW / "reports" / "token_stats_by_chapter.csv"
 
 
 def get_encoder():
@@ -128,6 +129,7 @@ def main() -> int:
             "unit_id": u["unit_id"],
             "part_id": u["part_id"],
             "chapter": u["chapter"],
+            "chapter_title": u.get("chapter_title", ""),
             "level": u["level"],
             "heading": u.get("heading", ""),
             "lines": lines,
@@ -204,11 +206,18 @@ def main() -> int:
         toks = [r["tokens"] for r in sub]
         by_chapter.append({
             "chapter": ch,
+            "chapter_title": sub[0].get("chapter_title", ""),
+            "part_id": sub[0]["part_id"],
             "units": len(sub),
             "tokens_total": sum(toks),
+            "tokens_share_pct": round(100.0 * sum(toks) / total_tokens, 2),
             "tokens_mean": round(statistics.mean(toks), 1),
+            "tokens_median": round(statistics.median(toks), 1),
             "tokens_max": max(toks),
+            "chars": sum(r["chars"] for r in sub),
         })
+    by_chapter.sort(key=lambda d: (d["chapter"] != "chap0",
+                                   int(d["chapter"].replace("chap", "") or 0)))
 
     # outliers
     ranked = sorted(rows, key=lambda r: r["tokens"], reverse=True)
@@ -261,6 +270,10 @@ def main() -> int:
             w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
             w.writeheader()
             w.writerows(rows)
+        with OUT_CH_CSV.open("w", encoding="utf-8-sig", newline="") as fh:
+            w = csv.DictWriter(fh, fieldnames=list(by_chapter[0].keys()))
+            w.writeheader()
+            w.writerows(by_chapter)
 
     # ---- markdown ----
     L: list[str] = []
@@ -309,8 +322,24 @@ def main() -> int:
             f"{d['tokens_mean']:,} | {d['tokens_median']:,} | {d['tokens_max']:,} |")
     add("")
 
+    add("## 5. 按章（chapter）\n")
+    add("| 章 | 标题 | 部分 | 单元数 | token 合计 | 占比 | 平均 | 中位数 | 最大 |")
+    add("|---|---|---|---:|---:|---:|---:|---:|---:|")
+    for d in by_chapter:
+        title = d["chapter_title"].replace("|", "\\|")
+        add(f"| {d['chapter']} | {title} | {d['part_id']} | {d['units']} | "
+            f"{d['tokens_total']:,} | {d['tokens_share_pct']}% | {d['tokens_mean']:,} | "
+            f"{d['tokens_median']:,} | {d['tokens_max']:,} |")
+    add("")
+    ch_sorted = [d for d in by_chapter if d["chapter"] != "chap0"]
+    ch_sorted.sort(key=lambda d: d["tokens_total"], reverse=True)
+    add("按 token 量排前 5 的章："
+        + "；".join(f"{d['chapter']}（{d['tokens_total']:,}）" for d in ch_sorted[:5]) + "。")
+    add("排后 5 的章："
+        + "；".join(f"{d['chapter']}（{d['tokens_total']:,}）" for d in ch_sorted[-5:]) + "。\n")
+
     if overhead:
-        add("## 5. 单 agent 实际输入量\n")
+        add("## 6. 单 agent 实际输入量\n")
         add("| 类型 | 提示词数 | 模板 token 均值 | 模板范围 | 含正文的实际输入均值 | 全书合计 |")
         add("|---|---:|---:|---|---:|---:|")
         for kind, d in overhead.items():
@@ -324,7 +353,7 @@ def main() -> int:
         add(f"- 全书 {len(rows)} 单元 × 2 个 agent（grammar + terms）的输入下限合计约 "
             f"**{tot_in:,} token**，不含输出、重试与多轮工具往返。\n")
 
-    add("## 6. token 最多的 20 个单元\n")
+    add("## 7. token 最多的 20 个单元\n")
     add("| # | unit_id | 部分 | 层级 | token | 行数 | 标题 |")
     add("|---:|---|---|---|---:|---:|---|")
     for i, r in enumerate(top20, 1):
@@ -333,7 +362,7 @@ def main() -> int:
             f"{r['tokens']:,} | {r['lines']} | {h} |")
     add("")
 
-    add("## 7. token 最少的 10 个单元\n")
+    add("## 8. token 最少的 10 个单元\n")
     add("| # | unit_id | 部分 | 层级 | token | 行数 | 标题 |")
     add("|---:|---|---|---|---:|---:|---|")
     for i, r in enumerate(bottom10, 1):
@@ -342,7 +371,7 @@ def main() -> int:
             f"{r['tokens']:,} | {r['lines']} | {h} |")
     add("")
 
-    add("## 8. 说明\n")
+    add("## 9. 说明\n")
     stubs = sum(1 for r in rows if r["tokens"] < 100)
     add(f"- 有 **{stubs}** 个单元不足 100 token，多为只有标题、正文完全落在下一级小节的 "
         "`\\section` 容器（如 `ch05_s001` 16 token），审阅时空转但成本可忽略。")
@@ -362,6 +391,7 @@ def main() -> int:
         print(f"wrote {OUT_MD.relative_to(REPO)}")
         print(f"wrote {OUT_JSON.relative_to(REPO)}")
         print(f"wrote {OUT_CSV.relative_to(REPO)}")
+        print(f"wrote {OUT_CH_CSV.relative_to(REPO)}")
         print(f"units={overall['units']} total_tokens={total_tokens:,} "
               f"mean={overall['tokens_mean']} median={overall['tokens_median']}")
     return 0
