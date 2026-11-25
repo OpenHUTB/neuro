@@ -269,7 +269,11 @@ def main() -> None:
                 after_lines[p["line_start"] - 1] = lines[p["line_start"] - 1].replace(
                     p["original"], p["replacement"], 1)
         after = "".join(after_lines)
-        issues = compare(before, after, effective_protected(unit["protected_ranges"], lines))
+        # CJK delta guards against wholesale rewrites; scale it with patch count so
+        # a chapter with 60 legitimate wording fixes is not rejected outright.
+        cjk_bound = max(45, min(400, 3 * len(accepted)))
+        issues = compare(before, after, effective_protected(unit["protected_ranges"], lines),
+                         cjk_delta=cjk_bound)
         if issues:
             rejected.append({"unit_id": uid, "issues": issues})
             stats["units_rejected"] += 1
@@ -330,8 +334,19 @@ def main() -> None:
     conf_path.write_text(json.dumps(merged_conf, ensure_ascii=False, indent=1), encoding="utf-8")
     (OUT / "audit" / "quarantined.jsonl").write_text(
         "\n".join(json.dumps(x, ensure_ascii=False) for x in quarantined), encoding="utf-8")
-    (OUT / "audit" / "rejected.jsonl").write_text(
-        "\n".join(json.dumps(x, ensure_ascii=False) for x in rejected), encoding="utf-8")
+    rej_path = OUT / "audit" / "rejected.jsonl"
+    old_rej: list[dict] = []
+    if rej_path.exists():
+        for line in rej_path.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if line:
+                try:
+                    old_rej.append(json.loads(line))
+                except Exception:
+                    pass
+    merged_rej = [x for x in old_rej if x.get("unit_id") not in evaluated_uids] + rejected
+    rej_path.write_text("\n".join(json.dumps(x, ensure_ascii=False) for x in merged_rej),
+                        encoding="utf-8")
     summary = {"timestamp": datetime.now().isoformat(timespec="seconds"),
                "part": args.part or "ALL", "dry_run": args.dry_run,
                "batch": args.batch, "stats": dict(stats), "inventory_items": len(inventory)}

@@ -3963,3 +3963,228 @@
 {"unit_id": "ch03_all", "kind": "style", "zh": "人名斜体并用间隔号（\\textit{拉蒙$\\cdot$卡哈尔}）", "en": "italicized personal names with middle dot", "source": "inferred", "line_start": 81}
 {"unit_id": "ch03_all", "kind": "style", "zh": "数量用阿拉伯数字（4 个区域、2 种突起）", "en": "Arabic numerals for counts", "source": "inferred", "line_start": 358}
 {"unit_id": "ch03_all", "kind": "style", "zh": "缩写改用中文全称（如信使核糖核酸、中枢神经系统）", "en": "spell out abbreviations in Chinese", "source": "inferred", "line_start": 217}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "皮层", "en": "cortex; cortical", "source": "glossary", "line_start": 35}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "背柱-内侧丘系通路", "en": "dorsal column–medial lemniscus pathway", "source": "inferred", "line_start": 217}
+{"unit_id": "ch04_all", "kind": "abbrev", "zh": "背根神经节（DRG）", "en": "dorsal root ganglion", "source": "glossary", "line_start": 198}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "精细觉系统", "en": "epicritic system", "source": "glossary", "line_start": 107}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "粗感觉系统", "en": "protopathic system", "source": "inferred", "line_start": 107}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "本体感觉", "en": "proprioception", "source": "glossary", "line_start": 201}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "背角", "en": "dorsal horn", "source": "inferred", "line_start": 115}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "腹角", "en": "ventral horn", "source": "inferred", "line_start": 115}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "脊神经", "en": "spinal nerve", "source": "glossary", "line_start": 156}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "薄束", "en": "gracile fascicle", "source": "glossary", "line_start": 123}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "楔束", "en": "cuneate fascicle", "source": "inferred", "line_start": 261}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "内侧丘系", "en": "medial lemniscus", "source": "inferred", "line_start": 273}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "脊髓丘脑束", "en": "spinothalamic tract", "source": "inferred", "line_start": 219}
+{"unit_id": "ch04_all", "kind": "abbrev", "zh": "腹后外侧核（VPL）", "en": "ventral posterior lateral nucleus", "source": "glossary", "line_start": 235}
+{"unit_id": "ch04_all", "kind": "abbrev", "zh": "腹后内侧核（VPM）", "en": "ventral posterior medial nucleus", "source": "inferred", "line_start": 235}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "丘脑网状核", "en": "thalamic reticular nucleus", "source": "inferred", "line_start": 291}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "内髓板", "en": "internal medullary lamina", "source": "inferred", "line_start": 323}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "髓板内核", "en": "intralaminar nuclei", "source": "inferred", "line_start": 366}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "枕核", "en": "pulvinar", "source": "inferred", "line_start": 326}
+{"unit_id": "ch04_all", "kind": "abbrev", "zh": "外侧膝状体核（LGN）", "en": "lateral geniculate nucleus", "source": "glossary", "line_start": 302}
+{"unit_id": "ch04_all", "kind": "abbrev", "zh": "初级体感皮层（S1）", "en": "primary somatosensory cortex", "source": "glossary", "line_start": 222}
+{"unit_id": "ch04_all", "kind": "abbrev", "zh": "初级运动皮层（M1）", "en": "primary motor cortex", "source": "glossary", "line_start": 560}
+{"unit_id": "ch04_all", "kind": "abbrev", "zh": "皮层脊髓束（CST）", "en": "corticospinal tract", "source": "glossary", "line_start": 565}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "锥体交叉", "en": "pyramidal decussation", "source": "inferred", "line_start": 582}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "基底神经节", "en": "basal ganglia", "source": "glossary", "line_start": 80}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "外显记忆", "en": "explicit memory", "source": "glossary", "line_start": 23}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "海马体结构", "en": "hippocampal formation", "source": "glossary", "line_start": 676}
+{"unit_id": "ch04_all", "kind": "abbrev", "zh": "齿状回（DG）", "en": "dentate gyrus", "source": "glossary", "line_start": 723}
+{"unit_id": "ch04_all", "kind": "abbrev", "zh": "阿蒙角（CA）", "en": "cornu Ammonis", "source": "glossary", "line_start": 726}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "海马下托", "en": "subiculum", "source": "glossary", "line_start": 723}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "内嗅皮层", "en": "entorhinal cortex", "source": "glossary", "line_start": 706}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "鼻周皮层", "en": "perirhinal cortex", "source": "inferred", "line_start": 705}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "压后皮层", "en": "retrosplenial cortex", "source": "inferred", "line_start": 714}
+{"unit_id": "ch04_all", "kind": "abbrev", "zh": "5-羟色胺（5-HT）", "en": "5-hydroxytryptamine; serotonin", "source": "inferred", "line_start": 377}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "自主神经系统", "en": "autonomic nervous system", "source": "inferred", "line_start": 649}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "皮层柱", "en": "cortical column", "source": "inferred", "line_start": 513}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "躯体定位", "en": "somatotopic", "source": "inferred", "line_start": 386}
+{"unit_id": "ch04_all", "kind": "concept", "zh": "立体视觉", "en": "stereopsis", "source": "inferred", "line_start": 524}
+{"unit_id": "ch04_all", "kind": "style", "zh": "数字体例（第四部分/第 5 部分）", "en": "numeral style", "source": "inferred", "line_start": 657}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "神经编码", "en": "neural coding", "source": "pdf", "line_start": 76}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "编码", "en": "encoding", "source": "pdf", "line_start": 77}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "解码", "en": "decoding", "source": "pdf", "line_start": 94}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "位置细胞", "en": "place cell", "source": "glossary", "line_start": 123}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "位置场", "en": "place field", "source": "glossary", "line_start": 149}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "认知地图", "en": "cognitive map", "source": "glossary", "line_start": 127}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "尖波涟漪", "en": "sharp wave-ripple", "source": "inferred", "line_start": 159}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "序列重放（重放）", "en": "sequence replay (replay)", "source": "inferred", "line_start": 166}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "连接组学", "en": "connectomics", "source": "inferred", "line_start": 193}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "前馈", "en": "feedforward", "source": "pdf", "line_start": 197}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "循环回路", "en": "recurrent circuit", "source": "inferred", "line_start": 228}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "发散（连接）", "en": "divergence", "source": "inferred", "line_start": 231}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "汇聚（连接）", "en": "convergence", "source": "glossary", "line_start": 231}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "感受野", "en": "receptive field (RF)", "source": "glossary", "line_start": 261}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "视网膜神经节细胞", "en": "retinal ganglion cell (RGC)", "source": "glossary", "line_start": 251}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "外侧膝状体核", "en": "lateral geniculate nucleus (LGN)", "source": "glossary", "line_start": 251}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "下颞皮层", "en": "inferotemporal cortex", "source": "glossary", "line_start": 251}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "初级视觉皮层（V1）", "en": "primary visual cortex (V1)", "source": "glossary", "line_start": 251}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "颗粒细胞", "en": "granule cell", "source": "glossary", "line_start": 282}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "苔藓纤维", "en": "mossy fiber", "source": "glossary", "line_start": 292}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "平行纤维", "en": "parallel fiber (PF)", "source": "glossary", "line_start": 293}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "浦肯野细胞", "en": "Purkinje cell (PC)", "source": "glossary", "line_start": 317}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "膜时间常数", "en": "membrane time constant", "source": "glossary", "line_start": 331}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "整合器回路", "en": "integrator circuit", "source": "glossary", "line_start": 402}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "赫布可塑性", "en": "Hebbian plasticity", "source": "inferred", "line_start": 449}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "稳态可塑性", "en": "homeostatic plasticity", "source": "inferred", "line_start": 455}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "长时程抑制", "en": "long-term depression (LTD)", "source": "glossary", "line_start": 503}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "攀缘纤维", "en": "climbing fiber (CF)", "source": "glossary", "line_start": 484}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "延迟性眨眼条件反射", "en": "delay eyeblink conditioning", "source": "glossary", "line_start": 477}
+{"unit_id": "ch05_all", "kind": "concept", "zh": "眼睑条件反射", "en": "eyelid conditioning", "source": "glossary", "line_start": 482}
+{"unit_id": "ch05_all", "kind": "abbrev", "zh": "信使核糖核酸（mRNA）", "en": "messenger RNA (mRNA)", "source": "inferred", "line_start": 26}
+{"unit_id": "ch05_all", "kind": "abbrev", "zh": "基因编码的电压指示剂（GEVIs）", "en": "genetically encoded voltage indicators (GEVIs)", "source": "glossary", "line_start": 21}
+{"unit_id": "ch05_all", "kind": "abbrev", "zh": "设计药物激活的设计受体（DREADDs）", "en": "designer receptors exclusively activated by designer drugs (DREADDs)", "source": "glossary", "line_start": 40}
+{"unit_id": "ch05_all", "kind": "abbrev", "zh": "条件刺激／非条件刺激（未用 CS/US 缩写）", "en": "conditioned stimulus (CS) / unconditioned stimulus (US)", "source": "glossary", "line_start": 477}
+{"unit_id": "ch05_all", "kind": "symbol", "zh": "阿蒙角 1 区／3 区（CA1/CA3）", "en": "cornu Ammonis (CA)", "source": "glossary", "line_start": 135}
+{"unit_id": "ch05_all", "kind": "symbol", "zh": "θ 波", "en": "theta rhythm", "source": "inferred", "line_start": 168}
+{"unit_id": "ch05_all", "kind": "style", "zh": "术语与概念用 \\textit{} 斜体", "en": "italicized key terms", "source": "inferred", "line_start": 76}
+{"unit_id": "ch05_all", "kind": "style", "zh": "人名斜体并用 $\\cdot$ 间隔（\\textit{约翰$\\cdot$奥基夫}）", "en": "italicized names with middle dot", "source": "inferred", "line_start": 119}
+{"unit_id": "ch05_all", "kind": "style", "zh": "数量用阿拉伯数字（1 个、25 个、500 亿个）", "en": "Arabic numerals for counts", "source": "inferred", "line_start": 8}
+{"unit_id": "ch05_all", "kind": "style", "zh": "知识框以 proposition 环境实现，正文称“文本框”", "en": "boxed text via proposition environment", "source": "inferred", "line_start": 8}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "胶质细胞", "en": "glial cell", "source": "glossary", "line_start": 29}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "神经元", "en": "neuron", "source": "inferred", "line_start": 35}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "细胞质膜", "en": "plasma membrane", "source": "glossary", "line_start": 122}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "胞质溶胶", "en": "cytosol", "source": "inferred", "line_start": 139}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "粗面内质网", "en": "rough endoplasmic reticulum (RER)", "source": "glossary", "line_start": 155}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "高尔基复合体", "en": "Golgi complex", "source": "inferred", "line_start": 692}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "液泡系统", "en": "vacuolar apparatus", "source": "inferred", "line_start": 625}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "内体", "en": "endosome", "source": "inferred", "line_start": 193}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "微管", "en": "microtubule", "source": "inferred", "line_start": 257}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "神经丝", "en": "neurofilament", "source": "inferred", "line_start": 377}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "微丝", "en": "microfilament", "source": "inferred", "line_start": 382}
+{"unit_id": "ch07_all", "kind": "abbrev", "zh": "微管相关蛋白", "en": "microtubule-associated proteins (MAPs)", "source": "glossary", "line_start": 298}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "轴突运输", "en": "axonal transport", "source": "glossary", "line_start": 419}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "快速轴突运输", "en": "fast axonal transport", "source": "inferred", "line_start": 485}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "慢速轴突运输", "en": "slow axonal transport", "source": "inferred", "line_start": 579}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "驱动蛋白", "en": "kinesin", "source": "glossary", "line_start": 516}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "动力蛋白", "en": "dynein", "source": "inferred", "line_start": 539}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "施旺细胞", "en": "Schwann cell", "source": "glossary", "line_start": 88}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "少突胶质细胞", "en": "oligodendrocyte", "source": "glossary", "line_start": 88}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "星形胶质细胞", "en": "astrocyte", "source": "inferred", "line_start": 94}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "小胶质细胞", "en": "microglia", "source": "inferred", "line_start": 96}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "郎飞结", "en": "Node of Ranvier", "source": "glossary", "line_start": 109}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "髓磷脂", "en": "myelin", "source": "inferred", "line_start": 782}
+{"unit_id": "ch07_all", "kind": "abbrev", "zh": "髓磷脂碱性蛋白", "en": "myelin basic protein (MBP)", "source": "glossary", "line_start": 856}
+{"unit_id": "ch07_all", "kind": "abbrev", "zh": "蛋白脂蛋白", "en": "proteolipid protein (PLP)", "source": "glossary", "line_start": 856}
+{"unit_id": "ch07_all", "kind": "abbrev", "zh": "髓磷脂相关糖蛋白", "en": "myelin-associated glycoprotein (MAG)", "source": "glossary", "line_start": 886}
+{"unit_id": "ch07_all", "kind": "abbrev", "zh": "外周髓鞘蛋白22", "en": "peripheral myelin protein 22 (PMP22)", "source": "glossary", "line_start": 862}
+{"unit_id": "ch07_all", "kind": "abbrev", "zh": "脑脊液", "en": "cerebrospinal fluid (CSF)", "source": "glossary", "line_start": 1083}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "脉络丛", "en": "choroid plexus", "source": "glossary", "line_start": 1090}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "室管膜", "en": "ependyma", "source": "inferred", "line_start": 1093}
+{"unit_id": "ch07_all", "kind": "abbrev", "zh": "动作电位", "en": "action potential (AP)", "source": "glossary", "line_start": 46}
+{"unit_id": "ch07_all", "kind": "abbrev", "zh": "三磷酸腺苷", "en": "adenosine triphosphate (ATP)", "source": "glossary", "line_start": 150}
+{"unit_id": "ch07_all", "kind": "abbrev", "zh": "信使核糖核酸", "en": "messenger ribonucleic acid (mRNA)", "source": "glossary", "line_start": 42}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "网格蛋白", "en": "clathrin", "source": "inferred", "line_start": 702}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "胞吐作用", "en": "exocytosis", "source": "inferred", "line_start": 188}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "胞吞作用", "en": "endocytosis", "source": "inferred", "line_start": 192}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "反应性星形胶质细胞", "en": "reactive astrocyte", "source": "inferred", "line_start": 1075}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "血脑屏障", "en": "blood-brain barrier", "source": "inferred", "line_start": 1086}
+{"unit_id": "ch07_all", "kind": "concept", "zh": "突触小泡", "en": "synaptic vesicle", "source": "inferred", "line_start": 246}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "离子通道", "en": "ion channel", "source": "pdf", "line_start": 11}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "整合膜蛋白", "en": "integral membrane protein", "source": "pdf", "line_start": 11}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "电压门控通道", "en": "voltage-gated channel", "source": "pdf", "line_start": 47}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "配体门控通道", "en": "ligand-gated channel", "source": "glossary", "line_start": 47}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "机械门控通道", "en": "mechanically gated channel", "source": "pdf", "line_start": 47}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "通透性", "en": "permeability", "source": "pdf", "line_start": 41}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "选择性过滤器", "en": "selectivity filter", "source": "inferred", "line_start": 165}
+{"unit_id": "ch08_all", "kind": "symbol", "zh": "电导（γ）", "en": "conductance (γ)", "source": "inferred", "line_start": 245}
+{"unit_id": "ch08_all", "kind": "symbol", "zh": "膜电位（V_m）", "en": "membrane potential (V_m)", "source": "inferred", "line_start": 271}
+{"unit_id": "ch08_all", "kind": "abbrev", "zh": "膜片钳", "en": "patch clamp", "source": "inferred", "line_start": 205}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "整流器", "en": "rectifier", "source": "inferred", "line_start": 263}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "米氏方程", "en": "Michaelis-Menten equation", "source": "glossary", "line_start": 337}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "解离常数", "en": "dissociation constant", "source": "inferred", "line_start": 338}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "基因超家族", "en": "gene superfamily", "source": "inferred", "line_start": 433}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "半胱氨酸-环受体", "en": "cys-loop receptor", "source": "glossary", "line_start": 442}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "间隙连接通道", "en": "gap-junction channel", "source": "glossary", "line_start": 465}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "内向整流 K+ 通道", "en": "inward-rectifier K+ channel", "source": "inferred", "line_start": 510}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "双孔 K+ 通道", "en": "two-pore K+ channel", "source": "inferred", "line_start": 513}
+{"unit_id": "ch08_all", "kind": "abbrev", "zh": "瞬时受体电位（TRP）", "en": "transient receptor potential (TRP)", "source": "glossary", "line_start": 523}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "夏科雷登氏结晶蛋白", "en": "Charcot–Leyden crystal (CLC) protein", "source": "glossary", "line_start": 754}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "冷冻电子显微镜", "en": "cryo-electron microscopy", "source": "inferred", "line_start": 360}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "X 射线晶体学", "en": "X-ray crystallography", "source": "inferred", "line_start": 360}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "链霉菌 A 的 K+ 通道", "en": "Streptomyces lividans K+ channel (KcsA)", "source": "inferred", "line_start": 553}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "炮塔区域", "en": "turret region", "source": "glossary", "line_start": 598}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "孔螺旋", "en": "pore helix", "source": "inferred", "line_start": 599}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "电压感应域", "en": "voltage-sensing domain", "source": "inferred", "line_start": 658}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "孔域", "en": "pore domain", "source": "inferred", "line_start": 658}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "S4-S5 偶联螺旋", "en": "S4-S5 coupling helix", "source": "inferred", "line_start": 659}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "门控电荷", "en": "gating charge", "source": "inferred", "line_start": 712}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "四乙胺（TEA）", "en": "tetraethylammonium (TEA)", "source": "glossary", "line_start": 681}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "协同转运蛋白", "en": "cotransporter", "source": "inferred", "line_start": 757}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "交换器", "en": "exchanger", "source": "inferred", "line_start": 760}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "同型二聚体", "en": "homodimer", "source": "inferred", "line_start": 768}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "全有或全无", "en": "all-or-none", "source": "glossary", "line_start": 202}
+{"unit_id": "ch08_all", "kind": "abbrev", "zh": "动作电位（AP）", "en": "action potential (AP)", "source": "glossary", "line_start": 8}
+{"unit_id": "ch08_all", "kind": "symbol", "zh": "皮西门子（pS）", "en": "picosiemens (pS)", "source": "glossary", "line_start": 247}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "5-羟色胺", "en": "5-hydroxytryptamine (5-HT)", "source": "glossary", "line_start": 439}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "水合水", "en": "hydration water", "source": "inferred", "line_start": 93}
+{"unit_id": "ch08_all", "kind": "concept", "zh": "电压传感器", "en": "voltage sensor", "source": "inferred", "line_start": 503}
+{"unit_id": "ch08_all", "kind": "style", "zh": "S1–S6 连接号写法", "en": "S1–S6 (en dash)", "source": "inferred", "line_start": 456}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "膜电位", "en": "membrane potential", "source": "pdf", "line_start": 29}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "静息电位", "en": "resting potential", "source": "pdf", "line_start": 36}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "动作电位", "en": "action potential (AP)", "source": "glossary", "line_start": 61}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "电紧张电位", "en": "electrotonic potential", "source": "glossary", "line_start": 59}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "去极化", "en": "depolarization", "source": "pdf", "line_start": 55}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "超极化", "en": "hyperpolarization", "source": "inferred", "line_start": 56}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "平衡电位", "en": "equilibrium potential", "source": "inferred", "line_start": 173}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "能斯特方程", "en": "Nernst equation", "source": "glossary", "line_start": 190}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "戈德曼方程", "en": "Goldman equation", "source": "glossary", "line_start": 415}
+{"unit_id": "ch09_all", "kind": "symbol", "zh": "膜电位 V_m", "en": "membrane potential (V_m)", "source": "inferred", "line_start": 29}
+{"unit_id": "ch09_all", "kind": "symbol", "zh": "钾平衡电位 E_K", "en": "K+ equilibrium potential (E_K)", "source": "inferred", "line_start": 173}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "膜渗透性", "en": "membrane permeability", "source": "pdf", "line_start": 143}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "电导", "en": "conductance", "source": "pdf", "line_start": 269}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "等效回路", "en": "equivalent circuit", "source": "pdf", "line_start": 476}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "电动势", "en": "electromotive force (EMF)", "source": "glossary", "line_start": 514}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "膜时间常数", "en": "membrane time constant", "source": "glossary", "line_start": 784}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "长度常数", "en": "length constant", "source": "inferred", "line_start": 822}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "主动运输", "en": "active transport", "source": "glossary", "line_start": 276}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "初级主动运输", "en": "primary active transport", "source": "glossary", "line_start": 1024}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "次级主动运输", "en": "secondary active transport", "source": "glossary", "line_start": 356}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "协同转运蛋白", "en": "cotransporter", "source": "inferred", "line_start": 350}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "逆向转运蛋白", "en": "antiporter", "source": "inferred", "line_start": 354}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "电压门控通道", "en": "voltage-gated channel", "source": "pdf", "line_start": 13}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "郎飞结", "en": "Node of Ranvier", "source": "glossary", "line_start": 961}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "跳跃式传导", "en": "saltatory conduction", "source": "glossary", "line_start": 968}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "髓鞘", "en": "myelin sheath", "source": "inferred", "line_start": 947}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "乌贼巨型轴突", "en": "squid giant axon", "source": "inferred", "line_start": 121}
+{"unit_id": "ch09_all", "kind": "concept", "zh": "触发区", "en": "trigger zone", "source": "glossary", "line_start": 732}
+{"unit_id": "ch09_all", "kind": "abbrev", "zh": "三磷酸腺苷", "en": "adenosine triphosphate (ATP)", "source": "glossary", "line_start": 217}
+{"unit_id": "ch09_all", "kind": "abbrev", "zh": "电动势", "en": "electromotive force (EMF)", "source": "glossary", "line_start": 514}
+{"unit_id": "ch09_all", "kind": "style", "zh": "单位：毫伏", "en": "millivolt (mV)", "source": "inferred", "line_start": 37}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "功能性核磁共振成像", "en": "functional magnetic resonance imaging (fMRI)", "source": "glossary", "line_start": 11}
+{"unit_id": "ch06_all", "kind": "abbrev", "zh": "fMRI", "en": "functional magnetic resonance imaging", "source": "glossary", "line_start": 11}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "核磁共振成像", "en": "magnetic resonance imaging (MRI)", "source": "pdf", "line_start": 35}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "磁共振", "en": "magnetic resonance", "source": "pdf", "line_start": 64}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "神经血管耦合", "en": "neurovascular coupling", "source": "pdf", "line_start": 64}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "血氧水平依赖", "en": "blood oxygen level–dependent (BOLD)", "source": "glossary", "line_start": 86}
+{"unit_id": "ch06_all", "kind": "symbol", "zh": "特斯拉", "en": "tesla (T)", "source": "inferred", "line_start": 40}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "拉莫尔方程", "en": "Larmor equation", "source": "glossary", "line_start": 127}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "拉莫尔频率", "en": "Larmor frequency", "source": "glossary", "line_start": 169}
+{"unit_id": "ch06_all", "kind": "abbrev", "zh": "射频", "en": "radiofrequency (RF)", "source": "glossary", "line_start": 128}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "翻转角", "en": "flip angle", "source": "inferred", "line_start": 147}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "恩斯特方程", "en": "Ernst equation", "source": "glossary", "line_start": 149}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "平面回波成像", "en": "echo planar imaging (EPI)", "source": "glossary", "line_start": 202}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "重复时间", "en": "repetition time (TR)", "source": "inferred", "line_start": 206}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "体素", "en": "voxel", "source": "inferred", "line_start": 175}
+{"unit_id": "ch06_all", "kind": "symbol", "zh": "T1/T2/T2*", "en": "T1/T2/T2* relaxation", "source": "inferred", "line_start": 185}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "血流动力学响应函数", "en": "hemodynamic response function (HRF)", "source": "inferred", "line_start": 227}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "一般线性模型", "en": "general linear model (GLM)", "source": "inferred", "line_start": 367}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "多元模式分析", "en": "multivariate pattern analysis (MVPA)", "source": "glossary", "line_start": 412}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "感兴趣区域", "en": "region of interest (ROI)", "source": "glossary", "line_start": 423}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "表征相似性分析", "en": "representational similarity analysis (RSA)", "source": "glossary", "line_start": 430}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "功能连接", "en": "functional connectivity", "source": "inferred", "line_start": 455}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "默认模式网络", "en": "default mode network (DMN)", "source": "inferred", "line_start": 462}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "梭状回面孔区", "en": "fusiform face area (FFA)", "source": "glossary", "line_start": 508}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "面部识别块", "en": "face patch", "source": "inferred", "line_start": 516}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "面孔失认症", "en": "prosopagnosia", "source": "glossary", "line_start": 529}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "自传式记忆", "en": "autobiographical memory", "source": "glossary", "line_start": 552}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "情景记忆", "en": "episodic memory", "source": "glossary", "line_start": 641}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "奖励预测误差", "en": "reward prediction error (RPE)", "source": "glossary", "line_start": 596}
+{"unit_id": "ch06_all", "kind": "abbrev", "zh": "经颅磁刺激", "en": "transcranial magnetic stimulation (TMS)", "source": "glossary", "line_start": 702}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "蒙特利尔神经研究所空间", "en": "Montreal Neurological Institute (MNI) space", "source": "glossary", "line_start": 351}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "塔莱拉什空间", "en": "Talairach space", "source": "glossary", "line_start": 351}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "元分析", "en": "meta-analysis", "source": "inferred", "line_start": 640}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "前向推理/反向推理", "en": "forward inference / backward inference", "source": "inferred", "line_start": 630}
+{"unit_id": "ch06_all", "kind": "concept", "zh": "反应时间", "en": "reaction time", "source": "glossary", "line_start": 621}
+{"unit_id": "ch06_all", "kind": "style", "zh": "T2* 符号写法", "en": "T2*", "source": "inferred", "line_start": 89}

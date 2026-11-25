@@ -46,5 +46,503 @@
     "basis": "内部一致性（555/564行）+ 通行译名 squid=乌贼，squid giant axon=乌贼巨轴突；PDF 摘要 'the giant axon of the squid'"
    }
   ]
+ },
+ {
+  "unit_id": "ch04_all",
+  "line_start": 199,
+  "candidates": [
+   {
+    "original": "这些神经元的形状是伪单极的",
+    "replacement": "这些神经元的形状是假单极的",
+    "agent": "grammar",
+    "basis": "神经解剖学通行译名"
+   },
+   {
+    "original": "伪单极",
+    "replacement": "假单极",
+    "agent": "terms",
+    "basis": "组织学通行译名；背根神经节细胞形态"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch04_all",
+  "line_start": 324,
+  "candidates": [
+   {
+    "original": "位于髓内板的内侧，而腹外侧核和后核核位于其外侧",
+    "replacement": "位于内髓板的内侧，而腹外侧核和后核位于其外侧",
+    "agent": "grammar",
+    "basis": "本章术语用字与上下文"
+   },
+   {
+    "original": "髓内板",
+    "replacement": "内髓板",
+    "agent": "terms",
+    "basis": "preface.tex:3381 Internal medullary lamina=内髓板；本章 323/325 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch04_all",
+  "line_start": 352,
+  "candidates": [
+   {
+    "original": "灵长类大脑中的枕骨不成比例地扩大，尤其是在人类大脑中，其发育似乎与顶叶、枕叶和颞叶皮层联合区域的扩大并行",
+    "replacement": "灵长类大脑中的枕核不成比例地扩大，尤其是在人类大脑中，枕核的发育似乎与顶叶、枕叶和颞叶皮层联合区域的扩大并行",
+    "agent": "grammar",
+    "basis": "上下文（丘脑后侧核群/枕核）与解剖学"
+   },
+   {
+    "original": "枕骨",
+    "replacement": "枕核",
+    "agent": "terms",
+    "basis": "preface.tex:5865 pulvinar nucleus=枕核；本章 326、348 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch04_all",
+  "line_start": 369,
+  "candidates": [
+   {
+    "original": "椎板内核投射到内侧颞叶结构",
+    "replacement": "髓板内核投射到内侧颞叶结构",
+    "agent": "grammar",
+    "basis": "丘脑核团通行译名与上文“内髓板”"
+   },
+   {
+    "original": "椎板内核",
+    "replacement": "髓板内核",
+    "agent": "terms",
+    "basis": "preface.tex:3424；本章 366 行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch04_all",
+  "line_start": 377,
+  "candidates": [
+   {
+    "original": "5\\textit{-羟色氨}能系统",
+    "replacement": "5\\textit{-羟色胺}能系统",
+    "agent": "grammar",
+    "basis": "神经递质规范名称"
+   },
+   {
+    "original": "5\\textit{-羟色氨}",
+    "replacement": "5\\textit{-羟色胺}",
+    "agent": "terms",
+    "basis": "preface.tex:48、6489；本章 616 行同类错误"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch04_all",
+  "line_start": 386,
+  "candidates": [
+   {
+    "original": "体感皮层是按体位组织的",
+    "replacement": "体感皮层是按躯体定位组织的",
+    "agent": "grammar",
+    "basis": "神经科学通行术语"
+   },
+   {
+    "original": "按体位组织的",
+    "replacement": "按躯体定位组织的",
+    "agent": "terms",
+    "basis": "本章 279 行“躯体定位排列”；somatotopic 通行译名"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch04_all",
+  "line_start": 524,
+  "candidates": [
+   {
+    "original": "（称为立体视觉）",
+    "replacement": "（称为立体觉）",
+    "agent": "grammar",
+    "basis": "上下文为触觉/体感通路"
+   },
+   {
+    "original": "立体视觉",
+    "replacement": "实体觉",
+    "agent": "terms",
+    "basis": "上下文为体感皮层区 2；preface.tex:1685 stereopsis=立体视觉"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch04_all",
+  "line_start": 616,
+  "candidates": [
+   {
+    "original": "5\\textit{-羟色氨}（中缝背核）",
+    "replacement": "5\\textit{-羟色胺}（中缝背核）",
+    "agent": "grammar",
+    "basis": "神经递质规范名称"
+   },
+   {
+    "original": "5\\textit{-羟色氨}",
+    "replacement": "5\\textit{-羟色胺}",
+    "agent": "terms",
+    "basis": "preface.tex:48、6489"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch07_all",
+  "line_start": 841,
+  "candidates": [
+   {
+    "original": "在中央轴突的节点处，\\textit{神经结节周围的星状胶质细胞突起}接触",
+    "replacement": "在中枢轴突的节点处，\\textit{节点周围的星形胶质细胞突起}接触",
+    "agent": "grammar",
+    "basis": "本章统一译名及上下文"
+   },
+   {
+    "original": "\\textit{神经结节周围的星状胶质细胞突起}",
+    "replacement": "\\textit{郎飞结周围的星形胶质细胞突起}",
+    "agent": "terms",
+    "basis": "preface.tex:5329；本章94/824行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch07_all",
+  "line_start": 1102,
+  "candidates": [
+   {
+    "original": "显示室管膜细胞心室侧的纤毛",
+    "replacement": "显示室管膜细胞脑室侧的纤毛",
+    "agent": "grammar",
+    "basis": "解剖学：室管膜衬于脑室"
+   },
+   {
+    "original": "心室侧",
+    "replacement": "脑室侧",
+    "agent": "terms",
+    "basis": "本章1091/1094行“侧脑室、第四脑室”；preface.tex:2470"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch07_all",
+  "line_start": 1103,
+  "candidates": [
+   {
+    "original": "但伸入心室",
+    "replacement": "但伸入脑室",
+    "agent": "grammar",
+    "basis": "解剖学"
+   },
+   {
+    "original": "伸入心室",
+    "replacement": "伸入脑室",
+    "agent": "terms",
+    "basis": "本章1091/1094行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch07_all",
+  "line_start": 1113,
+  "candidates": [
+   {
+    "original": "有助于脑脊液穿过心室系统",
+    "replacement": "有助于脑脊液穿过脑室系统",
+    "agent": "grammar",
+    "basis": "解剖学"
+   },
+   {
+    "original": "心室系统",
+    "replacement": "脑室系统",
+    "agent": "terms",
+    "basis": "本章1091/1094行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch07_all",
+  "line_start": 219,
+  "candidates": [
+   {
+    "original": "高尔基体复合体（实线箭头）",
+    "replacement": "高尔基复合体（实线箭头）",
+    "agent": "grammar",
+    "basis": "本章第221行及全章用词"
+   },
+   {
+    "original": "高尔基体复合体",
+    "replacement": "高尔基复合体",
+    "agent": "terms",
+    "basis": "本章155/435/691行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch07_all",
+  "line_start": 527,
+  "candidates": [
+   {
+    "original": "胞吞作用产生的核内体",
+    "replacement": "胞吞作用产生的内体",
+    "agent": "grammar",
+    "basis": "本章第193行"
+   },
+   {
+    "original": "核内体",
+    "replacement": "内体",
+    "agent": "terms",
+    "basis": "本章193/194/659行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch07_all",
+  "line_start": 753,
+  "candidates": [
+   {
+    "original": "这些空泡也会与早期核内体融合",
+    "replacement": "这些空泡也会与早期内体融合",
+    "agent": "grammar",
+    "basis": "本章第193、752行"
+   },
+   {
+    "original": "早期核内体",
+    "replacement": "早期内体",
+    "agent": "terms",
+    "basis": "本章193行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch07_all",
+  "line_start": 593,
+  "candidates": [
+   {
+    "original": "它携带凝乳蛋白、肌动蛋白",
+    "replacement": "它携带网格蛋白、肌动蛋白",
+    "agent": "grammar",
+    "basis": "细胞生物学：clathrin 译作网格蛋白"
+   },
+   {
+    "original": "凝乳蛋白",
+    "replacement": "网格蛋白",
+    "agent": "terms",
+    "basis": "慢速运输成分 b 组成；本章702/749行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch07_all",
+  "line_start": 734,
+  "candidates": [
+   {
+    "original": "通过外泌作用释放出来",
+    "replacement": "通过胞吐作用释放出来",
+    "agent": "grammar",
+    "basis": "本章用词与细胞生物学概念"
+   },
+   {
+    "original": "外泌作用",
+    "replacement": "胞吐作用",
+    "agent": "terms",
+    "basis": "本章188/438/439行"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch09_all",
+  "line_start": 272,
+  "candidates": [
+   {
+    "original": "的高电导率",
+    "replacement": "的高电导",
+    "agent": "grammar",
+    "basis": "电生理术语"
+   },
+   {
+    "original": "由于静止细胞中 \\ce{K+} 相对于 \\ce{Na+} 的高电导率",
+    "replacement": "由于静息细胞中 \\ce{K+} 相对于 \\ce{Na+} 的高电导",
+    "agent": "terms",
+    "basis": "本章第 266、269 行均以“膜电导”对应 conductance；英文原文 pdf 作 conductance"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch09_all",
+  "line_start": 514,
+  "candidates": [
+   {
+    "original": "在等效回路中由细胞表示（电位源称为\\textit{电动势}，由化学势差产生的电动势称为蓄电池）",
+    "replacement": "在等效回路中由电池表示（电位源称为\\textit{电池}，其电动势由化学势差产生）",
+    "agent": "grammar",
+    "basis": "电路模型上下文"
+   },
+   {
+    "original": "由化学势差产生的电动势称为蓄电池",
+    "replacement": "由化学势差产生的电动势称为电池",
+    "agent": "terms",
+    "basis": "本章第 515 行“该电池的电动势”；第 522–524 行“电池”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch09_all",
+  "line_start": 1026,
+  "candidates": [
+   {
+    "original": "同步传输（同向）或反传输（相反方向）",
+    "replacement": "同向转运或反向转运",
+    "agent": "grammar",
+    "basis": "膜转运术语"
+   },
+   {
+    "original": "偶联可以采用同步传输（同向）或反传输（相反方向）的形式",
+    "replacement": "偶联可以采用同向转运或反向转运的形式",
+    "agent": "terms",
+    "basis": "本章第 354、1029 行 antiporter 译名体系；生理学通行译法"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch09_all",
+  "line_start": 1029,
+  "candidates": [
+   {
+    "original": "抗转运蛋白",
+    "replacement": "反向转运蛋白",
+    "agent": "grammar",
+    "basis": "膜转运术语"
+   },
+   {
+    "original": "\\ce{Na+}-\\ce{Ca^2+}抗转运蛋白",
+    "replacement": "\\ce{Na+}-\\ce{Ca^2+}逆向转运蛋白",
+    "agent": "terms",
+    "basis": "本章第 354 行既定译名“逆向转运蛋白”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch06_all",
+  "line_start": 149,
+  "candidates": [
+   {
+    "original": "通常根据\\textit{能斯特方程}选择它来最大化信号",
+    "replacement": "通常根据\\textit{恩斯特方程}选择它来最大化信号",
+    "agent": "grammar",
+    "basis": "原文 Ernst equation；磁共振成像术语"
+   },
+   {
+    "original": "\\textit{能斯特方程}",
+    "replacement": "\\textit{恩斯特方程}",
+    "agent": "terms",
+    "basis": "术语表英文条 Ernst equation；学科通行译名"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch06_all",
+  "line_start": 297,
+  "candidates": [
+   {
+    "original": "指定从该条件（灰色矩形）开始的试验事件的预测血液动力学响应（钟形曲线）",
+    "replacement": "规定了从该条件（灰色矩形）开始的试验事件所预期的血液动力学响应（钟形曲线）",
+    "agent": "grammar",
+    "basis": "汉语定语与动宾搭配"
+   },
+   {
+    "original": "每个任务条件的回归变量",
+    "replacement": "每个任务条件的回归量",
+    "agent": "terms",
+    "basis": "本章第 368、372、373、392 行的“回归量”用法"
+   },
+   {
+    "original": "预测血液动力学响应",
+    "replacement": "预测血流动力学响应",
+    "agent": "terms",
+    "basis": "本章第 227、372 行；生理学通行译名"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch06_all",
+  "line_start": 347,
+  "candidates": [
+   {
+    "original": "提高功能在解剖对齐后跨对象重叠的几率",
+    "replacement": "提高功能在解剖对齐后跨受试者重叠的几率",
+    "agent": "grammar",
+    "basis": "原文 across objects；fMRI 受试者语境"
+   },
+   {
+    "original": "应用内核（通常为 4-8 毫米宽）",
+    "replacement": "应用卷积核（通常为 4-8 毫米宽）",
+    "agent": "terms",
+    "basis": "fMRI 预处理中 spatial smoothing kernel 的通行译法"
+   },
+   {
+    "original": "跨对象重叠",
+    "replacement": "跨受试者重叠",
+    "agent": "terms",
+    "basis": "本章 subject 的上下文及第 240、333 行“受试者”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch06_all",
+  "line_start": 352,
+  "candidates": [
+   {
+    "original": "首先与来自同一主题的结构扫描对齐",
+    "replacement": "首先与来自同一受试者的结构扫描对齐",
+    "agent": "grammar",
+    "basis": "原文 same subject；受试者术语"
+   },
+   {
+    "original": "来自同一主题的结构扫描",
+    "replacement": "来自同一受试者的结构扫描",
+    "agent": "terms",
+    "basis": "fMRI 配准流程；本章“受试者”用法"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch06_all",
+  "line_start": 642,
+  "candidates": [
+   {
+    "original": "术语“偶发性”的可能性很高",
+    "replacement": "术语“情景”的可能性很高",
+    "agent": "grammar",
+    "basis": "原文 the term “episodic”；情景记忆术语"
+   },
+   {
+    "original": "术语“偶发性”",
+    "replacement": "术语“情景记忆”",
+    "agent": "terms",
+    "basis": "术语表 episodic memory → 情景记忆；图注上下文"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch06_all",
+  "line_start": 717,
+  "candidates": [
+   {
+    "original": "受到\\textit{血液动力学响应速度慢}的限制",
+    "replacement": "受到\\textit{血液动力学响应}速度慢的限制",
+    "agent": "grammar",
+    "basis": "style_rules 专有名词斜体体例"
+   },
+   {
+    "original": "\\textit{血液动力学响应速度慢}",
+    "replacement": "\\textit{血流动力学响应速度慢}",
+    "agent": "terms",
+    "basis": "本章第 227、372 行"
+   }
+  ]
  }
 ]
