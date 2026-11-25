@@ -1,0 +1,69 @@
+{
+ "unit_id": "ch12_s002_ss002",
+ "applied": [
+  {
+   "unit_id": "ch12_s002_ss002",
+   "line_start": 376,
+   "original": "但随机闭合大量小的单一电流会导致",
+   "replacement": "但大量小的单一电流的随机闭合会导致",
+   "category": "搭配不当",
+   "severity": "major",
+   "rationale": "“闭合”的对象是通道而非“电流”，“随机闭合……电流”动宾搭配不当；改为名词性短语“大量小的单一电流的随机闭合”作主语，消除搭配冲突。",
+   "basis": "style_rules 一.3；动宾搭配",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch12_s002_ss002",
+   "line_start": 388,
+   "original": "因为显示总终板电流（数百纳安）所需的比例非常大，以至于无法解析出单个通道的贡献。",
+   "replacement": "\t\t在整个肌纤维的电流记录中，有数千个通道，无法检测到单个通道关闭，因为显示总终板电流（数百纳安）所需的比例尺非常大，所以无法解析出单个通道的贡献。\r\n",
+   "category": "句式杂糅",
+   "severity": "major",
+   "rationale": "“因为……，以至于……”把因果句与结果句硬拼，关联词不配套；改为“因为……，所以……”使句式一致。",
+   "basis": "style_rules 一.5；关联词配套",
+   "confidence": 0.8,
+   "agent": "grammar",
+   "composed_from": [
+    "因为显示总终板电流（数百纳安）所需的比例非常大，以至于无法解析出单个通道的贡献。",
+    "所需的比例非常大"
+   ]
+  },
+  {
+   "unit_id": "ch12_s002_ss002",
+   "line_start": 371,
+   "original": "穿过裂隙",
+   "replacement": "穿过突触间隙",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同一段落前后分别用“突触间隙”（第 370 行）与本行“裂隙”指 synaptic cleft，“裂隙”另有裂口、fissure 义，易混；统一为术语表标准译名。",
+   "basis": "glossary_hits: synaptic cleft→突触间隙（source_line 7005）；chap12 第 41、370 行均用“突触间隙”",
+   "confidence": 0.85,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch12_s002_ss002",
+   "line_start": 375,
+   "original": "由于间隙中的",
+   "replacement": "由于突触间隙中的",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "“间隙”为“突触间隙”的省略形式，与前文术语不一致；补全后指代明确。",
+   "basis": "glossary_hits: synaptic cleft→突触间隙；本段第 370 行用全称",
+   "confidence": 0.7,
+   "agent": "terms"
+  },
+  {
+   "unit_id": "ch12_s002_ss002",
+   "line_start": 383,
+   "original": "个体\\textit{乙酰胆碱}受体通道",
+   "replacement": "单个\\textit{乙酰胆碱}受体通道",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "“个体”在汉语中多指生物个体，修饰“通道”不合习惯，且与同段“单个通道”不一致；individual 在此应译“单个”。",
+   "basis": "本段第 369 行“单个\\textit{乙酰胆碱}受体通道”、第 371/388 行“单个通道”",
+   "confidence": 0.8,
+   "agent": "terms"
+  }
+ ]
+}

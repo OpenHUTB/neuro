@@ -1,180 +1,90 @@
-{"unit_id": "ch11_pre", "kind": "concept", "zh": "突触传递", "en": "synaptic transmission", "source": "inferred", "line_start": 13}
-{"unit_id": "ch11_pre", "kind": "concept", "zh": "电突触", "en": "electrical synapse", "source": "pdf", "line_start": 20}
-{"unit_id": "ch11_pre", "kind": "concept", "zh": "化学突触", "en": "chemical synapse", "source": "pdf", "line_start": 20}
-{"unit_id": "ch11_pre", "kind": "concept", "zh": "间隙连接", "en": "gap junction", "source": "glossary", "line_start": 21}
-{"unit_id": "ch11_pre", "kind": "concept", "zh": "间隙连接通道", "en": "gap-junction channel", "source": "glossary", "line_start": 22}
-{"unit_id": "ch11_pre", "kind": "concept", "zh": "突触间隙", "en": "synaptic cleft", "source": "glossary", "line_start": 23}
-{"unit_id": "ch11_pre", "kind": "concept", "zh": "神经递质", "en": "neurotransmitter", "source": "pdf", "line_start": 24}
-{"unit_id": "ch11_pre", "kind": "concept", "zh": "离子型受体", "en": "ionotropic receptor", "source": "inferred", "line_start": 30}
-{"unit_id": "ch11_pre", "kind": "concept", "zh": "代谢型受体", "en": "metabotropic receptor", "source": "inferred", "line_start": 31}
-{"unit_id": "ch11_pre", "kind": "concept", "zh": "第二信使", "en": "second messenger", "source": "inferred", "line_start": 31}
-{"unit_id": "ch11_pre", "kind": "concept", "zh": "同突触可塑性", "en": "homosynaptic plasticity", "source": "glossary", "line_start": 49}
-{"unit_id": "ch11_pre", "kind": "concept", "zh": "异突触可塑性", "en": "heterosynaptic plasticity", "source": "glossary", "line_start": 50}
-{"unit_id": "ch11_pre", "kind": "concept", "zh": "周围神经系统", "en": "peripheral nervous system", "source": "glossary", "line_start": 68}
-{"unit_id": "ch11_pre", "kind": "concept", "zh": "浦肯野细胞", "en": "Purkinje cell", "source": "glossary", "line_start": 67}
-{"unit_id": "ch11_pre", "kind": "concept", "zh": "海兔", "en": "Aplysia californica", "source": "glossary", "line_start": 8}
-{"unit_id": "ch11_s001", "kind": "concept", "zh": "突触", "en": "synapse", "source": "pdf", "line_start": 83}
-{"unit_id": "ch11_s001", "kind": "concept", "zh": "电突触", "en": "electrical synapse", "source": "pdf", "line_start": 87}
-{"unit_id": "ch11_s001", "kind": "concept", "zh": "化学突触", "en": "chemical synapse", "source": "pdf", "line_start": 95}
-{"unit_id": "ch11_s001", "kind": "concept", "zh": "突触间隙", "en": "synaptic cleft", "source": "pdf", "line_start": 101}
-{"unit_id": "ch11_s001", "kind": "concept", "zh": "间隙连接通道", "en": "gap-junction channel", "source": "glossary", "line_start": 109}
-{"unit_id": "ch11_s001", "kind": "concept", "zh": "化学递质", "en": "chemical transmitter", "source": "pdf", "line_start": 113}
-{"unit_id": "ch11_s001", "kind": "concept", "zh": "神经递质", "en": "neurotransmitter", "source": "pdf", "line_start": 136}
-{"unit_id": "ch11_s001", "kind": "concept", "zh": "超微结构", "en": "ultrastructure", "source": "pdf", "line_start": 100}
-{"unit_id": "ch11_s001", "kind": "concept", "zh": "活动区（应为活性区）", "en": "active zone", "source": "pdf", "line_start": 123}
-{"unit_id": "ch11_s001", "kind": "concept", "zh": "电压门控离子通道", "en": "voltage-gated ion channel", "source": "pdf", "line_start": 111}
-{"unit_id": "ch11_s001", "kind": "concept", "zh": "静息（非门控）离子通道", "en": "resting (nongated) ion channel", "source": "pdf", "line_start": 134}
-{"unit_id": "ch11_s001", "kind": "concept", "zh": "去极化", "en": "depolarization", "source": "pdf", "line_start": 107}
-{"unit_id": "ch11_s001", "kind": "abbrev", "zh": "动作电位（本小节未用缩写 AP）", "en": "action potential (AP)", "source": "glossary", "line_start": 94}
-{"unit_id": "ch11_s001", "kind": "style", "zh": "传递/传输/传播（transmission）", "en": "transmission", "source": "pdf", "line_start": 81}
-{"unit_id": "ch11_s001", "kind": "style", "zh": "人名分隔符 $\\cdot$ 与“·”混用", "en": "name separator", "source": "pdf", "line_start": 83}
-{"unit_id": "ch11_s002", "kind": "concept", "zh": "电突触", "en": "electrical synapse", "source": "pdf", "line_start": 142}
-{"unit_id": "ch11_s002", "kind": "concept", "zh": "兴奋性突触传递", "en": "excitatory synaptic transmission", "source": "pdf", "line_start": 144}
-{"unit_id": "ch11_s002", "kind": "concept", "zh": "电压门控离子通道", "en": "voltage-gated ion channel", "source": "pdf", "line_start": 144}
-{"unit_id": "ch11_s002", "kind": "concept", "zh": "输入电阻", "en": "input resistance", "source": "pdf", "line_start": 148}
-{"unit_id": "ch11_s002", "kind": "concept", "zh": "巨大运动突触", "en": "giant motor synapse", "source": "inferred", "line_start": 151}
-{"unit_id": "ch11_s002", "kind": "concept", "zh": "突触延迟", "en": "synaptic delay", "source": "pdf", "line_start": 153}
-{"unit_id": "ch11_s002", "kind": "concept", "zh": "突触前尖峰", "en": "presynaptic spike", "source": "inferred", "line_start": 153}
-{"unit_id": "ch11_s002", "kind": "concept", "zh": "活性区/活动区", "en": "active zone", "source": "pdf", "line_start": 175}
-{"unit_id": "ch11_s002", "kind": "concept", "zh": "亚阈值", "en": "subthreshold", "source": "inferred", "line_start": 191}
-{"unit_id": "ch11_s002", "kind": "concept", "zh": "分级", "en": "graded", "source": "inferred", "line_start": 198}
-{"unit_id": "ch11_s002", "kind": "concept", "zh": "双相", "en": "biphasic", "source": "inferred", "line_start": 206}
-{"unit_id": "ch11_s002", "kind": "concept", "zh": "电紧张传输", "en": "electrotonic transmission", "source": "glossary", "line_start": 207}
-{"unit_id": "ch11_s002", "kind": "concept", "zh": "间隙连接", "en": "gap junction", "source": "pdf", "line_start": 208}
-{"unit_id": "ch11_s002", "kind": "concept", "zh": "整流突触", "en": "rectifying synapse", "source": "glossary", "line_start": 209}
-{"unit_id": "ch11_s002", "kind": "style", "zh": "传递（非“传输”）", "en": "transmission", "source": "pdf", "line_start": 142}
-{"unit_id": "ch11_s002_ss001", "kind": "concept", "zh": "间隙连接", "en": "gap junction", "source": "glossary", "line_start": 216}
-{"unit_id": "ch11_s002_ss001", "kind": "concept", "zh": "间隙连接通道", "en": "gap-junction channel", "source": "glossary", "line_start": 217}
-{"unit_id": "ch11_s002_ss001", "kind": "concept", "zh": "电突触", "en": "electrical synapse", "source": "inferred", "line_start": 216}
-{"unit_id": "ch11_s002_ss001", "kind": "concept", "zh": "半通道", "en": "hemichannel", "source": "inferred", "line_start": 220}
-{"unit_id": "ch11_s002_ss001", "kind": "concept", "zh": "连接子", "en": "connexon", "source": "inferred", "line_start": 220}
-{"unit_id": "ch11_s002_ss001", "kind": "concept", "zh": "连接蛋白", "en": "connexin", "source": "glossary", "line_start": 247}
-{"unit_id": "ch11_s002_ss001", "kind": "concept", "zh": "配体门控通道", "en": "ligand-gated channel", "source": "glossary", "line_start": 222}
-{"unit_id": "ch11_s002_ss001", "kind": "concept", "zh": "电压门控通道", "en": "voltage-gated channel", "source": "glossary", "line_start": 222}
-{"unit_id": "ch11_s002_ss001", "kind": "concept", "zh": "孔", "en": "pore", "source": "inferred", "line_start": 222}
-{"unit_id": "ch11_s002_ss001", "kind": "concept", "zh": "亚基", "en": "subunit", "source": "inferred", "line_start": 236}
-{"unit_id": "ch11_s002_ss001", "kind": "abbrev", "zh": "N 端螺旋（NTH）", "en": "N-terminal helix (NTH)", "source": "inferred", "line_start": 238}
-{"unit_id": "ch11_s002_ss001", "kind": "concept", "zh": "同嗜性匹配", "en": "homotypic matching", "source": "inferred", "line_start": 239}
-{"unit_id": "ch11_s002_ss001", "kind": "concept", "zh": "解偶联", "en": "uncoupling", "source": "inferred", "line_start": 256}
-{"unit_id": "ch11_s002_ss001", "kind": "concept", "zh": "电压门", "en": "voltage gate", "source": "inferred", "line_start": 263}
-{"unit_id": "ch11_s002_ss001", "kind": "style", "zh": "N 端（非“N 末端”）", "en": "N-terminal", "source": "inferred", "line_start": 238}
-{"unit_id": "ch11_s002_ss002", "kind": "concept", "zh": "电传输（电传递）", "en": "electrical transmission", "source": "pdf", "line_start": 292}
-{"unit_id": "ch11_s002_ss002", "kind": "concept", "zh": "同步放电", "en": "synchronous firing", "source": "pdf", "line_start": 292}
-{"unit_id": "ch11_s002_ss002", "kind": "concept", "zh": "电突触", "en": "electrical synapse", "source": "pdf", "line_start": 295}
-{"unit_id": "ch11_s002_ss002", "kind": "concept", "zh": "电耦合", "en": "electrical coupling", "source": "inferred", "line_start": 302}
-{"unit_id": "ch11_s002_ss002", "kind": "concept", "zh": "毛特讷氏细胞", "en": "Mauthner cell", "source": "glossary", "line_start": 297}
-{"unit_id": "ch11_s002_ss002", "kind": "concept", "zh": "间隙连接", "en": "gap junction", "source": "glossary", "line_start": 314}
-{"unit_id": "ch11_s002_ss002", "kind": "concept", "zh": "间隙连接通道", "en": "gap-junction channel", "source": "glossary", "line_start": 329}
-{"unit_id": "ch11_s002_ss002", "kind": "concept", "zh": "抑制性中间神经元", "en": "inhibitory interneuron", "source": "glossary", "line_start": 314}
-{"unit_id": "ch11_s002_ss002", "kind": "concept", "zh": "运动神经元", "en": "motor neuron", "source": "glossary", "line_start": 311}
-{"unit_id": "ch11_s002_ss002", "kind": "concept", "zh": "甩尾响应", "en": "tail-flip response", "source": "inferred", "line_start": 297}
-{"unit_id": "ch11_s002_ss002", "kind": "concept", "zh": "眼跳", "en": "saccade", "source": "inferred", "line_start": 313}
-{"unit_id": "ch11_s002_ss002", "kind": "concept", "zh": "海兔", "en": "Aplysia (sea hare)", "source": "inferred", "line_start": 310}
-{"unit_id": "ch11_s002_ss002", "kind": "abbrev", "zh": "肌醇1,4,5-三磷酸", "en": "inositol 1,4,5-trisphosphate (IP_3)", "source": "glossary", "line_start": 329}
-{"unit_id": "ch11_s002_ss002", "kind": "symbol", "zh": "Na⁺、Ca²⁺ 离子符号", "en": "Na+, Ca2+", "source": "inferred", "line_start": 306}
-{"unit_id": "ch11_s002_ss002", "kind": "style", "zh": "专有名词（海兔、眼跳、毛特讷氏细胞）用 \\textit{} 包裹", "en": "italicized proper nouns", "source": "inferred", "line_start": 297}
-{"unit_id": "ch11_s002_ss003", "kind": "concept", "zh": "间隙连接", "en": "gap junction", "source": "glossary", "line_start": 333}
-{"unit_id": "ch11_s002_ss003", "kind": "concept", "zh": "间隙连接通道", "en": "gap-junction channel", "source": "glossary", "line_start": 343}
-{"unit_id": "ch11_s002_ss003", "kind": "concept", "zh": "胶质细胞（glia）", "en": "glial cell / glia", "source": "pdf", "line_start": 335}
-{"unit_id": "ch11_s002_ss003", "kind": "concept", "zh": "星形胶质细胞", "en": "astrocyte", "source": "pdf", "line_start": 337}
-{"unit_id": "ch11_s002_ss003", "kind": "concept", "zh": "细胞间信号传导", "en": "intercellular signaling", "source": "pdf", "line_start": 336}
-{"unit_id": "ch11_s002_ss003", "kind": "concept", "zh": "细胞内信号传导", "en": "intracellular signaling", "source": "pdf", "line_start": 336}
-{"unit_id": "ch11_s002_ss003", "kind": "symbol", "zh": "Ca²⁺（\\ce{Ca^2+}）", "en": "Ca2+", "source": "pdf", "line_start": 338}
-{"unit_id": "ch11_s002_ss003", "kind": "concept", "zh": "Ca²⁺ 波（钙波）", "en": "Ca2+ wave", "source": "pdf", "line_start": 339}
-{"unit_id": "ch11_s002_ss003", "kind": "concept", "zh": "动作电位", "en": "action potential", "source": "glossary", "line_start": 339}
-{"unit_id": "ch11_s002_ss003", "kind": "concept", "zh": "施旺细胞", "en": "Schwann cell", "source": "pdf", "line_start": 343}
-{"unit_id": "ch11_s002_ss003", "kind": "concept", "zh": "髓鞘", "en": "myelin sheath", "source": "pdf", "line_start": 343}
-{"unit_id": "ch11_s002_ss003", "kind": "concept", "zh": "髓鞘层", "en": "layers of myelin", "source": "pdf", "line_start": 345}
-{"unit_id": "ch11_s002_ss003", "kind": "concept", "zh": "连接蛋白 32", "en": "connexin 32 (Cx32)", "source": "glossary", "line_start": 347}
-{"unit_id": "ch11_s002_ss003", "kind": "concept", "zh": "连接蛋白 26", "en": "connexin 26", "source": "pdf", "line_start": 348}
-{"unit_id": "ch11_s002_ss003", "kind": "concept", "zh": "遗传性神经性肌萎缩（Charcot-Marie-Tooth 病）", "en": "Charcot-Marie-Tooth disease", "source": "glossary", "line_start": 347}
-{"unit_id": "ch11_s003", "kind": "concept", "zh": "化学突触", "en": "chemical synapse", "source": "pdf", "line_start": 352}
-{"unit_id": "ch11_s003", "kind": "concept", "zh": "电突触", "en": "electrical synapse", "source": "pdf", "line_start": 354}
-{"unit_id": "ch11_s003", "kind": "concept", "zh": "结构连续性", "en": "structural continuity", "source": "inferred", "line_start": 354}
-{"unit_id": "ch11_s003", "kind": "concept", "zh": "突触间隙", "en": "synaptic cleft", "source": "glossary", "line_start": 355}
-{"unit_id": "ch11_s003", "kind": "concept", "zh": "神经递质", "en": "neurotransmitter", "source": "glossary", "line_start": 356}
-{"unit_id": "ch11_s003", "kind": "concept", "zh": "靶细胞", "en": "target cell", "source": "inferred", "line_start": 356}
-{"unit_id": "ch11_s003", "kind": "concept", "zh": "突触扣结", "en": "synaptic bouton", "source": "glossary", "line_start": 357}
-{"unit_id": "ch11_s003", "kind": "concept", "zh": "突触小泡", "en": "synaptic vesicle", "source": "glossary", "line_start": 357}
-{"unit_id": "ch11_s003", "kind": "concept", "zh": "活动区（术语表作“活性带”）", "en": "active zone", "source": "glossary", "line_start": 367}
-{"unit_id": "ch11_s003", "kind": "symbol", "zh": "电压门控 Ca2+ 通道", "en": "voltage-gated Ca2+ channel", "source": "glossary", "line_start": 374}
-{"unit_id": "ch11_s003", "kind": "concept", "zh": "胞吐作用", "en": "exocytosis", "source": "inferred", "line_start": 375}
-{"unit_id": "ch11_s003", "kind": "concept", "zh": "离子通道", "en": "ion channel", "source": "inferred", "line_start": 377}
-{"unit_id": "ch11_s003", "kind": "concept", "zh": "离子通量", "en": "ion flux", "source": "inferred", "line_start": 378}
-{"unit_id": "ch11_s003", "kind": "concept", "zh": "膜电导/膜电位", "en": "membrane conductance / membrane potential", "source": "inferred", "line_start": 378}
-{"unit_id": "ch11_s003", "kind": "concept", "zh": "突触延迟", "en": "synaptic delay", "source": "pdf", "line_start": 381}
-{"unit_id": "ch11_s003_ss001", "kind": "concept", "zh": "化学突触传递", "en": "chemical synaptic transmission", "source": "inferred", "line_start": 391}
-{"unit_id": "ch11_s003_ss001", "kind": "concept", "zh": "传递步骤／接收步骤", "en": "transmission step / reception step", "source": "inferred", "line_start": 391}
-{"unit_id": "ch11_s003_ss001", "kind": "concept", "zh": "化学信使", "en": "chemical messenger", "source": "inferred", "line_start": 391}
-{"unit_id": "ch11_s003_ss001", "kind": "concept", "zh": "调节分泌", "en": "regulated secretion", "source": "inferred", "line_start": 394}
-{"unit_id": "ch11_s003_ss001", "kind": "concept", "zh": "活动区", "en": "active zone", "source": "pdf", "line_start": 404}
-{"unit_id": "ch11_s003_ss001", "kind": "concept", "zh": "自主神经系统", "en": "autonomic nervous system", "source": "glossary", "line_start": 406}
-{"unit_id": "ch11_s003_ss001", "kind": "concept", "zh": "神经激素", "en": "neurohormone", "source": "inferred", "line_start": 411}
-{"unit_id": "ch11_s003_ss001", "kind": "concept", "zh": "神经递质", "en": "neurotransmitter", "source": "inferred", "line_start": 414}
-{"unit_id": "ch11_s003_ss001", "kind": "abbrev", "zh": "乙酰胆碱（ACh）", "en": "acetylcholine (ACh)", "source": "glossary", "line_start": 415}
-{"unit_id": "ch11_s003_ss001", "kind": "concept", "zh": "胆碱能突触", "en": "cholinergic synapse", "source": "inferred", "line_start": 416}
-{"unit_id": "ch11_s003_ss001", "kind": "concept", "zh": "神经肌肉接头", "en": "neuromuscular junction", "source": "inferred", "line_start": 420}
-{"unit_id": "ch11_s003_ss001", "kind": "concept", "zh": "突触前末梢", "en": "presynaptic terminal", "source": "glossary", "line_start": 424}
-{"unit_id": "ch11_s003_ss001", "kind": "symbol", "zh": "20 纳米", "en": "20 nm", "source": "inferred", "line_start": 400}
-{"unit_id": "ch11_s003_ss001", "kind": "concept", "zh": "效应器功能", "en": "effector function", "source": "inferred", "line_start": 445}
-{"unit_id": "ch11_s003_ss001", "kind": "style", "zh": "阿拉伯数字与中文单位间加空格（1900 年／1906年）", "en": "number–unit spacing", "source": "inferred", "line_start": 430}
-{"unit_id": "ch11_s003_ss002", "kind": "concept", "zh": "离子型受体", "en": "ionotropic receptor", "source": "inferred", "line_start": 458}
-{"unit_id": "ch11_s003_ss002", "kind": "concept", "zh": "代谢型受体", "en": "metabotropic receptor", "source": "inferred", "line_start": 479}
-{"unit_id": "ch11_s003_ss002", "kind": "concept", "zh": "配体门控通道", "en": "ligand-gated channel", "source": "glossary", "line_start": 468}
-{"unit_id": "ch11_s003_ss002", "kind": "concept", "zh": "受体通道", "en": "receptor-channel", "source": "inferred", "line_start": 460}
-{"unit_id": "ch11_s003_ss002", "kind": "concept", "zh": "第二信使级联", "en": "second-messenger cascade", "source": "inferred", "line_start": 471}
-{"unit_id": "ch11_s003_ss002", "kind": "concept", "zh": "腺苷酸环化酶", "en": "adenylyl cyclase", "source": "glossary", "line_start": 472}
-{"unit_id": "ch11_s003_ss002", "kind": "concept", "zh": "环磷酸腺苷", "en": "cyclic adenosine monophosphate (cAMP)", "source": "glossary", "line_start": 472}
-{"unit_id": "ch11_s003_ss002", "kind": "concept", "zh": "三磷酸腺苷", "en": "adenosine triphosphate (ATP)", "source": "glossary", "line_start": 472}
-{"unit_id": "ch11_s003_ss002", "kind": "concept", "zh": "三磷酸鸟苷结合蛋白（G 蛋白）", "en": "GTP-binding protein / G protein", "source": "glossary", "line_start": 471}
-{"unit_id": "ch11_s003_ss002", "kind": "abbrev", "zh": "G 蛋白", "en": "G protein", "source": "glossary", "line_start": 472}
-{"unit_id": "ch11_s003_ss002", "kind": "concept", "zh": "蛋白激酶 A", "en": "protein kinase A (PKA)", "source": "inferred", "line_start": 473}
-{"unit_id": "ch11_s003_ss002", "kind": "concept", "zh": "间隙连接通道", "en": "gap-junction channel", "source": "glossary", "line_start": 482}
-{"unit_id": "ch11_s003_ss002", "kind": "concept", "zh": "离子通量", "en": "ion flux", "source": "inferred", "line_start": 458}
-{"unit_id": "ch11_s003_ss002", "kind": "symbol", "zh": "跨膜 α 螺旋", "en": "transmembrane α helix", "source": "inferred", "line_start": 479}
-{"unit_id": "ch11_s003_ss002", "kind": "style", "zh": "数字与量词间加空格（4 个亚基、7 个跨膜）", "en": "—", "source": "inferred", "line_start": 456}
-{"unit_id": "ch11_s004", "kind": "concept", "zh": "电突触", "en": "electrical synapse", "source": "pdf", "line_start": 496}
-{"unit_id": "ch11_s004", "kind": "concept", "zh": "化学突触", "en": "chemical synapse", "source": "pdf", "line_start": 496}
-{"unit_id": "ch11_s004", "kind": "concept", "zh": "突触传递", "en": "synaptic transmission", "source": "pdf", "line_start": 499}
-{"unit_id": "ch11_s004", "kind": "concept", "zh": "功效", "en": "efficacy", "source": "inferred", "line_start": 499}
-{"unit_id": "ch11_s004", "kind": "concept", "zh": "下调", "en": "down-regulation", "source": "inferred", "line_start": 501}
-{"unit_id": "ch11_s004", "kind": "concept", "zh": "视杆细胞", "en": "rod cell / rod photoreceptor", "source": "inferred", "line_start": 507}
-{"unit_id": "ch11_s004", "kind": "concept", "zh": "视锥细胞", "en": "cone cell", "source": "glossary", "line_start": 507}
-{"unit_id": "ch11_s004", "kind": "concept", "zh": "光感受器", "en": "photoreceptor", "source": "inferred", "line_start": 508}
-{"unit_id": "ch11_s004", "kind": "concept", "zh": "双极细胞", "en": "bipolar cell", "source": "glossary", "line_start": 506}
-{"unit_id": "ch11_s004", "kind": "concept", "zh": "中间神经元", "en": "interneuron", "source": "glossary", "line_start": 506}
-{"unit_id": "ch11_s004", "kind": "concept", "zh": "无长突细胞", "en": "amacrine cell", "source": "glossary", "line_start": 509}
-{"unit_id": "ch11_s004", "kind": "concept", "zh": "感受野", "en": "receptive field", "source": "inferred", "line_start": 508}
-{"unit_id": "ch11_s004", "kind": "concept", "zh": "间隙连接", "en": "gap junction", "source": "glossary", "line_start": 512}
-{"unit_id": "ch11_s004", "kind": "concept", "zh": "偶联", "en": "coupling", "source": "glossary", "line_start": 512}
-{"unit_id": "ch11_s004", "kind": "concept", "zh": "代谢型 G 蛋白偶联受体", "en": "metabotropic G protein-coupled receptor", "source": "glossary", "line_start": 513}
-{"unit_id": "ch11_s005", "kind": "concept", "zh": "电突触传递", "en": "electrical synaptic transmission", "source": "inferred", "line_start": 520}
-{"unit_id": "ch11_s005", "kind": "concept", "zh": "化学突触传递", "en": "chemical synaptic transmission", "source": "inferred", "line_start": 520}
-{"unit_id": "ch11_s005", "kind": "concept", "zh": "间隙连接", "en": "gap junction", "source": "glossary", "line_start": 524}
-{"unit_id": "ch11_s005", "kind": "concept", "zh": "间隙连接通道", "en": "gap-junction channel", "source": "glossary", "line_start": 528}
-{"unit_id": "ch11_s005", "kind": "concept", "zh": "连接子", "en": "connexon", "source": "inferred", "line_start": 528}
-{"unit_id": "ch11_s005", "kind": "concept", "zh": "半通道", "en": "hemichannel", "source": "inferred", "line_start": 528}
-{"unit_id": "ch11_s005", "kind": "concept", "zh": "连接蛋白", "en": "connexin", "source": "glossary", "line_start": 529}
-{"unit_id": "ch11_s005", "kind": "concept", "zh": "六聚体", "en": "hexamer", "source": "inferred", "line_start": 529}
-{"unit_id": "ch11_s005", "kind": "concept", "zh": "胞吐作用", "en": "exocytosis", "source": "inferred", "line_start": 532}
-{"unit_id": "ch11_s005", "kind": "concept", "zh": "递质受体", "en": "transmitter receptor", "source": "inferred", "line_start": 533}
-{"unit_id": "ch11_s005", "kind": "concept", "zh": "突触间隙", "en": "synaptic cleft", "source": "inferred", "line_start": 533}
-{"unit_id": "ch11_s005", "kind": "concept", "zh": "离子型受体", "en": "ionotropic receptor", "source": "inferred", "line_start": 540}
-{"unit_id": "ch11_s005", "kind": "concept", "zh": "配体门控离子通道", "en": "ligand-gated ion channel", "source": "glossary", "line_start": 540}
-{"unit_id": "ch11_s005", "kind": "concept", "zh": "代谢型受体", "en": "metabotropic receptor", "source": "glossary", "line_start": 545}
-{"unit_id": "ch11_s005", "kind": "concept", "zh": "第二信使", "en": "second messenger", "source": "inferred", "line_start": 546}
-{"unit_id": "ch12_pre", "kind": "concept", "zh": "直接门控传递", "en": "directly gated transmission", "source": "pdf", "line_start": 1}
-{"unit_id": "ch12_pre", "kind": "concept", "zh": "神经肌肉突触", "en": "nerve-muscle synapse", "source": "pdf", "line_start": 1}
-{"unit_id": "ch12_pre", "kind": "concept", "zh": "化学突触传递", "en": "chemical synaptic transmission", "source": "pdf", "line_start": 6}
-{"unit_id": "ch12_pre", "kind": "concept", "zh": "运动神经元", "en": "motor neuron", "source": "glossary", "line_start": 4}
-{"unit_id": "ch12_pre", "kind": "concept", "zh": "神经肌肉标本", "en": "nerve-muscle preparation", "source": "pdf", "line_start": 9}
-{"unit_id": "ch12_pre", "kind": "concept", "zh": "运动终板", "en": "motor end-plate", "source": "pdf", "line_start": 12}
-{"unit_id": "ch12_pre", "kind": "concept", "zh": "突触电位", "en": "synaptic potential", "source": "pdf", "line_start": 11}
-{"unit_id": "ch12_pre", "kind": "concept", "zh": "离子电流", "en": "ionic current", "source": "pdf", "line_start": 11}
-{"unit_id": "ch12_pre", "kind": "concept", "zh": "树突树", "en": "dendritic arbor", "source": "pdf", "line_start": 13}
-{"unit_id": "ch12_pre", "kind": "concept", "zh": "胞体", "en": "soma", "source": "pdf", "line_start": 13}
-{"unit_id": "ch12_pre", "kind": "concept", "zh": "乙酰胆碱", "en": "acetylcholine", "source": "glossary", "line_start": 16}
-{"unit_id": "ch12_pre", "kind": "abbrev", "zh": "ACh", "en": "acetylcholine", "source": "glossary", "line_start": 16}
-{"unit_id": "ch12_pre", "kind": "concept", "zh": "烟碱型乙酰胆碱受体", "en": "nicotinic ACh receptor", "source": "pdf", "line_start": 18}
-{"unit_id": "ch12_pre", "kind": "concept", "zh": "胆碱能突触", "en": "cholinergic synapse", "source": "pdf", "line_start": 21}
-{"unit_id": "ch12_pre", "kind": "concept", "zh": "伯纳德·卡茨", "en": "Bernard Katz", "source": "glossary", "line_start": 5}
+{"unit_id": "ch12_s001", "kind": "concept", "zh": "神经肌肉接头", "en": "neuromuscular junction", "source": "pdf", "line_start": 28}
+{"unit_id": "ch12_s001", "kind": "concept", "zh": "终板", "en": "motor end-plate", "source": "pdf", "line_start": 31}
+{"unit_id": "ch12_s001", "kind": "concept", "zh": "突触扣结", "en": "synaptic bouton", "source": "pdf", "line_start": 40}
+{"unit_id": "ch12_s001", "kind": "concept", "zh": "膨大/曲张体", "en": "varicosity", "source": "pdf", "line_start": 29}
+{"unit_id": "ch12_s001", "kind": "concept", "zh": "接头皱褶", "en": "junctional folds", "source": "pdf", "line_start": 43}
+{"unit_id": "ch12_s001", "kind": "concept", "zh": "活动区", "en": "active zone", "source": "pdf", "line_start": 60}
+{"unit_id": "ch12_s001", "kind": "concept", "zh": "基底层/基底膜", "en": "basal lamina (basement membrane)", "source": "pdf", "line_start": 44}
+{"unit_id": "ch12_s001", "kind": "concept", "zh": "突触间隙", "en": "synaptic cleft", "source": "pdf", "line_start": 83}
+{"unit_id": "ch12_s001", "kind": "concept", "zh": "乙酰胆碱", "en": "acetylcholine (ACh)", "source": "glossary", "line_start": 58}
+{"unit_id": "ch12_s001", "kind": "concept", "zh": "乙酰胆碱酯酶", "en": "acetylcholinesterase (AChE)", "source": "glossary", "line_start": 86}
+{"unit_id": "ch12_s001", "kind": "concept", "zh": "乙酰胆碱受体", "en": "acetylcholine receptor (AChR)", "source": "glossary", "line_start": 65}
+{"unit_id": "ch12_s001", "kind": "concept", "zh": "施旺细胞", "en": "Schwann cell", "source": "pdf", "line_start": 30}
+{"unit_id": "ch12_s001", "kind": "abbrev", "zh": "α-银环蛇毒素（αBTX）", "en": "alpha-bungarotoxin (αBTX)", "source": "pdf", "line_start": 65}
+{"unit_id": "ch12_s001", "kind": "abbrev", "zh": "碘化 BTX（125I-αBTX）", "en": "iodinated BTX (125I-αBTX)", "source": "pdf", "line_start": 66}
+{"unit_id": "ch12_s001", "kind": "style", "zh": "专有名词/递质名用 \\textit{}", "en": "italicized proper nouns", "source": "inferred", "line_start": 30}
+{"unit_id": "ch12_s001_ss001", "kind": "concept", "zh": "膜通透性", "en": "membrane permeability", "source": "pdf", "line_start": 93}
+{"unit_id": "ch12_s001_ss001", "kind": "concept", "zh": "兴奋性突触后电位", "en": "excitatory postsynaptic potential (EPSP)", "source": "glossary", "line_start": 97}
+{"unit_id": "ch12_s001_ss001", "kind": "concept", "zh": "终板电位", "en": "end-plate potential", "source": "pdf", "line_start": 99}
+{"unit_id": "ch12_s001_ss001", "kind": "concept", "zh": "终板", "en": "end-plate (motor end-plate)", "source": "pdf", "line_start": 99}
+{"unit_id": "ch12_s001_ss001", "kind": "concept", "zh": "突触末梢", "en": "synaptic terminal", "source": "glossary", "line_start": 95}
+{"unit_id": "ch12_s001_ss001", "kind": "concept", "zh": "接头皱褶", "en": "junctional folds", "source": "pdf", "line_start": 103}
+{"unit_id": "ch12_s001_ss001", "kind": "concept", "zh": "安全系数", "en": "safety factor", "source": "inferred", "line_start": 104}
+{"unit_id": "ch12_s001_ss001", "kind": "concept", "zh": "电压钳制", "en": "voltage clamp", "source": "inferred", "line_start": 180}
+{"unit_id": "ch12_s001_ss001", "kind": "concept", "zh": "微电泳", "en": "microiontophoresis", "source": "inferred", "line_start": 165}
+{"unit_id": "ch12_s001_ss001", "kind": "concept", "zh": "电板", "en": "electroplaque", "source": "inferred", "line_start": 138}
+{"unit_id": "ch12_s001_ss001", "kind": "concept", "zh": "α-银环蛇毒素", "en": "α-bungarotoxin (αBTX)", "source": "pdf", "line_start": 135}
+{"unit_id": "ch12_s001_ss001", "kind": "abbrev", "zh": "乙酰胆碱受体通道", "en": "ACh receptor-channel", "source": "glossary", "line_start": 95}
+{"unit_id": "ch12_s001_ss001", "kind": "symbol", "zh": "\\ce{Na+} 通道（电压门控钠通道）", "en": "voltage-gated Na+ channels", "source": "pdf", "line_start": 102}
+{"unit_id": "ch12_s001_ss001", "kind": "symbol", "zh": "$V_m$／$I_m$／$V_c$", "en": "membrane potential / membrane current / command potential", "source": "inferred", "line_start": 181}
+{"unit_id": "ch12_s001_ss001", "kind": "style", "zh": "单位全中文（毫伏、伏特、毫秒、微米）", "en": "mV, V, ms, μm", "source": "inferred", "line_start": 98}
+{"unit_id": "ch12_s001_ss002", "kind": "concept", "zh": "运动终板", "en": "motor end-plate", "source": "pdf", "line_start": 193}
+{"unit_id": "ch12_s001_ss002", "kind": "concept", "zh": "终板电位", "en": "end-plate potential (EPP)", "source": "pdf", "line_start": 194}
+{"unit_id": "ch12_s001_ss002", "kind": "concept", "zh": "兴奋性突触后电位", "en": "excitatory postsynaptic potential (EPSP)", "source": "glossary", "line_start": 194}
+{"unit_id": "ch12_s001_ss002", "kind": "concept", "zh": "微终板电位（微型终板电位）", "en": "miniature end-plate potential (MEPP)", "source": "inferred", "line_start": 195}
+{"unit_id": "ch12_s001_ss002", "kind": "concept", "zh": "自发电位", "en": "spontaneous potential", "source": "inferred", "line_start": 193}
+{"unit_id": "ch12_s001_ss002", "kind": "concept", "zh": "箭毒", "en": "curare", "source": "inferred", "line_start": 194}
+{"unit_id": "ch12_s001_ss002", "kind": "concept", "zh": "量子", "en": "quantum", "source": "inferred", "line_start": 206}
+{"unit_id": "ch12_s001_ss002", "kind": "concept", "zh": "量子假说", "en": "quantal hypothesis", "source": "inferred", "line_start": 208}
+{"unit_id": "ch12_s001_ss002", "kind": "concept", "zh": "离散包", "en": "discrete packets", "source": "pdf", "line_start": 191}
+{"unit_id": "ch12_s001_ss002", "kind": "concept", "zh": "多分子包", "en": "multimolecular packet", "source": "inferred", "line_start": 206}
+{"unit_id": "ch12_s001_ss002", "kind": "abbrev", "zh": "乙酰胆碱", "en": "acetylcholine (ACh)", "source": "glossary", "line_start": 193}
+{"unit_id": "ch12_s001_ss002", "kind": "symbol", "zh": "毫伏", "en": "millivolt (mV)", "source": "inferred", "line_start": 193}
+{"unit_id": "ch12_s001_ss002", "kind": "symbol", "zh": "微伏", "en": "microvolt (µV)", "source": "inferred", "line_start": 202}
+{"unit_id": "ch12_s001_ss002", "kind": "style", "zh": "人名与术语用 \\textit{} 斜体", "en": "italicized proper names and terms", "source": "inferred", "line_start": 199}
+{"unit_id": "ch12_s001_ss002", "kind": "style", "zh": "数字与单位间加空格（0.5–1.0 毫伏）", "en": "thin space between number and unit", "source": "inferred", "line_start": 193}
+{"unit_id": "ch12_s002", "kind": "concept", "zh": "全有或全无", "en": "all-or-none", "source": "glossary", "line_start": 212}
+{"unit_id": "ch12_s002", "kind": "concept", "zh": "乙酰胆碱", "en": "acetylcholine (ACh)", "source": "glossary", "line_start": 214}
+{"unit_id": "ch12_s002", "kind": "concept", "zh": "乙酰胆碱受体通道", "en": "acetylcholine receptor-channel", "source": "glossary", "line_start": 214}
+{"unit_id": "ch12_s002", "kind": "concept", "zh": "去极化终板电位", "en": "depolarizing end-plate potential", "source": "inferred", "line_start": 214}
+{"unit_id": "ch12_s002", "kind": "concept", "zh": "基本电流", "en": "elementary (unitary) current", "source": "inferred", "line_start": 219}
+{"unit_id": "ch12_s002", "kind": "symbol", "zh": "皮安", "en": "picoampere (pA)", "source": "inferred", "line_start": 222}
+{"unit_id": "ch12_s002", "kind": "concept", "zh": "静息电位", "en": "resting potential", "source": "inferred", "line_start": 221}
+{"unit_id": "ch12_s002", "kind": "concept", "zh": "膜片钳", "en": "patch clamp", "source": "inferred", "line_start": 230}
+{"unit_id": "ch12_s002", "kind": "concept", "zh": "膜片电极", "en": "patch electrode", "source": "inferred", "line_start": 231}
+{"unit_id": "ch12_s002", "kind": "concept", "zh": "驱动力", "en": "driving force", "source": "inferred", "line_start": 234}
+{"unit_id": "ch12_s002", "kind": "concept", "zh": "反转电位", "en": "reversal potential", "source": "inferred", "line_start": 235}
+{"unit_id": "ch12_s002", "kind": "concept", "zh": "单通道电导", "en": "single-channel conductance", "source": "inferred", "line_start": 237}
+{"unit_id": "ch12_s002", "kind": "symbol", "zh": "γ", "en": "gamma (single-channel conductance)", "source": "inferred", "line_start": 237}
+{"unit_id": "ch12_s002", "kind": "symbol", "zh": "皮西门子", "en": "picosiemens (pS)", "source": "glossary", "line_start": 237}
+{"unit_id": "ch12_s002", "kind": "concept", "zh": "平均开放时间", "en": "mean open time", "source": "inferred", "line_start": 247}
+{"unit_id": "ch12_s002_ss001", "kind": "concept", "zh": "终板", "en": "end-plate", "source": "pdf", "line_start": 253}
+{"unit_id": "ch12_s002_ss001", "kind": "concept", "zh": "终板电位", "en": "end-plate potential", "source": "pdf", "line_start": 279}
+{"unit_id": "ch12_s002_ss001", "kind": "concept", "zh": "终板电流", "en": "end-plate current", "source": "pdf", "line_start": 285}
+{"unit_id": "ch12_s002_ss001", "kind": "concept", "zh": "反转电位", "en": "reversal potential", "source": "inferred", "line_start": 276}
+{"unit_id": "ch12_s002_ss001", "kind": "concept", "zh": "平衡电位", "en": "equilibrium potential", "source": "inferred", "line_start": 279}
+{"unit_id": "ch12_s002_ss001", "kind": "concept", "zh": "电导", "en": "conductance", "source": "inferred", "line_start": 268}
+{"unit_id": "ch12_s002_ss001", "kind": "concept", "zh": "单通道电导", "en": "single-channel conductance", "source": "inferred", "line_start": 266}
+{"unit_id": "ch12_s002_ss001", "kind": "concept", "zh": "化学驱动力", "en": "chemical driving force", "source": "inferred", "line_start": 256}
+{"unit_id": "ch12_s002_ss001", "kind": "concept", "zh": "电化学驱动力", "en": "electrochemical driving force", "source": "inferred", "line_start": 264}
+{"unit_id": "ch12_s002_ss001", "kind": "concept", "zh": "配体门控通道", "en": "ligand-gated channel", "source": "glossary", "line_start": 277}
+{"unit_id": "ch12_s002_ss001", "kind": "concept", "zh": "五聚体配体门控离子通道", "en": "pentameric ligand-gated ion channel (pLGIC)", "source": "glossary", "line_start": 350}
+{"unit_id": "ch12_s002_ss001", "kind": "concept", "zh": "电压门控通道", "en": "voltage-gated channel", "source": "inferred", "line_start": 334}
+{"unit_id": "ch12_s002_ss001", "kind": "concept", "zh": "离子种类", "en": "ion species", "source": "inferred", "line_start": 277}
+{"unit_id": "ch12_s002_ss001", "kind": "symbol", "zh": "E_EPSP、V_m、γ、g（反转电位、膜电位、单通道电导、总电导）", "en": "E_EPSP, V_m, gamma, g", "source": "inferred", "line_start": 261}
+{"unit_id": "ch12_s002_ss001", "kind": "style", "zh": "皮西门子（电导单位，pS）", "en": "picosiemens (pS)", "source": "inferred", "line_start": 268}
+{"unit_id": "ch12_s002_ss002", "kind": "concept", "zh": "终板电流", "en": "end-plate current", "source": "pdf", "line_start": 367}
+{"unit_id": "ch12_s002_ss002", "kind": "concept", "zh": "终板", "en": "end-plate", "source": "pdf", "line_start": 367}
+{"unit_id": "ch12_s002_ss002", "kind": "concept", "zh": "终板膜", "en": "end-plate membrane", "source": "pdf", "line_start": 374}
+{"unit_id": "ch12_s002_ss002", "kind": "concept", "zh": "乙酰胆碱", "en": "acetylcholine (ACh)", "source": "glossary", "line_start": 369}
+{"unit_id": "ch12_s002_ss002", "kind": "concept", "zh": "乙酰胆碱受体", "en": "acetylcholine receptor (AChR)", "source": "glossary", "line_start": 369}
+{"unit_id": "ch12_s002_ss002", "kind": "concept", "zh": "突触间隙", "en": "synaptic cleft", "source": "glossary", "line_start": 370}
+{"unit_id": "ch12_s002_ss002", "kind": "concept", "zh": "运动神经", "en": "motor nerve", "source": "inferred", "line_start": 369}
+{"unit_id": "ch12_s002_ss002", "kind": "concept", "zh": "电流阶跃", "en": "current step", "source": "inferred", "line_start": 369}
+{"unit_id": "ch12_s002_ss002", "kind": "concept", "zh": "电导", "en": "conductance", "source": "inferred", "line_start": 374}
+{"unit_id": "ch12_s002_ss002", "kind": "symbol", "zh": "终板膜总电导 g_EPSP", "en": "end-plate conductance (g_EPSP)", "source": "inferred", "line_start": 374}
+{"unit_id": "ch12_s002_ss002", "kind": "concept", "zh": "酶促水解", "en": "enzymatic hydrolysis", "source": "pdf", "line_start": 375}
+{"unit_id": "ch12_s002_ss002", "kind": "concept", "zh": "单通道电流记录", "en": "single-channel current recording", "source": "inferred", "line_start": 386}
+{"unit_id": "ch12_s002_ss002", "kind": "concept", "zh": "时间过程/时间进程", "en": "time course", "source": "inferred", "line_start": 382}
+{"unit_id": "ch12_s002_ss002", "kind": "concept", "zh": "总终板电流", "en": "total end-plate current", "source": "inferred", "line_start": 382}
+{"unit_id": "ch12_s002_ss002", "kind": "style", "zh": "单位写法（纳安/皮安/毫秒，中文全称）", "en": "unit style: nA/pA/ms in Chinese names", "source": "inferred", "line_start": 371}

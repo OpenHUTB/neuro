@@ -1,0 +1,36 @@
+{"schema_version":"1.0","unit_id":"ch12_s002_ss001","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":253,"line_end":253,"original":"可渗透~\\ce{Na+}和~\\ce{K+}","replacement":"对~\\ce{Na+} 和~\\ce{K+} 均通透",
+   "category":"term_translation_error","severity":"minor","rationale":"permeable to 的主语是通道、宾语是离子，原句“通道可渗透 Na+ 和 K+”把主客关系倒置（“可渗透”被当作及物动词）。改为“对……均通透”，既符合英语标题 The Ion Channel at the End-Plate Is Permeable to Both Sodium and Potassium Ions 的含义，也与第 93 行“膜通透性”、第 398 行“选择性通透”的用词一致。","confidence":0.8,"basis":"英文摘录第 43–44 行标题；本章第 93、398 行“通透性/通透”"},
+  {"id":"g002","line_start":277,"line_end":277,"original":"同等的渗透性","replacement":"同等的通透性",
+   "category":"term_unification","severity":"minor","rationale":"permeability 在离子通道语境规范译“通透性”；本章第 93 行标题与第 398 行均用“通透性”，而第 96、277、399 行用“渗透性”。“渗透性”易与渗透压/渗透作用混淆，本小节统一为“通透性”。","confidence":0.72,"basis":"本章第 93 行“膜通透性”、第 398 行“选择性通透”；术语统一要求"},
+  {"id":"g003","line_start":285,"line_end":285,"original":"离子物种","replacement":"离子种类",
+   "category":"term_unification","severity":"minor","rationale":"ion species 是“离子种类”，本小节第 277、334 行均作“离子种类”，此处“离子物种”为同一概念的另一种译法，且“物种”在生物学中另有固定含义，应统一。","confidence":0.86,"basis":"本小节第 277、334 行“离子种类”；术语表无 ion species 专条"},
+  {"id":"g004","line_start":350,"line_end":350,"original":"五聚体家族配体门控通道","replacement":"五聚体配体门控离子通道",
+   "category":"term_unification","severity":"minor","rationale":"术语表将 pentameric ligand-gated ion channels (pLGIC) 定为“五聚体配体门控离子通道”，第 501 行也以该名定义半胱氨酸环受体家族；图注此处作“五聚体家族配体门控通道”，既脱落“离子”，又插入“家族”，与全书规范名不一致。","confidence":0.75,"basis":"术语表 ch12_s002_ss001 条目（source_line 5293）；本章第 501、574 行"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"终板","en":"end-plate","source":"pdf","line_start":253},
+  {"kind":"concept","zh":"终板电位","en":"end-plate potential","source":"pdf","line_start":279},
+  {"kind":"concept","zh":"终板电流","en":"end-plate current","source":"pdf","line_start":285},
+  {"kind":"concept","zh":"反转电位","en":"reversal potential","source":"inferred","line_start":276},
+  {"kind":"concept","zh":"平衡电位","en":"equilibrium potential","source":"inferred","line_start":279},
+  {"kind":"concept","zh":"电导","en":"conductance","source":"inferred","line_start":268},
+  {"kind":"concept","zh":"单通道电导","en":"single-channel conductance","source":"inferred","line_start":266},
+  {"kind":"concept","zh":"化学驱动力","en":"chemical driving force","source":"inferred","line_start":256},
+  {"kind":"concept","zh":"电化学驱动力","en":"electrochemical driving force","source":"inferred","line_start":264},
+  {"kind":"concept","zh":"配体门控通道","en":"ligand-gated channel","source":"glossary","line_start":277},
+  {"kind":"concept","zh":"五聚体配体门控离子通道","en":"pentameric ligand-gated ion channel (pLGIC)","source":"glossary","line_start":350},
+  {"kind":"concept","zh":"电压门控通道","en":"voltage-gated channel","source":"inferred","line_start":334},
+  {"kind":"concept","zh":"离子种类","en":"ion species","source":"inferred","line_start":277},
+  {"kind":"symbol","zh":"E_EPSP、V_m、γ、g（反转电位、膜电位、单通道电导、总电导）","en":"E_EPSP, V_m, gamma, g","source":"inferred","line_start":261},
+  {"kind":"style","zh":"皮西门子（电导单位，pS）","en":"picosiemens (pS)","source":"inferred","line_start":268}
+ ],
+ "conflicts":[
+  {"en":"conductance","variants":["电导","电导率"],"proposed_canonical":"电导","basis":"single-channel conductance 指电导（单位西门子），不是电导率（conductivity，S/m）；本小节第 266、268、327 行均作“电导”，仅第 257 行作“电导率”。该处已由语法 agent g002 提出 patch，本文件不重复。"},
+  {"en":"ion species","variants":["离子种类","离子物种"],"proposed_canonical":"离子种类","basis":"第 277、334 行作“离子种类”，第 285 行作“离子物种”；同一概念应统一（patch g003）。"},
+  {"en":"permeability / permeable","variants":["通透性","渗透性","可渗透"],"proposed_canonical":"通透性（形容词：对……通透）","basis":"本章第 93 行标题、第 398 行用“通透性/通透”，第 96、277、399 行用“渗透性”，第 253 行标题又作“可渗透”；离子通道语境规范名为“通透性”，形容词结构为“对……通透”（patch g001、g002）。"},
+  {"en":"pentameric ligand-gated ion channel (pLGIC)","variants":["五聚体配体门控离子通道","五聚体家族配体门控通道"],"proposed_canonical":"五聚体配体门控离子通道","basis":"术语表条目与第 501、574 行均用规范名“五聚体配体门控离子通道”；第 350 行图注为变体（patch g004）。"},
+  {"en":"voltage-gated channel","variants":["电压门控通道","电压门控孔径-门控通道"],"proposed_canonical":"电压门控通道","basis":"第 334 行“远大于电压门控孔径-门控通道”为乱码，比较对象应为“电压门控通道的孔径”；该处已由语法 agent g009 提出 patch，本文件不重复。"}
+ ],
+ "notes":"第 257 行“单通道电导率”与第 334 行“电压门控孔径-门控通道”虽属术语问题，但同小节的语法 agent 已分别以 g002、g009 提出同一修改，为避免重复/冲突，本文件仅在 conflicts 登记，不再出 patch。第 264 行“E_EPSP 是膜电位”已由语法 agent g003 改为“反转电位”。第 335 行“四甲胺”已由语法 agent g012 改为“四甲铵”。第 335–336 行“渗透通道/渗透到通道”为动词用法，留给语法 agent。第 350 行图注的“五聚体家族……”若英文原文确为“pentameric family of ligand-gated channels”，也可保留“家族”而只补“离子”，但本处按术语表规范名统一。"}

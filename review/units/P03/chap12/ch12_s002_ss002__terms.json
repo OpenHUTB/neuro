@@ -1,0 +1,41 @@
+{"schema_version":"1.0","unit_id":"ch12_s002_ss002","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":371,"line_end":371,"original":"穿过裂隙","replacement":"穿过突触间隙",
+   "category":"术语统一","severity":"minor","rationale":"同一段落前后分别用“突触间隙”（第 370 行）与本行“裂隙”指 synaptic cleft，“裂隙”另有裂口、fissure 义，易混；统一为术语表标准译名。","confidence":0.85,"basis":"glossary_hits: synaptic cleft→突触间隙（source_line 7005）；chap12 第 41、370 行均用“突触间隙”"},
+  {"id":"g002","line_start":375,"line_end":375,"original":"由于间隙中的","replacement":"由于突触间隙中的",
+   "category":"术语统一","severity":"minor","rationale":"“间隙”为“突触间隙”的省略形式，与前文术语不一致；补全后指代明确。","confidence":0.7,"basis":"glossary_hits: synaptic cleft→突触间隙；本段第 370 行用全称"},
+  {"id":"g003","line_start":382,"line_end":382,"original":"终板总电流","replacement":"总终板电流",
+   "category":"术语统一","severity":"minor","rationale":"同一概念（total end-plate current）本段另有 3 处作“总终板电流”，仅图注作“终板总电流”，语序不一致；统一为出现频率更高的语序。","confidence":0.85,"basis":"chap12 第 371、376、388 行均作“总终板电流”；英文 total end-plate current"},
+  {"id":"g004","line_start":382,"line_end":382,"original":"时间进程","replacement":"时间过程",
+   "category":"术语统一","severity":"minor","rationale":"time course 全书并存“时间进程”（26 处）与“时间过程”（32 处），本章亦各 4 处；依全书多数及本章终板语境（第 172、194、429 行）统一为“时间过程”。","confidence":0.6,"basis":"chap 目录统计：时间过程 32 次、时间进程 26 次；chap12 第 172、194 行用“时间过程”"},
+  {"id":"g005","line_start":382,"line_end":382,"original":"许多单独的乙酰胆碱受体通道","replacement":"许多单个乙酰胆碱受体通道",
+   "category":"术语统一","severity":"minor","rationale":"individual ACh receptor channels 在本段被译作“单独的/个体/单个”三种形式；“单独的”强调彼此分离，与“单个（通道）”语义不同。","confidence":0.65,"basis":"本段第 369、371、388 行均用“单个（通道）”；英文 individual"},
+  {"id":"g006","line_start":383,"line_end":383,"original":"个体\\textit{乙酰胆碱}受体通道","replacement":"单个\\textit{乙酰胆碱}受体通道",
+   "category":"术语翻译错误","severity":"minor","rationale":"“个体”在汉语中多指生物个体，修饰“通道”不合习惯，且与同段“单个通道”不一致；individual 在此应译“单个”。","confidence":0.8,"basis":"本段第 369 行“单个\\textit{乙酰胆碱}受体通道”、第 371/388 行“单个通道”"},
+  {"id":"g007","line_start":388,"line_end":388,"original":"所需的比例非常大","replacement":"所需的比例尺非常大",
+   "category":"术语翻译错误","severity":"minor","rationale":"原文 scale 指记录显示的量程/标尺（the scale required to display the total end-plate current is so large），译作“比例”会误解为比值；应为“比例尺/标度”。","confidence":0.7,"basis":"英文摘录句式 the scale required to display … is so large（同章对应段落）；此处为显示量程义"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"终板电流","en":"end-plate current","source":"pdf","line_start":367},
+  {"kind":"concept","zh":"终板","en":"end-plate","source":"pdf","line_start":367},
+  {"kind":"concept","zh":"终板膜","en":"end-plate membrane","source":"pdf","line_start":374},
+  {"kind":"concept","zh":"乙酰胆碱","en":"acetylcholine (ACh)","source":"glossary","line_start":369},
+  {"kind":"concept","zh":"乙酰胆碱受体","en":"acetylcholine receptor (AChR)","source":"glossary","line_start":369},
+  {"kind":"concept","zh":"突触间隙","en":"synaptic cleft","source":"glossary","line_start":370},
+  {"kind":"concept","zh":"运动神经","en":"motor nerve","source":"inferred","line_start":369},
+  {"kind":"concept","zh":"电流阶跃","en":"current step","source":"inferred","line_start":369},
+  {"kind":"concept","zh":"电导","en":"conductance","source":"inferred","line_start":374},
+  {"kind":"symbol","zh":"终板膜总电导 g_EPSP","en":"end-plate conductance (g_EPSP)","source":"inferred","line_start":374},
+  {"kind":"concept","zh":"酶促水解","en":"enzymatic hydrolysis","source":"pdf","line_start":375},
+  {"kind":"concept","zh":"单通道电流记录","en":"single-channel current recording","source":"inferred","line_start":386},
+  {"kind":"concept","zh":"时间过程/时间进程","en":"time course","source":"inferred","line_start":382},
+  {"kind":"concept","zh":"总终板电流","en":"total end-plate current","source":"inferred","line_start":382},
+  {"kind":"style","zh":"单位写法（纳安/皮安/毫秒，中文全称）","en":"unit style: nA/pA/ms in Chinese names","source":"inferred","line_start":371}
+ ],
+ "conflicts":[
+  {"en":"time course","variants":["时间进程","时间过程"],"proposed_canonical":"时间过程","basis":"全书统计 时间过程 32 次、时间进程 26 次；chap12 第 172、194、429 行（终板语境内）用“时间过程”，第 112、119、382、681 行用“时间进程”，章内 4:4，按全书多数取“时间过程”"},
+  {"en":"synaptic cleft","variants":["突触间隙","裂隙","间隙"],"proposed_canonical":"突触间隙","basis":"glossary_hits 登记 synaptic cleft→突触间隙（source_line 7005）；术语表优先，且第 370 行已用全称"},
+  {"en":"individual (channel/receptor)","variants":["单个","单独的","个体"],"proposed_canonical":"单个","basis":"本段描述单个通道电流时第 369、371、388 行统一用“单个”；“个体”指生物个体，“单独的”指彼此分离，均不宜修饰 channel"},
+  {"en":"total end-plate current","variants":["总终板电流","终板总电流"],"proposed_canonical":"总终板电流","basis":"本段 4 处中 3 处作“总终板电流”（371、376、388 行），符合汉语“修饰语+中心语”语序"}
+ ],
+ "notes":"未提符号补丁：第 374 行 $ g_{\\text{EPSP}} $ 虽字面为“EPSP”，但第 682 行图注同样以 $I_{\\text{EPSP}}$ 表示终板电流，属本书既有约定，故只登记不改。体例问题留待 style/grammar agent：第 382 行图注“乙酰胆碱”未加 \\textit（第 383、384 行加），第 386 行“A部分”缺空格，第 374 行行内公式“ $ … $ ”内外空格与全书“$V_m$”写法不一致；第 375 行“由于……，由于……”重复属语法问题；第 376 行“平滑衰减”与第 388 行“平稳衰减”为同义异文，语义无碍，未列入冲突。"}

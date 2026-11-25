@@ -1,0 +1,32 @@
+{"schema_version":"1.0","unit_id":"ch12_s001_ss002","agent":"terms","status":"flagged",
+ "patches":[
+  {"id":"g001","line_start":195,"line_end":195,"original":"\\textit{微终板电位}","replacement":"\\textit{微型终板电位}","category":"term_unification","severity":"major","rationale":"同一概念（miniature end-plate potential）在本小节出现 3 种写法：第 195 行“微终板电位”、第 198 行“微型终板电位”、第 199/200/206 行“微兴奋性突触后电位”。miniature 在电生理通行译“微型”，故统一为“微型终板电位”，此条先统一 195 与 198。","confidence":0.93,"basis":"术语表无该条；chap15 第 296–314 行同一 Fatt–Katz 实验段落 8 处均作“微型终板电位”，本小节第 198 行亦作“微型终板电位”"},
+  {"id":"g002","line_start":199,"line_end":199,"original":"\\textit{微兴奋性突触后电位}","replacement":"\\textit{微型终板电位}","category":"term_translation_error","severity":"major","rationale":"本节讨论的是蛙运动终板记录到的自发电位；本章第 99 行已明确“在神经肌肉突触处，EPSP 也称为终板电位”，故此处指 miniature end-plate potential（MEPP），而非中枢语境的 mEPSP。改译后与第 195/198 行命名及第 206 行“量子”描述自洽。","confidence":0.8,"basis":"见 g001；本章第 99 行；chap15 第 296 行“将这些自发电位称为微型终板电位”"},
+  {"id":"g003","line_start":200,"line_end":200,"original":"\\textit{微兴奋性突触后电位}","replacement":"\\textit{微型终板电位}","category":"term_translation_error","severity":"major","rationale":"与 g002 同一指称，且本句“远小于 1.0 毫伏……”比较的正是自发微终板电位幅度，统一为“微型终板电位”。","confidence":0.8,"basis":"同 g001、g002"},
+  {"id":"g004","line_start":206,"line_end":206,"original":"\\textit{微兴奋性突触后电位}","replacement":"\\textit{微型终板电位}","category":"term_translation_error","severity":"major","rationale":"“每个……代表多分子包或‘量子’递质的作用”是 MEPP 的量子解释，所指即微型终板电位；与第 195/198 行统一。","confidence":0.78,"basis":"同 g001、g002；chap15 第 303 行同义表述用“微型终板电位”"},
+  {"id":"g005","line_start":201,"line_end":201,"original":"基准波动","replacement":"基线波动","category":"term_translation_error","severity":"minor","rationale":"baseline fluctuation 的 baseline 指记录“基线”，译“基准”系 benchmark/standard 之义，与电生理语境不符；本节末句已用“该噪声”承接同一现象。","confidence":0.88,"basis":"中文电生理惯用“基线噪声/基线波动”；第 202 行“该噪声”"},
+  {"id":"g006","line_start":201,"line_end":201,"original":"“噪音”","replacement":"“噪声”","category":"term_unification","severity":"minor","rationale":"同一 noise 在本行作“噪音”、下一行作“噪声”；“噪音”专指听觉声学噪声，电生理信号应统一为“噪声”。","confidence":0.9,"basis":"本小节第 202 行“该噪声”；中文神经科学规范术语“噪声”"}
+ ],
+ "inventory":[
+  {"kind":"concept","zh":"运动终板","en":"motor end-plate","source":"pdf","line_start":193},
+  {"kind":"concept","zh":"终板电位","en":"end-plate potential (EPP)","source":"pdf","line_start":194},
+  {"kind":"concept","zh":"兴奋性突触后电位","en":"excitatory postsynaptic potential (EPSP)","source":"glossary","line_start":194},
+  {"kind":"concept","zh":"微终板电位（微型终板电位）","en":"miniature end-plate potential (MEPP)","source":"inferred","line_start":195},
+  {"kind":"concept","zh":"自发电位","en":"spontaneous potential","source":"inferred","line_start":193},
+  {"kind":"concept","zh":"箭毒","en":"curare","source":"inferred","line_start":194},
+  {"kind":"concept","zh":"量子","en":"quantum","source":"inferred","line_start":206},
+  {"kind":"concept","zh":"量子假说","en":"quantal hypothesis","source":"inferred","line_start":208},
+  {"kind":"concept","zh":"离散包","en":"discrete packets","source":"pdf","line_start":191},
+  {"kind":"concept","zh":"多分子包","en":"multimolecular packet","source":"inferred","line_start":206},
+  {"kind":"abbrev","zh":"乙酰胆碱","en":"acetylcholine (ACh)","source":"glossary","line_start":193},
+  {"kind":"symbol","zh":"毫伏","en":"millivolt (mV)","source":"inferred","line_start":193},
+  {"kind":"symbol","zh":"微伏","en":"microvolt (µV)","source":"inferred","line_start":202},
+  {"kind":"style","zh":"人名与术语用 \\textit{} 斜体","en":"italicized proper names and terms","source":"inferred","line_start":199},
+  {"kind":"style","zh":"数字与单位间加空格（0.5–1.0 毫伏）","en":"thin space between number and unit","source":"inferred","line_start":193}
+ ],
+ "conflicts":[
+  {"en":"miniature end-plate potential (MEPP)","variants":["微终板电位","微型终板电位","微兴奋性突触后电位"],"proposed_canonical":"微型终板电位","basis":"本节第 195/198 行与第 199/200/206 行同指一物；chap15 同一实验段落统一作“微型终板电位”；本章第 99 行说明该突触的 EPSP 即终板电位，故不应另立“微兴奋性突触后电位”（g001–g004）"},
+  {"en":"baseline","variants":["基准波动","基线波动"],"proposed_canonical":"基线波动","basis":"“基准”为 benchmark 义，电生理记录基线作“基线”（g005）"},
+  {"en":"noise","variants":["噪音","噪声"],"proposed_canonical":"噪声","basis":"同一 noise 相邻两行两种写法；信号噪声规范译“噪声”（g006）"}
+ ],
+ "notes":"提示：chap0/preface.tex 第 4424 行术语表将 mEPSP 登记为“微兴奋性突触后电位”，与 chap15 及本章正文的“微型终板电位”冲突，建议由术语表维护方回改（不在本单元可改范围）。第 193 行“平均速率约为 1 毫伏每秒”疑为速率单位误译（应为“每秒约 1 次”），属数据/单位准确性问题，未提 patch。第 207 行“大型兴奋性突触后电位”的“大型”宜作“大幅度”，属搭配问题，留语法 agent。第 202 行“统计成分”疑对应 statistical properties，因英文摘录未覆盖该段，未改。第 194 行“时间过程”与本章第 112/681 行“时间进程”不一致，但全书两词各约 30 处，无统一依据，仅记录。"}

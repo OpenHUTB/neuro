@@ -1,19 +1,31 @@
 [
  {
-  "unit_id": "ch11_s004",
-  "line_start": 506,
+  "unit_id": "ch12_s002_ss002",
+  "line_start": 382,
   "candidates": [
    {
-    "original": "杆状光受体和锥状光受体",
-    "replacement": "视杆细胞和视锥细胞",
+    "original": "许多单独的",
+    "replacement": "许多单个",
     "agent": "grammar",
-    "basis": "视网膜光感受器的通行中文名为视杆细胞、视锥细胞；与第507行同段用例一致"
+    "basis": "style_rules 一.8；同小节图注 A 用“个体/单通道”"
    },
    {
-    "original": "杆状光受体和锥状光受体释放神经递质谷氨酸",
-    "replacement": "视杆细胞和视锥细胞释放神经递质谷氨酸",
+    "original": "终板总电流",
+    "replacement": "总终板电流",
     "agent": "terms",
-    "basis": "本段内部一致（第 507 行）+ 术语表 cone cell=视锥细胞 + 通行译法"
+    "basis": "chap12 第 371、376、388 行均作“总终板电流”；英文 total end-plate current"
+   },
+   {
+    "original": "时间进程",
+    "replacement": "时间过程",
+    "agent": "terms",
+    "basis": "chap 目录统计：时间过程 32 次、时间进程 26 次；chap12 第 172、194 行用“时间过程”"
+   },
+   {
+    "original": "许多单独的乙酰胆碱受体通道",
+    "replacement": "许多单个乙酰胆碱受体通道",
+    "agent": "terms",
+    "basis": "本段第 369、371、388 行均用“单个（通道）”；英文 individual"
    }
   ]
  }

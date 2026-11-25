@@ -1,0 +1,14 @@
+{"schema_version":"1.0","unit_id":"ch12_s001_ss002","agent":"grammar","status":"ok",
+ "patches":[
+  {"id":"g001","line_start":193,"line_end":193,"original":"平均速率约为 1 毫伏每秒","replacement":"平均速率约为每秒 1 次","category":"错别字","severity":"major","rationale":"自发去极化的“平均速率”指事件发生频次，与后文“1 毫伏每秒”的电压变化率单位自相矛盾，应为计数率“每秒 1 次”。","confidence":0.82,"basis":"语境：自发微终板电位的发生频率约 1 次/秒；单位与中心语“速率”冲突"},
+  {"id":"g002","line_start":198,"line_end":198,"original":"微型终板电位","replacement":"微终板电位","category":"术语翻译错误","severity":"minor","rationale":"本小节第 195 行已定名“微终板电位”，此处“微型终板电位”为同节内的局部异译，仅就本行修正，不涉全书统一。","confidence":0.78,"basis":"同节第 195 行“它们被命名为\\textit{微终板电位}”"},
+  {"id":"g003","line_start":198,"line_end":198,"original":"的小而固定的尺寸？","replacement":"的幅度为何小而固定？","category":"搭配不当","severity":"minor","rationale":"“尺寸”用于电位这类电信号不合汉语搭配习惯，应指电位的幅度；同时补出“为何”，使设问指向成因，句子更完整。","confidence":0.7,"basis":"搭配习惯：电位用“幅度/波幅”，不用“尺寸”"},
+  {"id":"g004","line_start":199,"line_end":199,"original":"测试了","replacement":"考察了","category":"搭配不当","severity":"minor","rationale":"“测试……的可能性”动宾搭配不合汉语习惯，“考察/检验……的可能性”才是通行说法。","confidence":0.6,"basis":"动宾搭配习惯"},
+  {"id":"g005","line_start":200,"line_end":200,"original":"远小于 1.0 毫伏\\textit{微兴奋性突触后电位}的","replacement":"远小于 1.0 毫伏的\\textit{微兴奋性突触后电位}","category":"成分残缺","severity":"major","rationale":"“远小于 1.0 毫伏”作定语修饰中心语，缺少结构助词“的”，导致“1.0 毫伏”与术语直接相连、定语边界不清；补“的”后限定关系明确。","confidence":0.85,"basis":"结构助词缺失，定语与中心语黏连"},
+  {"id":"g006","line_start":201,"line_end":201,"original":"“噪音”","replacement":"“噪声”","category":"术语翻译错误","severity":"minor","rationale":"紧邻的第 202 行统一用“噪声”，此处引号内的“噪音”为同段异体表述；电生理语境通行“噪声”，仅改本处用词。","confidence":0.6,"basis":"同段第 202 行“该噪声”；电生理通行译名"},
+  {"id":"g007","line_start":203,"line_end":203,"original":"第一个提示线索","replacement":"第一条线索","category":"搭配不当","severity":"minor","rationale":"“提示”与“线索”语义重复，且“线索”的量词为“条”，改为“第一条线索”。","confidence":0.68,"basis":"语义重复、量词搭配（条）"},
+  {"id":"g008","line_start":207,"line_end":207,"original":"由刺激诱发的大型\\textit{兴奋性突触后电位}由整数个量子组成","replacement":"刺激诱发的\\textit{兴奋性突触后电位}幅度较大，由整数个量子组成","category":"搭配不当","severity":"minor","rationale":"“大型”修饰电位不当，电信号应说“幅度较大”；同时原句两个“由”连用使句子杂沓，改为分句后语义清晰。","confidence":0.6,"basis":"搭配习惯：电位用“幅度大/小”；句式杂沓"}
+ ],
+ "inventory":[],
+ "conflicts":[],
+ "notes":"本行范围内另有“微兴奋性突触后电位”与“微终板电位”并用现象，属全书译名统一问题，仅在第 198 行提出局部修正，未在 conflicts 中登记。"}

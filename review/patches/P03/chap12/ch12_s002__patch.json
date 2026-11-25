@@ -1,0 +1,65 @@
+{
+ "unit_id": "ch12_s002",
+ "applied": [
+  {
+   "unit_id": "ch12_s002",
+   "line_start": 214,
+   "original": "产生产生去极化",
+   "replacement": "产生去极化",
+   "category": "错别字",
+   "severity": "major",
+   "rationale": "句首动词重复出现“产生产生”，属多字重出，读来不成句，应删去一个“产生”。",
+   "basis": "原文比对；汉语无“产生产生”叠用形式",
+   "confidence": 0.97,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch12_s002",
+   "line_start": 231,
+   "original": "贴片电极",
+   "replacement": "膜片电极",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "同图为“膜片钳技术”（patch clamp），patch electrode 通行译名为“膜片电极”，“贴片电极”为误译且与上下文术语不一致。",
+   "basis": "通行电生理译法；同小节 230 行“膜片钳技术”",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch12_s002",
+   "line_start": 242,
+   "original": "打开之间的时间差异很大",
+   "replacement": "两次打开之间的间隔差异很大",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“打开之间的时间”缺限定成分，且与前面的“持续时间”共用“时间”造成歧义；补出“两次”“间隔”后语义明确。",
+   "basis": "原文语义：每次开放的持续时间与两次开放之间的间隔",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch12_s002",
+   "line_start": 244,
+   "original": "描述放射性衰变指数时间过程",
+   "replacement": "描述放射性衰变的指数时间过程",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“放射性衰变指数时间过程”缺结构助词“的”，名词串连致修饰关系不清。",
+   "basis": "汉语定中结构需“的”分隔；下行“放射性衰变的半衰期”可参照",
+   "confidence": 0.65,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch12_s002",
+   "line_start": 245,
+   "original": "，因此无法准确预测",
+   "replacement": "，无法准确预测",
+   "category": "句式杂糅",
+   "severity": "minor",
+   "rationale": "“由于……，因此……”因果关联词重复，属两种句式硬拼；删去“因此”后由“由于”单独承担因果，句子更简洁。",
+   "basis": "汉语关联词不并用的通例",
+   "confidence": 0.6,
+   "agent": "grammar"
+  }
+ ]
+}
