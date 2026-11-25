@@ -18,6 +18,18 @@ ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "review"
 CATEGORIES = {"错别字", "成分残缺", "搭配不当", "语序不当", "句式杂糅",
               "指代不明", "标点误用", "术语翻译错误", "术语统一", "体例统一"}
+# Agents sometimes emit English slugs; map them onto the canonical enum instead
+# of dropping an otherwise valid patch.
+CATEGORY_ALIASES = {
+    "term-unification": "术语统一", "term.unify": "术语统一", "term_unify": "术语统一",
+    "术语统一": "术语统一", "style-term": "术语统一", "style.term": "术语统一",
+    "term-translation": "术语翻译错误", "term.translation": "术语翻译错误",
+    "term_translation": "术语翻译错误", "term.person_name": "术语翻译错误",
+    "术语翻译错误": "术语翻译错误",
+    "体例": "体例统一", "style": "体例统一", "style-consistency": "体例统一",
+    "typography": "体例统一", "标点": "标点误用", "punctuation": "标点误用",
+    "typo": "错别字", "错别字": "错别字",
+}
 SEVERITIES = {"critical", "major", "minor"}
 
 
@@ -180,7 +192,8 @@ def main() -> None:
                     old = str(raw["original"])
                     new = str(raw["replacement"])
                     conf = float(raw.get("confidence", 1.0))
-                    cat = str(raw.get("category", ""))
+                    cat = str(raw.get("category", "")).strip()
+                    cat = CATEGORY_ALIASES.get(cat.lower(), CATEGORY_ALIASES.get(cat, cat))
                 except Exception as exc:
                     quarantined.append({"unit_id": uid, "reason": f"bad_patch:{exc}"})
                     continue

@@ -3750,3 +3750,216 @@
 {"unit_id": "ch12_s002_ss002", "kind": "concept", "zh": "时间过程/时间进程", "en": "time course", "source": "inferred", "line_start": 382}
 {"unit_id": "ch12_s002_ss002", "kind": "concept", "zh": "总终板电流", "en": "total end-plate current", "source": "inferred", "line_start": 382}
 {"unit_id": "ch12_s002_ss002", "kind": "style", "zh": "单位写法（纳安/皮安/毫秒，中文全称）", "en": "unit style: nA/pA/ms in Chinese names", "source": "inferred", "line_start": 371}
+{"unit_id": "ch00_gp1", "kind": "concept", "zh": "γ-氨基丁酸", "en": "γ-aminobutyric acid (GABA)", "source": "glossary", "line_start": 73}
+{"unit_id": "ch00_gp1", "kind": "abbrev", "zh": "动作电位", "en": "action potential (AP)", "source": "glossary", "line_start": 163}
+{"unit_id": "ch00_gp1", "kind": "concept", "zh": "活性带", "en": "active zone", "source": "glossary", "line_start": 173}
+{"unit_id": "ch00_gp1", "kind": "abbrev", "zh": "三磷酸腺苷", "en": "adenosine triphosphate (ATP)", "source": "glossary", "line_start": 203}
+{"unit_id": "ch00_gp1", "kind": "concept", "zh": "杏仁核", "en": "amygdala; amygdaloid (Am)", "source": "glossary", "line_start": 384}
+{"unit_id": "ch00_gp1", "kind": "abbrev", "zh": "前扣带皮层", "en": "anterior cingulate cortex (ACC)", "source": "glossary", "line_start": 482}
+{"unit_id": "ch00_gp1", "kind": "concept", "zh": "拮抗肌", "en": "antagonist muscle", "source": "glossary", "line_start": 530}
+{"unit_id": "ch00_gp1", "kind": "concept", "zh": "桶状皮层", "en": "Barrel cortex", "source": "glossary", "line_start": 707}
+{"unit_id": "ch00_gp1", "kind": "concept", "zh": "基底神经节", "en": "basal ganglia", "source": "glossary", "line_start": 720}
+{"unit_id": "ch00_gp1", "kind": "abbrev", "zh": "脑源性神经营养因子", "en": "brain derived neurotrophic factor (BDNF)", "source": "glossary", "line_start": 878}
+{"unit_id": "ch00_gp1", "kind": "abbrev", "zh": "钙/钙调蛋白依赖性蛋白激酶Ⅱ", "en": "Calcium-calmodulin (CaM)-dependent protein kinase II (CaMKII)", "source": "glossary", "line_start": 955}
+{"unit_id": "ch00_gp1", "kind": "abbrev", "zh": "环磷酸腺苷应答元件结合蛋白", "en": "cAMP response element binding protein (CREB)", "source": "glossary", "line_start": 973}
+{"unit_id": "ch00_gp1", "kind": "abbrev", "zh": "CREB结合蛋白", "en": "CREB binding protein (CBP)", "source": "glossary", "line_start": 1517}
+{"unit_id": "ch00_gp1", "kind": "concept", "zh": "小脑叶", "en": "cerebellar folia", "source": "glossary", "line_start": 1108}
+{"unit_id": "ch00_gp1", "kind": "concept", "zh": "小脑绒球", "en": "cerebellar flocculus", "source": "glossary", "line_start": 1111}
+{"unit_id": "ch00_gp1", "kind": "concept", "zh": "小脑小叶", "en": "cerebellar lobule", "source": "glossary", "line_start": 1117}
+{"unit_id": "ch00_gp1", "kind": "abbrev", "zh": "中枢神经系统", "en": "central nervous system (CNS)", "source": "glossary", "line_start": 1086}
+{"unit_id": "ch00_gp1", "kind": "concept", "zh": "条件反应", "en": "conditioned response (CR)", "source": "glossary", "line_start": 1382}
+{"unit_id": "ch00_gp1", "kind": "concept", "zh": "条件刺激", "en": "conditioned stimulus (CS)", "source": "glossary", "line_start": 1385}
+{"unit_id": "ch00_gp1", "kind": "abbrev", "zh": "深部脑刺激", "en": "deep brain stimulation (DBS)", "source": "glossary", "line_start": 1704}
+{"unit_id": "ch00_gp1", "kind": "abbrev", "zh": "脱氧核糖核酸", "en": "DeoxyriboNucleic Acid (DNA)", "source": "glossary", "line_start": 1758}
+{"unit_id": "ch00_gp1", "kind": "abbrev", "zh": "多巴胺转运蛋白", "en": "dopamine transporter (DAT)", "source": "glossary", "line_start": 1854}
+{"unit_id": "ch00_gp1", "kind": "abbrev", "zh": "背根神经节", "en": "dorsal root ganglion (DRG)", "source": "glossary", "line_start": 1885}
+{"unit_id": "ch00_gp1", "kind": "abbrev", "zh": "兴奋性突触后电流", "en": "excitatory postsynaptic currents (EPSCs)", "source": "glossary", "line_start": 2231}
+{"unit_id": "ch00_gp1", "kind": "abbrev", "zh": "兴奋性突触后电位", "en": "Excitatory PostSynaptic Potential (EPSP)", "source": "glossary", "line_start": 2234}
+{"unit_id": "ch00_gp1", "kind": "abbrev", "zh": "功能性核磁共振成像", "en": "functional magnetic resonance imaging (fMRI)", "source": "glossary", "line_start": 2550}
+{"unit_id": "ch00_gp1", "kind": "concept", "zh": "记忆痕迹", "en": "engram", "source": "glossary", "line_start": 2138}
+{"unit_id": "ch00_gp1", "kind": "concept", "zh": "外显记忆", "en": "explicit memory", "source": "glossary", "line_start": 2249}
+{"unit_id": "ch00_gp1", "kind": "concept", "zh": "情景记忆", "en": "episodic memory", "source": "glossary", "line_start": 2177}
+{"unit_id": "ch00_gp1", "kind": "concept", "zh": "激活率", "en": "firing rate", "source": "glossary", "line_start": 2384}
+{"unit_id": "ch00_gp1", "kind": "concept", "zh": "γ运动神经元", "en": "gamma motor neuron", "source": "glossary", "line_start": 2586}
+{"unit_id": "ch00_gp1", "kind": "concept", "zh": "间隙连接通道", "en": "gap-junction channel", "source": "glossary", "line_start": 2610}
+{"unit_id": "ch00_gp1", "kind": "style", "zh": "“综合征”统一作“综合症”", "en": "syndrome rendering convention", "source": "glossary", "line_start": 325}
+{"unit_id": "ch00_gp1", "kind": "style", "zh": "脑皮层统一作“皮层”（与肾上腺皮质区分）", "en": "cortex rendering convention", "source": "glossary", "line_start": 1483}
+{"unit_id": "ch00_gp2", "kind": "concept", "zh": "胶质细胞", "en": "glial cell (G)", "source": "glossary", "line_start": 2720}
+{"unit_id": "ch00_gp2", "kind": "abbrev", "zh": "谷氨酸脱羧酶", "en": "glutamate decarboxylase (GAD)", "source": "glossary", "line_start": 2756}
+{"unit_id": "ch00_gp2", "kind": "concept", "zh": "甘氨酸", "en": "Glycine (Gly)", "source": "glossary", "line_start": 2780}
+{"unit_id": "ch00_gp2", "kind": "concept", "zh": "高尔基腱器", "en": "Golgi tendon organ", "source": "glossary", "line_start": 2813}
+{"unit_id": "ch00_gp2", "kind": "concept", "zh": "网格细胞", "en": "grid cell", "source": "glossary", "line_start": 2852}
+{"unit_id": "ch00_gp2", "kind": "concept", "zh": "生长激素释放激素", "en": "growth hormone-releasing hormone (GHRH)", "source": "glossary", "line_start": 2864}
+{"unit_id": "ch00_gp2", "kind": "concept", "zh": "毛细胞", "en": "hair cell", "source": "glossary", "line_start": 2927}
+{"unit_id": "ch00_gp2", "kind": "concept", "zh": "赫布可塑性", "en": "Hebbian plasticity", "source": "glossary", "line_start": 2993}
+{"unit_id": "ch00_gp2", "kind": "concept", "zh": "内稳态", "en": "homeostasis", "source": "glossary", "line_start": 3094}
+{"unit_id": "ch00_gp2", "kind": "concept", "zh": "超柱", "en": "hypercolumn", "source": "glossary", "line_start": 3166}
+{"unit_id": "ch00_gp2", "kind": "abbrev", "zh": "下丘脑", "en": "hypothalamus (HT)", "source": "glossary", "line_start": 3194}
+{"unit_id": "ch00_gp2", "kind": "abbrev", "zh": "下丘", "en": "inferior colliculus (IC)", "source": "glossary", "line_start": 3257}
+{"unit_id": "ch00_gp2", "kind": "abbrev", "zh": "抑制性突触后电位", "en": "inhibitory postsynaptic potential (IPSP)", "source": "glossary", "line_start": 3290}
+{"unit_id": "ch00_gp2", "kind": "abbrev", "zh": "内侧苍白球", "en": "internal segment of the globus pallidus (GPi)", "source": "glossary", "line_start": 3384}
+{"unit_id": "ch00_gp2", "kind": "abbrev", "zh": "外侧膝状体核", "en": "lateral geniculate nucleus (LGN)", "source": "glossary", "line_start": 3789}
+{"unit_id": "ch00_gp2", "kind": "abbrev", "zh": "长时程增强", "en": "long-term potentiation (LTP)", "source": "glossary", "line_start": 3993}
+{"unit_id": "ch00_gp2", "kind": "concept", "zh": "内侧纵束", "en": "medial longitudinal fasciculus", "source": "glossary", "line_start": 4223}
+{"unit_id": "ch00_gp2", "kind": "concept", "zh": "中型多棘神经元", "en": "medium spiny neuron", "source": "glossary", "line_start": 4275}
+{"unit_id": "ch00_gp2", "kind": "symbol", "zh": "毫米汞柱", "en": "mm Hg", "source": "glossary", "line_start": 4454}
+{"unit_id": "ch00_gp2", "kind": "concept", "zh": "苔藓纤维", "en": "mossy fiber", "source": "glossary", "line_start": 4488}
+{"unit_id": "ch00_gp2", "kind": "abbrev", "zh": "运动单位", "en": "motor unit", "source": "glossary", "line_start": 4511}
+{"unit_id": "ch00_gp2", "kind": "concept", "zh": "肌梭", "en": "muscle spindle", "source": "glossary", "line_start": 4544}
+{"unit_id": "ch00_gp2", "kind": "concept", "zh": "髓磷脂碱性蛋白", "en": "myelin basic protein (MBP)", "source": "glossary", "line_start": 4571}
+{"unit_id": "ch00_gp2", "kind": "abbrev", "zh": "伏隔核", "en": "nucleus accumbens (NAcc)", "source": "glossary", "line_start": 4847}
+{"unit_id": "ch00_gp2", "kind": "abbrev", "zh": "N-甲基-D-天冬氨酸", "en": "N-Methyl-D-Aspartate (NMDA)", "source": "glossary", "line_start": 4886}
+{"unit_id": "ch00_gp2", "kind": "concept", "zh": "嗅球", "en": "olfactory bulb (OB)", "source": "glossary", "line_start": 4935}
+{"unit_id": "ch00_gp2", "kind": "concept", "zh": "视交叉", "en": "optic chiasm (OC)", "source": "glossary", "line_start": 4997}
+{"unit_id": "ch00_gp2", "kind": "concept", "zh": "催产素", "en": "oxytocin (OXY)", "source": "glossary", "line_start": 5082}
+{"unit_id": "ch00_gp2", "kind": "concept", "zh": "小清蛋白", "en": "parvalbumin (PV)", "source": "glossary", "line_start": 5204}
+{"unit_id": "ch00_gp2", "kind": "symbol", "zh": "氧分压", "en": "partial pressure of oxygen (PO2)", "source": "glossary", "line_start": 5198}
+{"unit_id": "ch00_gp2", "kind": "concept", "zh": "节律基因", "en": "per gene (per)", "source": "glossary", "line_start": 5302}
+{"unit_id": "ch00_gp2", "kind": "style", "zh": "中英对照条目体例（英文 && 中文，\\midrule 分隔）", "en": "bilingual glossary entry", "source": "inferred", "line_start": 2655}
+{"unit_id": "ch00_gp2", "kind": "style", "zh": "英文用维基百科链接、中文用百度百科链接", "en": "wiki link for English, baidu baike for Chinese", "source": "glossary", "line_start": 2927}
+{"unit_id": "ch00_gp3", "kind": "concept", "zh": "知觉恒常性", "en": "perceptual constancy", "source": "glossary", "line_start": 5308}
+{"unit_id": "ch00_gp3", "kind": "abbrev", "zh": "中脑导水管周围灰质", "en": "periaqueductal gray matter (PAG)", "source": "glossary", "line_start": 5317}
+{"unit_id": "ch00_gp3", "kind": "concept", "zh": "周期基因", "en": "Period genes (Per)", "source": "glossary", "line_start": 5332}
+{"unit_id": "ch00_gp3", "kind": "concept", "zh": "多聚腺苷酸尾", "en": "poly(A) tail", "source": "glossary", "line_start": 5510}
+{"unit_id": "ch00_gp3", "kind": "abbrev", "zh": "后顶叶皮层", "en": "posterior parietal cortex (PPC)", "source": "glossary", "line_start": 5525}
+{"unit_id": "ch00_gp3", "kind": "abbrev", "zh": "正电子发射断层成像", "en": "positron emission tomography (PET)", "source": "glossary", "line_start": 5603}
+{"unit_id": "ch00_gp3", "kind": "abbrev", "zh": "突触后致密物", "en": "postsynaptic density (PSD)", "source": "glossary", "line_start": 5620}
+{"unit_id": "ch00_gp3", "kind": "abbrev", "zh": "创伤后应激障碍", "en": "posttraumatic stress disorder (PTSD)", "source": "glossary", "line_start": 5650}
+{"unit_id": "ch00_gp3", "kind": "concept", "zh": "突触前末梢", "en": "presynaptic terminal", "source": "glossary", "line_start": 5698}
+{"unit_id": "ch00_gp3", "kind": "abbrev", "zh": "前阿黑皮素", "en": "proopiomelanocortin (POMC)", "source": "glossary", "line_start": 5763}
+{"unit_id": "ch00_gp3", "kind": "concept", "zh": "本体感觉", "en": "proprioception", "source": "glossary", "line_start": 5769}
+{"unit_id": "ch00_gp3", "kind": "concept", "zh": "锥体细胞", "en": "pyramidal cell", "source": "glossary", "line_start": 5889}
+{"unit_id": "ch00_gp3", "kind": "abbrev", "zh": "快速眼动", "en": "rapid eye movement (REM)", "source": "glossary", "line_start": 5946}
+{"unit_id": "ch00_gp3", "kind": "abbrev", "zh": "感兴趣区域", "en": "regions of interest (ROI)", "source": "glossary", "line_start": 6027}
+{"unit_id": "ch00_gp3", "kind": "abbrev", "zh": "压后皮层复合体", "en": "retrosplenial complex (RSC)", "source": "glossary", "line_start": 6091}
+{"unit_id": "ch00_gp3", "kind": "abbrev", "zh": "可溶性N-乙基马来酰亚胺敏感因子附着受体", "en": "soluble N-ethylmaleimide-sensitive factor attachment receptors (SNAREs)", "source": "glossary", "line_start": 6657}
+{"unit_id": "ch00_gp3", "kind": "concept", "zh": "纹状体", "en": "striatum (STR)", "source": "glossary", "line_start": 6836}
+{"unit_id": "ch00_gp3", "kind": "abbrev", "zh": "黑质致密部", "en": "substantia nigra pars compacta (SNc)", "source": "glossary", "line_start": 6879}
+{"unit_id": "ch00_gp3", "kind": "abbrev", "zh": "黑质网状部", "en": "substantia nigra pars reticulata (SNr)", "source": "glossary", "line_start": 6882}
+{"unit_id": "ch00_gp3", "kind": "abbrev", "zh": "丘脑底核", "en": "subthalamic nucleus (STN)", "source": "glossary", "line_start": 6888}
+{"unit_id": "ch00_gp3", "kind": "abbrev", "zh": "脑室下区", "en": "subventricular zone (SVZ)", "source": "glossary", "line_start": 6901}
+{"unit_id": "ch00_gp3", "kind": "abbrev", "zh": "穹窿下器", "en": "subfornical organ (SFO)", "source": "glossary", "line_start": 6919}
+{"unit_id": "ch00_gp3", "kind": "abbrev", "zh": "辅助运动区", "en": "supplementary motor area (SMA)", "source": "glossary", "line_start": 6965}
+{"unit_id": "ch00_gp3", "kind": "concept", "zh": "强直收缩", "en": "tetanus", "source": "glossary", "line_start": 7120}
+{"unit_id": "ch00_gp3", "kind": "abbrev", "zh": "经颅磁刺激", "en": "transcranial magnetic stimulation (TMS)", "source": "glossary", "line_start": 7304}
+{"unit_id": "ch00_gp3", "kind": "abbrev", "zh": "瞬时受体电位", "en": "transient receptor potential (TRP)", "source": "glossary", "line_start": 7331}
+{"unit_id": "ch00_gp3", "kind": "symbol", "zh": "初级视觉皮层（V1）", "en": "V1", "source": "glossary", "line_start": 7528}
+{"unit_id": "ch00_gp3", "kind": "concept", "zh": "血管加压素", "en": "vasopressin (VAS)", "source": "glossary", "line_start": 7558}
+{"unit_id": "ch00_gp3", "kind": "abbrev", "zh": "腹后外侧核", "en": "ventral posterior lateral nucleus (VPL)", "source": "glossary", "line_start": 7588}
+{"unit_id": "ch00_gp3", "kind": "abbrev", "zh": "腹侧被盖区", "en": "ventral tegmental area (VTA)", "source": "glossary", "line_start": 7613}
+{"unit_id": "ch00_gp3", "kind": "style", "zh": "术语表英文维基、中文百度百科链接体例", "en": "glossary hyperlink convention", "source": "glossary", "line_start": 5308}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "心理生物学", "en": "the biology of the mind", "source": "glossary", "line_start": 21}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "连接特异性", "en": "connectional specificity", "source": "glossary", "line_start": 51}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "神经元学说", "en": "neuron doctrine", "source": "pdf", "line_start": 146}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "合胞体", "en": "syncytium", "source": "glossary", "line_start": 143}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "生长锥", "en": "growth cone", "source": "pdf", "line_start": 152}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "颅相学", "en": "phrenology", "source": "inferred", "line_start": 220}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "相面术", "en": "physiognomy", "source": "glossary", "line_start": 209}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "整体论", "en": "holism", "source": "inferred", "line_start": 235}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "整合场理论", "en": "aggregate field theory", "source": "glossary", "line_start": 788}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "整体活动理论", "en": "theory of mass action", "source": "glossary", "line_start": 560}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "细胞连接主义", "en": "cellular connectionism", "source": "inferred", "line_start": 243}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "失语症", "en": "aphasia", "source": "inferred", "line_start": 436}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "布洛卡区", "en": "Broca area", "source": "inferred", "line_start": 451}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "韦尼克区", "en": "Wernicke area", "source": "inferred", "line_start": 498}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "弓状束", "en": "arcuate fasciculus", "source": "inferred", "line_start": 500}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "传导性失语", "en": "conduction aphasia", "source": "glossary", "line_start": 512}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "细胞构筑", "en": "cytoarchitecture", "source": "inferred", "line_start": 523}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "布罗德曼分区", "en": "Brodmann areas", "source": "inferred", "line_start": 524}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "联合皮层", "en": "association cortex", "source": "inferred", "line_start": 499}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "背侧视觉通路", "en": "dorsal visual pathway", "source": "inferred", "line_start": 652}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "如何通路", "en": "how pathway", "source": "inferred", "line_start": 652}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "内容通路", "en": "what pathway", "source": "glossary", "line_start": 653}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "神经机能联系不能", "en": "diaschisis", "source": "inferred", "line_start": 672}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "内隐记忆", "en": "implicit memory", "source": "inferred", "line_start": 329}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "外显记忆", "en": "explicit memory", "source": "inferred", "line_start": 330}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "表征", "en": "representation", "source": "inferred", "line_start": 690}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "可供性", "en": "affordance", "source": "inferred", "line_start": 736}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "模块化组织", "en": "modular organization", "source": "inferred", "line_start": 667}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "优势半球", "en": "dominant hemisphere", "source": "inferred", "line_start": 474}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "基底神经节", "en": "basal ganglia", "source": "glossary", "line_start": 291}
+{"unit_id": "ch01_all", "kind": "concept", "zh": "初级体感皮层", "en": "primary somatosensory cortex", "source": "glossary", "line_start": 371}
+{"unit_id": "ch01_all", "kind": "abbrev", "zh": "功能性核磁共振成像", "en": "functional magnetic resonance imaging (fMRI)", "source": "glossary", "line_start": 592}
+{"unit_id": "ch01_all", "kind": "abbrev", "zh": "中枢神经系统", "en": "central nervous system (CNS)", "source": "glossary", "line_start": 286}
+{"unit_id": "ch01_all", "kind": "abbrev", "zh": "脑脊液", "en": "cerebrospinal fluid (CSF)", "source": "glossary", "line_start": 388}
+{"unit_id": "ch01_all", "kind": "symbol", "zh": "X 轴/ Y 轴/ Z 轴", "en": "X/Y/Z axis", "source": "inferred", "line_start": 14}
+{"unit_id": "ch01_all", "kind": "style", "zh": "第 N 区（布罗德曼分区编号）", "en": "area N", "source": "inferred", "line_start": 538}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "遗传力", "en": "heritability", "source": "inferred", "line_start": 22}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "脱氧核糖核酸", "en": "deoxyribonucleic acid (DNA)", "source": "glossary", "line_start": 63}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "核糖核酸", "en": "ribonucleic acid (RNA)", "source": "glossary", "line_start": 68}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "信使核糖核酸", "en": "messenger RNA (mRNA)", "source": "glossary", "line_start": 83}
+{"unit_id": "ch02_all", "kind": "abbrev", "zh": "碱基对（bp）", "en": "base pair (bp)", "source": "glossary", "line_start": 69}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "外显子", "en": "exon", "source": "inferred", "line_start": 85}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "内含子", "en": "intron", "source": "inferred", "line_start": 85}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "剪接", "en": "splicing", "source": "glossary", "line_start": 96}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "等位基因", "en": "allele", "source": "glossary", "line_start": 159}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "基因座", "en": "locus", "source": "glossary", "line_start": 130}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "基因型", "en": "genotype", "source": "inferred", "line_start": 165}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "表现型", "en": "phenotype", "source": "inferred", "line_start": 165}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "点突变", "en": "point mutation", "source": "glossary", "line_start": 199}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "新生突变", "en": "de novo mutation", "source": "glossary", "line_start": 222}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "拷贝数变异", "en": "copy number variation (CNV)", "source": "glossary", "line_start": 230}
+{"unit_id": "ch02_all", "kind": "abbrev", "zh": "单核苷酸多态性（SNP）", "en": "single nucleotide polymorphism (SNP)", "source": "glossary", "line_start": 1132}
+{"unit_id": "ch02_all", "kind": "abbrev", "zh": "全基因组关联研究（GWAS）", "en": "genome-wide association study (GWAS)", "source": "glossary", "line_start": 914}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "节律基因（per）", "en": "period gene (per)", "source": "glossary", "line_start": 481}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "周期蛋白", "en": "PER protein", "source": "glossary", "line_start": 513}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "时钟基因", "en": "clock gene", "source": "glossary", "line_start": 524}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "时钟蛋白", "en": "CLOCK protein", "source": "glossary", "line_start": 544}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "无节律蛋白", "en": "TIM (timeless)", "source": "glossary", "line_start": 569}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "转录振荡", "en": "transcriptional oscillator", "source": "glossary", "line_start": 314}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "觅食基因", "en": "foraging gene", "source": "glossary", "line_start": 642}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "神经肽受体", "en": "neuropeptide receptor (npr)", "source": "glossary", "line_start": 693}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "催产素", "en": "oxytocin (OXY)", "source": "glossary", "line_start": 701}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "加压素", "en": "vasopressin (VAS)", "source": "glossary", "line_start": 701}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "血管加压素受体", "en": "vasopressin receptor (V1a)", "source": "glossary", "line_start": 711}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "孤独症谱系障碍", "en": "autism spectrum disorder (ASD)", "source": "glossary", "line_start": 777}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "威廉综合症", "en": "Williams syndrome", "source": "glossary", "line_start": 772}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "雷特综合症", "en": "Rett syndrome", "source": "glossary", "line_start": 814}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "脆性X综合症", "en": "fragile X syndrome", "source": "inferred", "line_start": 798}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "苯丙酮尿症", "en": "phenylketonuria (PKU)", "source": "inferred", "line_start": 745}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "主要组织相容性复合体", "en": "major histocompatibility complex (MHC)", "source": "inferred", "line_start": 927}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "四环素激活因子", "en": "tetracycline transactivator (tTA)", "source": "glossary", "line_start": 381}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "四环素响应元件", "en": "tetracycline-responsive element (TRE)", "source": "glossary", "line_start": 379}
+{"unit_id": "ch02_all", "kind": "concept", "zh": "光照期", "en": "light period (LP)", "source": "glossary", "line_start": 536}
+{"unit_id": "ch02_all", "kind": "style", "zh": "菌株／品系", "en": "strain", "source": "inferred", "line_start": 336}
+{"unit_id": "ch02_all", "kind": "style", "zh": "基因符号斜体（per、Clock、pdf 等）", "en": "gene symbol italics", "source": "inferred", "line_start": 607}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "神经细胞（神经元）", "en": "nerve cell / neuron", "source": "pdf", "line_start": 10}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "胶质细胞", "en": "glial cell (glia)", "source": "glossary", "line_start": 40}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "细胞体（胞体）", "en": "cell body / soma", "source": "pdf", "line_start": 67}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "树突", "en": "dendrite", "source": "pdf", "line_start": 69}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "轴突", "en": "axon", "source": "pdf", "line_start": 69}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "突触前末梢", "en": "presynaptic terminal", "source": "glossary", "line_start": 45}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "突触间隙", "en": "synaptic cleft", "source": "glossary", "line_start": 104}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "郎飞结", "en": "node of Ranvier", "source": "glossary", "line_start": 58}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "髓鞘", "en": "myelin sheath", "source": "pdf", "line_start": 58}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "起始段", "en": "initial segment", "source": "glossary", "line_start": 73}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "触发区", "en": "trigger zone", "source": "glossary", "line_start": 500}
+{"unit_id": "ch03_all", "kind": "abbrev", "zh": "动作电位（全章未用缩写 AP）", "en": "action potential (AP)", "source": "glossary", "line_start": 74}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "全有或全无", "en": "all-or-none", "source": "glossary", "line_start": 74}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "静息膜电位", "en": "resting membrane potential", "source": "inferred", "line_start": 376}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "去极化", "en": "depolarization", "source": "inferred", "line_start": 419}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "超极化", "en": "hyperpolarization", "source": "inferred", "line_start": 420}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "受体电位", "en": "receptor potential", "source": "glossary", "line_start": 428}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "突触电位", "en": "synaptic potential", "source": "inferred", "line_start": 470}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "神经递质", "en": "neurotransmitter", "source": "inferred", "line_start": 559}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "突触小泡", "en": "synaptic vesicle", "source": "inferred", "line_start": 562}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "发散", "en": "divergence", "source": "inferred", "line_start": 302}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "汇聚", "en": "convergence", "source": "glossary", "line_start": 306}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "前馈抑制", "en": "feedforward inhibition", "source": "inferred", "line_start": 331}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "反馈抑制", "en": "feedback inhibition", "source": "inferred", "line_start": 349}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "牵张反射", "en": "stretch reflex", "source": "glossary", "line_start": 261}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "膝跳反射", "en": "knee-jerk reflex", "source": "glossary", "line_start": 260}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "肌梭", "en": "muscle spindle", "source": "glossary", "line_start": 280}
+{"unit_id": "ch03_all", "kind": "abbrev", "zh": "股四头肌（未使用缩写 QUAD）", "en": "quadriceps (QUAD)", "source": "glossary", "line_start": 252}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "传入神经元", "en": "afferent neuron", "source": "glossary", "line_start": 193}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "中间神经元", "en": "interneuron", "source": "inferred", "line_start": 207}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "投射中间神经元", "en": "projection interneuron", "source": "glossary", "line_start": 208}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "抑制性中间神经元", "en": "inhibitory interneuron", "source": "glossary", "line_start": 211}
+{"unit_id": "ch03_all", "kind": "abbrev", "zh": "运动神经元（未使用缩写 MN）", "en": "motor neuron (MN)", "source": "glossary", "line_start": 199}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "连接特异性", "en": "connectional specificity", "source": "glossary", "line_start": 136}
+{"unit_id": "ch03_all", "kind": "concept", "zh": "激活率", "en": "firing rate", "source": "glossary", "line_start": 643}
+{"unit_id": "ch03_all", "kind": "symbol", "zh": "膜电位（–65 毫伏）", "en": "membrane potential (mV)", "source": "inferred", "line_start": 378}
+{"unit_id": "ch03_all", "kind": "symbol", "zh": "Na⁺/K⁺ 泵", "en": "Na+/K+ pump", "source": "inferred", "line_start": 387}
+{"unit_id": "ch03_all", "kind": "style", "zh": "人名斜体并用间隔号（\\textit{拉蒙$\\cdot$卡哈尔}）", "en": "italicized personal names with middle dot", "source": "inferred", "line_start": 81}
+{"unit_id": "ch03_all", "kind": "style", "zh": "数量用阿拉伯数字（4 个区域、2 种突起）", "en": "Arabic numerals for counts", "source": "inferred", "line_start": 358}
+{"unit_id": "ch03_all", "kind": "style", "zh": "缩写改用中文全称（如信使核糖核酸、中枢神经系统）", "en": "spell out abbreviations in Chinese", "source": "inferred", "line_start": 217}

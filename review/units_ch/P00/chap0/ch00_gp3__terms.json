@@ -1,0 +1,470 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch00_gp3",
+  "agent": "terms",
+  "status": "flagged",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 5311,
+      "line_end": 5311,
+      "original": "感知零点",
+      "replacement": "知觉零点",
+      "category": "term_unification",
+      "severity": "minor",
+      "rationale": "The glossary translates perceptual constancy as 知觉恒常性 (line 5308), so perceptual should consistently be 知觉 rather than 感知.",
+      "confidence": 0.65,
+      "basis": "Internal consistency with line 5308 and CHANGELOG decision 感知恒定→知觉恒常性"
+    },
+    {
+      "id": "g002",
+      "line_start": 5510,
+      "line_end": 5510,
+      "original": "多A尾",
+      "replacement": "多聚腺苷酸尾",
+      "category": "term_translation",
+      "severity": "major",
+      "rationale": "poly(A) tail is the polyadenylate tail; 多A尾 is an informal abbreviation and conflicts with 多聚腺苷酸结合蛋白 for Poly A binding protein at line 5576.",
+      "confidence": 0.85,
+      "basis": "Standard molecular-biology term; internal consistency with line 5576"
+    },
+    {
+      "id": "g003",
+      "line_start": 5567,
+      "line_end": 5567,
+      "original": "原癌肉瘤基因",
+      "replacement": "原癌基因src",
+      "category": "term_translation",
+      "severity": "major",
+      "rationale": "protooncogene src denotes the src proto-oncogene, not a 原癌肉瘤基因; the display text should read 原癌基因src while retaining the existing href.",
+      "confidence": 0.75,
+      "basis": "Standard oncogene nomenclature; src is a proto-oncogene"
+    },
+    {
+      "id": "g004",
+      "line_start": 5751,
+      "line_end": 5751,
+      "original": "抑制蛋白",
+      "replacement": "前纤维蛋白",
+      "category": "term_translation",
+      "severity": "major",
+      "rationale": "profilin is 前纤维蛋白; 抑制蛋白 is reserved for arrestin, which is already translated that way at line 594. The current entry assigns the same Chinese name to two different proteins.",
+      "confidence": 0.9,
+      "basis": "Line 594 translates arrestin as 抑制蛋白; standard profilin terminology"
+    },
+    {
+      "id": "g005",
+      "line_start": 5766,
+      "line_end": 5766,
+      "original": "主张",
+      "replacement": "命题",
+      "category": "term_translation",
+      "severity": "major",
+      "rationale": "In the language and memory context of this textbook, proposition means 命题, not 主张 (opinion/claim).",
+      "confidence": 0.75,
+      "basis": "Standard cognitive-science and semantics terminology"
+    },
+    {
+      "id": "g006",
+      "line_start": 5865,
+      "line_end": 5865,
+      "original": "枕核",
+      "replacement": "丘脑枕核",
+      "category": "term_unification",
+      "severity": "minor",
+      "rationale": "Pulvinar is translated 丘脑枕 at line 5862; the nucleus should be 丘脑枕核, so that the two entries are recognizably the same structure.",
+      "confidence": 0.75,
+      "basis": "Internal consistency with line 5862; standard thalamic nomenclature"
+    },
+    {
+      "id": "g007",
+      "line_start": 5976,
+      "line_end": 5976,
+      "original": "响应时间",
+      "replacement": "反应时间",
+      "category": "term_translation",
+      "severity": "minor",
+      "rationale": "Reaction time is the standard 反应时间; 响应时间 corresponds to response time and should be reserved for response-related entries such as response field.",
+      "confidence": 0.8,
+      "basis": "Standard psychophysics terminology; reaction vs response distinction"
+    },
+    {
+      "id": "g008",
+      "line_start": 6085,
+      "line_end": 6085,
+      "original": "视网膜映射",
+      "replacement": "视网膜拓扑映射",
+      "category": "term_unification",
+      "severity": "minor",
+      "rationale": "Retinotopic map should parallel 音调拓扑映射 (line 7271) and 视觉拓扑映射 (line 7737); omitting 拓扑 breaks the -topic map series.",
+      "confidence": 0.85,
+      "basis": "Internal consistency with lines 7271 and 7737; standard retinotopic mapping terminology"
+    },
+    {
+      "id": "g009",
+      "line_start": 6404,
+      "line_end": 6404,
+      "original": "再吸收抑制剂",
+      "replacement": "再摄取抑制剂",
+      "category": "term_unification",
+      "severity": "minor",
+      "rationale": "Reuptake is translated 再摄取 at line 6492 (serotonin reuptake transporter); the SSRI entry uses 再吸收 for the same English morpheme.",
+      "confidence": 0.8,
+      "basis": "Internal consistency with line 6492; standard psychopharmacology terminology"
+    },
+    {
+      "id": "g010",
+      "line_start": 6418,
+      "line_end": 6418,
+      "original": "受体分子",
+      "replacement": "感受分子",
+      "category": "term_translation",
+      "severity": "major",
+      "rationale": "A sensor molecule is a 感受分子 (or 传感分子), not a receptor molecule; 受体分子 would correspond to receptor molecule and confuses two distinct entries.",
+      "confidence": 0.65,
+      "basis": "Standard sensory-transduction terminology; contrast with receptor molecule"
+    },
+    {
+      "id": "g011",
+      "line_start": 6703,
+      "line_end": 6703,
+      "original": "脊髓样品",
+      "replacement": "脊髓标本",
+      "category": "term_translation",
+      "severity": "major",
+      "rationale": "Spinal preparation is an isolated spinal-cord preparation, i.e. 脊髓标本, not a 脊髓样品 (sample).",
+      "confidence": 0.75,
+      "basis": "Standard neurophysiology preparation terminology"
+    },
+    {
+      "id": "g012",
+      "line_start": 6848,
+      "line_end": 6848,
+      "original": "蓝斑下核",
+      "replacement": "蓝斑下神经元",
+      "category": "term_translation",
+      "severity": "minor",
+      "rationale": "The English entry is subceruleus neuron, whereas 蓝斑下核 is already used for nucleus subceruleus at line 4874; the neuron entry must keep 神经元.",
+      "confidence": 0.7,
+      "basis": "Internal contrast with line 4874; English head noun neuron"
+    },
+    {
+      "id": "g013",
+      "line_start": 6901,
+      "line_end": 6901,
+      "original": "室下区",
+      "replacement": "脑室下区",
+      "category": "term_unification",
+      "severity": "minor",
+      "rationale": "Ventricular zone is 脑室区 at line 7616, so subventricular zone should be 脑室下区 rather than the reduced 室下区.",
+      "confidence": 0.7,
+      "basis": "Internal consistency with line 7616; standard developmental-neurobiology terminology"
+    },
+    {
+      "id": "g014",
+      "line_start": 6946,
+      "line_end": 6946,
+      "original": "上颞多感觉区",
+      "replacement": "颞上多感觉区",
+      "category": "term_unification",
+      "severity": "minor",
+      "rationale": "Superior temporal structures are consistently rendered 颞上 (颞上回 line 6760, 颞上沟 line 6950); 上颞 reverses the established order.",
+      "confidence": 0.75,
+      "basis": "Internal consistency with lines 6760 and 6950"
+    },
+    {
+      "id": "g015",
+      "line_start": 6956,
+      "line_end": 6956,
+      "original": "浅桡神经",
+      "replacement": "桡神经浅支",
+      "category": "term_translation",
+      "severity": "minor",
+      "rationale": "The superficial radial nerve is the superficial branch of the radial nerve, standardly 桡神经浅支; 浅桡神经 is not an anatomical name.",
+      "confidence": 0.7,
+      "basis": "Standard anatomy nomenclature"
+    },
+    {
+      "id": "g016",
+      "line_start": 7120,
+      "line_end": 7120,
+      "original": "强直刺激",
+      "replacement": "强直收缩",
+      "category": "term_translation",
+      "severity": "major",
+      "rationale": "Tetanus (physiological fusion of twitches) is 强直收缩, paired with 单收缩力 for twitch force at line 7461; 强直刺激 means tetanic stimulation and belongs to posttetanic entries.",
+      "confidence": 0.8,
+      "basis": "Standard muscle-physiology terminology; internal contrast with line 7461"
+    },
+    {
+      "id": "g017",
+      "line_start": 7247,
+      "line_end": 7247,
+      "original": "顶连",
+      "replacement": "尖端连接",
+      "category": "term_translation",
+      "severity": "minor",
+      "rationale": "Tip link is the standard 尖端连接 (or 顶端连接) of hair-cell stereocilia; 顶连 is an incomplete rendering.",
+      "confidence": 0.75,
+      "basis": "Standard auditory neuroscience terminology"
+    },
+    {
+      "id": "g018",
+      "line_start": 7298,
+      "line_end": 7298,
+      "original": "经皮层失语症",
+      "replacement": "经皮质失语症",
+      "category": "term_translation",
+      "severity": "minor",
+      "rationale": "Transcortical aphasia is standardly 经皮质失语症; 经皮层 is a nonstandard variant of cortical in this compound.",
+      "confidence": 0.75,
+      "basis": "Standard clinical neurology terminology"
+    },
+    {
+      "id": "g019",
+      "line_start": 7301,
+      "line_end": 7301,
+      "original": "经皮层运动性失语症",
+      "replacement": "经皮质运动性失语症",
+      "category": "term_translation",
+      "severity": "minor",
+      "rationale": "Same transcortical term as line 7298; it should be unified to 经皮质.",
+      "confidence": 0.75,
+      "basis": "Standard clinical neurology terminology; internal consistency with g018"
+    },
+    {
+      "id": "g020",
+      "line_start": 7307,
+      "line_end": 7307,
+      "original": "转录振荡",
+      "replacement": "转录振荡器",
+      "category": "term_translation",
+      "severity": "minor",
+      "rationale": "A transcriptional oscillator is a circuit/mechanism, i.e. 转录振荡器; 转录振荡 names the process rather than the entity.",
+      "confidence": 0.7,
+      "basis": "Standard chronobiology terminology; English head noun oscillator"
+    },
+    {
+      "id": "g021",
+      "line_start": 7346,
+      "line_end": 7346,
+      "original": "转移概率",
+      "replacement": "过渡概率",
+      "category": "term_translation",
+      "severity": "minor",
+      "rationale": "Transitional probability in speech segmentation is 过渡概率; 转移概率 usually denotes a Markov transition probability.",
+      "confidence": 0.75,
+      "basis": "Standard psycholinguistics terminology"
+    },
+    {
+      "id": "g022",
+      "line_start": 7375,
+      "line_end": 7375,
+      "original": "横断管",
+      "replacement": "横管",
+      "category": "term_translation",
+      "severity": "minor",
+      "rationale": "Transverse tubules are standardly 横管 (T 管); 横断管 means a cut or transection tube and is not the anatomical term.",
+      "confidence": 0.75,
+      "basis": "Standard muscle histology terminology"
+    },
+    {
+      "id": "g023",
+      "line_start": 7433,
+      "line_end": 7433,
+      "original": "结节乳头核",
+      "replacement": "结节乳头体核",
+      "category": "term_translation",
+      "severity": "minor",
+      "rationale": "Tuberomammillary nucleus is standardly 结节乳头体核; the current form drops 体.",
+      "confidence": 0.7,
+      "basis": "Standard hypothalamic nomenclature"
+    },
+    {
+      "id": "g024",
+      "line_start": 7558,
+      "line_end": 7558,
+      "original": "加压素",
+      "replacement": "血管加压素",
+      "category": "term_unification",
+      "severity": "minor",
+      "rationale": "The receptor entries at lines 7561 and 7564 use 血管加压素; the peptide entry should use the same full name.",
+      "confidence": 0.8,
+      "basis": "Internal consistency with lines 7561 and 7564"
+    },
+    {
+      "id": "g025",
+      "line_start": 7852,
+      "line_end": 7852,
+      "original": "威廉综合症",
+      "replacement": "威廉姆斯综合症",
+      "category": "term_translation",
+      "severity": "minor",
+      "rationale": "Williams syndrome is named after Williams and is standardly 威廉姆斯综合症; 威廉 is the given name William.",
+      "confidence": 0.75,
+      "basis": "Standard medical eponym; CHANGELOG 综合征→综合症 applied"
+    },
+    {
+      "id": "g026",
+      "line_start": 7875,
+      "line_end": 7875,
+      "original": "乳腺瘤病毒",
+      "replacement": "乳腺肿瘤病毒",
+      "category": "term_translation",
+      "severity": "minor",
+      "rationale": "MMTV is mouse mammary tumor virus, i.e. 乳腺肿瘤病毒; 乳腺瘤 is not the standard expansion.",
+      "confidence": 0.75,
+      "basis": "Standard virology nomenclature"
+    },
+    {
+      "id": "g027",
+      "line_start": 7878,
+      "line_end": 7878,
+      "original": "乳腺瘤病毒",
+      "replacement": "乳腺肿瘤病毒",
+      "category": "term_translation",
+      "severity": "minor",
+      "rationale": "Same MMTV expansion as line 7875; both Wnt entries must be unified.",
+      "confidence": 0.75,
+      "basis": "Standard virology nomenclature; internal consistency with g026"
+    },
+    {
+      "id": "g028",
+      "line_start": 6590,
+      "line_end": 6590,
+      "original": "大小法则",
+      "replacement": "大小原则",
+      "category": "term_translation",
+      "severity": "minor",
+      "rationale": "Henneman's size principle is standardly 大小原则; 法则 is a less conventional rendering for this physiological principle.",
+      "confidence": 0.7,
+      "basis": "Standard motor-control terminology"
+    }
+  ],
+  "inventory": [
+    {"kind": "concept", "zh": "知觉恒常性", "en": "perceptual constancy", "source": "glossary", "line_start": 5308},
+    {"kind": "abbrev", "zh": "中脑导水管周围灰质", "en": "periaqueductal gray matter (PAG)", "source": "glossary", "line_start": 5317},
+    {"kind": "concept", "zh": "周期基因", "en": "Period genes (Per)", "source": "glossary", "line_start": 5332},
+    {"kind": "concept", "zh": "多聚腺苷酸尾", "en": "poly(A) tail", "source": "glossary", "line_start": 5510},
+    {"kind": "abbrev", "zh": "后顶叶皮层", "en": "posterior parietal cortex (PPC)", "source": "glossary", "line_start": 5525},
+    {"kind": "abbrev", "zh": "正电子发射断层成像", "en": "positron emission tomography (PET)", "source": "glossary", "line_start": 5603},
+    {"kind": "abbrev", "zh": "突触后致密物", "en": "postsynaptic density (PSD)", "source": "glossary", "line_start": 5620},
+    {"kind": "abbrev", "zh": "创伤后应激障碍", "en": "posttraumatic stress disorder (PTSD)", "source": "glossary", "line_start": 5650},
+    {"kind": "concept", "zh": "突触前末梢", "en": "presynaptic terminal", "source": "glossary", "line_start": 5698},
+    {"kind": "abbrev", "zh": "前阿黑皮素", "en": "proopiomelanocortin (POMC)", "source": "glossary", "line_start": 5763},
+    {"kind": "concept", "zh": "本体感觉", "en": "proprioception", "source": "glossary", "line_start": 5769},
+    {"kind": "concept", "zh": "锥体细胞", "en": "pyramidal cell", "source": "glossary", "line_start": 5889},
+    {"kind": "abbrev", "zh": "快速眼动", "en": "rapid eye movement (REM)", "source": "glossary", "line_start": 5946},
+    {"kind": "abbrev", "zh": "感兴趣区域", "en": "regions of interest (ROI)", "source": "glossary", "line_start": 6027},
+    {"kind": "abbrev", "zh": "压后皮层复合体", "en": "retrosplenial complex (RSC)", "source": "glossary", "line_start": 6091},
+    {"kind": "abbrev", "zh": "可溶性N-乙基马来酰亚胺敏感因子附着受体", "en": "soluble N-ethylmaleimide-sensitive factor attachment receptors (SNAREs)", "source": "glossary", "line_start": 6657},
+    {"kind": "concept", "zh": "纹状体", "en": "striatum (STR)", "source": "glossary", "line_start": 6836},
+    {"kind": "abbrev", "zh": "黑质致密部", "en": "substantia nigra pars compacta (SNc)", "source": "glossary", "line_start": 6879},
+    {"kind": "abbrev", "zh": "黑质网状部", "en": "substantia nigra pars reticulata (SNr)", "source": "glossary", "line_start": 6882},
+    {"kind": "abbrev", "zh": "丘脑底核", "en": "subthalamic nucleus (STN)", "source": "glossary", "line_start": 6888},
+    {"kind": "abbrev", "zh": "脑室下区", "en": "subventricular zone (SVZ)", "source": "glossary", "line_start": 6901},
+    {"kind": "abbrev", "zh": "穹窿下器", "en": "subfornical organ (SFO)", "source": "glossary", "line_start": 6919},
+    {"kind": "abbrev", "zh": "辅助运动区", "en": "supplementary motor area (SMA)", "source": "glossary", "line_start": 6965},
+    {"kind": "concept", "zh": "强直收缩", "en": "tetanus", "source": "glossary", "line_start": 7120},
+    {"kind": "abbrev", "zh": "经颅磁刺激", "en": "transcranial magnetic stimulation (TMS)", "source": "glossary", "line_start": 7304},
+    {"kind": "abbrev", "zh": "瞬时受体电位", "en": "transient receptor potential (TRP)", "source": "glossary", "line_start": 7331},
+    {"kind": "symbol", "zh": "初级视觉皮层（V1）", "en": "V1", "source": "glossary", "line_start": 7528},
+    {"kind": "concept", "zh": "血管加压素", "en": "vasopressin (VAS)", "source": "glossary", "line_start": 7558},
+    {"kind": "abbrev", "zh": "腹后外侧核", "en": "ventral posterior lateral nucleus (VPL)", "source": "glossary", "line_start": 7588},
+    {"kind": "abbrev", "zh": "腹侧被盖区", "en": "ventral tegmental area (VTA)", "source": "glossary", "line_start": 7613},
+    {"kind": "style", "zh": "术语表英文维基、中文百度百科链接体例", "en": "glossary hyperlink convention", "source": "glossary", "line_start": 5308}
+  ],
+  "conflicts": [
+    {
+      "en": "reuptake",
+      "variants": ["再吸收", "再摄取"],
+      "proposed_canonical": "再摄取",
+      "basis": "Line 6492 uses 再摄取转运蛋白; line 6404 uses 再吸收抑制剂 for the same morpheme."
+    },
+    {
+      "en": "profilin / arrestin",
+      "variants": ["抑制蛋白（profilin, line 5751）", "抑制蛋白（arrestin, line 594）"],
+      "proposed_canonical": "profilin：前纤维蛋白；arrestin：抑制蛋白",
+      "basis": "Two different proteins share one Chinese name; standard nomenclature distinguishes them."
+    },
+    {
+      "en": "vasopressin",
+      "variants": ["加压素", "血管加压素"],
+      "proposed_canonical": "血管加压素",
+      "basis": "Lines 7561 and 7564 use 血管加压素 for the receptors; line 7558 uses the short form."
+    },
+    {
+      "en": "pulvinar / pulvinar nucleus",
+      "variants": ["丘脑枕（line 5862）", "枕核（line 5865）"],
+      "proposed_canonical": "丘脑枕核（nucleus）；丘脑枕（region）",
+      "basis": "The nucleus should be recognizable as derived from the pulvinar; 枕核 alone is ambiguous."
+    },
+    {
+      "en": "Period gene (per)",
+      "variants": ["节律基因（line 5302）", "周期基因（line 5332）"],
+      "proposed_canonical": "周期基因",
+      "basis": "per and Period refer to the same clock gene; two different Chinese names are used."
+    },
+    {
+      "en": "secondary",
+      "variants": ["次级（lines 5717, 6398）", "二级（line 7531）"],
+      "proposed_canonical": "次级",
+      "basis": "Secondary somatosensory cortex is 次级体感皮层, while V2 uses 二级视觉皮层."
+    },
+    {
+      "en": "perceptual",
+      "variants": ["知觉（line 5308）", "感知（line 5311）"],
+      "proposed_canonical": "知觉",
+      "basis": "CHANGELOG mandates 知觉恒常性; perceptual null point should follow the same root."
+    },
+    {
+      "en": "dynamic polarization",
+      "variants": ["动态极化原理（line 5730）", "动态极化理论（line 7146）"],
+      "proposed_canonical": "动态极化原理",
+      "basis": "principle of/law of dynamic polarization are synonyms in this book and should not produce 原理/理论 variants."
+    },
+    {
+      "en": "ventricular zone / subventricular zone",
+      "variants": ["脑室区（line 7616）", "室下区（line 6901）"],
+      "proposed_canonical": "脑室区；脑室下区",
+      "basis": "The subventricular zone is named relative to the ventricular zone; dropping 脑室 obscures the relation."
+    },
+    {
+      "en": "superior temporal",
+      "variants": ["颞上回（line 6760）", "颞上沟（line 6950）", "上颞多感觉区（line 6946）"],
+      "proposed_canonical": "颞上",
+      "basis": "Superior temporal structures elsewhere consistently place 颞 before 上."
+    },
+    {
+      "en": "PAG",
+      "variants": ["中脑导水管周围灰质（line 5317）", "磷酸激活的谷氨酰胺酶（line 5410）"],
+      "proposed_canonical": "PAG 仅指中脑导水管周围灰质；谷氨酰胺酶改用 GLS",
+      "basis": "One abbreviation is assigned to two unrelated entities in the same glossary."
+    },
+    {
+      "en": "STN",
+      "variants": ["丘脑底核（line 6888）", "三叉神经脊束核（line 6709）"],
+      "proposed_canonical": "STN 仅指丘脑底核；三叉神经脊束核改用 SpV",
+      "basis": "Abbreviation collision between subthalamic nucleus and spinal trigeminal nucleus."
+    },
+    {
+      "en": "VIP",
+      "variants": ["血管活性肠肽（line 7555）", "顶内沟腹侧区（line 7576）"],
+      "proposed_canonical": "VIP 仅指血管活性肠肽；顶内沟腹侧区改用 VIPa",
+      "basis": "Abbreviation collision between vasoactive intestinal peptide and ventral intraparietal area."
+    },
+    {
+      "en": "RF",
+      "variants": ["射频（line 5919）", "感受野（line 5991）", "重新校准反馈意图训练卡尔曼滤波器（line 5982）"],
+      "proposed_canonical": "RF 按语境指射频或感受野；卡尔曼滤波器改用 RFKF",
+      "basis": "Three unrelated expansions share RF in the same unit."
+    },
+    {
+      "en": "PKU",
+      "variants": ["PKU（line 5392）", "pku（line 5479）"],
+      "proposed_canonical": "PKU",
+      "basis": "The same abbreviation is capitalized in one entry and lowercased in another."
+    }
+  ],
+  "notes": "Read the full range 5303-7955 in 300-line windows. Patches are limited to the Chinese side of &&; all \\href, \\makecell and line-break commands were preserved. Conflicts involving English-side abbreviations or out-of-range lines (e.g. 5302 per gene) are reported but not patched because the unit rules forbid changing the English side."
+}

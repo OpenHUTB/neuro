@@ -1,0 +1,749 @@
+{
+ "schema_version": "1.0",
+ "unit_id": "ch01_all",
+ "agent": "terms",
+ "status": "ok",
+ "patches": [
+  {
+   "id": "t001",
+   "line_start": 12,
+   "line_end": 12,
+   "original": "扩散光谱成像",
+   "replacement": "扩散谱成像",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "diffusion spectrum imaging（DSI）通行译名为“扩散谱成像”，“光谱”误把 spectrum 当作光学光谱。",
+   "confidence": 0.72,
+   "basis": "通行译法"
+  },
+  {
+   "id": "t002",
+   "line_start": 12,
+   "line_end": 12,
+   "original": "核磁共振成像}数据",
+   "replacement": "磁共振成像}数据",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同一章内 MRI 另有“磁共振成像”“磁共振图像”（404、414 行），此处统一为“磁共振成像”；fMRI 按术语表保留“功能性核磁共振成像”。",
+   "confidence": 0.7,
+   "basis": "章内一致"
+  },
+  {
+   "id": "t003",
+   "line_start": 12,
+   "line_end": 12,
+   "original": "在核磁共振图像中",
+   "replacement": "在磁共振图像中",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "与 404 行“磁共振图像”、414 行“磁共振成像”统一，避免同一成像模态在章内出现两种名称。",
+   "confidence": 0.7,
+   "basis": "章内一致"
+  },
+  {
+   "id": "t004",
+   "line_start": 39,
+   "line_end": 39,
+   "original": "内部表示",
+   "replacement": "内部表征",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "representation 在本章多译“表征”（690、698、793 行），“内部表示”应统一为“内部表征”。",
+   "confidence": 0.78,
+   "basis": "章内一致"
+  },
+  {
+   "id": "t005",
+   "line_start": 60,
+   "line_end": 60,
+   "original": "内部表示",
+   "replacement": "内部表征",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "同上，internal representation 统一作“内部表征”，与 690、793 行一致。",
+   "confidence": 0.78,
+   "basis": "章内一致"
+  },
+  {
+   "id": "t006",
+   "line_start": 89,
+   "line_end": 89,
+   "original": "心灵和身体",
+   "replacement": "心智和身体",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "mind 在本章多作“心智”（88、174、177、236 行，术语表有“心智理论”），“心灵”与之混用，统一为“心智”。",
+   "confidence": 0.8,
+   "basis": "术语表+章内一致"
+  },
+  {
+   "id": "t007",
+   "line_start": 67,
+   "line_end": 67,
+   "original": "更高级的大脑功能",
+   "replacement": "更高层的大脑功能",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "CHANGELOG 已定“高级→高层”，此处指 higher-level brain function，应作“更高层”。",
+   "confidence": 0.68,
+   "basis": "CHANGELOG"
+  },
+  {
+   "id": "t008",
+   "line_start": 170,
+   "line_end": 170,
+   "original": "心灵与大脑的关系",
+   "replacement": "心智与大脑的关系",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "此处即 mind–brain relation，全书统一“心智”，与 88 行“心智科学”一致。",
+   "confidence": 0.8,
+   "basis": "术语表+章内一致"
+  },
+  {
+   "id": "t009",
+   "line_start": 178,
+   "line_end": 178,
+   "original": "将心灵还原为生物学成分来否定其存在，而是为了阐释心灵的生物学基础",
+   "replacement": "将心智还原为生物学成分来否定其存在，而是为了阐释心智的生物学基础",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "同句两处 mind 均译“心灵”，与本章“心智”体系不一致，统一为“心智”。",
+   "confidence": 0.8,
+   "basis": "术语表+章内一致"
+  },
+  {
+   "id": "t010",
+   "line_start": 185,
+   "line_end": 185,
+   "original": "大脑是心灵的器官",
+   "replacement": "大脑是心智的器官",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "加尔“大脑是心灵的器官”为 mind 的表述，本章统一“心智”。",
+   "confidence": 0.8,
+   "basis": "章内一致"
+  },
+  {
+   "id": "t011",
+   "line_start": 235,
+   "line_end": 235,
+   "original": "{整体}观",
+   "replacement": "{整体}论",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "holism 本章另作“整体论”“整体论者”（487、544 行），“整体观”应统一为“整体论”，保留原 \\textbf 命令。",
+   "confidence": 0.76,
+   "basis": "章内一致"
+  },
+  {
+   "id": "t012",
+   "line_start": 241,
+   "line_end": 241,
+   "original": "严重挑战了整体观",
+   "replacement": "严重挑战了整体论",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "与 487、544 行“整体论/整体论者”统一。",
+   "confidence": 0.76,
+   "basis": "章内一致"
+  },
+  {
+   "id": "t013",
+   "line_start": 288,
+   "line_end": 288,
+   "original": "明显不同的神经元群",
+   "replacement": "明显不同的神经元群体",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "CHANGELOG 已定“群/种群→群体”，且 118、722 行均用“神经元群体”。",
+   "confidence": 0.75,
+   "basis": "CHANGELOG"
+  },
+  {
+   "id": "t014",
+   "line_start": 289,
+   "line_end": 289,
+   "original": "称为核。",
+   "replacement": "称为核团。",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "nuclei 作为神经元聚集体的通称宜作“核团”，“称为核”易与单个细胞核混淆；术语表多见“核团”。",
+   "confidence": 0.7,
+   "basis": "术语表+通行译法"
+  },
+  {
+   "id": "t015",
+   "line_start": 418,
+   "line_end": 418,
+   "original": "额叶主要负责短期记忆",
+   "replacement": "额叶主要负责短时记忆",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "short-term memory 的心理学通行译名为“短时记忆”，与“长时记忆”对应。",
+   "confidence": 0.7,
+   "basis": "通行译法"
+  },
+  {
+   "id": "t016",
+   "line_start": 442,
+   "line_end": 442,
+   "original": "大脑高级功能图",
+   "replacement": "大脑高层功能图",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "CHANGELOG 已定“高级→高层”，本章 229、340 行亦用“高层功能”。",
+   "confidence": 0.75,
+   "basis": "CHANGELOG"
+  },
+  {
+   "id": "t017",
+   "line_start": 459,
+   "line_end": 459,
+   "original": "语言处理涉及左脑半球的几个区域",
+   "replacement": "语言处理涉及左半球的几个区域",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "全章作“左半球/右半球”（367、372、474 行），“左脑半球”为孤例，统一为“左半球”。",
+   "confidence": 0.82,
+   "basis": "章内一致"
+  },
+  {
+   "id": "t018",
+   "line_start": 474,
+   "line_end": 474,
+   "original": "左半球被认为是主导半球",
+   "replacement": "左半球被认为是优势半球",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "dominant hemisphere 的神经学通行译名为“优势半球”，“主导半球”非标准术语。",
+   "confidence": 0.8,
+   "basis": "通行译法"
+  },
+  {
+   "id": "t019",
+   "line_start": 536,
+   "line_end": 536,
+   "original": "区域 4 是运动皮层",
+   "replacement": "第 4 区是运动皮层",
+   "category": "体例",
+   "severity": "minor",
+   "rationale": "布罗德曼分区在 538 行作“第 17 区”，图注体例应统一为“第 N 区”。",
+   "confidence": 0.72,
+   "basis": "章内体例"
+  },
+  {
+   "id": "t020",
+   "line_start": 537,
+   "line_end": 537,
+   "original": "区域 1、2 和 3 构成初级体感皮层",
+   "replacement": "第 1、2、3 区构成初级体感皮层",
+   "category": "体例",
+   "severity": "minor",
+   "rationale": "与 538 行“第 17 区”统一为“第 N 区”体例。",
+   "confidence": 0.72,
+   "basis": "章内体例"
+  },
+  {
+   "id": "t021",
+   "line_start": 539,
+   "line_end": 539,
+   "original": "区域 41 和 42 构成初级听觉皮层",
+   "replacement": "第 41、42 区构成初级听觉皮层",
+   "category": "体例",
+   "severity": "minor",
+   "rationale": "同上，统一布罗德曼分区称引体例。",
+   "confidence": 0.72,
+   "basis": "章内体例"
+  },
+  {
+   "id": "t022",
+   "line_start": 554,
+   "line_end": 554,
+   "original": "学习和其他高级心理功能",
+   "replacement": "学习和其他高层心理功能",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "CHANGELOG 已定“高级→高层”。",
+   "confidence": 0.75,
+   "basis": "CHANGELOG"
+  },
+  {
+   "id": "t023",
+   "line_start": 559,
+   "line_end": 559,
+   "original": "整合场}的观点",
+   "replacement": "整合场理论}的观点",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "术语表 aggregate field theory 作“整合场理论”，788 行亦用全称；此处简称“整合场”应补全，保留 \\textit 命令。",
+   "confidence": 0.82,
+   "basis": "术语表"
+  },
+  {
+   "id": "t024",
+   "line_start": 560,
+   "line_end": 560,
+   "original": "大规模作用理论",
+   "replacement": "整体活动理论",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "术语表 theory of mass action 定译“整体活动理论”，788 行同；本章“大规模作用理论”与之冲突。",
+   "confidence": 0.86,
+   "basis": "术语表"
+  },
+  {
+   "id": "t025",
+   "line_start": 570,
+   "line_end": 570,
+   "original": "大规模作用理论",
+   "replacement": "整体活动理论",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "同上，与术语表及 788 行统一。",
+   "confidence": 0.86,
+   "basis": "术语表"
+  },
+  {
+   "id": "t026",
+   "line_start": 635,
+   "line_end": 635,
+   "original": "对于失聪的手语者",
+   "replacement": "对于聋人手语者",
+   "category": "术语统一",
+   "severity": "minor",
+   "rationale": "同段 632 行作“手语聋人”、620 行作“聋人”，“失聪的手语者”为第三种说法，统一为“聋人手语者”。",
+   "confidence": 0.66,
+   "basis": "章内一致"
+  },
+  {
+   "id": "t027",
+   "line_start": 664,
+   "line_end": 664,
+   "original": "整合场}观点",
+   "replacement": "整合场理论}观点",
+   "category": "术语统一",
+   "severity": "major",
+   "rationale": "与 559、788 行及术语表统一为“整合场理论”。",
+   "confidence": 0.82,
+   "basis": "术语表"
+  },
+  {
+   "id": "t028",
+   "line_start": 713,
+   "line_end": 713,
+   "original": "主导半球有时会对非主导半球",
+   "replacement": "优势半球有时会对非优势半球",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "dominant/nondominant hemisphere 通行译“优势/非优势半球”，与 474 行统一。",
+   "confidence": 0.8,
+   "basis": "通行译法"
+  }
+ ],
+ "inventory": [
+  {
+   "kind": "concept",
+   "zh": "心理生物学",
+   "en": "the biology of the mind",
+   "source": "glossary",
+   "line_start": 21
+  },
+  {
+   "kind": "concept",
+   "zh": "连接特异性",
+   "en": "connectional specificity",
+   "source": "glossary",
+   "line_start": 51
+  },
+  {
+   "kind": "concept",
+   "zh": "神经元学说",
+   "en": "neuron doctrine",
+   "source": "pdf",
+   "line_start": 146
+  },
+  {
+   "kind": "concept",
+   "zh": "合胞体",
+   "en": "syncytium",
+   "source": "glossary",
+   "line_start": 143
+  },
+  {
+   "kind": "concept",
+   "zh": "生长锥",
+   "en": "growth cone",
+   "source": "pdf",
+   "line_start": 152
+  },
+  {
+   "kind": "concept",
+   "zh": "颅相学",
+   "en": "phrenology",
+   "source": "inferred",
+   "line_start": 220
+  },
+  {
+   "kind": "concept",
+   "zh": "相面术",
+   "en": "physiognomy",
+   "source": "glossary",
+   "line_start": 209
+  },
+  {
+   "kind": "concept",
+   "zh": "整体论",
+   "en": "holism",
+   "source": "inferred",
+   "line_start": 235
+  },
+  {
+   "kind": "concept",
+   "zh": "整合场理论",
+   "en": "aggregate field theory",
+   "source": "glossary",
+   "line_start": 788
+  },
+  {
+   "kind": "concept",
+   "zh": "整体活动理论",
+   "en": "theory of mass action",
+   "source": "glossary",
+   "line_start": 560
+  },
+  {
+   "kind": "concept",
+   "zh": "细胞连接主义",
+   "en": "cellular connectionism",
+   "source": "inferred",
+   "line_start": 243
+  },
+  {
+   "kind": "concept",
+   "zh": "失语症",
+   "en": "aphasia",
+   "source": "inferred",
+   "line_start": 436
+  },
+  {
+   "kind": "concept",
+   "zh": "布洛卡区",
+   "en": "Broca area",
+   "source": "inferred",
+   "line_start": 451
+  },
+  {
+   "kind": "concept",
+   "zh": "韦尼克区",
+   "en": "Wernicke area",
+   "source": "inferred",
+   "line_start": 498
+  },
+  {
+   "kind": "concept",
+   "zh": "弓状束",
+   "en": "arcuate fasciculus",
+   "source": "inferred",
+   "line_start": 500
+  },
+  {
+   "kind": "concept",
+   "zh": "传导性失语",
+   "en": "conduction aphasia",
+   "source": "glossary",
+   "line_start": 512
+  },
+  {
+   "kind": "concept",
+   "zh": "细胞构筑",
+   "en": "cytoarchitecture",
+   "source": "inferred",
+   "line_start": 523
+  },
+  {
+   "kind": "concept",
+   "zh": "布罗德曼分区",
+   "en": "Brodmann areas",
+   "source": "inferred",
+   "line_start": 524
+  },
+  {
+   "kind": "concept",
+   "zh": "联合皮层",
+   "en": "association cortex",
+   "source": "inferred",
+   "line_start": 499
+  },
+  {
+   "kind": "concept",
+   "zh": "背侧视觉通路",
+   "en": "dorsal visual pathway",
+   "source": "inferred",
+   "line_start": 652
+  },
+  {
+   "kind": "concept",
+   "zh": "如何通路",
+   "en": "how pathway",
+   "source": "inferred",
+   "line_start": 652
+  },
+  {
+   "kind": "concept",
+   "zh": "内容通路",
+   "en": "what pathway",
+   "source": "glossary",
+   "line_start": 653
+  },
+  {
+   "kind": "concept",
+   "zh": "神经机能联系不能",
+   "en": "diaschisis",
+   "source": "inferred",
+   "line_start": 672
+  },
+  {
+   "kind": "concept",
+   "zh": "内隐记忆",
+   "en": "implicit memory",
+   "source": "inferred",
+   "line_start": 329
+  },
+  {
+   "kind": "concept",
+   "zh": "外显记忆",
+   "en": "explicit memory",
+   "source": "inferred",
+   "line_start": 330
+  },
+  {
+   "kind": "concept",
+   "zh": "表征",
+   "en": "representation",
+   "source": "inferred",
+   "line_start": 690
+  },
+  {
+   "kind": "concept",
+   "zh": "可供性",
+   "en": "affordance",
+   "source": "inferred",
+   "line_start": 736
+  },
+  {
+   "kind": "concept",
+   "zh": "模块化组织",
+   "en": "modular organization",
+   "source": "inferred",
+   "line_start": 667
+  },
+  {
+   "kind": "concept",
+   "zh": "优势半球",
+   "en": "dominant hemisphere",
+   "source": "inferred",
+   "line_start": 474
+  },
+  {
+   "kind": "concept",
+   "zh": "基底神经节",
+   "en": "basal ganglia",
+   "source": "glossary",
+   "line_start": 291
+  },
+  {
+   "kind": "concept",
+   "zh": "初级体感皮层",
+   "en": "primary somatosensory cortex",
+   "source": "glossary",
+   "line_start": 371
+  },
+  {
+   "kind": "abbrev",
+   "zh": "功能性核磁共振成像",
+   "en": "functional magnetic resonance imaging (fMRI)",
+   "source": "glossary",
+   "line_start": 592
+  },
+  {
+   "kind": "abbrev",
+   "zh": "中枢神经系统",
+   "en": "central nervous system (CNS)",
+   "source": "glossary",
+   "line_start": 286
+  },
+  {
+   "kind": "abbrev",
+   "zh": "脑脊液",
+   "en": "cerebrospinal fluid (CSF)",
+   "source": "glossary",
+   "line_start": 388
+  },
+  {
+   "kind": "symbol",
+   "zh": "X 轴/ Y 轴/ Z 轴",
+   "en": "X/Y/Z axis",
+   "source": "inferred",
+   "line_start": 14
+  },
+  {
+   "kind": "style",
+   "zh": "第 N 区（布罗德曼分区编号）",
+   "en": "area N",
+   "source": "inferred",
+   "line_start": 538
+  }
+ ],
+ "conflicts": [
+  {
+   "en": "mind",
+   "variants": [
+    "心智",
+    "心灵"
+   ],
+   "proposed_canonical": "心智",
+   "basis": "本章 88 行“心智科学”、174/177/236 行用“心智”；术语表 theory of mind→心智理论。“心灵”多指 soul/psyche。"
+  },
+  {
+   "en": "representation",
+   "variants": [
+    "表征",
+    "表示"
+   ],
+   "proposed_canonical": "表征",
+   "basis": "690/698/750/793 行用“表征”，术语表 representational similarity analysis→表征相似性分析；39/60 行“内部表示”应统一。"
+  },
+  {
+   "en": "holism",
+   "variants": [
+    "整体观",
+    "整体论",
+    "整体论者"
+   ],
+   "proposed_canonical": "整体论",
+   "basis": "487/544 行已用“整体论（者）”，235/241 行“整体观”为同一概念。"
+  },
+  {
+   "en": "aggregate field theory",
+   "variants": [
+    "整合场",
+    "整合场理论"
+   ],
+   "proposed_canonical": "整合场理论",
+   "basis": "preface.tex 术语表 aggregate field theory→整合场理论；788 行用全称。"
+  },
+  {
+   "en": "theory of mass action",
+   "variants": [
+    "大规模作用理论",
+    "整体活动理论"
+   ],
+   "proposed_canonical": "整体活动理论",
+   "basis": "preface.tex 术语表 theory of mass action→整体活动理论，788 行一致。"
+  },
+  {
+   "en": "Brodmann area",
+   "variants": [
+    "区域 4",
+    "第 17 区",
+    "区域 41 和 42"
+   ],
+   "proposed_canonical": "第 N 区",
+   "basis": "同一图注内三种称引方式，统一为“第 N 区”。"
+  },
+  {
+   "en": "dominant hemisphere",
+   "variants": [
+    "主导半球",
+    "非主导半球"
+   ],
+   "proposed_canonical": "优势半球（非优势半球）",
+   "basis": "神经学通行译法为“优势半球”，474/713 行需统一。"
+  },
+  {
+   "en": "magnetic resonance imaging",
+   "variants": [
+    "核磁共振成像",
+    "磁共振成像"
+   ],
+   "proposed_canonical": "磁共振成像（fMRI 从术语表作功能性核磁共振成像）",
+   "basis": "404/414 行用“磁共振”，12 行用“核磁”；术语表 qMRI 亦作“定量磁共振成像”。"
+  },
+  {
+   "en": "left hemisphere",
+   "variants": [
+    "左半球",
+    "左脑半球"
+   ],
+   "proposed_canonical": "左半球",
+   "basis": "全章多处作“左半球”，459 行为孤例。"
+  },
+  {
+   "en": "high-level",
+   "variants": [
+    "高级",
+    "高层"
+   ],
+   "proposed_canonical": "高层",
+   "basis": "CHANGELOG 已定“高级→高层”，本章 229/340 行已改，67/442/554 行遗漏。"
+  },
+  {
+   "en": "nucleus (neuronal cluster)",
+   "variants": [
+    "核",
+    "核团",
+    "脑神经核"
+   ],
+   "proposed_canonical": "核团（具体脑神经核可作“××核”）",
+   "basis": "289 行“称为核”易与细胞核混淆；术语表多见“核团”。"
+  },
+  {
+   "en": "neuronal population",
+   "variants": [
+    "神经元群",
+    "神经元群体"
+   ],
+   "proposed_canonical": "神经元群体",
+   "basis": "CHANGELOG 已定“群→群体”，118/722 行一致。"
+  },
+  {
+   "en": "basal ganglia",
+   "variants": [
+    "尾状核、壳核和苍白球",
+    "尾状核、壳核、苍白球、黑质和丘脑底核"
+   ],
+   "proposed_canonical": "以尾状核、壳核、苍白球为核心，黑质与丘脑底核按功能归属另述",
+   "basis": "329 行与 385 行组成范围不一致，属解剖学界定差异，建议统一表述而非直接改词。"
+  },
+  {
+   "en": "deaf signer",
+   "variants": [
+    "手语聋人",
+    "失聪的手语者",
+    "聋人"
+   ],
+   "proposed_canonical": "聋人（手语者）",
+   "basis": "620/632/635 行三种说法，建议统一为“聋人/聋人手语者”。"
+  },
+  {
+   "en": "proposition",
+   "variants": [
+    "命题",
+    "主张"
+   ],
+   "proposed_canonical": "命题",
+   "basis": "754 行“对一个命题的信念”为逻辑学/语言学标准用法；术语表提示“主张”与本章语境不符，建议回改术语表登记。"
+  },
+  {
+   "en": "conduction aphasia",
+   "variants": [
+    "传导性失语",
+    "传导性失语症"
+   ],
+   "proposed_canonical": "传导性失语症",
+   "basis": "preface.tex 术语表 conduction aphasia→传导性失语症；512/514 行省略“症”。"
+  }
+ ],
+ "notes": "按 300 行分窗读完全章 1–817 行。术语依据优先级：glossary_hits_ch/ch01_all.json、chap0/preface.tex 中英对照表、CHANGELOG.md、英文摘录；英文摘录仅覆盖章首，后半章英文未提供，相关英文标为 inferred。“传导性失语/症”仅记冲突未改，避免与 514 行语法 patch 重叠；MRI 与 fMRI 命名建议全书层面再确认。"
+}
