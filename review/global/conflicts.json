@@ -5794,5 +5794,695 @@
     "basis": "glossary: 主嗅上皮 (MOE) 4071；主嗅球 (MOB) 4068"
    }
   ]
+ },
+ {
+  "unit_id": "ch52_all",
+  "line_start": 136,
+  "candidates": [
+   {
+    "original": "排练机制",
+    "replacement": "复述机制",
+    "agent": "grammar",
+    "basis": "术语通行译法"
+   },
+   {
+    "original": "的排练机制",
+    "replacement": "的复述机制",
+    "agent": "terms",
+    "basis": "英文摘录 a rehearsal mechanism；本章 137 行“复述”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch52_all",
+  "line_start": 141,
+  "candidates": [
+   {
+    "original": "对空间和物体信息的排练被认为",
+    "replacement": "对空间和物体信息的复述被认为",
+    "agent": "grammar",
+    "basis": "术语通行译法"
+   },
+   {
+    "original": "信息的排练被认为",
+    "replacement": "信息的复述被认为",
+    "agent": "terms",
+    "basis": "英文摘录 The rehearsal of spatial and object information"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch52_all",
+  "line_start": 307,
+  "candidates": [
+   {
+    "original": "相同内侧时间回路",
+    "replacement": "相同内侧颞叶回路",
+    "agent": "grammar",
+    "basis": "上下文语义"
+   },
+   {
+    "original": "内侧时间回路",
+    "replacement": "内侧颞叶回路",
+    "agent": "terms",
+    "basis": "本章 173/217/222 行“内侧颞叶”；英文 medial temporal"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch52_all",
+  "line_start": 348,
+  "candidates": [
+   {
+    "original": "显着特征",
+    "replacement": "显著特征",
+    "agent": "grammar",
+    "basis": "CHANGELOG 既有决策"
+   },
+   {
+    "original": "长期存储的显着特征",
+    "replacement": "长期存储的显著特征",
+    "agent": "terms",
+    "basis": "style_rules.md CHANGELOG：显著（原“显着”）"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch52_all",
+  "line_start": 431,
+  "candidates": [
+   {
+    "original": "检索期间时间关联皮层中",
+    "replacement": "检索期间颞叶联合皮层中",
+    "agent": "grammar",
+    "basis": "上下文语义"
+   },
+   {
+    "original": "时间关联皮层",
+    "replacement": "颞叶关联皮层",
+    "agent": "terms",
+    "basis": "本章 429 行“颞叶联合皮层”；英文 temporal association cortex"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch52_all",
+  "line_start": 647,
+  "candidates": [
+   {
+    "original": "这个过程称为去习惯。",
+    "replacement": "这个过程称为去习惯化。",
+    "agent": "grammar",
+    "basis": "术语通行译法"
+   },
+   {
+    "original": "称为去习惯。",
+    "replacement": "称为去习惯化。",
+    "agent": "terms",
+    "basis": "神经科学通行译名；英文 dishabituation"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch52_all",
+  "line_start": 651,
+  "candidates": [
+   {
+    "original": "对于敏化和去习惯，刺激的时机",
+    "replacement": "对于敏化和去习惯化，刺激的时机",
+    "agent": "grammar",
+    "basis": "术语通行译法"
+   },
+   {
+    "original": "敏化和去习惯，",
+    "replacement": "敏化和去习惯化，",
+    "agent": "terms",
+    "basis": "同上"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch52_all",
+  "line_start": 674,
+  "candidates": [
+   {
+    "original": "这个过程被称为消亡。",
+    "replacement": "这个过程被称为消退。",
+    "agent": "grammar",
+    "basis": "术语通行译法"
+   },
+   {
+    "original": "被称为消亡。",
+    "replacement": "被称为消退。",
+    "agent": "terms",
+    "basis": "神经科学通行译名；本章 673-679 行语境"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch52_all",
+  "line_start": 678,
+  "candidates": [
+   {
+    "original": "现有证据表明，消亡并不等同于遗忘",
+    "replacement": "现有证据表明，消退并不等同于遗忘",
+    "agent": "grammar",
+    "basis": "术语通行译法"
+   },
+   {
+    "original": "消亡并不等同于遗忘",
+    "replacement": "消退并不等同于遗忘",
+    "agent": "terms",
+    "basis": "同上"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch52_all",
+  "line_start": 717,
+  "candidates": [
+   {
+    "original": "例子是恐惧条件，它取决于杏仁核",
+    "replacement": "例子是恐惧条件作用，它取决于杏仁核",
+    "agent": "grammar",
+    "basis": "术语通行译法"
+   },
+   {
+    "original": "例子是恐惧条件，它",
+    "replacement": "例子是恐惧条件反射，它",
+    "agent": "terms",
+    "basis": "本章 718/720 行“恐惧条件反射”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch52_all",
+  "line_start": 746,
+  "candidates": [
+   {
+    "original": "如果强化剂延迟太久",
+    "replacement": "如果强化物延迟太久",
+    "agent": "grammar",
+    "basis": "术语通行译法"
+   },
+   {
+    "original": "如果强化剂延迟太久，只会发生弱调节。",
+    "replacement": "如果强化物延迟太久，只会发生弱条件反射。",
+    "agent": "terms",
+    "basis": "本章 730/745 行“强化物”；英文 weak conditioning"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch52_all",
+  "line_start": 832,
+  "candidates": [
+   {
+    "original": "因此，转瞬即逝、心不在焉和阻塞",
+    "replacement": "因此，稍纵即逝、心不在焉和阻塞",
+    "agent": "grammar",
+    "basis": "上下文术语一致性"
+   },
+   {
+    "original": "转瞬即逝、心不在焉和阻塞",
+    "replacement": "稍纵即逝、心不在焉和阻塞",
+    "agent": "terms",
+    "basis": "本章 776 行术语列表"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch53_all",
+  "line_start": 68,
+  "candidates": [
+   {
+    "original": "屈肌反射习惯（从有害刺激中撤回肢体）的习惯化和更复杂的人类行为之间的密切细胞和行为相似之处",
+    "replacement": "屈肌反射（从有害刺激中撤回肢体）的习惯化与更复杂的人类行为之间存在密切的细胞和行为相似之处",
+    "agent": "grammar",
+    "basis": "上下文语义与汉语“发现……存在……”句式"
+   },
+   {
+    "original": "猫的脊柱屈肌反射习惯（从有害刺激中撤回肢体）的习惯化",
+    "replacement": "猫的脊髓屈肌反射（从有害刺激中撤回肢体）的习惯化",
+    "agent": "terms",
+    "basis": "英文 PDF 摘录：'habituation of a spinal flexion reflex in cats (the withdrawal of a limb from a noxious stimulus)'"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch53_all",
+  "line_start": 69,
+  "candidates": [
+   {
+    "original": "局部兴奋性内部神经元到运动神经元的输入强度减弱",
+    "replacement": "局部兴奋性中间神经元到运动神经元的输入强度减弱",
+    "agent": "grammar",
+    "basis": "本章第124、185行等均用“中间神经元”"
+   },
+   {
+    "original": "同一内部神经元的输入保持不变",
+    "replacement": "同一中间神经元的输入保持不变",
+    "agent": "grammar",
+    "basis": "本章术语用例"
+   },
+   {
+    "original": "局部兴奋性内部神经元到运动神经元的输入强度减弱，而来自皮肤感觉神经元的同一内部神经元",
+    "replacement": "局部兴奋性中间神经元到运动神经元的输入强度减弱，而来自皮肤感觉神经元的同一中间神经元",
+    "agent": "terms",
+    "basis": "英文 PDF 摘录：'local excitatory interneurons'；本章第 107、110 行用“中间神经元”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch53_all",
+  "line_start": 108,
+  "candidates": [
+   {
+    "original": "在时间和空间上对运动细胞进行总结",
+    "replacement": "对运动细胞进行时间总和与空间总和",
+    "agent": "grammar",
+    "basis": "神经生理学“时间总和/空间总和”通行表述"
+   },
+   {
+    "original": "对运动细胞进行总结",
+    "replacement": "对运动神经元进行总结",
+    "agent": "terms",
+    "basis": "术语表：motor neurons (MN)=运动神经元"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch53_all",
+  "line_start": 181,
+  "candidates": [
+   {
+    "original": "持续数天至数周的过敏响应",
+    "replacement": "持续数天至数周的敏化响应",
+    "agent": "grammar",
+    "basis": "本章通篇讨论敏化（sensitization）"
+   },
+   {
+    "original": "过敏响应",
+    "replacement": "敏化响应",
+    "agent": "terms",
+    "basis": "英文 PDF 摘录：'sensitization'；本章第 175、180 行“敏化”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch53_all",
+  "line_start": 201,
+  "candidates": [
+   {
+    "original": "促进中间神经元释放5\\textit{-羟基色氨酸}",
+    "replacement": "促进中间神经元释放5\\textit{-羟色胺}",
+    "agent": "grammar",
+    "basis": "药理学命名与本章他处“5-羟色胺”用法"
+   },
+   {
+    "original": "5\\textit{-羟基色氨酸}",
+    "replacement": "5\\textit{-羟色胺}",
+    "agent": "terms",
+    "basis": "术语表：tryptophan (Trp)=色氨酸；同页第 215 行作“5-羟色胺”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch53_all",
+  "line_start": 282,
+  "candidates": [
+   {
+    "original": "在调节过程中，在虹吸管感觉神经元中",
+    "replacement": "在条件反射过程中，在虹吸管感觉神经元中",
+    "agent": "grammar",
+    "basis": "本章标题与正文均用“经典条件反射”"
+   },
+   {
+    "original": "在调节过程中",
+    "replacement": "在条件反射过程中",
+    "agent": "terms",
+    "basis": "英文 PDF 摘录：'During conditioning'；本章“经典条件反射”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch53_all",
+  "line_start": 290,
+  "candidates": [
+   {
+    "original": "\\textit{缩回反射}的单突触通路中",
+    "replacement": "\\textit{缩鳃反射}的单突触通路中",
+    "agent": "grammar",
+    "basis": "本章术语用例"
+   },
+   {
+    "original": "虹吸龙头",
+    "replacement": "虹吸管",
+    "agent": "grammar",
+    "basis": "上下文与本章统一用词"
+   },
+   {
+    "original": "缩回反射",
+    "replacement": "缩鳃反射",
+    "agent": "terms",
+    "basis": "英文 PDF 摘录：'gill-withdrawal reflex'；本章第 79、87 行"
+   },
+   {
+    "original": "经典调节的细胞机制",
+    "replacement": "经典条件反射的细胞机制",
+    "agent": "terms",
+    "basis": "本章第 232 行“经典条件反射”"
+   },
+   {
+    "original": "致敏机制",
+    "replacement": "敏化机制",
+    "agent": "terms",
+    "basis": "本章第 158 行标题“敏化涉及……”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch53_all",
+  "line_start": 319,
+  "candidates": [
+   {
+    "original": "\\textit{缩鳃反射}的长期敏感导致",
+    "replacement": "\\textit{缩鳃反射}的长期敏化导致",
+    "agent": "grammar",
+    "basis": "本章“长期敏化”术语"
+   },
+   {
+    "original": "长期敏感导致",
+    "replacement": "长期敏化导致",
+    "agent": "terms",
+    "basis": "本章第 304 行“长期敏化”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch53_all",
+  "line_start": 622,
+  "candidates": [
+   {
+    "original": "海兔和虹吸管\\textit{缩鳃反射}的长期敏感性",
+    "replacement": "海兔虹吸管\\textit{缩鳃反射}的长期敏化",
+    "agent": "grammar",
+    "basis": "本章术语与实验对象"
+   },
+   {
+    "original": "的长期敏感性",
+    "replacement": "的长期敏化",
+    "agent": "terms",
+    "basis": "本章第 304 行“长期敏化”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch53_all",
+  "line_start": 695,
+  "candidates": [
+   {
+    "original": "这些并行通路都有助于调节",
+    "replacement": "这些并行通路都有助于威胁学习",
+    "agent": "grammar",
+    "basis": "上下文（杏仁核的威胁学习）"
+   },
+   {
+    "original": "这些并行通路都有助于调节。",
+    "replacement": "这些并行通路都参与条件反射。",
+    "agent": "terms",
+    "basis": "英文 PDF 摘录：'Both parallel pathways contribute to conditioning'"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch54_all",
+  "line_start": 331,
+  "candidates": [
+   {
+    "original": "\\textit{长时程增强}作用使其可用作记忆存储机制",
+    "replacement": "\\textit{长时程增强}使其可用作记忆存储机制",
+    "agent": "grammar",
+    "basis": "标题语法"
+   },
+   {
+    "original": "\\subsection{海马体中的\\textit{长时程增强}作用使其可用作记忆存储机制}",
+    "replacement": "\\subsection{海马体中的\\textit{长时程增强}具有可用作记忆存储机制的特性}",
+    "agent": "terms",
+    "basis": "英文摘录第 46–48 行小标题"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch54_all",
+  "line_start": 565,
+  "candidates": [
+   {
+    "original": "长期抑郁症也可能取决于",
+    "replacement": "\\textit{长时程抑制}也可能取决于",
+    "agent": "grammar",
+    "basis": "本章LTD主题"
+   },
+   {
+    "original": "长期抑郁症也可能取决于离子型NMDA受体通道",
+    "replacement": "\\textit{长时程抑制}也可能取决于离子型NMDA受体通道",
+    "agent": "terms",
+    "basis": "术语表 ch54_all.json（long-term depression → 长时程抑制）；本章 319、527、529 行均作“长时程抑制”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch54_all",
+  "line_start": 622,
+  "candidates": [
+   {
+    "original": "ChR2-EYPF 为绿色",
+    "replacement": "ChR2-EYFP 为绿色",
+    "agent": "grammar",
+    "basis": "同段EYFP用法"
+   },
+   {
+    "original": "（ChR2-EYPF 为绿色",
+    "replacement": "（ChR2-EYFP 为绿色",
+    "agent": "terms",
+    "basis": "本章 619、621 行“ChR2-EYFP”"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch54_all",
+  "line_start": 953,
+  "candidates": [
+   {
+    "original": "存储的明确\\textit{自传式记忆}",
+    "replacement": "存储的外显\\textit{自传式记忆}",
+    "agent": "grammar",
+    "basis": "本章外显记忆术语"
+   },
+   {
+    "original": "我们存储的明确\\textit{自传式记忆}",
+    "replacement": "我们存储的外显\\textit{自传体记忆}",
+    "agent": "terms",
+    "basis": "英文摘录“our stored explicit autobiographical memories”；术语表（explicit memory → 外显记忆）"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch55_all",
+  "line_start": 138,
+  "candidates": [
+   {
+    "original": "奖励意外事件",
+    "replacement": "奖励关联",
+    "agent": "grammar",
+    "basis": "行为分析术语 contingency 通译“相倚关系/关联”。"
+   },
+   {
+    "original": "监测和管理奖励意外事件",
+    "replacement": "监测和管理奖励相倚性",
+    "agent": "terms",
+    "basis": "inferred（行为分析通行术语）"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch55_all",
+  "line_start": 253,
+  "candidates": [
+   {
+    "original": "语言中语调和语调的差异",
+    "replacement": "语言中声调和语调的差异",
+    "agent": "grammar",
+    "basis": "上下文讨论普通话声调。"
+   },
+   {
+    "original": "语言中语调和语调的差异，例如中文",
+    "replacement": "语言中声调和语调的差异，例如汉语",
+    "agent": "terms",
+    "basis": "inferred"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch55_all",
+  "line_start": 583,
+  "candidates": [
+   {
+    "original": "韦尼克氏失语症、词性耳聋和经皮层感觉性失语症",
+    "replacement": "韦尼克失语症、词聋和经皮层感觉性失语症",
+    "agent": "grammar",
+    "basis": "失语症分类通行译名。"
+   },
+   {
+    "original": "而韦尼克氏失语症、词性耳聋和经皮层感觉性失语症",
+    "replacement": "而韦尼克失语症、纯词聋和经皮层感觉性失语症",
+    "agent": "terms",
+    "basis": "glossary（Wernicke's aphasia=韦尼克失语症）+ inferred"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch55_all",
+  "line_start": 692,
+  "candidates": [
+   {
+    "original": "保留非故意的（“自动的”）语音",
+    "replacement": "保留非自主的（“自动的”）言语",
+    "agent": "grammar",
+    "basis": "失语症语境；自动言语为非自主产生。"
+   },
+   {
+    "original": "非故意的",
+    "replacement": "非命题性的",
+    "agent": "terms",
+    "basis": "inferred"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch55_all",
+  "line_start": 697,
+  "candidates": [
+   {
+    "original": "经典的整体性失语症",
+    "replacement": "经典的全面性失语症",
+    "agent": "grammar",
+    "basis": "本章第 687、689 行作“全面性失语症”。"
+   },
+   {
+    "original": "经典的整体性失语症涉及对下额叶和顶叶皮层",
+    "replacement": "经典的全面性失语症涉及对额下皮层和顶叶皮层",
+    "agent": "terms",
+    "basis": "glossary（global aphasia=全面性失语症）"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch55_all",
+  "line_start": 700,
+  "candidates": [
+   {
+    "original": "典型的全身性失语症",
+    "replacement": "典型的全面性失语症",
+    "agent": "grammar",
+    "basis": "本章术语用法。"
+   },
+   {
+    "original": "全身性失语症",
+    "replacement": "全面性失语症",
+    "agent": "terms",
+    "basis": "glossary（global aphasia=全面性失语症）"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch56_all",
+  "line_start": 284,
+  "candidates": [
+   {
+    "original": "即使响应 0\\% 的相干性刺激，神经元也会将其放电率提高到基准以上",
+    "replacement": "即使面对 0\\% 相干性的刺激，神经元也会将其激活率提高到基准以上",
+    "agent": "grammar",
+    "basis": "术语统一与汉语搭配"
+   },
+   {
+    "original": "将其放电率提高到基准以上",
+    "replacement": "将其激活率提高到基准以上",
+    "agent": "terms",
+    "basis": "CHANGELOG neuro 2.2.2 + 术语表 firing rate=激活率"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch56_all",
+  "line_start": 455,
+  "candidates": [
+   {
+    "original": "虚线圆圈显示响应字段。",
+    "replacement": "虚线圆圈显示响应场。",
+    "agent": "grammar",
+    "basis": "神经科学术语"
+   },
+   {
+    "original": "显示响应字段",
+    "replacement": "显示响应场",
+    "agent": "terms",
+    "basis": "术语表 response field (RF)=响应场"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch56_all",
+  "line_start": 471,
+  "candidates": [
+   {
+    "original": "特别强烈地发射（3）",
+    "replacement": "特别强烈地放电（3）",
+    "agent": "grammar",
+    "basis": "神经科学术语"
+   },
+   {
+    "original": "强烈地发射",
+    "replacement": "强烈地放电",
+    "agent": "terms",
+    "basis": "本章神经元放电用语（第458/461/463/531行）"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch56_all",
+  "line_start": 635,
+  "candidates": [
+   {
+    "original": "当绿色目标在响应字段中时",
+    "replacement": "当绿色目标在响应场中时",
+    "agent": "grammar",
+    "basis": "术语统一（response field）"
+   },
+   {
+    "original": "在响应字段中",
+    "replacement": "在响应场中",
+    "agent": "terms",
+    "basis": "术语表 response field (RF)=响应场"
+   }
+  ]
+ },
+ {
+  "unit_id": "ch56_all",
+  "line_start": 688,
+  "candidates": [
+   {
+    "original": "与感性决策进行类比",
+    "replacement": "与感知决策进行类比",
+    "agent": "grammar",
+    "basis": "神经科学术语"
+   },
+   {
+    "original": "感性决策",
+    "replacement": "感知决策",
+    "agent": "terms",
+    "basis": "本章核心术语 perceptual decision=感知决策"
+   }
+  ]
  }
 ]

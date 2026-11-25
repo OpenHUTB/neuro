@@ -1,0 +1,490 @@
+{
+  "schema_version": "1.0",
+  "unit_id": "ch56_all",
+  "agent": "terms",
+  "status": "ok",
+  "patches": [
+    {
+      "id": "g001",
+      "line_start": 219,
+      "line_end": 219,
+      "original": "点运动的连贯性",
+      "replacement": "点运动的相干性",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "“coherence”在本章指随机点运动的一致性程度，正文多作“相干性”（第230、231、284、305行），此处图注作“连贯性”，同词异译，统一为“相干性”。",
+      "confidence": 0.85,
+      "basis": "本章内部用法（相干性/百分比相干性）+ 术语表 coherence"
+    },
+    {
+      "id": "g002",
+      "line_start": 221,
+      "line_end": 221,
+      "original": "（一致性百分比）",
+      "replacement": "（相干性百分比）",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "同指 motion coherence，正文第230行译作“百分比相干性”，图注此处作“一致性百分比”，应统一为“相干性百分比”；仅改 \\caption 文字，保留 \\cite。",
+      "confidence": 0.75,
+      "basis": "本章内部用法 + 术语表 coherence"
+    },
+    {
+      "id": "g003",
+      "line_start": 231,
+      "line_end": 231,
+      "original": "即 0\\% 连贯性",
+      "replacement": "即 0\\% 相干性",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "与第305行“0\\% 相干性”、第230行“百分比相干性”保持一致，coherence 统一作“相干性”。",
+      "confidence": 0.85,
+      "basis": "本章内部用法"
+    },
+    {
+      "id": "g004",
+      "line_start": 240,
+      "line_end": 240,
+      "original": "振动颤动任务",
+      "replacement": "震动任务",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "同一 flutter-vibration task 在本章第227、549、551行均作“震动任务”，术语表也收“震动任务”，此处“振动颤动任务”为另译，统一。",
+      "confidence": 0.7,
+      "basis": "术语表 flutter-vibration task + 本章第227/549/551行"
+    },
+    {
+      "id": "g005",
+      "line_start": 284,
+      "line_end": 284,
+      "original": "将其放电率提高到基准以上",
+      "replacement": "将其激活率提高到基准以上",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "firing rate 本章统一作“激活率”（第75、200、266、283、285行等），CHANGELOG 亦定“发射频率→激活率”，此处“放电率”为同词异译。",
+      "confidence": 0.9,
+      "basis": "CHANGELOG neuro 2.2.2 + 术语表 firing rate=激活率"
+    },
+    {
+      "id": "g006",
+      "line_start": 390,
+      "line_end": 390,
+      "original": "移动点的连贯性",
+      "replacement": "移动点的相干性",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "coherence 在本章正文统一作“相干性”，此处“连贯性”应统一。",
+      "confidence": 0.85,
+      "basis": "本章第230/284/305/671行用法"
+    },
+    {
+      "id": "g007",
+      "line_start": 391,
+      "line_end": 391,
+      "original": "有偏随机游动或漂移加扩散过程",
+      "replacement": "有偏随机游走或漂移扩散过程",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "random walk 本章后文（第392、407、412行）及图注均作“随机游走”，drift-diffusion 第407行作“漂移扩散”；此处“随机游动”“漂移加扩散”为异译，统一。",
+      "confidence": 0.85,
+      "basis": "本章第392/407/412行 + 术语表 random walk"
+    },
+    {
+      "id": "g008",
+      "line_start": 394,
+      "line_end": 394,
+      "original": "达到停止界限",
+      "replacement": "达到停止边界",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "stopping bound 本章主要作“停止边界”（第393、398、406、427、428、429行），第394、433行作“停止界限”，统一为“停止边界”。",
+      "confidence": 0.85,
+      "basis": "本章第393/398/406行用法"
+    },
+    {
+      "id": "g009",
+      "line_start": 433,
+      "line_end": 433,
+      "original": "达到停止界限时",
+      "replacement": "达到停止边界时",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "同上，stopping bound 统一作“停止边界”。",
+      "confidence": 0.85,
+      "basis": "本章第393/398/406行用法"
+    },
+    {
+      "id": "g010",
+      "line_start": 455,
+      "line_end": 455,
+      "original": "显示响应字段",
+      "replacement": "显示响应场",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "response field 术语表作“响应场”，本章正文亦多作“响应场”（第460、466、502、503、509行），此处“响应字段”为异译；仅改图注文字。",
+      "confidence": 0.85,
+      "basis": "术语表 response field (RF)=响应场"
+    },
+    {
+      "id": "g011",
+      "line_start": 463,
+      "line_end": 463,
+      "original": "出现在神经元响应区域之外",
+      "replacement": "出现在神经元响应场之外",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "同指 response field，应作“响应场”；本行出现两次“响应区域”，分两处改为“响应场”。",
+      "confidence": 0.8,
+      "basis": "术语表 response field (RF)=响应场"
+    },
+    {
+      "id": "g012",
+      "line_start": 463,
+      "line_end": 463,
+      "original": "注意神经元响应区域（4）",
+      "replacement": "注意神经元响应场（4）",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "同 g011，response field 统一作“响应场”。",
+      "confidence": 0.8,
+      "basis": "术语表 response field (RF)=响应场"
+    },
+    {
+      "id": "g013",
+      "line_start": 471,
+      "line_end": 471,
+      "original": "强烈地发射",
+      "replacement": "强烈地放电",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "此处指神经元 firing/放电，本章其余处用“放电/激活”，第103行“脉冲率”、第458/461/463行“放电”可证；“发射”用于神经元放电不合本领域习惯。",
+      "confidence": 0.75,
+      "basis": "本章神经元放电用语（第458/461/463/531行）"
+    },
+    {
+      "id": "g014",
+      "line_start": 472,
+      "line_end": 472,
+      "original": "时触发",
+      "replacement": "时放电",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "同上，描述神经元响应，统一作“放电”。",
+      "confidence": 0.7,
+      "basis": "本章神经元放电用语"
+    },
+    {
+      "id": "g015",
+      "line_start": 485,
+      "line_end": 485,
+      "original": "代表进化决策的神经元",
+      "replacement": "代表演化中决策的神经元",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "原文为 evolving decision（随时间展开的决策），非“evolutionary/进化”。译作“进化决策”会被误读为演化生物学意义上的决策，改为“演化中决策”。",
+      "confidence": 0.7,
+      "basis": "上下文（决策变量随时间累积）+ 英文 evolving decision"
+    },
+    {
+      "id": "g016",
+      "line_start": 618,
+      "line_end": 618,
+      "original": "神经元的响应区域中",
+      "replacement": "神经元的响应场中",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "response field 统一作“响应场”。",
+      "confidence": 0.85,
+      "basis": "术语表 response field (RF)=响应场"
+    },
+    {
+      "id": "g017",
+      "line_start": 627,
+      "line_end": 627,
+      "original": "神经元响应域中的选择目标",
+      "replacement": "神经元响应场中的选择目标",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "response field 统一作“响应场”，此处“响应域”为异译。",
+      "confidence": 0.85,
+      "basis": "术语表 response field (RF)=响应场"
+    },
+    {
+      "id": "g018",
+      "line_start": 635,
+      "line_end": 635,
+      "original": "在响应字段中",
+      "replacement": "在响应场中",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "response field 统一作“响应场”。",
+      "confidence": 0.85,
+      "basis": "术语表 response field (RF)=响应场"
+    },
+    {
+      "id": "g019",
+      "line_start": 688,
+      "line_end": 688,
+      "original": "感性决策",
+      "replacement": "感知决策",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "perceptual decision 本章通篇作“感知决策”（第42、372、562、632、645、681、707行等），“感性”在汉语中指情感/感官感受，易与 affective 混淆。",
+      "confidence": 0.9,
+      "basis": "本章核心术语 perceptual decision=感知决策"
+    },
+    {
+      "id": "g020",
+      "line_start": 790,
+      "line_end": 790,
+      "original": "视觉偏视",
+      "replacement": "视觉忽视",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "此处指 visual neglect（顶叶损伤后的偏侧忽视），本章第801行作“单侧视忽视”、第817行作“偏侧忽略症”。“视觉偏视”不是通行译名，且与“偏盲”混淆，改为“视觉忽视”。",
+      "confidence": 0.85,
+      "basis": "本章第801/817行 + 英文 visual neglect"
+    },
+    {
+      "id": "g021",
+      "line_start": 810,
+      "line_end": 810,
+      "original": "侧视患者",
+      "replacement": "忽视患者",
+      "category": "术语翻译错误",
+      "severity": "major",
+      "rationale": "与上句“半盲患者”对举，此处指 neglect patient（偏侧忽视患者），“侧视”字面义为侧向注视，易误解，改为“忽视患者”。",
+      "confidence": 0.75,
+      "basis": "上下文（与半盲患者对比）+ neglect"
+    },
+    {
+      "id": "g022",
+      "line_start": 843,
+      "line_end": 843,
+      "original": "被称为心理理论",
+      "replacement": "被称为心智理论",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "theory of mind 术语表作“心智理论”，本章第964、968、988、998行亦作“心智理论”，而第843、959、966、972、1011、1079行作“心理理论”，同词异译，统一为“心智理论”。",
+      "confidence": 0.9,
+      "basis": "术语表 theory of mind=心智理论 + 本章第964/968/988/998行"
+    },
+    {
+      "id": "g023",
+      "line_start": 916,
+      "line_end": 916,
+      "original": "唤醒和父母的承诺",
+      "replacement": "觉醒和父母的承诺",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "arousal/awakening 本章统一作“觉醒”（第893、895、904、920行），此处“唤醒”为异译，统一。",
+      "confidence": 0.7,
+      "basis": "术语表 arousal=觉醒 + 本章第893/895/904行"
+    },
+    {
+      "id": "g024",
+      "line_start": 949,
+      "line_end": 949,
+      "original": "终止界限",
+      "replacement": "终止边界",
+      "category": "术语统一",
+      "severity": "minor",
+      "rationale": "与 stopping/termination bound 的“边界”译法一致（第393、398、406行“停止边界”），统一作“终止边界”。",
+      "confidence": 0.7,
+      "basis": "本章 stopping bound 译法"
+    },
+    {
+      "id": "g025",
+      "line_start": 959,
+      "line_end": 959,
+      "original": "术语心理理论来指代",
+      "replacement": "术语心智理论来指代",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "同 g022，theory of mind 统一作“心智理论”。",
+      "confidence": 0.9,
+      "basis": "术语表 theory of mind=心智理论"
+    },
+    {
+      "id": "g026",
+      "line_start": 966,
+      "line_end": 966,
+      "original": "是否有心理理论",
+      "replacement": "是否有心智理论",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "同 g022，theory of mind 统一作“心智理论”。",
+      "confidence": 0.9,
+      "basis": "术语表 theory of mind=心智理论"
+    },
+    {
+      "id": "g027",
+      "line_start": 972,
+      "line_end": 972,
+      "original": "心理理论（与叙述相结合）",
+      "replacement": "心智理论（与叙述相结合）",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "同 g022，theory of mind 统一作“心智理论”。",
+      "confidence": 0.9,
+      "basis": "术语表 theory of mind=心智理论"
+    },
+    {
+      "id": "g028",
+      "line_start": 1011,
+      "line_end": 1011,
+      "original": "具有心理理论的另一个人",
+      "replacement": "具有心智理论的另一个人",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "同 g022，theory of mind 统一作“心智理论”。",
+      "confidence": 0.9,
+      "basis": "术语表 theory of mind=心智理论"
+    },
+    {
+      "id": "g029",
+      "line_start": 1079,
+      "line_end": 1079,
+      "original": "我们有心理理论的主体",
+      "replacement": "我们有心智理论的主体",
+      "category": "术语统一",
+      "severity": "major",
+      "rationale": "同 g022，theory of mind 统一作“心智理论”。",
+      "confidence": 0.9,
+      "basis": "术语表 theory of mind=心智理论"
+    }
+  ],
+  "inventory": [
+    {"kind": "concept", "zh": "决策", "en": "decision", "source": "pdf", "line_start": 22},
+    {"kind": "concept", "zh": "感知决策", "en": "perceptual decision", "source": "pdf", "line_start": 42},
+    {"kind": "concept", "zh": "心理物理学", "en": "psychophysics", "source": "pdf", "line_start": 56},
+    {"kind": "concept", "zh": "信号检测理论", "en": "signal detection theory", "source": "inferred", "line_start": 84},
+    {"kind": "abbrev", "zh": "受试者工作特征", "en": "receiver operating characteristic (ROC)", "source": "glossary", "line_start": 98},
+    {"kind": "concept", "zh": "命中", "en": "hit", "source": "inferred", "line_start": 140},
+    {"kind": "concept", "zh": "误报", "en": "false alarm", "source": "inferred", "line_start": 114},
+    {"kind": "concept", "zh": "未命中", "en": "miss", "source": "inferred", "line_start": 116},
+    {"kind": "concept", "zh": "震动任务", "en": "flutter-vibration task", "source": "glossary", "line_start": 167},
+    {"kind": "symbol", "zh": "参考频率与测试频率", "en": "f1, f2", "source": "inferred", "line_start": 169},
+    {"kind": "concept", "zh": "随机点运动", "en": "random dot motion", "source": "inferred", "line_start": 208},
+    {"kind": "concept", "zh": "相干性", "en": "coherence", "source": "inferred", "line_start": 230},
+    {"kind": "abbrev", "zh": "初级视觉皮层", "en": "V1", "source": "glossary", "line_start": 251},
+    {"kind": "abbrev", "zh": "二级视觉皮层", "en": "V2", "source": "glossary", "line_start": 253},
+    {"kind": "abbrev", "zh": "内侧颞叶", "en": "MT (middle temporal area)", "source": "inferred", "line_start": 253},
+    {"kind": "concept", "zh": "方向选择性", "en": "direction selectivity", "source": "inferred", "line_start": 256},
+    {"kind": "concept", "zh": "决策变量", "en": "decision variable", "source": "inferred", "line_start": 299},
+    {"kind": "concept", "zh": "微刺激", "en": "microstimulation", "source": "inferred", "line_start": 342},
+    {"kind": "concept", "zh": "证据积累", "en": "evidence accumulation", "source": "inferred", "line_start": 390},
+    {"kind": "concept", "zh": "漂移扩散", "en": "drift-diffusion", "source": "inferred", "line_start": 391},
+    {"kind": "concept", "zh": "停止边界", "en": "stopping bound", "source": "inferred", "line_start": 393},
+    {"kind": "concept", "zh": "响应时间", "en": "reaction time", "source": "glossary", "line_start": 419},
+    {"kind": "concept", "zh": "响应场", "en": "response field (RF)", "source": "glossary", "line_start": 455},
+    {"kind": "abbrev", "zh": "侧顶叶", "en": "lateral intraparietal area (LIP)", "source": "glossary", "line_start": 458},
+    {"kind": "abbrev", "zh": "内顶叶内区", "en": "medial intraparietal area (MIP)", "source": "glossary", "line_start": 465},
+    {"kind": "concept", "zh": "似然比", "en": "likelihood ratio (LR)", "source": "glossary", "line_start": 579},
+    {"kind": "abbrev", "zh": "对数似然比", "en": "log-likelihood ratio (logLR)", "source": "glossary", "line_start": 585},
+    {"kind": "concept", "zh": "纹状体", "en": "striatum", "source": "glossary", "line_start": 679},
+    {"kind": "concept", "zh": "眶额皮层", "en": "orbitofrontal cortex", "source": "inferred", "line_start": 680},
+    {"kind": "concept", "zh": "功能可供性", "en": "affordance", "source": "glossary", "line_start": 730},
+    {"kind": "concept", "zh": "心智理论", "en": "theory of mind", "source": "glossary", "line_start": 959},
+    {"kind": "concept", "zh": "失认症", "en": "agnosia", "source": "inferred", "line_start": 799},
+    {"kind": "concept", "zh": "视觉忽视", "en": "visual neglect", "source": "inferred", "line_start": 790},
+    {"kind": "concept", "zh": "同向偏盲", "en": "homonymous hemianopia", "source": "inferred", "line_start": 792},
+    {"kind": "concept", "zh": "觉醒", "en": "arousal", "source": "glossary", "line_start": 893},
+    {"kind": "concept", "zh": "神经学意识", "en": "neurological consciousness", "source": "inferred", "line_start": 901},
+    {"kind": "concept", "zh": "命题", "en": "proposition", "source": "glossary", "line_start": 22},
+    {"kind": "symbol", "zh": "观看持续时间", "en": "t (viewing duration)", "source": "inferred", "line_start": 385},
+    {"kind": "style", "zh": "除序数外数字用阿拉伯数字", "en": "Arabic numerals except ordinals", "source": "inferred", "line_start": 160}
+  ],
+  "conflicts": [
+    {
+      "en": "middle temporal area (MT)",
+      "variants": ["内侧颞叶", "中颞区", "颞中区"],
+      "proposed_canonical": "中颞区",
+      "basis": "MT 为 middle temporal area（视觉运动区），解剖学通行译名为“中颞区/颞中区”；“内侧颞叶”对应 medial temporal lobe (MTL)，本章通篇误用“内侧颞叶”指 MT，建议全书层面统一（需与术语表同步修正）。"
+    },
+    {
+      "en": "response field (RF)",
+      "variants": ["响应场", "响应字段", "响应域", "响应区域"],
+      "proposed_canonical": "响应场",
+      "basis": "术语表 response field (RF)=响应场；本章正文多数用“响应场”。"
+    },
+    {
+      "en": "theory of mind",
+      "variants": ["心智理论", "心理理论"],
+      "proposed_canonical": "心智理论",
+      "basis": "术语表 theory of mind=心智理论；本章第964/968/988/998行已用“心智理论”。"
+    },
+    {
+      "en": "coherence",
+      "variants": ["相干性", "连贯性", "一致性"],
+      "proposed_canonical": "相干性",
+      "basis": "视觉运动文献通行译法；本章第230/284/305/671行用“相干性”。"
+    },
+    {
+      "en": "proposition",
+      "variants": ["主张", "命题"],
+      "proposed_canonical": "主张",
+      "basis": "术语表 proposition=主张，第22行定义与英文原文 commitment to a proposition 对应“主张”；但第707/847/848/849/1069/1077行作“命题”，建议至少章内统一（哲学语境“命题”亦通行，需术语表裁定）。"
+    },
+    {
+      "en": "stopping bound",
+      "variants": ["停止边界", "停止界限", "终止界限"],
+      "proposed_canonical": "停止边界",
+      "basis": "本章第393/398/406/427行主流作“停止边界”。"
+    },
+    {
+      "en": "random walk",
+      "variants": ["随机游走", "随机游动"],
+      "proposed_canonical": "随机游走",
+      "basis": "本章第392/407/412行作“随机游走”，概率论通行译名亦为“随机游走”。"
+    },
+    {
+      "en": "drift-diffusion",
+      "variants": ["漂移扩散", "漂移加扩散"],
+      "proposed_canonical": "漂移扩散",
+      "basis": "第407行“漂移扩散过程”为通行译名。"
+    },
+    {
+      "en": "firing rate",
+      "variants": ["激活率", "放电率", "放电"],
+      "proposed_canonical": "激活率",
+      "basis": "CHANGELOG neuro 2.2.2 定“发射频率→激活率”，术语表 firing rate=激活率。"
+    },
+    {
+      "en": "flutter-vibration task",
+      "variants": ["震动任务", "振动颤动任务", "颤动", "振动"],
+      "proposed_canonical": "震动任务",
+      "basis": "术语表 flutter-vibration task=震动任务；本章第227/549/551行一致。"
+    },
+    {
+      "en": "lateral intraparietal area (LIP)",
+      "variants": ["侧顶叶", "外侧顶内区", "顶内沟外侧区"],
+      "proposed_canonical": "侧顶叶",
+      "basis": "术语表 LIP=侧顶叶，本章通篇一致；但“侧顶叶”字面为 lateral parietal，建议全书复核。"
+    },
+    {
+      "en": "intraparietal areas (LIP/MIP/AIP)",
+      "variants": ["侧顶叶", "内顶叶内区", "顶内前区"],
+      "proposed_canonical": "顶内区命名体系（外侧顶内区/内侧顶内区/前顶内区）",
+      "basis": "同一类顶内区在章内采用三种不同构词（侧顶叶、内顶叶内区、顶内前区），建议统一命名。"
+    },
+    {
+      "en": "neglect",
+      "variants": ["视觉偏视", "侧视患者", "偏侧忽略症", "单侧视忽视"],
+      "proposed_canonical": "视觉忽视/偏侧忽视",
+      "basis": "neglect 通行译名为“忽视”，“偏侧忽略症”与“视觉偏视”均为异译或误译。"
+    },
+    {
+      "en": "arousal",
+      "variants": ["觉醒", "唤醒"],
+      "proposed_canonical": "觉醒",
+      "basis": "术语表 arousal=觉醒；本章第893/895/904/920行一致。"
+    },
+    {
+      "en": "neurological consciousness",
+      "variants": ["神经学意识", "医学意识"],
+      "proposed_canonical": "神经学意识",
+      "basis": "第901、908行作“神经学意识”，第917行“医学意识”疑为同指异译，建议复核。"
+    }
+  ],
+  "notes": "已完成第1–1085行分窗通读。主要遗留争议：MT 译作“内侧颞叶”与解剖学“中颞区”冲突（术语表亦如此，建议全书统一裁定）；proposition 在“主张/命题”间不统一，因涉及哲学术语且术语表作“主张”，本次仅记录未批量改动；LIP/MIP/AIP 构词不统一，亦仅记录。图注内改动仅限 \\caption 文字，未触碰 \\ref/\\cite 等命令。"
+}
