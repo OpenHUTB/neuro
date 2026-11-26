@@ -1,0 +1,125 @@
+{
+ "unit_id": "ch35_all",
+ "applied": [
+  {
+   "unit_id": "ch35_all",
+   "line_start": 147,
+   "original": "外旋神经核",
+   "replacement": "展神经核",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "第 6 颅神经为展神经，其核团标准译名为展神经核；外旋（extorsion）是眼球旋转动作，不是颅神经核名称。正文他处均作展神经核。",
+   "basis": "fig:35_3 图注中列出第 3、4、6、7 颅神经核；第 136 行已用「展神经（第 VI 颅神经）」，第 916 行用「展神经核」",
+   "confidence": 0.74,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch35_all",
+   "line_start": 207,
+   "original": "由于眼睛是被诱拐的，完整的上斜肌的主要作用是内翻而不是凹陷。",
+   "replacement": "由于眼睛是外展的，完整的上斜肌的主要作用是内旋而不是下转。",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "原文意为「因眼球处于外展位，完整上斜肌的主要作用是内旋而非下转」。诱拐为 abduct 的误译，内翻应为内旋（intorsion），凹陷应为下转（depression）。",
+   "basis": "第 32、81、191 行均用「内旋」；第 31、68、80、192 行用「下转/压低」；第 205 行「处于外展位」",
+   "confidence": 0.88,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch35_all",
+   "line_start": 475,
+   "original": "外旋中间神经元",
+   "replacement": "展神经中间神经元",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "内侧纵束连接内直肌运动神经元与展神经核中间神经元（abducens internuclear neurons）；外旋非神经核名称。",
+   "basis": "第 438 行「中间神经元…上行到位于动眼神经核中的对侧内侧直肌的运动神经元」；第 470 行「展神经核…中间神经元」",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch35_all",
+   "line_start": 650,
+   "original": "，往往在他们的视觉环境中",
+   "replacement": "，患者往往在他们的视觉环境中",
+   "category": "搭配不当",
+   "severity": "major",
+   "rationale": "主语为「巴林特综合症」，综合征本身不能「看到和描述物体」，且「他们的」没有先行词；应补出患者作主语。",
+   "basis": "下一行「这些患者很少进行眼跳」表明所述主体为患者",
+   "confidence": 0.78,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch35_all",
+   "line_start": 727,
+   "original": "不希望\\textit{眼跳}",
+   "replacement": "不需要的\\textit{眼跳}",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "「不希望眼跳」缺少结构助词且搭配生硬，「不需要的眼跳」才符合汉语习惯，并与前文第 723 行表述一致。",
+   "basis": "第 723 行「额叶皮层受损的人很难抑制不需要的\\textit{眼跳}」",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch35_all",
+   "line_start": 739,
+   "original": "外旋运动神经元",
+   "replacement": "展神经运动神经元",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "此处举例说明运动神经元放电频率的可预测效应，所指为展神经运动神经元（abducens motoneurons），外旋为眼球动作而非神经元类别。",
+   "basis": "第 244 行「活跃的展神经运动神经元数量及其个体激活率」；第 738 行「运动神经元的激活率对运动有可预测的影响」",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch35_all",
+   "line_start": 795,
+   "original": "外旋神经核",
+   "replacement": "展神经核",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "接受小脑绒球投射并发出眼球速度信号的脑干核团为展神经核（abducens nucleus），非「外旋神经核」。",
+   "basis": "第 916 行「脑桥中的展神经核包含外直肌的神经元」；第 378、390 行展神经核与脑桥旁正中网状结构的关系",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch35_all",
+   "line_start": 836,
+   "original": "而发射",
+   "replacement": "而放电",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "神经元发放冲动的规范汉语表述为「放电」，「神经元发射」动宾搭配不合神经科学用语习惯。",
+   "basis": "全书 CHANGELOG「发射频率→激活率」；本章第 242、364、739 行均用「放电/放电频率」",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch35_all",
+   "line_start": 884,
+   "original": "称为适应",
+   "replacement": "称为调节",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "睫状肌收缩改变晶状体曲率以聚焦近物的过程为 accommodation，标准译名「调节」；「适应」为 adaptation，属误译。",
+   "basis": "第 158 行「调整晶状体的曲率以使眼睛聚焦，即调节过程」；第 885、890、893 行均用「调节」",
+   "confidence": 0.9,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch35_all",
+   "line_start": 889,
+   "original": "住宿和聚散度",
+   "replacement": "调节和聚散度",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "accommodation 在此处指眼的调节，被误译为「住宿」（loding）；下一句即以「调节是由图像的模糊引起的」承接。",
+   "basis": "第 890 行「调节是由图像的模糊引起的，每当调节发生时，眼睛也会会聚」；第 891 行「每当眼睛会聚时，也会发生调节」",
+   "confidence": 0.92,
+   "agent": "grammar"
+  }
+ ]
+}

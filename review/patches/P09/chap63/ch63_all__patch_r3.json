@@ -1,0 +1,213 @@
+{
+ "unit_id": "ch63_all",
+ "applied": [
+  {
+   "unit_id": "ch63_all",
+   "line_start": 49,
+   "original": "随着疾病的进行",
+   "replacement": "随着疾病的进展",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“疾病的进行”不符合汉语习惯，描述病程推进应用“疾病的进展”。",
+   "basis": "汉语动名搭配习惯",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch63_all",
+   "line_start": 66,
+   "original": "在胞体和树突区域和轴突中特别丰富",
+   "replacement": "在胞体、树突区域和轴突中特别丰富",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "三个并列成分之间连用两个“和”，并列关系不清，应以前两项用顿号、末项用“和”。",
+   "basis": "并列成分标点规范",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch63_all",
+   "line_start": 100,
+   "original": "由于因其他原因",
+   "replacement": "由于其他原因失去雄激素受体功能的个体不会发生运动神经元退化，因此\\textit{脊髓延髓肌萎缩症}中的谷氨酰胺扩张会导致第二性征的部分功能丧失，又会导致损害神经元并产生神经功能障碍的部分功能获得。\r\n",
+   "category": "句式杂糅",
+   "severity": "major",
+   "rationale": "“由于”与“因”语义重复，属两种表原因句式叠加。",
+   "basis": "关联词语规范",
+   "confidence": 0.8,
+   "agent": "grammar",
+   "composed_from": [
+    "由于因其他原因",
+    "功能部分获得"
+   ]
+  },
+  {
+   "unit_id": "ch63_all",
+   "line_start": 143,
+   "original": "历史事故",
+   "replacement": "历史的偶然",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "“historical accident”指历史进程中的偶然因素，译作“历史事故”会被理解为一起事故，语义错误。",
+   "basis": "historical accident 语义",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch63_all",
+   "line_start": 229,
+   "original": "帕金森病患者遭受静息性震颤",
+   "replacement": "帕金森病患者表现出静息性震颤",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“遭受”不宜带“震颤、运动迟缓”等体征类宾语，且与后文“能力受损”不能共带一个动词。",
+   "basis": "动宾搭配",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch63_all",
+   "line_start": 236,
+   "original": "除了 4 个这些位点",
+   "replacement": "除了这 4 个位点",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "“4 个这些位点”语序混乱，指示代词应在前，数量词在后。",
+   "basis": "汉语语序规则",
+   "confidence": 0.85,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch63_all",
+   "line_start": 275,
+   "original": "改变了膜的构象 $\\alpha$-突触核蛋白的结合部分",
+   "replacement": "改变了 $\\alpha$-突触核蛋白的膜结合部分",
+   "category": "语序不当",
+   "severity": "major",
+   "rationale": "原意为“改变 α-突触核蛋白的膜结合部分（的构象）”，现语序把“膜”与“构象”错置，读不通。",
+   "basis": "英文原意 membrane-binding portion",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch63_all",
+   "line_start": 284,
+   "original": "PARK2、PARK6 和 PARK7 中的突变分别编码帕金蛋白",
+   "replacement": "PARK2、PARK6 和 PARK7 分别编码帕金蛋白",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“突变”不能“编码”蛋白质，编码者是基因/基因座，主语与谓语搭配不当。",
+   "basis": "主谓搭配",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch63_all",
+   "line_start": 326,
+   "original": "长度各不相同）没有细胞是安全的",
+   "replacement": "长度各不相同），没有细胞是安全的",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "插入语（括号）结束后缺少逗号，与后面主句粘连。",
+   "basis": "插入语标点规范",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch63_all",
+   "line_start": 343,
+   "original": "蛋白质折叠机械",
+   "replacement": "蛋白质折叠机器",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "“folding machinery”指分子机器系统，“机械”是形容词性误用，“机器”才是相应名词译法。",
+   "basis": "machinery 常用译法",
+   "confidence": 0.68,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch63_all",
+   "line_start": 379,
+   "original": "和 1 型和 7 型",
+   "replacement": "以及 1 型和 7 型",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "并列项末位连用两个“和”，与前面“亨廷顿病、……和”重复，层次混乱。",
+   "basis": "并列连词使用规范",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch63_all",
+   "line_start": 432,
+   "original": "以及携带单个突变等位基因的人类患者中积累",
+   "replacement": "以及在携带单个突变等位基因的人类患者中积累",
+   "category": "成分残缺",
+   "severity": "major",
+   "rationale": "第二个并列分句缺少介词“在”，与前面“在不大量产生蛋白质的小鼠模型中积累”结构失对，介词残缺。",
+   "basis": "并列结构与介词完整性",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch63_all",
+   "line_start": 440,
+   "original": "这些蛋白质在不同物种间的致病作用的相似性非常显著",
+   "replacement": "这些蛋白质致病作用在不同物种间的相似性非常显著",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "“不同物种间的”修饰的是“相似性”而非“这些蛋白质”，现语序造成修饰范围错误。",
+   "basis": "定语修饰范围",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch63_all",
+   "line_start": 443,
+   "original": "免疫响应性",
+   "replacement": "免疫反应性",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "“immunoreactive”的规范译法为“免疫反应性”，“免疫响应性”为免疫学不通行说法。",
+   "basis": "免疫学通行译名",
+   "confidence": 0.78,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch63_all",
+   "line_start": 449,
+   "original": "已知线虫中也评估了聚谷氨酰胺毒性",
+   "replacement": "在线虫中也评估了聚谷氨酰胺毒性",
+   "category": "错别字",
+   "severity": "major",
+   "rationale": "“已知”与句意不合，此处应为表处所的“在线虫中”，属形近/同音误写。",
+   "basis": "句意与介词用法",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch63_all",
+   "line_start": 481,
+   "original": "限制其毒性作用的一部分",
+   "replacement": "限制其毒性作用的努力的一部分",
+   "category": "成分残缺",
+   "severity": "minor",
+   "rationale": "“是细胞试图隔离突变蛋白……的一部分”缺少中心语，原意为“是细胞……的努力的一部分”，成分残缺导致句意不通。",
+   "basis": "句法成分完整性",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch63_all",
+   "line_start": 562,
+   "original": "并可能产生炎症响应",
+   "replacement": "并可能产生炎症反应",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "“inflammatory response”的规范医学译法为“炎症反应”，“炎症响应”为机械直译。",
+   "basis": "医学通行译名",
+   "confidence": 0.72,
+   "agent": "grammar"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "unit_id": "ch09_all",
+ "applied": [
+  {
+   "unit_id": "ch09_all",
+   "line_start": 514,
+   "original": "在等效回路中由细胞表示",
+   "replacement": "在等效回路中由电池表示",
+   "category": "错别字",
+   "severity": "major",
+   "rationale": "等效回路中代表化学力的是电池而非细胞，且括号紧接着解释'电动势''蓄电池'，可证'细胞'为误字。",
+   "basis": "上下文语义：等效回路由导体、电池、电容器组成；括号内释义明确指向电池",
+   "confidence": 0.92,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_all",
+   "line_start": 785,
+   "original": "时间常数可以通过实验测量，因为膜电位上升到",
+   "replacement": "时间常数可以通过实验测量，即膜电位上升到",
+   "category": "搭配不当",
+   "severity": "major",
+   "rationale": "'因为'后接名词性短语'膜电位上升到…所需的时间'，不能构成原因分句；此处是对测量方法的同位说明，应用'即'。",
+   "basis": "语法搭配：'因为'须引出原因分句，此处为'测量为/即'的说明关系",
+   "confidence": 0.85,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_all",
+   "line_start": 851,
+   "original": "与过程的横截面积",
+   "replacement": "与突起的横截面积",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "英文 process 在此指神经元突起（轴突/树突），本章多处已译为'突起'；'过程'为 process 的误译。",
+   "basis": "上文'神经元突起直径'及下文'较粗的轴突和树突'语境；process=突起",
+   "confidence": 0.85,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_all",
+   "line_start": 856,
+   "original": "在不同大小的过程中",
+   "replacement": "在不同大小的突起中",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "同上，process 指神经元突起，'不同大小的过程中'不合语义，应为'不同大小的突起中'。",
+   "basis": "本段讨论突起直径、通道密度与长度常数；process=突起",
+   "confidence": 0.85,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_all",
+   "line_start": 980,
+   "original": "由轴突脱髓鞘延伸中的低膜电阻引起",
+   "replacement": "由轴突脱髓鞘段中的低膜电阻引起",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "英文 demyelinated stretch of axon 应译'轴突的脱髓鞘段'，'延伸'为 stretch 的误译；本章后文亦用'脱髓鞘节段'。",
+   "basis": "本章998行'脱髓鞘节段'及'节间区域'用法，语义应一致",
+   "confidence": 0.76,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch09_all",
+   "line_start": 1036,
+   "original": "是一个研究活跃的领域",
+   "replacement": "是一个活跃的研究领域",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "'研究活跃'修饰关系颠倒，应为'活跃的研究领域'（an active area of research）。",
+   "basis": "汉语定中结构：形容词'活跃'应置于名词中心语'研究领域'之前",
+   "confidence": 0.78,
+   "agent": "grammar"
+  }
+ ]
+}

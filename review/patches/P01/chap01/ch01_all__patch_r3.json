@@ -1,0 +1,41 @@
+{
+ "unit_id": "ch01_all",
+ "applied": [
+  {
+   "unit_id": "ch01_all",
+   "line_start": 49,
+   "original": "相互连接（神经回路）构建我们",
+   "replacement": "相互连接（神经回路），构建我们",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "介词/状语性成分“在系统中相互连接（神经回路）”之后直接接谓语动词“构建”，中间缺少停顿，逗号断开后与后面的“集中、指导、实施”构成连贯的并列谓语。",
+   "basis": "现代汉语状语与后续并列谓语之间通常用逗号分隔；此处“（神经回路）”为插入性补充说明，其后更应有停顿。",
+   "confidence": 0.76,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch01_all",
+   "line_start": 575,
+   "original": "特定区域，建立了身体表面的精确映射",
+   "replacement": "特定区域建立了身体表面的精确映射",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "“在……大脑皮层特定区域”是处所状语，与谓语动词“建立了”之间不应以逗号割裂，否则状语与中心语脱节。",
+   "basis": "汉语中处所介词结构作状语时一般直接紧接谓语，不加逗号。",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch01_all",
+   "line_start": 757,
+   "original": "今天神经科学令人激动源于",
+   "replacement": "今天神经科学之所以令人激动，源于",
+   "category": "成分残缺",
+   "severity": "major",
+   "rationale": "“令人激动”为动词性短语，直接接“源于”缺少“之所以”等关联成分，句子结构不完整、读不通；补出“之所以……，源于……”后句式完整。",
+   "basis": "汉语固定结构“之所以……，是因为/源于……”；英文原意为 The excitement in neuroscience today stems from the belief that…。",
+   "confidence": 0.85,
+   "agent": "grammar"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "unit_id": "ch18_all",
+ "applied": [
+  {
+   "unit_id": "ch18_all",
+   "line_start": 26,
+   "original": "中间受体",
+   "replacement": "内感受器",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "此处描述 interoceptors（监测血气、pH 及组织膨胀的感受器），误译为“中间受体”。本章第 4、24 行已将 interoception 译为“内感受”，相应受体应为“内感受器”，“中间受体”不是神经科学术语。",
+   "basis": "英文原文 Interoceptors are primarily chemoreceptors that monitor organ function by such indexes as blood gases and pH；内感受器为该领域通行译法。",
+   "confidence": 0.78,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch18_all",
+   "line_start": 37,
+   "original": "解剖预测",
+   "replacement": "解剖学投射",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "anatomical projections 被误译为“解剖预测”，projection 在神经科学中指轴突“投射”，不是“预测”；此处讲感觉受体的解剖学投射。",
+   "basis": "英文原文 evaluate ... their anatomical projections in the body and central nervous system；全文多处将 projection 译为“投射”。",
+   "confidence": 0.85,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch18_all",
+   "line_start": 94,
+   "original": "脊髓或脑神经",
+   "replacement": "脊神经或脑神经",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "此处列举背根神经节神经元 5 个功能区中的第 5 个，即 spinal or cranial nerve，应为“脊神经或脑神经”；“脊髓”指脊髓本体而非神经。图 18.1 图注（第 80 行）明确写“脊神经或脑神经将背根神经节或三叉神经元连接到同侧脊髓或脑干”。",
+   "basis": "本章第 80 行图注与第 825、830 行均用“脊神经”指 spinal nerve。",
+   "confidence": 0.78,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch18_all",
+   "line_start": 101,
+   "original": "在体细胞中表达",
+   "replacement": "在胞体中表达",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "此处 cell body 指神经元胞体（soma），“体细胞”在中文生物学中意为 somatic cell，属概念误译；紧接的上一行已用“胞体”。",
+   "basis": "英文原文 Sensory receptor proteins are expressed in the cell body；本章第 100 行“背根神经节神经元的胞体包含细胞核”。",
+   "confidence": 0.8,
+   "agent": "grammar"
+  }
+ ]
+}

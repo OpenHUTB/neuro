@@ -64,15 +64,18 @@ def main() -> int:
     print(f"bibliography   : {bib_page if bib_page else 'NOT FOUND'}")
 
     # ---- 3. the previously broken reference
+    # Match on the bare number: the PDF extracts the body reference as "如图61.6.3 所示"
+    # (no space after 图) and the caption as "图61.6.3: ...", so a literal "图 61.6.3"
+    # never matches and yields a false NOT FOUND.
     hits, samples = [], []
     for i in range(n):
         t = doc[i].get_text()
         if "fig:61_7" in t or "??" in t:
             hits.append(i + 1)
-        if "图 61.6.3" in t:
+        if "61.6.3" in t:
             samples.append(i + 1)
     print(f"'??' / raw-label pages : {hits if hits else 'none'}")
-    print(f"fig 61_7 caption page  : {samples[:3] if samples else 'NOT FOUND'}")
+    print(f"fig 61.6.3 (was fig:61_7) pages : {samples[:5] if samples else 'NOT FOUND'}")
 
     # ---- 4. render samples
     picks = sorted({p for p in (2, 30, *samples[:1], bib_page) if p and 1 <= p <= n})

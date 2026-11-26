@@ -1,0 +1,29 @@
+{
+ "unit_id": "ch00_gp1",
+ "applied": [
+  {
+   "unit_id": "ch00_gp1",
+   "line_start": 2100,
+   "original": "伊默菌素",
+   "replacement": "埃默蛋白",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "emerin 是内核膜蛋白（与 Emery-Dreifuss 肌营养不良相关），并非抗生素；“菌素”对应 -mycin 后缀，属概念译错。按同表第2103行 Emery 译作“埃默里”的命名，局部修正为“埃默蛋白”。",
+   "basis": "emerin 为核膜结构蛋白，中文通行译法为“埃默蛋白”或保留 emerin；“菌素”只用于抗生素（如链霉素），此处明显误译。仅作局部修正，不决定全书统一译名。",
+   "confidence": 0.78,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch00_gp1",
+   "line_start": 2519,
+   "original": "额叶视区",
+   "replacement": "额叶眼区",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "frontal eye field (FEF) 是额叶中主管随意眼球运动（扫视）的脑区，通行译名为“额叶眼区/额眼区”；“视区”指视觉加工区，与该区功能概念不符，属局部误译。",
+   "basis": "神经科学中 frontal eye field 的标准中文译名为“额叶眼区”，视觉加工区一般称“视区/视觉区”且多位于枕叶；仅改局部错译，不涉全书术语统一。",
+   "confidence": 0.82,
+   "agent": "grammar"
+  }
+ ]
+}

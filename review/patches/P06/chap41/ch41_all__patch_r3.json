@@ -1,0 +1,105 @@
+{
+ "unit_id": "ch41_all",
+ "applied": [
+  {
+   "unit_id": "ch41_all",
+   "line_start": 21,
+   "original": "自动满足这些需求。",
+   "replacement": "自动满足。",
+   "category": "句式杂糅",
+   "severity": "major",
+   "rationale": "句首已有“这些需求由……”作主语与被动框架，句末又重复“这些需求”作宾语，形成“这些需求由……自动满足这些需求”的杂糅冗余。删去句末重复的宾语即可。",
+   "basis": "原句：这些需求由自动神经系统和神经内分泌系统通过……的变化自动满足这些需求。",
+   "confidence": 0.95,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch41_all",
+   "line_start": 627,
+   "original": "（背侧、外侧和腹侧）每个部分",
+   "replacement": "（背侧、外侧和腹侧），每个部分",
+   "category": "标点误用",
+   "severity": "minor",
+   "rationale": "括号注释紧接“每个部分都包含……”，两个分句之间缺少逗号停顿，应在右括号后补逗号。",
+   "basis": "图41.11 caption：下行部分有 3 个部分（背侧、外侧和腹侧）每个部分都包含……",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch41_all",
+   "line_start": 763,
+   "original": "TRMP8",
+   "replacement": "TRPM8 通道介导壳热受体神经元的冷感，TRPM2 通道介导体感热受体神经元和下丘脑视前区神经元的暖感区域。\r\n",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "冷觉感受通道的标准名称是 TRPM8（transient receptor potential melastatin 8），原文字母顺序误写为 TRMP8；同句另一通道写作 TRPM2，可见系笔误。",
+   "basis": "TRMP8 通道介导壳热受体神经元的冷感，TRPM2 通道介导体感热受体神经元……",
+   "confidence": 0.93,
+   "agent": "grammar",
+   "composed_from": [
+    "下丘脑前视神经元",
+    "TRMP8"
+   ]
+  },
+  {
+   "unit_id": "ch41_all",
+   "line_start": 1054,
+   "original": "起发挥作用",
+   "replacement": "发挥作用",
+   "category": "句式杂糅",
+   "severity": "major",
+   "rationale": "“起作用”与“发挥作用”两种说法杂糅成“起发挥作用”，应删去“起”。",
+   "basis": "原句：它可能在开始进餐的过程中起发挥作用。",
+   "confidence": 0.93,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch41_all",
+   "line_start": 1056,
+   "original": "弓状核中与",
+   "replacement": "弓状核中的",
+   "category": "错别字",
+   "severity": "minor",
+   "rationale": "“包括弓状核中与刺鼠相关肽神经元”中“与”为“中”的误字，应为“弓状核中的刺鼠相关肽神经元”。",
+   "basis": "原句：它会激发多个部位的神经元，包括弓状核中与刺鼠相关肽神经元（见下文）。",
+   "confidence": 0.78,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch41_all",
+   "line_start": 1065,
+   "original": "由于与\\textit{刺鼠相关肽}神经元的间接激活",
+   "replacement": "由于\\textit{刺鼠相关肽}神经元的间接激活",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“由于与……的间接激活”中介词“与”多余，使“由于”的宾语结构不通；应直接以“刺鼠相关肽神经元的间接激活”作宾语。",
+   "basis": "原句：强烈的葡萄糖缺乏饥饿，至少部分是由于与刺鼠相关肽神经元的间接激活。",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch41_all",
+   "line_start": 1180,
+   "original": "而认为这种状态的解决会激发行为",
+   "replacement": "而这种状态的解决会激发行为",
+   "category": "句式杂糅",
+   "severity": "major",
+   "rationale": "前半句已用“减少驱动力理论认为，……”引出宾语从句，后半句再出现“而认为”造成同一谓语重复、结构杂糅，应删去第二个“认为”。",
+   "basis": "原句：减少驱动力理论认为，缺乏会产生厌恶状态，而认为这种状态的解决会激发行为。",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch41_all",
+   "line_start": 1222,
+   "original": "\\textit{穹窿下器}中的口渴神经元也获得了类似的结果。",
+   "replacement": "在\\textit{穹窿下器}的口渴神经元中也获得了类似的结果。",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“获得结果”的主体是研究者而非神经元，原句让“口渴神经元”作主语造成搭配不当；改为“在……中也获得了类似的结果”方合原意。",
+   "basis": "原句：穹窿下器中的口渴神经元也获得了类似的结果。",
+   "confidence": 0.7,
+   "agent": "grammar"
+  }
+ ]
+}

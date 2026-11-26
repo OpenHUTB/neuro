@@ -1,0 +1,77 @@
+{
+ "unit_id": "ch08_all",
+ "applied": [
+  {
+   "unit_id": "ch08_all",
+   "line_start": 48,
+   "original": "当细胞静止时",
+   "replacement": "当细胞处于静息状态时",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "神经科学中描述细胞未兴奋的状态应用“静息”，本章多处使用“静息电位”“静息状态”；“静止”指物体不运动，与“静息”混用属术语误译。",
+   "basis": "英文原文为 when the cell is at rest；本章第 41、49 行等均作“静息电位”。",
+   "confidence": 0.7,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch08_all",
+   "line_start": 609,
+   "original": "28 埃米内孔缺乏极性基团，这些极性基团会通过结合和解离离子来延缓离子的通过，从而确保了",
+   "replacement": "28 埃米内孔缺乏会通过结合和解离离子来延缓离子通过的极性基团，从而确保了",
+   "category": "句式杂糅",
+   "severity": "major",
+   "rationale": "原句把“缺乏极性基团”与“这些极性基团会延缓离子的通过，从而确保了高通过率”硬接在一起，造成“延缓通过反而确保高通过率”的自相矛盾；将关系从句并为“极性基团”的前置定语后，语义恢复为“因缺乏这类基团而确保高通过率”。",
+   "basis": "英文原意为 the inner pore lacks polar groups that would retard ion passage by binding and releasing ions, thus ensuring a high rate of passage；“从而确保了”的逻辑主语应为“缺乏”。",
+   "confidence": 0.68,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch08_all",
+   "line_start": 612,
+   "original": "能量最低的区域",
+   "replacement": "能量最高的区域",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "离子由极性的水相进入非极性的脂质双层内部需克服很大的 Born 能垒，双层中间是能量最高、对离子最不利的区域，而非“能量最低”；下句“这 2 个区域之间的巨大能量差异”也印证中间区域与溶液之间存在很大能差。",
+   "basis": "生物物理学常识：离子跨膜能垒峰值位于双层中心；本章第 613 行“这 2 个区域之间的巨大能量差异”。",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch08_all",
+   "line_start": 624,
+   "original": "如何管理其高电导",
+   "replacement": "如何实现其高电导",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "“管理”与“电导”动宾搭配不当；此处设问是通道在存在广泛结合作用的情况下仍能达到很高电导，应用“实现/保持”。",
+   "basis": "英文原意为 how does the channel achieve/maintain its high conductance；“实现高电导”为通行表述。",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch08_all",
+   "line_start": 713,
+   "original": "在膜平面内移动",
+   "replacement": "在膜电场中移动",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "S4 段的门控电荷是沿跨膜电场方向移动（向内或向外约 1.0–1.5 纳米），并非在膜平面内侧向移动；本章第 503 行已正确表述为“在膜电场中的移动”。",
+   "basis": "本章第 503 行“膜内门控电荷在膜电场中的移动”；第 726 行“S4 螺旋向内移动约 1.0 至 1.5 纳米”。",
+   "confidence": 0.72,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch08_all",
+   "line_start": 736,
+   "original": "电压传导",
+   "replacement": "电压门控",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "上下文讨论的是电压门控（voltage gating）依赖电压感应域与孔域之间的机电耦合；“电压传导”既非本章术语，也无法与“依赖于机电耦合”构成合理陈述。",
+   "basis": "英文原意为 voltage gating depends on electromechanical coupling；本章通篇使用“电压门控”（如第 31、47、646 行）。",
+   "confidence": 0.72,
+   "agent": "grammar"
+  }
+ ]
+}

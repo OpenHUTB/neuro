@@ -13,13 +13,18 @@ from __future__ import annotations
 
 import hashlib
 import json
+import sys
 from pathlib import Path
 
 from build_manifest import (NEURO, OUT, PART_RANGES, PART_TITLES, brace_arg,
                             part_of, protected)
 
-SECTIONS = OUT / "sections_ch"
-MANIFEST = OUT / "manifest_chapter.json"
+# Optional suffix lets a later review round rebuild the manifest against the
+# CURRENT source state without overwriting the earlier round's snapshot.
+SUFFIX = sys.argv[1] if len(sys.argv) > 1 else ""
+
+SECTIONS = OUT / f"sections_ch{SUFFIX}"
+MANIFEST = OUT / f"manifest_chapter{SUFFIX}.json"
 GLOSSARY_SPLITS = 3
 
 
@@ -102,7 +107,7 @@ def main() -> None:
         parts[pid] = {"title": PART_TITLES[pid],
                       "chapters": [f"chap{i:02d}" for i in range(lo, hi + 1)],
                       "units": [u["unit_id"] for u in units if u["part_id"] == pid]}
-    (OUT / "parts_chapter.json").write_text(
+    (OUT / f"parts_chapter{SUFFIX}.json").write_text(
         json.dumps(parts, ensure_ascii=False, indent=1), encoding="utf-8")
 
     stats = {
@@ -113,7 +118,7 @@ def main() -> None:
         "token_total": None,
         "chapter_titles": titles,
     }
-    (OUT / "stats_chapter.json").write_text(
+    (OUT / f"stats_chapter{SUFFIX}.json").write_text(
         json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps({k: v for k, v in stats.items() if k != "chapter_titles"},
                      ensure_ascii=False, indent=2))

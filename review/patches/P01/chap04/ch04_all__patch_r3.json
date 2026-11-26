@@ -1,0 +1,57 @@
+{
+ "unit_id": "ch04_all",
+ "applied": [
+  {
+   "unit_id": "ch04_all",
+   "line_start": 324,
+   "original": "髓内板",
+   "replacement": "因此，内侧核团位于内髓板的内侧，而腹外侧核和后核位于其外侧。\r\n",
+   "category": "错别字",
+   "severity": "minor",
+   "rationale": "“髓内板”是“内髓板”的字序颠倒，内髓板（internal medullary lamina）为丘脑标准解剖术语，同段第323、327行均作“内髓板”，此处应统一为正确词序。",
+   "basis": "丘脑 internal medullary lamina 的标准译名为“内髓板”；第323行“相对于内髓板的…后侧”、第327行“内髓板的纤维中”均用“内髓板”，“髓内板”非规范词条，结合上下文可判定为字序颠倒的误字。",
+   "confidence": 0.78,
+   "agent": "grammar",
+   "composed_from": [
+    "髓内板",
+    "后核核"
+   ]
+  },
+  {
+   "unit_id": "ch04_all",
+   "line_start": 352,
+   "original": "枕骨",
+   "replacement": "枕核",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "此处讨论丘脑后群核团 pulvinar 在灵长类（尤其人类）中不成比例地扩大，并与顶叶、枕叶、颞叶联合皮层并行发育；“枕骨”指颅骨，语义不通，应为丘脑核团“枕核”。",
+   "basis": "第348行“后侧核群包括…枕核”、第714行“压后皮层…枕核”等均用“枕核”指 pulvinar；第353行“它至少被分为3个亚区”也说明所指为可分区的核团而非骨性结构。",
+   "confidence": 0.88,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch04_all",
+   "line_start": 369,
+   "original": "椎板内核",
+   "replacement": "髓板内核",
+   "category": "错别字",
+   "severity": "minor",
+   "rationale": "“椎板内核”应为“髓板内核”（intralaminar nuclei，丘脑内髓板内的核团），“椎”为“髓”的误字。",
+   "basis": "第327行“内髓板的纤维中也分布着神经元群，它们统称为髓板内核”、第368行“最大的髓板内核是中央核”均作“髓板内核”；“椎板”指椎骨的结构，与丘脑无关。",
+   "confidence": 0.9,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch04_all",
+   "line_start": 386,
+   "original": "按体位组织的",
+   "replacement": "按体表组织的",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "此处意为 somatotopically organized（按身体表面/躯体部位定位组织），“体位”指身体姿势，应为“体表”。",
+   "basis": "第252行“体表的神经映射”、第401行“皮层体表”、第521行“身体表面的体表映射”均以“体表”表达躯体定位（somatotopy），“体位”不用于该义。",
+   "confidence": 0.72,
+   "agent": "grammar"
+  }
+ ]
+}

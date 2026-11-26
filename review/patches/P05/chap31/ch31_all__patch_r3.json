@@ -1,0 +1,137 @@
+{
+ "unit_id": "ch31_all",
+ "applied": [
+  {
+   "unit_id": "ch31_all",
+   "line_start": 20,
+   "original": "查尔斯$\\cdot$查尔斯·谢灵顿",
+   "replacement": "查尔斯$\\cdot$谢灵顿",
+   "category": "错别字",
+   "severity": "minor",
+   "rationale": "人名重复，\"查尔斯\"出现两次且混用两种中点；谢灵顿全名为 Charles Sherrington，应为单一名+姓。",
+   "basis": "本章其他人名为\"名$\\cdot$姓\"格式（雅克$\\cdot$杜查托、埃尔伍德$\\cdot$亨尼曼等），此处多出一份\"查尔斯\"和中文中点。",
+   "confidence": 0.92,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch31_all",
+   "line_start": 122,
+   "original": "动作电位速度",
+   "replacement": "动作电位速率",
+   "category": "搭配不当",
+   "severity": "minor",
+   "rationale": "动作电位在此指单位时间内的放电率（rate），\"速度\"用于传导速度，与句意不符。",
+   "basis": "上一行（121行）同一概念译作\"动作电位率\"，图注亦用\"动作电位的速率范围\"。",
+   "confidence": 0.76,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch31_all",
+   "line_start": 192,
+   "original": "激活率（力量训练）",
+   "replacement": "激活率（速度训练）",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "强收缩→力量训练、快收缩→速度训练、弱收缩→耐力训练为三种并列的训练类型，快收缩标注为力量训练与前项重复且违原意。",
+   "basis": "第191行强烈收缩已标\"力量训练\"，第193行弱收缩标\"耐力训练\"，中间一项应为速度训练。",
+   "confidence": 0.82,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch31_all",
+   "line_start": 218,
+   "original": "显着增加",
+   "replacement": "显著增加",
+   "category": "错别字",
+   "severity": "minor",
+   "rationale": "\"显着\"为形近误字，应为\"显著\"。",
+   "basis": "style_rules.md CHANGELOG 已决定全书用\"显著\"（原\"显着\"）。",
+   "confidence": 0.93,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch31_all",
+   "line_start": 260,
+   "original": "并行离子通道",
+   "replacement": "并联离子通道",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "描述决定输入电阻的离子通道排布时应为电学意义的\"并联\"（in parallel），\"并行\"非该专业用语。",
+   "basis": "同句讨论输入电阻（$R_{\\text{high}}$）较高的电生理机制；肌节部分（533行）亦用\"并联\"。",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch31_all",
+   "line_start": 397,
+   "original": "定期附着",
+   "replacement": "以规则的间隔附着",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "\"定期\"表示时间上的周期性，此处描述肌钙蛋白沿原肌球蛋白的空间分布（at regular intervals），应译\"以规则的间隔\"。",
+   "basis": "该句描述细丝的静态分子结构，非随时间发生的行为。",
+   "confidence": 0.75,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch31_all",
+   "line_start": 443,
+   "original": "3 种细丝",
+   "replacement": "3 种肌丝",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "\"细丝\"专指肌动蛋白丝，肌球蛋白属粗丝、肌联蛋白为弹性丝，三者合称应为\"肌丝\"。",
+   "basis": "第842行要点中同类表述为\"3 种丝的相互作用：肌动蛋白、肌球蛋白和肌联蛋白\"。",
+   "confidence": 0.8,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch31_all",
+   "line_start": 473,
+   "original": "灯丝",
+   "replacement": "肌丝",
+   "category": "术语翻译错误",
+   "severity": "major",
+   "rationale": "\"灯丝\"指电灯灯丝，此处 filament 指肌纤维中的肌丝，属明显误译。",
+   "basis": "本段上下文为粗细丝重叠与横桥形成，且同句前句即用\"粗细丝\"。",
+   "confidence": 0.95,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch31_all",
+   "line_start": 537,
+   "original": "平行肌节",
+   "replacement": "并联肌节",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "与第533行\"串联和并联的肌节\"不一致；决定纤维受力能力的是并联（in parallel）的肌节数量。",
+   "basis": "本节开头明确使用\"串联和并联\"描述肌节排列。",
+   "confidence": 0.78,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch31_all",
+   "line_start": 680,
+   "original": "（例如力量训练）",
+   "replacement": "（例如速度训练）",
+   "category": "术语翻译错误",
+   "severity": "minor",
+   "rationale": "\"快速收缩的体育训练\"对应的应是速度训练，而非力量训练。",
+   "basis": "与第192行同一概念相呼应：快收缩对应速度训练，强收缩对应力量训练。",
+   "confidence": 0.73,
+   "agent": "grammar"
+  },
+  {
+   "unit_id": "ch31_all",
+   "line_start": 793,
+   "original": "三头肌小腿肌肉",
+   "replacement": "小腿三头肌",
+   "category": "语序不当",
+   "severity": "minor",
+   "rationale": "\"三头肌小腿肌肉\"语序错乱，解剖学固定名称为\"小腿三头肌\"（triceps surae）。",
+   "basis": "与并列的\"股四头肌\"同为固定肌名，应构成\"股四头肌和小腿三头肌\"。",
+   "confidence": 0.8,
+   "agent": "grammar"
+  }
+ ]
+}

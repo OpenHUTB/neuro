@@ -133,7 +133,10 @@ def main() -> None:
     ap.add_argument("--force", action="store_true", help="reprocess already-applied units")
     ap.add_argument("--manifest", default=None, help="manifest path (default review/manifest.json)")
     ap.add_argument("--units-root", default=None, help="unit JSON root (default review/units)")
+    ap.add_argument("--audit-ns", default="",
+                    help="namespace for audit/global outputs, e.g. _r3; keeps earlier rounds intact")
     args = ap.parse_args()
+    ns = args.audit_ns
 
     manifest_path = Path(args.manifest) if args.manifest else OUT / "manifest.json"
     units_root = Path(args.units_root) if args.units_root else OUT / "units"
@@ -149,7 +152,7 @@ def main() -> None:
     line_cache: dict[str, list[str]] = {}
     file_cache: dict[str, str] = {}
     stats = Counter()
-    applied_units_path = OUT / "audit" / "applied_units.json"
+    applied_units_path = OUT / "audit" / f"applied_units{ns}.json"
     applied_units: set[str] = set()
     if applied_units_path.exists():
         applied_units = set(json.loads(applied_units_path.read_text(encoding="utf-8")))
@@ -308,7 +311,7 @@ def main() -> None:
             adir = OUT / "audit" / unit["part_id"] / unit["chapter"]
             pdir.mkdir(parents=True, exist_ok=True)
             adir.mkdir(parents=True, exist_ok=True)
-            (pdir / f"{uid}__patch.json").write_text(
+            (pdir / f"{uid}__patch{ns}.json").write_text(
                 json.dumps({"unit_id": uid, "applied": accepted}, ensure_ascii=False, indent=1),
                 encoding="utf-8")
             audit = [f"# {uid} 审阅改动", "", f"- 章：{unit['chapter']} / {unit['chapter_title']}",
@@ -318,7 +321,7 @@ def main() -> None:
                 audit += [f"## 第 {n} 行 — {p['category']}（{p['severity']}）",
                           f"- 改前：`{lines[n-1].rstrip()}`", f"- 改后：`{after_lines[n-1].rstrip()}`",
                           f"- 理由：{p['rationale']}", f"- 依据：{p['basis']} / {p['agent']}", ""]
-            (adir / f"{uid}__before_after.md").write_text("\n".join(audit), encoding="utf-8")
+            (adir / f"{uid}__before_after{ns}.md").write_text("\n".join(audit), encoding="utf-8")
             applied += accepted
 
     (OUT / "global").mkdir(parents=True, exist_ok=True)
@@ -328,7 +331,7 @@ def main() -> None:
 
     # inventory + conflicts are cumulative: drop rows of units (re)evaluated in
     # this run, keep every other unit's rows intact, then append the new ones.
-    inv_path = OUT / "global" / "inventory.jsonl"
+    inv_path = OUT / "global" / f"inventory{ns}.jsonl"
     old_inv: list[dict] = []
     if inv_path.exists():
         for line in inv_path.read_text(encoding="utf-8").splitlines():
@@ -342,7 +345,7 @@ def main() -> None:
     inv_path.write_text("\n".join(json.dumps(x, ensure_ascii=False) for x in merged_inv),
                         encoding="utf-8")
 
-    conf_path = OUT / "global" / "conflicts.json"
+    conf_path = OUT / "global" / f"conflicts{ns}.json"
     old_conf: list[dict] = []
     if conf_path.exists():
         try:
@@ -351,9 +354,9 @@ def main() -> None:
             old_conf = []
     merged_conf = [x for x in old_conf if x.get("unit_id") not in evaluated_uids] + conflicts
     conf_path.write_text(json.dumps(merged_conf, ensure_ascii=False, indent=1), encoding="utf-8")
-    (OUT / "audit" / "quarantined.jsonl").write_text(
+    (OUT / "audit" / f"quarantined{ns}.jsonl").write_text(
         "\n".join(json.dumps(x, ensure_ascii=False) for x in quarantined), encoding="utf-8")
-    rej_path = OUT / "audit" / "rejected.jsonl"
+    rej_path = OUT / "audit" / f"rejected{ns}.jsonl"
     old_rej: list[dict] = []
     if rej_path.exists():
         for line in rej_path.read_text(encoding="utf-8").splitlines():
@@ -369,7 +372,7 @@ def main() -> None:
     summary = {"timestamp": datetime.now().isoformat(timespec="seconds"),
                "part": args.part or "ALL", "dry_run": args.dry_run,
                "batch": args.batch, "stats": dict(stats), "inventory_items": len(inventory)}
-    (OUT / "audit" / f"merge_{args.part or 'ALL'}.json").write_text(
+    (OUT / "audit" / f"merge_{args.part or 'ALL'}{ns}.json").write_text(
         json.dumps(summary, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps(summary, ensure_ascii=False, indent=2))
 
