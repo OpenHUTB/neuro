@@ -1,0 +1,7 @@
+﻿# process_pdf.py 的依赖
+# 切分 PDF 与转换为 Markdown
+PyPDF2>=3.0
+pymupdf>=1.24
+pymupdf4llm>=0.0.17
+
+# 转换为 TeX 还需要安装 Pandoc（非 pip 依赖）：https://pandoc.org/installing.html
