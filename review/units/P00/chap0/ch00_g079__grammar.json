@@ -1,7 +1,0 @@
-{"schema_version":"1.0","unit_id":"ch00_g079","agent":"grammar","status":"ok",
- "patches":[
-  {"id":"g001","line_start":7129,"line_end":7129,"original":"四甲胺","replacement":"四甲基铵","category":"术语翻译错误","severity":"minor","rationale":"tetramethylammonium（TMA）是季铵阳离子 (CH3)4N+，中文规范名为“四甲基铵”；“四甲胺”漏掉“基”字，且“胺/铵”混用（胺指中性胺类化合物，铵指季铵盐或季铵离子），化学命名有误。","confidence":0.82,"basis":"化学命名法：tetramethylammonium → 四甲基铵；同章正文 chap12.tex:336 亦作“四甲胺”，属全书统一问题，需术语 agent 跨章处理"}
- ],
- "inventory":[],
- "conflicts":[],
- "notes":"本段为中英对照术语表，逐条核对后其余未见 8 类错误。未改动但记录如下：①7120 行 tetanus→“强直刺激”与全书正文用法一致（chap15.tex:1015、chap31.tex:116 均以“强直刺激”对应 tetanic stimulation/tetanus），属全书既定译名；②7146 行 the law of dynamic polarization→“动态极化理论”，表内 5730 行 principle of dynamic polarization 又作“动态极化原理”，正文 chap47.tex:22 作“动态极化理论”、chap03.tex:130 作“动态极化原理”，law 严格应为“定律”，三种译法并存，属术语统一问题；③7114 行 terminal arbor→“末梢分枝”与正文 chap49.tex:571 一致，“分枝/分支”用字可再斟酌，但系全书用法；④7152 行英文词条 The processes of neuron 单复数及冠词可疑，但英文词条取自原书索引，未擅改；⑤7143 行 the biology of the mind→“心理生物学”更接近 psychobiology 的译法，是否为该书固有书名译法存疑，未改；⑥7180 行 Thomas Bourgeron→“波热龙”与正文 chap62.tex:392、401 一致；⑦7195 行 threat conditioning→“威胁条件反射”用“条件反射”对应 conditioning 可接受，未改。"}

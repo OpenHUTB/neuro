@@ -1,5 +1,0 @@
-{"schema_version":"1.0","unit_id":"ch00_g023","agent":"grammar","status":"flagged",
- "patches":[{"id":"g001","line_start":2027,"line_end":2027,"original":"Edwin Landott","replacement":"Edwin Land",
-   "category":"错别字","severity":"minor","rationale":"姓名词条拼写多出后缀“ott”，中文“兰德”对应的是 Land；该条所指为 Edwin H. Land（兰德），英文姓名应作 Edwin Land，属多字型拼写错误。","confidence":0.82,"basis":"术语表本条中文“兰德”与英文 Land 对应；Edwin H. Land 为通行人名写法"}],
- "inventory":[],
- "conflicts":[],"notes":"本段为纯名录条目，未发现成分残缺、搭配不当、语序不当、句式杂糅、指代不明及中文标点误用；Edwin/Edvard 译作“爱德华”与本书既有条目（弗斯潘、莫泽）一致，属全书统一问题，未作改动。"}

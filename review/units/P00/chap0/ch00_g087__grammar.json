@@ -1,5 +1,0 @@
-{"schema_version":"1.0","unit_id":"ch00_g087","agent":"grammar","status":"flagged",
- "patches":[{"id":"g001","line_start":7900,"line_end":7900,"original":"非洲爪蛙","replacement":"非洲爪蟾","category":"术语翻译错误","severity":"minor","rationale":"Xenopus 是非洲爪蟾属，中文通用名为\"非洲爪蟾\"；\"非洲爪蛙\"不是规范译名，同一小节 Xenopus frog 条目（7903 行）亦译作\"爪蟾\"。仅做局部更正，不涉及全书译名决定。","confidence":0.75,"basis":"Xenopus 的中文通用译名；同表 7903 行已作\"爪蟾\""}],
- "inventory":[],
- "conflicts":[],
- "notes":"本段为术语表（table）内容，主要为英文术语与中文译名的对照；其余条目未发现错别字、成分残缺、搭配不当、语序不当、句式杂糅、指代不明或标点误用。Williams syndrome 作\"威廉综合症\"与 CHANGELOG 决策（综合征→综合症）一致，未改。"}

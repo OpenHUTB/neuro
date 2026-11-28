@@ -1,9 +1,0 @@
-{"schema_version":"1.0","unit_id":"ch00_g015","agent":"grammar","status":"flagged",
- "patches":[
-  {"id":"g001","line_start":1283,"line_end":1283,"original":"克劳德$\\cdot$伯纳德","replacement":"克劳德$\\cdot$贝尔纳",
-   "category":"术语翻译错误","severity":"minor","rationale":"Claude Bernard 为法国生理学家，人名 Bernard 在法语语境通行译作“贝尔纳”；“伯纳德”是按英语读音回译的结果，与该人物通行译名不符。此处仅作局部修正，不涉及全书人名统一。","confidence":0.7,"basis":"通行译名 克劳德·贝尔纳（Claude Bernard）；法语人名 Bernard 译“贝尔纳”。"},
-  {"id":"g002","line_start":1320,"line_end":1320,"original":"amphetamineregulated","replacement":"amphetamine-regulated",
-   "category":"错别字","severity":"minor","rationale":"英文条目中 amphetamine 与 regulated 之间缺连字符，属漏字，且与同表 Cocaine- and … 的复合定语写法不一致，影响条目检索与引用。","confidence":0.85,"basis":"该术语规范写法为 amphetamine-regulated transcript（CART）。"}
- ],
- "inventory":[],"conflicts":[],
- "notes":"本小节为术语表中英对照条目，逐条核对后仅发现英文条目漏连字符与一处人名译名问题。第 1361 行“综合症”依 CHANGELOG 既有决策（综合征→综合症）不改；第 1307 行 CRISPR 译名“规律成簇的间隔短回文重复”受 \\makecell 内部换行位置限制，调整语序会破坏单元格断行结构，故未提出改动。"}

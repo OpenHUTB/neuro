@@ -1,5 +1,0 @@
-{"schema_version":"1.0","unit_id":"ch00_g012","agent":"grammar","status":"ok",
- "patches":[{"id":"g001","line_start":1045,"line_end":1045,"original":"大麻素受体","replacement":"CB1大麻素受体","category":"成分残缺","severity":"minor","rationale":"英文词条为“CB1 cannabinoid receptors”，CB1 是限定该受体亚型的必需成分，中文仅作“大麻素受体”漏译了亚型限定，使词条所指由 CB1 受体泛化为全部大麻素受体，对照表失去区分度。","confidence":0.65,"basis":"英文词条本身含 CB1 限定；本表其余行均保留缩写标记或限定成分（如 catalytic subunit (C)、caudate (CD)），仅 (X) 形式的功能缩写被省略，CB1 属实质限定而非缩写标注。"}],
- "inventory":[],
- "conflicts":[],
- "notes":"另有两处疑似术语译法不合通行译名，但属术语统一范畴且证据不足，未提改动：1018 行“酪蛋白-1激酶”宜作“酪蛋白激酶1”（英文 casein-1 kinase 疑为 casein kinase 1 之误排，中文连字符位置随之而来）；1039 行“Caveolin 凹陷蛋白”通行译名为“小窝蛋白/窖蛋白”；1036 行“caudate (CD) 尾核”通行作“尾状核”。1050–1051 行为注释行，其中“所必须的”宜作“所必需的”，按规则不得改动。"}

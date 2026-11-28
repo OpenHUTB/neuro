@@ -250,3 +250,6 @@ neuro.pdf
 *.xdv
 build_*.log
 review/reports/pdf_samples/
+review 
+src/review
+

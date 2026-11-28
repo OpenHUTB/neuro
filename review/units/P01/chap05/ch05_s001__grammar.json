@@ -1,5 +1,0 @@
-{"schema_version":"1.0","unit_id":"ch05_s001","agent":"grammar","status":"ok",
- "patches":[{"id":"g001","line_start":70,"line_end":70,"original":"神经放电模式提供信息编码","replacement":"神经放电模式为信息提供编码",
-   "category":"搭配不当","severity":"minor","rationale":"“提供信息编码”为动宾直接拼接，“提供”的对象应是“编码”，“信息”则是编码所针对的内容，原文缺少介词“为”且语序倒置，读来生硬且语义关系不清；改为“为信息提供编码”后与英文原意（provide a code for information）及本章“编码/神经编码”的表述一致。仅作局部措辞修正，不涉及术语统一。","confidence":0.78,"basis":"preface.tex 英文对照与本章正文“刺激的特征由神经活动表示的过程称为编码”；英文原节标题 Neural Firing Patterns Provide a Code for Information（由 ch05_s001__terms.json notes 记录）。"}],
- "inventory":[],"conflicts":[],
- "notes":"本单元仅含第70行 section 标题，第71行为空行，故仅一条 patch。另注：该 \\section 缺 \\label，属结构问题，不在语法审阅范围，建议由结构审阅处理。"}

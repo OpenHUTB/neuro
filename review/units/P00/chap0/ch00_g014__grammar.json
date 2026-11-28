@@ -1,7 +1,0 @@
-{"schema_version":"1.0","unit_id":"ch00_g014","agent":"grammar","status":"ok",
- "patches":[{"id":"g001","line_start":1238,"line_end":1238,"original":"线粒体已糖激酶","replacement":"线粒体己糖激酶","category":"错别字","severity":"major","rationale":"hexokinase 即“己糖激酶”，其中“己糖”为 hexose 的规范译名；此处“已”为“己”的形近误字（“已/己”混用）。","confidence":0.95,"basis":"术语学常识：hexose=己糖，hexokinase=己糖激酶；与同表其他糖代谢条目一致"},
-  {"id":"g002","line_start":1250,"line_end":1250,"original":"舞蹈病","replacement":"舞蹈症-棘红细胞增多症","category":"术语翻译错误","severity":"major","rationale":"英文词条 Chorea-acanthocytosis 由 chorea（舞蹈症）与 acanthocytosis（棘红细胞增多症）两部分构成，现译“舞蹈病”只译出前半，遗漏 acanthocytosis，且“舞蹈病”通常对应 chorea/Huntington 舞蹈病，易与本病混淆。","confidence":0.7,"basis":"疾病名称构成直译：chorea-acanthocytosis=舞蹈症-棘红细胞增多症（ChAc）"},
-  {"id":"g003","line_start":1259,"line_end":1259,"original":"Christopher Koch","replacement":"Christopher Miller","category":"术语翻译错误","severity":"major","rationale":"该行中文为“克里斯托弗·米勒”，米勒对应 Miller，而英文栏却写作 Koch，英中两栏人名不对应；且与上一行 Christopher Koch 完全重复。按字母序（Christopher Miller 紧接 Christopher Koch）推断，本行英文应为 Christopher Miller。","confidence":0.6,"basis":"英中对照表人名须一一对应；Miller=米勒，Koch=科赫；条目按字母序排列"}],
- "inventory":[],
- "conflicts":[],
- "notes":"第 1256 行“Christopher Koch（克里斯托弗·科赫）”中的英文疑应为“Christof Koch”（神经科学家 Christof Koch，字母序 Christof < Christopher 亦与表内顺序相符），但无法确证，仅记于此供术语 agent 复核。第 1190 行 Charles Bonnet 译作“庞奈”，通行译名为“博内”，属人名音译差异，未改动。本小节为术语表条目，多为英文名与中文名对照，未发现成分残缺、搭配不当、语序不当、句式杂糅及标点误用问题。"}
