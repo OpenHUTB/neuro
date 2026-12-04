@@ -1,4 +1,4 @@
-# 指定索引进行切分
+﻿# 指定索引进行切分
 # 参考：https://blog.51cto.com/u_16213336/8944825
 import os.path
 
@@ -90,5 +90,3 @@ if __name__ == '__main__':
             save_pdf(pdf_writer, "%s/%02d.pdf" % (output_dir, chap_i -1 ))
             pass
     print('Split PDF success!')
-
-

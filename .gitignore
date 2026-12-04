@@ -244,3 +244,12 @@ TSWLatexianTemp*
 
 # generated if using elsarticle.cls
 *.spl
+
+# --- local XeLaTeX build artefacts (see review/reports/latex_build_verification.md)
+neuro.pdf
+*.xdv
+build_*.log
+review/reports/pdf_samples/
+review 
+*.cfg
+
