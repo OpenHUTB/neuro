@@ -251,5 +251,5 @@ neuro.pdf
 build_*.log
 review/reports/pdf_samples/
 review 
-src/review
+*.cfg
 

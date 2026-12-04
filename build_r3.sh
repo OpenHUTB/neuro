@@ -2,14 +2,16 @@
 # Round-3 rebuild: xelatex -> biber -> xelatex -> xelatex.
 # biber is included even though patches should not touch \cite arguments, because
 # the build chain invariant requires it after any .bcf change.
+# 批量编译并合成一个完整的PDF文档
 set -u
+# 默认使用 PATH 中的 xelatex / biber；
+# 如需指定其他工具链，可通过环境变量覆盖，例如：
+#   XE=/path/to/xelatex BIBER=/path/to/biber ./build_r3.sh
+XE="${XE:-xelatex}"
+BIBER="${BIBER:-biber}"
 
-MIKTEX="/c/Users/admin/AppData/Local/Programs/MiKTeX/miktex/bin/x64"
-export PATH="$MIKTEX:$PATH"
-
-XE="$MIKTEX/xelatex.exe"
-BIBER="$MIKTEX/biber.exe"
-DIR="/d/codes/priciples_of_neural_science/neuro-review"
+# 以脚本所在目录作为构建目录，避免硬编码绝对路径
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 cd "$DIR" || exit 1
 echo "== toolchain =="
