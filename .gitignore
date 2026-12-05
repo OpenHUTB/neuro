@@ -249,7 +249,9 @@ TSWLatexianTemp*
 neuro.pdf
 *.xdv
 build_*.log
-review/reports/pdf_samples/
 review 
-*.cfg
+*_source.pdf
+*_source.md
+*_source.tex
+*_trans.pdf
 

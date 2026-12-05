@@ -1,8 +1,43 @@
-# 按书签把 PDF 切分为多个分卷，并可转换为 Markdown / TeX
-# 用法示例：
-#   python process_pdf.py --source_path book.pdf
-#   python process_pdf.py --source_path book.pdf --output_path out --split_to_md
-# 参考：https://blog.51cto.com/u_16213336/8944825
+# 按 PDF 书签切分为多个分卷，并可转换为 Markdown / TeX。
+#
+# 完整用法：
+#   python process_pdf.py --source_path SOURCE_PATH [--output_path OUTPUT_PATH]
+#                         [--split_to_pdf | --split_to_md | --split_to_tex]
+#                         [--sync_to_chapters] [--keep_interm]
+#
+# 选项与效果：
+#   --source_path        必填，源 PDF 文件路径。
+#   --output_path        可选，输出目录；默认是源 PDF 所在目录。
+#   --split_to_pdf       可选，输出多个分卷 PDF；未指定任何输出模式时的默认值。
+#                        初次拆分即命名为 <卷名>_source.pdf；未开启同步时全部写入 output_path。
+#   --split_to_md        可选，分卷后调用 pymupdf4llm 输出 <卷名>_source.md。
+#                        默认分卷 PDF 仅存于临时目录；开启 --keep_interm 后一并保留。
+#   --split_to_tex       可选，先生成 Markdown 再调用 pandoc 输出 <卷名>_source.tex。
+#                        默认只保留 .tex；开启 --keep_interm 后同时保留分卷 PDF 和中间 .md。
+#                        三种输出模式互斥，只能指定其中一个。
+#   --sync_to_chapters   可选，将分卷及对应输出同步到 chapx 目录并按章节更名。
+#                        有映射的文件改为 chapx_source.<ext>，无映射的文件仍写入 output_path。
+#                        中间产物是否保留由 --keep_interm 决定。
+#   --keep_interm        可选，保留中间产物：
+#                        split_to_md 保留分卷 PDF；split_to_tex 保留分卷 PDF 和中间 Markdown。
+#
+# 命名规则：
+#   初次拆分（始终）： -1.pdf -> -1_source.pdf，07.pdf -> 07_source.pdf，71.pdf -> 71_source.pdf
+#   开启同步后：       71_source.pdf -> chap0/chap0_source.pdf
+#                      07_source.pdf -> chap01/chap01_source.pdf
+#                      08_source.pdf -> chap02/chap02_source.pdf
+#                      ...                  -> ...
+#                      70_source.pdf -> chap64/chap64_source.pdf
+#                      -1_source.pdf、00_source.pdf~06_source.pdf -> 留在 output_path，文件名不变
+#   .md / .tex 沿用同一规则：07_source.md -> chap01/chap01_source.md
+#
+# 章节目录定位：
+#   优先复用 output_path 或其祖先、源 PDF 目录祖先中已有的 chapx 目录；
+#   若均未找到，则在 output_path 下新建 chapx 目录。
+#
+# 依赖：
+#   PyPDF2、pymupdf；--split_to_md 另需 pymupdf4llm；--split_to_tex 另需 pandoc。
+
 import argparse
 import os
 import re
@@ -80,8 +115,65 @@ def print_progress(done, total, info):
         end='', flush=True)
 
 
-def split_volumes(source_path, output_dir, split_points):
-    """按切分点切分 PDF 到 output_dir，返回 [(pdf 路径, 卷名)]，卷名为 -1、00、01 ..."""
+def chapter_dir_name(name):
+    """按分卷名返回章节目录名，无对应关系时返回 None。"""
+    if name == "71":
+        return "chap0"
+    try:
+        number = int(name)
+    except (TypeError, ValueError):
+        return None
+    # 07.pdf 是第一章，08.pdf 是第二章 ... 70.pdf 是第 64 章
+    if 7 <= number <= 70:
+        return "chap%02d" % (number - 6)
+    return None
+
+
+def volume_output_name(name, sync_to_chapters):
+    """返回输出文件主名：拆分时统一带 _source，同步时改用 chapx 作为前缀。"""
+    chapter = chapter_dir_name(name) if sync_to_chapters else None
+    return (chapter or name) + "_source"
+
+
+def _ancestors(path):
+    path = os.path.abspath(path)
+    while True:
+        yield path
+        parent = os.path.dirname(path)
+        if parent == path:
+            break
+        path = parent
+
+
+def _has_chapter_dirs(root):
+    if not os.path.isdir(root):
+        return False
+    return any(entry.startswith("chap") and entry[4:].isdigit()
+               for entry in os.listdir(root))
+
+
+def find_chapter_root(output_dir, source_path=None):
+    """定位 chapx 的父目录：优先复用已有目录，否则回退到 output_dir 下新建。"""
+    for root in _ancestors(output_dir):
+        if _has_chapter_dirs(root):
+            return root
+    if source_path:
+        for root in _ancestors(os.path.dirname(os.path.abspath(source_path))):
+            if _has_chapter_dirs(root):
+                return root
+    return os.path.abspath(output_dir)
+
+
+def split_volumes(source_path, output_dir, split_points,
+                  sync_to_chapters=False, chapter_root=None):
+    """按切分点切分 PDF，返回 [(pdf 路径, 卷名)]，卷名为 -1、00、01 ...
+
+    所有分卷在初次拆分时即命名为 <卷名>_source.pdf；sync_to_chapters 为真时，
+    有对应关系分卷写入 chapter_root/chapx 并按章节改名为 chapx_source.pdf，
+    无对应关系分卷保留 <卷名>_source.pdf 写入 output_dir。
+    """
+    output_dir = os.path.abspath(output_dir)
+    chapter_root = os.path.abspath(chapter_root or output_dir)
     os.makedirs(output_dir, exist_ok=True)
     volumes = []
     total = len(split_points) - 1
@@ -93,11 +185,15 @@ def split_volumes(source_path, output_dir, split_points):
             end_page = split_points[chap_i + 1] - 1
             # 封面（-1.pdf）、目录（00.pdf）、第一章（01.pdf）...
             name = "%02d" % (chap_i - 1)
-            output_pdf = os.path.join(output_dir, name + ".pdf")
+            chapter = chapter_dir_name(name) if sync_to_chapters else None
+            target_dir = os.path.join(chapter_root, chapter) if chapter else output_dir
+            os.makedirs(target_dir, exist_ok=True)
+            output_pdf = os.path.join(
+                target_dir, volume_output_name(name, sync_to_chapters) + ".pdf")
             save_pdf(split_pdf(pdf_reader, start_page, end_page), output_pdf)
             volumes.append((output_pdf, name))
-            print_progress(chap_i + 1, total, "第 %d-%d 页 -> %s.pdf" % (
-                start_page, end_page, name))
+            print_progress(chap_i + 1, total, "第 %d-%d 页 -> %s" % (
+                start_page, end_page, os.path.relpath(output_pdf, output_dir)))
     print()
     return volumes
 
@@ -143,18 +239,32 @@ def md_to_tex(md_path, tex_path):
     return tex_path
 
 
-def convert_volumes(volumes, output_dir, to_tex):
-    """把分卷转换为 Markdown；to_tex 为真时继续转换为 TeX（Markdown 只作中间文件）。"""
+def convert_volumes(volumes, output_dir, to_tex,
+                    sync_to_chapters=False, chapter_root=None, keep_interm=False):
+    """把分卷转换为 Markdown；to_tex 为真时继续转换为 TeX。
+
+    keep_interm 为真时保留转换用的 Markdown，否则 TeX 模式下删除中间 Markdown。
+    """
+    output_dir = os.path.abspath(output_dir)
+    chapter_root = os.path.abspath(chapter_root or output_dir)
+    os.makedirs(output_dir, exist_ok=True)
     total = len(volumes)
     for i, (pdf_path, name) in enumerate(volumes):
-        md_path = os.path.join(output_dir, name + ".md")
+        chapter = chapter_dir_name(name) if sync_to_chapters else None
+        target_dir = os.path.join(chapter_root, chapter) if chapter else output_dir
+        os.makedirs(target_dir, exist_ok=True)
+        base_name = volume_output_name(name, sync_to_chapters)
+        md_path = os.path.join(target_dir, base_name + ".md")
         pdf_to_md(pdf_path, md_path)
-        target = name + ".md"
+        target = base_name + ".md"
         if to_tex:
-            md_to_tex(md_path, os.path.join(output_dir, name + ".tex"))
-            os.remove(md_path)
-            target = name + ".tex"
-        print_progress(i + 1, total, "%s.pdf -> %s" % (name, target))
+            tex_path = os.path.join(target_dir, base_name + ".tex")
+            md_to_tex(md_path, tex_path)
+            if not keep_interm:
+                os.remove(md_path)
+            target = base_name + ".tex"
+        print_progress(i + 1, total, "%s.pdf -> %s" % (
+            name, os.path.relpath(os.path.join(target_dir, target), output_dir)))
     print()
 
 
@@ -166,20 +276,45 @@ def main():
     mode.add_argument("--split_to_pdf", action="store_true", help="切分为多个 PDF（未指定模式时的默认值）")
     mode.add_argument("--split_to_md", action="store_true", help="切分并转换为 Markdown")
     mode.add_argument("--split_to_tex", action="store_true", help="切分并转换为 TeX")
+    parser.add_argument(
+        "--sync_to_chapters", action="store_true",
+        help="同步到 chapx 目录并按章节更名：71_source.pdf→chap0/chap0_source.pdf，"
+             "07_source.pdf→chap01/chap01_source.pdf，08..70→chap02..chap64；"
+             "首次拆分已带 _source 后缀，此处不重复追加；无映射文件留在 output_path")
+    parser.add_argument(
+        "--keep_interm", action="store_true",
+        help="保留中间产物：split_to_md 保留拆分 PDF；"
+             "split_to_tex 保留拆分 PDF 和中间 Markdown")
     args = parser.parse_args()
 
     if not os.path.isfile(args.source_path):
         parser.error("源文件不存在: %s" % args.source_path)
     output_dir = args.output_path or os.path.dirname(os.path.abspath(args.source_path))
     split_points = get_split_points(args.source_path)
+    chapter_root = (find_chapter_root(output_dir, args.source_path)
+                    if args.sync_to_chapters else None)
 
     if args.split_to_md or args.split_to_tex:
-        # 中间分卷 PDF 放在临时目录，输出目录只保留目标格式
-        with tempfile.TemporaryDirectory() as tmp_dir:
-            volumes = split_volumes(args.source_path, tmp_dir, split_points)
-            convert_volumes(volumes, output_dir, to_tex=args.split_to_tex)
+        if args.keep_interm:
+            # 保留中间产物：分卷 PDF 写到最终目录（同步时写到 chapx），MD 也保留
+            volumes = split_volumes(
+                args.source_path, output_dir, split_points,
+                sync_to_chapters=args.sync_to_chapters, chapter_root=chapter_root)
+            convert_volumes(
+                volumes, output_dir, to_tex=args.split_to_tex,
+                sync_to_chapters=args.sync_to_chapters, chapter_root=chapter_root,
+                keep_interm=True)
+        else:
+            # 分卷 PDF 只作为转换输入，存于临时目录，结束后自动清理
+            with tempfile.TemporaryDirectory() as tmp_dir:
+                volumes = split_volumes(args.source_path, tmp_dir, split_points)
+                convert_volumes(
+                    volumes, output_dir, to_tex=args.split_to_tex,
+                    sync_to_chapters=args.sync_to_chapters, chapter_root=chapter_root)
     else:
-        split_volumes(args.source_path, output_dir, split_points)
+        split_volumes(
+            args.source_path, output_dir, split_points,
+            sync_to_chapters=args.sync_to_chapters, chapter_root=chapter_root)
     print('Process PDF success! 输出目录: %s' % output_dir)
 
 
