@@ -2,11 +2,11 @@
 # Round-3 rebuild: xelatex -> biber -> xelatex -> xelatex.
 # biber is included even though patches should not touch \cite arguments, because
 # the build chain invariant requires it after any .bcf change.
-# 批量编译并合成一个完整的PDF文档
+# 批量编译并合成一个完整的 PDF 文档，最终输出 neuro_trans.pdf
 set -u
 # 默认使用 PATH 中的 xelatex / biber；
 # 如需指定其他工具链，可通过环境变量覆盖，例如：
-#   XE=/path/to/xelatex BIBER=/path/to/biber ./build_r3.sh
+#   XE=/path/to/xelatex BIBER=/path/to/biber ./build_full_book.sh
 XE="${XE:-xelatex}"
 BIBER="${BIBER:-biber}"
 
@@ -33,9 +33,12 @@ echo "biber exit=$?"
 run_xe pass2
 run_xe pass3
 
+# 最终产物重命名为 neuro_trans.pdf，中间文件仍沿用 neuro.*
+mv -f neuro.pdf neuro_trans.pdf
+
 echo "== summary =="
 for f in build_r3_pass1.log build_r3_pass2.log build_r3_pass3.log; do
   echo "$f: pages=$(grep -oE 'Output written on neuro.pdf \(([0-9]+) pages' "$f" | grep -oE '[0-9]+' | head -1) errors=$(grep -cE '^! ' "$f") undefined=$(grep -c 'undefined' "$f")"
 done
-ls -la neuro.pdf
+ls -la neuro_trans.pdf
 echo "DONE"
