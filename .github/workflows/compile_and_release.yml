@@ -16,6 +16,13 @@ jobs:
           root_file: neuro.tex
           texlive_version: 2024
           latexmk_use_xelatex: true
+          # 下载安装Times New Roman字体，修复：
+          # Missing character: There is no ​ (U+200B) in font [TeXGyreTermesX-Regular.otf]/
+          # Missing character: There is no 腘 (U+8158) in font [FandolSong-Regular.otf]/OT:s
+          pre_compile: |
+            apk add msttcorefonts-installer fontconfig
+            update-ms-fonts
+            fc-cache -f
           
       - name: Get version and copy PDF with version
         if: startsWith(github.ref, 'refs/tags/')
