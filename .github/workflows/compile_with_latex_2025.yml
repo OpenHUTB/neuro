@@ -1,0 +1,19 @@
+name: Compile Latex with 2025
+
+on: [push, pull_request]
+    
+jobs:
+  build_latex:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Set up Git repository
+        uses: actions/checkout@v3
+
+
+      - name: Compile LaTeX document
+        uses: xu-cheng/latex-action@v4
+        with:
+          root_file: neuro.tex
+          texlive_version: 2025
+          latexmk_use_xelatex: true
+          
