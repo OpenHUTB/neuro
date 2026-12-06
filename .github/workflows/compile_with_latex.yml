@@ -13,6 +13,13 @@ jobs:
         uses: xu-cheng/latex-action@v4
         with:
           root_file: neuro.tex
+          texlive_version: 2024
+          latexmk_use_xelatex: true
+
+      - name: Compile LaTeX document
+        uses: xu-cheng/latex-action@v4
+        with:
+          root_file: neuro.tex
           texlive_version: 2025
           latexmk_use_xelatex: true
           
