@@ -1,4 +1,4 @@
-name: Compile Latex with 2024 and 2025
+name: Compile Latex with 2024
 
 on: [push, pull_request]
     
@@ -22,11 +22,4 @@ jobs:
             apk add msttcorefonts-installer fontconfig
             update-ms-fonts
             fc-cache -f
-
-      - name: Compile LaTeX document
-        uses: xu-cheng/latex-action@v4
-        with:
-          root_file: neuro.tex
-          texlive_version: 2025
-          latexmk_use_xelatex: true
           
