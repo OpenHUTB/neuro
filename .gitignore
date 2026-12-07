@@ -250,8 +250,7 @@ neuro.pdf
 *.xdv
 build_*.log
 review 
-*_source.pdf
-*_source.md
-*_source.tex
-*_trans.pdf
-
+*source.pdf
+*source.md
+*source.tex
+*trans.pdf
