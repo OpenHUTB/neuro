@@ -18,8 +18,13 @@ jobs:
           # 下载安装Times New Roman字体，修复：
           # Missing character: There is no ​ (U+200B) in font [TeXGyreTermesX-Regular.otf]/
           # Missing character: There is no 腘 (U+8158) in font [FandolSong-Regular.otf]/OT:s
+          # 另外，TeX Live 2024 的 xdvipdfmx 解析带对象流（Object Stream）的嵌入 PDF 图片时会
+          # 段错误（return code 139），这里先把插图改写为不含对象流的 PDF。
+          # 见 https://tug.org/pipermail/tex-live/2025-April/051444.html
           pre_compile: |
-            apk add msttcorefonts-installer fontconfig
+            apk add msttcorefonts-installer fontconfig qpdf
             update-ms-fonts
             fc-cache -f
+            find chap* -name 'fig_*.pdf' -print0 |
+              xargs -0 -n1 sh -c 'qpdf --warning-exit-0 --object-streams=disable "$1" "$1.tmp" && mv "$1.tmp" "$1"' sh
           
