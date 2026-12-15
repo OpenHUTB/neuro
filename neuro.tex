@@ -39,6 +39,34 @@
 % 绘制苯
 \usepackage{chemfig}
 
+% Fandol 字体缺个别生僻字（腘 U+8158、鸮 U+9E2E、鎓 U+9393），
+% 缺字时这些字在 PDF 里会整个消失。xeCJK 自带回退：当前字体没有该字形时，
+% 到 <字体族>/FallBack 里找。按顺序取本机第一个可用的宋体类字体；
+% 都找不到就保持原样（只缺字，不报错）。
+\xeCJKenablefallback
+\ExplSyntaxOn
+\bool_new:N \l_neuro_cjk_fallback_set_bool
+\clist_map_inline:nn
+  { Noto~Serif~CJK~SC , Source~Han~Serif~SC , SimSun , Songti~SC }
+  {
+    \bool_if:NF \l_neuro_cjk_fallback_set_bool
+      {
+        \IfFontExistsTF { #1 }
+          {
+            \clist_map_inline:nn
+              {
+                \CJKrmdefault , \CJKsfdefault , \CJKttdefault ,
+                zhsong , zhhei , zhkai , zhfs
+              }
+              { \setCJKfallbackfamilyfont { ##1 } { #1 } }
+            \bool_set_true:N \l_neuro_cjk_fallback_set_bool
+          } { }
+      }
+  }
+\ExplSyntaxOff
+% 零宽空格（U+200B）没有字体可排，XeTeX 会报缺字警告；直接忽略。
+\catcode"200B=9\relax
+
 % 长表格自动分页
 \usepackage{longtable}
 
